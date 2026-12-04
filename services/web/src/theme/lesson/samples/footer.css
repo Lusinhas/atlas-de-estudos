@@ -1,0 +1,30 @@
+.adaptedCase .studyExample > .exampleSolution {
+  margin: 0.15rem calc(-1 * var(--case-inset, 1.25rem)) -1.25rem;
+  border-top: 1px solid #cbd9e8;
+}
+.adaptedCase .exampleSolution > .foldAction {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 48px;
+  padding: 0.7rem var(--case-inset, 1.25rem);
+  border: 0;
+  border-radius: 0;
+  background: #f3f7fc;
+  box-shadow: none;
+  color: #29517b;
+  translate: none;
+}
+.adaptedCase .exampleSolution > .foldAction:is(:hover, :focus-visible) {
+  background: #e8f1fb;
+}
+.adaptedCase .exampleSolution > .foldAction:focus-visible {
+  outline: 2px solid #395f9b;
+  outline-offset: -3px;
+}
+.adaptedCase .exampleReasoning {
+  padding: 1rem var(--case-inset, 1.25rem) 1.25rem;
+  margin: 0;
+}

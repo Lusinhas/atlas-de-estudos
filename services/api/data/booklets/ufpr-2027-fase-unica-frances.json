@@ -1,0 +1,926 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2027-fase-unica-frances",
+    "institutionSlug": "ufpr",
+    "year": 2027,
+    "phase": "Fase única",
+    "booklet": "Conhecimentos gerais · Francês",
+    "title": "UFPR · 2027 · Conhecimentos gerais · Francês",
+    "kind": "vestibular",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+    "questionCount": 7,
+    "metadata": {
+      "language": "frances",
+      "totalOriginal": 80,
+      "originalQuestionCount": 80,
+      "includedNumbers": [74, 75, 76, 77, 78, 79, 80],
+      "questionCount": 7,
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+      "languageRange": [74, 80],
+      "sectionSize": 7,
+      "nativeCoverage": "Modelo geral público. Questões 1–73 comuns, 74–80 em Francês.",
+      "relatedExamSourceKey": "ufpr-2027-fase-unica-ingles",
+      "alternativeTo": "ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2027-fase-unica-frances--74",
+      "examSourceKey": "ufpr-2027-fase-unica-frances",
+      "number": 74,
+      "code": "74",
+      "subjectSlug": "frances",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 23,
+      "searchText": "Parcours de Christiane Taubira Quelle information biographique correspond au portrait de Christiane Taubira?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quelle information biographique correspond au portrait de Christiane Taubira?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Née à Cayenne, Christiane Taubira s’est engagée en politique en Guyane et en France. Elle a défendu la reconnaissance de la traite et de l’esclavage comme crime contre l’humanité. Ministre de la Justice entre 2012 et 2016, elle a porté la loi ouvrant le mariage aux couples de même sexe."
+        },
+        {
+          "type": "source",
+          "text": "Biografia de Christiane Taubira, selecionada pela UFPR. Excerto integral no caderno geral da UFPR 2027, página 23.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=23",
+          "page": 23,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Elle est française et originaire de Guyane."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Elle a aboli l’esclavage en France."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Elle s’est opposée au mariage des couples de même sexe."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Elle doit son poste au ministère de la Justice à une carrière militaire."
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Parcours de Christiane Taubira",
+        "originalNumber": 74,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 23,
+        "sourceSupportPages": [23],
+        "answerSourcePage": 23,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Parcours de Christiane Taubira",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O texto apresenta sua origem na Guiana Francesa. A participação no reconhecimento da escravidão como crime não deve ser confundida com uma iniciativa abolicionista histórica."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 23
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-frances--75",
+      "examSourceKey": "ufpr-2027-fase-unica-frances",
+      "number": 75,
+      "code": "75",
+      "subjectSlug": "frances",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 23,
+      "searchText": "Accord en genre Quelle construction respecte les accords de genre dans le contexte du portrait?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quelle construction respecte les accords de genre dans le contexte du portrait?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Née à Cayenne, Christiane Taubira s’est engagée en politique en Guyane et en France. Elle a défendu la reconnaissance de la traite et de l’esclavage comme crime contre l’humanité. Ministre de la Justice entre 2012 et 2016, elle a porté la loi ouvrant le mariage aux couples de même sexe."
+        },
+        {
+          "type": "source",
+          "text": "Biografia de Christiane Taubira, selecionada pela UFPR. Excerto integral no caderno geral da UFPR 2027, página 23.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=23",
+          "page": 23,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Elle devient enseignant."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le présidente Hollande la nomme."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Les députées français votent."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Elle est ministre de la Justice de 2012 à 2016."
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Accord en genre",
+        "originalNumber": 75,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 23,
+        "sourceSupportPages": [23],
+        "answerSourcePage": 23,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Accord en genre",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ministre pode ser usado no feminino com a forma apresentada. As outras construções misturam marcas de gênero incompatíveis no contexto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 23
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-frances--76",
+      "examSourceKey": "ufpr-2027-fase-unica-frances",
+      "number": 76,
+      "code": "76",
+      "subjectSlug": "frances",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 24,
+      "searchText": "Jobim à Montréal Que raconte le reportage sur la venue de Tom Jobim au Festival de jazz de Montréal?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que raconte le reportage sur la venue de Tom Jobim au Festival de jazz de Montréal?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Les responsables du festival voulaient inviter Jobim depuis les premières années. Le récit du concert de 1986 revient sur son parcours depuis les années 1960. Le goût des harmonies du jazz côtoie, dans son œuvre mûre, une écriture attentive aux paysages du Brésil."
+        },
+        {
+          "type": "source",
+          "text": "Hortense Volle, RFI Musique, reportagem sobre o concerto de Jobim em Montreal. Excerto integral no caderno geral da UFPR 2027, página 24.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=24",
+          "page": 24,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Il s’agit seulement d’un hommage posthume en 2026."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "En 1962, il a joué le répertoire de la nature avec Ella Fitzgerald."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Dès le début du festival, ses responsables espéraient sa participation."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Frank Sinatra a chanté avec lui au concert de 1986."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Jobim à Montréal",
+        "originalNumber": 76,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 24,
+        "sourceSupportPages": [24],
+        "answerSourcePage": 24,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Jobim à Montréal",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A expectativa dos organizadores precedia o concerto de 1986. O relato diferencia esse momento do concerto no Carnegie Hall e das colaborações citadas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 24
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-frances--77",
+      "examSourceKey": "ufpr-2027-fase-unica-frances",
+      "number": 77,
+      "code": "77",
+      "subjectSlug": "frances",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 24,
+      "searchText": "Deux périodes d’une carrière Quelle démarche suit Hortense Volle dans son article de RFI consacré à Tom Jobim?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quelle démarche suit Hortense Volle dans son article de RFI consacré à Tom Jobim?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Les responsables du festival voulaient inviter Jobim depuis les premières années. Le récit du concert de 1986 revient sur son parcours depuis les années 1960. Le goût des harmonies du jazz côtoie, dans son œuvre mûre, une écriture attentive aux paysages du Brésil."
+        },
+        {
+          "type": "source",
+          "text": "Hortense Volle, RFI Musique, reportagem sobre o concerto de Jobim em Montreal. Excerto integral no caderno geral da UFPR 2027, página 24.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=24",
+          "page": 24,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Une chronologie exhaustive et entièrement neutre."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un rapprochement entre ses débuts des années 1960 et la maturité du concert de 1986."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Une démonstration du rôle décisif de Montréal dans l’exportation de toute musique brésilienne."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Une étude de l’influence de Jobim sur les seuls musiciens canadiens."
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Deux périodes d’une carrière",
+        "originalNumber": 77,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 24,
+        "sourceSupportPages": [24],
+        "answerSourcePage": 24,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Deux périodes d’une carrière",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A comparação evidencia mudanças na escrita e na sonoridade de Jobim, situando o concerto de Montreal numa fase mais madura."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 24
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-frances--78",
+      "examSourceKey": "ufpr-2027-fase-unica-frances",
+      "number": 78,
+      "code": "78",
+      "subjectSlug": "frances",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 24,
+      "searchText": "La maturité de Jobim Évaluez ces trois lectures de l’article. 1. Les qualificatifs élogieux soulignent le prestige de Jobim. 2. Les emprunts au jazz ne feraient que préserver la tradition inchangée. 3. L’écriture orchestrale de la maturité renoue avec le paysage brésilien. Lesquelles sont justes?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Évaluez ces trois lectures de l’article. 1. Les qualificatifs élogieux soulignent le prestige de Jobim. 2. Les emprunts au jazz ne feraient que préserver la tradition inchangée. 3. L’écriture orchestrale de la maturité renoue avec le paysage brésilien. Lesquelles sont justes?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Les responsables du festival voulaient inviter Jobim depuis les premières années. Le récit du concert de 1986 revient sur son parcours depuis les années 1960. Le goût des harmonies du jazz côtoie, dans son œuvre mûre, une écriture attentive aux paysages du Brésil."
+        },
+        {
+          "type": "source",
+          "text": "Hortense Volle, RFI Musique, reportagem sobre o concerto de Jobim em Montreal. Excerto integral no caderno geral da UFPR 2027, página 24.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=24",
+          "page": 24,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 seulement."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 et 3."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2 et 3."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Toutes les trois."
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "La maturité de Jobim",
+        "originalNumber": 78,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 24,
+        "sourceSupportPages": [24],
+        "answerSourcePage": 24,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "La maturité de Jobim",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os elogios afirmam o reconhecimento do músico, e a maturidade é associada à contemplação da paisagem. A combinação com o jazz também caracteriza inovação, não mera conservação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 24
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-frances--79",
+      "examSourceKey": "ufpr-2027-fase-unica-frances",
+      "number": 79,
+      "code": "79",
+      "subjectSlug": "frances",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 25,
+      "searchText": "Définir l’agroécologie Quelle interprétation correspond à la définition de l’agroécologie proposée dans l’article?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quelle interprétation correspond à la définition de l’agroécologie proposée dans l’article?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "L’agroécologie peut être à la fois un champ de recherche, un ensemble de pratiques et un mouvement social. Sa définition évolue au contact de l’agronomie, des sciences sociales, de l’éducation et des savoirs locaux. Le texte la rapproche de l’économie circulaire tout en distinguant leurs objets."
+        },
+        {
+          "type": "source",
+          "text": "Thierry Caquet e colaboradores, relatório interdisciplinar sobre agroecologia. Excerto integral no caderno geral da UFPR 2027, página 24.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=24",
+          "page": 24,
+          "provider": "Núcleo de Concursos da UFPR"
+        },
+        {
+          "type": "source",
+          "text": "UFPR 2027, modelo geral e gabarito definitivo, página 25.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=25",
+          "page": 25,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Elle associe réflexion scientifique, pratique et mouvement social."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Elle est durable tandis que l’économie circulaire se limite aux ressources énergétiques."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Elle se fonde sur l’utilisation massive de ressources fossiles."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Elle applique aux cultures un modèle créé exclusivement pour l’élevage."
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Définir l’agroécologie",
+        "originalNumber": 79,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 25,
+        "sourceSupportPages": [24, 25],
+        "answerSourcePage": 25,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Définir l’agroécologie",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O texto descreve um campo simultaneamente científico, prático e social. O caráter interdisciplinar impede reduzi-lo a um setor produtivo isolado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 25
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-frances--80",
+      "examSourceKey": "ufpr-2027-fase-unica-frances",
+      "number": 80,
+      "code": "80",
+      "subjectSlug": "frances",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 25,
+      "searchText": "Pronoms relatifs et reprises Étudiez les quatre constructions pronominales proposées dans l’original sur les ressources et l’agroécologie. Quel type de formulation chacune représente-t-elle?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Étudiez les quatre constructions pronominales proposées dans l’original sur les ressources et l’agroécologie. Quel type de formulation chacune représente-t-elle?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "L’agroécologie peut être à la fois un champ de recherche, un ensemble de pratiques et un mouvement social. Sa définition évolue au contact de l’agronomie, des sciences sociales, de l’éducation et des savoirs locaux. Le texte la rapproche de l’économie circulaire tout en distinguant leurs objets."
+        },
+        {
+          "type": "source",
+          "text": "Thierry Caquet e colaboradores, relatório interdisciplinar sobre agroecologia. Excerto integral no caderno geral da UFPR 2027, página 24.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=24",
+          "page": 24,
+          "provider": "Núcleo de Concursos da UFPR"
+        },
+        {
+          "type": "source",
+          "text": "UFPR 2027, modelo geral e gabarito definitivo, página 25.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=25",
+          "page": 25,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Une entreprise qu’utilise des ressources, avec en pour une amende."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un paradigme qui l’agroécologie a créé, suivi de en."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Des ressources que constituent un problème, suivies de y."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Une notion qu’a présenté le rapport, puis une énumération avec dont."
+            }
+          ]
+        }
+      ],
+      "answer": null,
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Pronoms relatifs et reprises",
+        "originalNumber": 80,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 25,
+        "sourceSupportPages": [24, 25],
+        "answerSourcePage": 25,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "annulled": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Pronoms relatifs et reprises",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Item anulado pela UFPR. Para analisar os enunciados, distinga qui sujeito de que objeto e confronte a concordância do particípio com a posição do complemento. O gabarito definitivo não valida uma alternativa."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 25
+      }
+    }
+  ]
+}

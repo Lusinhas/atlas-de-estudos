@@ -1,0 +1,416 @@
+{
+  "exam": {
+    "sourceKey": "uel-2014-segunda-fase-fisica",
+    "institutionSlug": "uel",
+    "year": 2014,
+    "phase": "2ª fase",
+    "booklet": "Física",
+    "title": "UEL · 2014 · 2ª fase · Física",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjEwNzMzNGE5NDAxNzAwMWVhOGUxMjI4NGEyZjFiNDVkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjEwNzMzNGE5NDAxNzAwMWVhOGUxMjI4NGEyZjFiNDVkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+      "sourceSha256": "38abbd0da747fdf4db24a93e6fd89e228c993171c147eaac148b5785056b95d9",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2014-segunda-fase-fisica--1",
+      "examSourceKey": "uel-2014-segunda-fase-fisica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um corredor parte do repouso. Acelera uniformemente por 50 m e mantém a rapidez alcançada nos últimos 50 m. O tempo total é 10 s. Calcule aceleração, velocidade de transição e tempo em cada trecho."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Duas etapas nos 100 metros Um corredor parte do repouso. Acelera uniformemente por 50 m e mantém a rapidez alcançada nos últimos 50 m. O tempo total é 10 s. Calcule aceleração, velocidade de transição e tempo em cada trecho.",
+      "answer": "Se v é a rapidez final, a média no trecho acelerado é v/2 e no uniforme é v. Logo 100/v + 50/v = 10, ou v = 15 m/s. Os tempos são 100/15 ≈ 6,67 s e 50/15 ≈ 3,33 s. Pela relação v² = 2a × 50, a = 2,25 m/s².",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjEwNzMzNGE5NDAxNzAwMWVhOGUxMjI4NGEyZjFiNDVkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 1,
+      "metadata": {
+        "topic": "Duas etapas nos 100 metros",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 1,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjEwNzMzNGE5NDAxNzAwMWVhOGUxMjI4NGEyZjFiNDVkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Duas etapas nos 100 metros",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se v é a rapidez final, a média no trecho acelerado é v/2 e no uniforme é v. Logo 100/v + 50/v = 10, ou v = 15 m/s. Os tempos são 100/15 ≈ 6,67 s e 50/15 ≈ 3,33 s. Pela relação v² = 2a × 50, a = 2,25 m/s²."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjEwNzMzNGE5NDAxNzAwMWVhOGUxMjI4NGEyZjFiNDVkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-fisica--2",
+      "examSourceKey": "uel-2014-segunda-fase-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partícula 1 parte do repouso a 1,25 m da base e desce sem atrito. Colide de frente elasticamente com a partícula 2, inicialmente em repouso. A primeira continua no sentido inicial a 4,5 m/s. Adote g = 10 m/s²."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a rapidez da primeira partícula imediatamente antes do choque."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine a rapidez da segunda logo após o choque e a altura que ela pode atingir."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Colisão elástica entre partículas numa calha A partícula 1 parte do repouso a 1,25 m da base e desce sem atrito. Colide de frente elasticamente com a partícula 2, inicialmente em repouso. A primeira continua no sentido inicial a 4,5 m/s. Adote g = 10 m/s². Calcule a rapidez da primeira partícula imediatamente antes do choque. Determine a rapidez da segunda logo após o choque e a altura que ela pode atingir.",
+      "answer": "De mgh = mv²/2, v = √(2 × 10 × 1,25) = 5 m/s. Na colisão elástica unidimensional, a rapidez relativa de afastamento é a de aproximação: v₂ − 4,5 = 5. Logo v₂ = 9,5 m/s. Ao subir sem atrito, h = 9,5²/(2 × 10) ≈ 4,51 m.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjEwNzMzNGE5NDAxNzAwMWVhOGUxMjI4NGEyZjFiNDVkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 3,
+      "metadata": {
+        "topic": "Colisão elástica entre partículas numa calha",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 3,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjEwNzMzNGE5NDAxNzAwMWVhOGUxMjI4NGEyZjFiNDVkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Colisão elástica entre partículas numa calha",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "De mgh = mv²/2, v = √(2 × 10 × 1,25) = 5 m/s."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na colisão elástica unidimensional, a rapidez relativa de afastamento é a de aproximação: v₂ − 4,5 = 5. Logo v₂ = 9,5 m/s. Ao subir sem atrito, h = 9,5²/(2 × 10) ≈ 4,51 m."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjEwNzMzNGE5NDAxNzAwMWVhOGUxMjI4NGEyZjFiNDVkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-fisica--3",
+      "examSourceKey": "uel-2014-segunda-fase-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma porção de 10 g de álcool a 70 °C entra em contato com 1.000 L de água a 33 °C. Despreze efeitos de mistura e perdas, e use cₐ = 0,6 e cágua = 1,0 cal/(g·°C); a densidade da água é 1.000 kg/m³."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule o calor transferido à água."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a variação de entropia da água e deduza um limite para a variação de entropia do álcool."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Troca térmica entre uma gota e um reservatório Uma porção de 10 g de álcool a 70 °C entra em contato com 1.000 L de água a 33 °C. Despreze efeitos de mistura e perdas, e use cₐ = 0,6 e cágua = 1,0 cal/(g·°C); a densidade da água é 1.000 kg/m³. Calcule o calor transferido à água. Calcule a variação de entropia da água e deduza um limite para a variação de entropia do álcool.",
+      "answer": "A massa de água é 10⁶ g; sua temperatura quase não muda. O álcool cede aproximadamente 10 × 0,6 × (70 − 33) = 222 cal, recebidas pela água. O equilíbrio exato deixa a água cerca de 0,000222 °C mais quente. Como o reservatório fica próximo de 306 K, ΔSágua ≈ 222/306 ≈ 0,73 cal/K. O álcool esfria e sua entropia diminui. Para que ΔStotal ≥ 0, a diminuição em módulo não supera 0,73 cal/K.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjEwNzMzNGE5NDAxNzAwMWVhOGUxMjI4NGEyZjFiNDVkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 5,
+      "metadata": {
+        "topic": "Troca térmica entre uma gota e um reservatório",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 5,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjEwNzMzNGE5NDAxNzAwMWVhOGUxMjI4NGEyZjFiNDVkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Troca térmica entre uma gota e um reservatório",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A massa de água é 10⁶ g; sua temperatura quase não muda. O álcool cede aproximadamente 10 × 0,6 × (70 − 33) = 222 cal, recebidas pela água. O equilíbrio exato deixa a água cerca de 0,000222 °C mais quente."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Como o reservatório fica próximo de 306 K, ΔSágua ≈ 222/306 ≈ 0,73 cal/K. O álcool esfria e sua entropia diminui. Para que ΔStotal ≥ 0, a diminuição em módulo não supera 0,73 cal/K."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjEwNzMzNGE5NDAxNzAwMWVhOGUxMjI4NGEyZjFiNDVkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=6",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-fisica--4",
+      "examSourceKey": "uel-2014-segunda-fase-fisica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Reproduza o circuito do caderno, com os pontos a e b e os sentidos de corrente ali definidos. As fontes ideais satisfazem ε₁ = 2ε₂; todos os resistores assinalados têm resistência R."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a variação de potencial de a até b pelo ramo direito."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine a corrente i, mostrando o uso das leis de Kirchhoff."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fontes ideais e associação de resistores Reproduza o circuito do caderno, com os pontos a e b e os sentidos de corrente ali definidos. As fontes ideais satisfazem ε₁ = 2ε₂; todos os resistores assinalados têm resistência R. Calcule a variação de potencial de a até b pelo ramo direito. Determine a corrente i, mostrando o uso das leis de Kirchhoff.",
+      "answer": "No ramo direito, dois resistores em paralelo equivalem a R/2. Com os três R em série, o valor do ramo é 7R/2. Percorrendo-o no sentido de i, Vᵦ − Vₐ = −7Ri/2. A malha que contém a segunda fonte dá i₁R = −ε₂ no sentido da figura. Pela outra malha, (7R/2)i = ε₁ − Ri₁ = ε₁ + ε₂. Substituindo ε₂ = ε₁/2 obtém-se i = 3ε₁/(7R).",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjEwNzMzNGE5NDAxNzAwMWVhOGUxMjI4NGEyZjFiNDVkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 7,
+      "metadata": {
+        "topic": "Fontes ideais e associação de resistores",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 7,
+        "answerSourcePage": 8,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjEwNzMzNGE5NDAxNzAwMWVhOGUxMjI4NGEyZjFiNDVkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=8",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Fontes ideais e associação de resistores",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No ramo direito, dois resistores em paralelo equivalem a R/2. Com os três R em série, o valor do ramo é 7R/2. Percorrendo-o no sentido de i, Vᵦ − Vₐ = −7Ri/2."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A malha que contém a segunda fonte dá i₁R = −ε₂ no sentido da figura. Pela outra malha, (7R/2)i = ε₁ − Ri₁ = ε₁ + ε₂. Substituindo ε₂ = ε₁/2 obtém-se i = 3ε₁/(7R)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjEwNzMzNGE5NDAxNzAwMWVhOGUxMjI4NGEyZjFiNDVkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=8",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

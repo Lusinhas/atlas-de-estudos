@@ -1,0 +1,362 @@
+{
+  "exam": {
+    "sourceKey": "uel-2018-segunda-fase-matematica",
+    "institutionSlug": "uel",
+    "year": 2018,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UEL 2018 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMjY0ZjUxN2JhZDViMTU2MjA0ZjRjNzdmNjMyYWJlMDY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMjY0ZjUxN2JhZDViMTU2MjA0ZjRjNzdmNjMyYWJlMDY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "questionCount": 4,
+    "metadata": {
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+      "questionCount": 4,
+      "coverage": "Todas as questões e subitens do caderno específico publicado pela banca.",
+      "totalOriginal": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2018-segunda-fase-matematica--1",
+      "examSourceKey": "uel-2018-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma pesquisa registrou 180 usuários do Snapchat, 225 do Instagram e 340 do Facebook. As interseções Snapchat–Instagram, Snapchat–Facebook e Instagram–Facebook têm 105, 70 e 160 usuários, incluindo os 55 das três redes. Outros 85 participantes não usam nenhuma. Qual foi o total de entrevistados?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Usuários de três redes Uma pesquisa registrou 180 usuários do Snapchat, 225 do Instagram e 340 do Facebook. As interseções Snapchat–Instagram, Snapchat–Facebook e Instagram–Facebook têm 105, 70 e 160 usuários, incluindo os 55 das três redes. Outros 85 participantes não usam nenhuma. Qual foi o total de entrevistados?",
+      "answer": "550.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMjY0ZjUxN2JhZDViMTU2MjA0ZjRjNzdmNjMyYWJlMDY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMjY0ZjUxN2JhZDViMTU2MjA0ZjRjNzdmNjMyYWJlMDY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 1,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Usuários de três redes",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela inclusão e exclusão, 180 + 225 + 340 − 105 − 70 − 160 + 55 = 465 pessoas usam alguma rede. Somar as 85 restantes dá 550."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMjY0ZjUxN2JhZDViMTU2MjA0ZjRjNzdmNjMyYWJlMDY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2018-segunda-fase-matematica--2",
+      "examSourceKey": "uel-2018-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As provas A, B e C têm pesos 5, 3 e 2, respectivamente."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine a média ponderada das notas 4, 6 e 9, nessa ordem."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para as notas 7, 3 e 8, compare a média simples com a ponderada."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Comparação de médias As provas A, B e C têm pesos 5, 3 e 2, respectivamente. Determine a média ponderada das notas 4, 6 e 9, nessa ordem. Para as notas 7, 3 e 8, compare a média simples com a ponderada.",
+      "answer": "a) 5,6. b) As duas médias são iguais a 6.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMjY0ZjUxN2JhZDViMTU2MjA0ZjRjNzdmNjMyYWJlMDY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMjY0ZjUxN2JhZDViMTU2MjA0ZjRjNzdmNjMyYWJlMDY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 3,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Comparação de médias",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A soma ponderada é 20 + 18 + 18 = 56. O total dos pesos é 10, logo a média é 5,6."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A simples é 18/3 = 6, e a ponderada é (35 + 9 + 16)/10 = 6."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMjY0ZjUxN2JhZDViMTU2MjA0ZjRjNzdmNjMyYWJlMDY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2018-segunda-fase-matematica--3",
+      "examSourceKey": "uel-2018-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para os inteiros n de 1 a 40, defina aₙ = n² − n + 41, que fornece uma sequência de primos nesse intervalo."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule os termos dos dois extremos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em que posição aparece 251?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Índices de uma sequência Para os inteiros n de 1 a 40, defina aₙ = n² − n + 41, que fornece uma sequência de primos nesse intervalo. Calcule os termos dos dois extremos. Em que posição aparece 251?",
+      "answer": "a) 41 e 1.601. b) Décima quinta posição.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMjY0ZjUxN2JhZDViMTU2MjA0ZjRjNzdmNjMyYWJlMDY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMjY0ZjUxN2JhZDViMTU2MjA0ZjRjNzdmNjMyYWJlMDY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 4,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Índices de uma sequência",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Substituir n = 1 e n = 40 dá 1 − 1 + 41 = 41 e 1.600 − 40 + 41 = 1.601."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "De n² − n − 210 = 0 seguem as raízes 15 e −14. Apenas 15 é um índice permitido."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMjY0ZjUxN2JhZDViMTU2MjA0ZjRjNzdmNjMyYWJlMDY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2018-segunda-fase-matematica--4",
+      "examSourceKey": "uel-2018-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As dimensões, em centímetros, de um bloco retangular são as três raízes de 2x³ − 15x² + 34x − 24 = 0. Calcule a área total e o volume."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área e volume pelas raízes As dimensões, em centímetros, de um bloco retangular são as três raízes de 2x³ − 15x² + 34x − 24 = 0. Calcule a área total e o volume.",
+      "answer": "34 cm² e 12 cm³.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMjY0ZjUxN2JhZDViMTU2MjA0ZjRjNzdmNjMyYWJlMDY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMjY0ZjUxN2JhZDViMTU2MjA0ZjRjNzdmNjMyYWJlMDY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 5,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Área e volume pelas raízes",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pelas relações de Viète, se os lados são a, b e c, então ab + ac + bc = 34/2 = 17 e abc = 24/2 = 12. A área das seis faces é 2·17, e o volume é abc."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMjY0ZjUxN2JhZDViMTU2MjA0ZjRjNzdmNjMyYWJlMDY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 5
+      }
+    }
+  ]
+}

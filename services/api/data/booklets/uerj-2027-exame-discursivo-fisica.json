@@ -1,0 +1,742 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2027-exame-discursivo-fisica",
+    "institutionSlug": "uerj",
+    "year": 2027,
+    "phase": "2ª fase",
+    "booklet": "Física",
+    "title": "UERJ 2027 · Exame Discursivo · Física",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Fisica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Fisica.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+      "questionCount": 10,
+      "coverage": "Todas as dez questões numeradas do caderno, com redação independente, grandezas e condições físicas preservadas e resoluções do Atlas conferidas com o padrão da UERJ.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2027-discursivo-fisica-01",
+      "examSourceKey": "uerj-2027-exame-discursivo-fisica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um carro descreve uma curva circular de raio 128 m a rapidez constante. A aceleração centrípeta medida é cinco vezes a gravidade local de 10 m/s². Qual é a rapidez em km/h?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Rapidez em curva Um carro descreve uma curva circular de raio 128 m a rapidez constante. A aceleração centrípeta medida é cinco vezes a gravidade local de 10 m/s². Qual é a rapidez em km/h?",
+      "answer": "288 km/h.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Fisica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Rapidez em curva",
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "originalNumber": 1,
+        "sourcePage": 4,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A aceleração radial vale 50 m/s². Para esse raio, o quadrado da rapidez é 50 × 128 = 6400 m²/s²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A raiz positiva é 80 m/s. Multiplicando por 3,6, chegamos a 288 km/h."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Rapidez em curva",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-fisica-02",
+      "examSourceKey": "uerj-2027-exame-discursivo-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um radiotelescópio detecta radiação cósmica de fundo na frequência de 160 GHz. Que comprimento de onda corresponde a essa frequência no vácuo? Use c = 3,0 × 10⁸ m/s."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Micro-ondas de fundo Um radiotelescópio detecta radiação cósmica de fundo na frequência de 160 GHz. Que comprimento de onda corresponde a essa frequência no vácuo? Use c = 3,0 × 10⁸ m/s.",
+      "answer": "1,875 × 10⁻³ m.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Fisica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Micro-ondas de fundo",
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "originalNumber": 2,
+        "sourcePage": 5,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como 1 GHz é 10⁹ Hz, a frequência é 1,60 × 10¹¹ ciclos por segundo."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O comprimento espacial por ciclo é c/f = (3,0 × 10⁸)/(1,60 × 10¹¹) m, aproximadamente 1,88 mm."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Micro-ondas de fundo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-fisica-03",
+      "examSourceKey": "uerj-2027-exame-discursivo-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O piso de uma sala de 3,0 m de altura funciona como espelho plano. Uma lâmpada pontual deve ficar a 5,6 m de sua imagem. A que distância abaixo do teto deve ser instalada?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Imagem no espelho do piso O piso de uma sala de 3,0 m de altura funciona como espelho plano. Uma lâmpada pontual deve ficar a 5,6 m de sua imagem. A que distância abaixo do teto deve ser instalada?",
+      "answer": "20 cm abaixo do teto.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Fisica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Imagem no espelho do piso",
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "originalNumber": 3,
+        "sourcePage": 6,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A imagem fica tão distante do piso quanto a lâmpada. Cada uma está a 5,6/2 = 2,8 m do plano do espelho."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A distância buscada é 3,0 − 2,8 = 0,20 m, ou 20 cm."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Imagem no espelho do piso",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-fisica-04",
+      "examSourceKey": "uerj-2027-exame-discursivo-fisica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sobre um trilho horizontal, um carrinho anda a 50 cm/s. Uma bolinha inicia movimento vertical em relação ao carrinho e volta à mesma altura após 0,50 s. Desprezando a resistência do ar, calcule a componente vertical inicial da velocidade da bolinha e o deslocamento horizontal do carrinho durante esse intervalo. Adote g = 10 m/s²."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Bola em carrinho de laboratório Sobre um trilho horizontal, um carrinho anda a 50 cm/s. Uma bolinha inicia movimento vertical em relação ao carrinho e volta à mesma altura após 0,50 s. Desprezando a resistência do ar, calcule a componente vertical inicial da velocidade da bolinha e o deslocamento horizontal do carrinho durante esse intervalo. Adote g = 10 m/s².",
+      "answer": "2,5 m/s para cima e 25 cm na horizontal.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Fisica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Bola em carrinho de laboratório",
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "originalNumber": 4,
+        "sourcePage": 7,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para voltar à mesma altura, a bolinha passa metade dos 0,50 s subindo. Em 0,25 s a gravidade reduz a componente vertical a zero, de modo que seu valor inicial era 10 × 0,25 = 2,5 m/s."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O carrinho mantém a velocidade horizontal. Em 0,50 s percorre 50 × 0,50 = 25 cm."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Bola em carrinho de laboratório",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-fisica-05",
+      "examSourceKey": "uerj-2027-exame-discursivo-fisica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No modelo da prova, uma nave passa por A com 26 500 kg a 27 000 km/h e por B com 26 000 kg a 36 000 km/h. Adote o mesmo sentido de movimento nos dois instantes. Determine a variação de seu momento linear tratada no exercício como impulso, em kN·s."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Variação do momento de uma nave No modelo da prova, uma nave passa por A com 26 500 kg a 27 000 km/h e por B com 26 000 kg a 36 000 km/h. Adote o mesmo sentido de movimento nos dois instantes. Determine a variação de seu momento linear tratada no exercício como impulso, em kN·s.",
+      "answer": "61 250 kN·s.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Fisica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Variação do momento de uma nave",
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "originalNumber": 5,
+        "sourcePage": 8,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em A e B as velocidades são 7500 e 10 000 m/s. Como a massa da nave muda, calculamos os dois momentos em separado."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença é 26 000 × 10 000 − 26 500 × 7500 = 61 250 000 kg·m/s. Dividir por mil fornece 61 250 kN·s. Trata-se da variação do momento da nave remanescente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Variação do momento de uma nave",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-fisica-06",
+      "examSourceKey": "uerj-2027-exame-discursivo-fisica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um aquecedor transfere integralmente para a água 6000 J por segundo durante 4,0 s. A temperatura de toda a água sobe de 15 para 35 °C. Qual o volume no reservatório se c = 4000 J/(kg·°C) e a densidade é 1,0 kg/L?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volume aquecido em um reservatório Um aquecedor transfere integralmente para a água 6000 J por segundo durante 4,0 s. A temperatura de toda a água sobe de 15 para 35 °C. Qual o volume no reservatório se c = 4000 J/(kg·°C) e a densidade é 1,0 kg/L?",
+      "answer": "0,30 L.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Fisica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Volume aquecido em um reservatório",
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "originalNumber": 6,
+        "sourcePage": 9,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A energia fornecida é 24 000 J. Um quilograma exige 4000 × 20 = 80 000 J para esse mesmo aquecimento."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Foram aquecidos 24 000/80 000 = 0,30 kg. Com um quilograma por litro, o volume é 0,30 L."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Volume aquecido em um reservatório",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-fisica-07",
+      "examSourceKey": "uerj-2027-exame-discursivo-fisica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um recipiente fechado com volume variável, um gás ideal começa a 47 °C, 2,0 L e 2,4 atm. Expande-se até 4,0 L sob a mesma pressão. Calcule a temperatura final em °C, usando 273 para converter entre as escalas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Expansão a pressão constante Em um recipiente fechado com volume variável, um gás ideal começa a 47 °C, 2,0 L e 2,4 atm. Expande-se até 4,0 L sob a mesma pressão. Calcule a temperatura final em °C, usando 273 para converter entre as escalas.",
+      "answer": "367 °C.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Fisica.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Expansão a pressão constante",
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "originalNumber": 7,
+        "sourcePage": 10,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Sem alterar a quantidade de gás nem a pressão, volume e temperatura absoluta variam na mesma proporção. A temperatura inicial é 320 K."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dobrar o volume dobra a temperatura para 640 K. Subtraindo 273, encontramos 367 °C."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Expansão a pressão constante",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-fisica-08",
+      "examSourceKey": "uerj-2027-exame-discursivo-fisica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um cabo paralelo à plataforma puxa para cima uma cabine de 500 kg, com aceleração de 1,0 m/s². Use coeficiente de atrito cinético 1,2, g = 10 m/s², sen θ = 0,6 e cos θ = 0,8. Qual é a tração?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cabine em plano inclinado Um cabo paralelo à plataforma puxa para cima uma cabine de 500 kg, com aceleração de 1,0 m/s². Use coeficiente de atrito cinético 1,2, g = 10 m/s², sen θ = 0,6 e cos θ = 0,8. Qual é a tração?",
+      "answer": "8300 N.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Fisica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Cabine em plano inclinado",
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "originalNumber": 8,
+        "sourcePage": 11,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O peso aponta ladeira abaixo com componente 500 × 10 × 0,6 = 3000 N. A normal vale 4000 N, de modo que o atrito também aponta para baixo e vale 4800 N."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A tração precisa superar essas forças em 500 × 1 = 500 N para acelerar a cabine. Sua intensidade é 3000 + 4800 + 500 = 8300 N."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Cabine em plano inclinado",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-fisica-09",
+      "examSourceKey": "uerj-2027-exame-discursivo-fisica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A base circular de um visor de submersível tem raio 0,20 m e se encontra a 200 m abaixo da superfície. Calcule a força devida à pressão absoluta externa sobre a área projetada. Use densidade da água 1000 kg/m³, g = 10 m/s², pressão atmosférica 100 000 Pa e π = 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Força externa sobre visor A base circular de um visor de submersível tem raio 0,20 m e se encontra a 200 m abaixo da superfície. Calcule a força devida à pressão absoluta externa sobre a área projetada. Use densidade da água 1000 kg/m³, g = 10 m/s², pressão atmosférica 100 000 Pa e π = 3.",
+      "answer": "2,52 × 10⁵ N.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Fisica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Força externa sobre visor",
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "originalNumber": 9,
+        "sourcePage": 12,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O exterior está a 100 000 + 1000 × 10 × 200 = 2,1 × 10⁶ Pa. A área circular projetada é 3 × 0,20² = 0,12 m²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A força externa é 2,1 × 10⁶ × 0,12 = 252 000 N. Calcular uma força líquida exigiria também conhecer a pressão interna."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Força externa sobre visor",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-fisica-10",
+      "examSourceKey": "uerj-2027-exame-discursivo-fisica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No modelo de cargas puntiformes da questão, uma abelha com +25 pC está 3,0 mm acima de um grão de pólen de 2,0 × 10⁻¹⁰ kg. O grão sobe com velocidade constante. Admitindo que só atuem seu peso e a atração pela carga negativa efetiva do grão, determine o módulo dessa carga em pC. Use k = 9,0 × 10⁹ N·m²/C², g = 10 m/s² e 1 pC = 10⁻¹² C."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Equilíbrio elétrico do pólen No modelo de cargas puntiformes da questão, uma abelha com +25 pC está 3,0 mm acima de um grão de pólen de 2,0 × 10⁻¹⁰ kg. O grão sobe com velocidade constante. Admitindo que só atuem seu peso e a atração pela carga negativa efetiva do grão, determine o módulo dessa carga em pC. Use k = 9,0 × 10⁹ N·m²/C², g = 10 m/s² e 1 pC = 10⁻¹² C.",
+      "answer": "0,080 pC.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Fisica.pdf",
+      "page": 13,
+      "metadata": {
+        "topic": "Equilíbrio elétrico do pólen",
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "originalNumber": 10,
+        "sourcePage": 13,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A força de atração iguala em módulo o peso, que é 2,0 × 10⁻⁹ N. Isolando a carga do grão na lei de Coulomb, seu módulo é mgd²/(kQ)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com d = 0,003 m e Q = 25 × 10⁻¹² C, a conta fornece 8,0 × 10⁻¹⁴ C, equivalentes a 0,080 pC."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Equilíbrio elétrico do pólen",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

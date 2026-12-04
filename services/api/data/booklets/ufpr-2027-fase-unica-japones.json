@@ -1,0 +1,933 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2027-fase-unica-japones",
+    "institutionSlug": "ufpr",
+    "year": 2027,
+    "phase": "Fase única",
+    "booklet": "Conhecimentos gerais · Japonês",
+    "title": "UFPR · 2027 · Conhecimentos gerais · Japonês",
+    "kind": "vestibular",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+    "questionCount": 7,
+    "metadata": {
+      "language": "japones",
+      "totalOriginal": 80,
+      "originalQuestionCount": 80,
+      "includedNumbers": [74, 75, 76, 77, 78, 79, 80],
+      "questionCount": 7,
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+      "languageRange": [74, 80],
+      "sectionSize": 7,
+      "nativeCoverage": "Modelo geral público. Questões 1–73 comuns, 74–80 em Japonês.",
+      "relatedExamSourceKey": "ufpr-2027-fase-unica-ingles",
+      "alternativeTo": "ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2027-fase-unica-japones--74",
+      "examSourceKey": "ufpr-2027-fase-unica-japones",
+      "number": 74,
+      "code": "74",
+      "subjectSlug": "japones",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 27,
+      "searchText": "「この経験」の指示内容 安藤百福についての文章で、発明のきっかけとして示される「この経験」とはどんな出来事か。",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "安藤百福についての文章で、発明のきっかけとして示される「この経験」とはどんな出来事か。"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "戦後、安藤百福は屋台の前でラーメンを待つ長い列を見た。後にその光景を思い出し、家でもすぐに食べられるラーメンを作ろうと考えた。研究を続けた結果、1958年に最初の商品が発売された。"
+        },
+        {
+          "type": "source",
+          "text": "Government of Japan, Highlighting Japan, perfil de Momofuku Ando. Excerto integral no caderno geral da UFPR 2027, página 27.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=27",
+          "page": 27,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "戦後の食糧不足そのものを見たこと。"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "闇市の屋台で、ラーメンを待つ人々の列を目にしたこと。"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "一年間、毎日実験したこと。"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "新商品を世界で初めて売り出したこと。"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "「この経験」の指示内容",
+        "originalNumber": 74,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 27,
+        "sourceSupportPages": [27],
+        "answerSourcePage": 27,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "「この経験」の指示内容",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A expressão aponta para a cena imediatamente descrita na feira do pós-guerra. A longa fila ajudou Ando a perceber a demanda. Pesquisa e lançamento ocorreram depois."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 27
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-japones--75",
+      "examSourceKey": "ufpr-2027-fase-unica-japones",
+      "number": 75,
+      "code": "75",
+      "subjectSlug": "japones",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 27,
+      "searchText": "語彙「行列」 屋台の場面で使われる「行列」は、どんな様子を表すか。",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "屋台の場面で使われる「行列」は、どんな様子を表すか。"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "戦後、安藤百福は屋台の前でラーメンを待つ長い列を見た。後にその光景を思い出し、家でもすぐに食べられるラーメンを作ろうと考えた。研究を続けた結果、1958年に最初の商品が発売された。"
+        },
+        {
+          "type": "source",
+          "text": "Government of Japan, Highlighting Japan, perfil de Momofuku Ando. Excerto integral no caderno geral da UFPR 2027, página 27.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=27",
+          "page": 27,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "何人もの人が順番を待って並んでいる。"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "人々が一か所で一緒に食べている。"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "店員が客を一人ずつ席へ案内する。"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "人々が急ぎ足で店の前を通る。"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "語彙「行列」",
+        "originalNumber": 75,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 27,
+        "sourceSupportPages": [27],
+        "answerSourcePage": 27,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "語彙「行列」",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "行列 designa uma fila. O contexto indica pessoas esperando para comprar ou comer lámen, não o ato de comer ou de passar pela loja."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 27
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-japones--76",
+      "examSourceKey": "ufpr-2027-fase-unica-japones",
+      "number": 76,
+      "code": "76",
+      "subjectSlug": "japones",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 28,
+      "searchText": "開業資金の由来 リタさん夫妻は、店のための500万円をどのように用意したか。",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "リタさん夫妻は、店のための500万円をどのように用意したか。"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "リタさん夫妻は日本で働きながら故郷へ送金し、七年間で開業に必要な500万円を貯めた。その後、在留資格に必要な資本金が3000万円になった。事業実態のない会社への対策だが、店を経営している夫妻にも影響が及ぶという。"
+        },
+        {
+          "type": "source",
+          "text": "Reportagem sobre as condições aplicáveis a comerciantes estrangeiros no Japão. Excerto integral no caderno geral da UFPR 2027, página 27.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=27",
+          "page": 27,
+          "provider": "Núcleo de Concursos da UFPR"
+        },
+        {
+          "type": "source",
+          "text": "UFPR 2027, modelo geral e gabarito definitivo, página 28.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=28",
+          "page": 28,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "来日前に故郷で貯めていた。"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "親戚から一度に借りた。"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "日本で働いて仕送りをしながら、七年かけて貯めた。"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "開店後の売り上げだけで用意した。"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "開業資金の由来",
+        "originalNumber": 76,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 28,
+        "sourceSupportPages": [27, 28],
+        "answerSourcePage": 28,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "開業資金の由来",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O casal trabalhava no Japão e enviava dinheiro à família enquanto economizava. O texto situa o objetivo alcançado sete anos após a chegada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 28
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-japones--77",
+      "examSourceKey": "ufpr-2027-fase-unica-japones",
+      "number": 77,
+      "code": "77",
+      "subjectSlug": "japones",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 28,
+      "searchText": "資本金の条件 リタさんが新しい条件を難しいと感じた主な理由は何か。",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "リタさんが新しい条件を難しいと感じた主な理由は何か。"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "リタさん夫妻は日本で働きながら故郷へ送金し、七年間で開業に必要な500万円を貯めた。その後、在留資格に必要な資本金が3000万円になった。事業実態のない会社への対策だが、店を経営している夫妻にも影響が及ぶという。"
+        },
+        {
+          "type": "source",
+          "text": "Reportagem sobre as condições aplicáveis a comerciantes estrangeiros no Japão. Excerto integral no caderno geral da UFPR 2027, página 27.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=27",
+          "page": 27,
+          "provider": "Núcleo de Concursos da UFPR"
+        },
+        {
+          "type": "source",
+          "text": "UFPR 2027, modelo geral e gabarito definitivo, página 28.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=28",
+          "page": 28,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "日本語を一から学び直す必要があるから。"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "すぐに送金をやめるよう命じられたから。"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "今の店を移転しなければならないから。"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "事業に必要な資本金が以前より大幅に増えたから。"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "資本金の条件",
+        "originalNumber": 77,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 28,
+        "sourceSupportPages": [27, 28],
+        "answerSourcePage": 28,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "資本金の条件",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na notícia, a exigência passou de 5 milhões para 30 milhões de ienes. A dificuldade relatada é levantar o capital adicional."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 28
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-japones--78",
+      "examSourceKey": "ufpr-2027-fase-unica-japones",
+      "number": 78,
+      "code": "78",
+      "subjectSlug": "japones",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 28,
+      "searchText": "制度変更の影響 外国人経営者の在留資格をめぐる記事の説明に合うのはどれか。",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "外国人経営者の在留資格をめぐる記事の説明に合うのはどれか。"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "リタさん夫妻は日本で働きながら故郷へ送金し、七年間で開業に必要な500万円を貯めた。その後、在留資格に必要な資本金が3000万円になった。事業実態のない会社への対策だが、店を経営している夫妻にも影響が及ぶという。"
+        },
+        {
+          "type": "source",
+          "text": "Reportagem sobre as condições aplicáveis a comerciantes estrangeiros no Japão. Excerto integral no caderno geral da UFPR 2027, página 27.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=27",
+          "page": 27,
+          "provider": "Núcleo de Concursos da UFPR"
+        },
+        {
+          "type": "source",
+          "text": "UFPR 2027, modelo geral e gabarito definitivo, página 28.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=28",
+          "page": 28,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "事業実態のない会社だけが新条件の対象となる。"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "すでに店を経営していれば新条件とは無関係である。"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "実態のない会社への対策が、実際に営業する店にも影響している。"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "対象となるすべての店は2028年より前に閉店しなければならない。"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "制度変更の影響",
+        "originalNumber": 78,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 28,
+        "sourceSupportPages": [27, 28],
+        "answerSourcePage": 28,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "制度変更の影響",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A reportagem distingue a motivação da regra de seus efeitos. O estabelecimento real da família também passa a enfrentar uma exigência mais alta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 28
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-japones--79",
+      "examSourceKey": "ufpr-2027-fase-unica-japones",
+      "number": 79,
+      "code": "79",
+      "subjectSlug": "japones",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 28,
+      "searchText": "紙のアンケート 高齢者のスマートフォン利用を調べた研究で、オンライン回答のみにしなかったのはなぜか。",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "高齢者のスマートフォン利用を調べた研究で、オンライン回答のみにしなかったのはなぜか。"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "研究では65歳以上の119人を対象に紙のアンケートを実施した。スマートフォンを使う人だけに回答者が偏るのを防ぐためである。利用頻度と交流人数の間に関連が見られ、著者らは健康や幸福感を扱った先行研究にも触れた。"
+        },
+        {
+          "type": "source",
+          "text": "Chiyoka Imoto e colaboradores, estudo sobre idosos, smartphones e contatos sociais. Excerto integral no caderno geral da UFPR 2027, página 28.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=28",
+          "page": 28,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "回答者数をできる限り多くするため。"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "スマートフォンを使う人に偏った標本を避けるため。"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "SNS利用者だけを詳しく調べるため。"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "回答者の手間だけを減らすため。"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "紙のアンケート",
+        "originalNumber": 79,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 28,
+        "sourceSupportPages": [28],
+        "answerSourcePage": 28,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "紙のアンケート",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um recrutamento exclusivamente digital privilegiaria justamente quem já utiliza a tecnologia cujo uso se pretende medir. O questionário em papel reduz esse viés."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 28
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-japones--80",
+      "examSourceKey": "ufpr-2027-fase-unica-japones",
+      "number": 80,
+      "code": "80",
+      "subjectSlug": "japones",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 28,
+      "searchText": "先行研究への言及 スマートフォンと社会的交流を扱う文章で、先行研究を引用する目的をどのように解釈できるか。",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "スマートフォンと社会的交流を扱う文章で、先行研究を引用する目的をどのように解釈できるか。"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "研究では65歳以上の119人を対象に紙のアンケートを実施した。スマートフォンを使う人だけに回答者が偏るのを防ぐためである。利用頻度と交流人数の間に関連が見られ、著者らは健康や幸福感を扱った先行研究にも触れた。"
+        },
+        {
+          "type": "source",
+          "text": "Chiyoka Imoto e colaboradores, estudo sobre idosos, smartphones e contatos sociais. Excerto integral no caderno geral da UFPR 2027, página 28.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=28",
+          "page": 28,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "既存の知見と今回の結果を関連づけるため。"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "標本が全国の高齢者を代表すると証明するため。"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "今回だけで幸福感との因果関係を決めるため。"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "今回の結果と以前の研究の相違を示すため。"
+            }
+          ]
+        }
+      ],
+      "answer": null,
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "先行研究への言及",
+        "originalNumber": 80,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 28,
+        "sourceSupportPages": [28],
+        "answerSourcePage": 28,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "annulled": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "先行研究への言及",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A questão foi anulada e o padrão definitivo não atribui letra. A pesquisa descrita mede associações em um grupo de idosos. A citação de outros trabalhos não torna a amostra nacional nem estabelece causalidade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 28
+      }
+    }
+  ]
+}

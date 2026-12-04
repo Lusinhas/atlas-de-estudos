@@ -1,0 +1,162 @@
+{
+  "exam": {
+    "sourceKey": "fuvest-2011-fau-bidimensional",
+    "institutionSlug": "fuvest",
+    "year": 2011,
+    "phase": "Habilidades específicas",
+    "booklet": "FAU · Bidimensional",
+    "title": "Fuvest · 2011 · FAU · Bidimensional",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Bidimensional_2011.pdf",
+    "answerUrl": null,
+    "questionCount": 2,
+    "metadata": {
+      "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+      "wholeOnly": false,
+      "totalOriginal": 2,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "pageCount": 2,
+      "questionCount": 2
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "fuvest-2011-fau-bidimensional--1",
+      "examSourceKey": "fuvest-2011-fau-bidimensional",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O kit trazia um tubo plástico e duas ponteiras, uma delas com abas coloridas. Com lápis de cor, crie uma composição em que o objeto apareça inteiro pelo menos uma vez. É possível variar escala, posição, ponto de vista e o modo de dispor o tubo."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 1."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Variações de um mesmo objeto O kit trazia um tubo plástico e duas ponteiras, uma delas com abas coloridas. Com lápis de cor, crie uma composição em que o objeto apareça inteiro pelo menos uma vez. É possível variar escala, posição, ponto de vista e o modo de dispor o tubo.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Bidimensional_2011.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "originalLabel": "1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "1",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Variações de um mesmo objeto",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Desenhe o conjunto inteiro numa diagonal, diferenciando a superfície do tubo e a cor das abas. Amplie uma única ponta até que suas duas abas formem um segundo campo de cor. Curvar o tubo no segundo enquadramento muda o espaço vazio que ele encerra, mantendo reconhecível o objeto de origem."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "fuvest-2011-fau-bidimensional--2",
+      "examSourceKey": "fuvest-2011-fau-bidimensional",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Interprete em uma colagem plana a definição de ângulo de Euclides presente no caderno. Utilize os papéis cinza e preto sobre a folha fornecida."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dar forma visual a um ângulo Interprete em uma colagem plana a definição de ângulo de Euclides presente no caderno. Utilize os papéis cinza e preto sobre a folha fornecida.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Bidimensional_2011.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "originalLabel": "2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dar forma visual a um ângulo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Duas massas de papel podem compartilhar um vértice e deixar entre elas uma cunha branca. A cunha registra a abertura mesmo sem se desenhar um arco de medição. Repita a composição com o vértice deslocado e abertura diferente para mostrar que o ângulo depende da inclinação relativa das linhas, e não do comprimento dos recortes."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

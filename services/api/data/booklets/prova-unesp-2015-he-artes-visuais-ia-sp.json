@@ -1,0 +1,365 @@
+{
+  "exam": {
+    "sourceKey": "prova-unesp-2015-he-artes-visuais-ia-sp",
+    "institutionSlug": "unesp",
+    "year": 2015,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Visuais · IA/São Paulo",
+    "kind": "vestibular",
+    "title": "Unesp · 2015 · Habilidades específicas · Artes Visuais · IA/São Paulo",
+    "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/blav---2015.pdf",
+    "answerUrl": null,
+    "questionCount": 4,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "unesp-2015-he-artes-visuais-ia-sp",
+      "label": "Habilidades específicas · Artes Visuais · IA/São Paulo",
+      "wholeOnly": false,
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "applicationDate": "2014-12-09",
+      "course": "Bacharelado e Licenciatura em Artes Visuais",
+      "campus": "Instituto de Artes, São Paulo",
+      "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "sourceIndexUrl": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "officialDocument": "Caderno 011 de Artes Visuais",
+      "sourceSha256": "5ebe2cefb876afc5714dc53610ffa6dea23a4fb912512df7b0f25a0fcb5e9e3e",
+      "pageCount": 6,
+      "coverage": "Todas as questões deste caderno; obras, imagens, excertos e matrizes visuais identificados por página no PDF.",
+      "answerProvenance": "Resoluções e exemplos de trabalho elaborados pelo Atlas, sem simular espelho de correção da banca."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unesp-2015-he-artes-visuais-ia-sp--1",
+      "examSourceKey": "prova-unesp-2015-he-artes-visuais-ia-sp",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia a descrição da viagem de trem de Victor Hugo citada por Meyer Schapiro. Julgue a–j como interpretações das relações entre deslocamento, percepção e expressão plástica."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Consulte as dez afirmações e o excerto na página 2 do PDF. O item contém um juízo para cada letra, sem escolha de uma alternativa única."
+        }
+      ],
+      "choices": [],
+      "answer": "Leitura editorial: F, V, F, F, F, F, V, F, V, V.",
+      "page": 2,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/blav---2015.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2014-12-09",
+        "edition": 2015,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "01",
+        "sourcePage": 2,
+        "printedPage": 3,
+        "topic": "Percepção em movimento e impressionismo",
+        "openResponse": false,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Associação ou identificação editorial baseada na página de prova; sem chave oficial publicada.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Percepção em movimento e impressionismo Leia a descrição da viagem de trem de Victor Hugo citada por Meyer Schapiro. Julgue a–j como interpretações das relações entre deslocamento, percepção e expressão plástica.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O texto permite falar do efeito visual de cores, riscos e luminosidade em velocidade (b), da afinidade com a percepção impressionista (g) e da relação entre tecnologia e composição (i). Também admite a comparação de certos efeitos temporais e ópticos com os da fotografia do período (j)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Não dá base para atribuir toda a produção pictórica à experiência do trem (a), estabelecer hierarquia entre literatura e pintura (c) ou afirmar que se tornou impossível observar (h). O viajante descreve justamente o que consegue ver em movimento."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O relato desfaz contornos sólidos e nítidos (d); o problema tratado é a alteração da visão, não uma natureza hostil à mente (e). Em f, o enquadramento pela janela é plausível, mas não basta para concluir que a paisagem foi reduzida a figuras geométricas: o fragmento enfatiza manchas e faixas em mutação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Percepção em movimento e impressionismo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2015-he-artes-visuais-ia-sp--2",
+      "examSourceKey": "prova-unesp-2015-he-artes-visuais-ia-sp",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Confronte a ideia da pintura como janela aberta para o mundo, atribuída a Leon Battista Alberti, com a obra Fresh Widow, de Marcel Duchamp, reproduzida no caderno."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use a imagem e sua legenda na página 3 do PDF."
+        }
+      ],
+      "choices": [],
+      "answer": "Resposta aberta. Uma leitura é a inversão da promessa de transparência da janela.",
+      "page": 3,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/blav---2015.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2014-12-09",
+        "edition": 2015,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "02",
+        "sourcePage": 3,
+        "printedPage": 4,
+        "topic": "A janela de Alberti e Fresh Widow",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "A janela de Alberti e Fresh Widow Confronte a ideia da pintura como janela aberta para o mundo, atribuída a Leon Battista Alberti, com a obra Fresh Widow, de Marcel Duchamp, reproduzida no caderno.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Alberti, a janela oferece um modelo para organizar um espaço visível além da superfície. Duchamp preserva a estrutura reconhecível da janela e, ao mesmo tempo, veda seus vãos com material escuro: a vista esperada não se abre."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O espectador passa a observar moldura, divisão dos painéis e opacidade. Aquilo que serviria de passagem para uma paisagem assume a condição de objeto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "A janela de Alberti e Fresh Widow",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2015-he-artes-visuais-ia-sp--3",
+      "examSourceKey": "prova-unesp-2015-he-artes-visuais-ia-sp",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Após a passagem de Paul Valéry sobre desenho e observação, desenhe a janela ou as janelas da sala em que você se encontra."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": "Desenho de observação.",
+      "page": 4,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/blav---2015.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2014-12-09",
+        "edition": 2015,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "03",
+        "sourcePage": 4,
+        "printedPage": 5,
+        "topic": "Janela observada",
+        "openResponse": true,
+        "sourceMaterialRequired": false,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Janela observada Após a passagem de Paul Valéry sobre desenho e observação, desenhe a janela ou as janelas da sala em que você se encontra.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Marque primeiro os ângulos que a esquadria faz com a margem da folha a partir do seu lugar. Compare a largura dos montantes com a dos vãos; uma folha aberta costuma produzir uma diagonal diferente da esquadria fixa."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Faça a luz ou o que se vê além da janela responder a esses vãos específicos, conservando a diferença entre o contorno do vidro e aquilo que aparece atrás dele."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Janela observada",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2015-he-artes-visuais-ia-sp--4",
+      "examSourceKey": "prova-unesp-2015-he-artes-visuais-ia-sp",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir da reflexão de Marcel Duchamp sobre intenção, realização e coeficiente artístico, crie o seu desenho de uma janela."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto-base está na página 5 do PDF. A proposta anterior era de observação; esta é de criação."
+        }
+      ],
+      "choices": [],
+      "answer": "Produção gráfica aberta.",
+      "page": 5,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/blav---2015.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2014-12-09",
+        "edition": 2015,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "04",
+        "sourcePage": 5,
+        "printedPage": 6,
+        "topic": "Janela inventada e intenção artística",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Janela inventada e intenção artística A partir da reflexão de Marcel Duchamp sobre intenção, realização e coeficiente artístico, crie o seu desenho de uma janela.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma solução é começar com uma janela regular de quatro vidros e usar um desvio surgido durante o traço para fazer um dos vãos projetar a sombra de uma segunda janela. O resultado permite ver, simultaneamente, a regra inicial e uma consequência não prevista."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A forma da esquadria ainda precisa ser reconhecível; a diferença entre o projeto e o que surgiu no papel é o que aproxima a imagem da reflexão de Duchamp."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Janela inventada e intenção artística",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

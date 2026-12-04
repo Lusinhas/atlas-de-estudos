@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2011-exame-discursivo-geografia",
+    "institutionSlug": "uerj",
+    "year": 2011,
+    "phase": "2ª fase",
+    "booklet": "Geografia",
+    "kind": "vestibular",
+    "title": "UERJ 2011 · Exame Discursivo · Geografia",
+    "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf",
+    "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+      "coverage": "Caderno integral de Geografia, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2011-discursivo-geografia-01",
+      "examSourceKey": "uerj-2011-exame-discursivo-geografia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique duas formações de alto potencial para a regulação climática e uma característica de suas árvores em cada caso."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapas de formações florestais e de carbono reproduzidos pela UERJ. Consulte o material na página 3 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Florestas e estoque de carbono Identifique duas formações de alto potencial para a regulação climática e uma característica de suas árvores em cada caso.",
+      "answer": "Floresta equatorial amazônica, com muitas espécies de folhas largas e perenes; e floresta boreal ou taiga, com coníferas frequentemente aciculifoliadas e adaptadas ao frio.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Florestas e estoque de carbono",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 3,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Florestas e estoque de carbono",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O carbono florestal está tanto na biomassa como em outros reservatórios do ecossistema. As formas das folhas ajudam a distinguir as condições ambientais das duas formações."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-geografia-02",
+      "examSourceKey": "uerj-2011-exame-discursivo-geografia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que componente do fordismo o artigo vê consolidar-se tardiamente no Brasil? Nomeie o modelo que o sucedeu e duas características dele."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Artigo O patrono, O Globo, abril de 2010. Consulte o material na página 4 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Produção e consumo de massa Que componente do fordismo o artigo vê consolidar-se tardiamente no Brasil? Nomeie o modelo que o sucedeu e duas características dele.",
+      "answer": "O mercado consumidor de massa. O pós-fordismo ou produção flexível diversifica linhas de produção e terceiriza ou distribui etapas entre empresas e lugares.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Produção e consumo de massa",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 4,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Produção e consumo de massa",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira pergunta trata da demanda necessária para absorver produção em série; a segunda, da mudança na organização produtiva."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-geografia-03",
+      "examSourceKey": "uerj-2011-exame-discursivo-geografia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual a aparente contradição entre os indicadores? Dê duas explicações para ela."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapas do emprego agrícola e da subnutrição na África. Consulte o material na página 5 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Trabalhar na agricultura e passar fome Qual a aparente contradição entre os indicadores? Dê duas explicações para ela.",
+      "answer": "Em muitos países, grande parte da população ativa trabalha na agricultura, mas a subnutrição permanece elevada. Pesam a concentração das terras e a prioridade dada a lavouras comerciais que não abastecem o consumo local.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Trabalhar na agricultura e passar fome",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 5,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Trabalhar na agricultura e passar fome",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Quantas pessoas trabalham no setor não revela que produtos cultivam, quem controla a terra ou quem tem renda para comprar alimentos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-geografia-04",
+      "examSourceKey": "uerj-2011-exame-discursivo-geografia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nas regras consideradas pelo vestibular, como a criação de estados afetaria a representação no Senado e na Câmara?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa de propostas de novas unidades federativas no contexto da questão. Consulte o material na página 6 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Criar estados e representar a federação Nas regras consideradas pelo vestibular, como a criação de estados afetaria a representação no Senado e na Câmara?",
+      "answer": "O Senado cresceria em três cadeiras por novo estado. Na Câmara, a tendência inicial seria redistribuir as então 513 cadeiras segundo a população; o mínimo por unidade poderia exigir acomodação adicional.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Criar estados e representar a federação",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 6,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Criar estados e representar a federação",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O Senado representa igualmente as unidades federativas. A Câmara considera população e limites de representação. A resposta descreve a hipótese histórica do enunciado."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-geografia-05",
+      "examSourceKey": "uerj-2011-exame-discursivo-geografia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em que direção corre o rio principal? Qual rota para D é a menos íngreme? Justifique pelos dados da carta."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa com curvas de nível e rotas para o ponto D. Consulte o material na página 7 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A descida do rio na carta Em que direção corre o rio principal? Qual rota para D é a menos íngreme? Justifique pelos dados da carta.",
+      "answer": "De leste para oeste, à medida que diminuem as altitudes. A rota C–D atravessa curvas com maior espaçamento, indicando menor declividade.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "A descida do rio na carta",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 7,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A descida do rio na carta",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para definir o fluxo, siga as cotas da maior para a menor. Para comparar caminhos, observe o desnível por distância horizontal."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-geografia-06",
+      "examSourceKey": "uerj-2011-exame-discursivo-geografia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique o continente e a atividade econômica particularmente afetada. Explique a circulação das monções no verão."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem sobre as chuvas no Paquistão e nos países vizinhos. Consulte o material na página 8 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "As monções de verão Indique o continente e a atividade econômica particularmente afetada. Explique a circulação das monções no verão.",
+      "answer": "Ásia e agricultura. No verão, o continente aquece mais rapidamente que o oceano, favorecendo baixas pressões que atraem ar marítimo úmido e precipitação abundante.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "As monções de verão",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 8,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "As monções de verão",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A alternância sazonal dos ventos condiciona a oferta de água às lavouras e também pode aumentar as perdas por inundação."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-geografia-07",
+      "examSourceKey": "uerj-2011-exame-discursivo-geografia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que mudança geopolítica ajuda a explicar a primeira metade dos anos 1990 e que orientação domina a política externa anunciada após 2001?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Série de gastos militares dos Estados Unidos na prova. Consulte o material na página 9 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O gasto militar entre duas conjunturas Que mudança geopolítica ajuda a explicar a primeira metade dos anos 1990 e que orientação domina a política externa anunciada após 2001?",
+      "answer": "O fim da Guerra Fria reduziu a pressão da disputa bipolar no começo dos anos 1990. Depois dos atentados de 2001, o governo Bush adotou a chamada guerra ao terror.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "O gasto militar entre duas conjunturas",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 9,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O gasto militar entre duas conjunturas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As inflexões do gráfico devem ser associadas a conjunturas diferentes, e não a uma tendência contínua de mesmo sentido."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-geografia-08",
+      "examSourceKey": "uerj-2011-exame-discursivo-geografia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que fenômeno o perfil representa e como ele se produz? Cite duas medidas públicas para atenuá-lo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Perfil de temperaturas entre o entorno rural e o centro urbanizado. Consulte o material na página 10 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A ilha de calor Que fenômeno o perfil representa e como ele se produz? Cite duas medidas públicas para atenuá-lo.",
+      "answer": "Ilha de calor urbana, favorecida pelo acúmulo de energia em materiais construídos, pouca vegetação e atividades urbanas. Ampliar parques e adotar regras de ocupação e materiais que reduzam a absorção de calor são medidas possíveis.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "A ilha de calor",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 10,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A ilha de calor",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A comparação é espacial, entre áreas mais ou menos urbanizadas sob condições semelhantes, e não a variação global da temperatura do planeta."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-geografia-09",
+      "examSourceKey": "uerj-2011-exame-discursivo-geografia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais dois indicadores considerados no IDH da época podem ajudar a entender a mudança mostrada no gráfico? Justifique a trajetória brasileira."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gráfico do índice de desenvolvimento humano no Brasil, fonte Pnud. Consulte o material na página 11 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A leitura histórica do IDH Quais dois indicadores considerados no IDH da época podem ajudar a entender a mudança mostrada no gráfico? Justifique a trajetória brasileira.",
+      "answer": "Longevidade, medida pela expectativa de vida, e escolarização, representada nos indicadores históricos de alfabetização e matrícula. Ganhos nessas dimensões ajudam a explicar a elevação do índice.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "A leitura histórica do IDH",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 11,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A leitura histórica do IDH",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As metodologias do IDH mudaram no tempo. Para a questão, interprete os indicadores do período em que o gráfico foi produzido."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-geografia-10",
+      "examSourceKey": "uerj-2011-exame-discursivo-geografia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê dois fatores para o crescimento no período e duas consequências: uma geopolítica e outra ambiental."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem sobre o crescimento das quatro economias então reunidas sob a sigla BRIC. Consulte o material na página 12 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Os BRIC na economia mundial Dê dois fatores para o crescimento no período e duas consequências: uma geopolítica e outra ambiental.",
+      "answer": "Grandes mercados consumidores e entrada de investimento industrial ou financeiro foram fatores de dinamismo. O maior peso desses países favoreceu uma distribuição mais multipolar de poder; a expansão produtiva também ampliou pressões sobre recursos e emissões.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Geografia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Os BRIC na economia mundial",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 12,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Os BRIC na economia mundial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A sigla original reúne Brasil, Rússia, Índia e China. As consequências devem ser distinguidas por campo, e não apresentadas como a mesma ideia repetida."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Geografia.pdf"
+      }
+    }
+  ]
+}

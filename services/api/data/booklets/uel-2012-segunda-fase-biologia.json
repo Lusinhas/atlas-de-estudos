@@ -1,0 +1,431 @@
+{
+  "exam": {
+    "sourceKey": "uel-2012-segunda-fase-biologia",
+    "institutionSlug": "uel",
+    "year": 2012,
+    "phase": "2ª fase",
+    "booklet": "Biologia",
+    "title": "UEL · 2012 · 2ª fase · Biologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+      "sourceSha256": "6dac3334173a8195560ff520b1796c8c2c3801eb06e717c8eb4925f43322359e",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2012-segunda-fase-biologia--1",
+      "examSourceKey": "uel-2012-segunda-fase-biologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O gráfico da página 1 acompanha populações aquáticas ao longo de um rio que sai de uma floresta e atravessa uma área urbana."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique por que as duas populações variam ao longo do trecho representado."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Esquematize uma cadeia alimentar possível no ambiente aquático da floresta."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Um rio da floresta à cidade O gráfico da página 1 acompanha populações aquáticas ao longo de um rio que sai de uma floresta e atravessa uma área urbana. Explique por que as duas populações variam ao longo do trecho representado. Esquematize uma cadeia alimentar possível no ambiente aquático da floresta.",
+      "answer": "A carga de matéria orgânica aumenta o consumo de oxigênio na decomposição; poluentes também prejudicam os peixes. A população B, dos peixes insetívoros, diminui. Menor predação e maior disponibilidade de alimento permitem o aumento das larvas de mosquito, população A. Um exemplo é fitoplâncton → zooplâncton → larva de inseto predadora → peixe insetívoro. As setas acompanham a transferência de matéria e energia. Restos de todos os níveis podem ser usados pelos decompositores.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Um rio da floresta à cidade",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "comparação ou inferência",
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Um rio da floresta à cidade",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A carga de matéria orgânica aumenta o consumo de oxigênio na decomposição; poluentes também prejudicam os peixes. A população B, dos peixes insetívoros, diminui. Menor predação e maior disponibilidade de alimento permitem o aumento das larvas de mosquito, população A."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Um exemplo é fitoplâncton → zooplâncton → larva de inseto predadora → peixe insetívoro. As setas acompanham a transferência de matéria e energia. Restos de todos os níveis podem ser usados pelos decompositores."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-biologia--2",
+      "examSourceKey": "uel-2012-segunda-fase-biologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na página 2, o cladograma identifica características entre grupos; a questão relaciona saneamento e inspeção de carnes a uma parasitose."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique a doença e associe o verme e os hospedeiros às letras da figura."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Distinga as formas adquiridas pelos hospedeiros e sua relação com a prevenção."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Interpretação de um cladograma de animais Na página 2, o cladograma identifica características entre grupos; a questão relaciona saneamento e inspeção de carnes a uma parasitose. Identifique a doença e associe o verme e os hospedeiros às letras da figura. Distinga as formas adquiridas pelos hospedeiros e sua relação com a prevenção.",
+      "answer": "A teníase intestinal é causada por tênias. C corresponde ao platelminto cestódeo; H inclui os mamíferos envolvidos: ser humano, boi e porco. O ser humano abriga a forma adulta na teníase. Carne bovina ou suína contendo larvas pode transmitir teníase quando não é adequadamente inspecionada e cozida. Bovinos e suínos podem desenvolver formas larvais ao ingerir ovos no ambiente. A ingestão humana de ovos de T. solium, por contaminação fecal, pode causar cisticercose, quadro distinto. Saneamento e higiene interrompem essa via.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Interpretação de um cladograma de animais",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Interpretação de um cladograma de animais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A teníase intestinal é causada por tênias. C corresponde ao platelminto cestódeo; H inclui os mamíferos envolvidos: ser humano, boi e porco. O ser humano abriga a forma adulta na teníase."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Carne bovina ou suína contendo larvas pode transmitir teníase quando não é adequadamente inspecionada e cozida. Bovinos e suínos podem desenvolver formas larvais ao ingerir ovos no ambiente. A ingestão humana de ovos de T. solium, por contaminação fecal, pode causar cisticercose, quadro distinto. Saneamento e higiene interrompem essa via."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-biologia--3",
+      "examSourceKey": "uel-2012-segunda-fase-biologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a diversidade das angiospermas e o pêssego em corte na página 3."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique duas inovações exclusivas das angiospermas relacionadas a seu êxito reprodutivo."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique I e II no fruto e indique de quais estruturas florais se originam."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Flor, fruto e semente Considere a diversidade das angiospermas e o pêssego em corte na página 3. Identifique duas inovações exclusivas das angiospermas relacionadas a seu êxito reprodutivo. Identifique I e II no fruto e indique de quais estruturas florais se originam.",
+      "answer": "Flores organizam estruturas reprodutivas e podem favorecer polinizadores específicos. Na dupla fecundação, além do embrião, forma-se o endosperma, que participa de sua nutrição. I é o pericarpo, originado da parede do ovário; suas camadas incluem polpa e caroço endurecido no pêssego. II é a semente, originada do óvulo fecundado e situada dentro do caroço.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Flor, fruto e semente",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Flor, fruto e semente",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Flores organizam estruturas reprodutivas e podem favorecer polinizadores específicos. Na dupla fecundação, além do embrião, forma-se o endosperma, que participa de sua nutrição."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "I é o pericarpo, originado da parede do ovário; suas camadas incluem polpa e caroço endurecido no pêssego. II é a semente, originada do óvulo fecundado e situada dentro do caroço."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-biologia--4",
+      "examSourceKey": "uel-2012-segunda-fase-biologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Plantas vermelhas e de polpa normal são cruzadas. No primeiro cruzamento, as quatro classes vermelho/normal, vermelho/firme, amarelo/normal e amarelo/firme aparecem em 9:3:3:1. No segundo, só as duas classes vermelhas ocorrem, em 3:1. Explique a diferença."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fenótipos iguais, cruzamentos diferentes Plantas vermelhas e de polpa normal são cruzadas. No primeiro cruzamento, as quatro classes vermelho/normal, vermelho/firme, amarelo/normal e amarelo/firme aparecem em 9:3:3:1. No segundo, só as duas classes vermelhas ocorrem, em 3:1. Explique a diferença.",
+      "answer": "Use A para vermelho e F para polpa normal, ambos dominantes. AaFf × AaFf gera as quatro classes em 9:3:3:1 com segregação independente. No outro cruzamento, Ff × Ff conserva a segregação de polpa, mas pelo menos um parental é AA: nenhum descendente pode ser aa. O fenótipo dominante não distingue homozigoto de heterozigoto.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Fenótipos iguais, cruzamentos diferentes",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Fenótipos iguais, cruzamentos diferentes",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Use A para vermelho e F para polpa normal, ambos dominantes. AaFf × AaFf gera as quatro classes em 9:3:3:1 com segregação independente. No outro cruzamento, Ff × Ff conserva a segregação de polpa, mas pelo menos um parental é AA: nenhum descendente pode ser aa. O fenótipo dominante não distingue homozigoto de heterozigoto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

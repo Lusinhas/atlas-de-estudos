@@ -1,0 +1,598 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2025-segunda-fase-fisica",
+    "institutionSlug": "ufpr",
+    "year": 2025,
+    "phase": "2ª fase",
+    "booklet": "Física",
+    "kind": "vestibular",
+    "title": "UFPR · 2025 · 2ª fase · Física",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/007-Fisica.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/fisica.pdf",
+    "questionCount": 7,
+    "metadata": {
+      "originalQuestionCount": 7,
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+      "scope": "Prova específica integral, questões 01–07. As tabelas reproduzem os valores dos gráficos originais.",
+      "totalOriginal": 7
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2025-segunda-fase-fisica--1",
+      "examSourceKey": "ufpr-2025-segunda-fase-fisica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma prancha horizontal de massa desprezível está suspensa por uma corda vertical na extremidade A. Um corpo de massa m pende de B, a 2 m de A. Em C, 3 m adiante de B, uma força vertical aponta para cima. Qual o módulo dessa força para equilíbrio estático, em função de m e g?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UFPR",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/007-Fisica.pdf#page=3",
+          "page": 3,
+          "text": "Diagrama original da UFPR e dados da questão, página 3 do caderno de Física."
+        }
+      ],
+      "searchText": "Equilíbrio de uma prancha horizontal Uma prancha horizontal de massa desprezível está suspensa por uma corda vertical na extremidade A. Um corpo de massa m pende de B, a 2 m de A. Em C, 3 m adiante de B, uma força vertical aponta para cima. Qual o módulo dessa força para equilíbrio estático, em função de m e g?",
+      "answer": "\\(F_C=2mg/5\\).",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/007-Fisica.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Equilíbrio de uma prancha horizontal",
+        "institution": "UFPR",
+        "edition": 2025,
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/fisica.pdf",
+        "answerProvenance": "Cálculo autoral conferido nos critérios de avaliação da UFPR.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tome os momentos em torno de A. A tração nesse ponto não contribui para o torque; o peso transmitido ao ponto B tende a girar a prancha no sentido oposto à força em C. Os braços medem 2 m e 5 m. Assim, \\(2mg=5F_C\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Equilíbrio de uma prancha horizontal",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/fisica.pdf",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "ufpr-2025-segunda-fase-fisica--2",
+      "examSourceKey": "ufpr-2025-segunda-fase-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um corpo de massa m parte do repouso à altura H, desce sem atrito até B e passa a mover-se numa superfície horizontal rugosa. Ao chegar a C, sua rapidez é metade da que tinha em B. Em termos de m, g e H, qual foi o trabalho da força de atrito entre B e C?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UFPR",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/007-Fisica.pdf#page=4",
+          "page": 4,
+          "text": "Diagrama original da UFPR e dados da questão, página 4 do caderno de Física."
+        }
+      ],
+      "searchText": "Trabalho do atrito e energia cinética Um corpo de massa m parte do repouso à altura H, desce sem atrito até B e passa a mover-se numa superfície horizontal rugosa. Ao chegar a C, sua rapidez é metade da que tinha em B. Em termos de m, g e H, qual foi o trabalho da força de atrito entre B e C?",
+      "answer": "\\(W_{BC}=-3mgH/4\\).",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/007-Fisica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Trabalho do atrito e energia cinética",
+        "institution": "UFPR",
+        "edition": 2025,
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/fisica.pdf",
+        "answerProvenance": "Cálculo autoral conferido nos critérios de avaliação da UFPR.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na primeira parte, a perda de energia potencial é convertida em energia cinética. Assim, em B há mgH de energia cinética. Reduzir a rapidez à metade reduz essa energia a um quarto. No trecho horizontal, apenas o atrito realiza trabalho, que corresponde à diferença mgH/4−mgH."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Trabalho do atrito e energia cinética",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/fisica.pdf",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "ufpr-2025-segunda-fase-fisica--3",
+      "examSourceKey": "ufpr-2025-segunda-fase-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em t=0, o primeiro móvel está em x=0 e viaja com velocidade +2 m/s; o segundo parte de x=10 m, com velocidade −3 m/s. As velocidades são constantes. Em que posição da reta eles se encontram?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Encontro de dois móveis Em t=0, o primeiro móvel está em x=0 e viaja com velocidade +2 m/s; o segundo parte de x=10 m, com velocidade −3 m/s. As velocidades são constantes. Em que posição da reta eles se encontram?",
+      "answer": "\\(x=4\\,\\mathrm{m}\\).",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/007-Fisica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Encontro de dois móveis",
+        "institution": "UFPR",
+        "edition": 2025,
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/fisica.pdf",
+        "answerProvenance": "Cálculo autoral conferido nos critérios de avaliação da UFPR.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A separação inicial de 10 m diminui 5 m a cada segundo. Os móveis levam 2 s para se encontrar. Nesse intervalo, o primeiro se desloca 4 m a partir da origem."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Encontro de dois móveis",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/fisica.pdf",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "ufpr-2025-segunda-fase-fisica--4",
+      "examSourceKey": "ufpr-2025-segunda-fase-fisica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O gráfico da tensão nos terminais de um gerador real em função da corrente é uma reta. Seus interceptos estão na tabela. Resolva os dois itens."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quando a corrente vale 2 A, qual potência útil o gerador fornece?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com um resistor externo de 6 Ω ligado aos terminais, qual a corrente no circuito?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "table",
+          "headers": ["Corrente (A)", "Tensão nos terminais (V)"],
+          "rows": [["0", "10"], ["5", "0"]]
+        },
+        {
+          "type": "source",
+          "provider": "UFPR",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/007-Fisica.pdf#page=5",
+          "page": 5,
+          "text": "Diagrama original da UFPR e dados da questão, página 5 do caderno de Física."
+        }
+      ],
+      "searchText": "Potência útil e resistência interna O gráfico da tensão nos terminais de um gerador real em função da corrente é uma reta. Seus interceptos estão na tabela. Resolva os dois itens.",
+      "answer": "a) 12 W. b) 1,25 A.",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/007-Fisica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Potência útil e resistência interna",
+        "institution": "UFPR",
+        "edition": 2025,
+        "originalNumber": 4,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/fisica.pdf",
+        "answerProvenance": "Cálculo autoral conferido nos critérios de avaliação da UFPR.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O intercepto vertical fornece a força eletromotriz (10 V). A inclinação é −10/5=−2 V/A, logo a resistência interna é 2 Ω."
+          }
+        ],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A corrente de 2 A produz queda interna de 4 V. A tensão útil é 6 V, e a potência é 6 V × 2 A = 12 W."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A resistência total é 2 Ω + 6 Ω = 8 Ω. Dividindo 10 V por 8 Ω, obtemos 1,25 A."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Potência útil e resistência interna",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/fisica.pdf",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "ufpr-2025-segunda-fase-fisica--5",
+      "examSourceKey": "ufpr-2025-segunda-fase-fisica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma espira de área 2,5 cm² recebe um campo magnético uniforme perpendicular ao seu plano. O gráfico da intensidade do campo liga os pontos da tabela por segmentos de reta. Determine o módulo da força eletromotriz média induzida de 10 s a 20 s."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "table",
+          "headers": ["Tempo (s)", "Campo (T)"],
+          "rows": [
+            ["0", "0"],
+            ["5", "0"],
+            ["10", "0,4"],
+            ["15", "0,8"],
+            ["20", "1,2"],
+            ["25", "1,6"],
+            ["30", "1,6"],
+            ["35", "0,8"],
+            ["40", "0"]
+          ]
+        },
+        {
+          "type": "source",
+          "provider": "UFPR",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/007-Fisica.pdf#page=6",
+          "page": 6,
+          "text": "Diagrama original da UFPR e dados da questão, página 6 do caderno de Física."
+        }
+      ],
+      "searchText": "Indução em uma espira Uma espira de área 2,5 cm² recebe um campo magnético uniforme perpendicular ao seu plano. O gráfico da intensidade do campo liga os pontos da tabela por segmentos de reta. Determine o módulo da força eletromotriz média induzida de 10 s a 20 s.",
+      "answer": "\\(2{,}0\\times10^{-5}\\,\\mathrm{V}=20\\,\\mu\\mathrm{V}\\).",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/007-Fisica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Indução em uma espira",
+        "institution": "UFPR",
+        "edition": 2025,
+        "originalNumber": 5,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/fisica.pdf",
+        "answerProvenance": "Cálculo autoral conferido nos critérios de avaliação da UFPR.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Entre os tempos indicados o campo cresce de 0,4 T a 1,2 T. A variação de fluxo é a área em metros quadrados multiplicada por 0,8 T. A lei de Faraday dá o módulo \\(2{,}5\\times10^{-4}\\times0{,}8/10\\) volt."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Indução em uma espira",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/fisica.pdf",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "ufpr-2025-segunda-fase-fisica--6",
+      "examSourceKey": "ufpr-2025-segunda-fase-fisica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma corda de violão de 40,0 cm está presa nas duas extremidades. A prova fornece 320 m/s como velocidade do som. Usando esse valor na relação para as ondas estacionárias, como faz o critério oficial, determine a menor frequência."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Modo fundamental de uma corda Uma corda de violão de 40,0 cm está presa nas duas extremidades. A prova fornece 320 m/s como velocidade do som. Usando esse valor na relação para as ondas estacionárias, como faz o critério oficial, determine a menor frequência.",
+      "answer": "400 Hz, com a interpretação adotada pela banca.",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/007-Fisica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Modo fundamental de uma corda",
+        "institution": "UFPR",
+        "edition": 2025,
+        "originalNumber": 6,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/fisica.pdf",
+        "answerProvenance": "Cálculo autoral conferido nos critérios de avaliação da UFPR.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No primeiro modo, há nós nos extremos e cabe meia onda entre eles. Logo, o comprimento de onda na corda é 0,80 m e a conta pedida dá 320/0,80=400 Hz. Fisicamente, a velocidade que deve entrar nessa expressão é a de propagação na corda; a velocidade do som no ar, por si só, não determina a frequência."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Modo fundamental de uma corda",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/fisica.pdf",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "ufpr-2025-segunda-fase-fisica--7",
+      "examSourceKey": "ufpr-2025-segunda-fase-fisica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois objetos A e B, com massas constantes e \\(m_A=2m_B\\), absorvem todo o calor fornecido em calorímetros ideais. Sem mudança de fase, os gráficos de ΔT em função de Q são retas que passam pela origem e pelos pontos informados. Qual é a razão \\(c_B/c_A\\)?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "table",
+          "headers": ["Objeto", "Calor recebido (kJ)", "Variação de temperatura (°C)"],
+          "rows": [["A", "4", "20"], ["B", "8", "20"]]
+        },
+        {
+          "type": "source",
+          "provider": "UFPR",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/007-Fisica.pdf#page=7",
+          "page": 7,
+          "text": "Diagrama original da UFPR e dados da questão, página 7 do caderno de Física."
+        }
+      ],
+      "searchText": "Comparação de calores específicos Dois objetos A e B, com massas constantes e \\(m_A=2m_B\\), absorvem todo o calor fornecido em calorímetros ideais. Sem mudança de fase, os gráficos de ΔT em função de Q são retas que passam pela origem e pelos pontos informados. Qual é a razão \\(c_B/c_A\\)?",
+      "answer": "\\(c_B/c_A=4\\).",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/007-Fisica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Comparação de calores específicos",
+        "institution": "UFPR",
+        "edition": 2025,
+        "originalNumber": 7,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/fisica.pdf",
+        "answerProvenance": "Cálculo autoral conferido nos critérios de avaliação da UFPR.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para o mesmo aquecimento de 20 °C, B exige o dobro do calor de A. Como Q=mcΔT, a capacidade térmica de B é o dobro da de A. Além disso, B tem metade da massa de A. O calor específico precisa então ser quatro vezes maior."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Comparação de calores específicos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/fisica.pdf",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

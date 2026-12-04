@@ -1,0 +1,923 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2021-exame-unico-frances",
+    "institutionSlug": "uerj",
+    "year": 2021,
+    "phase": "Exame único",
+    "booklet": "Francês · seção alternativa",
+    "kind": "vestibular",
+    "title": "UERJ · 2021 · Exame Único · Francês · seção alternativa",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2021/07/Gabarito-Geral_Divulgacao.pdf",
+    "questionCount": 7,
+    "metadata": {
+      "questionCount": 7,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=11072",
+      "nativeCoverage": "Questões 12 a 18, seção alternativa de Francês. As 53 questões comuns estão no caderno principal da edição.",
+      "languageOption": "Francês",
+      "languageRange": [12, 18],
+      "includedNumbers": [12, 13, 14, 15, 16, 17, 18],
+      "relatedExamSourceKey": "uerj-2021-exame-unico-ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2021-exame-unico-frances-12",
+      "examSourceKey": "uerj-2021-exame-unico-frances",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quel passage de Né quelque part évoque, comme Morro velho, la différence des conditions de vie?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Maxime Le Forestier, Né quelque part. Caderno oficial, página 10.",
+          "url": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf#page=10",
+          "provider": "UERJ",
+          "page": 10
+        },
+        {
+          "type": "source",
+          "text": "Milton Nascimento, Morro velho. Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf#page=2",
+          "provider": "UERJ",
+          "page": 2
+        }
+      ],
+      "searchText": "Deux trajectoires de vie Quel passage de Né quelque part évoque, comme Morro velho, la différence des conditions de vie?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Deux trajectoires de vie",
+        "edition": 2021,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=11072",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2021/07/Gabarito-Geral_Divulgacao.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/39.pdf",
+        "originalNumber": 12,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Les trottoirs de Manille, vers 2."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L’opposition entre oiseaux de basse-cour et de passage, vers 8."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La possibilité de partir à volonté, vers 13."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La demande d’un repère, vers 26."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Deux trajectoires de vie",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2021/07/Gabarito-Geral_Divulgacao.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As duas categorias de aves permitem representar trajetórias diferentes, inclusive graus distintos de mobilidade. A canção brasileira também contrasta destinos sociais."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2021-exame-unico-frances-13",
+      "examSourceKey": "uerj-2021-exame-unico-frances",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Selon la chanson, outre sa famille et ses parents, que ne choisit-on pas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Maxime Le Forestier, Né quelque part. Caderno oficial, página 10.",
+          "url": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf#page=10",
+          "provider": "UERJ",
+          "page": 10
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 13. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        }
+      ],
+      "searchText": "Ce que l’on ne choisit pas Selon la chanson, outre sa famille et ses parents, que ne choisit-on pas?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Ce que l’on ne choisit pas",
+        "edition": 2021,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=11072",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2021/07/Gabarito-Geral_Divulgacao.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/39.pdf",
+        "originalNumber": 13,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le destin de toute personne."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ses souvenirs d’enfance."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ses projets de voyage."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Son lieu de naissance."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Ce que l’on ne choisit pas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2021/07/Gabarito-Geral_Divulgacao.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O título e a insistência no acaso do nascimento remetem ao lugar em que alguém vem ao mundo, anterior às suas escolhas."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2021-exame-unico-frances-14",
+      "examSourceKey": "uerj-2021-exame-unico-frances",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Au vers 2, quand il est question des trottoirs de Manille, qui est désigné par on?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Maxime Le Forestier, Né quelque part. Caderno oficial, página 10.",
+          "url": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf#page=10",
+          "provider": "UERJ",
+          "page": 10
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 14. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        }
+      ],
+      "searchText": "Le pronom indéfini on Au vers 2, quand il est question des trottoirs de Manille, qui est désigné par on?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Le pronom indéfini on",
+        "edition": 2021,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=11072",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2021/07/Gabarito-Geral_Divulgacao.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/39.pdf",
+        "originalNumber": 14,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Les personnes en général."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un individu inconnu."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le seul auteur et son groupe."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Quelques personnes déjà identifiées."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Le pronom indéfini on",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2021/07/Gabarito-Geral_Divulgacao.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A afirmação formula uma regra geral sobre nascer em determinado lugar. O pronome não remete a um grupo previamente delimitado."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2021-exame-unico-frances-15",
+      "examSourceKey": "uerj-2021-exame-unico-frances",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quel adjectif rend le sens de hasard dans la formulation du vers 6?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Maxime Le Forestier, Né quelque part. Caderno oficial, página 10.",
+          "url": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf#page=10",
+          "provider": "UERJ",
+          "page": 10
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 15. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        }
+      ],
+      "searchText": "Nom et adjectif Quel adjectif rend le sens de hasard dans la formulation du vers 6?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Nom et adjectif",
+        "edition": 2021,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=11072",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2021/07/Gabarito-Geral_Divulgacao.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/39.pdf",
+        "originalNumber": 15,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Évident"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Mauvais"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Aléatoire"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Négligeable"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Nom et adjectif",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2021/07/Gabarito-Geral_Divulgacao.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A circunstância não resulta de escolha deliberada nem de determinação pelo indivíduo. Aléatoire expressa o caráter contingente do nascimento."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2021-exame-unico-frances-16",
+      "examSourceKey": "uerj-2021-exame-unico-frances",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dans quel vers trouve-t-on un tour caractéristique du français parlé?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Maxime Le Forestier, Né quelque part. Caderno oficial, página 10.",
+          "url": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf#page=10",
+          "provider": "UERJ",
+          "page": 10
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 16. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        }
+      ],
+      "searchText": "Français parlé Dans quel vers trouve-t-on un tour caractéristique du français parlé?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Français parlé",
+        "edition": 2021,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=11072",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2021/07/Gabarito-Geral_Divulgacao.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/39.pdf",
+        "originalNumber": 16,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le premier vers, où la négation ne conserve que pas."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le vers 3, avec des noms de villes."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le vers 9, à propos des nids."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le vers 26, à propos du lieu de naissance."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Français parlé",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2021/07/Gabarito-Geral_Divulgacao.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A omissão de ne numa negação com pas é corrente na fala. A relação sintática, e não o tema do verso, permite reconhecer o registro."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2021-exame-unico-frances-17",
+      "examSourceKey": "uerj-2021-exame-unico-frances",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dans le passage sur les oiseaux qui rentrent de voyage ou restent chez eux, quel rapport les deux situations ont-elles du point de vue de la conclusion?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Maxime Le Forestier, Né quelque part. Caderno oficial, página 10.",
+          "url": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf#page=10",
+          "provider": "UERJ",
+          "page": 10
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 17. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        }
+      ],
+      "searchText": "Deux situations et une conséquence Dans le passage sur les oiseaux qui rentrent de voyage ou restent chez eux, quel rapport les deux situations ont-elles du point de vue de la conclusion?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Deux situations et une conséquence",
+        "edition": 2021,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=11072",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2021/07/Gabarito-Geral_Divulgacao.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/39.pdf",
+        "originalNumber": 17,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Alternance"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Succession"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Simultanéité"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Équivalence"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Deux situations et une conséquence",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2021/07/Gabarito-Geral_Divulgacao.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O critério da banca é o efeito, não o sentido isolado de ou: tanto a ave que volta como a que ficou sabe onde está sua cria. Nessa conclusão, as duas situações equivalem."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2021-exame-unico-frances-18",
+      "examSourceKey": "uerj-2021-exame-unico-frances",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quel passage de la chanson aide à répondre à la question finale sur les droits et le lieu où l’on naît?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Maxime Le Forestier, Né quelque part. Caderno oficial, página 10.",
+          "url": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf#page=10",
+          "provider": "UERJ",
+          "page": 10
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 18. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        }
+      ],
+      "searchText": "Le lieu de naissance et les droits Quel passage de la chanson aide à répondre à la question finale sur les droits et le lieu où l’on naît?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/Exame_Unico_Objetiva.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Le lieu de naissance et les droits",
+        "edition": 2021,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=11072",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2021/07/Gabarito-Geral_Divulgacao.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/39.pdf",
+        "originalNumber": 18,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Les rues des différentes villes, vers 2–3."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le caractère fortuit du lieu natal, vers 5–6."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Les oiseaux retrouvant leur nid, vers 10–11."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le retour après le départ, vers 13–14."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Le lieu de naissance et les droits",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2021/07/Gabarito-Geral_Divulgacao.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se nascer em um lugar é contingente, isso põe em questão que direitos dependam dessa circunstância. Os versos que nomeiam esse acaso respondem mais diretamente à pergunta."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    }
+  ]
+}

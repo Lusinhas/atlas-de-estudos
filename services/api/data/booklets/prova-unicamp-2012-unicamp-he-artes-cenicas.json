@@ -1,0 +1,160 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2012-unicamp-he-artes-cenicas",
+    "institutionSlug": "unicamp",
+    "year": 2012,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Cênicas",
+    "kind": "vestibular",
+    "title": "Unicamp · 2012 · Habilidades específicas · Artes Cênicas",
+    "sourceUrl": "https://www.comvest.unicamp.br/vest2012/F2/provas/he/cenicas2012.pdf",
+    "answerUrl": null,
+    "questionCount": 2,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2012-unicamp-he-artes-cenicas",
+      "label": "Habilidades específicas · Artes Cênicas",
+      "aliases": [],
+      "wholeOnly": false,
+      "officialArchive": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2012/1a-fase-2a-fase-habilidades-especificas-2012/",
+      "pageCount": 1,
+      "totalOriginal": 2,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2012/",
+      "questionCount": 2
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2012-unicamp-he-artes-cenicas--1",
+      "examSourceKey": "prova-unicamp-2012-unicamp-he-artes-cenicas",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ortega y Gasset descreve uma atriz que se torna Ofélia aos olhos do espectador. Identifique a peça e o modelo de representação, compare-o a formas em que a metamorfose é diferente e analise o grau de ilusão de uma montagem que você tenha visto."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 1."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ofélia, a atriz e o grau de ilusão Ortega y Gasset descreve uma atriz que se torna Ofélia aos olhos do espectador. Identifique a peça e o modelo de representação, compare-o a formas em que a metamorfose é diferente e analise o grau de ilusão de uma montagem que você tenha visto.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2012/F2/provas/he/cenicas2012.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2012/",
+        "originalLabel": "1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "1",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ofélia, a atriz e o grau de ilusão",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ofélia pertence a Hamlet, de Shakespeare. O espectador percebe a presença física da atriz e, através dessa presença, uma personagem e um lugar fictícios. Em uma atuação épica, o intérprete pode interromper a ficção para narrar ou comentar a personagem. Uma performance pode ainda sustentar uma ação em nome do próprio artista. Para o último item, descreva uma passagem da montagem assistida em que um gesto, uma rubrica ou uma fala dirigida à plateia reforçou ou interrompeu a ilusão."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2012-unicamp-he-artes-cenicas--2",
+      "examSourceKey": "prova-unicamp-2012-unicamp-he-artes-cenicas",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir de sua leitura de Nelson Rodrigues, discuta a importância da obra do dramaturgo para o teatro brasileiro."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Nelson Rodrigues e a construção do palco moderno A partir de sua leitura de Nelson Rodrigues, discuta a importância da obra do dramaturgo para o teatro brasileiro.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2012/F2/provas/he/cenicas2012.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2012/",
+        "originalLabel": "2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Nelson Rodrigues e a construção do palco moderno",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Vestido de noiva, a trajetória de Alaíde se compõe pela alternância entre realidade, memória e alucinação. Uma mudança de luz pode colocar em relação tempos que não caberiam na unidade de uma sala realista. Ao articular linguagem coloquial, conflitos familiares e uma estrutura cênica descontínua, Rodrigues dá à encenação um problema que não se resolve apenas reproduzindo o texto."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

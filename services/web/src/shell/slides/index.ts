@@ -1,0 +1,1 @@
+export { useSlides } from "./effect";

@@ -1,0 +1,40 @@
+.modelSources h2 {
+  margin: 0;
+  padding: 0.74rem 1rem;
+  border-block-end: 1px solid #c1d2e6;
+  border-radius: 11px 11px 0 0;
+  background: #f2f7fc;
+}
+.modelSourceBody {
+  display: grid;
+  gap: 0.72rem;
+  padding: 0.85rem 1rem 1rem;
+}
+.modelSources p {
+  margin: 0;
+  color: #3e536d;
+  font: 450 0.9rem / 1.5 var(--text);
+}
+.modelSources a {
+  --relief-base: 3px;
+  --relief-color: #98afcf;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 40px;
+  padding: 0.42rem 0.65rem;
+  border: 1px solid #abbfda;
+  border-radius: 7px;
+  background: #f6f9fd;
+  color: #31577f;
+  font-weight: 640;
+  text-decoration: none;
+}
+.modelSources a > svg:last-child {
+  transform: rotate(-45deg);
+}
+.modelSources a:is(:hover, :focus-visible) {
+  border-color: #7595be;
+  background: #eaf2fb;
+}

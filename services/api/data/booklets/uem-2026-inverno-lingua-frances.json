@@ -1,0 +1,712 @@
+{
+  "exam": {
+    "sourceKey": "uem-2026-inverno-lingua-frances",
+    "institutionSlug": "uem",
+    "year": 2026,
+    "phase": "Prova única",
+    "booklet": "Inverno · Língua estrangeira · Francês",
+    "title": "UEM · Inverno 2026 · Língua estrangeira · Francês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/in26/P1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/in26/gabdef.pdf",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 50,
+      "includedNumbers": [11, 12, 13, 14],
+      "questionCount": 4,
+      "nativeCoverage": "Opção alternativa de língua estrangeira do mesmo caderno, números 11–14. São 4 questões próprias. As demais questões comuns são compartilhadas com a versão de referência.",
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito definitivo da CVU",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/evento_62.html",
+      "sourceSha256": "6fbd090bb90faf2a325d7c5b8564cb77ef7898c6a024eeb4aa2670ba82ffd791",
+      "coverage": "Opção alternativa de língua estrangeira do mesmo caderno, números 11–14. São 4 questões próprias. As demais questões comuns são compartilhadas com a versão de referência.",
+      "relatedExamSourceKey": "uem-2026-inverno-matematica",
+      "language": "frances",
+      "alternativeTo": "ingles",
+      "sectionSize": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2026-inverno-lingua-frances--11",
+      "examSourceKey": "uem-2026-inverno-lingua-frances",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Lisez l’entretien sur l’IA et l’emploi, pages 11–12. Les questions portent sur l’analyse proposée dans le texte. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Le texte associe l’IA à la destruction créatrice et à l’obsolescence possible de certaines tâches."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La révolution Internet aurait fait disparaître tous les emplois à la fin des années 1990."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La vitesse des évolutions rend difficile une évaluation précise de l’effet de l’IA sur chaque profession."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Les économistes partageraient un avis unanime sur la liste des professions affectées."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "L’IA générative pourrait dégager du temps pour un travail plus qualitatif en prenant en charge certaines tâches."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Intelligence artificielle et métiers Lisez l’entretien sur l’IA et l’emploi, pages 11–12. Les questions portent sur l’analyse proposée dans le texte. Le texte associe l’IA à la destruction créatrice et à l’obsolescence possible de certaines tâches. La révolution Internet aurait fait disparaître tous les emplois à la fin des années 1990. La vitesse des évolutions rend difficile une évaluation précise de l’effet de l’IA sur chaque profession. Les économistes partageraient un avis unanime sur la liste des professions affectées. L’IA générative pourrait dégager du temps pour un travail plus qualitatif en prenant en charge certaines tâches.",
+      "answer": "21 (01 + 04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in26/P1.pdf",
+      "page": 12,
+      "metadata": {
+        "originalNumber": 11,
+        "originalFormat": "Somatória",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in26/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_62.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "04", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "frances",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Intelligence artificielle et métiers",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O conceito relaciona desaparecimento de certas tarefas, transformação e surgimento de outras."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A comparação histórica não fala em desaparecimento total dos empregos."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A combinação futura entre tecnologia, tarefas e organização do trabalho ainda não está inteiramente definida."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O artigo ressalta incerteza e divergência, não um consenso completo sobre cada profissão."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A possibilidade apontada é automatizar parte das tarefas para que as pessoas se dediquem a outras atividades. É esse o sentido pertinente à formulação da prova."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2026-inverno-lingua-frances--12",
+      "examSourceKey": "uem-2026-inverno-lingua-frances",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Distinguez les prévisions prudentes des affirmations absolues dans l’entretien des pages 11–12. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "L’évolution serait graduelle plutôt qu’une seule vague brutale."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Seuls les emplois manuels les moins qualifiés seraient concernés."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Certaines professions reposant avant tout sur des interventions humaines pourraient ne pas être directement touchées par l’IA générative."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Toutes les capacités de l’IA seraient déjà connues et parfaitement maîtrisées."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "L’article annonce la substitution intégrale des métiers du droit et de l’économie."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Rythme de la transformation Distinguez les prévisions prudentes des affirmations absolues dans l’entretien des pages 11–12. L’évolution serait graduelle plutôt qu’une seule vague brutale. Seuls les emplois manuels les moins qualifiés seraient concernés. Certaines professions reposant avant tout sur des interventions humaines pourraient ne pas être directement touchées par l’IA générative. Toutes les capacités de l’IA seraient déjà connues et parfaitement maîtrisées. L’article annonce la substitution intégrale des métiers du droit et de l’économie.",
+      "answer": "05 (01 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in26/P1.pdf",
+      "page": 12,
+      "metadata": {
+        "originalNumber": 12,
+        "originalFormat": "Somatória",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in26/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_62.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "04"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "frances",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Rythme de la transformation",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A transformação é descrita como processo progressivo e desigual conforme profissão e tarefa."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O texto também examina tarefas intelectuais ou relacionadas à comunicação."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O alcance depende do tipo de tarefa; o artigo não prevê efeito direto idêntico para todos os empregos."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A rapidez do desenvolvimento dificulta mapear de antemão todos os efeitos."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Automatizar ou auxiliar certas tarefas não equivale à substituição integral de uma profissão."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2026-inverno-lingua-frances--13",
+      "examSourceKey": "uem-2026-inverno-lingua-frances",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Pour les cinq formes signalées page 12, identifiez celles qui relèvent du futur simple. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dépendra, aux lignes 20–21."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Aura dans il y aura, ligne 36."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Va délivrer, aux lignes 39–40."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Devrait, aux lignes 48–49."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se fera, ligne 60."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Futur simple Pour les cinq formes signalées page 12, identifiez celles qui relèvent du futur simple. Dépendra, aux lignes 20–21. Aura dans il y aura, ligne 36. Va délivrer, aux lignes 39–40. Devrait, aux lignes 48–49. Se fera, ligne 60.",
+      "answer": "19 (01 + 02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in26/P1.pdf",
+      "page": 12,
+      "metadata": {
+        "originalNumber": 13,
+        "originalFormat": "Somatória",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in26/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_62.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "frances",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Futur simple",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. É o futuro simples de dépendre, terceira pessoa singular."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Trata-se do futuro simples de avoir na construção impessoal que indica existência futura."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A forma combina aller no presente e infinitivo: futur proche, não futur simple."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A terminação marca o condicional presente de devoir."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. É o futuro simples da forma pronominal de faire; a negação ao redor não muda o tempo verbal."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2026-inverno-lingua-frances--14",
+      "examSourceKey": "uem-2026-inverno-lingua-frances",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analysez les mots en contexte dans l’entretien des pages 11–12. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Elle, ligne 2, serait un pronom démonstratif."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Existait est conjugué à l’imparfait."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Doute dans aucun doute est un nom masculin."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dont, ligne 22, serait un pronom négatif."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La devant communication serait une préposition de lieu."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pronoms, noms et temps verbaux Analysez les mots en contexte dans l’entretien des pages 11–12. Elle, ligne 2, serait un pronom démonstratif. Existait est conjugué à l’imparfait. Doute dans aucun doute est un nom masculin. Dont, ligne 22, serait un pronom négatif. La devant communication serait une préposition de lieu.",
+      "answer": "06 (02 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in26/P1.pdf",
+      "page": 12,
+      "metadata": {
+        "originalNumber": 14,
+        "originalFormat": "Somatória",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in26/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_62.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["02", "04"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "frances",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pronoms, noms et temps verbaux",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. É pronome pessoal feminino singular."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A forma de exister apresenta a terminação −ait."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Funciona como substantivo, acompanhado de aucun no masculino."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. É pronome relativo que introduz uma oração relacionada a um antecedente."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. É artigo definido feminino singular; a preposição da construção é dans."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,857 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2013-exame-discursivo-frances",
+    "institutionSlug": "uerj",
+    "year": 2013,
+    "phase": "2ª fase",
+    "booklet": "Francês",
+    "title": "UERJ 2013 · Exame Discursivo · Francês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Questões 01–10 da prova específica de Francês (integral).",
+      "sectionPages": [13, 19],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2013-discursivo-frances-01",
+      "examSourceKey": "uerj-2013-exame-discursivo-frances",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Onde encontrar exemplares antigos de O Pasquim? Dê dois lugares e explique por que vale a pena preservá-lo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem do Le Monde sobre o jornal brasileiro O Pasquim. Caderno oficial, página 13.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 1 e trechos destacados, página 14.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=14",
+          "page": 14
+        }
+      ],
+      "searchText": "Guarda de um jornal de humor Onde encontrar exemplares antigos de O Pasquim? Dê dois lugares e explique por que vale a pena preservá-lo.",
+      "answer": "Em antigas bancas de jornais e nas casas de leitores que guardaram exemplares. É um marco do humor brasileiro de uma geração.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 14,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Guarda de um jornal de humor",
+        "originalNumber": 1,
+        "edition": 2013,
+        "sourcePage": 14,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [13],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Guarda de um jornal de humor",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A conservação do objeto ultrapassa a recordação privada: preserva um testemunho de produção cultural."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-frances-02",
+      "examSourceKey": "uerj-2013-exame-discursivo-frances",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que ideias são contrapostas por mais no primeiro parágrafo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem do Le Monde sobre o jornal brasileiro O Pasquim. Caderno oficial, página 13.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 14.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=14",
+          "page": 14
+        }
+      ],
+      "searchText": "Uma aparência e um efeito Que ideias são contrapostas por mais no primeiro parágrafo?",
+      "answer": "A aparência envelhecida, com cores e imagens pouco atraentes aos olhos atuais, contrasta com a capacidade que os exemplares conservam de fazer rir.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 14,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma aparência e um efeito",
+        "originalNumber": 2,
+        "edition": 2013,
+        "sourcePage": 14,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [13],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma aparência e um efeito",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro juízo recai sobre a apresentação material; o segundo, sobre o efeito dos textos humorísticos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-frances-03",
+      "examSourceKey": "uerj-2013-exame-discursivo-frances",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais dois termos se opõem no lema e qual o sentido da brincadeira no contexto da ditadura?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem do Le Monde sobre o jornal brasileiro O Pasquim. Caderno oficial, página 13.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 15.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=15",
+          "page": 15
+        }
+      ],
+      "searchText": "A posição do Pasquim Quais dois termos se opõem no lema e qual o sentido da brincadeira no contexto da ditadura?",
+      "answer": "Vanguarda e retaguarda. A posição prestigiosa da vanguarda seria também mais perigosa; declarar-se na retaguarda ironiza os riscos de agir sob repressão.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 15,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A posição do Pasquim",
+        "originalNumber": 3,
+        "edition": 2013,
+        "sourcePage": 15,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [13],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A posição do Pasquim",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O lema usa uma inversão de expectativas para aludir às restrições políticas do período."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-frances-04",
+      "examSourceKey": "uerj-2013-exame-discursivo-frances",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais sentidos da palavra francesa frère ajudam a traduzir a personagem e que ironia aparece no nome?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem do Le Monde sobre o jornal brasileiro O Pasquim. Caderno oficial, página 13.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 15.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=15",
+          "page": 15
+        }
+      ],
+      "searchText": "O nome do Fradim Quais sentidos da palavra francesa frère ajudam a traduzir a personagem e que ironia aparece no nome?",
+      "answer": "Pode indicar religioso ou irmão. O nome sugere generosidade ou fraternidade, em contraste com a crueldade da personagem.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 15,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O nome do Fradim",
+        "originalNumber": 4,
+        "edition": 2013,
+        "sourcePage": 15,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [13],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "composição artística com critérios",
+            "conceito ou informação explícita"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O nome do Fradim",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O efeito depende de levar em conta os dois valores da palavra e o comportamento que o desenho atribui ao personagem."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-frances-05",
+      "examSourceKey": "uerj-2013-exame-discursivo-frances",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que expressão francesa designa a censora e por que foi afastada?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem do Le Monde sobre o jornal brasileiro O Pasquim. Caderno oficial, página 13.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 5 e trechos destacados, página 16.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16
+        }
+      ],
+      "searchText": "Uma censora afastada Que expressão francesa designa a censora e por que foi afastada?",
+      "answer": "“Représentante de l’ordre”. Ela foi ao bar com os redatores e deixou de censurar o material.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 16,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma censora afastada",
+        "originalNumber": 5,
+        "edition": 2013,
+        "sourcePage": 16,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [13],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma censora afastada",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A designação institucional contrasta com uma conduta que interrompeu justamente o controle que ela deveria exercer."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-frances-06",
+      "examSourceKey": "uerj-2013-exame-discursivo-frances",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais os referentes de en na abertura sobre encontrar exemplares e no comentário final sobre o riso?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem do Le Monde sobre o jornal brasileiro O Pasquim. Caderno oficial, página 13.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 16.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16
+        }
+      ],
+      "searchText": "Duas retomadas por en Quais os referentes de en na abertura sobre encontrar exemplares e no comentário final sobre o riso?",
+      "answer": "Na abertura, exemplares ou tesouros do Pasquim; no fim, o humor veiculado pelo jornal.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 16,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Duas retomadas por en",
+        "originalNumber": 6,
+        "edition": 2013,
+        "sourcePage": 16,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [13],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas retomadas por en",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O verbo muda o tipo de complemento: encontrar algo e rir de algo não retomam necessariamente a mesma informação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-frances-07",
+      "examSourceKey": "uerj-2013-exame-discursivo-frances",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual o problema econômico do protesto no quadrinho? Dê dois exemplos que o caracterizam."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Achdé e Cauvin, tira de Dégelée sur l’herbe. Caderno oficial, página 17.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 18.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=18",
+          "page": 18
+        }
+      ],
+      "searchText": "O custo de vida Qual o problema econômico do protesto no quadrinho? Dê dois exemplos que o caracterizam.",
+      "answer": "A alta do custo de vida, ilustrada, por exemplo, pelo aumento de combustíveis e das tarifas de eletricidade ou de alimentos.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 18,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O custo de vida",
+        "originalNumber": 7,
+        "edition": 2013,
+        "sourcePage": 18,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [17],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O custo de vida",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "São despesas correntes cujo encarecimento compromete o orçamento. Esse conjunto explica a indignação do manifestante."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-frances-08",
+      "examSourceKey": "uerj-2013-exame-discursivo-frances",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que problemas ambientais a personagem apresenta no curso de sua manifestação?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Achdé e Cauvin, tira de Dégelée sur l’herbe. Caderno oficial, página 17.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 18.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=18",
+          "page": 18
+        }
+      ],
+      "searchText": "Reivindicações ambientais Que problemas ambientais a personagem apresenta no curso de sua manifestação?",
+      "answer": "Resíduos tóxicos, atividades nucleares, diminuição da camada de ozônio e recusa norte-americana em reduzir emissões de CO₂.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 18,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Reivindicações ambientais",
+        "originalNumber": 8,
+        "edition": 2013,
+        "sourcePage": 18,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [17],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Reivindicações ambientais",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A enumeração alarga o protesto inicial, passando de gastos imediatos a preocupações de alcance coletivo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-frances-09",
+      "examSourceKey": "uerj-2013-exame-discursivo-frances",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Formule em francês e em português uma fala compatível com a reação de quem concorda com o manifestante."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Achdé e Cauvin, tira de Dégelée sur l’herbe. Caderno oficial, página 17.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 19.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=19",
+          "page": 19
+        }
+      ],
+      "searchText": "Dar voz à concordância Formule em francês e em português uma fala compatível com a reação de quem concorda com o manifestante.",
+      "answer": "Por exemplo: “Je suis d’accord avec lui” e “Ele tem razão; podemos nos juntar a ele”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 19,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Dar voz à concordância",
+        "originalNumber": 9,
+        "edition": 2013,
+        "sourcePage": 19,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [17],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Dar voz à concordância",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A reação precisa expressar adesão ao que acaba de ser argumentado, e não uma nova objeção."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-frances-10",
+      "examSourceKey": "uerj-2013-exame-discursivo-frances",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que objetos aparecem como resposta no segundo e no último quadrinhos? O que explica a troca?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Achdé e Cauvin, tira de Dégelée sur l’herbe. Caderno oficial, página 17.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 19.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf#page=19",
+          "page": 19
+        }
+      ],
+      "searchText": "Do alicate às correntes Que objetos aparecem como resposta no segundo e no último quadrinhos? O que explica a troca?",
+      "answer": "Primeiro, um alicate; depois, mais correntes. Em vez de soltar o manifestante, o interlocutor quer participar do protesto, convencido por seus argumentos.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 19,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Do alicate às correntes",
+        "originalNumber": 10,
+        "edition": 2013,
+        "sourcePage": 19,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [17],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Do alicate às correntes",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A repetição da situação com uma ferramenta diferente revela, visualmente, a mudança de lado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

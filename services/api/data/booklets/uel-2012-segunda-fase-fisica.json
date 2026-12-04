@@ -1,0 +1,337 @@
+{
+  "exam": {
+    "sourceKey": "uel-2012-segunda-fase-fisica",
+    "institutionSlug": "uel",
+    "year": 2012,
+    "phase": "2ª fase",
+    "booklet": "Física",
+    "title": "UEL · 2012 · 2ª fase · Física",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRjMjQ3MjQ1NDA4N2E1OTQxYjE5MTNmMzliYjE1OTAxNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRjMjQ3MjQ1NDA4N2E1OTQxYjE5MTNmMzliYjE1OTAxNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+      "sourceSha256": "5f70a59dbd9ae17f668cf71171b61b3ebb552749e4ed29c5c09f683eb197eed6",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2012-segunda-fase-fisica--1",
+      "examSourceKey": "uel-2012-segunda-fase-fisica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um próton parte do repouso entre placas em vácuo. Dados do modelo: m = 2 × 10⁻²⁷ kg, e = 2 × 10⁻¹⁹ C, E = 14 × 10¹⁹ N/C, distância d = 4 × 10⁻¹⁵ m, intervalo declarado T = 10⁻¹⁹ s. Despreze a gravidade e use P = αa², com α = 6 × 10⁻⁵² kg·s."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a energia irradiada no intervalo indicado."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Use o balanço de energia da proposta para achar a rapidez final na placa negativa."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Energia irradiada por uma carga acelerada Um próton parte do repouso entre placas em vácuo. Dados do modelo: m = 2 × 10⁻²⁷ kg, e = 2 × 10⁻¹⁹ C, E = 14 × 10¹⁹ N/C, distância d = 4 × 10⁻¹⁵ m, intervalo declarado T = 10⁻¹⁹ s. Despreze a gravidade e use P = αa², com α = 6 × 10⁻⁵² kg·s. Calcule a energia irradiada no intervalo indicado. Use o balanço de energia da proposta para achar a rapidez final na placa negativa.",
+      "answer": "Pelo procedimento da banca, a = eE/m = 1,4 × 10²⁸ m/s². A energia radiada no tempo fornecido é αa²T ≈ 1,18 × 10⁻¹⁴ J. O trabalho elétrico é eEd = 1,12 × 10⁻¹³ J. Subtraindo a energia irradiada e igualando o restante a mv²/2, chega-se a v ≈ 1,0 × 10⁷ m/s. Há uma inconsistência nos dados: o deslocamento de partida do repouso calculado com a mesma aceleração e o mesmo T seria aT²/2 = 7,0 × 10⁻¹¹ m, não a distância indicada. O resultado numérico segue o balanço pedido e não descreve uma trajetória única compatível com todos os dados.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRjMjQ3MjQ1NDA4N2E1OTQxYjE5MTNmMzliYjE1OTAxNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 1,
+      "metadata": {
+        "topic": "Energia irradiada por uma carga acelerada",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRjMjQ3MjQ1NDA4N2E1OTQxYjE5MTNmMzliYjE1OTAxNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Energia irradiada por uma carga acelerada",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Pelo procedimento da banca, a = eE/m = 1,4 × 10²⁸ m/s². A energia radiada no tempo fornecido é αa²T ≈ 1,18 × 10⁻¹⁴ J."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O trabalho elétrico é eEd = 1,12 × 10⁻¹³ J. Subtraindo a energia irradiada e igualando o restante a mv²/2, chega-se a v ≈ 1,0 × 10⁷ m/s. Há uma inconsistência nos dados: o deslocamento de partida do repouso calculado com a mesma aceleração e o mesmo T seria aT²/2 = 7,0 × 10⁻¹¹ m, não a distância indicada. O resultado numérico segue o balanço pedido e não descreve uma trajetória única compatível com todos os dados."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRjMjQ3MjQ1NDA4N2E1OTQxYjE5MTNmMzliYjE1OTAxNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-fisica--2",
+      "examSourceKey": "uel-2012-segunda-fase-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um anel condutor, de resistência R e raio inicial a, está perpendicular a um campo uniforme B apontando para dentro do plano da página 3. Em 1 s seu raio cai a a/2. Determine o módulo médio e o sentido da corrente induzida."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Variação do fluxo em um anel Um anel condutor, de resistência R e raio inicial a, está perpendicular a um campo uniforme B apontando para dentro do plano da página 3. Em 1 s seu raio cai a a/2. Determine o módulo médio e o sentido da corrente induzida.",
+      "answer": "A área cai de πa² para πa²/4. A variação em módulo do fluxo é 3Bπa²/4. Dividir por Δt e por R fornece I média = 3Bπa²/(4RΔt), com Δt = 1 s. Como o fluxo para dentro está diminuindo, a indução tenta mantê-lo: vista de frente, a corrente é horária.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRjMjQ3MjQ1NDA4N2E1OTQxYjE5MTNmMzliYjE1OTAxNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 3,
+      "metadata": {
+        "topic": "Variação do fluxo em um anel",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRjMjQ3MjQ1NDA4N2E1OTQxYjE5MTNmMzliYjE1OTAxNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Variação do fluxo em um anel",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A área cai de πa² para πa²/4. A variação em módulo do fluxo é 3Bπa²/4. Dividir por Δt e por R fornece I média = 3Bπa²/(4RΔt), com Δt = 1 s. Como o fluxo para dentro está diminuindo, a indução tenta mantê-lo: vista de frente, a corrente é horária."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRjMjQ3MjQ1NDA4N2E1OTQxYjE5MTNmMzliYjE1OTAxNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-fisica--3",
+      "examSourceKey": "uel-2012-segunda-fase-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma pessoa de 80 kg pode exercer no máximo 800 N de tração. Puxa uma corda ideal que sai de suas mãos a 45° acima da horizontal e passa por uma polia fixa para erguer a massa M. O atrito estático entre calçados e piso tem coeficiente 1. Faça o diagrama de forças e encontre a massa limite antes do deslizamento."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tração limitada pelo atrito estático Uma pessoa de 80 kg pode exercer no máximo 800 N de tração. Puxa uma corda ideal que sai de suas mãos a 45° acima da horizontal e passa por uma polia fixa para erguer a massa M. O atrito estático entre calçados e piso tem coeficiente 1. Faça o diagrama de forças e encontre a massa limite antes do deslizamento.",
+      "answer": "Na pessoa agem peso para baixo, normal para cima, tração oblíqua e atrito oposto à componente horizontal da tração. Na carga, tração para cima e peso para baixo; na polia atuam as duas trações e a reação do suporte. Para iniciar a elevação T = Mg. Na iminência de deslizar, T cos45° = μ(80g − T sen45°). Assim M = 80/(cos45° + sen45°) ≈ 56,6 kg. A tração correspondente é menor que 800 N.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRjMjQ3MjQ1NDA4N2E1OTQxYjE5MTNmMzliYjE1OTAxNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 4,
+      "metadata": {
+        "topic": "Tração limitada pelo atrito estático",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRjMjQ3MjQ1NDA4N2E1OTQxYjE5MTNmMzliYjE1OTAxNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tração limitada pelo atrito estático",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na pessoa agem peso para baixo, normal para cima, tração oblíqua e atrito oposto à componente horizontal da tração. Na carga, tração para cima e peso para baixo; na polia atuam as duas trações e a reação do suporte. Para iniciar a elevação T = Mg. Na iminência de deslizar, T cos45° = μ(80g − T sen45°). Assim M = 80/(cos45° + sen45°) ≈ 56,6 kg. A tração correspondente é menor que 800 N."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRjMjQ3MjQ1NDA4N2E1OTQxYjE5MTNmMzliYjE1OTAxNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-fisica--4",
+      "examSourceKey": "uel-2012-segunda-fase-fisica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um bloco de alumínio de 1 kg parte do repouso e desce sem atrito um desnível de 5 m. Depois desliza sobre asfalto horizontal (μ = 1,3) até parar. O enunciado declara processo adiabático e aumento de temperatura de 32 para 33 °C. Com c = 0,22 cal/(g·°C) e g = 10 m/s², determine a variação de energia interna e confronte os dados."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Aquecimento por atrito e consistência dos dados Um bloco de alumínio de 1 kg parte do repouso e desce sem atrito um desnível de 5 m. Depois desliza sobre asfalto horizontal (μ = 1,3) até parar. O enunciado declara processo adiabático e aumento de temperatura de 32 para 33 °C. Com c = 0,22 cal/(g·°C) e g = 10 m/s², determine a variação de energia interna e confronte os dados.",
+      "answer": "A temperatura medida implica ΔU térmica ≈ mcΔT = 220 cal ≈ 922 J. Porém a descida libera somente mgh = 50 J de energia mecânica, dos quais no máximo 50 J poderiam aquecer o bloco isoladamente. Isso permitiria menos de 0,055 °C de aumento. O espelho oficial apresenta 971,8 J ao somar 50 J a 921,8 J; esse procedimento conta duas vezes contribuições incompatíveis e trata mcΔT como calor recebido apesar da hipótese adiabática. Não há um balanço físico compatível com todos os dados.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRjMjQ3MjQ1NDA4N2E1OTQxYjE5MTNmMzliYjE1OTAxNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 6,
+      "metadata": {
+        "topic": "Aquecimento por atrito e consistência dos dados",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 6,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRjMjQ3MjQ1NDA4N2E1OTQxYjE5MTNmMzliYjE1OTAxNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Aquecimento por atrito e consistência dos dados",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A temperatura medida implica ΔU térmica ≈ mcΔT = 220 cal ≈ 922 J. Porém a descida libera somente mgh = 50 J de energia mecânica, dos quais no máximo 50 J poderiam aquecer o bloco isoladamente. Isso permitiria menos de 0,055 °C de aumento. O espelho oficial apresenta 971,8 J ao somar 50 J a 921,8 J; esse procedimento conta duas vezes contribuições incompatíveis e trata mcΔT como calor recebido apesar da hipótese adiabática. Não há um balanço físico compatível com todos os dados."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRjMjQ3MjQ1NDA4N2E1OTQxYjE5MTNmMzliYjE1OTAxNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=6",
+        "sourcePage": 6
+      }
+    }
+  ]
+}

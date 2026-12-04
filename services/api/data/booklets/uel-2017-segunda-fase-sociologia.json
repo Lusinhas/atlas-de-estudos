@@ -1,0 +1,383 @@
+{
+  "exam": {
+    "sourceKey": "uel-2017-segunda-fase-sociologia",
+    "institutionSlug": "uel",
+    "year": 2017,
+    "phase": "2ª fase",
+    "booklet": "Sociologia",
+    "title": "UEL · 2017 · 2ª fase · Sociologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwODg0ZGQ3YjA5MmZjYzJlNjI1ODQ5YTkwODdiNGYxOGU4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwODg0ZGQ3YjA5MmZjYzJlNjI1ODQ5YTkwODdiNGYxOGU4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+      "sourceSha256": "fbf44ce7994c679b5ccedf37d22774c9560a4d52237c9bd3f0ffe710306af319",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2017-segunda-fase-sociologia--1",
+      "examSourceKey": "uel-2017-segunda-fase-sociologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o debate sobre direitos reprodutivos e saúde pública apresentado na página 1."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Como desigualdades sociais incidem sobre a experiência das mulheres na epidemia de zika?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indique dois valores que se contrapõem no debate sobre a medida proposta por Diniz."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Desigualdade, zika e políticas públicas Considere o debate sobre direitos reprodutivos e saúde pública apresentado na página 1. Como desigualdades sociais incidem sobre a experiência das mulheres na epidemia de zika? Indique dois valores que se contrapõem no debate sobre a medida proposta por Diniz.",
+      "answer": "Moradia, saneamento, renda e acesso a consultas e apoio para cuidados infantis variam muito pelo país. Esses fatores distribuem desigualmente riscos, possibilidades de prevenção e consequências da epidemia; não basta dizer que todos podem ser expostos. A inviolabilidade da vida em gestação e a autonomia da mulher sobre seu corpo e suas decisões reprodutivas podem orientar posições opostas. Descrever o conflito ajuda a explicar o debate público sem supor consenso entre as mulheres atingidas.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwODg0ZGQ3YjA5MmZjYzJlNjI1ODQ5YTkwODdiNGYxOGU4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 1,
+      "metadata": {
+        "topic": "Desigualdade, zika e políticas públicas",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwODg0ZGQ3YjA5MmZjYzJlNjI1ODQ5YTkwODdiNGYxOGU4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Desigualdade, zika e políticas públicas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Moradia, saneamento, renda e acesso a consultas e apoio para cuidados infantis variam muito pelo país. Esses fatores distribuem desigualmente riscos, possibilidades de prevenção e consequências da epidemia; não basta dizer que todos podem ser expostos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A inviolabilidade da vida em gestação e a autonomia da mulher sobre seu corpo e suas decisões reprodutivas podem orientar posições opostas. Descrever o conflito ajuda a explicar o debate público sem supor consenso entre as mulheres atingidas."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwODg0ZGQ3YjA5MmZjYzJlNjI1ODQ5YTkwODdiNGYxOGU4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2017-segunda-fase-sociologia--2",
+      "examSourceKey": "uel-2017-segunda-fase-sociologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê um exemplo, na crise migratória europeia tratada no caderno, de uma configuração que relativiza o modelo ideal de Estado territorial de Weber."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Refugiados e soberania do Estado Dê um exemplo, na crise migratória europeia tratada no caderno, de uma configuração que relativiza o modelo ideal de Estado territorial de Weber.",
+      "answer": "O Estado reivindica autoridade no seu território, mas a decisão sobre acolher ou devolver pessoas não ocorre isoladamente. Convenções internacionais, a atuação do ACNUR e regras da União Europeia impõem compromissos e permitem contestar decisões nacionais. O exemplo mostra limites negociados da soberania, sem transferir integralmente a outro órgão o poder do Estado.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwODg0ZGQ3YjA5MmZjYzJlNjI1ODQ5YTkwODdiNGYxOGU4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 2,
+      "metadata": {
+        "topic": "Refugiados e soberania do Estado",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwODg0ZGQ3YjA5MmZjYzJlNjI1ODQ5YTkwODdiNGYxOGU4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Refugiados e soberania do Estado",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O Estado reivindica autoridade no seu território, mas a decisão sobre acolher ou devolver pessoas não ocorre isoladamente. Convenções internacionais, a atuação do ACNUR e regras da União Europeia impõem compromissos e permitem contestar decisões nacionais. O exemplo mostra limites negociados da soberania, sem transferir integralmente a outro órgão o poder do Estado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwODg0ZGQ3YjA5MmZjYzJlNjI1ODQ5YTkwODdiNGYxOGU4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2017-segunda-fase-sociologia--3",
+      "examSourceKey": "uel-2017-segunda-fase-sociologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a presença do racismo em sociedades americanas culturalmente distintas."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique processos históricos que ajudam a entender essa persistência."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que papel têm movimentos negros e políticas de ação afirmativa?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Racismo e ação coletiva nas Américas Considere a presença do racismo em sociedades americanas culturalmente distintas. Explique processos históricos que ajudam a entender essa persistência. Que papel têm movimentos negros e políticas de ação afirmativa?",
+      "answer": "Colonização, escravização de africanos e legitimações racialistas organizaram trabalho, propriedade e cidadania de forma desigual. A abolição jurídica não desfez automaticamente as hierarquias de renda, poder e prestígio. Os movimentos denunciam desigualdades, recuperam memórias e disputam direitos. Ações afirmativas procuram corrigir barreiras acumuladas por medidas concretas de acesso a ensino ou trabalho; não pressupõem inferioridade das pessoas que atendem.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwODg0ZGQ3YjA5MmZjYzJlNjI1ODQ5YTkwODdiNGYxOGU4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 3,
+      "metadata": {
+        "topic": "Racismo e ação coletiva nas Américas",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwODg0ZGQ3YjA5MmZjYzJlNjI1ODQ5YTkwODdiNGYxOGU4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Racismo e ação coletiva nas Américas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Colonização, escravização de africanos e legitimações racialistas organizaram trabalho, propriedade e cidadania de forma desigual. A abolição jurídica não desfez automaticamente as hierarquias de renda, poder e prestígio."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os movimentos denunciam desigualdades, recuperam memórias e disputam direitos. Ações afirmativas procuram corrigir barreiras acumuladas por medidas concretas de acesso a ensino ou trabalho; não pressupõem inferioridade das pessoas que atendem."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwODg0ZGQ3YjA5MmZjYzJlNjI1ODQ5YTkwODdiNGYxOGU4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2017-segunda-fase-sociologia--4",
+      "examSourceKey": "uel-2017-segunda-fase-sociologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Interprete, com base em Sérgio Buarque de Holanda, o efeito da cordialidade na relação entre interesses privados e instituições públicas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cordialidade e esfera pública Interprete, com base em Sérgio Buarque de Holanda, o efeito da cordialidade na relação entre interesses privados e instituições públicas.",
+      "answer": "Cordialidade designa a força das relações do coração e da casa como padrão de tratamento, incluindo lealdades e hostilidades. Transferir esse padrão ao Estado pode fazer um direito depender de conhecer a pessoa certa, convertendo o cargo público em fonte de favores. Isso entra em tensão com a administração impessoal, na qual regras iguais valem também para desconhecidos.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwODg0ZGQ3YjA5MmZjYzJlNjI1ODQ5YTkwODdiNGYxOGU4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 4,
+      "metadata": {
+        "topic": "Cordialidade e esfera pública",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwODg0ZGQ3YjA5MmZjYzJlNjI1ODQ5YTkwODdiNGYxOGU4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cordialidade e esfera pública",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cordialidade designa a força das relações do coração e da casa como padrão de tratamento, incluindo lealdades e hostilidades. Transferir esse padrão ao Estado pode fazer um direito depender de conhecer a pessoa certa, convertendo o cargo público em fonte de favores. Isso entra em tensão com a administração impessoal, na qual regras iguais valem também para desconhecidos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwODg0ZGQ3YjA5MmZjYzJlNjI1ODQ5YTkwODdiNGYxOGU4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

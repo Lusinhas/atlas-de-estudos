@@ -1,0 +1,153 @@
+{
+  "exam": {
+    "sourceKey": "uem-pas-2016-etapa-2",
+    "institutionSlug": "uem",
+    "year": 2016,
+    "phase": "Etapa 2",
+    "booklet": "Etapa 2 · Gabarito 1",
+    "title": "PAS/UEM 2016 · Etapa 2 · Gabarito 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/pas16/E2G1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/pas16/GabDef2.pdf",
+    "questionCount": 1,
+    "metadata": {
+      "totalOriginal": 40,
+      "originalQuestionCount": 40,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito Prova 2",
+      "sourceIndexUrl": "https://cvu.uem.br/provas-gabaritos.html",
+      "sourceSha256": "7638e53c5e99324d8828bf10cae2083e6ffd67fb368f8ae7a774864bcfc755cb",
+      "includedNumbers": [
+        2
+      ]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-pas-2016-etapa-2--2",
+      "examSourceKey": "uem-pas-2016-etapa-2",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uem.br/provas/pas16/E2G1.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Tomás de Aquino foi um filósofo e teólogo do século XIII que se dedicou a escrever sobre questões de teologia cristã, de exegese bíblica, de metafísica, de ética e também de política. Tomás de Aquino afirma: “Duas coisas são necessárias para a vida de um homem. Uma principal, que é o agir de acordo com a virtude, uma vez que a virtude é aquilo pelo que se vive bem. A outra é secundária e como que instrumental, a saber, a existência suficiente daqueles bens necessários ao agir virtuoso. A unidade do ser humano é causada pela natureza, ao passo que a unidade da coletividade, que é denominada paz, deve ser produzida pela ação do governante.” (TOMÁS DE AQUINO. A realeza: dedicado ao rei de Chipre. In: MARÇAL, J. (org.). Antologia de textos filosóficos. Curitiba: SEED, 2009, p. 690). Sobre a filosofia política de Tomás de Aquino, assinale o que for correto. Segundo Tomás de Aquino, o rei deverá ser educado de acordo com a lei divina, de forma que busque garantir os meios pelos quais os súditos possam viver bem. Porque o ser humano é racional, ao contrário dos demais animais, ele é capaz de viver isoladamente e não depende da coletividade para o viver bem e alcançar sua felicidade. A melhor forma de governo é aquela em que a autoridade está nas mãos de uma única pessoa, que deve agir de modo que o bem comum seja alcançado por todos os cidadãos. As regras para a cooperação entre os cidadãos são definidas por meio de eleições populares. Para Tomás de Aquino, a violência é o maior perigo à paz social, porque afasta as pessoas e produz grupos que não são mais capazes de cooperar em favor do bem comum.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na formulação atribuída a Tomás de Aquino, o governante deve formar-se para conduzir a comunidade ao bem comum; a unidade da autoridade e a preservação da paz servem a esse fim. É o nexo presente em 01, 04 e 16."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O item 02 erra ao fazer da razão uma garantia de autossuficiência individual. O 08 atribui à doutrina uma definição das regras por eleições populares que não decorre do modelo apresentado."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 01 + 04 + 16 = 21."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Prova 2",
+        "sourceUrl": "https://www.vestibular.uem.br/provas/pas16/GabDef2.pdf",
+        "sourcePage": 1
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Tomás de Aquino foi um filósofo e teólogo do século XIII que se dedicou a escrever sobre questões de teologia cristã, de exegese bíblica, de metafísica, de ética e também de política. Tomás de Aquino afirma:"
+        },
+        {
+          "type": "quote",
+          "text": "Duas coisas são necessárias para a vida de um homem. Uma principal, que é o agir de acordo com a virtude, uma vez que a virtude é aquilo pelo que se vive bem. A outra é secundária e como que instrumental, a saber, a existência suficiente daqueles bens necessários ao agir virtuoso. A unidade do ser humano é causada pela natureza, ao passo que a unidade da coletividade, que é denominada paz, deve ser produzida pela ação do governante.",
+          "attribution": "(TOMÁS DE AQUINO. A realeza: dedicado ao rei de Chipre. In: MARÇAL, J. (org.)."
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Antologia de textos filosóficos. Curitiba: SEED, 2009, p. 690). Sobre a filosofia política de Tomás de Aquino, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Segundo Tomás de Aquino, o rei deverá ser educado de acordo com a lei divina, de forma que busque garantir os meios pelos quais os súditos possam viver bem."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Porque o ser humano é racional, ao contrário dos demais animais, ele é capaz de viver isoladamente e não depende da coletividade para o viver bem e alcançar sua felicidade."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A melhor forma de governo é aquela em que a autoridade está nas mãos de uma única pessoa, que deve agir de modo que o bem comum seja alcançado por todos os cidadãos."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As regras para a cooperação entre os cidadãos são definidas por meio de eleições populares."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para Tomás de Aquino, a violência é o maior perigo à paz social, porque afasta as pessoas e produz grupos que não são mais capazes de cooperar em favor do bem comum."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "21 (01 + 04 + 16)."
+    }
+  ]
+}

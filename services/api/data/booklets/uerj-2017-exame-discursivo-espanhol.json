@@ -1,0 +1,847 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2017-exame-discursivo-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2017,
+    "phase": "2ª fase",
+    "booklet": "Espanhol",
+    "title": "UERJ 2017 · Exame Discursivo · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Questões 01–10 da prova específica de Espanhol (integral).",
+      "sectionPages": [2, 8],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2017-discursivo-espanhol-01",
+      "examSourceKey": "uerj-2017-exame-discursivo-espanhol",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que os alunos desejam aproximar-se da experiência das borboletas? Interprete trajes de fiesta."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Manuel Rivas, La lengua de las mariposas, em ¿Qué me quieres, amor? Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 1 e trechos destacados, página 3.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "Os meninos e as asas Por que os alunos desejam aproximar-se da experiência das borboletas? Interprete trajes de fiesta.",
+      "answer": "Gostariam de voar e conhecer o mundo como elas. A expressão compara as asas coloridas e belas a roupas festivas.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Os meninos e as asas",
+        "originalNumber": 1,
+        "edition": 2017,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Os meninos e as asas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O sentido figurado vem de uma semelhança visual, enquanto o desejo envolve liberdade de movimento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-espanhol-02",
+      "examSourceKey": "uerj-2017-exame-discursivo-espanhol",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A que elementos se referem os dois termos assinalados no trecho sobre a observação dos insetos? Responda em espanhol."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Manuel Rivas, La lengua de las mariposas, em ¿Qué me quieres, amor? Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 3.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "Referentes em espanhol A que elementos se referem os dois termos assinalados no trecho sobre a observação dos insetos? Responda em espanhol.",
+      "answer": "“La mariposa” e “la lengua de la mariposa”, respectivamente.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Referentes em espanhol",
+        "originalNumber": 2,
+        "edition": 2017,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Referentes em espanhol",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O segundo referente é mais específico que o primeiro: é uma parte do animal que o professor pretende mostrar."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-espanhol-03",
+      "examSourceKey": "uerj-2017-exame-discursivo-espanhol",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que mudança ocorre na atitude do menino diante da escola? Transcreva uma passagem espanhola que a confirme."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Manuel Rivas, La lengua de las mariposas, em ¿Qué me quieres, amor? Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 4.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "Da apreensão ao afeto Que mudança ocorre na atitude do menino diante da escola? Transcreva uma passagem espanhola que a confirme.",
+      "answer": "Ele começa com medo, mas passa a gostar da escola e do professor. Por exemplo, “Yo quería mucho a aquel maestro”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Da apreensão ao afeto",
+        "originalNumber": 3,
+        "edition": 2017,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Da apreensão ao afeto",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O vínculo com o mestre ajuda a explicar a passagem entre as duas atitudes."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-espanhol-04",
+      "examSourceKey": "uerj-2017-exame-discursivo-espanhol",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que se usam aspas em cada um dos dois casos destacados na prova?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Manuel Rivas, La lengua de las mariposas, em ¿Qué me quieres, amor? Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 4.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "Duas funções das aspas Por que se usam aspas em cada um dos dois casos destacados na prova?",
+      "answer": "No primeiro, marcam uma expressão coloquial. No outro, demarcam a voz de outra pessoa no relato.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Duas funções das aspas",
+        "originalNumber": 4,
+        "edition": 2017,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas funções das aspas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare um destaque de registro com uma intervenção de fala alheia. A mesma pontuação produz efeitos diferentes."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-espanhol-05",
+      "examSourceKey": "uerj-2017-exame-discursivo-espanhol",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que valor tem o segmento indicado e qual outra expressão espanhola da passagem expressa relação semelhante?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Manuel Rivas, La lengua de las mariposas, em ¿Qué me quieres, amor? Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 5 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "A finalidade de uma ação Que valor tem o segmento indicado e qual outra expressão espanhola da passagem expressa relação semelhante?",
+      "answer": "Valor de finalidade. Um exemplo é “por no ir a la escuela”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A finalidade de uma ação",
+        "originalNumber": 5,
+        "edition": 2017,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A finalidade de uma ação",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ação principal é praticada para evitar determinado resultado. O infinitivo introduzido por por participa dessa relação no contexto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-espanhol-06",
+      "examSourceKey": "uerj-2017-exame-discursivo-espanhol",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que sentimento provoca a reação do menino e qual o papel de sino ao contar o ocorrido?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Manuel Rivas, La lengua de las mariposas, em ¿Qué me quieres, amor? Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "O episódio embaraçoso Que sentimento provoca a reação do menino e qual o papel de sino ao contar o ocorrido?",
+      "answer": "O medo sentido em sala provoca o episódio de se urinar. Sino corrige uma expectativa: isso acontece na escola, não na cama.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O episódio embaraçoso",
+        "originalNumber": 6,
+        "edition": 2017,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O episódio embaraçoso",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A negação anterior prepara uma substituição pelo acontecimento real, inesperado para o leitor."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-espanhol-07",
+      "examSourceKey": "uerj-2017-exame-discursivo-espanhol",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "De que problema argentino Mafalda se queixa e como o som ¡zas! ajuda a representá-lo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Quino, Toda Mafalda, tira sobre formação universitária e migração. Caderno oficial, página 6.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A saída dos diplomados De que problema argentino Mafalda se queixa e como o som ¡zas! ajuda a representá-lo?",
+      "answer": "Pessoas formadas na universidade deixam o país. O som de corte sugere a ruptura repentina do vínculo com o lugar de origem.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A saída dos diplomados",
+        "originalNumber": 7,
+        "edition": 2017,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [6],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A saída dos diplomados",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A onomatopeia condensa a interrupção de uma trajetória nacional depois do investimento na formação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-espanhol-08",
+      "examSourceKey": "uerj-2017-exame-discursivo-espanhol",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que significados assume a palavra indicada no segundo e no quarto quadros?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Quino, Toda Mafalda, tira sobre formação universitária e migração. Caderno oficial, página 6.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 7.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "Dois sentidos de campo Que significados assume a palavra indicada no segundo e no quarto quadros?",
+      "answer": "No segundo, é o campo ou mercado de trabalho. No quarto, é o pasto para os animais.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Dois sentidos de campo",
+        "originalNumber": 8,
+        "edition": 2017,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [6],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Dois sentidos de campo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A troca do sentido social pelo sentido espacial concreto alimenta o jogo de palavras."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-espanhol-09",
+      "examSourceKey": "uerj-2017-exame-discursivo-espanhol",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Traduza o começo hipotético da fala de Mafalda e explique o emprego das reticências."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Quino, Toda Mafalda, tira sobre formação universitária e migração. Caderno oficial, página 6.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 7.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "A pausa na hipótese Traduza o começo hipotético da fala de Mafalda e explique o emprego das reticências.",
+      "answer": "“Se continuarmos assim”. A pausa representa hesitação ou uma mudança gradual na atitude da personagem.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A pausa na hipótese",
+        "originalNumber": 9,
+        "edition": 2017,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [6],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A pausa na hipótese",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A pontuação deixa em suspensão o desenvolvimento da hipótese e permite que o desenho mostre a reação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-espanhol-10",
+      "examSourceKey": "uerj-2017-exame-discursivo-espanhol",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que atitude o gesto ou fala materna exprime e o que, em particular, provoca a reação?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Quino, Toda Mafalda, tira sobre formação universitária e migração. Caderno oficial, página 6.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 8.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=8",
+          "page": 8
+        }
+      ],
+      "searchText": "A reprovação da mãe Que atitude o gesto ou fala materna exprime e o que, em particular, provoca a reação?",
+      "answer": "Reprovação do palavrão empregado por Mafalda durante sua fala exaltada.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 8,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A reprovação da mãe",
+        "originalNumber": 10,
+        "edition": 2017,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [6],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A reprovação da mãe",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A mãe intervém sobre o modo de expressar a indignação, distinção importante para compreender a cena."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

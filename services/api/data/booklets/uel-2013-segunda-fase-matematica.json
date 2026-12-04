@@ -1,0 +1,368 @@
+{
+  "exam": {
+    "sourceKey": "uel-2013-segunda-fase-matematica",
+    "institutionSlug": "uel",
+    "year": 2013,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UEL 2013 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "questionCount": 4,
+    "metadata": {
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+      "questionCount": 4,
+      "coverage": "Todas as questões e subitens do caderno específico publicado pela banca.",
+      "totalOriginal": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2013-segunda-fase-matematica--1",
+      "examSourceKey": "uel-2013-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na cidade A, a água custa 18 reais até 10 m³, com adicional de 2 reais por metro cúbico excedente. Em B, a fatura é 17 reais até 10 m³ e, acima disso, é 2,1x − 4 reais para x metros cúbicos."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Expresse por partes a tarifa A(x)."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em quais consumos B cobra mais que A?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tarifas por faixa de consumo Na cidade A, a água custa 18 reais até 10 m³, com adicional de 2 reais por metro cúbico excedente. Em B, a fatura é 17 reais até 10 m³ e, acima disso, é 2,1x − 4 reais para x metros cúbicos. Expresse por partes a tarifa A(x). Em quais consumos B cobra mais que A?",
+      "answer": "a) A(x) = 18 até 10 m³ e A(x) = 2x − 2 acima de 10 m³. b) Para x > 20 m³.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 1,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tarifas por faixa de consumo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Para 0 ≤ x ≤ 10, cobra-se 18. Para x > 10, a tarifa é 18 + 2(x − 10) = 2x − 2."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na faixa inicial, 17 < 18. Na outra faixa, 2,1x − 4 > 2x − 2 equivale a 0,1x > 2, ou x > 20."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-matematica--2",
+      "examSourceKey": "uel-2013-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "De 12 profissionais de preparação física e 10 de medicina, serão sorteados três do primeiro grupo e dois do segundo."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quantas comissões diferentes há?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Há quatro mulheres entre os preparadores e três entre os médicos. Qual a chance de a única mulher na comissão ser da preparação física?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Sorteio de uma comissão De 12 profissionais de preparação física e 10 de medicina, serão sorteados três do primeiro grupo e dois do segundo. Quantas comissões diferentes há? Há quatro mulheres entre os preparadores e três entre os médicos. Qual a chance de a única mulher na comissão ser da preparação física?",
+      "answer": "a) 9.900. b) 2.352/9.900, aproximadamente 23,76%.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 3,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Sorteio de uma comissão",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A ordem em cada grupo é indiferente. As escolhas independentes dão C(12,3)·C(10,2) = 220·45 = 9.900."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Escolha uma das quatro preparadoras, dois entre os oito preparadores homens e dois entre os sete médicos homens. São 4·28·21 = 2.352 comissões favoráveis em 9.900."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-matematica--3",
+      "examSourceKey": "uel-2013-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois modelos exponenciais de população começam com valor 1 no instante 0. No primeiro, os valores após 1, 2 e 3 horas são 2, 4 e 8. No segundo, após 1 e 2 horas são 3 e 9. Quando a segunda população alcança o dobro da primeira?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Crescimento de duas populações Dois modelos exponenciais de população começam com valor 1 no instante 0. No primeiro, os valores após 1, 2 e 3 horas são 2, 4 e 8. No segundo, após 1 e 2 horas são 3 e 9. Quando a segunda população alcança o dobro da primeira?",
+      "answer": "Após ln(2)/ln(3/2) horas, aproximadamente 1,71 h.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 4,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Crescimento de duas populações",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As curvas são P₁(t) = 2ᵗ e P₂(t) = 3ᵗ. Dividindo a condição 3ᵗ = 2·2ᵗ por 2ᵗ, obtém-se (3/2)ᵗ = 2. Tomar logaritmos determina t."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-matematica--4",
+      "examSourceKey": "uel-2013-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma lata cilíndrica cheia tem raio r e altura h. Sem perda de conteúdo, enchem-se primeiro dois cones de raio r/2 e altura h. Quantos cones de raio r e altura h/2 podem ser completamente cheios com o restante? Despreze a espessura das paredes."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Transferência de volume entre recipientes Uma lata cilíndrica cheia tem raio r e altura h. Sem perda de conteúdo, enchem-se primeiro dois cones de raio r/2 e altura h. Quantos cones de raio r e altura h/2 podem ser completamente cheios com o restante? Despreze a espessura das paredes.",
+      "answer": "5 cones.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 6,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Transferência de volume entre recipientes",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se V = πr²h, cada cone da primeira leva comporta V/12. Restam V − 2V/12 = 5V/6. Cada cone da segunda leva comporta V/6, portanto o restante enche cinco."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "exam": {
+    "sourceKey": "uel-2024-segunda-fase-lingua-portuguesa",
+    "institutionSlug": "uel",
+    "year": 2024,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UEL · 2024 · 2ª fase · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjBmNTQ0YTA2ZjIwNjk3OGYzMjFkODBlYTU3MmMzZDE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjBmNTQ0YTA2ZjIwNjk3OGYzMjFkODBlYTU3MmMzZDE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+      "sourceSha256": "e36b0da7e6317ebb638b4c7a7ec23d5d2dc70e3f8f8ddf5b82ed17150d72ac1d",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2024-segunda-fase-lingua-portuguesa--1",
+      "examSourceKey": "uel-2024-segunda-fase-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare as vozes das duas primeiras partes do romance de Itamar Vieira Junior."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique as narradoras e explique o que aproxima e diferencia seus sentimentos diante da partida."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Como um encontro com Severo recebe interpretações diferentes nas duas partes?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Duas narradoras de Torto arado Compare as vozes das duas primeiras partes do romance de Itamar Vieira Junior. Identifique as narradoras e explique o que aproxima e diferencia seus sentimentos diante da partida. Como um encontro com Severo recebe interpretações diferentes nas duas partes?",
+      "answer": "Bibiana narra a primeira parte e Belonísia, a segunda. Ambas sentem tristeza e culpa. Bibiana busca vida melhor com Severo, mas lamenta deixar a família e a irmã. Belonísia considera a partida um erro e se culpa por não ter alertado a família. Bibiana interpreta o encontro entre a irmã e Severo como um beijo e se sente traída. Mais tarde, Belonísia apresenta o encontro como inocente. Sua impossibilidade de falar no momento ajuda a explicar por que a versão anterior prevaleceu e por que a mudança de narradora importa.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjBmNTQ0YTA2ZjIwNjk3OGYzMjFkODBlYTU3MmMzZDE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Duas narradoras de Torto arado",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2024,
+        "sourcePage": 1,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjBmNTQ0YTA2ZjIwNjk3OGYzMjFkODBlYTU3MmMzZDE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Duas narradoras de Torto arado",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Bibiana narra a primeira parte e Belonísia, a segunda. Ambas sentem tristeza e culpa. Bibiana busca vida melhor com Severo, mas lamenta deixar a família e a irmã. Belonísia considera a partida um erro e se culpa por não ter alertado a família."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Bibiana interpreta o encontro entre a irmã e Severo como um beijo e se sente traída. Mais tarde, Belonísia apresenta o encontro como inocente. Sua impossibilidade de falar no momento ajuda a explicar por que a versão anterior prevaleceu e por que a mudança de narradora importa."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjBmNTQ0YTA2ZjIwNjk3OGYzMjFkODBlYTU3MmMzZDE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2024-segunda-fase-lingua-portuguesa--2",
+      "examSourceKey": "uel-2024-segunda-fase-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare as cenas de Oswald de Andrade reproduzidas na página da questão."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que sentidos são atribuídos à família nos dois atos em função da classe social?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique uma característica modernista comum às cenas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Classe e família em O rei da vela Compare as cenas de Oswald de Andrade reproduzidas na página da questão. Que sentidos são atribuídos à família nos dois atos em função da classe social? Explique uma característica modernista comum às cenas.",
+      "answer": "No primeiro ato, a perspectiva de Abelardo I associa a respeitabilidade familiar à propriedade e a nega aos proletários. A aristocracia rural do outro ato preserva aparências e procura assegurar sua posição por alianças de interesse. A concepção de família expõe a hierarquia de classe. A sátira rompe com a idealização da família respeitável. Diálogo caricatural e choque entre posições desmascaram vínculos entre capital financeiro, aristocracia e exploração, numa crítica social característica da dramaturgia modernista do autor.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjBmNTQ0YTA2ZjIwNjk3OGYzMjFkODBlYTU3MmMzZDE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Classe e família em O rei da vela",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2024,
+        "sourcePage": 3,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjBmNTQ0YTA2ZjIwNjk3OGYzMjFkODBlYTU3MmMzZDE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Classe e família em O rei da vela",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No primeiro ato, a perspectiva de Abelardo I associa a respeitabilidade familiar à propriedade e a nega aos proletários. A aristocracia rural do outro ato preserva aparências e procura assegurar sua posição por alianças de interesse. A concepção de família expõe a hierarquia de classe."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A sátira rompe com a idealização da família respeitável. Diálogo caricatural e choque entre posições desmascaram vínculos entre capital financeiro, aristocracia e exploração, numa crítica social característica da dramaturgia modernista do autor."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjBmNTQ0YTA2ZjIwNjk3OGYzMjFkODBlYTU3MmMzZDE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2024-segunda-fase-lingua-portuguesa--3",
+      "examSourceKey": "uel-2024-segunda-fase-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise os dois diminutivos e a comparação implícita no trecho de Miguel Sanches Neto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que sentidos assumem poeirinha e escritorzinho?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique a figura de linguagem que aproxima o eu da poeira em uma grande estrada."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Diminutivos e metáfora em Chove sobre minha infância Analise os dois diminutivos e a comparação implícita no trecho de Miguel Sanches Neto. Que sentidos assumem poeirinha e escritorzinho? Explique a figura de linguagem que aproxima o eu da poeira em uma grande estrada.",
+      "answer": "Poeirinha acentua pequenez e insignificância. Escritorzinho deprecia o valor social atribuído à atividade de escrever no contraste com as pessoas consideradas úteis pelo meio do narrador. O sufixo não transmite necessariamente afeto. É uma metáfora: a proporção entre um grão de poeira e a extensão da estrada traduz como o sujeito vê a pouca importância atribuída à própria vida naquele universo de valores.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjBmNTQ0YTA2ZjIwNjk3OGYzMjFkODBlYTU3MmMzZDE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 5,
+      "metadata": {
+        "topic": "Diminutivos e metáfora em Chove sobre minha infância",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2024,
+        "sourcePage": 5,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjBmNTQ0YTA2ZjIwNjk3OGYzMjFkODBlYTU3MmMzZDE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Diminutivos e metáfora em Chove sobre minha infância",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Poeirinha acentua pequenez e insignificância. Escritorzinho deprecia o valor social atribuído à atividade de escrever no contraste com as pessoas consideradas úteis pelo meio do narrador. O sufixo não transmite necessariamente afeto."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "É uma metáfora: a proporção entre um grão de poeira e a extensão da estrada traduz como o sujeito vê a pouca importância atribuída à própria vida naquele universo de valores."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjBmNTQ0YTA2ZjIwNjk3OGYzMjFkODBlYTU3MmMzZDE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=6",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "uel-2024-segunda-fase-lingua-portuguesa--4",
+      "examSourceKey": "uel-2024-segunda-fase-lingua-portuguesa",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia os comentários da questão sobre reação a um assédio e sobre atendimento a mulheres idosas."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que pressuposto a pergunta iniciada por mas mobiliza quando indaga por que a vítima não falou logo?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Compare ruim e pior na segunda fala, gramatical e semanticamente."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Contraste e comparação em falas públicas Leia os comentários da questão sobre reação a um assédio e sobre atendimento a mulheres idosas. Que pressuposto a pergunta iniciada por mas mobiliza quando indaga por que a vítima não falou logo? Compare ruim e pior na segunda fala, gramatical e semanticamente.",
+      "answer": "O mas introduz objeção baseada na expectativa de que a vítima deveria denunciar imediatamente. Sua força depende desse discurso prévio, mesmo que não esteja explicitado na mesma frase. Pior é o comparativo sintético de superioridade de ruim na escala de qualidade negativa. A comparação destaca como uma dificuldade já presente no atendimento à mulher pobre se intensifica para a mulher negra, ligando desigualdade racial à condição social.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjBmNTQ0YTA2ZjIwNjk3OGYzMjFkODBlYTU3MmMzZDE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 7,
+      "metadata": {
+        "topic": "Contraste e comparação em falas públicas",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2024,
+        "sourcePage": 7,
+        "answerSourcePage": 8,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjBmNTQ0YTA2ZjIwNjk3OGYzMjFkODBlYTU3MmMzZDE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=8",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Contraste e comparação em falas públicas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O mas introduz objeção baseada na expectativa de que a vítima deveria denunciar imediatamente. Sua força depende desse discurso prévio, mesmo que não esteja explicitado na mesma frase."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Pior é o comparativo sintético de superioridade de ruim na escala de qualidade negativa. A comparação destaca como uma dificuldade já presente no atendimento à mulher pobre se intensifica para a mulher negra, ligando desigualdade racial à condição social."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjBmNTQ0YTA2ZjIwNjk3OGYzMjFkODBlYTU3MmMzZDE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=8",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

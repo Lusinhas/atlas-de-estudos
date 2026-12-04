@@ -1,0 +1,1104 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2014-segunda-fase-matematica",
+    "institutionSlug": "ufpr",
+    "year": 2014,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UFPR 2014 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://quantaaulas.com/estudar/ufpr/",
+    "answerUrl": null,
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+      "questionCount": 10,
+      "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2014/provas2fase/ps2014_matematica.pdf",
+      "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/",
+      "coverage": "Caderno completo de Matemática. As figuras necessárias estão descritas no enunciado.",
+      "mirrorFormat": "Reproduções do caderno disponibilizadas por questão; cada registro contém o endereço individual.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2014-segunda-fase-matematica--1",
+      "examSourceKey": "ufpr-2014-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sejam f(x) = x + 1 e g(x) = 2 sen x, para x real."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Esboce os gráficos de f e g."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre f ∘ g e g ∘ f e esboce os respectivos gráficos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Gráficos de funções compostas Sejam f(x) = x + 1 e g(x) = 2 sen x, para x real. Esboce os gráficos de f e g. Encontre f ∘ g e g ∘ f e esboce os respectivos gráficos.",
+      "answer": "a) Reta de inclinação 1 e senoide de amplitude 2. b) 2 sen x + 1 e 2 sen(x + 1).",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q001/",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2014/provas2fase/ps2014_matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q001/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Gráficos de funções compostas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Para f, ligue (−1, 0) a (0, 1). Para g, marque (0, 0), (π/2, 2), (π, 0), (3π/2, −2) e (2π, 0). Una-os com a curva do seno e repita-a com período 2π."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em f(g(x)) = 2 sen x + 1, desloque toda a senoide de g uma unidade para cima. Em g(f(x)) = 2 sen(x + 1), desloque-a uma unidade para a esquerda."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2014-segunda-fase-matematica--2",
+      "examSourceKey": "ufpr-2014-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As seis provas de uma disciplina têm pesos iguais. Nas quatro primeiras, a média de um aluno foi 8,7."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual será a média final se ele tirar 8,0 e 8,2 nas duas restantes?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual média nas duas restantes garante média final 9,0?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Média necessária para atingir uma meta As seis provas de uma disciplina têm pesos iguais. Nas quatro primeiras, a média de um aluno foi 8,7. Qual será a média final se ele tirar 8,0 e 8,2 nas duas restantes? Qual média nas duas restantes garante média final 9,0?",
+      "answer": "a) 8,5. b) 9,6.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q002/",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2014/provas2fase/ps2014_matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q002/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Média necessária para atingir uma meta",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As quatro primeiras somam 34,8. Com as duas últimas a soma é 51, e a média, 51/6 = 8,5."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A meta é um total de 54 pontos. Faltam 19,2, ou 9,6 por prova em média."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2014-segunda-fase-matematica--3",
+      "examSourceKey": "ufpr-2014-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma reta por P = (16, −3) tangencia em Q a circunferência de centro O = (0, 0) e raio r. O comprimento PQ é 12."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a distância de P a O."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule r."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tangente de comprimento conhecido Uma reta por P = (16, −3) tangencia em Q a circunferência de centro O = (0, 0) e raio r. O comprimento PQ é 12. Calcule a distância de P a O. Calcule r.",
+      "answer": "a) √265. b) 11.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q003/",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2014/provas2fase/ps2014_matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q003/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tangente de comprimento conhecido",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O quadrado da distância é 16² + (−3)² = 265."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O raio OQ é perpendicular a PQ. No triângulo retângulo OPQ, r² = 265 − 12² = 121."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2014-segunda-fase-matematica--4",
+      "examSourceKey": "ufpr-2014-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quantidades p, q e r satisfazem p + 2q + r = 3, 2p + 3r = 8 e p + 6q = 1."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine o determinante dos coeficientes."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Resolva o sistema."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Mistura modelada por três equações Quantidades p, q e r satisfazem p + 2q + r = 3, 2p + 3r = 8 e p + 6q = 1. Determine o determinante dos coeficientes. Resolva o sistema.",
+      "answer": "a) Zero. b) (p, q, r) = (1 − 6t, t, 2 + 4t).",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q004/",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2014/provas2fase/ps2014_matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q004/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "integração de conceitos avançados",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Mistura modelada por três equações",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As linhas são (1, 2, 1), (2, 0, 3) e (1, 6, 0). Pela primeira linha, o determinante é −18 + 6 + 12 = 0."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Fixe q = t. A última equação dá p = 1 − 6t e a primeira dá r = 2 + 4t. A segunda então vale para todo t real. Se a mistura só admitir quantidades não negativas, 0 ≤ t ≤ 1/6."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2014-segunda-fase-matematica--5",
+      "examSourceKey": "ufpr-2014-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cada uma das cinco posições de uma senha recebe de forma independente e equiprovável uma das cinco vogais. Repetições são permitidas."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quantas palavras de senha podem ser formadas?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual a chance de que a senha seja insegura, isto é, tenha ao menos um par de letras consecutivas iguais?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Senhas de cinco vogais Cada uma das cinco posições de uma senha recebe de forma independente e equiprovável uma das cinco vogais. Repetições são permitidas. Quantas palavras de senha podem ser formadas? Qual a chance de que a senha seja insegura, isto é, tenha ao menos um par de letras consecutivas iguais?",
+      "answer": "a) 3.125. b) 369/625, ou 59,04%.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q005/",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2014/provas2fase/ps2014_matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q005/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Senhas de cinco vogais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O produto das cinco escolhas em cada uma das cinco posições dá 5⁵ = 3.125."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Para evitar todo par igual há cinco escolhas iniciais e quatro em cada posição seguinte. O complemento tem probabilidade 1 − 5·4⁴/5⁵ = 369/625."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2014-segunda-fase-matematica--6",
+      "examSourceKey": "ufpr-2014-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um bloco retangular tem base quadrada de lado 4 e altura 8. Uma pirâmide tem base triangular equilátera de lado 8."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule o volume do bloco e a área da base da pirâmide."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que altura dá à pirâmide o mesmo volume do bloco?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Bloco e pirâmide com volumes iguais Um bloco retangular tem base quadrada de lado 4 e altura 8. Uma pirâmide tem base triangular equilátera de lado 8. Calcule o volume do bloco e a área da base da pirâmide. Que altura dá à pirâmide o mesmo volume do bloco?",
+      "answer": "a) Volume 128 e área 16√3. b) Altura 8√3.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q006/",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2014/provas2fase/ps2014_matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q006/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Bloco e pirâmide com volumes iguais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O bloco ocupa 4²·8 = 128 unidades cúbicas. A base triangular tem área 8²√3/4 = 16√3 unidades quadradas."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "De (16√3)h/3 = 128 resulta h = 24/√3 = 8√3."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2014-segunda-fase-matematica--7",
+      "examSourceKey": "ufpr-2014-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em uma circunferência de centro C e raio 2, E é o extremo esquerdo do diâmetro horizontal. O ponto B fica no primeiro quadrante em relação a C, e o arco superior de E a B mede 3π/2. D é a projeção perpendicular de B sobre esse diâmetro."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual é a medida de BD?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a área limitada pelo arco superior EB, pelo segmento BD e pelo segmento DE."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Arco e região limitada por uma perpendicular Em uma circunferência de centro C e raio 2, E é o extremo esquerdo do diâmetro horizontal. O ponto B fica no primeiro quadrante em relação a C, e o arco superior de E a B mede 3π/2. D é a projeção perpendicular de B sobre esse diâmetro. Qual é a medida de BD? Calcule a área limitada pelo arco superior EB, pelo segmento BD e pelo segmento DE.",
+      "answer": "a) √2. b) 3π/2 + 1.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q007/",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2014/provas2fase/ps2014_matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q007/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Arco e região limitada por uma perpendicular",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O arco corresponde a um ângulo central de (3π/2)/2 = 3π/4. O raio CB faz π/4 com o semieixo horizontal positivo, logo BD = 2 sen(π/4) = √2."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Some o setor ECB, de área (1/2)·2²·3π/4, ao triângulo BCD. Seus catetos CD e BD medem √2, dando área 1."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2014-segunda-fase-matematica--8",
+      "examSourceKey": "ufpr-2014-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o número z₀ = 4i + 13/(2 + 3i)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine as partes real e imaginária de z₀."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre os coeficientes reais a e b para que z = 1 − i satisfaça z² + az + b = 0."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cálculo e raízes complexas Considere o número z₀ = 4i + 13/(2 + 3i). Determine as partes real e imaginária de z₀. Encontre os coeficientes reais a e b para que z = 1 − i satisfaça z² + az + b = 0.",
+      "answer": "a) Parte real 2, parte imaginária 1. b) a = −2 e b = 2 para coeficientes reais.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q008/",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 8,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2014/provas2fase/ps2014_matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q008/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cálculo e raízes complexas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Racionalize a fração pelo conjugado: 13/(2 + 3i) = 2 − 3i. Ao somar 4i, resulta 2 + i."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A raiz conjugada é 1 + i. A soma das raízes vale 2 e o produto vale 2. Por Viète o polinômio é z² − 2z + 2."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2014-segunda-fase-matematica--9",
+      "examSourceKey": "ufpr-2014-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A reta r passa pelos pontos do gráfico de y = 10ˣ de ordenadas 1 e 2. Adote log₁₀2 ≈ 0,3."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine a equação aproximada de r."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Use r no trecho entre os dois pontos para estimar 10 elevado a 0,06 e o logaritmo decimal de 1,7."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Aproximação por uma secante A reta r passa pelos pontos do gráfico de y = 10ˣ de ordenadas 1 e 2. Adote log₁₀2 ≈ 0,3. Determine a equação aproximada de r. Use r no trecho entre os dois pontos para estimar 10 elevado a 0,06 e o logaritmo decimal de 1,7.",
+      "answer": "a) y ≈ 1 + (10/3)x. b) 10^(0,06) ≈ 1,2 e log₁₀1,7 ≈ 0,21.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q009/",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2014/provas2fase/ps2014_matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q009/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Aproximação por uma secante",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os pontos são (0, 1) e (log₁₀2, 2). Logo o coeficiente angular é 1/log₁₀2 ≈ 10/3."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Substitua x = 0,06 na reta: y ≈ 1,2. Faça depois y = 1,7 e isole x ≈ (3/10)·0,7 = 0,21."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2014-segunda-fase-matematica--10",
+      "examSourceKey": "ufpr-2014-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O n-ésimo ponto de uma sequência, com n inteiro positivo, é Pₙ = (3 + 4/n, 2n²/(n² + 1))."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule os quatro primeiros pontos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "De qual ponto a sequência se aproxima?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Convergência de pontos no plano O n-ésimo ponto de uma sequência, com n inteiro positivo, é Pₙ = (3 + 4/n, 2n²/(n² + 1)). Calcule os quatro primeiros pontos. De qual ponto a sequência se aproxima?",
+      "answer": "a) (7, 1), (5, 8/5), (13/3, 9/5) e (4, 32/17). b) (3, 2).",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q010/",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2014/provas2fase/ps2014_matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2014-2fase-prova-matematica-mat-q010/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Convergência de pontos no plano",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Insira 1, 2, 3 e 4 nas expressões. As abscissas são 7, 5, 13/3 e 4, e as ordenadas são 1, 8/5, 18/10 e 32/17."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "4/n tende a zero. Dividindo a segunda coordenada por n² no numerador e denominador, obtém-se 2/(1 + 1/n²), que tende a 2."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    }
+  ]
+}

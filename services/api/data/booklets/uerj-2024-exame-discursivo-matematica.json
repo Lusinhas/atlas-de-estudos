@@ -1,0 +1,742 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2024-exame-discursivo-matematica",
+    "institutionSlug": "uerj",
+    "year": 2024,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UERJ 2024 · Exame Discursivo · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica_retificado.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+      "questionCount": 10,
+      "coverage": "Todas as dez questões numeradas do caderno, com redação independente, dados matemáticos preservados e resoluções do Atlas conferidas com o padrão da UERJ.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2024-discursivo-matematica-01",
+      "examSourceKey": "uerj-2024-exame-discursivo-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O gráfico da prova sobre mortes violentas de pessoas LGBTQIA+ no Brasil em 2021 apresenta, de janeiro a dezembro, as contagens 30, 25, 25, 35, 25, 25, 20, 35, 25, 25, 15 e 15. Calcule a média mensal."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Média mensal de uma série histórica O gráfico da prova sobre mortes violentas de pessoas LGBTQIA+ no Brasil em 2021 apresenta, de janeiro a dezembro, as contagens 30, 25, 25, 35, 25, 25, 20, 35, 25, 25, 15 e 15. Calcule a média mensal.",
+      "answer": "25 mortes por mês.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Média mensal de uma série histórica",
+        "institution": "UERJ",
+        "edition": 2024,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Somando as seis primeiras contagens, obtêm-se 165; as seis últimas totalizam 135. O total anual registrado no gráfico é 300."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como a série fornece doze observações mensais, a média aritmética é \\(300/12=25\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Média mensal de uma série histórica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-matematica-02",
+      "examSourceKey": "uerj-2024-exame-discursivo-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em cada porção de 100 g, as quantidades de proteínas, carboidratos e gorduras, nessa ordem e em gramas, são: pão (8, 60, 4), fruta (0, 20, 0) e iogurte (4, 2, 3). Encontre a quantidade de porções de cada um que totaliza 16 g de proteínas, 124 g de carboidratos e 10 g de gorduras."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Composição de uma mistura por sistema linear Em cada porção de 100 g, as quantidades de proteínas, carboidratos e gorduras, nessa ordem e em gramas, são: pão (8, 60, 4), fruta (0, 20, 0) e iogurte (4, 2, 3). Encontre a quantidade de porções de cada um que totaliza 16 g de proteínas, 124 g de carboidratos e 10 g de gorduras.",
+      "answer": "1 porção de pão, 3 de fruta e 2 de iogurte.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Composição de uma mistura por sistema linear",
+        "institution": "UERJ",
+        "edition": 2024,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Chamando as quantidades de \\(p,f,i\\), as equações das proteínas e gorduras são \\(8p+4i=16\\) e \\(4p+3i=10\\). A primeira dá \\(i=4-2p\\); substituindo na segunda, encontra-se \\(p=1\\) e \\(i=2\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nos carboidratos, \\(60+20f+4=124\\). Portanto \\(f=3\\), completando a mistura pedida."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Composição de uma mistura por sistema linear",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-matematica-03",
+      "examSourceKey": "uerj-2024-exame-discursivo-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em uma circunferência de raio 6 m inscreve-se um hexágono regular. Qual a área da região entre um de seus lados e o menor arco que liga as extremidades desse lado?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Segmento circular de um hexágono inscrito Em uma circunferência de raio 6 m inscreve-se um hexágono regular. Qual a área da região entre um de seus lados e o menor arco que liga as extremidades desse lado?",
+      "answer": "\\(6\\pi-9\\sqrt3\\) m².",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Segmento circular de um hexágono inscrito",
+        "institution": "UERJ",
+        "edition": 2024,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os seis lados subtendem ângulos centrais de 60°. O setor correspondente ocupa um sexto de \\(36\\pi\\) m², portanto \\(6\\pi\\) m²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os dois raios e o lado do hexágono delimitam um equilátero de lado 6 e área \\(6^2\\sqrt3/4=9\\sqrt3\\) m². Subtraia essa área da do setor."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Segmento circular de um hexágono inscrito",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-matematica-04",
+      "examSourceKey": "uerj-2024-exame-discursivo-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O centro de uma roda de pás está 7 m acima de um piso horizontal, e cada pá tem 4 m do centro até a extremidade. O ângulo da pá é medido no sentido anti-horário a partir da horizontal positiva. A que altura do piso fica a extremidade a 120°?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Altura da ponta de uma pá O centro de uma roda de pás está 7 m acima de um piso horizontal, e cada pá tem 4 m do centro até a extremidade. O ângulo da pá é medido no sentido anti-horário a partir da horizontal positiva. A que altura do piso fica a extremidade a 120°?",
+      "answer": "\\(7+2\\sqrt3\\) m.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Altura da ponta de uma pá",
+        "institution": "UERJ",
+        "edition": 2024,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A projeção vertical da pá é \\(4\\sin120°=4\\sin60°=2\\sqrt3\\) m, positiva nesse quadrante."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Some o deslocamento vertical à altura fixa de 7 m do centro."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Altura da ponta de uma pá",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-matematica-05",
+      "examSourceKey": "uerj-2024-exame-discursivo-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Aplica-se R$ 2.000,00 a juros simples de 12% ao ano por cinco anos. Ao montante resgatado acrescenta-se uma quantia e o total é reinvestido, por dois anos, a juros compostos de 10% ao ano. Sabendo que apenas os juros dessa segunda aplicação somaram R$ 1.050,00, calcule a quantia acrescentada."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dois regimes de juros Aplica-se R$ 2.000,00 a juros simples de 12% ao ano por cinco anos. Ao montante resgatado acrescenta-se uma quantia e o total é reinvestido, por dois anos, a juros compostos de 10% ao ano. Sabendo que apenas os juros dessa segunda aplicação somaram R$ 1.050,00, calcule a quantia acrescentada.",
+      "answer": "R$ 1.800,00.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Dois regimes de juros",
+        "institution": "UERJ",
+        "edition": 2024,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira aplicação rende \\(2\\,000\\cdot0{,}12\\cdot5=1\\,200\\) reais, de modo que o resgate é R$ 3.200,00."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na segunda aplicação, os juros representam \\(1{,}1^2-1=0{,}21\\) do capital. Esse capital é \\(1\\,050/0{,}21=5\\,000\\) reais. Acrescentaram-se \\(5\\,000-3\\,200=1\\,800\\) reais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Dois regimes de juros",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-matematica-06",
+      "examSourceKey": "uerj-2024-exame-discursivo-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um polinômio admite as escritas \\(P(x)=2x^3-3x^2-11x+6=(x-3)(2x^2+3x-2)\\). Determine suas raízes e o conjunto de valores reais para os quais \\(P(x)\\ge0\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Raízes e intervalos não negativos Um polinômio admite as escritas \\(P(x)=2x^3-3x^2-11x+6=(x-3)(2x^2+3x-2)\\). Determine suas raízes e o conjunto de valores reais para os quais \\(P(x)\\ge0\\).",
+      "answer": "Raízes \\(-2,1/2,3\\); conjunto \\([-2,1/2]\\cup[3,+\\infty)\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Raízes e intervalos não negativos",
+        "institution": "UERJ",
+        "edition": 2024,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "originalNumber": 6,
+        "sourcePage": 8,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O quadrático é \\((2x-1)(x+2)\\), portanto os três fatores lineares fornecem as raízes −2, 1/2 e 3."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Acima de 3, os três fatores são positivos. O sinal muda a cada raiz simples. A condição não estrita inclui as raízes nos extremos dos dois intervalos não negativos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Raízes e intervalos não negativos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-matematica-07",
+      "examSourceKey": "uerj-2024-exame-discursivo-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um contador acumulado segue o modelo \\(y=46-k\\cdot3^{-0{,}1x}\\), para \\(0\\le x<20\\), com \\(x\\) em horas. No início, o contador marca 1. Qual é o parâmetro positivo \\(k\\) e em quantas horas o valor alcança 31?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Parâmetro inicial e tempo em uma exponencial Um contador acumulado segue o modelo \\(y=46-k\\cdot3^{-0{,}1x}\\), para \\(0\\le x<20\\), com \\(x\\) em horas. No início, o contador marca 1. Qual é o parâmetro positivo \\(k\\) e em quantas horas o valor alcança 31?",
+      "answer": "\\(k=45\\); 10 horas.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Parâmetro inicial e tempo em uma exponencial",
+        "institution": "UERJ",
+        "edition": 2024,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "originalNumber": 7,
+        "sourcePage": 9,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em \\(x=0\\), o fator exponencial vale 1. Logo \\(1=46-k\\), o que dá \\(k=45\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Quando o contador chega a 31, resta \\(3^{-0{,}1x}=(46-31)/45=1/3=3^{-1}\\). A igualdade dos expoentes fornece \\(x=10\\), dentro do intervalo do modelo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Parâmetro inicial e tempo em uma exponencial",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-matematica-08",
+      "examSourceKey": "uerj-2024-exame-discursivo-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um tronco de cone circular reto tem raios das bases de 1 dm e 2 dm e altura de 3 dm. Determine seu volume usando \\(\\pi=22/7\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volume de um tronco de cone Um tronco de cone circular reto tem raios das bases de 1 dm e 2 dm e altura de 3 dm. Determine seu volume usando \\(\\pi=22/7\\).",
+      "answer": "22 dm³, equivalentes a 22 L.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Volume de um tronco de cone",
+        "institution": "UERJ",
+        "edition": 2024,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "originalNumber": 8,
+        "sourcePage": 10,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A fórmula do tronco é \\(V=\\pi h(R^2+Rr+r^2)/3\\). Para os raios dados, a soma é \\(4+2+1=7\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Por isso \\(V=7\\pi=22\\) dm³. Também se pode obtê-lo subtraindo do cone de altura 6 dm o cone semelhante de altura 3 dm."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Volume de um tronco de cone",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-matematica-09",
+      "examSourceKey": "uerj-2024-exame-discursivo-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um recipiente de 1 L começa vazio. A cada etapa acrescenta-se metade da quantidade de água que ainda cabe, inclusive na primeira. Determine o menor número de etapas necessárias para ultrapassar 95% da capacidade. Se usar logaritmos, adote log₁₀2 ≈ 0,3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Limite de preenchimento Um recipiente de 1 L começa vazio. A cada etapa acrescenta-se metade da quantidade de água que ainda cabe, inclusive na primeira. Determine o menor número de etapas necessárias para ultrapassar 95% da capacidade. Se usar logaritmos, adote log₁₀2 ≈ 0,3.",
+      "answer": "5 etapas.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Limite de preenchimento",
+        "institution": "UERJ",
+        "edition": 2024,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "originalNumber": 9,
+        "sourcePage": 11,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A parte vazia é dividida por dois a cada etapa. Após \\(n\\) etapas, falta \\(2^{-n}\\) da capacidade. Para ultrapassar 95%, pede-se \\(2^{-n}<0{,}05\\), isto é, \\(2^n>20\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como \\(2^4=16\\) e \\(2^5=32\\), a primeira etapa que atende à condição é a quinta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Limite de preenchimento",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-matematica-10",
+      "examSourceKey": "uerj-2024-exame-discursivo-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quatro participantes escolhem, cada um independentemente e com a mesma chance, um inteiro de 1 a 5. Haverá duas pessoas premiadas já na primeira rodada se exatamente duas escolherem o mesmo número, enquanto as outras duas escolherem números distintos entre si e do par. Qual a probabilidade desse resultado?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Exatamente um par no sorteio Quatro participantes escolhem, cada um independentemente e com a mesma chance, um inteiro de 1 a 5. Haverá duas pessoas premiadas já na primeira rodada se exatamente duas escolherem o mesmo número, enquanto as outras duas escolherem números distintos entre si e do par. Qual a probabilidade desse resultado?",
+      "answer": "\\(72/125\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Exatamente um par no sorteio",
+        "institution": "UERJ",
+        "edition": 2024,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "originalNumber": 10,
+        "sourcePage": 12,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Há \\(5^4=625\\) escolhas ordenadas. Os dois integrantes do par podem ser escolhidos de \\(\\binom42=6\\) maneiras. Há 5 opções para o número do par, 4 para a terceira pessoa e 3 para a quarta."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Contam-se \\(6\\cdot5\\cdot4\\cdot3=360\\) casos favoráveis sem repetição. A probabilidade é \\(360/625=72/125\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Exatamente um par no sorteio",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

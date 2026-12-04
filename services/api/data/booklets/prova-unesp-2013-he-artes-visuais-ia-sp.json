@@ -1,0 +1,353 @@
+{
+  "exam": {
+    "sourceKey": "prova-unesp-2013-he-artes-visuais-ia-sp",
+    "institutionSlug": "unesp",
+    "year": 2013,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Visuais · IA/São Paulo",
+    "kind": "vestibular",
+    "title": "Unesp · 2013 · Habilidades específicas · Artes Visuais · IA/São Paulo",
+    "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/blav---2013.pdf",
+    "answerUrl": null,
+    "questionCount": 4,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "unesp-2013-he-artes-visuais-ia-sp",
+      "label": "Habilidades específicas · Artes Visuais · IA/São Paulo",
+      "wholeOnly": false,
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "applicationDate": "2012-12-11",
+      "course": "Bacharelado e Licenciatura em Artes Visuais",
+      "campus": "Instituto de Artes, São Paulo",
+      "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "sourceIndexUrl": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "officialDocument": "Caderno 009 de Artes Visuais",
+      "sourceSha256": "01a08cd6eb9a8b00342abb7127e06632c454c5b49e568cf6729679ca4fcbb3c5",
+      "pageCount": 6,
+      "coverage": "Todas as questões deste caderno; obras, imagens, excertos e matrizes visuais identificados por página no PDF.",
+      "answerProvenance": "Resoluções e exemplos de trabalho elaborados pelo Atlas, sem simular espelho de correção da banca."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unesp-2013-he-artes-visuais-ia-sp--1",
+      "examSourceKey": "prova-unesp-2013-he-artes-visuais-ia-sp",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Para responder, consulte o texto e as opções da questão 1 no caderno original, página 2."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione os dez artistas numerados às obras da segunda coluna. Registre os números dos autores seguindo a ordem dos títulos da prova."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Artistas, de 1 a 10: Candido Portinari, Victor Brecheret, Tarsila do Amaral, Anita Malfatti, Hélio Oiticica, Alfredo Volpi, Emiliano Di Cavalcanti, Lasar Segall, Lygia Clark e Flávio de Carvalho. Os títulos aparecem no PDF."
+        }
+      ],
+      "choices": [],
+      "answer": "9, 4, 5, 2, 6, 10, 3, 7, 1, 8.",
+      "page": 2,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/blav---2013.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2012-12-11",
+        "edition": 2013,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "01",
+        "sourcePage": 2,
+        "printedPage": 3,
+        "topic": "Artistas e obras brasileiras do século XX",
+        "openResponse": false,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Associação ou identificação editorial baseada na página de prova; sem chave oficial publicada.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Artistas e obras brasileiras do século XX Relacione os dez artistas numerados às obras da segunda coluna. Registre os números dos autores seguindo a ordem dos títulos da prova.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Bichos é a série articulada de Lygia Clark (9). A Boba é de Anita Malfatti (4); o Parangolé Capa 30 pertence à pesquisa de Hélio Oiticica (5). O Monumento às Bandeiras é de Brecheret (2), e Mastros é de Volpi (6)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Experiência n.º 2 é a intervenção de Flávio de Carvalho (10). Abaporu é de Tarsila (3); Cinco Moças de Guaratinguetá é de Di Cavalcanti (7). Retirantes é de Portinari (1) e Navio de Emigrantes, de Segall (8)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Artistas e obras brasileiras do século XX",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2013-he-artes-visuais-ia-sp--2",
+      "examSourceKey": "prova-unesp-2013-he-artes-visuais-ia-sp",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Selecione cinco artistas do século XX reconhecidos pela história da arte para apresentar tendências modernistas, pós-modernistas ou contemporâneas. Escolha um deles, identifique a tendência e comente sua produção."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": "Resposta aberta. Uma seleção possível reúne Tarsila do Amaral, Marcel Duchamp, Lygia Clark, Hélio Oiticica e Cildo Meireles.",
+      "page": 3,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/blav---2013.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2012-12-11",
+        "edition": 2013,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "02",
+        "sourcePage": 3,
+        "printedPage": 4,
+        "topic": "Seleção comentada de artistas",
+        "openResponse": true,
+        "sourceMaterialRequired": false,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Seleção comentada de artistas Selecione cinco artistas do século XX reconhecidos pela história da arte para apresentar tendências modernistas, pós-modernistas ou contemporâneas. Escolha um deles, identifique a tendência e comente sua produção.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A seleção permite comparar a pintura modernista de Tarsila, os deslocamentos de objetos por Duchamp, a participação corporal em Clark e Oiticica e a investigação dos circuitos sociais em Meireles."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Eu destacaria Lygia Clark e o neoconcretismo. Nos Bichos, chapas ligadas por dobradiças permitem várias configurações; o gesto de quem manuseia tem consequências concretas para a forma e substitui o ponto de vista fixo do observador."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Seleção comentada de artistas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2013-he-artes-visuais-ia-sp--3",
+      "examSourceKey": "prova-unesp-2013-he-artes-visuais-ia-sp",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe a grafite dois objetos interpenetrados, cuidando de construção, linha, composição e grafismo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": "Produção gráfica aberta a grafite.",
+      "page": 4,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/blav---2013.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2012-12-11",
+        "edition": 2013,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "03",
+        "sourcePage": 4,
+        "printedPage": 5,
+        "topic": "Interpenetração de dois objetos",
+        "openResponse": true,
+        "sourceMaterialRequired": false,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Interpenetração de dois objetos Desenhe a grafite dois objetos interpenetrados, cuidando de construção, linha, composição e grafismo.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um exemplo é um funil que entra por uma abertura lateral de uma caixa de madeira e reaparece do outro lado. Marque primeiro os eixos e a perspectiva da caixa; interrompa o contorno do tubo justamente nos trechos escondidos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Use linha mais forte na borda em primeiro plano e hachuras de direções diferentes para distinguir metal e madeira. O ponto de entrada e o de saída devem ser geometricamente compatíveis."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Interpenetração de dois objetos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2013-he-artes-visuais-ia-sp--4",
+      "examSourceKey": "prova-unesp-2013-he-artes-visuais-ia-sp",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com lápis de cor e grafite, represente um homem invisível usando as três cores primárias solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": "Produção gráfica aberta com as três primárias.",
+      "page": 5,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/blav---2013.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2012-12-11",
+        "edition": 2013,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "04",
+        "sourcePage": 5,
+        "printedPage": 6,
+        "topic": "Figura invisível com cores primárias",
+        "openResponse": true,
+        "sourceMaterialRequired": false,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Figura invisível com cores primárias Com lápis de cor e grafite, represente um homem invisível usando as três cores primárias solicitadas.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma cadeira amarela cede sob um peso; um casaco azul acompanha um ombro e uma manga, mas deixa vazia a região entre gola e chapéu vermelho. Mostre no assento e no tecido a pressão desse corpo ausente."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Planeje os intervalos de papel sem cor para que sejam lidos como partes ocupadas por alguém invisível. O grafite pode construir as dobras e a perspectiva sem introduzir uma quarta cor no conjunto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Figura invisível com cores primárias",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

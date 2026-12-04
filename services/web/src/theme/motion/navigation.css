@@ -1,0 +1,65 @@
+html {
+  view-transition-name: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+  ::view-transition {
+    pointer-events: none;
+  }
+  .heroWords {
+    animation: arrive 360ms var(--ease) both;
+  }
+  .posterSheet .art {
+    animation: illustration 450ms var(--ease) both;
+  }
+  @keyframes arrive {
+    from {
+      opacity: 0;
+      transform: translateY(9px);
+    }
+  }
+  @keyframes illustration {
+    from {
+      opacity: 0;
+      transform: translateY(9px) rotate(-2deg);
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none;
+  }
+}
+
+main:focus {
+  outline: none;
+}
+
+main[aria-busy="true"]::before {
+  position: fixed;
+  z-index: 45;
+  inset: 0 0 auto;
+  height: 3px;
+  content: "";
+  background: #a6ddff;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  main[aria-busy="true"]::before {
+    transform-origin: left;
+    animation: loading 1.2s ease-in-out infinite alternate;
+  }
+
+  @keyframes loading {
+    from {
+      transform: scaleX(0.12);
+    }
+    to {
+      transform: scaleX(0.93);
+    }
+  }
+}

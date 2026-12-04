@@ -1,0 +1,536 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2019-segunda-fase-filosofia",
+    "institutionSlug": "ufpr",
+    "year": 2019,
+    "phase": "2ª fase",
+    "booklet": "Filosofia",
+    "kind": "vestibular",
+    "title": "UFPR · 2019 · 2ª fase · Filosofia",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/007-filosofia.pdf",
+    "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=7",
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+      "totalOriginal": 7,
+      "originalQuestionCount": 7,
+      "pageCount": 5,
+      "sourceSha256": "25c797fa5bca20822f318e327900a8dbda5630b78a77caeb4c73ed7a11ffb4c6",
+      "questionCount": 7,
+      "includedNumbers": [1, 2, 3, 4, 5, 6, 7]
+    },
+    "questionCount": 7
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-filosofia--1",
+      "examSourceKey": "ufpr-2019-segunda-fase-filosofia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que tarefa Sócrates afirma cumprir na defesa perante os atenienses? Explique se aceitaria abandoná-la, como o trecho mostra isso e em que condição seus ensinamentos seriam nocivos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 1, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/007-filosofia.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "O compromisso de Sócrates Que tarefa Sócrates afirma cumprir na defesa perante os atenienses? Explique se aceitaria abandoná-la, como o trecho mostra isso e em que condição seus ensinamentos seriam nocivos.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/007-filosofia.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O compromisso de Sócrates",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ele procura convencer os cidadãos a cultivar a virtude e cuidar da alma, em vez de fazer da riqueza o bem principal. Afirma que continuaria a agir assim mesmo diante de repetidas condenações à morte. Seus ensinamentos seriam nocivos se o cuidado com a virtude realmente corrompesse os jovens, hipótese levantada para expor a fragilidade da acusação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=7",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-filosofia--2",
+      "examSourceKey": "ufpr-2019-segunda-fase-filosofia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ao comparar a crença em filhos de deuses com a crença em filhos de animais, de que acusação Sócrates tenta se defender? Por que a trata como um enigma?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 2, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/007-filosofia.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "As acusações de Meleto Ao comparar a crença em filhos de deuses com a crença em filhos de animais, de que acusação Sócrates tenta se defender? Por que a trata como um enigma?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/007-filosofia.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "As acusações de Meleto",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Meleto o apresenta como alguém que não acredita nos deuses, mas também o acusa de admitir seres ou manifestações divinas. Sócrates mostra que aceitar coisas divinas implica admitir alguma divindade, assim como admitir descendentes pressupõe seus progenitores. O enigma está em atribuir ao mesmo homem crenças incompatíveis."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=7",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-filosofia--3",
+      "examSourceKey": "ufpr-2019-segunda-fase-filosofia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique a diferença entre menoridade e esclarecimento em Kant. Em que sentido alguém pode ser responsável por continuar na menoridade?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 3, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/007-filosofia.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "Menoridade e esclarecimento Explique a diferença entre menoridade e esclarecimento em Kant. Em que sentido alguém pode ser responsável por continuar na menoridade?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/007-filosofia.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Menoridade e esclarecimento",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Menoridade é depender da direção de outra pessoa para usar o próprio entendimento. Esclarecer-se é sair dessa dependência. A responsabilidade existe quando a capacidade de pensar está presente, mas faltam coragem e disposição para exercê-la; não se deve confundir essa recusa com incapacidade intelectual."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=7",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-filosofia--4",
+      "examSourceKey": "ufpr-2019-segunda-fase-filosofia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como Kant concilia sua defesa da autonomia intelectual com a exigência de que o cidadão cumpra as leis?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 4, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/007-filosofia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "Obedecer e raciocinar Como Kant concilia sua defesa da autonomia intelectual com a exigência de que o cidadão cumpra as leis?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/007-filosofia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Obedecer e raciocinar",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ele distingue o uso da razão no desempenho de um encargo e o uso público que alguém faz dela ao dirigir-se aos leitores. O cidadão pode cumprir uma obrigação enquanto, como autor, contesta racionalmente sua conveniência e propõe reformas. A disciplina do cargo não exige silêncio no debate público."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=7",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-filosofia--5",
+      "examSourceKey": "ufpr-2019-segunda-fase-filosofia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Defina a ideia foucaultiana de corpo dócil e explique como a disciplina o produz."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 5, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/007-filosofia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "O corpo dócil Defina a ideia foucaultiana de corpo dócil e explique como a disciplina o produz.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/007-filosofia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O corpo dócil",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dócil é o corpo que pode ser treinado, utilizado e transformado. Horários, exercícios, distribuição espacial e vigilância decompõem suas atividades em gestos controláveis. Essas técnicas ampliam sua habilidade e utilidade, mas convertem essa capacidade em maior sujeição às normas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=7",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 8
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-filosofia--6",
+      "examSourceKey": "ufpr-2019-segunda-fase-filosofia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em Vigiar e punir, o que significa falar em microfísica do poder? Dê três exemplos de instituições em que ela opera."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 6, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/007-filosofia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "Microfísica do poder Em Vigiar e punir, o que significa falar em microfísica do poder? Dê três exemplos de instituições em que ela opera.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/007-filosofia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Microfísica do poder",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O foco são as pequenas técnicas pelas quais o poder alcança gestos e comportamentos cotidianos, em vez de se limitar aos atos do governo central. Escolas, hospitais e prisões empregam distribuição de pessoas, exames e supervisão para observar, classificar e corrigir condutas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=7",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 9
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-filosofia--7",
+      "examSourceKey": "ufpr-2019-segunda-fase-filosofia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual conceito se aproxima mais da conduta socrática narrada na Defesa: o esclarecimento kantiano ou a docilidade disciplinar analisada por Foucault? Apresente duas razões."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 7, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/007-filosofia.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        }
+      ],
+      "searchText": "Sócrates diante de Kant e de Foucault Qual conceito se aproxima mais da conduta socrática narrada na Defesa: o esclarecimento kantiano ou a docilidade disciplinar analisada por Foucault? Apresente duas razões.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/007-filosofia.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Sócrates diante de Kant e de Foucault",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A aproximação mais forte é com o esclarecimento. Primeiro, Sócrates usa seu próprio juízo para examinar o que os cidadãos tomam por certo. Segundo, sustenta publicamente suas razões mesmo sob ameaça de condenação, em vez de ajustar o pensamento ao comportamento exigido pelo tribunal. Isso o distancia do ideal de um corpo treinado para obedecer."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=7",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 10
+      }
+    }
+  ]
+}

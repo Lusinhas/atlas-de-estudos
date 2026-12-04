@@ -1,0 +1,1726 @@
+{
+  "exam": {
+    "sourceKey": "uem-2021-verao-especifica-historia",
+    "institutionSlug": "uem",
+    "year": 2021,
+    "phase": "Prova única",
+    "booklet": "Verão · Conhecimentos específicos · História",
+    "title": "UEM · 2021 · Conhecimentos específicos · História",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "totalOriginal": 50,
+      "includedNumbers": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40],
+      "questionCount": 10,
+      "nativeCoverage": "Bloco integral de uma disciplina de conhecimentos específicos, com 10 números próprios e posições conforme o curso. Não constitui prova de 50 questões sozinho.",
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito definitivo da CVU",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+      "sourceSha256": "db7c9e949f706f92d467db9b993b77d72ad7e604bd45d38f26950b2430f635a8",
+      "coverage": "Bloco integral de uma disciplina de conhecimentos específicos, com 10 números próprios e posições conforme o curso. Não constitui prova de 50 questões sozinho.",
+      "courseManual": "https://www.vestibular.uem.br/manuais/manual_candidato_27.pdf#page=25",
+      "sectionSize": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2021-verao-especifica-historia--31",
+      "examSourceKey": "uem-2021-verao-especifica-historia",
+      "number": 31,
+      "code": "31/41",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique as proposições sobre a pólis, a literatura, a religião e as instituições gregas. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em Atenas, além de centro de trocas, culto e administração, a cidade constituía uma comunidade em que os cidadãos deliberavam."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Aquiles figura na narrativa homérica da guerra de Troia conhecida como Ilíada."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Clístenes teria acabado com a democracia ao derrubar um governante escolhido pelo Areópago e instalar Péricles."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os deuses gregos tinham traços e paixões humanos, embora imortais e capazes de interferir na vida dos mortais."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Entre os autores das principais tragédias estariam Ésquilo, Sófocles, Eurípides e Aristófanes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Vida pública e cultura gregas Identifique as proposições sobre a pólis, a literatura, a religião e as instituições gregas. Em Atenas, além de centro de trocas, culto e administração, a cidade constituía uma comunidade em que os cidadãos deliberavam. Aquiles figura na narrativa homérica da guerra de Troia conhecida como Ilíada. Clístenes teria acabado com a democracia ao derrubar um governante escolhido pelo Areópago e instalar Péricles. Os deuses gregos tinham traços e paixões humanos, embora imortais e capazes de interferir na vida dos mortais. Entre os autores das principais tragédias estariam Ésquilo, Sófocles, Eurípides e Aristófanes.",
+      "answer": "27 no gabarito definitivo (01 + 02 + 08 + 16). A classificação literal de Aristófanes como tragediógrafo levaria a 11.",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+      "page": 36,
+      "metadata": {
+        "originalNumber": 31,
+        "originalFormat": "Somatória",
+        "sourcePage": 36,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "alternateOriginalNumber": 41,
+        "officialDiscrepancy": "Aristófanes é comediógrafo, embora o gabarito aceite 16.",
+        "editorialSum": 11,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Vida pública e cultura gregas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Essa dimensão política distinguia a pólis de um simples assentamento; a cidadania, contudo, era restrita."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A cólera do guerreiro e suas consequências organizam o enredo dessa epopeia."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Suas reformas ampliaram as bases da participação ateniense; não constituíram uma deposição que instalou Péricles."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As narrativas apresentam divindades antropomórficas em conflitos, alianças e intervenções."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Aceita pela CVU com ressalva. Os três primeiros são tragediógrafos. Aristófanes, autor de As nuvens, é comediógrafo, o que torna inexata a enumeração aceita no gabarito."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2021-verao-especifica-historia--32",
+      "examSourceKey": "uem-2021-verao-especifica-historia",
+      "number": 32,
+      "code": "32/42",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine diferenças regionais e mudanças nas relações feudais. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O domínio muçulmano sobre partes da Península Ibérica entre os séculos VIII e XV contribuiu para particularidades da região."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O feudalismo variou no espaço e no tempo, inclusive com o desenvolvimento de cidades, artesanato e comércio."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em termos gerais, predominava a produção para consumo local, com circulação mais restrita de moedas e mercadorias."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Uma expansão agrícola no século XIV teria criado as condições para organizar as Cruzadas rumo a Jerusalém."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dom Quixote teria sido escrito no fim da Idade Média para glorificar os valores cavaleirescos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Economia e diversidade na Europa medieval Examine diferenças regionais e mudanças nas relações feudais. O domínio muçulmano sobre partes da Península Ibérica entre os séculos VIII e XV contribuiu para particularidades da região. O feudalismo variou no espaço e no tempo, inclusive com o desenvolvimento de cidades, artesanato e comércio. Em termos gerais, predominava a produção para consumo local, com circulação mais restrita de moedas e mercadorias. Uma expansão agrícola no século XIV teria criado as condições para organizar as Cruzadas rumo a Jerusalém. Dom Quixote teria sido escrito no fim da Idade Média para glorificar os valores cavaleirescos.",
+      "answer": "07 (01 + 02 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+      "page": 36,
+      "metadata": {
+        "originalNumber": 32,
+        "originalFormat": "Somatória",
+        "sourcePage": 36,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "04"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "alternateOriginalNumber": 42,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Economia e diversidade na Europa medieval",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As interações entre sociedades islâmicas, cristãs e judaicas deixaram marcas em línguas, cidades, técnicas e culturas ibéricas."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A expansão urbana e mercantil mostra que a economia medieval não permaneceu imóvel."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O senhorio articulava produção e consumo de grande parte da população. O comércio continuou a existir."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A Primeira Cruzada começou no fim do século XI; um crescimento no XIV não poderia tê-la desencadeado."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Cervantes publicou a narrativa no século XVII e explorou com ironia os romances de cavalaria."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2021-verao-especifica-historia--33",
+      "examSourceKey": "uem-2021-verao-especifica-historia",
+      "number": 33,
+      "code": "33/43",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione a colonização, os mapas, os núcleos de povoamento e o comércio do litoral. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Partes da costa do atual Paraná correspondiam às capitanias de São Vicente e Santana, de Martim Afonso e Pero Lopes de Sousa."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O colégio jesuíta de Paranaguá data do século XVIII e o edifício abriga o Museu de Arqueologia e Etnologia."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Hans Staden deixou registro cartográfico antigo da baía de Paranaguá depois de uma viagem marcada por naufrágio."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A capela de Nossa Senhora do Pilar marcou o núcleo de Antonina, ligado a faiscadores de ouro; a vila foi criada no fim do século XVIII."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O tropeirismo em Paranaguá teria sido inaugurado por espanhóis que revendiam aos portugueses animais comprados no Rio Grande do Sul."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ocupação do litoral paranaense Relacione a colonização, os mapas, os núcleos de povoamento e o comércio do litoral. Partes da costa do atual Paraná correspondiam às capitanias de São Vicente e Santana, de Martim Afonso e Pero Lopes de Sousa. O colégio jesuíta de Paranaguá data do século XVIII e o edifício abriga o Museu de Arqueologia e Etnologia. Hans Staden deixou registro cartográfico antigo da baía de Paranaguá depois de uma viagem marcada por naufrágio. A capela de Nossa Senhora do Pilar marcou o núcleo de Antonina, ligado a faiscadores de ouro; a vila foi criada no fim do século XVIII. O tropeirismo em Paranaguá teria sido inaugurado por espanhóis que revendiam aos portugueses animais comprados no Rio Grande do Sul.",
+      "answer": "15 (01 + 02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+      "page": 36,
+      "metadata": {
+        "originalNumber": 33,
+        "originalFormat": "Somatória",
+        "sourcePage": 36,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "04", "08"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "alternateOriginalNumber": 43,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ocupação do litoral paranaense",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As concessões hereditárias portuguesas precederam a atual divisão estadual."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A circulação anterior de religiosos pelo litoral deve ser distinguida da posterior fundação do colégio."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Seu relato e a representação da costa constituem testemunhos europeus do século XVI."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A formação do povoado e sua elevação administrativa ocorreram em momentos distintos."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A afirmação troca os agentes e o espaço do circuito: o eixo conhecido das tropas atravessou planaltos e os Campos Gerais."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2021-verao-especifica-historia--34",
+      "examSourceKey": "uem-2021-verao-especifica-historia",
+      "number": 34,
+      "code": "34/44",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a expansão do conflito de 1893–1895, os lugares envolvidos e as designações dos combatentes. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A campanha federalista estendeu-se ao Paraná como parte de uma disputa de alcance nacional."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A Lapa foi um foco de resistência legalista submetido a cerco e, por fim, ocupado pelos federalistas."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Paranavaí, Loanda e Maringá teriam sido cidades centrais nos combates."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Maragato e pica-pau seriam nomes dados às cidades conforme a dificuldade de sua ocupação."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com a saída das autoridades de Curitiba, os federalistas ocuparam a cidade em 1894 e exigiram uma contribuição em dinheiro."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Revolução Federalista no Paraná Considere a expansão do conflito de 1893–1895, os lugares envolvidos e as designações dos combatentes. A campanha federalista estendeu-se ao Paraná como parte de uma disputa de alcance nacional. A Lapa foi um foco de resistência legalista submetido a cerco e, por fim, ocupado pelos federalistas. Paranavaí, Loanda e Maringá teriam sido cidades centrais nos combates. Maragato e pica-pau seriam nomes dados às cidades conforme a dificuldade de sua ocupação. Com a saída das autoridades de Curitiba, os federalistas ocuparam a cidade em 1894 e exigiram uma contribuição em dinheiro.",
+      "answer": "19 (01 + 02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+      "page": 36,
+      "metadata": {
+        "originalNumber": 34,
+        "originalFormat": "Somatória",
+        "sourcePage": 36,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "alternateOriginalNumber": 44,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Revolução Federalista no Paraná",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A progressão para o norte buscava modificar a correlação de forças contra o governo sediado no Rio de Janeiro."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A resistência e a posterior capitulação deram nome ao Cerco da Lapa. O comandante legalista Gomes Carneiro morreu antes da rendição."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Esses municípios surgiram posteriormente. Lapa e Curitiba figuram entre os lugares ligados ao episódio."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Eram designações de grupos adversários, aplicadas aos federalistas e aos seus oponentes."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A cobrança imposta aos habitantes ilustra os efeitos políticos e econômicos da ocupação."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2021-verao-especifica-historia--35",
+      "examSourceKey": "uem-2021-verao-especifica-historia",
+      "number": 35,
+      "code": "35/45",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione alianças, nacionalismos, combates e os acordos posteriores a 1918. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Versalhes teria priorizado a reconstrução alemã por meio da ajuda dos antigos adversários."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A Liga das Nações teria reunido todos os beligerantes para reconstruir a indústria europeia."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em setores como a frente ocidental, a guerra de movimento deu lugar a longos períodos de posições entrincheiradas."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A Tríplice Aliança e a Tríplice Entente exemplificam os agrupamentos diplomático-militares anteriores ao conflito."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Pan-eslavismo, pangermanismo e revanchismo francês expressaram nacionalismos associados às rivalidades da época."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Primeira Guerra Mundial e o pós-guerra Relacione alianças, nacionalismos, combates e os acordos posteriores a 1918. Versalhes teria priorizado a reconstrução alemã por meio da ajuda dos antigos adversários. A Liga das Nações teria reunido todos os beligerantes para reconstruir a indústria europeia. Em setores como a frente ocidental, a guerra de movimento deu lugar a longos períodos de posições entrincheiradas. A Tríplice Aliança e a Tríplice Entente exemplificam os agrupamentos diplomático-militares anteriores ao conflito. Pan-eslavismo, pangermanismo e revanchismo francês expressaram nacionalismos associados às rivalidades da época.",
+      "answer": "28 (04 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+      "page": 37,
+      "metadata": {
+        "originalNumber": 35,
+        "originalFormat": "Somatória",
+        "sourcePage": 37,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["04", "08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "alternateOriginalNumber": 45,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Primeira Guerra Mundial e o pós-guerra",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. As cláusulas impuseram perdas territoriais, restrições militares e reparações à Alemanha derrotada."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Seu princípio era a segurança coletiva; os Estados Unidos, por exemplo, não aderiram."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O pequeno avanço territorial apesar de combates prolongados caracteriza a guerra de posições."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Esses compromissos e entendimentos ajudaram a ampliar a crise de 1914."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Cada movimento mobilizou identidades e pretensões políticas próprias em um ambiente de tensão internacional."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2021-verao-especifica-historia--36",
+      "examSourceKey": "uem-2021-verao-especifica-historia",
+      "number": 36,
+      "code": "36/46",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Avalie as proposições sobre ciência, direitos e concepções do progresso. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O otimismo iluminista com a razão e a ciência sofreu críticas posteriores como as de Theodor Adorno."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Copérnico e Galileu teriam levado ao abandono do heliocentrismo."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ateísmo, comunismo e oposição à família seriam características gerais dos dois movimentos, comprovadas pela Utopia de Thomas More."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O Renascimento também ampliou a investigação em áreas como astronomia, matemática e estudo dos seres vivos."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Locke associou o governo civil à proteção de direitos naturais como vida, liberdade e propriedade."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Renascimento, Iluminismo e crítica do progresso Avalie as proposições sobre ciência, direitos e concepções do progresso. O otimismo iluminista com a razão e a ciência sofreu críticas posteriores como as de Theodor Adorno. Copérnico e Galileu teriam levado ao abandono do heliocentrismo. Ateísmo, comunismo e oposição à família seriam características gerais dos dois movimentos, comprovadas pela Utopia de Thomas More. O Renascimento também ampliou a investigação em áreas como astronomia, matemática e estudo dos seres vivos. Locke associou o governo civil à proteção de direitos naturais como vida, liberdade e propriedade.",
+      "answer": "25 (01 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+      "page": 37,
+      "metadata": {
+        "originalNumber": 36,
+        "originalFormat": "Somatória",
+        "sourcePage": 37,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "alternateOriginalNumber": 46,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Renascimento, Iluminismo e crítica do progresso",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os abusos políticos do século XX levaram a questionar a identificação automática entre avanço técnico e emancipação."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. As propostas de Copérnico e observações de Galileu puseram em questão o geocentrismo e deram apoio à explicação heliocêntrica."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Uma obra de imaginação política não autoriza atribuir essas posições a conjuntos tão diversos de pensadores."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A observação, o cálculo e a recuperação de textos antigos contribuíram para novas formas de produzir conhecimento."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O poder político legítimo, em seu argumento, deve proteger direitos anteriores ao próprio governo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2021-verao-especifica-historia--37",
+      "examSourceKey": "uem-2021-verao-especifica-historia",
+      "number": 37,
+      "code": "37/47",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare o Estado laico, o patrimonialismo e o exercício do poder em diferentes contextos. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Arábia Saudita, Afeganistão, Irã, Israel e Vaticano excluiriam toda influência religiosa do exercício do poder."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Patrimonialismo seria a aplicação rigorosa da fronteira entre bens pessoais e recursos estatais."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A separação entre público e privado teria sido um ideal comum a todos os países ocidentais desde a Antiguidade."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A ordem constitucional brasileira de 1988 protege a liberdade religiosa e a impessoalidade na administração pública."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em monarquias patrimoniais modernas, favores pessoais podiam orientar a concessão de cargos e o uso das rendas do reino."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Laicidade e distinção entre público e privado Compare o Estado laico, o patrimonialismo e o exercício do poder em diferentes contextos. Arábia Saudita, Afeganistão, Irã, Israel e Vaticano excluiriam toda influência religiosa do exercício do poder. Patrimonialismo seria a aplicação rigorosa da fronteira entre bens pessoais e recursos estatais. A separação entre público e privado teria sido um ideal comum a todos os países ocidentais desde a Antiguidade. A ordem constitucional brasileira de 1988 protege a liberdade religiosa e a impessoalidade na administração pública. Em monarquias patrimoniais modernas, favores pessoais podiam orientar a concessão de cargos e o uso das rendas do reino.",
+      "answer": "24 (08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+      "page": 37,
+      "metadata": {
+        "originalNumber": 37,
+        "originalFormat": "Somatória",
+        "sourcePage": 37,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "alternateOriginalNumber": 47,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Laicidade e distinção entre público e privado",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A generalização é incompatível, por exemplo, com o papel institucional da religião no Vaticano e no Irã."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O conceito descreve justamente a apropriação pessoal de poderes, cargos ou recursos públicos."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A forma de distinguir essas esferas varia historicamente; não há um único modelo contínuo."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A vedação de estabelecer cultos oficiais e o princípio da impessoalidade são garantias distintas dessa ordem."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A casa do soberano e a administração do Estado não tinham a separação característica do modelo burocrático impessoal."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2021-verao-especifica-historia--38",
+      "examSourceKey": "uem-2021-verao-especifica-historia",
+      "number": 38,
+      "code": "38/48",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine as relações entre censura, indicadores econômicos e instituições depois de 1964. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A censura à imprensa tornou-se mais rigorosa e atingiu denúncias sobre a repressão e a defesa de direitos."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O chamado milagre econômico teria mantido crescimento anual de 21%, eliminado a pobreza e distribuído melhor a renda."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O ritmo de expansão caiu após o milagre e a inflação anual superou 100% durante o governo Figueiredo."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A ditadura interrompeu o funcionamento do Congresso, cassou mandatos e interveio no Supremo Tribunal Federal."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O AI-5 teria como principal finalidade combater corrupção e preparar a volta de eleições majoritárias democráticas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ditadura militar brasileira Examine as relações entre censura, indicadores econômicos e instituições depois de 1964. A censura à imprensa tornou-se mais rigorosa e atingiu denúncias sobre a repressão e a defesa de direitos. O chamado milagre econômico teria mantido crescimento anual de 21%, eliminado a pobreza e distribuído melhor a renda. O ritmo de expansão caiu após o milagre e a inflação anual superou 100% durante o governo Figueiredo. A ditadura interrompeu o funcionamento do Congresso, cassou mandatos e interveio no Supremo Tribunal Federal. O AI-5 teria como principal finalidade combater corrupção e preparar a volta de eleições majoritárias democráticas.",
+      "answer": "13 (01 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+      "page": 38,
+      "metadata": {
+        "originalNumber": 38,
+        "originalFormat": "Somatória",
+        "sourcePage": 38,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "04", "08"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "alternateOriginalNumber": 48,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ditadura militar brasileira",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Em várias redações, censores determinavam previamente quais notícias e artigos poderiam circular."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O crescimento do produto coexistiu com concentração de renda. A expansão não erradicou a pobreza."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A crise da dívida e a inflação elevada marcaram o fim do período, em contraste com os anos de crescimento acelerado."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Atos institucionais restringiram os poderes dos demais órgãos e permitiram afastar representantes e ministros."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O ato de 1968 ampliou poderes de exceção, suspendeu garantias e aprofundou a repressão."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2021-verao-especifica-historia--39",
+      "examSourceKey": "uem-2021-verao-especifica-historia",
+      "number": 39,
+      "code": "39/49",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Julgue as interpretações sobre literatura, café, urbanização e a Guerra do Paraguai. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O escritor afrodescendente Machado de Assis retratou relações sociais brasileiras da segunda metade do século XIX."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O café só teria adquirido importância com a predominância de imigrantes europeus já no começo do Segundo Reinado."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A vitória na Guerra do Paraguai teria fornecido a Pedro II os recursos necessários à modernização brasileira."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A intervenção brasileira no Uruguai em favor de Venâncio Flores contra o governo de Aguirre integrou as tensões que levaram à guerra."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Iluminação a gás, bondes de tração animal e serviços de esgoto figuram entre as mudanças do Rio de Janeiro oitocentista."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Sociedade e conflitos no Segundo Reinado Julgue as interpretações sobre literatura, café, urbanização e a Guerra do Paraguai. O escritor afrodescendente Machado de Assis retratou relações sociais brasileiras da segunda metade do século XIX. O café só teria adquirido importância com a predominância de imigrantes europeus já no começo do Segundo Reinado. A vitória na Guerra do Paraguai teria fornecido a Pedro II os recursos necessários à modernização brasileira. A intervenção brasileira no Uruguai em favor de Venâncio Flores contra o governo de Aguirre integrou as tensões que levaram à guerra. Iluminação a gás, bondes de tração animal e serviços de esgoto figuram entre as mudanças do Rio de Janeiro oitocentista.",
+      "answer": "25 (01 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+      "page": 38,
+      "metadata": {
+        "originalNumber": 39,
+        "originalFormat": "Somatória",
+        "sourcePage": 38,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "alternateOriginalNumber": 49,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Sociedade e conflitos no Segundo Reinado",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Sua ficção permite examinar distinções de classe, prestígio e dependência na sociedade imperial."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A produção para exportação já se expandia com emprego de trabalho escravizado. A imigração cresceu sobretudo mais tarde."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A mobilização implicou grandes despesas e endividamento. Vitória militar não significou abundância fiscal."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As disputas políticas na bacia do Prata envolveram o Brasil, o Uruguai, a Argentina e o Paraguai."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Essas redes alteraram a circulação e os serviços urbanos, com acesso desigual entre áreas e grupos sociais."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2021-verao-especifica-historia--40",
+      "examSourceKey": "uem-2021-verao-especifica-historia",
+      "number": 40,
+      "code": "40/50",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Distinga as decisões diplomáticas, a ocupação indígena e os conflitos do século XVIII. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O acordo de 1750 previa transferir para Portugal a região dos Sete Povos das Missões, a leste do rio Uruguai."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As tropas espanholas teriam se aliado aos guaranis em resistência às forças portuguesas."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os limites de Madri teriam permanecido intactos até formar as fronteiras atuais de Brasil, Paraguai, Argentina e Uruguai."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os Sete Povos eram ocupados por comunidades guaranis organizadas em missões jesuíticas."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Guaíra e Itatim foram outras áreas de missões, associadas aproximadamente a partes dos atuais Paraná e Mato Grosso do Sul."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tratado de Madri e missões guaranis Distinga as decisões diplomáticas, a ocupação indígena e os conflitos do século XVIII. O acordo de 1750 previa transferir para Portugal a região dos Sete Povos das Missões, a leste do rio Uruguai. As tropas espanholas teriam se aliado aos guaranis em resistência às forças portuguesas. Os limites de Madri teriam permanecido intactos até formar as fronteiras atuais de Brasil, Paraguai, Argentina e Uruguai. Os Sete Povos eram ocupados por comunidades guaranis organizadas em missões jesuíticas. Guaíra e Itatim foram outras áreas de missões, associadas aproximadamente a partes dos atuais Paraná e Mato Grosso do Sul.",
+      "answer": "25 (01 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+      "page": 38,
+      "metadata": {
+        "originalNumber": 40,
+        "originalFormat": "Somatória",
+        "sourcePage": 38,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "alternateOriginalNumber": 50,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tratado de Madri e missões guaranis",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A troca territorial foi negociada entre as coroas ibéricas sem consentimento das populações atingidas."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Forças das duas coroas combateram os guaranis que recusaram a transferência."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Outros tratados e conflitos modificaram as fronteiras após 1750."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A remoção exigida pelo tratado atingia comunidades estabelecidas que cultivavam a terra e criavam animais."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As missões jesuíticas na região platina ultrapassavam em muito a área dos Sete Povos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

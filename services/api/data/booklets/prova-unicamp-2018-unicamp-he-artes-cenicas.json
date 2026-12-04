@@ -1,0 +1,222 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2018-unicamp-he-artes-cenicas",
+    "institutionSlug": "unicamp",
+    "year": 2018,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Cênicas",
+    "kind": "vestibular",
+    "title": "Unicamp · 2018 · Habilidades específicas · Artes Cênicas",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/HE_F2_2018_Artes-Cenicas_CAPA_QUESTAO_MIOLO_versao_2.pdf",
+    "answerUrl": null,
+    "questionCount": 3,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2018-unicamp-he-artes-cenicas",
+      "label": "Habilidades específicas · Artes Cênicas",
+      "aliases": [],
+      "wholeOnly": false,
+      "officialArchive": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2018/provas-e-habilidades-especificas-2018/",
+      "pageCount": 9,
+      "totalOriginal": 3,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2018/",
+      "questionCount": 3
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2018-unicamp-he-artes-cenicas--1",
+      "examSourceKey": "prova-unicamp-2018-unicamp-he-artes-cenicas",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual é a função do encenador numa montagem? Relacione sua resposta à argumentação de Jean-Jacques Roubine e ao caso brasileiro mencionado no caderno."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A encenação como criação Qual é a função do encenador numa montagem? Relacione sua resposta à argumentação de Jean-Jacques Roubine e ao caso brasileiro mencionado no caderno.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/HE_F2_2018_Artes-Cenicas_CAPA_QUESTAO_MIOLO_versao_2.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2018/",
+        "originalLabel": "1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A encenação como criação",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O encenador organiza a relação entre atuação, espaço, luz, som e texto para construir uma leitura. Em Vestido de noiva, por exemplo, uma passagem entre memória e realidade pode ser produzida pela luz e pela localização dos intérpretes antes de ser explicada numa fala. A montagem cria, assim, uma interpretação que a leitura silenciosa do texto não determina por si só."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2018-unicamp-he-artes-cenicas--2",
+      "examSourceKey": "prova-unicamp-2018-unicamp-he-artes-cenicas",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Proponha uma explicação histórica para o intervalo entre a afirmação do teatro moderno europeu no fim do século XIX e sua consolidação no Brasil nos anos 1940."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O teatro moderno em dois contextos históricos Proponha uma explicação histórica para o intervalo entre a afirmação do teatro moderno europeu no fim do século XIX e sua consolidação no Brasil nos anos 1940.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/HE_F2_2018_Artes-Cenicas_CAPA_QUESTAO_MIOLO_versao_2.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2018/",
+        "originalLabel": "2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O teatro moderno em dois contextos históricos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em parte da cena comercial brasileira, companhias organizadas em torno de primeiras figuras e de repertórios de rápida substituição tinham menos espaço para longos ensaios de conjunto. Grupos amadores, artistas em circulação e novas formas de produção abriram outras possibilidades. Na montagem de Vestido de noiva pelos Comediantes, em 1943, direção e colaboração do grupo adquirem particular visibilidade. A diferença de ritmo não significa que faltasse teatro ou experimentação antes dessa data."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2018-unicamp-he-artes-cenicas--3",
+      "examSourceKey": "prova-unicamp-2018-unicamp-he-artes-cenicas",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Defenda uma posição sobre a permanência do teatro moderno. Examine uma montagem que você tenha visto recentemente."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O teatro moderno continua em cena? Defenda uma posição sobre a permanência do teatro moderno. Examine uma montagem que você tenha visto recentemente.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/HE_F2_2018_Artes-Cenicas_CAPA_QUESTAO_MIOLO_versao_2.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2018/",
+        "originalLabel": "3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O teatro moderno continua em cena?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Defina primeiro o critério que usará. A unidade construída pela direção pode continuar ativa numa peça que, em outros aspectos, mistura testemunho, vídeo e participação do público. Mostre uma passagem em que essa unidade aparece e outra em que é posta em causa. Uma resposta positiva ou negativa ganha consistência quando o leitor consegue relacioná-la ao espetáculo identificado."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

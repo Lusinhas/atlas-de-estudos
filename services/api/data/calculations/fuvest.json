@@ -1,0 +1,461 @@
+[
+  {
+    "sourceKey": "prova-fuvest-2027-1a-fase-caderno-v1--13",
+    "before": {
+      "kind": "editorial",
+      "author": "Atlas",
+      "title": null,
+      "steps": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha a linha Brasil e faça a mesma subtração nos dois grupos. Entre brancos, o rendimento médio masculino excede o feminino em 4.729,24 − 3.\\(549,36=1.179,88\\) reais."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Entre pretos ou pardos, a diferença é 2.364,73 − 1.\\(898,50=466,23\\) reais. Comparando os valores absolutos, o primeiro intervalo é maior. Isso verifica a afirmação de D."
+        }
+      ],
+      "parts": [],
+      "why": null,
+      "sourceProvider": "Fuvest · caderno V1",
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf#page=6",
+      "sourcePage": 6
+    },
+    "original": {
+      "kind": "editorial",
+      "author": "Atlas",
+      "title": "Compare os rendimentos na coluna Brasil",
+      "steps": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A alternativa D trata de diferenças de rendimento no país inteiro. Use a coluna Brasil e, dentro de cada grupo de cor ou raça, leia as linhas específicas de homens e mulheres."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para a população branca, o rendimento mensal médio é de R$ 4.644 para os homens e R$ 3.529 para as mulheres. Para a população preta ou parda, os valores são R$ 2.680 e R$ 2.146, respectivamente."
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "\\begin{aligned}\\text{Diferença no grupo branco}&=4\\,644-3\\,529=1\\,115\\ \\text{reais},\\\\\\text{Diferença no grupo preto ou pardo}&=2\\,680-2\\,146=534\\ \\text{reais}.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como R$ 1.115 superam R$ 534, a diferença entre os rendimentos médios de homens e mulheres é maior no grupo branco. Alternativa D."
+        }
+      ],
+      "parts": [],
+      "why": null,
+      "sourceProvider": "Fuvest · caderno V1",
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf#page=6",
+      "sourcePage": 6
+    }
+  },
+  {
+    "sourceKey": "prova-fuvest-2027-1a-fase-caderno-v1--23",
+    "before": {
+      "kind": "editorial",
+      "author": "Atlas",
+      "title": null,
+      "steps": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Pelos números impressos, ambas as longitudes estão a leste: a separação seria de 35° − \\(13=22^{\\circ}\\). À latitude de 9°, o raio do paralelo vale o raio terrestre vezes \\(\\cos 9^\\circ\\). O comprimento do arco no modelo é \\(40\\,000\\cos 9^\\circ\\cdot22/360\\), cerca de 2,4 mil km."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Porto de Galinhas, porém, fica a oeste de Greenwich. Com os hemisférios reais, as longitudes exigem uma soma, e a separação fica perto de 48°. A Fuvest anulou a questão pelo erro de coordenada. O cálculo de 2,4 mil km explica o efeito do dado impresso e não corresponde a uma alternativa a marcar no gabarito definitivo."
+        }
+      ],
+      "parts": [],
+      "why": null,
+      "sourceProvider": "Fuvest · caderno V1",
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf#page=10",
+      "sourcePage": 10
+    },
+    "original": {
+      "kind": "editorial",
+      "author": "Atlas",
+      "title": "Como o hemisfério muda a distância no paralelo",
+      "steps": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A questão foi anulada no gabarito retificado. O texto situa Porto de Galinhas a 35° leste, embora a cidade fique a oeste de Greenwich. Vale calcular o efeito dessa troca na distância."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O paralelo de latitude \\(9^\\circ\\) tem raio igual ao raio da Terra multiplicado por \\(\\cos 9^\\circ\\). Por isso sua circunferência é \\(40\\,000\\cos 9^\\circ\\) quilômetros. Um arco com diferença de longitude \\(\\Delta\\lambda\\), em graus, ocupa a fração \\(\\Delta\\lambda/360^\\circ\\) dessa circunferência."
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "s=40\\,000\\,\\mathrm{km}\\cdot\\cos 9^\\circ\\cdot\\frac{\\Delta\\lambda}{360^\\circ}."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como \\(9^\\circ=\\pi/20\\) radianos, a aproximação fornecida dá \\(\\cos9^\\circ\\approx1-\\pi^2/800\\approx0{,}9875\\). Pelas duas longitudes impressas, ambas a leste, a separação é \\(35^\\circ-13^\\circ=22^\\circ\\). O arco teria o comprimento"
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "s_{\\text{impresso}}\\approx40\\,000\\cdot0{,}9875\\cdot\\frac{22}{360}\\,\\mathrm{km}\\approx2\\,414\\,\\mathrm{km}."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Situando Porto de Galinhas a oeste, as longitudes ficam em lados opostos do meridiano e a separação passa a \\(35^\\circ+13^\\circ=48^\\circ\\). Isso daria aproximadamente \\(5\\,267\\) km. Os 2,4 mil km de uma das opções decorrem do sinal impresso. O gabarito definitivo registra a anulação."
+        }
+      ],
+      "parts": [],
+      "why": null,
+      "sourceProvider": "Fuvest · caderno V1",
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf#page=10",
+      "sourcePage": 10
+    }
+  },
+  {
+    "sourceKey": "prova-fuvest-2027-1a-fase-caderno-v1--31",
+    "before": {
+      "kind": "editorial",
+      "author": "Atlas",
+      "title": null,
+      "steps": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A seção transversal do telhado forma dois triângulos retângulos iguais. A projeção horizontal de uma das águas mede metade da largura da casa, ou 4 m. A elevação original da cumeeira é 15% de 4 m, isto é, 0,60 m."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No novo triângulo, a tangente do ângulo é a altura dividida pela base. A nova altura é \\(4 \\times 0,47=1,88\\,\\mathrm{m}\\). O que se pede é a elevação adicional:\\(1,88 - 0,60=1,28\\,\\mathrm{m}\\), aproximadamente 1,3 m."
+        }
+      ],
+      "parts": [],
+      "why": null,
+      "sourceProvider": "Fuvest · caderno V1",
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf#page=13",
+      "sourcePage": 13
+    },
+    "original": {
+      "kind": "editorial",
+      "author": "Atlas",
+      "title": "Quanto a cumeeira precisa subir?",
+      "steps": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Veja o telhado de frente. A cumeeira fica no meio do vão de 12 metros e divide o telhado em duas partes iguais. Da parede até a vertical da cumeeira, a distância horizontal é \\(12/2=6\\) metros. Os 20 metros de profundidade correm ao longo da cumeeira."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A inclinação inicial de 17,6% significa que a altura cresce 0,176 metro por metro horizontal. Na nova posição, o ângulo será de 25° com a horizontal. A razão correspondente entre altura e base é \\(\\tan 25^\\circ\\approx0{,}47\\)."
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "\\begin{aligned}h_{\\text{atual}}&=6\\cdot0{,}176=1{,}056\\,\\mathrm m,\\\\h_{\\text{nova}}&\\approx6\\cdot0{,}47=2{,}82\\,\\mathrm m.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As duas alturas são medidas a partir do mesmo topo das paredes. Para saber quanto a cumeeira deve subir, desconte a altura que ela já tem."
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "\\Delta h=h_{\\text{nova}}-h_{\\text{atual}}\\approx2{,}82-1{,}056=1{,}764\\,\\mathrm m."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O aumento necessário é de aproximadamente 1,76 m, alternativa C."
+        }
+      ],
+      "parts": [],
+      "why": null,
+      "sourceProvider": "Fuvest · caderno V1",
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf#page=13",
+      "sourcePage": 13
+    }
+  },
+  {
+    "sourceKey": "prova-fuvest-2027-1a-fase-caderno-v1--32",
+    "before": {
+      "kind": "editorial",
+      "author": "Atlas",
+      "title": null,
+      "steps": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cada rodada pode ser ganha uma única vez. A pontuação do jogador é, portanto, uma soma de potências distintas de três. Comece pela maior potência que cabe em 820: 729, que deixa resto 91."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Do resto, retire 81, depois 9 e finalmente 1. Como \\(729 + 81 + 9 + 1=820\\), quatro rodadas contribuíram para os pontos. O número de rodadas ganhas é a quantidade de parcelas, não o maior expoente."
+        }
+      ],
+      "parts": [],
+      "why": null,
+      "sourceProvider": "Fuvest · caderno V1",
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf#page=14",
+      "sourcePage": 14
+    },
+    "original": {
+      "kind": "editorial",
+      "author": "Atlas",
+      "title": "Decomponha 820 em pontuações de rodadas",
+      "steps": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As pontuações por vitória são \\(1,3,9,27,81,243,729,\\ldots\\). Cada rodada só pode contribuir uma vez. Representar o total em base três permite identificar as rodadas ganhas pelos algarismos iguais a 1."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Comece de 820 e retire a maior potência de três que cabe no total. Repita com o que sobrar."
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "\\begin{aligned}820-729&=91,\\\\91-81&=10,\\\\10-9&=1,\\\\1-1&=0.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A decomposição é \\(820=3^6+3^4+3^2+3^0\\). São quatro parcelas, correspondentes à sétima, quinta, terceira e primeira rodadas. Portanto, ele venceu quatro rodadas, alternativa C."
+        }
+      ],
+      "parts": [],
+      "why": null,
+      "sourceProvider": "Fuvest · caderno V1",
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf#page=14",
+      "sourcePage": 14
+    }
+  },
+  {
+    "sourceKey": "prova-fuvest-2027-1a-fase-caderno-v1--34",
+    "before": {
+      "kind": "editorial",
+      "author": "Atlas",
+      "title": null,
+      "steps": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na expressão da prova, toda ocorrência de \\(x\\) está em \\(x^2\\). Substituir \\(x\\) por \\(-x\\) conserva numerador e denominador. A função é par para qualquer \\(C>0\\)."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em zero, \\(f(0)=(2+C)/(3C)\\), pois as duas exponenciais valem 1. Impor \\(f(0)=1\\) leva a \\(2+C=3C\\), ou \\(C=1\\). Esse valor satisfaz as duas condições da alternativa B."
+        }
+      ],
+      "parts": [],
+      "why": null,
+      "sourceProvider": "Fuvest · caderno V1",
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf#page=14",
+      "sourcePage": 14
+    },
+    "original": {
+      "kind": "editorial",
+      "author": "Atlas",
+      "title": "Teste a simetria e o valor da função na origem",
+      "steps": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Tanto \\(e^{x^2}\\) quanto \\(e^{-x^2/2}\\) dependem de \\(x\\) por meio de seu quadrado. Como \\((-x)^2=x^2\\), trocar o sinal de \\(x\\) conserva toda a expressão. Assim, \\(f(-x)=f(x)\\) para qualquer \\(C>0\\)."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Falta verificar se existe um valor positivo de \\(C\\) para o qual \\(f(0)=1\\). Na origem, os dois termos exponenciais valem \\(e^0=1\\)."
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "f(0)=\\frac{2+C}{3C}."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como o denominador é positivo, podemos multiplicar os dois lados por \\(3C\\) ao impor o valor 1."
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "\\frac{2+C}{3C}=1\\quad\\Longrightarrow\\quad2+C=3C\\quad\\Longrightarrow\\quad C=1."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Esse valor satisfaz simultaneamente as duas condições da alternativa B."
+        }
+      ],
+      "parts": [],
+      "why": null,
+      "sourceProvider": "Fuvest · caderno V1",
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf#page=14",
+      "sourcePage": 14
+    }
+  },
+  {
+    "sourceKey": "prova-fuvest-2027-1a-fase-caderno-v1--59",
+    "before": {
+      "kind": "editorial",
+      "author": "Atlas",
+      "title": null,
+      "steps": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Há 8 posições. Com duas bolinhas existem 8 × 7 ÷ \\(2=28\\) pares. Exclua os quatro diâmetros, que têm indicações opostas: restam 24 pares que provocam movimento."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com quatro bolinhas há 70 subconjuntos de quatro posições. Para ficar parada, a aranha precisa receber dois pares diametralmente opostos. Escolher dois dos quatro diâmetros dá seis configurações paradas. Logo, o total pedido é \\(24 + (70 - 6)=88\\)."
+        }
+      ],
+      "parts": [],
+      "why": null,
+      "sourceProvider": "Fuvest · caderno V1",
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf#page=24",
+      "sourcePage": 24
+    },
+    "original": {
+      "kind": "editorial",
+      "author": "Atlas",
+      "title": "Conte as posições e exclua as configurações em equilíbrio",
+      "steps": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As oito posições são fixas no desenho. Como as bolinhas são iguais, escolher suas posições em outra ordem não cria uma configuração nova."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Com duas bolinhas"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Há \\(\\binom82\\) escolhas de duas posições. A aranha só permanece parada quando elas ocupam as extremidades de um diâmetro. As oito posições formam quatro diâmetros."
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "N_2=\\binom82-4=\\frac{8\\cdot7}{2}-4=24."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Com quatro bolinhas"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Há \\(\\binom84=70\\) escolhas. Para que a aranha fique parada, devem estar ocupados exatamente dois diâmetros completos. Podemos escolher esses diâmetros de \\(\\binom42=6\\) maneiras."
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "N_4=\\binom84-\\binom42=70-6=64."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Os casos com duas e com quatro bolinhas são distintos. Somando as configurações que provocam movimento, obtemos \\(24+64=88\\), alternativa A."
+        }
+      ],
+      "parts": [],
+      "why": null,
+      "sourceProvider": "Fuvest · caderno V1",
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf#page=24",
+      "sourcePage": 24
+    }
+  },
+  {
+    "sourceKey": "prova-fuvest-2027-1a-fase-caderno-v1--67",
+    "before": {
+      "kind": "editorial",
+      "author": "Atlas",
+      "title": null,
+      "steps": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolher duas das 36 casas sem distinguir a ordem dá 36 × 35 ÷ \\(2=630\\) pinturas antes de identificar rotações. É preciso descobrir o tamanho de cada grupo de pinturas equivalentes."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A rotação de 120° leva cada casinha do desenho a outras duas: o centro do tabuleiro é um vértice da malha. Para uma pintura ficar igual após girar, as três casas de um desses ciclos teriam de estar pintadas juntas. Com duas amarelas isso é impossível. Cada grupo tem três pinturas e 630 ÷ \\(3=210\\)."
+        }
+      ],
+      "parts": [],
+      "why": null,
+      "sourceProvider": "Fuvest · caderno V1",
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf#page=26",
+      "sourcePage": 26
+    },
+    "original": {
+      "kind": "editorial",
+      "author": "Atlas",
+      "title": "Agrupe as pinturas que são rotações umas das outras",
+      "steps": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Há 36 casas e queremos pintar duas da mesma cor. Escolher primeiro uma e depois a outra contaria o mesmo par duas vezes. Antes de considerar as rotações, temos"
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "\\binom{36}{2}=\\frac{36\\cdot35}{2}=630\\ \\text{pinturas}."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No desenho, o centro do tabuleiro é um vértice da malha. Nenhuma casa individual fica no lugar ao girar 120°. Cada casa percorre três posições até voltar à posição inicial."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para que a pintura permanecesse igual depois de um giro, todas as casas de cada trio teriam de estar pintadas juntas ou todas sem pintura. Com só duas casas amarelas, isso é impossível. Cada grupo tem, portanto, três pinturas distintas, obtidas com giros de 0°, 120° e 240°."
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "N_{\\text{grupos}}=\\frac{630}{3}=210."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Há 210 pinturas não equivalentes, alternativa A."
+        }
+      ],
+      "parts": [],
+      "why": null,
+      "sourceProvider": "Fuvest · caderno V1",
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf#page=26",
+      "sourcePage": 26
+    }
+  }
+]

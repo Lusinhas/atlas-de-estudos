@@ -1,0 +1,691 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2024-qualificacao-1-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2024,
+    "phase": "1ª fase",
+    "booklet": "1º Exame de Qualificação · Espanhol",
+    "title": "UERJ · 2024 · 1º Exame de Qualificação · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/241/prova.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/241/Gabarito_VESTIBULAR_ANULADA.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "questionCount": 5,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13475",
+      "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/44.pdf",
+      "qualificationExam": 1,
+      "language": "espanhol",
+      "languageRange": [23, 27],
+      "includedNumbers": [23, 24, 25, 26, 27],
+      "sectionSize": 5,
+      "nativeCoverage": "Questões presentes: 23, 24, 25, 26, 27.",
+      "relatedExamSourceKey": "uerj-2024-qualificacao-1-ingles",
+      "alternativeTo": "ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2024-qualificacao-1-espanhol-23",
+      "examSourceKey": "uerj-2024-qualificacao-1-espanhol",
+      "number": 23,
+      "code": "23",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué idea apoya mejor que las personas pueden escoger cómo afrontar la prisa contemporánea?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/241/prova.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 23. Caderno da UERJ, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/241/prova.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La aceleración digital agobia."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Se corre sin mirar el camino."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Podemos decidir si corremos o adoptamos otro ritmo."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Las ocupaciones constantes nos mantienen en tensión."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/241/prova.pdf",
+      "page": 12,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "¿Qué idea apoya mejor que las personas pueden escoger cómo afrontar la prisa contemporánea?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 23,
+        "institution": "UERJ",
+        "edition": 2024,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13475",
+        "sourcePage": 12,
+        "sourceSupportPages": [11, 12],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/241/Gabarito_VESTIBULAR_ANULADA.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/44.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/44.pdf",
+          "sourcePage": 22,
+          "percentCorrect": 75.37,
+          "sourceSha256": "cd05fa5db9997548c4a0b33d8d558020e3b0551fb91d89934c9f6b1ea24ef3ae"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O trecho atribui às próprias pessoas a decisão sobre o ritmo. Os outros descrevem pressões ou consequências."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/241/Gabarito_VESTIBULAR_ANULADA.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-qualificacao-1-espanhol-24",
+      "examSourceKey": "uerj-2024-qualificacao-1-espanhol",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué función tiene la escena concreta que abre la discusión general sobre las prisas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/241/prova.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 24. Caderno da UERJ, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/241/prova.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "generalización"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "conceptuación"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "ejemplificación"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "contraargumentación"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/241/prova.pdf",
+      "page": 12,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "¿Qué función tiene la escena concreta que abre la discusión general sobre las prisas?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 24,
+        "institution": "UERJ",
+        "edition": 2024,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13475",
+        "sourcePage": 12,
+        "sourceSupportPages": [11, 12],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/241/Gabarito_VESTIBULAR_ANULADA.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/44.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/44.pdf",
+          "sourcePage": 22,
+          "percentCorrect": 47.53,
+          "sourceSha256": "cd05fa5db9997548c4a0b33d8d558020e3b0551fb91d89934c9f6b1ea24ef3ae"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O exemplo oferece ao leitor uma experiência reconhecível que torna a questão geral da pressa mais concreta."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/241/Gabarito_VESTIBULAR_ANULADA.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-qualificacao-1-espanhol-25",
+      "examSourceKey": "uerj-2024-qualificacao-1-espanhol",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "En el pasaje sobre alguien que en 1982 ya hablaba de la enfermedad del tiempo, ¿qué valor adquiere el imperfecto hablaba?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/241/prova.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 25. Caderno da UERJ, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/241/prova.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "puntual"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "reiterada"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "concluida"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "interrumpida"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/241/prova.pdf",
+      "page": 12,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "En el pasaje sobre alguien que en 1982 ya hablaba de la enfermedad del tiempo, ¿qué valor adquiere el imperfecto hablaba?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 25,
+        "institution": "UERJ",
+        "edition": 2024,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13475",
+        "sourcePage": 12,
+        "sourceSupportPages": [11, 12],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/241/Gabarito_VESTIBULAR_ANULADA.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/44.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/44.pdf",
+          "sourcePage": 23,
+          "percentCorrect": 35.6,
+          "sourceSha256": "cd05fa5db9997548c4a0b33d8d558020e3b0551fb91d89934c9f6b1ea24ef3ae"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O imperfeito apresenta uma atividade recorrente naquele período, sem delimitá-la a um gesto pontual."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/241/Gabarito_VESTIBULAR_ANULADA.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-qualificacao-1-espanhol-26",
+      "examSourceKey": "uerj-2024-qualificacao-1-espanhol",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué estrategia predomina al incorporar reflexiones de especialistas en los dos primeros párrafos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/241/prova.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 26. Caderno da UERJ, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/241/prova.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "referencias a dilemas"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "alusión a subentendidos"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "construcción de silogismo"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "argumentos de autoridad"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/241/prova.pdf",
+      "page": 12,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "¿Qué estrategia predomina al incorporar reflexiones de especialistas en los dos primeros párrafos?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 26,
+        "institution": "UERJ",
+        "edition": 2024,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13475",
+        "sourcePage": 12,
+        "sourceSupportPages": [11, 12],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/241/Gabarito_VESTIBULAR_ANULADA.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/44.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/44.pdf",
+          "sourcePage": 23,
+          "percentCorrect": 36.57,
+          "sourceSha256": "cd05fa5db9997548c4a0b33d8d558020e3b0551fb91d89934c9f6b1ea24ef3ae"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O autor sustenta a própria argumentação convocando autoridades que já estudaram a aceleração da vida."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/241/Gabarito_VESTIBULAR_ANULADA.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-qualificacao-1-espanhol-27",
+      "examSourceKey": "uerj-2024-qualificacao-1-espanhol",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cuando el texto atribuye al sujeto la posibilidad de apagar el interruptor del ritmo acelerado, ¿qué figura utiliza?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/241/prova.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 27. Caderno da UERJ, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/241/prova.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "metáfora"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "hipérbole"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "metonimia"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "eufemismo"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/241/prova.pdf",
+      "page": 12,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Cuando el texto atribuye al sujeto la posibilidad de apagar el interruptor del ritmo acelerado, ¿qué figura utiliza?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 27,
+        "institution": "UERJ",
+        "edition": 2024,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13475",
+        "sourcePage": 12,
+        "sourceSupportPages": [11, 12],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/241/Gabarito_VESTIBULAR_ANULADA.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/44.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/44.pdf",
+          "sourcePage": 24,
+          "percentCorrect": 71.49,
+          "sourceSha256": "cd05fa5db9997548c4a0b33d8d558020e3b0551fb91d89934c9f6b1ea24ef3ae"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Não há interruptor físico para o modo de vida. A expressão transfere a imagem de desligar um dispositivo à decisão de interromper a pressa."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/241/Gabarito_VESTIBULAR_ANULADA.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

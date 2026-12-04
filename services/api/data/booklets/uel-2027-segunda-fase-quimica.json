@@ -1,0 +1,354 @@
+{
+  "exam": {
+    "sourceKey": "uel-2027-segunda-fase-quimica",
+    "institutionSlug": "uel",
+    "year": 2027,
+    "phase": "2ª fase",
+    "booklet": "Química",
+    "title": "UEL · 2027 · 2ª fase · Química",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk0MjNjMWZiNzE0YmExYTRhYjg2MGYyOGRlYjY5YTI5NTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk0MjNjMWZiNzE0YmExYTRhYjg2MGYyOGRlYjY5YTI5NTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+    "questionCount": 3,
+    "metadata": {
+      "totalOriginal": 3,
+      "questionCount": 3,
+      "includedNumbers": [1, 2, 3],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+      "sourceSha256": "ab763591898bd8d93bdc3d0beb25c0cf703d2aaa90e88bf2774cc757ced6a7c0",
+      "nativeCoverage": "Bloco disciplinar completo, com 3 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2027-segunda-fase-quimica--1",
+      "examSourceKey": "uel-2027-segunda-fase-quimica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a transformação formal entre ácido p-aminobenzoico e etanol representada na questão."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dê a fórmula estrutural do éster benzocaína."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Por que o ácido indicado na equação é classificado como catalisador?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Benzocaína e função éster Considere a transformação formal entre ácido p-aminobenzoico e etanol representada na questão. Dê a fórmula estrutural do éster benzocaína. Por que o ácido indicado na equação é classificado como catalisador?",
+      "answer": "A estrutura condensada é p-H₂N–C₆H₄–C(=O)–O–CH₂–CH₃. No anel, amino e carboxilato de etila ocupam posições para. Participa de etapas intermediárias e é regenerado ao final, sem figurar no consumo líquido de reagentes. A catálise facilita a reação no grupo carbonila por uma via de menor energia de ativação; não altera o balanço global nem a constante de equilíbrio.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk0MjNjMWZiNzE0YmExYTRhYjg2MGYyOGRlYjY5YTI5NTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Benzocaína e função éster",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2027,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk0MjNjMWZiNzE0YmExYTRhYjg2MGYyOGRlYjY5YTI5NTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Benzocaína e função éster",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A estrutura condensada é p-H₂N–C₆H₄–C(=O)–O–CH₂–CH₃. No anel, amino e carboxilato de etila ocupam posições para."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Participa de etapas intermediárias e é regenerado ao final, sem figurar no consumo líquido de reagentes. A catálise facilita a reação no grupo carbonila por uma via de menor energia de ativação; não altera o balanço global nem a constante de equilíbrio."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk0MjNjMWZiNzE0YmExYTRhYjg2MGYyOGRlYjY5YTI5NTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2027-segunda-fase-quimica--2",
+      "examSourceKey": "uel-2027-segunda-fase-quimica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a reação formal de consumo do cloro dissolvido por tiossulfato na questão. Os produtos escritos são NaHSO₄ e HCl. Use M(Na₂S₂O₃) = 158 e M(Cl₂) = 71 g/mol."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Balanceie Na₂S₂O₃ + Cl₂ + H₂O → NaHSO₄ + HCl com os menores inteiros."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para 14,2 g de Cl₂ já dissolvido, determine a massa estequiométrica de tiossulfato."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Balanço de uma reação de tratamento de água Considere a reação formal de consumo do cloro dissolvido por tiossulfato na questão. Os produtos escritos são NaHSO₄ e HCl. Use M(Na₂S₂O₃) = 158 e M(Cl₂) = 71 g/mol. Balanceie Na₂S₂O₃ + Cl₂ + H₂O → NaHSO₄ + HCl com os menores inteiros. Para 14,2 g de Cl₂ já dissolvido, determine a massa estequiométrica de tiossulfato.",
+      "answer": "Na₂S₂O₃ + 4 Cl₂ + 5 H₂O → 2 NaHSO₄ + 8 HCl. Há dois sódios e dois enxofres em cada lado, e a adição de cinco águas completa os oito oxigênios dos produtos. 14,2/71 = 0,200 mol de Cl₂. O balanceamento dá um mol de tiossulfato por quatro de Cl₂: 0,0500 mol × 158 g/mol = 7,90 g.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk0MjNjMWZiNzE0YmExYTRhYjg2MGYyOGRlYjY5YTI5NTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Balanço de uma reação de tratamento de água",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2027,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk0MjNjMWZiNzE0YmExYTRhYjg2MGYyOGRlYjY5YTI5NTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Balanço de uma reação de tratamento de água",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na₂S₂O₃ + 4 Cl₂ + 5 H₂O → 2 NaHSO₄ + 8 HCl. Há dois sódios e dois enxofres em cada lado, e a adição de cinco águas completa os oito oxigênios dos produtos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "14,2/71 = 0,200 mol de Cl₂. O balanceamento dá um mol de tiossulfato por quatro de Cl₂: 0,0500 mol × 158 g/mol = 7,90 g."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk0MjNjMWZiNzE0YmExYTRhYjg2MGYyOGRlYjY5YTI5NTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2027-segunda-fase-quimica--3",
+      "examSourceKey": "uel-2027-segunda-fase-quimica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A tabela da página 3 compara taxas para ácido acético e magnésio. Quando a concentração do ácido dobra mantendo a quantidade de Mg, a taxa dobra; nos ensaios que alteram apenas a quantidade de Mg, a taxa permanece igual. No ensaio B, [ácido] = 1,0 mol/L e v = 0,0294 mol/(L·min)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine os expoentes x e y na lei empírica v = k[ácido]ˣ[Mg]ʸ e justifique."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine o valor de k com unidade."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ordens experimentais e constante de velocidade A tabela da página 3 compara taxas para ácido acético e magnésio. Quando a concentração do ácido dobra mantendo a quantidade de Mg, a taxa dobra; nos ensaios que alteram apenas a quantidade de Mg, a taxa permanece igual. No ensaio B, [ácido] = 1,0 mol/L e v = 0,0294 mol/(L·min). Determine os expoentes x e y na lei empírica v = k[ácido]ˣ[Mg]ʸ e justifique. Determine o valor de k com unidade.",
+      "answer": "Dobrar apenas o ácido e obter o dobro da taxa implica 2ˣ = 2, logo x = 1. Variar apenas o magnésio sem alterar a taxa leva a y = 0 no conjunto experimental. Não se deduzem os expoentes pelos coeficientes da reação global. Com v = k[ácido], k = 0,0294/(1,0) = 0,0294 min⁻¹, pois as unidades de concentração se cancelam.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk0MjNjMWZiNzE0YmExYTRhYjg2MGYyOGRlYjY5YTI5NTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Ordens experimentais e constante de velocidade",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2027,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk0MjNjMWZiNzE0YmExYTRhYjg2MGYyOGRlYjY5YTI5NTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "comparação ou inferência",
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ordens experimentais e constante de velocidade",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Dobrar apenas o ácido e obter o dobro da taxa implica 2ˣ = 2, logo x = 1. Variar apenas o magnésio sem alterar a taxa leva a y = 0 no conjunto experimental. Não se deduzem os expoentes pelos coeficientes da reação global."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Com v = k[ácido], k = 0,0294/(1,0) = 0,0294 min⁻¹, pois as unidades de concentração se cancelam."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk0MjNjMWZiNzE0YmExYTRhYjg2MGYyOGRlYjY5YTI5NTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=3",
+        "sourcePage": 3
+      }
+    }
+  ]
+}

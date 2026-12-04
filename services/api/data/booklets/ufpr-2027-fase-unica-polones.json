@@ -1,0 +1,933 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2027-fase-unica-polones",
+    "institutionSlug": "ufpr",
+    "year": 2027,
+    "phase": "Fase única",
+    "booklet": "Conhecimentos gerais · Polonês",
+    "title": "UFPR · 2027 · Conhecimentos gerais · Polonês",
+    "kind": "vestibular",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+    "questionCount": 7,
+    "metadata": {
+      "language": "polones",
+      "totalOriginal": 80,
+      "originalQuestionCount": 80,
+      "includedNumbers": [74, 75, 76, 77, 78, 79, 80],
+      "questionCount": 7,
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+      "languageRange": [74, 80],
+      "sectionSize": 7,
+      "nativeCoverage": "Modelo geral público. Questões 1–73 comuns, 74–80 em Polonês.",
+      "relatedExamSourceKey": "ufpr-2027-fase-unica-ingles",
+      "alternativeTo": "ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2027-fase-unica-polones--74",
+      "examSourceKey": "ufpr-2027-fase-unica-polones",
+      "number": 74,
+      "code": "74",
+      "subjectSlug": "polones",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 29,
+      "searchText": "Początki koncepcji fonemu Które stwierdzenie jest zgodne z biografią językoznawcy? ",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Które stwierdzenie jest zgodne z biografią językoznawcy? "
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Jan Baudouin de Courtenay wraz z Mikołajem Kruszewskim współtworzył pojęcie fonemu. Interesowały go także polskie gwary. Był jednym z pierwszych językoznawców, którzy się nimi zajmowali, gdy były przede wszystkim przedmiotem badań etnografów."
+        },
+        {
+          "type": "source",
+          "text": "Polskie Radio, perfil do linguista Jan Baudouin de Courtenay. Excerto integral no caderno geral da UFPR 2027, página 29.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=29",
+          "page": 29,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Baudouin de Courtenay był francuskim językoznawcą."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Aleksander de Courtenay krytykował powstanie styczniowe."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Baudouin de Courtenay i Mikołaj Kruszewski pracowali nad pojęciem fonemu."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Aleksander de Courtenay pełnił funkcję sekretarza warszawskiego magistratu."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Początki koncepcji fonemu",
+        "originalNumber": 74,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 29,
+        "sourceSupportPages": [29],
+        "answerSourcePage": 29,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Początki koncepcji fonemu",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A biografia atribui a formulação do conceito de fonema à colaboração dos dois linguistas. A origem do sobrenome não prova a nacionalidade francesa do pesquisador."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 29
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-polones--75",
+      "examSourceKey": "ufpr-2027-fase-unica-polones",
+      "number": 75,
+      "code": "75",
+      "subjectSlug": "polones",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 29,
+      "searchText": "Odniesienie zaimka Do czego odnosi się określenie „w tej dziedzinie”, gdy autor wspomina o pionierskiej pracy badacza?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Do czego odnosi się określenie „w tej dziedzinie”, gdy autor wspomina o pionierskiej pracy badacza?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Jan Baudouin de Courtenay wraz z Mikołajem Kruszewskim współtworzył pojęcie fonemu. Interesowały go także polskie gwary. Był jednym z pierwszych językoznawców, którzy się nimi zajmowali, gdy były przede wszystkim przedmiotem badań etnografów."
+        },
+        {
+          "type": "source",
+          "text": "Polskie Radio, perfil do linguista Jan Baudouin de Courtenay. Excerto integral no caderno geral da UFPR 2027, página 29.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=29",
+          "page": 29,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Do badań polskich gwar."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Do badań mowy dzieci."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Do projektowania języków sztucznych."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Do historii polszczyzny."
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Odniesienie zaimka",
+        "originalNumber": 75,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 29,
+        "sourceSupportPages": [29],
+        "answerSourcePage": 29,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Odniesienie zaimka",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O antecedente imediato são os dialetos, gwary. Os demais temas aparecem na enumeração dos interesses do linguista, mas não são o referente dessa expressão."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 29
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-polones--76",
+      "examSourceKey": "ufpr-2027-fase-unica-polones",
+      "number": 76,
+      "code": "76",
+      "subjectSlug": "polones",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 30,
+      "searchText": "Model do badania delfinów Co w artykule oznacza nazwa DolphinGemma?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Co w artykule oznacza nazwa DolphinGemma?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Delfiny są uważane za inteligentne zwierzęta. Potrafią się uczyć i współpracować. Badacze korzystają z modelu DolphinGemma, aby odnajdywać wzorce w ich sygnałach dźwiękowych i lepiej zrozumieć komunikację."
+        },
+        {
+          "type": "source",
+          "text": "Bogdan Stech, Spider’s Web, reportagem sobre DolphinGemma. Excerto integral no caderno geral da UFPR 2027, página 29.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=29",
+          "page": 29,
+          "provider": "Núcleo de Concursos da UFPR"
+        },
+        {
+          "type": "source",
+          "text": "UFPR 2027, modelo geral e gabarito definitivo, página 30.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=30",
+          "page": 30,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Aplikację do nauki o delfinach."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Odtwarzacz nagranych dźwięków."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Gatunek delfina przybrzeżnego."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Model AI analizujący odgłosy delfinów."
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Model do badania delfinów",
+        "originalNumber": 76,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 30,
+        "sourceSupportPages": [29, 30],
+        "answerSourcePage": 30,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Model do badania delfinów",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O artigo descreve um modelo que busca padrões na comunicação dos golfinhos. Reproduzir sons gravados, por si só, não descreve essa função."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 30
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-polones--77",
+      "examSourceKey": "ufpr-2027-fase-unica-polones",
+      "number": 77,
+      "code": "77",
+      "subjectSlug": "polones",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 30,
+      "searchText": "Znaczenie wyrażenia W zdaniu o inteligencji delfinów czym można zastąpić wyrażenie „uchodzą za”?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "W zdaniu o inteligencji delfinów czym można zastąpić wyrażenie „uchodzą za”?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Delfiny są uważane za inteligentne zwierzęta. Potrafią się uczyć i współpracować. Badacze korzystają z modelu DolphinGemma, aby odnajdywać wzorce w ich sygnałach dźwiękowych i lepiej zrozumieć komunikację."
+        },
+        {
+          "type": "source",
+          "text": "Bogdan Stech, Spider’s Web, reportagem sobre DolphinGemma. Excerto integral no caderno geral da UFPR 2027, página 29.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=29",
+          "page": 29,
+          "provider": "Núcleo de Concursos da UFPR"
+        },
+        {
+          "type": "source",
+          "text": "UFPR 2027, modelo geral e gabarito definitivo, página 30.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=30",
+          "page": 30,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uciekają od."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Przestają być."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Są uważane za."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Zamieniają się w."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Znaczenie wyrażenia",
+        "originalNumber": 77,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 30,
+        "sourceSupportPages": [29, 30],
+        "answerSourcePage": 30,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Znaczenie wyrażenia",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na construção uchodzić za, o verbo designa reputação ou avaliação: são considerados. Sua tradução fora dessa construção poderia ter outro sentido."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 30
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-polones--78",
+      "examSourceKey": "ufpr-2027-fase-unica-polones",
+      "number": 78,
+      "code": "78",
+      "subjectSlug": "polones",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 30,
+      "searchText": "Pytanie do czytelnika Jaki jest portugalski odpowiednik pytania „Brzmi znajomo?” w artykule?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Jaki jest portugalski odpowiednik pytania „Brzmi znajomo?” w artykule?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Delfiny są uważane za inteligentne zwierzęta. Potrafią się uczyć i współpracować. Badacze korzystają z modelu DolphinGemma, aby odnajdywać wzorce w ich sygnałach dźwiękowych i lepiej zrozumieć komunikację."
+        },
+        {
+          "type": "source",
+          "text": "Bogdan Stech, Spider’s Web, reportagem sobre DolphinGemma. Excerto integral no caderno geral da UFPR 2027, página 29.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=29",
+          "page": 29,
+          "provider": "Núcleo de Concursos da UFPR"
+        },
+        {
+          "type": "source",
+          "text": "UFPR 2027, modelo geral e gabarito definitivo, página 30.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=30",
+          "page": 30,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Quem diria?"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Soa familiar?"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Faz sentido?"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Impressionante, não?"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Pytanie do czytelnika",
+        "originalNumber": 78,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 30,
+        "sourceSupportPages": [29, 30],
+        "answerSourcePage": 30,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Pytanie do czytelnika",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Brzmi se relaciona a soar e znajomo, à familiaridade. A pergunta convida a reconhecer uma semelhança."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 30
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-polones--79",
+      "examSourceKey": "ufpr-2027-fase-unica-polones",
+      "number": 79,
+      "code": "79",
+      "subjectSlug": "polones",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 30,
+      "searchText": "Zakres artykułu o fonetyce Jakie zagadnienie autor omawia przede wszystkim?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Jakie zagadnienie autor omawia przede wszystkim?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Osoba ucząca się polskiego rozpoznaje i wymawia dźwięki za pomocą nawyków ukształtowanych w języku ojczystym. Dlatego samo słuchanie nowych słów może nie wystarczyć. Autor omawia ćwiczenia słuchu i wymowy oraz wiązanie dźwięków z pisownią."
+        },
+        {
+          "type": "source",
+          "text": "Artigo sobre o ensino de fonética polonesa a estrangeiros, Universidade de Łódź. Excerto integral no caderno geral da UFPR 2027, página 30.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=30",
+          "page": 30,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Historię nauki wymowy wszystkich języków obcych w Polsce."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Wyłącznie zjawiska dźwiękowe nieznane poza polszczyzną."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Odrzucenie podejścia komunikacyjnego."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Znaczenie i metody nauczania fonetyki polskiej cudzoziemców."
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Zakres artykułu o fonetyce",
+        "originalNumber": 79,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 30,
+        "sourceSupportPages": [30],
+        "answerSourcePage": 30,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Zakres artykułu o fonetyce",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O resumo discute por que e como trabalhar discriminação auditiva e articulação ao ensinar polonês como língua estrangeira."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 30
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-polones--80",
+      "examSourceKey": "ufpr-2027-fase-unica-polones",
+      "number": 80,
+      "code": "80",
+      "subjectSlug": "polones",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 30,
+      "searchText": "Język ojczysty a wymowa Jakie wyjaśnienia niedostateczności samego słuchania języka polskiego przedstawiono w odpowiedziach?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Jakie wyjaśnienia niedostateczności samego słuchania języka polskiego przedstawiono w odpowiedziach?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Osoba ucząca się polskiego rozpoznaje i wymawia dźwięki za pomocą nawyków ukształtowanych w języku ojczystym. Dlatego samo słuchanie nowych słów może nie wystarczyć. Autor omawia ćwiczenia słuchu i wymowy oraz wiązanie dźwięków z pisownią."
+        },
+        {
+          "type": "source",
+          "text": "Artigo sobre o ensino de fonética polonesa a estrangeiros, Universidade de Łódź. Excerto integral no caderno geral da UFPR 2027, página 30.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=30",
+          "page": 30,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Niezgodność pisowni z wymową."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Wyjątkowo duża liczba liter i głosek."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Wpływ języka ojczystego na słuch i nawyki artykulacyjne."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Rzadkie poprawianie wymowy przez nauczycieli."
+            }
+          ]
+        }
+      ],
+      "answer": null,
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Język ojczysty a wymowa",
+        "originalNumber": 80,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 30,
+        "sourceSupportPages": [30],
+        "answerSourcePage": 30,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "annulled": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Język ojczysty a wymowa",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Item anulado pela UFPR, sem letra válida. O artigo discute percepção fonêmica e movimentos articulatórios automatizados na língua materna ao explicar por que a exposição pode não bastar."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 30
+      }
+    }
+  ]
+}

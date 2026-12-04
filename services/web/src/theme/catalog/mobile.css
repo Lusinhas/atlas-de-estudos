@@ -1,0 +1,42 @@
+@media (max-width: 690px) {
+  .page {
+    padding-top: 0.6rem;
+  }
+  .mast {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+  .mastArt {
+    border-left: 0;
+    border-top: var(--edge);
+    min-height: 0;
+    height: 112px;
+  }
+  .mastArt .art {
+    width: 100%;
+    height: 106px;
+  }
+  .mastCopy {
+    padding: 21px;
+  }
+  .pageBody {
+    gap: 1.5rem;
+    padding-top: 1.6rem;
+  }
+  .pair,
+  .results {
+    grid-template-columns: 1fr;
+  }
+  .finder {
+    align-items: stretch;
+  }
+  .finder .field {
+    flex-basis: 100%;
+  }
+  .sectionHead {
+    align-items: start;
+  }
+  .tile {
+    padding: 16px;
+  }
+}

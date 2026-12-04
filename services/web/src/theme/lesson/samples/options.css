@@ -1,0 +1,18 @@
+.adaptedPrompt .studyPrompt {
+  margin: 0;
+}
+.exampleOptions {
+  margin: 0.65rem 0 0;
+  padding: 0.3rem 0.9rem 0.3rem 2.5rem;
+  border: 1px solid #c5d4e7;
+  border-radius: 8px;
+  background: var(--surface-paper);
+  list-style-type: upper-alpha;
+}
+.studyPanel .exampleOptions > li {
+  margin: 0;
+  padding: 0.4rem 0 0.4rem 0.2rem;
+}
+.studyPanel .exampleOptions > li + li {
+  border-top: 1px solid #dde6f1;
+}

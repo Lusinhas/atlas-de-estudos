@@ -1,0 +1,624 @@
+{
+  "exam": {
+    "sourceKey": "comvest-2025-vagas-remanescentes-c5d8eecefe5367",
+    "institutionSlug": "unicamp",
+    "year": 2025,
+    "phase": "Vagas Remanescentes",
+    "booklet": "Ciências Humanas e Artes · Dissertativa",
+    "title": "Unicamp 2025 · Vagas Remanescentes · Ciências Humanas e Artes · Dissertativa",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/CHA_VR_2025_D.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/RE_VR_2025_CHA.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "modality": "Vagas Remanescentes",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2025/vagas-remanescentes-2025/provas-e-gabaritos/",
+      "originalQuestionCount": 5,
+      "questionCount": 5,
+      "includedNumbers": [1, 2, 3, 4, 5],
+      "pageCount": 7,
+      "totalOriginal": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "comvest-2025-vagas-remanescentes-c5d8eecefe5367--1",
+      "examSourceKey": "comvest-2025-vagas-remanescentes-c5d8eecefe5367",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em artigo citado pela Comvest, A. P. Souza compara as oportunidades de quem nasce na periferia do Recife com as de quem nasce no palácio de Buckingham."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Defina meritocracia. Apresente dois argumentos usados para defender sua aplicação ao ingresso no emprego e na universidade."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Por que a análise do autor questiona a explicação neoliberal do sucesso individual?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 3 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/CHA_VR_2025_D.pdf#page=3",
+          "page": 3,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Mérito e condições de partida Em artigo citado pela Comvest, A. P. Souza compara as oportunidades de quem nasce na periferia do Recife com as de quem nasce no palácio de Buckingham. Defina meritocracia. Apresente dois argumentos usados para defender sua aplicação ao ingresso no emprego e na universidade. Por que a análise do autor questiona a explicação neoliberal do sucesso individual?",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/CHA_VR_2025_D.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2025/vagas-remanescentes-2025/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/RE_VR_2025_CHA.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "argumentação em perspectivas distintas",
+            "comparação ou inferência",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Mérito e condições de partida",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Meritocracia é a distribuição de posições ou recompensas segundo um desempenho considerado mérito. Seus defensores argumentam que critérios públicos de desempenho dificultam o favorecimento pessoal e que recompensar esforço e preparação incentiva a formação. São justificativas do sistema; não provam que as condições iniciais sejam iguais."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A oportunidade de estudar, a renda familiar e os contatos que abrem uma porta são anteriores à competição. Se duas pessoas igualmente empenhadas dispõem de recursos muito diferentes, o resultado mede também esses recursos. A crítica recai sobre atribuir à responsabilidade individual toda a explicação da desigualdade."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/RE_VR_2025_CHA.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2025-vagas-remanescentes-c5d8eecefe5367--2",
+      "examSourceKey": "comvest-2025-vagas-remanescentes-c5d8eecefe5367",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A entrevista de Virgílio Almeida discute como decisões humanas e arquivos de treinamento participam da construção de sistemas de inteligência artificial."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique o que caracteriza a inteligência artificial e por que seu uso gera questões éticas e políticas."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com base na entrevista, argumente se há espaço para a autonomia humana na relação com algoritmos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 4 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/CHA_VR_2025_D.pdf#page=4",
+          "page": 4,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Quem governa os algoritmos? A entrevista de Virgílio Almeida discute como decisões humanas e arquivos de treinamento participam da construção de sistemas de inteligência artificial. Explique o que caracteriza a inteligência artificial e por que seu uso gera questões éticas e políticas. Com base na entrevista, argumente se há espaço para a autonomia humana na relação com algoritmos.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/CHA_VR_2025_D.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2025/vagas-remanescentes-2025/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/RE_VR_2025_CHA.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quem governa os algoritmos?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "São sistemas computacionais que executam tarefas como classificar, prever ou gerar uma resposta a partir de regras ou de padrões aprendidos. A escolha do que otimizar e dos dados que representam as pessoas afeta a distribuição de oportunidades. Um classificador de candidatos, por exemplo, pode reproduzir exclusões presentes nos registros anteriores."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A decisão automática não elimina as escolhas de quem formulou o problema ou de quem decide adotá-la. Permitir contestação e revisão humana amplia a autonomia. Ela diminui quando a pessoa só vê o resultado e não tem como questionar o critério que a classificou."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/RE_VR_2025_CHA.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2025-vagas-remanescentes-c5d8eecefe5367--3",
+      "examSourceKey": "comvest-2025-vagas-remanescentes-c5d8eecefe5367",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No texto sobre o esclarecimento, Kant associa a saída da menoridade à coragem de usar o próprio entendimento."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique o movimento filosófico ao qual o texto se liga e caracterize-o a partir do excerto."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Apresente duas críticas posteriores, formuladas a partir da segunda metade do século XX, às pressuposições dessa perspectiva."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 5 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/CHA_VR_2025_D.pdf#page=5",
+          "page": 5,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Kant e as críticas ao universalismo No texto sobre o esclarecimento, Kant associa a saída da menoridade à coragem de usar o próprio entendimento. Identifique o movimento filosófico ao qual o texto se liga e caracterize-o a partir do excerto. Apresente duas críticas posteriores, formuladas a partir da segunda metade do século XX, às pressuposições dessa perspectiva.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/CHA_VR_2025_D.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2025/vagas-remanescentes-2025/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/RE_VR_2025_CHA.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "argumentação em perspectivas distintas",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Kant e as críticas ao universalismo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O Iluminismo valoriza a autonomia do juízo e o exame racional das autoridades e tradições. A menoridade no texto é a dependência de um tutor para pensar; o esclarecimento exige que se possa argumentar e exercer publicamente o próprio entendimento."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Uma crítica decolonial pergunta quem foi excluído quando uma experiência europeia se apresentou como medida universal da razão. Uma crítica feminista indaga como o ideal de sujeito autônomo pôde coexistir com a exclusão histórica de mulheres dos espaços de escolarização e debate onde essa autonomia se exercia."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/RE_VR_2025_CHA.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2025-vagas-remanescentes-c5d8eecefe5367--4",
+      "examSourceKey": "comvest-2025-vagas-remanescentes-c5d8eecefe5367",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em Nuestra América, de 1891, José Martí discute que história as universidades ensinam e usa as imagens de um tronco e de um enxerto para falar do conhecimento."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Relacione a crítica à universidade e o contexto político e social americano no fim do século XIX."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Interprete a metáfora do enxerto e sua relação com o orgulho que Martí reivindica para as repúblicas da América."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 6 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/CHA_VR_2025_D.pdf#page=6",
+          "page": 6,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "José Martí e a formação das repúblicas americanas Em Nuestra América, de 1891, José Martí discute que história as universidades ensinam e usa as imagens de um tronco e de um enxerto para falar do conhecimento. Relacione a crítica à universidade e o contexto político e social americano no fim do século XIX. Interprete a metáfora do enxerto e sua relação com o orgulho que Martí reivindica para as repúblicas da América.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/CHA_VR_2025_D.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2025/vagas-remanescentes-2025/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/RE_VR_2025_CHA.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "José Martí e a formação das repúblicas americanas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As independências políticas não encerraram a dependência intelectual das antigas metrópoles. Elites podiam formar governantes com referências europeias e pouco conhecimento das sociedades indígenas, afro-americanas e mestiças que pretendiam governar. Cuba ainda lutava contra o domínio espanhol."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O enxerto introduz saberes de fora numa árvore que já tem raízes e tronco. A imagem propõe dialogar com o mundo a partir de uma história própria. O orgulho diz respeito à capacidade de produzir respostas locais, sem ignorar as violências dessa formação nem recusar toda contribuição estrangeira."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/RE_VR_2025_CHA.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2025-vagas-remanescentes-c5d8eecefe5367--5",
+      "examSourceKey": "comvest-2025-vagas-remanescentes-c5d8eecefe5367",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Fernanda Bragato questiona a narrativa em que o Ocidente moderno teria criado sozinho os direitos humanos e depois os difundido para o restante do mundo."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Construa um argumento que problematize a pretensão de universalidade dos direitos humanos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Caracterize dois aspectos da modernidade ocidental relacionados ao debate."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 7 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/CHA_VR_2025_D.pdf#page=7",
+          "page": 7,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Quem conta a história dos direitos humanos? Fernanda Bragato questiona a narrativa em que o Ocidente moderno teria criado sozinho os direitos humanos e depois os difundido para o restante do mundo. Construa um argumento que problematize a pretensão de universalidade dos direitos humanos. Caracterize dois aspectos da modernidade ocidental relacionados ao debate.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/CHA_VR_2025_D.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2025/vagas-remanescentes-2025/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/RE_VR_2025_CHA.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [7],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quem conta a história dos direitos humanos?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Pode-se defender direitos para todas as pessoas e, simultaneamente, contestar uma história que apaga a participação de outros povos. A Revolução Haitiana, ao enfrentar a escravidão numa colônia que convivia com declarações de igualdade, expôs uma contradição e ampliou o alcance político da liberdade."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Um aspecto é a afirmação jurídica do indivíduo como titular de direitos. Outro é a expansão colonial que submeteu populações a hierarquias de raça e de condição. A coexistência dos dois ajuda a entender a distância entre universalidade declarada e acesso efetivo a direitos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/RE_VR_2025_CHA.pdf",
+        "sourcePage": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,420 @@
+{
+  "exam": {
+    "sourceKey": "uel-2018-segunda-fase-biologia",
+    "institutionSlug": "uel",
+    "year": 2018,
+    "phase": "2ª fase",
+    "booklet": "Biologia",
+    "title": "UEL · 2018 · 2ª fase · Biologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+      "sourceSha256": "a35d3dd3909b0bc3290aa239157c740f40409e72976c28402491598f8765dc93",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2018-segunda-fase-biologia--1",
+      "examSourceKey": "uel-2018-segunda-fase-biologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O relato da página 1 reúne um mamífero, o carrapato e o microrganismo associado à doença de Lyme."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A que filo pertence o carrapato? Dê duas características do filo."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Distinga agente etiológico, vetor e hospedeiro no relato."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Carrapato e doença de Lyme O relato da página 1 reúne um mamífero, o carrapato e o microrganismo associado à doença de Lyme. A que filo pertence o carrapato? Dê duas características do filo. Distinga agente etiológico, vetor e hospedeiro no relato.",
+      "answer": "É um artrópode da classe dos aracnídeos. Apêndices articulados e exoesqueleto quitinoso caracterizam o filo; quatro pares de pernas no adulto caracterizam seu grupo, não todos os artrópodes. O agente citado é a bactéria Borrelia burgdorferi. O carrapato transmite a bactéria e desempenha o papel de vetor; o mamífero infectado, inclusive o ser humano no exemplo, é hospedeiro.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Carrapato e doença de Lyme",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Carrapato e doença de Lyme",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "É um artrópode da classe dos aracnídeos. Apêndices articulados e exoesqueleto quitinoso caracterizam o filo; quatro pares de pernas no adulto caracterizam seu grupo, não todos os artrópodes."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O agente citado é a bactéria Borrelia burgdorferi. O carrapato transmite a bactéria e desempenha o papel de vetor; o mamífero infectado, inclusive o ser humano no exemplo, é hospedeiro."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2018-segunda-fase-biologia--2",
+      "examSourceKey": "uel-2018-segunda-fase-biologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O estudo apresentado refere-se ao efeito do ruído sobre aves e à predação de sementes por psitacídeos."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indique três aspectos do comportamento das aves que podem ser prejudicados pelo ruído."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O que pode ocorrer, a curto prazo, com as plantas se o número desses predadores de sementes diminuir?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ruído, comportamento e sementes O estudo apresentado refere-se ao efeito do ruído sobre aves e à predação de sementes por psitacídeos. Indique três aspectos do comportamento das aves que podem ser prejudicados pelo ruído. O que pode ocorrer, a curto prazo, com as plantas se o número desses predadores de sementes diminuir?",
+      "answer": "O ruído pode mascarar vocalizações de corte, alarmes de predadores e sinais envolvidos na localização de alimento. Algumas aves também alteram a frequência ou o horário de seus cantos. Com menos sementes consumidas, pode aumentar a fração que permanece disponível para germinar, elevando o recrutamento de plântulas. Esse é o efeito esperado da redução da predação a curto prazo; competição e outros fatores podem alterar o resultado posterior.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Ruído, comportamento e sementes",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "composição artística com critérios",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ruído, comportamento e sementes",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O ruído pode mascarar vocalizações de corte, alarmes de predadores e sinais envolvidos na localização de alimento. Algumas aves também alteram a frequência ou o horário de seus cantos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Com menos sementes consumidas, pode aumentar a fração que permanece disponível para germinar, elevando o recrutamento de plântulas. Esse é o efeito esperado da redução da predação a curto prazo; competição e outros fatores podem alterar o resultado posterior."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2018-segunda-fase-biologia--3",
+      "examSourceKey": "uel-2018-segunda-fase-biologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A questão discute, no contexto de uma pesquisa sobre visão em roedores, benefícios e limites de intervir sobre um defeito hereditário."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indique um benefício potencial e um risco da terapia descrita."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em DNA de fita dupla com 1.000 pares de bases e 200 bases adenina no total, determine a quantidade de cada base e justifique."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Terapia gênica e pareamento de bases A questão discute, no contexto de uma pesquisa sobre visão em roedores, benefícios e limites de intervir sobre um defeito hereditário. Indique um benefício potencial e um risco da terapia descrita. Em DNA de fita dupla com 1.000 pares de bases e 200 bases adenina no total, determine a quantidade de cada base e justifique.",
+      "answer": "Uma intervenção pode recuperar uma função prejudicada por um defeito genético. Um risco é haver alteração não pretendida e dano a outra função; resultado experimental não garante eficácia ou segurança em pacientes. Há 2.000 bases nas duas fitas. Pelo pareamento A–T, há 200 T. Sobram 1.600 bases G e C em quantidades iguais: 800 G e 800 C. No DNA a base complementar é timina, não uracila.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Terapia gênica e pareamento de bases",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Terapia gênica e pareamento de bases",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Uma intervenção pode recuperar uma função prejudicada por um defeito genético. Um risco é haver alteração não pretendida e dano a outra função; resultado experimental não garante eficácia ou segurança em pacientes."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Há 2.000 bases nas duas fitas. Pelo pareamento A–T, há 200 T. Sobram 1.600 bases G e C em quantidades iguais: 800 G e 800 C. No DNA a base complementar é timina, não uracila."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2018-segunda-fase-biologia--4",
+      "examSourceKey": "uel-2018-segunda-fase-biologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Esquematize e explique o ciclo reprodutivo da Araucaria, gimnosperma característica do Paraná."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ciclo reprodutivo da araucária Esquematize e explique o ciclo reprodutivo da Araucaria, gimnosperma característica do Paraná.",
+      "answer": "Árvore adulta diploide → estróbilos com esporângios → meiose e formação de esporos haploides → gametófitos. Nos estróbilos masculinos forma-se o grão de pólen; nos femininos, o gametófito feminino se desenvolve no óvulo. O vento transporta pólen, e o tubo polínico permite a fecundação da oosfera. O zigoto diploide forma o embrião; o óvulo forma a semente (pinhão), que ao germinar origina outro esporófito. Não se forma fruto.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Ciclo reprodutivo da araucária",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ciclo reprodutivo da araucária",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Árvore adulta diploide → estróbilos com esporângios → meiose e formação de esporos haploides → gametófitos. Nos estróbilos masculinos forma-se o grão de pólen; nos femininos, o gametófito feminino se desenvolve no óvulo. O vento transporta pólen, e o tubo polínico permite a fecundação da oosfera. O zigoto diploide forma o embrião; o óvulo forma a semente (pinhão), que ao germinar origina outro esporófito. Não se forma fruto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,742 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2014-exame-discursivo-fisica",
+    "institutionSlug": "uerj",
+    "year": 2014,
+    "phase": "2ª fase",
+    "booklet": "Física",
+    "title": "UERJ 2014 · Exame Discursivo · Física",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Fisica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Fisica.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "questionCount": 10,
+      "coverage": "Todas as dez questões numeradas do caderno, com redação independente, grandezas e condições físicas preservadas e resoluções do Atlas conferidas com o padrão da UERJ.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2014-discursivo-fisica-01",
+      "examSourceKey": "uerj-2014-exame-discursivo-fisica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um carro segue a 100 km/h. O condutor leva 0,36 s para começar a frear e, a partir daí, o carro para em 5,0 s. Determine o percurso durante a reação e a aceleração média na frenagem."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Reação e frenagem Um carro segue a 100 km/h. O condutor leva 0,36 s para começar a frear e, a partir daí, o carro para em 5,0 s. Determine o percurso durante a reação e a aceleração média na frenagem.",
+      "answer": "10 m e aproximadamente −5,6 m/s² no eixo do movimento.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Fisica.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Reação e frenagem",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Antes da frenagem, a velocidade de 100/3,6 m/s se mantém por 0,36 s. Isso corresponde a 10 m."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A velocidade cai de 27,78 m/s a zero em 5 s. A razão entre a variação e o tempo é −5,56 m/s²."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Reação e frenagem",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-fisica-02",
+      "examSourceKey": "uerj-2014-exame-discursivo-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com 2400 kcal disponíveis, que massa de gelo inicialmente a 0 °C pode fundir por inteiro? Quanta energia adicional elevaria toda a água obtida a 30 °C? Use calor latente 80 cal/g e calor específico da água 1 cal/(g·°C)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fusão e aquecimento Com 2400 kcal disponíveis, que massa de gelo inicialmente a 0 °C pode fundir por inteiro? Quanta energia adicional elevaria toda a água obtida a 30 °C? Use calor latente 80 cal/g e calor específico da água 1 cal/(g·°C).",
+      "answer": "30 kg de gelo e 900 kcal adicionais.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Fisica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Fusão e aquecimento",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Converter a energia para calorias e dividir pelo calor latente dá 2 400 000/80 = 30 000 g."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para aquecer os mesmos 30 000 g por 30 °C, são necessárias 30 000 × 1 × 30 = 900 000 cal."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Fusão e aquecimento",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-fisica-03",
+      "examSourceKey": "uerj-2014-exame-discursivo-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em 0–2 s, a velocidade de A aumenta linearmente de 0 a 2 m/s, e a de B diminui linearmente de 4 a 1 m/s. De 2 a 5 s cada carro mantém sua velocidade atingida. Calcule a distância total de cada carro até 5 s e a aceleração de A nos dois primeiros segundos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área sob o gráfico de velocidades Em 0–2 s, a velocidade de A aumenta linearmente de 0 a 2 m/s, e a de B diminui linearmente de 4 a 1 m/s. De 2 a 5 s cada carro mantém sua velocidade atingida. Calcule a distância total de cada carro até 5 s e a aceleração de A nos dois primeiros segundos.",
+      "answer": "A e B percorrem 8 m cada. A aceleração de A é 1 m/s².",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Fisica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Área sob o gráfico de velocidades",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A percorre (0 + 2)/2 × 2 = 2 m e mais 2 × 3 = 6 m. B percorre (4 + 1)/2 × 2 = 5 m e mais 1 × 3 = 3 m."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em A, a variação de 2 m/s nos dois primeiros segundos corresponde a 2/2 = 1 m/s²."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Área sob o gráfico de velocidades",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-fisica-04",
+      "examSourceKey": "uerj-2014-exame-discursivo-fisica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Duas gotas são soltas da mesma altura. A massa da segunda é o dobro da primeira. Sem resistência do ar nem empuxo, determine as razões v₁/v₂ e E₁/E₂ entre as respectivas velocidades e energias cinéticas ao chegar ao chão."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Queda de gotas Duas gotas são soltas da mesma altura. A massa da segunda é o dobro da primeira. Sem resistência do ar nem empuxo, determine as razões v₁/v₂ e E₁/E₂ entre as respectivas velocidades e energias cinéticas ao chegar ao chão.",
+      "answer": "1 e 1/2.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Fisica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Queda de gotas",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A conversão de energia potencial em cinética dá v² = 2gh. Ambas as gotas chegam com a mesma rapidez."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para velocidades iguais, as energias cinéticas guardam a proporção das massas, portanto E₁/E₂ = 1/2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Queda de gotas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-fisica-05",
+      "examSourceKey": "uerj-2014-exame-discursivo-fisica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um chuveiro de resistência 5 Ω permanece ligado a 120 V eficazes por dez minutos. Qual é seu consumo em kWh?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Energia no chuveiro Um chuveiro de resistência 5 Ω permanece ligado a 120 V eficazes por dez minutos. Qual é seu consumo em kWh?",
+      "answer": "0,48 kWh.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Fisica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Energia no chuveiro",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A potência é 120²/5 = 2880 W, ou 2,88 kW."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dez minutos correspondem a 1/6 h. O produto 2,88 × 1/6 fornece 0,48 kWh."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Energia no chuveiro",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-fisica-06",
+      "examSourceKey": "uerj-2014-exame-discursivo-fisica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Modele a órbita da Terra como um círculo de raio 1,5 × 10¹¹ m percorrido em 3 × 10⁷ s. Use G = 6,7 × 10⁻¹¹ N·m²/kg² e π = 3,14 para estimar a massa solar."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Massa do Sol Modele a órbita da Terra como um círculo de raio 1,5 × 10¹¹ m percorrido em 3 × 10⁷ s. Use G = 6,7 × 10⁻¹¹ N·m²/kg² e π = 3,14 para estimar a massa solar.",
+      "answer": "Cerca de 2,2 × 10³⁰ kg, da ordem de 10³⁰ kg.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Fisica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Massa do Sol",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 6,
+        "sourcePage": 8,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["modelagem com restrições"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para manter a Terra na órbita, a aceleração gravitacional GM/r² deve igualar 4π²r/T²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Isolando a massa, M = 4π²r³/(GT²). Com os dados arredondados, o quociente dá cerca de 2,2 × 10³⁰ kg."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Massa do Sol",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-fisica-07",
+      "examSourceKey": "uerj-2014-exame-discursivo-fisica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma onda sonora periódica de 10 Hz viaja a 340 m/s. Em um mesmo instante, qual é a distância mínima entre dois máximos consecutivos ao longo da direção de propagação?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Separação entre máximos Uma onda sonora periódica de 10 Hz viaja a 340 m/s. Em um mesmo instante, qual é a distância mínima entre dois máximos consecutivos ao longo da direção de propagação?",
+      "answer": "34 m.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Fisica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Separação entre máximos",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 7,
+        "sourcePage": 9,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dois máximos de mesma fase delimitam um ciclo espacial completo, isto é, um comprimento de onda."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A razão entre a velocidade e a frequência vale 340/10 = 34 m."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Separação entre máximos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-fisica-08",
+      "examSourceKey": "uerj-2014-exame-discursivo-fisica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um lápis de 10 cm, transversal ao eixo principal, está a 120 cm do vértice de um espelho côncavo com distância focal de 40 cm. Qual o comprimento da imagem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Imagem em espelho côncavo Um lápis de 10 cm, transversal ao eixo principal, está a 120 cm do vértice de um espelho côncavo com distância focal de 40 cm. Qual o comprimento da imagem?",
+      "answer": "5 cm.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Fisica.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Imagem em espelho côncavo",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 8,
+        "sourcePage": 10,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A equação do espelho dá 1/p′ = 1/40 − 1/120 = 1/60, logo a imagem fica a 60 cm."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O módulo da ampliação vale 60/120 = 1/2. A imagem invertida mede 5 cm."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Imagem em espelho côncavo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-fisica-09",
+      "examSourceKey": "uerj-2014-exame-discursivo-fisica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Entre duas placas metálicas separadas por 2 cm, deseja-se um campo aproximadamente uniforme de 2 × 10⁴ V/m para a experiência de equilíbrio de gotas de óleo. Calcule o módulo da diferença de potencial."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Campo uniforme Entre duas placas metálicas separadas por 2 cm, deseja-se um campo aproximadamente uniforme de 2 × 10⁴ V/m para a experiência de equilíbrio de gotas de óleo. Calcule o módulo da diferença de potencial.",
+      "answer": "400 V.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Fisica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Campo uniforme",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 9,
+        "sourcePage": 11,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A separação na direção do campo é 0,02 m. Para campo uniforme, o módulo da tensão é o produto da intensidade pela distância."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Temos 20 000 × 0,02 = 400 V."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Campo uniforme",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-fisica-10",
+      "examSourceKey": "uerj-2014-exame-discursivo-fisica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O pistão circular de um elevador hidráulico tem diâmetro de 20 cm e sustenta um carro de 942 kg. Despreze a massa do pistão. Qual a pressão adicional necessária? Use g = 10 m/s² e π = 3,14."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pressão no elevador O pistão circular de um elevador hidráulico tem diâmetro de 20 cm e sustenta um carro de 942 kg. Despreze a massa do pistão. Qual a pressão adicional necessária? Use g = 10 m/s² e π = 3,14.",
+      "answer": "3,0 × 10⁵ Pa, ou 30 N/cm².",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Fisica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Pressão no elevador",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 10,
+        "sourcePage": 12,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O pistão precisa exercer 9420 N sobre área de 3,14 × (0,10)² = 0,0314 m²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A pressão necessária é 9420/0,0314 = 300 000 N/m²."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Pressão no elevador",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

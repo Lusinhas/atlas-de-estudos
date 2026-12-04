@@ -1,0 +1,67 @@
+.divisionTerms {
+  padding: 0.6rem clamp(0.8rem, 3cqi, 1.4rem) 0.7rem;
+  border-block-end: 1px solid #dce6f1;
+  background: #f4f7fb;
+}
+.divisionTerms [role="toolbar"] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--term-width)), 1fr));
+  gap: 0.45rem;
+}
+.divisionTerms button {
+  min-inline-size: 2.5rem;
+  min-block-size: 2.5rem;
+  padding: 0.32rem 0.6rem;
+  border: 1px solid #a5bad2;
+  border-radius: 7px;
+  box-shadow: 0 2px 0 #d2ddeb;
+  background: #f8fafd;
+  color: #284d77;
+  font:
+    600 1.12rem / 1.2 KaTeX_Main,
+    Georgia,
+    serif;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.divisionTerms button sup {
+  vertical-align: 0.45em;
+  font-size: 0.68em;
+  line-height: 0;
+}
+.divisionTerms button[aria-pressed="true"] {
+  border-color: #193e6c;
+  box-shadow: 0 2px 0 #153453;
+  background: #284e80;
+  color: white;
+}
+@media (hover: hover) {
+  .divisionTerms button[aria-pressed="false"]:hover {
+    border-color: #607fa4;
+    background: #e8f0fa;
+  }
+}
+.divisionTerms button:active {
+  translate: 0 1px;
+}
+.divisionTerms button:focus-visible {
+  outline: 2px solid #244f92;
+  outline-offset: 2px;
+}
+@media (pointer: coarse) {
+  .divisionTerms button {
+    min-inline-size: 44px;
+    min-block-size: 44px;
+  }
+}
+@container division (max-width: 18rem) {
+  .divisionTerms [role="toolbar"] {
+    gap: 0.25rem;
+  }
+  .divisionTerms button {
+    padding-inline: 0.32rem;
+    font-size: 1rem;
+  }
+}

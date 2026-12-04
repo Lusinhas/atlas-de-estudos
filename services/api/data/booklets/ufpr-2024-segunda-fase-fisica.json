@@ -1,0 +1,339 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2024-segunda-fase-fisica",
+    "institutionSlug": "ufpr",
+    "year": 2024,
+    "phase": "2ª fase",
+    "kind": "vestibular",
+    "booklet": "Física",
+    "title": "UFPR · 2024 · 2ª fase · Física",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/provas/2fase/007-Fisica.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/criterios/2fase/fisica.pdf",
+    "questionCount": 4,
+    "metadata": {
+      "originalQuestionCount": 7,
+      "totalOriginal": 7,
+      "includedNumbers": [2, 3, 4, 6]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2024-segunda-fase-fisica--2",
+      "examSourceKey": "ufpr-2024-segunda-fase-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 4,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/provas/2fase/007-Fisica.pdf",
+      "searchText": "Um objeto de massa \\(m\\) constante inicia um movimento no instante \\(t=0\\,\\mathrm s\\) a partir do repouso quando está na posição \\(x(0)=5\\,\\mathrm m\\). O movimento é retilíneo e uniformemente variado (MRUV). No instante \\(t=2\\,\\mathrm s\\), sua velocidade vale \\(v(2)=16\\,\\mathrm{m/s}\\), e no instante \\(t=5\\,\\mathrm s\\), sua velocidade vale \\(v(5)=40\\,\\mathrm{m/s}\\). Determine o valor da posição do objeto no instante \\(t=3\\,\\mathrm s\\).",
+      "hasSolution": true,
+      "aliases": [],
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No movimento uniformemente variado, a aceleração é a inclinação do gráfico da velocidade em função do tempo. Usando os dois instantes informados, obtemos"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[a=\\frac{40-16}{5-2}\\,\\mathrm{m/s^2}=8\\,\\mathrm{m/s^2}.\\]"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como o objeto parte do repouso, \\(v_0=0\\). No instante pedido, a posição soma o deslocamento à posição inicial de cinco metros."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[x(3)=x_0+v_0t+\\frac{at^2}{2}=5+0+\\frac{8\\cdot3^2}{2}=41\\,\\mathrm m.\\]"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourcePage": 1,
+        "sourceProvider": "Núcleo de Concursos da UFPR · critérios de avaliação",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/criterios/2fase/fisica.pdf"
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um objeto de massa \\(m\\) constante inicia um movimento no instante \\(t=0\\,\\mathrm s\\) a partir do repouso quando está na posição \\(x(0)=5\\,\\mathrm m\\). O movimento é retilíneo e uniformemente variado (MRUV). No instante \\(t=2\\,\\mathrm s\\), sua velocidade vale \\(v(2)=16\\,\\mathrm{m/s}\\), e no instante \\(t=5\\,\\mathrm s\\), sua velocidade vale \\(v(5)=40\\,\\mathrm{m/s}\\). Determine o valor da posição do objeto no instante \\(t=3\\,\\mathrm s\\)."
+        }
+      ],
+      "context": null,
+      "answer": null,
+      "choices": []
+    },
+    {
+      "sourceKey": "ufpr-2024-segunda-fase-fisica--3",
+      "examSourceKey": "ufpr-2024-segunda-fase-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 4,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/provas/2fase/007-Fisica.pdf",
+      "searchText": "A figura abaixo apresenta num gráfico \\(P\\times V\\) uma sequência de processos termodinâmicos executados por um gás ideal, em que \\(P\\) é a pressão e \\(V\\) é o volume. Os processos são executados nos sentidos indicados pelas setas. Sabe-se que a temperatura no ponto A vale \\(T=T_0\\).  Com base na figura, responda o que se pede.",
+      "hasSolution": true,
+      "aliases": [],
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No item a, a quantidade de gás é a mesma nos dois estados. Pela equação \\(PV=nRT\\), a temperatura absoluta é proporcional ao produto da pressão pelo volume. No gráfico, B e C têm a mesma pressão, mas C tem três vezes o volume de B."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[\\frac{T_C}{T_B}=\\frac{P_0(3V_0)}{P_0 V_0}=3.\\]"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No item b, o volume cresce de \\(3V_0\\) para \\(5V_0\\); o gás realiza trabalho positivo. No trecho reto CD, a pressão média é a média das pressões nos extremos. O trabalho é a área do trapézio sob esse trecho."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[W_{CD}=\\frac{P_0+2P_0}{2}(5V_0-3V_0)=3P_0V_0.\\]"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourcePage": 1,
+        "sourceProvider": "Núcleo de Concursos da UFPR · critérios de avaliação",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/criterios/2fase/fisica.pdf"
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura abaixo apresenta num gráfico \\(P\\times V\\) uma sequência de processos termodinâmicos executados por um gás ideal, em que \\(P\\) é a pressão e \\(V\\) é o volume. Os processos são executados nos sentidos indicados pelas setas. Sabe-se que a temperatura no ponto A vale \\(T=T_0\\)."
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/7ca4083f02934615db72880d.webp",
+            "alt": "Gráfico P × V com ciclo orientado A–B–C–D–A. B e C estão em P₀; A e D estão em 2P₀. Os volumes de B, C e D são V₀, 3V₀ e 5V₀."
+          }
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base na figura, responda o que se pede."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine o valor numérico da razão \\(T_C/T_B\\) entre as temperaturas do gás nos pontos C e B."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine algebricamente o trabalho \\(W_{CD}\\) realizado no processo entre os pontos C e D."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "context": null,
+      "answer": null,
+      "choices": []
+    },
+    {
+      "sourceKey": "ufpr-2024-segunda-fase-fisica--4",
+      "examSourceKey": "ufpr-2024-segunda-fase-fisica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 5,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/provas/2fase/007-Fisica.pdf",
+      "searchText": "Um calorímetro ideal contém, inicialmente, uma certa massa \\(m_1\\) de um material na fase líquida, a uma temperatura inicial \\(T_1\\). Em seguida, coloca-se uma massa \\(m_2\\) do mesmo material, também na fase líquida, dentro do calorímetro. A massa \\(m_2\\) está inicialmente a uma temperatura \\(T_2\\). Após um certo tempo, o sistema atinge uma temperatura final \\(T_f\\). Considere que haja apenas trocas de calor entre as duas porções de líquido, não havendo quaisquer tipos de perdas. Além disso, não há qualquer tipo de mudança de fase no sistema. Sabendo que \\(m_1=0{,}50\\,\\mathrm{kg}\\), \\(T_1=0\\,{}^\\circ\\mathrm C\\), \\(m_2=0{,}75\\,\\mathrm{kg}\\), \\(T_2=40\\,{}^\\circ\\mathrm C\\) e que o calor específico do material vale \\(c=1{,}0\\,\\mathrm{J/(kg\\cdot{}^\\circ C)}\\), determine a temperatura final \\(T_f\\) atingida pelo sistema.",
+      "hasSolution": true,
+      "aliases": [],
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 5,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O líquido mais quente cede a mesma quantidade de calor que o mais frio recebe. Como ambos têm o mesmo calor específico e não mudam de fase, o fator \\(c\\) cancela no balanço."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[m_1c(T_f-T_1)=m_2c(T_2-T_f).\\]"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[0{,}50(T_f-0)=0{,}75(40-T_f)\\quad\\Longrightarrow\\quad 1{,}25T_f=30.\\]"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Logo, \\(T_f=24\\,{}^\\circ\\mathrm C\\). A temperatura de equilíbrio fica mais perto de 40 °C, como se espera porque a porção inicialmente quente tem maior massa."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourcePage": 2,
+        "sourceProvider": "Núcleo de Concursos da UFPR · critérios de avaliação",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/criterios/2fase/fisica.pdf"
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um calorímetro ideal contém, inicialmente, uma certa massa \\(m_1\\) de um material na fase líquida, a uma temperatura inicial \\(T_1\\). Em seguida, coloca-se uma massa \\(m_2\\) do mesmo material, também na fase líquida, dentro do calorímetro. A massa \\(m_2\\) está inicialmente a uma temperatura \\(T_2\\). Após um certo tempo, o sistema atinge uma temperatura final \\(T_f\\). Considere que haja apenas trocas de calor entre as duas porções de líquido, não havendo quaisquer tipos de perdas. Além disso, não há qualquer tipo de mudança de fase no sistema. Sabendo que \\(m_1=0{,}50\\,\\mathrm{kg}\\), \\(T_1=0\\,{}^\\circ\\mathrm C\\), \\(m_2=0{,}75\\,\\mathrm{kg}\\), \\(T_2=40\\,{}^\\circ\\mathrm C\\) e que o calor específico do material vale \\(c=1{,}0\\,\\mathrm{J/(kg\\cdot{}^\\circ C)}\\), determine a temperatura final \\(T_f\\) atingida pelo sistema."
+        }
+      ],
+      "context": null,
+      "answer": null,
+      "choices": []
+    },
+    {
+      "sourceKey": "ufpr-2024-segunda-fase-fisica--6",
+      "examSourceKey": "ufpr-2024-segunda-fase-fisica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 6,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/provas/2fase/007-Fisica.pdf",
+      "searchText": "Um objeto de massa \\(m\\) constante está suspenso em equilíbrio por um corda vertical (linha pontilhada CD) como mostrado na figura abaixo. A corda está conectada pelo ponto C a dois cabos (linhas cheias CA e CB), os quais, por sua vez, estão conectados, na parte superior, aos pontos A e B. Todos os cabos e a corda estão em equilíbrio e são, por hipótese, inextensíveis e têm massas desprezíveis quando comparadas com a massa do objeto suspenso. Cada cabo faz um ângulo \\(\\theta\\) com a vertical, como mostra a figura. Não há quaisquer outras forças atuando sobre o objeto além da exercida pela corda e pela atração gravitacional da Terra, e a intensidade da aceleração gravitacional é representada por \\(g\\). Não há outras forças no problema além das forças exercidas pelos cabos, pela corda e pela Terra.  Com base na figura e nos dados informados, determine uma expressão algébrica para a intensidade \\(F\\) da força exercida por cada cabo para manter o sistema em equilíbrio.",
+      "hasSolution": true,
+      "aliases": [],
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 6,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No corpo suspenso, o peso \\(mg\\) e a tração vertical da corda se equilibram. Assim, a corda puxa o nó C para baixo com intensidade \\(mg\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No nó, as componentes horizontais das trações nos dois cabos se anulam por simetria. Como o ângulo é medido a partir da vertical, a componente vertical de cada tração vale \\(F\\cos\\theta\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[2F\\cos\\theta-mg=0\\quad\\Longrightarrow\\quad F=\\frac{mg}{2\\cos\\theta}.\\]"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourcePage": 2,
+        "sourceProvider": "Núcleo de Concursos da UFPR · critérios de avaliação",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/criterios/2fase/fisica.pdf"
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um objeto de massa \\(m\\) constante está suspenso em equilíbrio por um corda vertical (linha pontilhada CD) como mostrado na figura abaixo. A corda está conectada pelo ponto C a dois cabos (linhas cheias CA e CB), os quais, por sua vez, estão conectados, na parte superior, aos pontos A e B. Todos os cabos e a corda estão em equilíbrio e são, por hipótese, inextensíveis e têm massas desprezíveis quando comparadas com a massa do objeto suspenso. Cada cabo faz um ângulo \\(\\theta\\) com a vertical, como mostra a figura. Não há quaisquer outras forças atuando sobre o objeto além da exercida pela corda e pela atração gravitacional da Terra, e a intensidade da aceleração gravitacional é representada por \\(g\\). Não há outras forças no problema além das forças exercidas pelos cabos, pela corda e pela Terra."
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/54c9d03443f6cba6c1d05241.webp",
+            "alt": "Dois cabos partem de A e B e encontram-se em C, formando ângulos iguais com a vertical. A massa m fica suspensa na extremidade D da corda vertical."
+          }
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base na figura e nos dados informados, determine uma expressão algébrica para a intensidade \\(F\\) da força exercida por cada cabo para manter o sistema em equilíbrio."
+        }
+      ],
+      "context": null,
+      "answer": null,
+      "choices": []
+    }
+  ]
+}

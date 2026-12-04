@@ -1,0 +1,85 @@
+.exerciseTitle {
+  display: grid;
+  grid-template-columns: clamp(6rem, 12vw, 8.25rem) minmax(0, 1fr);
+  align-items: stretch;
+  overflow: clip;
+  margin-bottom: 1.45rem;
+  border: 1px solid var(--surface-line);
+  border-radius: 15px;
+  background: #f9fcff;
+  box-shadow: var(--panel-shadow);
+}
+.exerciseTitle h1 {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.22rem;
+  margin: 0;
+  padding: 0.65rem 0.4rem;
+  color: white;
+  background: #284e92;
+  font: 760 clamp(2.6rem, 5vw, 4.1rem) / 0.98 var(--face);
+  font-variant-numeric: tabular-nums;
+}
+.exerciseTitle h1 span {
+  font: 640 0.8rem / 1.2 var(--text);
+}
+.questionIdentity {
+  align-self: center;
+  padding-block: clamp(0.9rem, 1.3vw, 1rem);
+  padding-inline: clamp(0.85rem, 2.4vw, 1.6rem);
+}
+.exerciseTitle .examByline {
+  margin: 0;
+  color: #263d61;
+  font: 730 clamp(1.35rem, 2.4vw, 2rem) / 1.2 var(--text);
+  letter-spacing: -0.025em;
+}
+.exerciseTitle .examByline span {
+  color: #7a8da7;
+}
+.questionPhase {
+  margin-top: 0.23rem;
+  color: #536780;
+  font: 500 0.92rem / 1.45 var(--text);
+}
+.questionFacts {
+  --fact-gap: 1.22rem;
+  display: flex;
+  overflow: clip;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.3rem var(--fact-gap);
+  padding: 0;
+  margin: 0.5rem 0 0;
+  list-style: none;
+}
+.questionFacts li {
+  position: relative;
+  max-inline-size: 100%;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #375372;
+  font: 600 0.86rem / 1.42 var(--text);
+}
+.questionFacts li + li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: calc(-0.5 * var(--fact-gap));
+  top: 50%;
+  inline-size: 0.22rem;
+  block-size: 0.22rem;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: #7891ad;
+}
+@media (max-width: 26rem) {
+  .exerciseTitle {
+    grid-template-columns: 4.7rem minmax(0, 1fr);
+  }
+  .questionFacts {
+    --fact-gap: 0.92rem;
+    row-gap: 0.36rem;
+  }
+}

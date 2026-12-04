@@ -1,0 +1,787 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2025-exame-discursivo-biologia",
+    "institutionSlug": "uerj",
+    "year": 2025,
+    "phase": "2ª fase",
+    "booklet": "Biologia",
+    "kind": "vestibular",
+    "title": "UERJ 2025 · Exame Discursivo · Biologia",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+      "coverage": "Caderno integral de Biologia, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2025-discursivo-biologia-01",
+      "examSourceKey": "uerj-2025-exame-discursivo-biologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que diferentes tipos de células não são igualmente suscetíveis aos mesmos vírus? Por que uma hemácia madura de mamífero não permite a produção de novos vírus?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Questão conceitual sobre especificidade celular e hemácias maduras de mamíferos. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Dependência dos vírus em relação às células Por que diferentes tipos de células não são igualmente suscetíveis aos mesmos vírus? Por que uma hemácia madura de mamífero não permite a produção de novos vírus?",
+      "answer": "A interação com receptores celulares depende de compatibilidade entre moléculas do vírus e da célula. Hemácias maduras não têm núcleo nem ribossomos funcionais para sustentar a produção das proteínas virais.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Dependência dos vírus em relação às células",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dependência dos vírus em relação às células",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O acesso à célula e sua capacidade de sustentar a multiplicação são requisitos distintos. Na hemácia madura, a perda da maquinaria de síntese é decisiva mesmo que uma partícula entre em contato com a membrana."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-biologia-02",
+      "examSourceKey": "uerj-2025-exame-discursivo-biologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique os vasos X e Z no gráfico e justifique a identificação pelos padrões de pressão e área."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gráfico comparativo de pressão, velocidade e área transversal total das categorias de vasos. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Pressão e área total dos vasos Identifique os vasos X e Z no gráfico e justifique a identificação pelos padrões de pressão e área.",
+      "answer": "X corresponde às artérias, onde a pressão é máxima. Z corresponde aos capilares, cuja enorme quantidade resulta na maior área transversal total.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Pressão e área total dos vasos",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "comparação ou inferência",
+            "leitura de evidência visual"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pressão e área total dos vasos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare a área do conjunto de vasos, não o diâmetro de um único capilar. O bombeamento cardíaco também explica a maior pressão encontrada do lado arterial."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-biologia-03",
+      "examSourceKey": "uerj-2025-exame-discursivo-biologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que interação o esquema representa? Como ela difere da dominância entre alelos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Esquema em que a ação de um gene B impede a manifestação fenotípica de outro gene, A. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Quando um gene mascara outro Que interação o esquema representa? Como ela difere da dominância entre alelos?",
+      "answer": "É epistasia. Nela, um gene interfere na expressão fenotípica de outro locus. A dominância compara alelos do mesmo locus no heterozigoto.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Quando um gene mascara outro",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quando um gene mascara outro",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O critério é a posição genética das variantes que interagem. Ocultar um fenótipo, por si só, não basta para classificar o mecanismo sem saber se se trata de um ou mais loci."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-biologia-04",
+      "examSourceKey": "uerj-2025-exame-discursivo-biologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que o azul chamativo pôde ser favorecido nos machos apesar da maior predação? Por que o mesmo traço não foi favorecido nas fêmeas da espécie?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Fotografia de Thierry Boislard e descrição de machos azuis e fêmeas amarronzadas na espécie estudada. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Vantagens e custos da cor nos bichos-pau Por que o azul chamativo pôde ser favorecido nos machos apesar da maior predação? Por que o mesmo traço não foi favorecido nas fêmeas da espécie?",
+      "answer": "Machos mais visíveis podem obter mais acasalamentos e deixar mais descendentes, compensando parte do custo de sobrevivência. Nas fêmeas, a coloração discreta favorece a camuflagem sem perda equivalente de oportunidades de acasalamento.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Vantagens e custos da cor nos bichos-pau",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Vantagens e custos da cor nos bichos-pau",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A comparação exige distinguir sucesso reprodutivo de sobrevivência individual. A escolha das fêmeas e a proteção dos indivíduos que carregam ovos alteram o balanço entre custos e benefícios."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-biologia-05",
+      "examSourceKey": "uerj-2025-exame-discursivo-biologia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que espécie do gráfico corresponde melhor ao tipo r-estrategista e por quê? Ao introduzir simultaneamente uma espécie r e uma K num novo ambiente, qual teria maior chance inicial de estabelecer-se no modelo da prova?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Três curvas A, B e C de sobrevivência da juventude à velhice e um ambiente com nichos vagos. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Estratégias reprodutivas em um ambiente novo Que espécie do gráfico corresponde melhor ao tipo r-estrategista e por quê? Ao introduzir simultaneamente uma espécie r e uma K num novo ambiente, qual teria maior chance inicial de estabelecer-se no modelo da prova?",
+      "answer": "A curva C revela forte perda de jovens antes da vida adulta. A espécie r tende a obter vantagem inicial por produzir muitos descendentes e aumentar rapidamente em nichos desocupados.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Estratégias reprodutivas em um ambiente novo",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Estratégias reprodutivas em um ambiente novo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A curva é lida pela idade em que a mortalidade é maior. O segundo item pergunta sobre o começo da colonização sob as condições simplificadas do modelo; não estabelece superioridade em qualquer ambiente."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-biologia-06",
+      "examSourceKey": "uerj-2025-exame-discursivo-biologia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No modelo apresentado, a infância tem maior produção de fagos, enquanto no adulto a comunidade bacteriana cresce e os fagos se tornam mais estáveis. Qual dos dois ciclos clássicos é associado a cada fase? Justifique."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Esquema de Anshul Sinha e Corinne F. Maurice sobre as relações entre fagos e bactérias na microbiota intestinal. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Fagos na microbiota ao longo da vida No modelo apresentado, a infância tem maior produção de fagos, enquanto no adulto a comunidade bacteriana cresce e os fagos se tornam mais estáveis. Qual dos dois ciclos clássicos é associado a cada fase? Justifique.",
+      "answer": "Na infância, o modelo associa o ciclo lítico à liberação de numerosas partículas e à lise bacteriana. Na fase adulta, associa a lisogenia à persistência do material viral nas linhagens bacterianas sem lise imediata.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Fagos na microbiota ao longo da vida",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Fagos na microbiota ao longo da vida",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os nomes se distinguem pelo que ocorre com a bactéria no modelo: destruição após produção de partículas ou manutenção do material viral durante divisões celulares. As abundâncias do esquema são pistas, não uma regra universal para todas as idades."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-biologia-07",
+      "examSourceKey": "uerj-2025-exame-discursivo-biologia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em quais organelas se armazenam esses pigmentos, e qual sua importância na flor? Que evento no estilete permitiu a fecundação sem depender do deslocamento dos gametas na água externa?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Esquema do pistilo de Crocus sativus e descrição dos carotenoides presentes no estigma e no estilete. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A cor do açafrão e o estilete floral Em quais organelas se armazenam esses pigmentos, e qual sua importância na flor? Que evento no estilete permitiu a fecundação sem depender do deslocamento dos gametas na água externa?",
+      "answer": "Nos cromoplastos, um tipo de plasto; a cor pode atrair polinizadores. O crescimento do tubo polínico pelo estilete conduz os gametas masculinos em direção ao óvulo.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "A cor do açafrão e o estilete floral",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A cor do açafrão e o estilete floral",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro item trata da sinalização visual na polinização. O segundo trata de uma fase posterior: já depositado no estigma, o pólen germina e forma a estrutura de condução dos gametas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-biologia-08",
+      "examSourceKey": "uerj-2025-exame-discursivo-biologia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na formação dos folhetos embrionários, que etapa está em questão quando o desenvolvimento do ectoderma é afetado? Cite dois de seus derivados."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Situação de displasia ectodérmica no caderno de Biologia. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Origem dos folhetos embrionários Na formação dos folhetos embrionários, que etapa está em questão quando o desenvolvimento do ectoderma é afetado? Cite dois de seus derivados.",
+      "answer": "Gastrulação. A epiderme e tecidos do sistema nervoso são dois derivados ectodérmicos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Origem dos folhetos embrionários",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Origem dos folhetos embrionários",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na gastrulação se estabelecem os folhetos. A pergunta exige relacionar a origem embrionária comum a tecidos muito diferentes no adulto, e não listar apenas sintomas de uma doença."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-biologia-09",
+      "examSourceKey": "uerj-2025-exame-discursivo-biologia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que indício sustenta a passagem de um simbionte a uma organela? Dê outro exemplo de simbiose fixadora de nitrogênio e explique a importância desse elemento para a célula."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre uma cianobactéria associada a uma célula eucariótica e a fixação de nitrogênio. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "De simbionte a organela Que indício sustenta a passagem de um simbionte a uma organela? Dê outro exemplo de simbiose fixadora de nitrogênio e explique a importância desse elemento para a célula.",
+      "answer": "A transmissão estável da estrutura às células-filhas e sua dependência da célula hospedeira são indícios. Bactérias fixadoras associadas às raízes de leguminosas dão outro exemplo. O nitrogênio integra aminoácidos e bases dos ácidos nucleicos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "De simbionte a organela",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "De simbionte a organela",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A integração hereditária difere da simples convivência ocasional entre dois organismos. O benefício químico da fixação é converter N₂ em formas assimiláveis pelo metabolismo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-biologia-10",
+      "examSourceKey": "uerj-2025-exame-discursivo-biologia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual curva do gráfico representa a inibição não competitiva? Justifique comparando a atividade que se alcança quando há bastante substrato."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Curvas de atividade enzimática em função do substrato, com A como referência sem regulador. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Inibição e velocidade máxima Qual curva do gráfico representa a inibição não competitiva? Justifique comparando a atividade que se alcança quando há bastante substrato.",
+      "answer": "Curva D. Ela apresenta menor velocidade máxima, e o excesso de substrato não restaura o patamar de A.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Biologia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Inibição e velocidade máxima",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Inibição e velocidade máxima",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Num modelo não competitivo puro, o ligante atua em um sítio diferente daquele que recebe o substrato. O aspecto decisivo é a queda do patamar de atividade, e não apenas um deslocamento horizontal da curva."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Biologia.pdf"
+      }
+    }
+  ]
+}

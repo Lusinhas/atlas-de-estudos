@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2016-exame-discursivo-geografia",
+    "institutionSlug": "uerj",
+    "year": 2016,
+    "phase": "2ª fase",
+    "booklet": "Geografia",
+    "kind": "vestibular",
+    "title": "UERJ 2016 · Exame Discursivo · Geografia",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Caderno integral de Geografia, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2016-discursivo-geografia-01",
+      "examSourceKey": "uerj-2016-exame-discursivo-geografia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "De que dois continentes vinha parte importante desses fluxos? Apresente duas razões para a partida."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre os perigos enfrentados por migrantes que tentavam alcançar a Europa no período da prova. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Migrações rumo à Europa De que dois continentes vinha parte importante desses fluxos? Apresente duas razões para a partida.",
+      "answer": "África e Ásia. Desemprego e renda insuficiente são razões socioeconômicas possíveis; conflitos armados e perseguições também podem tornar a permanência inviável.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Migrações rumo à Europa",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Migrações rumo à Europa",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As trajetórias de migrantes e refugiados têm motivos diferentes. O mapa das origens não autoriza uma explicação idêntica para todos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-geografia-02",
+      "examSourceKey": "uerj-2016-exame-discursivo-geografia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que traço do relevo explica o número de túneis no Rio de Janeiro? Cite dois problemas de sua construção ou uso para a população."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa e reportagem Rio, cidade dos túneis. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Túneis e relevo carioca Que traço do relevo explica o número de túneis no Rio de Janeiro? Cite dois problemas de sua construção ou uso para a população.",
+      "answer": "Maciços como os da Tijuca e da Pedra Branca separam setores urbanos. Túneis implicam custos elevados e podem concentrar poluentes do tráfego em espaços pouco ventilados.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Túneis e relevo carioca",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Túneis e relevo carioca",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A obra reduz barreiras ao deslocamento, mas seus benefícios de conexão convivem com custos ambientais e financeiros."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-geografia-03",
+      "examSourceKey": "uerj-2016-exame-discursivo-geografia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como a abertura de vias pode influenciar a presença de serviços públicos no território? Indique também benefício para a qualidade de vida além da questão da segurança discutida na reportagem."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Notícia sobre intervenções urbanísticas na Rocinha. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Urbanização e controle do território Como a abertura de vias pode influenciar a presença de serviços públicos no território? Indique também benefício para a qualidade de vida além da questão da segurança discutida na reportagem.",
+      "answer": "A integração à malha urbana facilita a circulação pública e reduz o isolamento de áreas sob domínio de grupos ilícitos. Pode ampliar o atendimento de ambulâncias e a oferta de transporte coletivo.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Urbanização e controle do território",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Urbanização e controle do território",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A análise relaciona acessibilidade e cidadania. A mesma urbanização pode favorecer redes de água e esgoto e a chegada de serviços independentemente da política de segurança."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-geografia-04",
+      "examSourceKey": "uerj-2016-exame-discursivo-geografia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que característica ambiental se associa às regiões de maior risco no mapa? Dê uma razão socioeconômica para diferenças de mortalidade."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa e texto sobre distribuição geográfica da malária no período do exame. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Malária e desigualdade territorial Que característica ambiental se associa às regiões de maior risco no mapa? Dê uma razão socioeconômica para diferenças de mortalidade.",
+      "answer": "O mapa destaca áreas intertropicais quentes e úmidas. O acesso precário a diagnóstico e atendimento de saúde pode contribuir para mais mortes.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Malária e desigualdade territorial",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Malária e desigualdade territorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Separe o ambiente associado à distribuição do vetor das condições sociais que influem no atendimento e nos desfechos da doença."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-geografia-05",
+      "examSourceKey": "uerj-2016-exame-discursivo-geografia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que as áreas em laranja concentram riqueza? Cite duas atividades que ajudam a explicar essa concentração."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa da distribuição espacial da atividade econômica norte-americana. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Onde o PIB se concentra nos EUA Por que as áreas em laranja concentram riqueza? Cite duas atividades que ajudam a explicar essa concentração.",
+      "answer": "Coincidem com grandes metrópoles e redes urbanas densas. Serviços financeiros e atividades industriais de alta tecnologia geram valor elevado e se concentram nesses centros.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Onde o PIB se concentra nos EUA",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Onde o PIB se concentra nos EUA",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A área física é pequena em comparação com a parcela do produto porque funções de grande valor por trabalhador podem ocupar pouco espaço."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-geografia-06",
+      "examSourceKey": "uerj-2016-exame-discursivo-geografia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que são enganosas as afirmações de que o Brasil estaria em explosão demográfica e de que a pobreza seria produzida pela alta fecundidade?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Artigo de George Martine e José Eustáquio Diniz Alves sobre a dinâmica brasileira. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Duas teses demográficas equivocadas Por que são enganosas as afirmações de que o Brasil estaria em explosão demográfica e de que a pobreza seria produzida pela alta fecundidade?",
+      "answer": "A fecundidade caiu e o número absoluto de nascimentos ainda alto reflete em parte a estrutura etária. As desigualdades de renda, educação e acesso a planejamento reprodutivo ajudam a explicar diferenças de fecundidade, sem provar que filhos causem pobreza.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Duas teses demográficas equivocadas",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Duas teses demográficas equivocadas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Diferencie número total de nascidos da média de filhos por mulher e evite transformar uma associação social em relação causal automática."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-geografia-07",
+      "examSourceKey": "uerj-2016-exame-discursivo-geografia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual movimento corresponde a cada área? Indique dois fenômenos naturais associados aos contatos entre placas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa de placas tectônicas com áreas 1 e 2 e esquemas dos movimentos. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Dois limites de placas Qual movimento corresponde a cada área? Indique dois fenômenos naturais associados aos contatos entre placas.",
+      "answer": "Na área 1, deslizamento lateral ou falha transformante (D). Na área 2, convergência com subducção (C). Terremotos e vulcanismo são exemplos de fenômenos relacionados a limites de placas.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Dois limites de placas",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dois limites de placas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Não é necessário que todo limite produza ambos os efeitos com igual intensidade: o tipo de contato altera o comportamento tectônico."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-geografia-08",
+      "examSourceKey": "uerj-2016-exame-discursivo-geografia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Aponte uma consequência para as atividades humanas e outra para os sistemas naturais."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Letra de canção e texto sobre a ampliação das áreas atingidas pela estiagem. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Os efeitos da seca Aponte uma consequência para as atividades humanas e outra para os sistemas naturais.",
+      "answer": "Perdas agrícolas podem reduzir renda e abastecimento. No ambiente, a queda de vazão de rios e reservatórios altera habitats e a disponibilidade de água.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Os efeitos da seca",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Os efeitos da seca",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Organize a resposta pelas duas dimensões exigidas. Um efeito físico pode repercutir na sociedade, mas os exemplos precisam distinguir esses planos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-geografia-09",
+      "examSourceKey": "uerj-2016-exame-discursivo-geografia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que a proximidade imediata da fonte de energia perdeu força como critério locacional? Cite uma ação pública capaz de influir na escolha do local."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre fatores de localização de indústrias. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Energia e localização industrial Por que a proximidade imediata da fonte de energia perdeu força como critério locacional? Cite uma ação pública capaz de influir na escolha do local.",
+      "answer": "Redes de transmissão, dutos e transporte de combustíveis permitem consumir energia longe da fonte. Investimentos em infraestrutura ou incentivos fiscais podem atrair fábricas.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Energia e localização industrial",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Energia e localização industrial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Isso reduz a necessidade de instalar a fábrica junto ao recurso, mas não elimina a importância do preço e da confiabilidade do fornecimento."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-geografia-10",
+      "examSourceKey": "uerj-2016-exame-discursivo-geografia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique dois fatores que levem à perda de diversidade biológica em uma região."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Definição de biodiversidade e texto ambiental da prova. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Pressões sobre a biodiversidade Indique dois fatores que levem à perda de diversidade biológica em uma região.",
+      "answer": "Desmatamento e fragmentação de habitats; poluição de rios ou solos. A introdução de espécies invasoras é outro exemplo possível.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Geografia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Pressões sobre a biodiversidade",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pressões sobre a biodiversidade",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira pressão reduz ou separa populações. A segunda altera as condições de sobrevivência e pode excluir espécies mais sensíveis."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Geografia.pdf"
+      }
+    }
+  ]
+}

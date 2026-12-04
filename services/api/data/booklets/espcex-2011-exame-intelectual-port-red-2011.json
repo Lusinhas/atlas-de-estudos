@@ -1,0 +1,3875 @@
+{
+  "exam": {
+    "sourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+    "institutionSlug": "espcex",
+    "year": 2011,
+    "phase": "Exame intelectual",
+    "booklet": "Português e Redação · Modelo D",
+    "title": "EsPCEx 2011/2012 · Português e Redação · Modelo D",
+    "kind": "vestibular",
+    "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+    "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+    "archiveMember": "2011/Port_Red_2011.pdf",
+    "answerArchiveMembers": ["2011/Gabaritos_2011.pdf"],
+    "admissionYear": 2012,
+    "container": "rar",
+    "questionCount": 30,
+    "metadata": {
+      "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+      "originalQuestionCount": 30,
+      "sourceMember": "2011/Port_Red_2011.pdf",
+      "answerMember": "2011/Gabaritos_2011.pdf",
+      "examDate": "2011-09-18",
+      "model": "D",
+      "coverage": "As 30 questões objetivas de Português do caderno misto estão presentes. A proposta de escrita da página 11 não integra o banco de questões.",
+      "totalOriginal": 30
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--1",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 1,
+      "code": "1",
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual associação entre a expressão em destaque e seu valor está correta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O valor de até Qual associação entre a expressão em destaque e seu valor está correta?",
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 1,
+        "sourcePage": 2,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "E",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "O valor de até",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e3689c8f437795050b0a29166867eec64b3fa4d0e3532567771aed99b1efbe6b",
+            "skill": "O valor de até"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Bem, modificando curto, serviria para nomear uma qualidade."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Até, diante de aceitaria, seria adjunto de modo."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Até, antes de as palavras não ditas, seria marcador de intensidade."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A mesma ocorrência anterior indicaria direção."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Até o amanhecer, numa espera, delimita um período de tempo."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na última opção o amanhecer é o limite temporal da espera. O até que inclui algo numa afirmação tem valor de inclusão ou destaque, não de direção espacial."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "O valor de até",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--2",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 2,
+      "code": "2",
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um conselho dirigido a você aparecem formas como escreva, gostaria, lesse, contaria e conte. Qual classificação ou transformação é correta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tempos e modos verbais Em um conselho dirigido a você aparecem formas como escreva, gostaria, lesse, contaria e conte. Qual classificação ou transformação é correta?",
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 2,
+        "sourcePage": 2,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "D",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Tempos e modos verbais",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f0c954d9d4437f437c1a9a1e5ec0824a7575f4f9774879b8d6316f8cf4e5900e",
+            "skill": "Tempos e modos verbais"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ao mudar para tu, o último imperativo negativo necessariamente seria conteis."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Escreva, contaria e conte seriam todas formas de pretérito perfeito."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ao mudar o destinatário para nós, lesse teria obrigatoriamente de se tornar lesses."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Gostaria pertence ao futuro do pretérito do indicativo; lesse, ao pretérito imperfeito do subjuntivo."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Para vocês, as formas afirmativas seriam escrevais e conteis."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Gostaria expressa uma hipótese ou desejo pelo futuro do pretérito. Lesse apresenta a ação de ler em hipótese subordinada. Para vocês, os imperativos adequados seriam escrevam e contem."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Tempos e modos verbais",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--3",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 3,
+      "code": "3",
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em O Apólogo, Machado de Assis encadeia a dúvida sobre ter dito algo, o conteúdo dito e a caracterização de uma baronesa. Na construção “Não sei se disse que isto se passava em casa de uma baronesa, que tinha a modista ao pé de si”, classifique o primeiro se, o que após disse e o que após baronesa."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Três conectores em uma passagem de Machado Em O Apólogo, Machado de Assis encadeia a dúvida sobre ter dito algo, o conteúdo dito e a caracterização de uma baronesa. Na construção “Não sei se disse que isto se passava em casa de uma baronesa, que tinha a modista ao pé de si”, classifique o primeiro se, o que após disse e o que após baronesa.",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 3,
+        "sourcePage": 2,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "B",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Três conectores em uma passagem de Machado",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e634ba9b480cb7e52f1e537595af91c16e77ce9e707e27d43f2ece9b211f0de7",
+            "skill": "Três conectores em uma passagem de Machado"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Integrante, integrante, conjunção final."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Integrante, integrante, pronome relativo."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Condicional, causal, integrante."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Relativo, integrante, integrante."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Condicional, relativo, relativo."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se introduz a pergunta indireta que complementa sei. O primeiro que introduz o conteúdo de disse. O último retoma baronesa e exerce função de sujeito de tinha, como pronome relativo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Três conectores em uma passagem de Machado",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--4",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 4,
+      "code": "4",
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em Vozes d’África, de Castro Alves, o continente aparece como uma figura que fala em primeira pessoa, possui peito e se veste para o luto. Qual figura de linguagem organiza essa construção?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A voz atribuída à África Em Vozes d’África, de Castro Alves, o continente aparece como uma figura que fala em primeira pessoa, possui peito e se veste para o luto. Qual figura de linguagem organiza essa construção?",
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 4,
+        "sourcePage": 3,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "E",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "A voz atribuída à África",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "5e644c85a4c682fcc86c996e9580f8fd863565056e0b4c3b04c1b5f1accf902d",
+            "skill": "A voz atribuída à África"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Catacrese."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Assíndeto."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Anacoluto."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Polissíndeto."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Prosopopeia."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O traço decisivo é atribuir voz, corpo e gestos humanos a um continente. Isso caracteriza personificação, também chamada prosopopeia."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "A voz atribuída à África",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--5",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 5,
+      "code": "5",
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nos versos de Fernando Pessoa, a ordem direta do final seria “Meu olhar parado enche-se de lágrimas”. Qual termo é sujeito da forma enche-se?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Sujeito após o verbo Nos versos de Fernando Pessoa, a ordem direta do final seria “Meu olhar parado enche-se de lágrimas”. Qual termo é sujeito da forma enche-se?",
+      "answer": "C",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 5,
+        "sourcePage": 3,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "C",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Sujeito após o verbo",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "08550ba3f258f0d16a5405a7392f157ff4f1c766405846ffaf47121487e7d729",
+            "skill": "Sujeito após o verbo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A velha música."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Lágrimas."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Meu olhar parado."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Música."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Eu."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O que se enche é o olhar, núcleo singular de meu olhar parado e termo com o qual concorda o verbo. Lágrimas integra o complemento iniciado por de."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Sujeito após o verbo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--6",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 6,
+      "code": "6",
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Mantendo tu como interlocutor, preencha “Se o ___, avisa-me”, com o sentido de enxergar alguém numa ocasião futura."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Futuro do subjuntivo de ver Mantendo tu como interlocutor, preencha “Se o ___, avisa-me”, com o sentido de enxergar alguém numa ocasião futura.",
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 6,
+        "sourcePage": 3,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "D",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Futuro do subjuntivo de ver",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "846ee460726ad9c5025fdfc63615fb4c96c29e0720de36d9c2ec4b4e35f39dc7",
+            "skill": "Futuro do subjuntivo de ver"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "veres"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "vir"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "reverdes"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "vires"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "ver"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Após se em condição futura, usa-se o futuro do subjuntivo. Para ver: se eu vir, se tu vires. A flexão avisa no imperativo afirmativo também é de tu."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Futuro do subjuntivo de ver",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--7",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 7,
+      "code": "7",
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual par preserva corretamente o verbo e a pessoa gramatical da ordem quando se acrescenta a negação?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Negação no imperativo Qual par preserva corretamente o verbo e a pessoa gramatical da ordem quando se acrescenta a negação?",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 7,
+        "sourcePage": 3,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "B",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Negação no imperativo",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b043cfd0f54f901aa9407a63b6c0eb10776a22cee599e150e5c75c6f95628b2a",
+            "skill": "Negação no imperativo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Sai → não saies."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Deixai → não deixeis."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Dai → não dês."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Escreve → não escreva."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Apõe → não aponheis."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O imperativo negativo toma formas do presente do subjuntivo. Deixai é segunda pessoa do plural; a correspondente forma negativa é não deixeis. Em várias das outras opções a pessoa muda."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Negação no imperativo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--8",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 8,
+      "code": "8",
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual frase é uma oração sem sujeito?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Haver impessoal Qual frase é uma oração sem sujeito?",
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 8,
+        "sourcePage": 3,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "D",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Haver impessoal",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "9e5dfc94772435c343a88b5304127de5c38d881e47dc5e75f7616ba1bfede64a",
+            "skill": "Haver impessoal"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O rapaz houve-se bem na prova."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Havia falado do assunto."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Há de existir uma solução."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Não há possibilidade de sucesso."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Havia-o por insensato."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Haver com sentido de existir é impessoal, como em não há possibilidade. Em há de existir, o verbo principal é existir e uma solução é seu sujeito. Nos demais casos haver tem outro valor ou funciona como auxiliar."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Haver impessoal",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--9",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 9,
+      "code": "9",
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No quarteto reproduzido no caderno, os versos conservam metro regular e terminam em verdade, alguma, majestade e suma. Como classificar as rimas e os versos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Versificação e posição das rimas No quarteto reproduzido no caderno, os versos conservam metro regular e terminam em verdade, alguma, majestade e suma. Como classificar as rimas e os versos?",
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 9,
+        "sourcePage": 4,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "E",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Versificação e posição das rimas",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "99c33932c3e95a13d7283615f6e01ca1a2d36214d58cd38c6d6a7972a0b840c0",
+            "skill": "Versificação e posição das rimas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Rimas alternadas e versos livres."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Rimas emparelhadas e versos brancos."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Rimas interpoladas e versos tradicionais."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Rimas raras e versos brancos."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Rimas alternadas e versos tradicionais."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Verdade rima com majestade e alguma com suma, dispondo as rimas como ABAB. Há regularidade métrica e há rima: não cabe classificá-los como livres ou brancos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Versificação e posição das rimas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--10",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 10,
+      "code": "10",
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual classificação pelo sentido corresponde ao pedido negativo em que alguém solicita ao interlocutor que não o leve para o mar?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Modalidade de uma frase Qual classificação pelo sentido corresponde ao pedido negativo em que alguém solicita ao interlocutor que não o leve para o mar?",
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 10,
+        "sourcePage": 4,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "D",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Modalidade de uma frase",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "76c15c41c0051cdd80d0423566f6a6fc0937bc0b3fb78a94dd4e1deadc648195",
+            "skill": "Modalidade de uma frase"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Optativa."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Imprecativa."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Declarativa."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Imperativa."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Exclamativa."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O enunciador orienta a conduta de outra pessoa. A modalidade imperativa também compreende pedidos e ordens negativas; não exige entoação exaltada."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Modalidade de uma frase",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--11",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 11,
+      "code": "11",
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na passagem em que o narrador machadiano sai do tribunal e vem pensando em uma frase, que aspecto verbal predomina na locução vim pensando?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Perífrase e duração Na passagem em que o narrador machadiano sai do tribunal e vem pensando em uma frase, que aspecto verbal predomina na locução vim pensando?",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 11,
+        "sourcePage": 4,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "B",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Perífrase e duração",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "cd7550be3c5cb7612f933533f72369a9a193d8fc1ebef05c060b02b9db0ac54d",
+            "skill": "Perífrase e duração"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Início da ação."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Duração ou continuidade."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ato pontual."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ação descontínua."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Conclusão."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A combinação com gerúndio representa o pensamento como processo que se prolonga durante o deslocamento. O foco não recai num único instante nem no término da reflexão."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Perífrase e duração",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--12",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 12,
+      "code": "12",
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual das listas não contém erro de grafia?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Grafia das palavras Qual das listas não contém erro de grafia?",
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 12,
+        "sourcePage": 4,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "D",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Grafia das palavras",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "63c291a9abb4a2e4ecebc52656b7e6ecc29f280c06f1fac681d03ee687bd5a21",
+            "skill": "Grafia das palavras"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "cotelaria; majestade; giló; continue; viajem."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "miçanga; dansar; ganço; possues; cafajeste."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "chuchu; pajem; exceção; escárnio; atravéz."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "cachimbo; capixaba; caxumba; coturno; vicissitude."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "esteriótipo; analisar; catalizador; gesso; entopir."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A quarta sequência respeita a grafia lexical de todos os termos, inclusive vicissitude. Nas demais aparecem, por exemplo, giló por jiló, dansar por dançar, atravéz por através e esteriótipo por estereótipo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Grafia das palavras",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--13",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 13,
+      "code": "13",
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma primeira oração diz o que alguns afirmavam; a segunda usa a construção “outros, que…”, deixando subentendido o verbo diziam. Em qual alternativa a vírgula tem o mesmo papel?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Vírgula no lugar de um verbo Uma primeira oração diz o que alguns afirmavam; a segunda usa a construção “outros, que…”, deixando subentendido o verbo diziam. Em qual alternativa a vírgula tem o mesmo papel?",
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 13,
+        "sourcePage": 4,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "E",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Vírgula no lugar de um verbo",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "3221e67732cd579d0f1ef3ce1a8a8b9f183af29e8e01b0c65935f7af0865f080",
+            "skill": "Vírgula no lugar de um verbo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Isolar uma explicação introduzida por isto é."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Isolar a indicação diz Cícero no meio da frase."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Destacar um objeto retomado por pronome."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Isolar expressões adverbiais intercaladas."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Contrastar mãos pequenas com dedos finos retomando, por elipse, o verbo eram na segunda oração."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A figura é zeugma: omite-se um elemento já expresso e recuperável. Assim como diziam é recuperado depois de outros, eram é recuperado na caracterização dos dedos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Vírgula no lugar de um verbo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--14",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 14,
+      "code": "14",
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quando seleção vocabular, combinação sonora e estrutura do enunciado põem em primeiro plano a construção da própria mensagem, qual função da linguagem predomina?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Funções da linguagem Quando seleção vocabular, combinação sonora e estrutura do enunciado põem em primeiro plano a construção da própria mensagem, qual função da linguagem predomina?",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 14,
+        "sourcePage": 5,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "B",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Funções da linguagem",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6c8de0ef2f352dab9d57312f529f6d65b2bbe9eb9909464f84906ef9d9dfc8ee",
+            "skill": "Funções da linguagem"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Fática."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Poética."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Emotiva."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Referencial."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Metalinguística."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A função poética privilegia como a mensagem foi construída. Isso se distingue da função metalinguística, cujo foco é explicar o próprio código."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Funções da linguagem",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--15",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 15,
+      "code": "15",
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual análise da estrutura e formação dos vocábulos é correta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Elementos de formação de palavras Qual análise da estrutura e formação dos vocábulos é correta?",
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 15,
+        "sourcePage": 5,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "D",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Elementos de formação de palavras",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f9e3fd13d1b22988d087e9205755180a78c75c96c6dfd5c434198b3027abf633",
+            "skill": "Elementos de formação de palavras"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Perfeição e percurso seriam cognatos por compartilharem radical."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Combatente seria caso de derivação parassintética."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Pontiagudo seria composto por justaposição sem alteração dos elementos."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Em exportar e êxodo, os elementos iniciais têm em comum a ideia de saída."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O elemento hipo- de hipótese significaria anterioridade."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O elemento de exportar se relaciona a levar para fora; êxodo designa saída. As palavras não precisam pertencer à mesma família para que seus elementos de origem tenham valor semântico correspondente. Combatente, por exemplo, contém sufixação."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Elementos de formação de palavras",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--16",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 16,
+      "code": "16",
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para reconstruir as palavras correspondentes a obsessivamente, obcecado, traz e exceção em “ob_e_ivamente, ob_ecado, tra_, e_e_ão”, que sequência de letras preenche as lacunas na ordem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Escolher grafemas Para reconstruir as palavras correspondentes a obsessivamente, obcecado, traz e exceção em “ob_e_ivamente, ob_ecado, tra_, e_e_ão”, que sequência de letras preenche as lacunas na ordem?",
+      "answer": "C",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 16,
+        "sourcePage": 5,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "C",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Escolher grafemas",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "d2f7e364c087a5d493c932a1f0d7bfbcbb6aa4e26945b41e545fd7ce209df056",
+            "skill": "Escolher grafemas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "c, ss, c, z, xc, ç."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "s, c, c, z, xc, ç."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "s, ss, c, z, xc, ç."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "c, ss, c, z, xc, ç."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "s, ss, s, z, xc, ç."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Obsessivamente deriva da família de obsessão e leva o primeiro s e o dígrafo ss. Obcecado tem c após b. Traz é forma de trazer; exceção se escreve com xc e ç."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Escolher grafemas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--17",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 17,
+      "code": "17",
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em qual caso onde retoma adequadamente um lugar, segundo a norma-padrão usada na prova?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Onde e antecedente locativo Em qual caso onde retoma adequadamente um lugar, segundo a norma-padrão usada na prova?",
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 17,
+        "sourcePage": 5,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "D",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Onde e antecedente locativo",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e822683abe72abe334f29b9684c23c3c66fc5e3b8c220cc0a708b7ed261fe2be",
+            "skill": "Onde e antecedente locativo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma situação embaraçosa onde faltavam palavras."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma crença onde se admite uma metamorfose."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma felicidade onde até o chefe se contagiava."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Cidades onde faltam água e eletricidade regulares."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma condição onde o trabalho perde sentido."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cidades é antecedente de valor locativo, permitindo a paráfrase “nas quais”. Para os antecedentes abstratos das outras opções, a norma cobrada prefere construções como em que ou na qual."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Onde e antecedente locativo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--18",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 18,
+      "code": "18",
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Millôr Fernandes brinca com a possibilidade concreta de uma porta ser maior que um portão. Que interpretação explica o efeito?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Humor e a terminação aumentativa Millôr Fernandes brinca com a possibilidade concreta de uma porta ser maior que um portão. Que interpretação explica o efeito?",
+      "answer": "C",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 6,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 18,
+        "sourcePage": 6,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "C",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Humor e a terminação aumentativa",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "580292330ecd3d813d57ed5dcbaf6b87c4cfd9c46bdd8d999aed985d403e27ae",
+            "skill": "Humor e a terminação aumentativa"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A terminação -ão nem sempre é sufixo, o que tornaria impossível qualquer humor."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O enunciado seria literal e discutiria apenas competência comunicativa."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A palavra portão sugere um aumentativo, mas o tamanho do objeto real pode contrariar a expectativa criada pela forma da palavra."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Dentes e boca seriam metaforicamente os dois acessos."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A imagem trataria exclusivamente da dificuldade de interpretação textual."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O humor depende da diferença entre a expectativa produzida pelo sufixo e o significado lexical de portão, que designa um tipo de acesso e não precisa ser fisicamente maior que toda porta."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Humor e a terminação aumentativa",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--19",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 19,
+      "code": "19",
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No verso de Alberto Caeiro, falar das coisas com o modo de falar aprendido ao observá-las indica maneira. Em qual alternativa a preposição com assume valor correspondente?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Valores semânticos de com No verso de Alberto Caeiro, falar das coisas com o modo de falar aprendido ao observá-las indica maneira. Em qual alternativa a preposição com assume valor correspondente?",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 6,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 19,
+        "sourcePage": 6,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "B",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Valores semânticos de com",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f38ea39638092522b37e618b2311ff87e26c09eabc44b0de62083de9f324dcab",
+            "skill": "Valores semânticos de com"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Casar com uma dama."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Viver feliz com a consciência tranquila por ter cumprido o dever."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Assustar alguém com um instrumento de aço."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ficar com um companheiro."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Cavar um túmulo com as mãos."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Viver com a consciência tranquila descreve em que condição ou de que modo se vivia. Nos exemplos com instrumento ou com as mãos, a preposição aponta o meio empregado; ficar com alguém indica companhia."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Valores semânticos de com",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--20",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "number": 20,
+      "code": "20",
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Num trecho de Os Sertões, o narrador afirma que um acontecimento foi sério, ainda que a designação posterior de combate lhe parecesse exagerada. A relação expressa pela oração com ainda que é de que tipo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Relação entre duas orações Num trecho de Os Sertões, o narrador afirma que um acontecimento foi sério, ainda que a designação posterior de combate lhe parecesse exagerada. A relação expressa pela oração com ainda que é de que tipo?",
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 7,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 20,
+        "sourcePage": 7,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "E",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Relação entre duas orações",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "8f11dfcea6cfc887128565cdf108247b9c3a818f71c17956732a5ee23ca93a5a",
+            "skill": "Relação entre duas orações"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Causa."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Consequência."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Proporção."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Finalidade."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Concessão."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A segunda oração apresenta um fato que poderia contrariar o primeiro mas não o impede: mesmo sem merecer tal designação, o acontecimento foi sério. Ainda que é uma locução concessiva."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Relação entre duas orações",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 7
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--21",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "literatura",
+      "topicSlug": null,
+      "number": 21,
+      "code": "21",
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em I-Juca-Pirama, um guerreiro suplica por tempo para cuidar do pai e sustenta que sua emoção é compatível com a coragem. A leitura do episódio e de seu ritmo aponta para qual caracterização?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Indianismo e construção poética Em I-Juca-Pirama, um guerreiro suplica por tempo para cuidar do pai e sustenta que sua emoção é compatível com a coragem. A leitura do episódio e de seu ritmo aponta para qual caracterização?",
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 7,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 21,
+        "sourcePage": 7,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "A",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Indianismo e construção poética",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e346ea11ec2de445711155d7d8749cf0135138c2a09b2a7ff2e7e36cf8fd9faf",
+            "skill": "Indianismo e construção poética"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Poema indianista romântico que combina aspectos líricos, dramáticos e épicos com trabalho métrico e musical."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Poema barroco em decassílabos, dominado por estados contraditórios."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Lírica byroniana predominantemente individualista e pessimista."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Poema parnasiano de impassibilidade antirromântica."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Poema simbolista de evasão espiritual."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O poema de Gonçalves Dias está ligado ao indianismo romântico. A fala emocionada da personagem se integra a um enredo de honra e conflito, e o ritmo varia com a situação dramática."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Indianismo e construção poética",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 7
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--22",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "literatura",
+      "topicSlug": null,
+      "number": 22,
+      "code": "22",
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual afirmação caracteriza a segunda fase do Modernismo brasileiro?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Segunda geração modernista Qual afirmação caracteriza a segunda fase do Modernismo brasileiro?",
+      "answer": "C",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 7,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 22,
+        "sourcePage": 7,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "C",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Segunda geração modernista",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1601530563f78c156728cad535cc41a5bccd5685a7ac4d60554247aa878d679e",
+            "skill": "Segunda geração modernista"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Retorno ao medievalismo e idealização romântica do indígena."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Predomínio de jogos verbais rebuscados e culto barroco ao detalhe."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Aprofundamento das conquistas de 1922 com novas preocupações sociais e políticas."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Produção puramente documental sem elaboração literária."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Retorno integral às normas clássicas e à mitologia greco-romana."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A geração de 1930 já podia partir da liberdade conquistada na fase inicial. A prosa regional e a produção poética expandiram a investigação social e existencial, com grande diversidade de autores e formas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Segunda geração modernista",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 7
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--23",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "literatura",
+      "topicSlug": null,
+      "number": 23,
+      "code": "23",
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual recurso se relaciona diretamente à ficção de Clarice Lispector?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Características da narrativa de Clarice Lispector Qual recurso se relaciona diretamente à ficção de Clarice Lispector?",
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 8,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 23,
+        "sourcePage": 8,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "A",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Características da narrativa de Clarice Lispector",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "2a8ce3acd3e9822b75f337d4af5a4270a6e71eebe7aa5b21a372da4d14e80bf4",
+            "skill": "Características da narrativa de Clarice Lispector"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Fluxo da consciência e organização do tempo pela experiência interior."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Foco exclusivo na seca e no sofrimento da sertaneja."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Retomada do concretismo como fundamento de suas narrativas."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Recriação da língua principalmente por arcaísmos e neologismos sertanejos."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Simbolismo documental como principal procedimento."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O texto pode acompanhar percepções, associações e crises interiores, deslocando o centro da narrativa da sucessão cronológica de eventos para a experiência da personagem."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Características da narrativa de Clarice Lispector",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 8
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--24",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "literatura",
+      "topicSlug": null,
+      "number": 24,
+      "code": "24",
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual afirmação sobre literatura é pertinente?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Romance de costumes e literatura brasileira Qual afirmação sobre literatura é pertinente?",
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 8,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 24,
+        "sourcePage": 8,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "A",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Romance de costumes e literatura brasileira",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1c22cf5d176e31c982652cc5a0fd45c4ec56256e1784123b65f9f0e2d9f9774e",
+            "skill": "Romance de costumes e literatura brasileira"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A Moreninha apresenta costumes da sociedade do Rio de Janeiro imperial no romance urbano romântico."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A poética barroca se definiria pela reprodução de um fragmento de vida conforme observado, sem a tensão histórica própria do movimento."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Virgília seria exemplo simples de idealização romântica da mulher por Machado."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A originalidade da prosa de Gregório de Matos consistiria em satirizar a sociedade carioca."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O trovadorismo português teria se restringido a copiar o provençal."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O romance de Joaquim Manuel de Macedo combina a intriga amorosa com ambientes e práticas de sociabilidade do Rio de Janeiro oitocentista. Virgília recebe tratamento irônico e ambivalente, e a sátira de Gregório de Matos se relaciona sobretudo com a Bahia colonial."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Romance de costumes e literatura brasileira",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 8
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--25",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "literatura",
+      "topicSlug": null,
+      "number": 25,
+      "code": "25",
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual afirmação sobre a história literária brasileira é correta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ficção madura de Machado de Assis Qual afirmação sobre a história literária brasileira é correta?",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 8,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 25,
+        "sourcePage": 8,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "B",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Ficção madura de Machado de Assis",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "eb7490680b3b1881ca5664cd4029b47b902c96cb1886ee35cdb2f84dde05c4f4",
+            "skill": "Ficção madura de Machado de Assis"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A primeira geração romântica define-se principalmente por frustrações pessoais e ultrarromantismo."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Na maturidade, Machado de Assis problematiza a existência, as motivações e as contradições das personagens."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Canaã faria parte das obras dos jesuítas."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O Simbolismo simplesmente afirmaria o Naturalismo e a estética parnasiana."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O Barroco seria definido sem tensões pela recuperação de um antropocentrismo renascentista."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ficção madura de Machado investiga a ambiguidade do comportamento e põe em dúvida a interpretação que os narradores propõem. Isso explica a ênfase da opção B em problematização, sem converter o escritor em integrante de uma escola filosófica posterior."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Ficção madura de Machado de Assis",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 8
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--26",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "literatura",
+      "topicSlug": null,
+      "number": 26,
+      "code": "26",
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual afirmação sobre movimentos e obras é adequada?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Elementos do Simbolismo Qual afirmação sobre movimentos e obras é adequada?",
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 9,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 26,
+        "sourcePage": 9,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "D",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Elementos do Simbolismo",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "67003e837274c6fc22af8e57637180e13d4c13ed571ff67c11648d8522ebb20e",
+            "skill": "Elementos do Simbolismo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "No final do século XIX, a tríade dominante seria Romantismo, Simbolismo e Pré-Modernismo."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Bartolomeu Dias seria o herói que narra a conquista das Índias em Os Lusíadas."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Todo narrador naturalista se limitaria a uma neutralidade absoluta diante das personagens."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O Simbolismo explora sugestão, interioridade e dimensões da experiência que escapam à explicação puramente racional."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O Arcadismo brasileiro teria repudiado as formas e valores clássicos."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um traço simbolista é explorar percepções sutis, estados subjetivos e relações sugeridas por sonoridade e imagens. A objetividade é um programa do Naturalismo e não garante ausência de julgamento em toda obra."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Elementos do Simbolismo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 9
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--27",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "literatura",
+      "topicSlug": null,
+      "number": 27,
+      "code": "27",
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual dupla participou da primeira fase modernista brasileira e de projetos de revisão crítica da cultura nacional?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Nomes da primeira fase modernista Qual dupla participou da primeira fase modernista brasileira e de projetos de revisão crítica da cultura nacional?",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 9,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 27,
+        "sourcePage": 9,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "B",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Nomes da primeira fase modernista",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "3d1c53612300a721dfa16433c8df614cbf8014a8da8449c87dfa94989a8d1c78",
+            "skill": "Nomes da primeira fase modernista"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Manuel Bandeira e Clarice Lispector."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Mário de Andrade e Oswald de Andrade."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Graça Aranha e Monteiro Lobato."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Carlos Drummond de Andrade e Lima Barreto."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Euclides da Cunha e Monteiro Lobato."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Mário e Oswald de Andrade estão associados ao movimento de 1922 e a diferentes propostas de repensar a relação entre cultura brasileira, tradição e influências externas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Nomes da primeira fase modernista",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 9
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--28",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "literatura",
+      "topicSlug": null,
+      "number": 28,
+      "code": "28",
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na comparação entre fases, qual ênfase a questão associa à poesia brasileira da segunda geração modernista?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Poesia modernista de segunda geração Na comparação entre fases, qual ênfase a questão associa à poesia brasileira da segunda geração modernista?",
+      "answer": "C",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 9,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 28,
+        "sourcePage": 9,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "C",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Poesia modernista de segunda geração",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "3b94a978f0e5e6ba90af4c0b4fc8cce2299f6bbaf6c8c02d28d77d79b7a0d8ce",
+            "skill": "Poesia modernista de segunda geração"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Regionalismo como característica geral idêntica à da prosa."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Adoção obrigatória de formas fixas em prejuízo da liberdade."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Reflexão sobre o sentido da existência humana."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Nacionalismo e denúncia social como traços exclusivos."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Experimentalismo formal como único ou principal programa de novidade."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Poetas dessa geração aprofundam temas como tempo, identidade, vida e morte. Há também poesia política e social; a opção C representa a ênfase que o item distingue da ruptura programática mais associada à fase inicial."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Poesia modernista de segunda geração",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 9
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--29",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "literatura",
+      "topicSlug": null,
+      "number": 29,
+      "code": "29",
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em qual parte de Os Sertões, de Euclides da Cunha, se concentra a discussão etnológica sobre as populações brasileiras?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Organização de Os Sertões Em qual parte de Os Sertões, de Euclides da Cunha, se concentra a discussão etnológica sobre as populações brasileiras?",
+      "answer": "C",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 9,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 29,
+        "sourcePage": 9,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "C",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Organização de Os Sertões",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "8653c32300da5c2e8036d182dacf5af9fe1bf101051e113d9fe08a83e696481f",
+            "skill": "Organização de Os Sertões"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A Terra."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O Nordestino."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O Homem."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A Guerra."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A Luta."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A obra se organiza em A Terra, O Homem e A Luta. O segundo segmento reúne a interpretação das populações sob teorias correntes na época; o terceiro trata do confronto de Canudos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Organização de Os Sertões",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 9
+      }
+    },
+    {
+      "sourceKey": "espcex-2011-exame-intelectual-port-red-2011--30",
+      "examSourceKey": "espcex-2011-exame-intelectual-port-red-2011",
+      "subjectSlug": "literatura",
+      "topicSlug": null,
+      "number": 30,
+      "code": "30",
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Numere Senhora (1), Memórias de um sargento de milícias (2), O Ateneu (3), Usina (4) e Quincas Borba (5). Associe, na ordem, as descrições: romance de costumes com personagens populares; história de Aurélia e Fernando Seixas; declínio de Rubião após receber uma herança; lembranças de Sérgio no internato; transformação da produção açucareira pela indústria."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Personagens, ambientes e romances Numere Senhora (1), Memórias de um sargento de milícias (2), O Ateneu (3), Usina (4) e Quincas Borba (5). Associe, na ordem, as descrições: romance de costumes com personagens populares; história de Aurélia e Fernando Seixas; declínio de Rubião após receber uma herança; lembranças de Sérgio no internato; transformação da produção açucareira pela indústria.",
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+      "page": 10,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2011/Port_Red_2011.pdf",
+        "answerMember": "2011/Gabaritos_2011.pdf",
+        "originalNumber": 30,
+        "sourcePage": 10,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "originalAnswer": "E",
+        "model": "D",
+        "wording": "Redação independente com os dados e a ordem das opções do modelo D.",
+        "edition": 2011,
+        "topic": "Personagens, ambientes e romances",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b0dbcc3308741f26a54ff660a30a416fcd361c050dc1f836f72f5ac1d4792fe2",
+            "skill": "Personagens, ambientes e romances"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,1,5,4,3."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,1,4,3,5."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,5,2,3,4."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,4,5,2,3."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,1,5,3,4."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Manuel Antônio de Almeida retrata tipos populares nas Memórias, enquanto José de Alencar discute dinheiro e casamento em Senhora. Rubião pertence ao romance machadiano Quincas Borba."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O Ateneu traz as memórias escolares de Sérgio. Usina, de José Lins do Rego, trata das mudanças na economia açucareira. Portanto a ordem é 2,1,5,3,4."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Personagens, ambientes e romances",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2011.rar",
+        "sourcePage": 10
+      }
+    }
+  ]
+}

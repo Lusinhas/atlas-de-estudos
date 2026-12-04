@@ -1,0 +1,95 @@
+.reader {
+  max-width: min(100%, 920px);
+  width: 100%;
+  margin-inline: auto;
+}
+.reader h2,
+.reader h3,
+.reader h4 {
+  margin-top: 1.5em;
+}
+.material {
+  font-size: 1.04rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.material > * + * {
+  margin-top: 1em;
+}
+.assessmentTheme {
+  display: grid;
+  gap: 0.48rem;
+}
+.assessmentTheme .themeSubject {
+  color: #243e68;
+  font: 670 1.12em / 1.45 var(--text);
+  overflow-wrap: anywhere;
+}
+.material .lead {
+  font-size: 1.16em;
+  font-weight: 600;
+}
+.material h2 {
+  font-size: 1.75rem;
+}
+.material .citation {
+  white-space: pre-line;
+  color: var(--sub);
+  font-size: 0.85rem;
+}
+.material blockquote,
+.callout {
+  margin-inline: 0;
+  border-left: 4px solid #5673d2;
+  background: #e9f1ff;
+  padding: 0.85rem 1.2rem;
+  border-radius: 0 8px 8px 0;
+}
+.material cite {
+  display: block;
+  font-style: normal;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+}
+.material li + li {
+  margin-top: 0.38rem;
+}
+.material figure {
+  text-align: center;
+}
+.lessonChapter .material > hr:has(+ figure),
+.lessonChapter .material > figure + hr {
+  margin: 1em 0;
+  border: 0;
+  border-block-start: 1px solid var(--book-line);
+}
+.lessonChapter:has(> .material:last-child > .paragraph:last-child)
+  + .lessonChapter
+  > .material:first-child
+  > figure:first-child:has(> img) {
+  padding-block-start: 1em;
+  border-block-start: 1px solid var(--book-line);
+}
+.lessonChapter:has(> .material:last-child > figure:last-child > img)
+  + .lessonChapter
+  > .material:first-child
+  > .paragraph:first-child {
+  padding-block-start: 1em;
+  border-block-start: 1px solid var(--book-line);
+}
+.lessonChapter .material > hr:has(+ figure):first-child {
+  margin-block-start: 0;
+}
+.material img {
+  height: auto;
+  max-height: 70vh;
+  object-fit: contain;
+}
+.material figcaption {
+  color: var(--sub);
+  font-size: 0.85rem;
+}
+progress {
+  accent-color: var(--blue);
+  width: 100%;
+}

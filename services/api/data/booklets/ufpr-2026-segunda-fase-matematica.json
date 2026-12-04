@@ -1,0 +1,751 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2026-segunda-fase-matematica",
+    "institutionSlug": "ufpr",
+    "year": 2026,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "kind": "vestibular",
+    "title": "UFPR · 2026 · 2ª fase · Matemática",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/012-Matematica.pdf",
+    "answerUrl": null,
+    "questionCount": 7,
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/provas_2fase.html",
+      "coverage": "Prova específica completa",
+      "wording": "Enunciados adaptados pelo Atlas",
+      "totalOriginal": 7
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2026-segunda-fase-matematica--1",
+      "examSourceKey": "ufpr-2026-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Três máquinas idênticas, trabalhando simultaneamente, completam uma colheita em 15 dias."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em quantos dias uma máquina concluiria a colheita?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quantas máquinas desse tipo terminariam o serviço em nove dias?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Trabalho e tempo Três máquinas idênticas, trabalhando simultaneamente, completam uma colheita em 15 dias. Em quantos dias uma máquina concluiria a colheita? Quantas máquinas desse tipo terminariam o serviço em nove dias?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/012-Matematica.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/provas_2fase.html",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O serviço exige 45 máquinas-dia. Uma máquina sozinha precisa de 45 dias."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Divida 45 máquinas-dia por 9 dias: são cinco máquinas."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Trabalho e tempo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2026-segunda-fase-matematica--2",
+      "examSourceKey": "ufpr-2026-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em uma reta os pontos aparecem na ordem \\(A,B,C,D\\). Sabe-se que \\(AD=28\\) cm, \\(AB=CD\\), \\(BC=AD/2\\) e \\(M\\) é o ponto médio de \\(BD\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule \\(AB\\)."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule \\(MC\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Distâncias em um segmento Em uma reta os pontos aparecem na ordem \\(A,B,C,D\\). Sabe-se que \\(AD=28\\) cm, \\(AB=CD\\), \\(BC=AD/2\\) e \\(M\\) é o ponto médio de \\(BD\\). Calcule \\(AB\\). Calcule \\(MC\\).",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/012-Matematica.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/provas_2fase.html",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Tirando os 14 cm de \\(BC\\) restam 14 cm repartidos igualmente pelos dois extremos: \\(AB=7\\) cm."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Fixe \\(A\\) na coordenada zero. Temos \\(B=7\\), \\(C=21\\), \\(D=28\\) e \\(M=(7+28)/2=17{,}5\\). Logo \\(MC=3{,}5\\) cm."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Distâncias em um segmento",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2026-segunda-fase-matematica--3",
+      "examSourceKey": "ufpr-2026-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para todo número real \\(x\\), \\(f(x)>0\\). A função é injetora. Sabe-se que \\(f(a)^2=2-f(a)\\) e \\(f(3a-1)=1\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule \\(f(a)\\)."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule \\(a\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Injetividade Para todo número real \\(x\\), \\(f(x)>0\\). A função é injetora. Sabe-se que \\(f(a)^2=2-f(a)\\) e \\(f(3a-1)=1\\). Calcule \\(f(a)\\). Calcule \\(a\\).",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/012-Matematica.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/provas_2fase.html",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Pondo \\(u=f(a)\\), a equação é \\((u-1)(u+2)=0\\). A positividade elimina \\(-2\\). Portanto \\(f(a)=1\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os dois argumentos têm a mesma imagem. Pela injetividade, \\(a=3a-1\\), ou seja, \\(a=1/2\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Injetividade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2026-segunda-fase-matematica--4",
+      "examSourceKey": "ufpr-2026-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Das dez pessoas disponíveis para uma comissão de quatro, cinco são da matemática, três da física e duas da química. As áreas são disjuntas."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quantas comissões têm duas pessoas da matemática, uma da física e uma da química?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quantas comissões representam todas as áreas?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Comissões com três áreas Das dez pessoas disponíveis para uma comissão de quatro, cinco são da matemática, três da física e duas da química. As áreas são disjuntas. Quantas comissões têm duas pessoas da matemática, uma da física e uma da química? Quantas comissões representam todas as áreas?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/012-Matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/provas_2fase.html",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Há \\(\\binom52\\cdot3\\cdot2=60\\) escolhas. A ordem das pessoas não altera a comissão."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A área com duas vagas pode ser matemática (60 escolhas), física (\\(5\\binom32\\,2=30\\)) ou química (\\(5\\cdot3\\binom22=15\\)). São 105 comissões."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Comissões com três áreas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2026-segunda-fase-matematica--5",
+      "examSourceKey": "ufpr-2026-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um plano corta uma esfera de centro \\(A\\). A secção circular tem centro \\(B\\) e área igual a \\(7\\pi/2\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine o raio da secção."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Na direção de \\(A\\) para \\(B\\), a superfície fica em \\(C\\), uma unidade além de \\(B\\). Calcule o volume da esfera."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Secção plana de uma esfera Um plano corta uma esfera de centro \\(A\\). A secção circular tem centro \\(B\\) e área igual a \\(7\\pi/2\\). Determine o raio da secção. Na direção de \\(A\\) para \\(B\\), a superfície fica em \\(C\\), uma unidade além de \\(B\\). Calcule o volume da esfera.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/012-Matematica.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/provas_2fase.html",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "De \\(\\pi r^2=7\\pi/2\\) segue \\(r=\\sqrt{14}/2\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Se \\(R\\) é o raio da esfera, \\(AB=R-1\\). Por Pitágoras, \\(R^2=(R-1)^2+7/2\\), então \\(R=9/4\\). O volume é \\(4\\pi R^3/3=243\\pi/16\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Secção plana de uma esfera",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2026-segunda-fase-matematica--6",
+      "examSourceKey": "ufpr-2026-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere \\(r:4x+3y+1=0\\) e \\(s:4x+y-1=0\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre o ponto comum às duas retas."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quais pontos de \\(s\\) ficam a duas unidades de \\(r\\)?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Interseção e distância a uma reta Considere \\(r:4x+3y+1=0\\) e \\(s:4x+y-1=0\\). Encontre o ponto comum às duas retas. Quais pontos de \\(s\\) ficam a duas unidades de \\(r\\)?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/012-Matematica.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/provas_2fase.html",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "De \\(s\\) obtemos \\(y=1-4x\\). Substituir em \\(r\\) dá \\(4-8x=0\\), portanto o ponto é \\((1/2,-1)\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A distância vale \\(|4x+3y+1|/5\\). Ao impor \\(y=1-4x\\) e distância 2, resulta \\(|4-8x|=10\\). As soluções são \\((-3/4,4)\\) e \\((7/4,-6)\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Interseção e distância a uma reta",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2026-segunda-fase-matematica--7",
+      "examSourceKey": "ufpr-2026-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em \\(ABC\\), retângulo em \\(B\\), o ponto \\(P\\) está no segmento \\(BC\\). Temos \\(AP=4\\) cm e \\(BP=2\\) cm. Em \\(A\\), os ângulos \\(BAP\\) e \\(PAC\\) medem, respectivamente, \\(\\alpha\\) e \\(\\beta\\); \\(\\sin(\\alpha+\\beta)=4/5\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual o comprimento de \\(AB\\)?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule \\(\\cos(\\alpha+\\beta)\\)."
+                }
+              ]
+            },
+            {
+              "label": "c",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule \\(\\sin\\beta\\) e \\(\\cos\\beta\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Seno e cosseno de uma diferença Em \\(ABC\\), retângulo em \\(B\\), o ponto \\(P\\) está no segmento \\(BC\\). Temos \\(AP=4\\) cm e \\(BP=2\\) cm. Em \\(A\\), os ângulos \\(BAP\\) e \\(PAC\\) medem, respectivamente, \\(\\alpha\\) e \\(\\beta\\); \\(\\sin(\\alpha+\\beta)=4/5\\). Qual o comprimento de \\(AB\\)? Calcule \\(\\cos(\\alpha+\\beta)\\). Calcule \\(\\sin\\beta\\) e \\(\\cos\\beta\\).",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/012-Matematica.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 7,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2026/provas/2fase/provas_2fase.html",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "\\(AB^2=4^2-2^2=12\\). Logo \\(AB=2\\sqrt3\\) cm."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O ângulo em \\(A\\) é agudo. Como \\(1-(4/5)^2=9/25\\), seu cosseno é \\(3/5\\)."
+              }
+            ]
+          },
+          {
+            "label": "c",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No triângulo \\(ABP\\), \\(\\sin\\alpha=1/2\\) e \\(\\cos\\alpha=\\sqrt3/2\\). Ponha \\(t=\\alpha+\\beta\\). Aplicando as fórmulas de \\(\\sin(t-\\alpha)\\) e \\(\\cos(t-\\alpha)\\), obtemos \\((4\\sqrt3-3)/10\\) e \\((3\\sqrt3+4)/10\\), respectivamente."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Seno e cosseno de uma diferença",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+.lessonPage .formula.displayed {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 0.55em clamp(0.72rem, 2vw, 1.1rem);
+  margin-block: 0.65em;
+  border: 1px solid #c8d7e8;
+  border-radius: 10px;
+  background: #f1f6fc;
+  color: #25446c;
+  scrollbar-width: thin;
+}
+.lessonPage .material > .equation {
+  padding: 0;
+}
+.lessonPage .equation > .formula.displayed {
+  margin: 0;
+}
+.lessonPage .formula.displayed .katex-display {
+  margin: 0;
+  overflow: visible;
+}
+.lessonPage .displayed .katex-display > .katex {
+  text-align: start;
+}
+.lessonPage
+  :is(li, p)
+  > .formula.displayed:not([data-prose-after]):is(
+    :last-child,
+    :has(+ .formula.displayed)
+  ) {
+  margin-bottom: 0;
+}
+.lessonPage .lessonChapter .paragraph.note {
+  color: #4b627c;
+  font-size: 0.94em;
+  line-height: 1.55;
+}
+.lessonChapter .lessonSolution + :is(.material, .lessonComparison, .lessonAnnotation) {
+  margin-top: 1.15em;
+}

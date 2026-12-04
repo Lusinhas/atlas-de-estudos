@@ -1,0 +1,479 @@
+{
+  "exam": {
+    "sourceKey": "ime-2024-primeira-fase-prova-objetiva",
+    "institutionSlug": "ime",
+    "year": 2024,
+    "phase": "Primeira fase",
+    "booklet": "Prova objetiva",
+    "title": "IME 2023/2024 · Primeira fase · Prova objetiva",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/Prova_Objetiva_1_FASE.pdf",
+    "answerUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/Gabarito_Prova_Objetiva_1_FASE.pdf",
+    "metadata": {
+      "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+      "applicationYear": 2023,
+      "yearType": "ingresso",
+      "includedNumbers": [5, 20, 22]
+    },
+    "questionCount": 3
+  },
+  "questions": [
+    {
+      "sourceKey": "ime-2024-primeira-fase-prova-objetiva--5",
+      "examSourceKey": "ime-2024-primeira-fase-prova-objetiva",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a função real"
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "f(x)=\\begin{cases}-2x+3,&\\text{se }x<1\\\\2,&\\text{se }x=1\\\\\\dfrac{x^4-x^3}{x-1},&\\text{se }x>1\\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O maior valor de \\(\\alpha\\) real para o qual \\(0<|x-1|<\\alpha\\Rightarrow|f(x)-1|<1\\) é:"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\sqrt[3]{2}-\\frac12\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\frac12\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\sqrt[3]{2}\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(-1+\\sqrt[3]{2}\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(1\\)"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/Prova_Objetiva_1_FASE.pdf",
+      "page": 3,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "A maior vizinhança admitida por uma função por partes",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A condição \\(0<|x-1|\\) exclui o próprio ponto 1. Precisamos encontrar até onde podemos avançar para cada lado dele mantendo a imagem entre 0 e 2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "À esquerda, temos \\(f(x)-1=2(1-x)>0\\). Assim, \\(|f(x)-1|<1\\) equivale a \\(1-x<1/2\\). O raio não pode superar \\(1/2\\) desse lado."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "À direita, podemos cancelar o fator \\(x-1\\) porque \\(x>1\\). Logo,"
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "f(x)=\\frac{x^3(x-1)}{x-1}=x^3,\\qquad x^3-1<1\\iff x<\\sqrt[3]{2}."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A distância de 1 até esse limite é \\(\\sqrt[3]{2}-1\\), menor que \\(1/2\\). Esse é o raio que vale para os dois lados. O extremo direito fica fora do intervalo aberto. Qualquer aumento do raio incluiria \\(x=\\sqrt[3]{2}\\), onde a desigualdade estrita falha. Alternativa D."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "IME · gabarito definitivo",
+        "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/Gabarito_Prova_Objetiva_1_FASE.pdf",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 3,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "D",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil"
+        }
+      },
+      "searchText": "Considere a função real  O maior valor de \\(\\alpha\\) real para o qual \\(0<|x-1|<\\alpha\\Rightarrow|f(x)-1|<1\\) é:"
+    },
+    {
+      "sourceKey": "ime-2024-primeira-fase-prova-objetiva--20",
+      "examSourceKey": "ime-2024-primeira-fase-prova-objetiva",
+      "number": 20,
+      "code": "20",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/f2c60e560ab50cc77e8c0edb.webp",
+            "alt": "Dois recipientes com gases G1 e G2 separados por êmbolo móvel que se desloca ao longo de um tubo."
+          },
+          "layout": "wide"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois gases perfeitos, \\(G_1\\) e \\(G_2\\), estão contidos em recipientes rígidos, separados por um êmbolo que se move sem atrito por um tubo longo de área de seção transversal \\(S\\), conforme a figura. Cada um dos gases possui volume inicial \\(V\\), a uma temperatura de 27 °C. Considere a seguinte transformação isobárica do conjunto: a temperatura de \\(G_1\\) aumenta 100 °C e a de \\(G_2\\) diminui 100 °C."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A expressão que representa o deslocamento \\(x\\) do êmbolo até o novo ponto de equilíbrio é:"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2V/(3S)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(3V/(2S)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(V/(2S)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(V/(3S)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(V/(6S)\\)"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/Prova_Objetiva_1_FASE.pdf",
+      "page": 9,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Volume deslocado pelo êmbolo a pressão constante",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A temperatura inicial é aproximadamente \\(300\\,\\mathrm K\\). Para o gás que aquece, a temperatura final é \\(400\\,\\mathrm K\\). A pressão e a quantidade de matéria são constantes, então o volume é proporcional à temperatura absoluta."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "\\frac{V_{1,f}}{V}=\\frac{400}{300}=\\frac43\\quad\\Longrightarrow\\quad\\Delta V_1=\\frac V3."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No outro recipiente, a queda para \\(200\\,\\mathrm K\\) reduz o volume para \\(2V/3\\). Assim, ele perde exatamente o espaço que o primeiro gás ganha. O volume varrido pelo êmbolo é a área transversal do tubo multiplicada pelo deslocamento."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "Sx=\\frac V3\\quad\\Longrightarrow\\quad x=\\frac{V}{3S}."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A unidade de volume dividida pela unidade de área resulta em comprimento. Alternativa D."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "IME · gabarito definitivo",
+        "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/Gabarito_Prova_Objetiva_1_FASE.pdf",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 20,
+        "sourcePage": 9,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "D",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": " Dois gases perfeitos, \\(G_1\\) e \\(G_2\\), estão contidos em recipientes rígidos, separados por um êmbolo que se move sem atrito por um tubo longo de área de seção transversal \\(S\\), conforme a figura. Cada um dos gases possui volume inicial \\(V\\), a uma temperatura de 27 °C. Considere a seguinte transformação isobárica do conjunto: a temperatura de \\(G_1\\) aumenta 100 °C e a de \\(G_2\\) diminui 100 °C. A expressão que representa o deslocamento \\(x\\) do êmbolo até o novo ponto de equilíbrio é:"
+    },
+    {
+      "sourceKey": "ime-2024-primeira-fase-prova-objetiva--22",
+      "examSourceKey": "ime-2024-primeira-fase-prova-objetiva",
+      "number": 22,
+      "code": "22",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/00fc04087ad6f13f427d5745.webp",
+            "alt": "Dois cabos retos com correntes paralelas de mesmo sentido. Dois isoladores sustentam cada cabo."
+          },
+          "layout": "wide"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um sistema de distribuição em corrente contínua contém um circuito com 2 cabos condutores rígidos idênticos ligados em paralelo, fixados por isoladores de borracha e posicionados conforme mostra a figura."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dados:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "distância entre os centros dos cabos: 5 cm;",
+            "permeabilidade magnética do meio: \\(8\\pi\\cdot10^{-7}\\,\\mathrm{T\\,m/A}\\);",
+            "força máxima admissível nos isoladores por unidade de área: \\(625\\cdot10^4\\,\\mathrm{N/m^2}\\);",
+            "comprimento de cada cabo: 10 m;",
+            "área da seção transversal dos isoladores: 10 mm²."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observação:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "use a aproximação de fios infinitos para o cálculo dos campos magnéticos."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A máxima corrente do circuito \\(I\\), em A, que pode circular simultaneamente em cada um dos cabos, sem o rompimento dos isoladores, é:"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(625/\\sqrt2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(625\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(625\\sqrt3\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(1250\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2500\\)"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/Prova_Objetiva_1_FASE.pdf",
+      "page": 10,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Força entre dois cabos e carga suportada pelos isoladores",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada isolador tem seção de \\(10\\,\\mathrm{mm}^2=10^{-5}\\,\\mathrm m^2\\). Sua força máxima é a tensão mecânica admissível multiplicada por essa área. Os dois isoladores simétricos de um mesmo cabo repartem a força de atração exercida pelo outro cabo."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "F_{\\rm isolador}=625\\cdot10^4\\cdot10^{-5}=62{,}5\\,\\mathrm N,\\qquad F_{\\rm cabo}=2\\cdot62{,}5=125\\,\\mathrm N."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se cada cabo conduz corrente \\(I\\), o campo gerado por um deles à distância \\(d\\) vale \\(B=\\mu I/(2\\pi d)\\). Para um comprimento \\(L\\) do outro cabo, a força tem módulo \\(F=BIL\\)."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "F=\\frac{\\mu I^2 L}{2\\pi d}=\\frac{(8\\pi\\cdot10^{-7})\\,I^2\\cdot10}{2\\pi\\cdot0{,}05}=8\\cdot10^{-5}I^2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Igualar a força magnética a 125 N e tomar a raiz positiva fornece \\(I=\\sqrt{125/(8\\cdot10^{-5})}=1\\,250\\,\\mathrm A\\) em cada cabo, alternativa D."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "IME · gabarito definitivo",
+        "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/Gabarito_Prova_Objetiva_1_FASE.pdf",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 22,
+        "sourcePage": 10,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "D",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil"
+        }
+      },
+      "searchText": " Um sistema de distribuição em corrente contínua contém um circuito com 2 cabos condutores rígidos idênticos ligados em paralelo, fixados por isoladores de borracha e posicionados conforme mostra a figura. Dados:  Observação:  A máxima corrente do circuito \\(I\\), em A, que pode circular simultaneamente em cada um dos cabos, sem o rompimento dos isoladores, é:"
+    }
+  ]
+}

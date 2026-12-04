@@ -1,0 +1,471 @@
+{
+  "exam": {
+    "sourceKey": "uel-2023-segunda-fase-biologia",
+    "institutionSlug": "uel",
+    "year": 2023,
+    "phase": "2ª fase",
+    "booklet": "Biologia",
+    "title": "UEL · 2023 · 2ª fase · Biologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+      "sourceSha256": "19a4387c4b87357d4f3c62a003e538cb05e27c961921365f321ac3e83472cb9e",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2023-segunda-fase-biologia--1",
+      "examSourceKey": "uel-2023-segunda-fase-biologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observe a célula esquematizada na página 1."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique as organelas 1, 2 e 3, nessa ordem."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que componente das membranas é sintetizado pela organela 2? Indique duas outras funções dela."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Organelas do sistema de endomembranas Observe a célula esquematizada na página 1. Identifique as organelas 1, 2 e 3, nessa ordem. Que componente das membranas é sintetizado pela organela 2? Indique duas outras funções dela.",
+      "answer": "1 é o retículo endoplasmático rugoso, reconhecível pela associação a ribossomos; 2 é o retículo endoplasmático liso; 3 é o complexo golgiense, com pilhas de cisternas e vesículas. O retículo liso participa da síntese de lipídios de membrana, entre eles fosfolipídios. Pode ainda armazenar e liberar cálcio e participar do metabolismo e da desintoxicação de substâncias, conforme o tipo celular.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Organelas do sistema de endomembranas",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Organelas do sistema de endomembranas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "1 é o retículo endoplasmático rugoso, reconhecível pela associação a ribossomos; 2 é o retículo endoplasmático liso; 3 é o complexo golgiense, com pilhas de cisternas e vesículas."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O retículo liso participa da síntese de lipídios de membrana, entre eles fosfolipídios. Pode ainda armazenar e liberar cálcio e participar do metabolismo e da desintoxicação de substâncias, conforme o tipo celular."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2023-segunda-fase-biologia--2",
+      "examSourceKey": "uel-2023-segunda-fase-biologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o modo de reprodução de alguns escorpiões e sua classificação entre os aracnídeos."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Defina partenogênese e indique uma vantagem e uma desvantagem desse modo de reprodução."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Cite duas características morfológicas de aracnídeos presentes nos escorpiões."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Partenogênese e classificação dos escorpiões Considere o modo de reprodução de alguns escorpiões e sua classificação entre os aracnídeos. Defina partenogênese e indique uma vantagem e uma desvantagem desse modo de reprodução. Cite duas características morfológicas de aracnídeos presentes nos escorpiões.",
+      "answer": "É o desenvolvimento de um indivíduo a partir de um óvulo não fecundado. Permite reprodução mesmo sem parceiro disponível. Em comparação com o cruzamento entre indivíduos, pode reduzir a diversidade de combinações genéticas entre os descendentes. O adulto apresenta quatro pares de pernas locomotoras e um par de quelíceras. Os pedipalpos, muito desenvolvidos nos escorpiões, constituem outro par de apêndices.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Partenogênese e classificação dos escorpiões",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Partenogênese e classificação dos escorpiões",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "É o desenvolvimento de um indivíduo a partir de um óvulo não fecundado. Permite reprodução mesmo sem parceiro disponível. Em comparação com o cruzamento entre indivíduos, pode reduzir a diversidade de combinações genéticas entre os descendentes."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O adulto apresenta quatro pares de pernas locomotoras e um par de quelíceras. Os pedipalpos, muito desenvolvidos nos escorpiões, constituem outro par de apêndices."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2023-segunda-fase-biologia--3",
+      "examSourceKey": "uel-2023-segunda-fase-biologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto da página 3 descreve lesão ou espessamento da parede alveolar em casos graves de doença respiratória."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que capacidade de troca fica prejudicada e em qual estrutura isso ocorre?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique o principal modo de transporte de CO₂ no sangue e a resposta nervosa à acidificação."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ventilação, superfície alveolar e transporte de CO₂ O texto da página 3 descreve lesão ou espessamento da parede alveolar em casos graves de doença respiratória. Que capacidade de troca fica prejudicada e em qual estrutura isso ocorre? Explique o principal modo de transporte de CO₂ no sangue e a resposta nervosa à acidificação.",
+      "answer": "A difusão de O₂ entre ar alveolar e sangue fica prejudicada nos alvéolos pulmonares. A perda de superfície funcional ou o aumento da distância de difusão dificultam a captação. Nos eritrócitos, CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻; boa parte do carbono circula como bicarbonato e a reação se inverte nos pulmões. A elevação de CO₂ e de acidez tende a aumentar o estímulo ventilatório, favorecendo a eliminação de CO₂.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Ventilação, superfície alveolar e transporte de CO₂",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ventilação, superfície alveolar e transporte de CO₂",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A difusão de O₂ entre ar alveolar e sangue fica prejudicada nos alvéolos pulmonares. A perda de superfície funcional ou o aumento da distância de difusão dificultam a captação."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Nos eritrócitos, CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻; boa parte do carbono circula como bicarbonato e a reação se inverte nos pulmões. A elevação de CO₂ e de acidez tende a aumentar o estímulo ventilatório, favorecendo a eliminação de CO₂."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2023-segunda-fase-biologia--4",
+      "examSourceKey": "uel-2023-segunda-fase-biologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique na figura da página 4 as regiões especializadas da raiz e sua relação com o estabelecimento de uma planta."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indique duas funções da raiz importantes para o reflorestamento."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Nomeie as regiões 1 e 2 e explique a vantagem de cada uma."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Raiz jovem e absorção Identifique na figura da página 4 as regiões especializadas da raiz e sua relação com o estabelecimento de uma planta. Indique duas funções da raiz importantes para o reflorestamento. Nomeie as regiões 1 e 2 e explique a vantagem de cada uma.",
+      "answer": "A raiz fixa a planta ao substrato e capta água e sais minerais, permitindo que a parte aérea mantenha turgor e metabolismo. 1 é a zona pilífera, cujos pelos ampliam o contato com o solo e a área de absorção. 2 é a coifa, que protege o meristema apical enquanto a raiz cresce através do solo.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Raiz jovem e absorção",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Raiz jovem e absorção",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A raiz fixa a planta ao substrato e capta água e sais minerais, permitindo que a parte aérea mantenha turgor e metabolismo."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "1 é a zona pilífera, cujos pelos ampliam o contato com o solo e a área de absorção. 2 é a coifa, que protege o meristema apical enquanto a raiz cresce através do solo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjgwMTRmMGM4ODcyZDFkMDU0M2RhYmY2YWEwODVkZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

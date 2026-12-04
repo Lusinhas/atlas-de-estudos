@@ -1,0 +1,300 @@
+{
+  "exam": {
+    "sourceKey": "uel-2012-segunda-fase-sociologia",
+    "institutionSlug": "uel",
+    "year": 2012,
+    "phase": "2ª fase",
+    "booklet": "Sociologia",
+    "title": "UEL · 2012 · 2ª fase · Sociologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+      "sourceSha256": "a5291a671c4f42fdae27bc52465233a96234d08040cca1d7cc00722ed1a7ffdf",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2012-segunda-fase-sociologia--1",
+      "examSourceKey": "uel-2012-segunda-fase-sociologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare as concepções de Estado de Karl Marx e Max Weber, recorrendo aos trechos apresentados na página 1."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Duas explicações sociológicas do Estado Compare as concepções de Estado de Karl Marx e Max Weber, recorrendo aos trechos apresentados na página 1.",
+      "answer": "Em Marx, o Estado deve ser situado nas relações de classe e nas condições materiais que sustenta: no capitalismo, sua organização contribui para reproduzir a dominação burguesa. Weber o define pelo meio específico de dominação que reivindica num território, o monopólio legítimo da coerção física, operado por um quadro administrativo. A primeira análise pergunta sobretudo a quais relações sociais o poder serve; a segunda identifica os meios, a organização e a legitimidade que permitem exercê-lo.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 1,
+      "metadata": {
+        "topic": "Duas explicações sociológicas do Estado",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Duas explicações sociológicas do Estado",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Marx, o Estado deve ser situado nas relações de classe e nas condições materiais que sustenta: no capitalismo, sua organização contribui para reproduzir a dominação burguesa. Weber o define pelo meio específico de dominação que reivindica num território, o monopólio legítimo da coerção física, operado por um quadro administrativo. A primeira análise pergunta sobretudo a quais relações sociais o poder serve; a segunda identifica os meios, a organização e a legitimidade que permitem exercê-lo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-sociologia--2",
+      "examSourceKey": "uel-2012-segunda-fase-sociologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A página 2 apresenta elogios da imprensa ao projeto de Henry Ford na Amazônia. Examine as consequências econômicas e culturais desse modelo de industrialização no Brasil."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Industrialização e Fordlândia A página 2 apresenta elogios da imprensa ao projeto de Henry Ford na Amazônia. Examine as consequências econômicas e culturais desse modelo de industrialização no Brasil.",
+      "answer": "Produzir borracha para o mercado automobilístico ligava a região às decisões de uma empresa estrangeira e subordinava terra e trabalho às exigências industriais. Horários, formas de consumo e disciplina fabril confrontavam outros modos de vida. Apresentar a transformação da floresta como progresso inevitável toma a cultura industrial norte-americana por medida universal e oculta os custos e as resistências locais.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 2,
+      "metadata": {
+        "topic": "Industrialização e Fordlândia",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Industrialização e Fordlândia",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Produzir borracha para o mercado automobilístico ligava a região às decisões de uma empresa estrangeira e subordinava terra e trabalho às exigências industriais. Horários, formas de consumo e disciplina fabril confrontavam outros modos de vida. Apresentar a transformação da floresta como progresso inevitável toma a cultura industrial norte-americana por medida universal e oculta os custos e as resistências locais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-sociologia--3",
+      "examSourceKey": "uel-2012-segunda-fase-sociologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nos trechos da página 3, identifique os argumentos opostos sobre cotas raciais na universidade e compare-os às interpretações de Gilberto Freyre e Florestan Fernandes sobre a sociedade brasileira."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cotas, miscigenação e desigualdades Nos trechos da página 3, identifique os argumentos opostos sobre cotas raciais na universidade e compare-os às interpretações de Gilberto Freyre e Florestan Fernandes sobre a sociedade brasileira.",
+      "answer": "O argumento contrário ressalta a miscigenação e receia que fixar categorias raciais aprofunde divisões; aproxima-se da ênfase de Freyre na formação cultural por contatos e mestiçagens. O favorável ressalta que discriminação e oportunidades desiguais persistem e justificam ação afirmativa imediata, ao lado da universalização de direitos. Aproxima-se da crítica de Fernandes à suposta democracia racial e à exclusão dos negros no pós-abolição. A analogia não atribui aos autores uma posição pessoal nesse debate posterior.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 3,
+      "metadata": {
+        "topic": "Cotas, miscigenação e desigualdades",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cotas, miscigenação e desigualdades",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O argumento contrário ressalta a miscigenação e receia que fixar categorias raciais aprofunde divisões; aproxima-se da ênfase de Freyre na formação cultural por contatos e mestiçagens. O favorável ressalta que discriminação e oportunidades desiguais persistem e justificam ação afirmativa imediata, ao lado da universalização de direitos. Aproxima-se da crítica de Fernandes à suposta democracia racial e à exclusão dos negros no pós-abolição. A analogia não atribui aos autores uma posição pessoal nesse debate posterior."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-sociologia--4",
+      "examSourceKey": "uel-2012-segunda-fase-sociologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto da página 4 descreve associações de torcedores com dirigentes, estatuto e cadastro. Discuta se elas constituem manifestação espontânea ou movimento social e justifique o critério adotado."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Torcida organizada e ação coletiva O texto da página 4 descreve associações de torcedores com dirigentes, estatuto e cadastro. Discuta se elas constituem manifestação espontânea ou movimento social e justifique o critério adotado.",
+      "answer": "Uma reação momentânea da arquibancada pode ser espontânea; uma torcida com organização permanente, identidade coletiva e lideranças tem continuidade. Ainda assim, um cadastro não basta para fazer dela um movimento social. Para sustentar essa classificação, é preciso demonstrar mobilização organizada em torno de uma demanda coletiva, com interlocutores e objetivos que ultrapassem um episódio isolado.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 4,
+      "metadata": {
+        "topic": "Torcida organizada e ação coletiva",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Torcida organizada e ação coletiva",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma reação momentânea da arquibancada pode ser espontânea; uma torcida com organização permanente, identidade coletiva e lideranças tem continuidade. Ainda assim, um cadastro não basta para fazer dela um movimento social. Para sustentar essa classificação, é preciso demonstrar mobilização organizada em torno de uma demanda coletiva, com interlocutores e objetivos que ultrapassem um episódio isolado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

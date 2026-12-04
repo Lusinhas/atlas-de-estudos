@@ -1,0 +1,709 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2024-exame-discursivo-quimica",
+    "institutionSlug": "uerj",
+    "year": 2024,
+    "phase": "2ª fase",
+    "booklet": "Química",
+    "kind": "vestibular",
+    "title": "UERJ 2024 · Exame Discursivo · Química",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf",
+    "questionCount": 9,
+    "metadata": {
+      "questionCount": 9,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+      "coverage": "Cobertura parcial do caderno original de dez questões.",
+      "includedNumbers": [1, 2, 3, 4, 5, 7, 8, 9, 10],
+      "nativeCoverage": "Questões 1, 2, 3, 4, 5, 7, 8, 9, 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2024-discursivo-quimica-01",
+      "examSourceKey": "uerj-2024-exame-discursivo-quimica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quantos prótons há no carbono? Quantos nêutrons contém o carbono-14 e qual elemento surge com a emissão de uma partícula beta menos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Descrição do decaimento beta menos de ¹⁴C no enunciado da UERJ. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Decaimento do carbono-14 Quantos prótons há no carbono? Quantos nêutrons contém o carbono-14 e qual elemento surge com a emissão de uma partícula beta menos?",
+      "answer": "Seis prótons; oito nêutrons; nitrogênio, na forma ¹⁴N.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Decaimento do carbono-14",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2024,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Decaimento do carbono-14",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Subtraia o número atômico 6 do número de massa 14. No decaimento β⁻, um nêutron se converte em próton, aumentando o número atômico para 7 sem mudar o número de massa."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-quimica-02",
+      "examSourceKey": "uerj-2024-exame-discursivo-quimica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que tipo de ligação predomina na amálgama de ouro e mercúrio? A tabela dá temperaturas de ebulição de 357 °C para Hg e 2.700 °C para Au. Qual metal é o mais volátil segundo esses dados? Justifique."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Tabela de pontos de ebulição do mercúrio e do ouro no material da UERJ. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Metais e mudança de estado Que tipo de ligação predomina na amálgama de ouro e mercúrio? A tabela dá temperaturas de ebulição de 357 °C para Hg e 2.700 °C para Au. Qual metal é o mais volátil segundo esses dados? Justifique.",
+      "answer": "Ligação metálica. O mercúrio é mais volátil, coerentemente com seu ponto de ebulição muito menor à mesma pressão.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Metais e mudança de estado",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2024,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Metais e mudança de estado",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A liga conserva características da ligação nos metais. A desigualdade entre os pontos de ebulição descreve uma propriedade física e ajuda a entender o risco ambiental de dispersão de mercúrio associado à mineração."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-quimica-03",
+      "examSourceKey": "uerj-2024-exame-discursivo-quimica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Balanceie CO₂ + H₂ → C₈H₁₈ + H₂O. Indique a razão molar de CO₂ para H₂ e o ΔH para a formação de um mol de isoctano."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Tabela de entalpias de formação em kJ/mol: CO₂(g) −394, H₂(g) 0, C₈H₁₈(l) −209 e H₂O(l) −286. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Balanço energético de um combustível sintético Balanceie CO₂ + H₂ → C₈H₁₈ + H₂O. Indique a razão molar de CO₂ para H₂ e o ΔH para a formação de um mol de isoctano.",
+      "answer": "8 CO₂ + 25 H₂ → C₈H₁₈ + 16 H₂O. Razão 8/25. ΔH=−1.633 kJ.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Balanço energético de um combustível sintético",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2024,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Balanço energético de um combustível sintético",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Atribua primeiro os oito carbonos; os dezesseis oxigênios seguem para a água. A contagem de hidrogênios nos produtos exige 25 H₂. Pela lei de Hess, some as entalpias dos produtos e subtraia as dos reagentes: −209+16(−286)−8(−394)."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-quimica-04",
+      "examSourceKey": "uerj-2024-exame-discursivo-quimica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Classifique a função orgânica do sal, conte os isômeros opticamente ativos possíveis para o ânion e calcule a concentração de Zn²⁺ se 0,5 mL de solução contiverem 2 mg do cátion. Use M(Zn)=65,5 g/mol."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Estrutura do gluconato de zinco. O ânion pode ser representado por HOCH₂–(CHOH)₄–COO⁻. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Quiralidade e concentração no gluconato de zinco Classifique a função orgânica do sal, conte os isômeros opticamente ativos possíveis para o ânion e calcule a concentração de Zn²⁺ se 0,5 mL de solução contiverem 2 mg do cátion. Use M(Zn)=65,5 g/mol.",
+      "answer": "Sal de ácido carboxílico. Há 16 estereoisômeros opticamente ativos. [Zn²⁺]≈0,06 mol/L.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Quiralidade e concentração no gluconato de zinco",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2024,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quiralidade e concentração no gluconato de zinco",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "São quatro carbonos assimétricos e os terminais da cadeia são diferentes, sem forma meso que reduza a contagem 2⁴. A concentração é (0,002/65,5)/(0,0005), com a massa em gramas e o volume em litros."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-quimica-05",
+      "examSourceKey": "uerj-2024-exame-discursivo-quimica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nomeie os três isômeros na ordem crescente de ebulição. Qual a porcentagem em massa de carbono, comum aos três?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Tabela da UERJ: três isômeros de C₅H₁₂ têm temperaturas de ebulição de 9,5; 28,0 e 36,0 °C, respectivamente. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Ramificação e ebulição dos pentanos Nomeie os três isômeros na ordem crescente de ebulição. Qual a porcentagem em massa de carbono, comum aos três?",
+      "answer": "2,2-dimetilpropano, 2-metilbutano e pentano. Carbono: aproximadamente 83,33% da massa.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Ramificação e ebulição dos pentanos",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2024,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ramificação e ebulição dos pentanos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Entre esses isômeros, a maior ramificação diminui o contato intermolecular e está associada à menor temperatura de ebulição. Os cinco carbonos contribuem 60 dos 72 g/mol totais."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-quimica-07",
+      "examSourceKey": "uerj-2024-exame-discursivo-quimica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Represente a estrutura do monômero e determine o NOX do carbono da carboxila. Escreva a equação de policondensação, conservando os grupos terminais e balanceando a água."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O monômero do PLA, ácido 2-hidroxipropanoico, é indicado no caderno de Química. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Condensação de ácido láctico Represente a estrutura do monômero e determine o NOX do carbono da carboxila. Escreva a equação de policondensação, conservando os grupos terminais e balanceando a água.",
+      "answer": "Monômero: CH₃–CH(OH)–COOH. NOX da carboxila: +3. Para n monômeros, n HO–CH(CH₃)–COOH → H[–O–CH(CH₃)–C(=O)–]ₙOH + (n−1) H₂O.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Condensação de ácido láctico",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2024,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Condensação de ácido láctico",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A dupla com oxigênio contribui +2 e a ligação ao oxigênio da hidroxila, +1. Numa cadeia linear com n unidades, formam-se n−1 ligações éster entre moléculas, cada uma acompanhada da eliminação de uma água."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-quimica-08",
+      "examSourceKey": "uerj-2024-exame-discursivo-quimica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe uma estrutura de Lewis plana do bicarbonato. Escreva a reação com ácido sulfúrico quando o bicarbonato atua como base de Brønsted–Lowry."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Representação de HCO₃⁻ e reação com H₂SO₄ propostas pela UERJ. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Comportamento ácido-base do bicarbonato Desenhe uma estrutura de Lewis plana do bicarbonato. Escreva a reação com ácido sulfúrico quando o bicarbonato atua como base de Brønsted–Lowry.",
+      "answer": "Uma forma é HO–C(=O)–O⁻. A transferência de próton é HCO₃⁻ + H₂SO₄ → H₂CO₃ + HSO₄⁻.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Comportamento ácido-base do bicarbonato",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2024,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Comportamento ácido-base do bicarbonato",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A carga se deslocaliza entre os oxigênios sem H nas formas de ressonância. Como base de Brønsted–Lowry, o bicarbonato recebe um próton do ácido sulfúrico; massa e carga se conservam."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-quimica-09",
+      "examSourceKey": "uerj-2024-exame-discursivo-quimica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A oxidação que rompe a dupla de um alceno gera uma cetona e um CO₂ por molécula. Com os dados fornecidos e volume molar de 22,4 L/mol, determine a fórmula molecular e o nome do alceno."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Dados do caderno para a oxidação de 3,5 g de alceno e formação de cetona e 1,4 L de CO₂ nas CNTP. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Identificação de um alceno A oxidação que rompe a dupla de um alceno gera uma cetona e um CO₂ por molécula. Com os dados fornecidos e volume molar de 22,4 L/mol, determine a fórmula molecular e o nome do alceno.",
+      "answer": "C₄H₈, 2-metilpropeno.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Identificação de um alceno",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2024,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Identificação de um alceno",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O CO₂ totaliza 1,4/22,4=0,0625 mol, que corresponde também à quantidade do alceno. Sua massa molar é 56 g/mol; para CₙH₂ₙ, isso dá n=4. A cetona exige o carbono mais substituído da dupla, e o CO₂ indica a extremidade =CH₂."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-quimica-10",
+      "examSourceKey": "uerj-2024-exame-discursivo-quimica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que íon sofre hidrólise? Escreva a equação e calcule o pH da solução."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Solução de etanoato de sódio 0,05 mol/L a 25 °C. Dados: Kw=10⁻¹⁴, Ka do ácido etanoico=2,0×10⁻⁵ e log 5=0,7. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Hidrólise e pH de um sal Que íon sofre hidrólise? Escreva a equação e calcule o pH da solução.",
+      "answer": "CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻. pH ≈ 8,7.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Hidrólise e pH de um sal",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2024,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Hidrólise e pH de um sal",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Kb=Kw/Ka=5,0×10⁻¹⁰. Como a fração hidrolisada é pequena, [OH⁻]≈√(0,05×5,0×10⁻¹⁰)=5,0×10⁻⁶ mol/L. Assim pOH=5,3 e pH=8,7."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Quimica_1.pdf"
+      }
+    }
+  ]
+}

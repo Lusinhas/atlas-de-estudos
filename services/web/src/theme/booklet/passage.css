@@ -1,0 +1,55 @@
+.bookletPassage > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.95rem var(--booklet-gutter);
+  cursor: pointer;
+  list-style: none;
+  background: #f8fbff;
+  border-radius: inherit;
+}
+.bookletPassage > summary::-webkit-details-marker {
+  display: none;
+}
+.bookletPassage > summary:focus-visible {
+  outline: 3px solid #2975be;
+  outline-offset: 2px;
+}
+.bookletPassage[open] > summary {
+  border-bottom: 1px solid #d6e1ed;
+  border-radius: 12px 12px 0 0;
+}
+.bookletPassage summary h3 {
+  display: grid;
+  gap: 0.22rem;
+}
+.bookletLabel {
+  font: 670 0.84rem / 1.3 var(--text);
+  color: #47658a;
+}
+.bookletPassage > .promptReading {
+  padding: 1.1rem var(--booklet-gutter);
+}
+.bookletPassage .promptSupport,
+.bookletPassage .supportQuote {
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  border-radius: 0;
+}
+.bookletPassage .promptSupport {
+  margin: 0;
+  padding: 0;
+}
+.bookletPassage .supportQuote {
+  margin: 0;
+  padding: 0;
+  max-width: var(--booklet-measure);
+}
+.bookletPassage .supportQuote p {
+  line-height: 1.63;
+}
+.bookletPassage .promptSupport > figcaption {
+  padding-inline: 0;
+}

@@ -1,0 +1,854 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2019-exame-discursivo-ingles",
+    "institutionSlug": "uerj",
+    "year": 2019,
+    "phase": "2ª fase",
+    "booklet": "Inglês",
+    "title": "UERJ 2019 · Exame Discursivo · Inglês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6530",
+      "coverage": "Questões 01–10 da prova específica de Inglês (integral).",
+      "sectionPages": [16, 22],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2019-discursivo-ingles-01",
+      "examSourceKey": "uerj-2019-exame-discursivo-ingles",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual é o desejo de Dorian? Identifique em inglês a passagem que mostra como esse desejo se cumpre."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Oscar Wilde, The Picture of Dorian Gray, adaptação da prova, fragmento I. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 1 e trechos destacados, página 17.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=17",
+          "page": 17
+        }
+      ],
+      "searchText": "Juventude diante do espelho Qual é o desejo de Dorian? Identifique em inglês a passagem que mostra como esse desejo se cumpre.",
+      "answer": "Deseja conservar juventude e beleza enquanto o retrato envelhece. O contraste aparece no período de “He would look first” até “from the mirror”, na página 16.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 17,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Juventude diante do espelho",
+        "originalNumber": 1,
+        "edition": 2019,
+        "sourcePage": 17,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6530",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Juventude diante do espelho",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O protagonista alterna o olhar entre o rosto envelhecido da tela e o rosto jovem refletido. O objeto que muda não é o espelho, mas a pintura."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-discursivo-ingles-02",
+      "examSourceKey": "uerj-2019-exame-discursivo-ingles",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como muda o sentido ao usar stop seguido de forma em -ing ou de infinitivo com to, no exemplo do pintor?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Oscar Wilde, The Picture of Dorian Gray, adaptação da prova, fragmento I. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 17.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=17",
+          "page": 17
+        }
+      ],
+      "searchText": "Stop com duas construções Como muda o sentido ao usar stop seguido de forma em -ing ou de infinitivo com to, no exemplo do pintor?",
+      "answer": "Com a forma em -ing, ele parou de pintar; com to paint, interrompeu outra atividade para pintar.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 17,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Stop com duas construções",
+        "originalNumber": 2,
+        "edition": 2019,
+        "sourcePage": 17,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6530",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Stop com duas construções",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Num caso a pintura é a atividade interrompida. No outro, é a finalidade da interrupção."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-discursivo-ingles-03",
+      "examSourceKey": "uerj-2019-exame-discursivo-ingles",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que a imagem desperta tanto satisfação como tristeza em Dorian?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Oscar Wilde, The Picture of Dorian Gray, adaptação da prova, fragmento I. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 18.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=18",
+          "page": 18
+        }
+      ],
+      "searchText": "Dois sentimentos ao ver o retrato Por que a imagem desperta tanto satisfação como tristeza em Dorian?",
+      "answer": "Ele gosta de reconhecer a própria beleza, mas se entristece ao perceber que essa beleza não será permanente.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 18,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Dois sentimentos ao ver o retrato",
+        "originalNumber": 3,
+        "edition": 2019,
+        "sourcePage": 18,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6530",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Dois sentimentos ao ver o retrato",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A tela torna a juventude visível justamente quando faz o personagem pensar na passagem do tempo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-discursivo-ingles-04",
+      "examSourceKey": "uerj-2019-exame-discursivo-ingles",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Classifique o discurso nos dois excertos da página 18, um com a acusação ao pintor e o outro com perguntas sobre Dorian."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Oscar Wilde, The Picture of Dorian Gray, adaptação da prova, fragmento I. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 18.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=18",
+          "page": 18
+        }
+      ],
+      "searchText": "Duas formas de relatar Classifique o discurso nos dois excertos da página 18, um com a acusação ao pintor e o outro com perguntas sobre Dorian.",
+      "answer": "O primeiro traz discurso direto; o segundo, discurso indireto livre.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 18,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Duas formas de relatar",
+        "originalNumber": 4,
+        "edition": 2019,
+        "sourcePage": 18,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6530",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas formas de relatar",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Aspas e fala autônoma identificam o primeiro. No segundo, perguntas próprias da perspectiva do pintor se inserem no relato do narrador."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-discursivo-ingles-05",
+      "examSourceKey": "uerj-2019-exame-discursivo-ingles",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quem pronuncia a oração sobre começar a envelhecer e a quem se dirige? Recupere em inglês a oração principal omitida."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Oscar Wilde, The Picture of Dorian Gray, adaptação da prova, fragmento I. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 5 e trechos destacados, página 19.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=19",
+          "page": 19
+        }
+      ],
+      "searchText": "A fala elíptica Quem pronuncia a oração sobre começar a envelhecer e a quem se dirige? Recupere em inglês a oração principal omitida.",
+      "answer": "Dorian fala a Basil Hallward. Uma reconstrução é “You will like me until I start getting old”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 19,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A fala elíptica",
+        "originalNumber": 5,
+        "edition": 2019,
+        "sourcePage": 19,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6530",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A fala elíptica",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O diálogo anterior fornece o sujeito e o predicado da principal, necessários para interpretar a oração temporal isolada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-discursivo-ingles-06",
+      "examSourceKey": "uerj-2019-exame-discursivo-ingles",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que valor tem a construção com would nas ações diante do quadro e como a repetição caracteriza Dorian?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Oscar Wilde, The Picture of Dorian Gray, adaptação da prova, fragmento I. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 19.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=19",
+          "page": 19
+        }
+      ],
+      "searchText": "Uma ação habitual Que valor tem a construção com would nas ações diante do quadro e como a repetição caracteriza Dorian?",
+      "answer": "Expressa hábito no passado. As visitas repetidas ao retrato revelam a obsessão de Dorian com as alterações da pintura.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 19,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma ação habitual",
+        "originalNumber": 6,
+        "edition": 2019,
+        "sourcePage": 19,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6530",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma ação habitual",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Aqui o contexto descreve uma sequência que se repete, não um futuro hipotético."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-discursivo-ingles-07",
+      "examSourceKey": "uerj-2019-exame-discursivo-ingles",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare a preocupação inicial de Dorian com aquela que passa a dominá-lo perto do desfecho."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Oscar Wilde, The Picture of Dorian Gray, fragmento II. Caderno oficial, página 20.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=20",
+          "page": 20,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 21.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=21",
+          "page": 21
+        }
+      ],
+      "searchText": "O destino da alma Compare a preocupação inicial de Dorian com aquela que passa a dominá-lo perto do desfecho.",
+      "answer": "Primeiro observa com interesse a corrupção da própria alma; depois, preocupa-se com a morte dessa alma.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 21,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O destino da alma",
+        "originalNumber": 7,
+        "edition": 2019,
+        "sourcePage": 21,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6530",
+        "sourceSupportPages": [20],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O destino da alma",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O retrato se transforma de objeto de curiosidade e fascínio em sinal de uma perda temida."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-discursivo-ingles-08",
+      "examSourceKey": "uerj-2019-exame-discursivo-ingles",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quem ocupa a posição de agente nas duas construções destacadas e qual efeito resulta dessa escolha?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Oscar Wilde, The Picture of Dorian Gray, fragmento II. Caderno oficial, página 20.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=20",
+          "page": 20,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 21.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=21",
+          "page": 21
+        }
+      ],
+      "searchText": "A agência atribuída aos objetos Quem ocupa a posição de agente nas duas construções destacadas e qual efeito resulta dessa escolha?",
+      "answer": "O retrato e a faca. Atribuir ações a ambos desloca, na perspectiva do personagem, a responsabilidade que caberia a Dorian.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 21,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A agência atribuída aos objetos",
+        "originalNumber": 8,
+        "edition": 2019,
+        "sourcePage": 21,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6530",
+        "sourceSupportPages": [20],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A agência atribuída aos objetos",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Distinga sujeito gramatical e responsabilidade moral: a forma da frase ajuda a encenar uma tentativa de afastar a própria culpa."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-discursivo-ingles-09",
+      "examSourceKey": "uerj-2019-exame-discursivo-ingles",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que significado tem a palavra do primeiro trecho e como se traduz a oração sobre Mrs. Leaf?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Oscar Wilde, The Picture of Dorian Gray, fragmento II. Caderno oficial, página 20.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=20",
+          "page": 20,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 22.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=22",
+          "page": 22
+        }
+      ],
+      "searchText": "Um grito e o choro Que significado tem a palavra do primeiro trecho e como se traduz a oração sobre Mrs. Leaf?",
+      "answer": "A palavra indica um grito. “A senhora Leaf estava chorando.”",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 22,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Um grito e o choro",
+        "originalNumber": 9,
+        "edition": 2019,
+        "sourcePage": 22,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6530",
+        "sourceSupportPages": [20],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Um grito e o choro",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A cena fornece pistas distintas para um som repentino e para uma ação em curso, expressa pela forma progressiva."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-discursivo-ingles-10",
+      "examSourceKey": "uerj-2019-exame-discursivo-ingles",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Descreva o homem e o retrato no fim da história. Por que os anéis são importantes?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Oscar Wilde, The Picture of Dorian Gray, fragmento II. Caderno oficial, página 20.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=20",
+          "page": 20,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 22.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf#page=22",
+          "page": 22
+        }
+      ],
+      "searchText": "O homem, a pintura e os anéis Descreva o homem e o retrato no fim da história. Por que os anéis são importantes?",
+      "answer": "O morto está velho e terrivelmente feio. O quadro exibe um homem jovem e belo. Os anéis permitem reconhecer no corpo a identidade de Dorian.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 22,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O homem, a pintura e os anéis",
+        "originalNumber": 10,
+        "edition": 2019,
+        "sourcePage": 22,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6530",
+        "sourceSupportPages": [20],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O homem, a pintura e os anéis",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A inversão das aparências impede o reconhecimento imediato pelo rosto. Um objeto pessoal liga o morto a seu nome."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

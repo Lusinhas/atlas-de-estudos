@@ -1,0 +1,693 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2025-qualificacao-1-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2025,
+    "phase": "1ª fase",
+    "booklet": "1º Exame de Qualificação · Espanhol",
+    "title": "UERJ · 2025 · 1º Exame de Qualificação · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/251/Gabarito_VESTIBULAR.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "questionCount": 5,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=14486",
+      "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/47.pdf",
+      "qualificationExam": 1,
+      "language": "espanhol",
+      "languageRange": [23, 27],
+      "includedNumbers": [23, 24, 25, 26, 27],
+      "sectionSize": 5,
+      "nativeCoverage": "Questões presentes: 23, 24, 25, 26, 27.",
+      "relatedExamSourceKey": "uerj-2025-qualificacao-1-ingles",
+      "alternativeTo": "ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2025-qualificacao-1-espanhol-23",
+      "examSourceKey": "uerj-2025-qualificacao-1-espanhol",
+      "number": 23,
+      "code": "23",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué pasaje presenta el objetivo de la investigación descrita en el artículo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 23. Caderno da UERJ, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Los animales reaccionaron más intensamente ante voces humanas"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Los ecólogos se propusieron observar cómo respondían los animales a sonidos amenazadores"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "El miedo influye en la vida de numerosas especies"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Otros trabajos refutaron una creencia sobre la habituación"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf",
+      "page": 14,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "¿Qué pasaje presenta el objetivo de la investigación descrita en el artículo?",
+      "metadata": {
+        "topic": "espanhol",
+        "originalNumber": 23,
+        "institution": "UERJ",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=14486",
+        "sourcePage": 14,
+        "sourceSupportPages": [13, 14],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/251/Gabarito_VESTIBULAR.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/47.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/47.pdf",
+          "sourcePage": 29,
+          "percentCorrect": 57.8,
+          "sourceSha256": "fb2863ce49b9bfde5aea4e775e8c0767eafcadb918066351c814b4ee38a6b4ab"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Identifique o que se pretendia descobrir antes da experiência. A reação observada é resultado; a intenção de observar como os animais respondem aos sons é o objetivo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/251/Gabarito_VESTIBULAR.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-qualificacao-1-espanhol-24",
+      "examSourceKey": "uerj-2025-qualificacao-1-espanhol",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Además de “hace unos años”, ¿qué expresión del artículo establece una relación temporal?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 24. Caderno da UERJ, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "más que"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "aunque"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "no obstante"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "tras recordar"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf",
+      "page": 14,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Además de “hace unos años”, ¿qué expresión del artículo establece una relación temporal?",
+      "metadata": {
+        "topic": "espanhol",
+        "originalNumber": 24,
+        "institution": "UERJ",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=14486",
+        "sourcePage": 14,
+        "sourceSupportPages": [13, 14],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/251/Gabarito_VESTIBULAR.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/47.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/47.pdf",
+          "sourcePage": 30,
+          "sourceSha256": "fb2863ce49b9bfde5aea4e775e8c0767eafcadb918066351c814b4ee38a6b4ab"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "“Tras” situa um acontecimento depois de outro. As outras construções estabelecem comparação, concessão ou contraste."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/251/Gabarito_VESTIBULAR.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-qualificacao-1-espanhol-25",
+      "examSourceKey": "uerj-2025-qualificacao-1-espanhol",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué indica “echar a correr” acerca de la reacción del animal?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 25. Caderno da UERJ, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "El comienzo de la acción"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "El avance por un camino"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La continuación de la carrera"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La llegada a la meta"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf",
+      "page": 14,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "¿Qué indica “echar a correr” acerca de la reacción del animal?",
+      "metadata": {
+        "topic": "espanhol",
+        "originalNumber": 25,
+        "institution": "UERJ",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=14486",
+        "sourcePage": 14,
+        "sourceSupportPages": [13, 14],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/251/Gabarito_VESTIBULAR.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/47.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/47.pdf",
+          "sourcePage": 30,
+          "sourceSha256": "fb2863ce49b9bfde5aea4e775e8c0767eafcadb918066351c814b4ee38a6b4ab"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "“Echar a” seguido de infinitivo marca o começo de uma ação. O animal dispara a correr ao perceber o estímulo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/251/Gabarito_VESTIBULAR.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-qualificacao-1-espanhol-26",
+      "examSourceKey": "uerj-2025-qualificacao-1-espanhol",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "En el cuarto párrafo, la investigadora menciona efectos del miedo en toda la cadena alimentaria. ¿Qué función tiene la cita?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 26. Caderno da UERJ, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Poner en duda los datos"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Rebatir el argumento"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Agregar información"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Definir dos conceptos nuevos"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf",
+      "page": 14,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "En el cuarto párrafo, la investigadora menciona efectos del miedo en toda la cadena alimentaria. ¿Qué función tiene la cita?",
+      "metadata": {
+        "topic": "espanhol",
+        "originalNumber": 26,
+        "institution": "UERJ",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=14486",
+        "sourcePage": 14,
+        "sourceSupportPages": [13, 14],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/251/Gabarito_VESTIBULAR.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/47.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/47.pdf",
+          "sourcePage": 31,
+          "percentCorrect": 54.09,
+          "sourceSha256": "fb2863ce49b9bfde5aea4e775e8c0767eafcadb918066351c814b4ee38a6b4ab"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A fala amplia a descrição da fuga imediata ao mencionar consequências ecológicas observadas em outras investigações. Assim acrescenta informação ao que o artigo já apresentou."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/251/Gabarito_VESTIBULAR.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-qualificacao-1-espanhol-27",
+      "examSourceKey": "uerj-2025-qualificacao-1-espanhol",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué expresa “podría” en el pasaje sobre la posibilidad de limitar la interacción humana?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 27. Caderno da UERJ, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Una orden"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un deseo"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Una afirmación categórica"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Una posibilidad"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/251/01_Exame_Qualificacao.pdf",
+      "page": 14,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "¿Qué expresa “podría” en el pasaje sobre la posibilidad de limitar la interacción humana?",
+      "metadata": {
+        "topic": "espanhol",
+        "originalNumber": 27,
+        "institution": "UERJ",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=14486",
+        "sourcePage": 14,
+        "sourceSupportPages": [13, 14],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/251/Gabarito_VESTIBULAR.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/47.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/47.pdf",
+          "sourcePage": 31,
+          "sourceSha256": "fb2863ce49b9bfde5aea4e775e8c0767eafcadb918066351c814b4ee38a6b4ab"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O condicional apresenta como possível uma consequência que ainda não se produziu. O autor não a dá como certa nem a formula como ordem."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/251/Gabarito_VESTIBULAR.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

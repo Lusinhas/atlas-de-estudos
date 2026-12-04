@@ -1,0 +1,228 @@
+{
+  "exam": {
+    "sourceKey": "uel-2026-segunda-fase-filosofia",
+    "institutionSlug": "uel",
+    "year": 2026,
+    "phase": "2ª fase",
+    "booklet": "Filosofia",
+    "title": "UEL · 2026 · 2ª fase · Filosofia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMjEzM2QzMzNkOGFmZDlhNTZlYjBiYTczZGRjODRhZTM5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMjEzM2QzMzNkOGFmZDlhNTZlYjBiYTczZGRjODRhZTM5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "questionCount": 3,
+    "metadata": {
+      "totalOriginal": 3,
+      "questionCount": 3,
+      "includedNumbers": [1, 2, 3],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+      "sourceSha256": "7af2f19aae6b2a108987a70eabbebc1c565330f8958874a19482b8e790ee5170",
+      "nativeCoverage": "Bloco disciplinar completo, com 3 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2026-segunda-fase-filosofia--1",
+      "examSourceKey": "uel-2026-segunda-fase-filosofia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como Agostinho compatibiliza a bondade de Deus com a existência do mal moral? Relacione sua resposta ao livre-arbítrio e à liberdade."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Livre-arbítrio e responsabilidade em Agostinho Como Agostinho compatibiliza a bondade de Deus com a existência do mal moral? Relacione sua resposta ao livre-arbítrio e à liberdade.",
+      "answer": "O livre-arbítrio possibilita escolher voluntariamente e, por isso, torna a ação moralmente imputável. O mal não é um bem criado por Deus, mas o afastamento da vontade diante do bem, ao preferir desordenadamente bens inferiores. A liberdade em sentido pleno não é indiferença a qualquer escolha: realiza-se na vontade orientada para o bem com auxílio da graça.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMjEzM2QzMzNkOGFmZDlhNTZlYjBiYTczZGRjODRhZTM5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 1,
+      "metadata": {
+        "topic": "Livre-arbítrio e responsabilidade em Agostinho",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2026,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMjEzM2QzMzNkOGFmZDlhNTZlYjBiYTczZGRjODRhZTM5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Livre-arbítrio e responsabilidade em Agostinho",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O livre-arbítrio possibilita escolher voluntariamente e, por isso, torna a ação moralmente imputável. O mal não é um bem criado por Deus, mas o afastamento da vontade diante do bem, ao preferir desordenadamente bens inferiores. A liberdade em sentido pleno não é indiferença a qualquer escolha: realiza-se na vontade orientada para o bem com auxílio da graça."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMjEzM2QzMzNkOGFmZDlhNTZlYjBiYTczZGRjODRhZTM5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2026-segunda-fase-filosofia--2",
+      "examSourceKey": "uel-2026-segunda-fase-filosofia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como Hobbes articula a hipótese do estado de natureza e a instituição do estado social no Leviatã?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Do estado de natureza à vida civil Como Hobbes articula a hipótese do estado de natureza e a instituição do estado social no Leviatã?",
+      "answer": "Sem poder comum, cada um decide o que considera necessário à preservação e pode temer o uso da força pelos demais. O medo da morte e a razão recomendam buscar a paz, mas promessas sem garantia não bastam. O pacto autoriza um soberano comum, cujas decisões oferecem a segurança indispensável à cooperação social.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMjEzM2QzMzNkOGFmZDlhNTZlYjBiYTczZGRjODRhZTM5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 2,
+      "metadata": {
+        "topic": "Do estado de natureza à vida civil",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2026,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMjEzM2QzMzNkOGFmZDlhNTZlYjBiYTczZGRjODRhZTM5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Do estado de natureza à vida civil",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Sem poder comum, cada um decide o que considera necessário à preservação e pode temer o uso da força pelos demais. O medo da morte e a razão recomendam buscar a paz, mas promessas sem garantia não bastam. O pacto autoriza um soberano comum, cujas decisões oferecem a segurança indispensável à cooperação social."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMjEzM2QzMzNkOGFmZDlhNTZlYjBiYTczZGRjODRhZTM5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2026-segunda-fase-filosofia--3",
+      "examSourceKey": "uel-2026-segunda-fase-filosofia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Distinga agir instrumental e agir comunicativo no contexto da ética do discurso."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ação e entendimento em Habermas Distinga agir instrumental e agir comunicativo no contexto da ética do discurso.",
+      "answer": "No agir instrumental, o critério de racionalidade é alcançar um fim pelos meios mais eficazes. No agir comunicativo, interlocutores coordenam seus planos pelo entendimento e podem pedir ou oferecer razões para aceitar normas e afirmações. A fala usada apenas para induzir uma conduta continua orientada ao êxito estratégico; acordo comunicativo pressupõe poder questionar as razões oferecidas.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMjEzM2QzMzNkOGFmZDlhNTZlYjBiYTczZGRjODRhZTM5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 3,
+      "metadata": {
+        "topic": "Ação e entendimento em Habermas",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2026,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMjEzM2QzMzNkOGFmZDlhNTZlYjBiYTczZGRjODRhZTM5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ação e entendimento em Habermas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No agir instrumental, o critério de racionalidade é alcançar um fim pelos meios mais eficazes. No agir comunicativo, interlocutores coordenam seus planos pelo entendimento e podem pedir ou oferecer razões para aceitar normas e afirmações. A fala usada apenas para induzir uma conduta continua orientada ao êxito estratégico; acordo comunicativo pressupõe poder questionar as razões oferecidas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMjEzM2QzMzNkOGFmZDlhNTZlYjBiYTczZGRjODRhZTM5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=3",
+        "sourcePage": 3
+      }
+    }
+  ]
+}

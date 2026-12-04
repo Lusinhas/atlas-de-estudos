@@ -1,0 +1,222 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2024-segunda-fase-sociologia",
+    "institutionSlug": "ufpr",
+    "year": 2024,
+    "phase": "2ª fase",
+    "kind": "vestibular",
+    "booklet": "Sociologia",
+    "title": "UFPR · 2024 · 2ª fase · Sociologia",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/provas/2fase/014-Sociologia.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/criterios/2fase/sociologia.pdf",
+    "questionCount": 3,
+    "metadata": {
+      "originalQuestionCount": 7,
+      "totalOriginal": 7,
+      "includedNumbers": [3, 6, 7]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2024-segunda-fase-sociologia--3",
+      "examSourceKey": "ufpr-2024-segunda-fase-sociologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "sociologia",
+      "kind": "discursiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/provas/2fase/014-Sociologia.pdf",
+      "page": 4,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Por que a independência do Brasil, um marco histórico de ruptura, é compreendida por Darcy Ribeiro como continuidade? Justifique.",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A independência rompeu juridicamente o vínculo colonial com Portugal, mas não deslocou os grandes proprietários do poder nem aboliu a escravidão. A monarquia e sua administração também preservaram vínculos com as elites locais."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ribeiro chama atenção para a continuidade social dentro da ruptura política. A população submetida ao trabalho escravo ou dependente não passou automaticamente a participar do governo ou da riqueza. A formação de um Estado independente pôde, assim, conviver com a permanência da hierarquia anterior."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · critérios de avaliação",
+        "sourcePage": 1,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/criterios/2fase/sociologia.pdf"
+      },
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que a independência do Brasil, um marco histórico de ruptura, é compreendida por Darcy Ribeiro como continuidade? Justifique."
+        }
+      ],
+      "context": [
+        {
+          "type": "quote",
+          "text": "“Quando é declarada a independência do Brasil, a classe dominante local se nacionaliza alegremente, preparandose para lucrar com o regime autônomo, tal como lucrara com o colonial. Apropriada por essa classe, a independência não representou nenhuma descolonização do sistema que permitisse transformar o proletariado externo em um povo para si, voltado ao preenchimento de suas próprias condições de existência e progresso. [...] Nessas circunstâncias, o Estado apresenta também mais continuidades que rupturas, estruturando-se como máquina político-administrativa de repressão, destinada a manter a antiga ordenação, operando nas mesmas linhas a serviço da velha elite, agora ampliada pelas famílias fidalgas que vieram com o monarca e por novos-ricos que surgem com a modernização”."
+        },
+        {
+          "type": "source",
+          "text": "RIBEIRO, Darcy. [i]O povo brasileiro[/i]: a formação e o sentido do Brasil. São Paulo: Cia das Letras, 1995. p. 252."
+        }
+      ],
+      "answer": null,
+      "choices": []
+    },
+    {
+      "sourceKey": "ufpr-2024-segunda-fase-sociologia--6",
+      "examSourceKey": "ufpr-2024-segunda-fase-sociologia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 5,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/provas/2fase/014-Sociologia.pdf",
+      "searchText": "Por que, para Fanon, é impossível conceber o racismo sem sua relação com a cultura nas sociedades contemporâneas? Justifique.",
+      "hasSolution": true,
+      "aliases": [],
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 5,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Fanon trata o racismo como uma relação histórica entre grupos que disputam poder e recursos. Quando um grupo domina outro, suas instituições e seus costumes podem transformar essa hierarquia em algo aparentemente natural."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A forma de justificar a desigualdade muda com a sociedade. A alegação de inferioridade biológica pode ceder lugar à desqualificação dos costumes, da língua ou do modo de vida de um grupo. A distinção passa a parecer apenas cultural, mas continua legitimando discriminação e desigualdade. Por isso o racismo precisa ser explicado em sua relação com a cultura, além das atitudes individuais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourcePage": 2,
+        "sourceProvider": "Núcleo de Concursos da UFPR · critérios de avaliação",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/criterios/2fase/sociologia.pdf"
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que, para Fanon, é impossível conceber o racismo sem sua relação com a cultura nas sociedades contemporâneas? Justifique."
+        }
+      ],
+      "context": [
+        {
+          "type": "quote",
+          "text": "“Estudar as relações entre o racismo e a cultura é levantar a questão de sua ação recíproca. Se a cultura é o conjunto dos comportamentos motores e mentais nascidos do encontro do homem com a natureza e seu semelhante, devemos dizer que o racismo é, sem sombra de dúvida, um elemento cultural. Contudo, este elemento cultural não se enquistou. O racismo não pôde esclerosar-se. Teve de se renovar, de se matizar, de mudar de fisionomia. Teve de sofrer a sorte do conjunto cultural que o informava. [...] Estas posições sequelares tendem, no entanto, a desaparecer. Este racismo que se pretende racional, individual, determinado, genotípico e fenotípico, transforma-se em racismo cultural. O objeto do racismo já não é o homem particular, mas uma certa forma de existir”."
+        },
+        {
+          "type": "source",
+          "text": "FANON, Frantz. [i]Racismo e cultura[/i]. Brasil: Terra sem Amos, 2022. p. 07-08."
+        }
+      ],
+      "answer": null,
+      "choices": []
+    },
+    {
+      "sourceKey": "ufpr-2024-segunda-fase-sociologia--7",
+      "examSourceKey": "ufpr-2024-segunda-fase-sociologia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 6,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/provas/2fase/014-Sociologia.pdf",
+      "searchText": "Considerando o trecho mencionado, qual é a importância do conceito de materialismo histórico na teoria social marxista?",
+      "hasSolution": true,
+      "aliases": [],
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 6,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para o materialismo histórico, produzir alimentos, instrumentos e formas de abrigo exige transformar a natureza e cooperar com outras pessoas. A maneira como esse trabalho é organizado estabelece relações de propriedade, poder e classe que variam historicamente."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Essas relações materiais condicionam a produção de instituições e de ideias. Por exemplo, quem controla os meios de produção pode apresentar seus interesses particulares como se fossem universais. Examinar trabalho e produção permite explicar por que certas ideias predominam, como ocultam conflitos e por que podem mudar com as relações sociais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourcePage": 2,
+        "sourceProvider": "Núcleo de Concursos da UFPR · critérios de avaliação",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2024/criterios/2fase/sociologia.pdf"
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considerando o trecho mencionado, qual é a importância do conceito de materialismo histórico na teoria social marxista?"
+        }
+      ],
+      "context": [
+        {
+          "type": "quote",
+          "text": "“Os resultados da atividade e da experiência humanas que se objetivam são acumulados e transmitidos por meio da cultura. É por meio da ação produtiva que o homem humaniza a natureza e também a si mesmo. O processo de produção e reprodução da vida através do trabalho é, para Karl Marx (1818-1883), a atividade humana básica a partir da qual se constitui a ‘história dos homens’, é para ele que se volta o materialismo histórico, método de análise da vida econômica, social, política e intelectual”."
+        },
+        {
+          "type": "source",
+          "text": "QUINTANEIRO, Tania; BARBOSA, Maria Ligia de Oliveira; OLIVEIRA, Marcia Gardênia Monteiro de. [i]Um toque de clássicos[/i]: Marx, Durkheim e Weber. Belo Horizonte: Editora UFMG, 2003. p. 31-32."
+        }
+      ],
+      "answer": null,
+      "choices": []
+    }
+  ]
+}

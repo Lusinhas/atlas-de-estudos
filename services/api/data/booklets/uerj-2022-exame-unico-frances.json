@@ -1,0 +1,937 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2022-exame-unico-frances",
+    "institutionSlug": "uerj",
+    "year": 2022,
+    "phase": "Exame único",
+    "booklet": "Francês · seção alternativa",
+    "kind": "vestibular",
+    "title": "UERJ · 2022 · Exame Único · Francês · seção alternativa",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+    "questionCount": 7,
+    "metadata": {
+      "questionCount": 7,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+      "nativeCoverage": "Questões 12 a 18, seção alternativa de Francês. As 53 questões comuns estão no caderno principal da edição.",
+      "languageOption": "Francês",
+      "languageRange": [12, 18],
+      "includedNumbers": [12, 13, 14, 15, 16, 17, 18],
+      "relatedExamSourceKey": "uerj-2022-exame-unico-ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2022-exame-unico-frances-12",
+      "examSourceKey": "uerj-2022-exame-unico-frances",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qu’est-ce qui a provoqué leur différend?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Alain Mabanckou, Mémoires de porc-épic. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 12. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=12",
+          "provider": "UERJ",
+          "page": 12
+        }
+      ],
+      "searchText": "Le conflit de Kibandi et Youla Qu’est-ce qui a provoqué leur différend?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Le conflit de Kibandi et Youla",
+        "edition": 2022,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+        "originalNumber": 12,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+          "sourcePage": 18,
+          "percentCorrect": 50.37,
+          "sourceSha256": "ff08de2d929ff7a9a86b7ef2956407afd860433a4153374d6bb24fc85e6ba81b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Une dette non remboursée."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un héritage perdu."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Une rivalité amoureuse."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un désaccord sur une paternité."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Le conflit de Kibandi et Youla",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A cobrança feita por Kibandi identifica a dívida como origem do conflito, muito antes do desenlace da vingança."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2022-exame-unico-frances-13",
+      "examSourceKey": "uerj-2022-exame-unico-frances",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Le narrateur se demande s’il pouvait exprimer ce qu’il ressentait. Quelle réponse correspond à son rôle?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Alain Mabanckou, Mémoires de porc-épic. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 13. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=12",
+          "provider": "UERJ",
+          "page": 12
+        }
+      ],
+      "searchText": "Le rôle du double Le narrateur se demande s’il pouvait exprimer ce qu’il ressentait. Quelle réponse correspond à son rôle?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Le rôle du double",
+        "edition": 2022,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+        "originalNumber": 13,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+          "sourcePage": 18,
+          "percentCorrect": 47.41,
+          "sourceSha256": "ff08de2d929ff7a9a86b7ef2956407afd860433a4153374d6bb24fc85e6ba81b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Non, à cause de la dette de Youla."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Non, un double n’est pas censé juger ni discuter les ordres."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Oui, parce que Youla vivait en famille."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Oui, pour arrêter les événements."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Le rôle du double",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A questão é sobre a posição subordinada do duplo em relação ao mestre. Mesmo se estiver em desacordo, ele entende que não lhe cabe contestar a decisão."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2022-exame-unico-frances-14",
+      "examSourceKey": "uerj-2022-exame-unico-frances",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quelles valeurs prend et dans l’évocation de la famille de Youla, puis dans le reproche sur l’argent trouvé pour boire mais pas pour rembourser?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Alain Mabanckou, Mémoires de porc-épic. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 14. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=12",
+          "provider": "UERJ",
+          "page": 12
+        }
+      ],
+      "searchText": "Deux emplois de et Quelles valeurs prend et dans l’évocation de la famille de Youla, puis dans le reproche sur l’argent trouvé pour boire mais pas pour rembourser?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Deux emplois de et",
+        "edition": 2022,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+        "originalNumber": 14,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+          "sourcePage": 19,
+          "percentCorrect": 49.63,
+          "sourceSha256": "ff08de2d929ff7a9a86b7ef2956407afd860433a4153374d6bb24fc85e6ba81b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Addition puis opposition."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Explication puis addition."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Conséquence puis explication."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Opposition puis conséquence."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Deux emplois de et",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na primeira passagem somam-se informações sobre mulher e filho. Na segunda, a existência de dinheiro para um gasto contrasta com a incapacidade alegada para quitar a dívida."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2022-exame-unico-frances-15",
+      "examSourceKey": "uerj-2022-exame-unico-frances",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quelle expression du texte correspond à l’ordre donné à Kibandi de disparaître de la vue de Youla?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Alain Mabanckou, Mémoires de porc-épic. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 15. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=12",
+          "provider": "UERJ",
+          "page": 12
+        }
+      ],
+      "searchText": "La valeur d’un ordre Quelle expression du texte correspond à l’ordre donné à Kibandi de disparaître de la vue de Youla?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "La valeur d’un ordre",
+        "edition": 2022,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+        "originalNumber": 15,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+          "sourcePage": 19,
+          "percentCorrect": 34.81,
+          "sourceSha256": "ff08de2d929ff7a9a86b7ef2956407afd860433a4153374d6bb24fc85e6ba81b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L’abaissement évoqué ligne 13."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L’absence constatée ligne 16."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L’ordre de sortir du terrain, ligne 24."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L’intention de rebrousser chemin, lignes 32–33."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "La valeur d’un ordre",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ambos os enunciados mandam outra pessoa afastar-se. A ordem direta no imperativo equivale em sentido à descrição anterior da expulsão."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2022-exame-unico-frances-16",
+      "examSourceKey": "uerj-2022-exame-unico-frances",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Où entend-on la manière de parler d’un personnage sans rupture nette avec le discours du narrateur?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Alain Mabanckou, Mémoires de porc-épic. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 16. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=12",
+          "provider": "UERJ",
+          "page": 12
+        }
+      ],
+      "searchText": "Voix du narrateur et de la personne citée Où entend-on la manière de parler d’un personnage sans rupture nette avec le discours du narrateur?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Voix du narrateur et de la personne citée",
+        "edition": 2022,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+        "originalNumber": 16,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "dificil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+          "sourcePage": 20,
+          "percentCorrect": 14.71,
+          "sourceSha256": "ff08de2d929ff7a9a86b7ef2956407afd860433a4153374d6bb24fc85e6ba81b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L’adresse du narrateur à son interlocuteur, lignes 2–3."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le jugement introduit par pour moi, lignes 6–7."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La pensée explicitement attribuée au maître, ligne 17."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La formule insultante sur la charpente osseuse, ligne 20."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Voix du narrateur et de la personne citée",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A descrição do corpo incorpora o registro depreciativo do personagem na continuidade da narração. Essa mistura de vozes caracteriza o discurso indireto livre."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2022-exame-unico-frances-17",
+      "examSourceKey": "uerj-2022-exame-unico-frances",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dans quel passage reconnaît-on une expression figée évoquant le caractère d’une personne?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Alain Mabanckou, Mémoires de porc-épic. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 17. Caderno oficial, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=13",
+          "provider": "UERJ",
+          "page": 13
+        }
+      ],
+      "searchText": "Une formulation proverbiale Dans quel passage reconnaît-on une expression figée évoquant le caractère d’une personne?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+      "page": 13,
+      "metadata": {
+        "topic": "Une formulation proverbiale",
+        "edition": 2022,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+        "originalNumber": 17,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "dificil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+          "sourcePage": 20,
+          "percentCorrect": 14.71,
+          "sourceSha256": "ff08de2d929ff7a9a86b7ef2956407afd860433a4153374d6bb24fc85e6ba81b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L’abandon du métier de charpentier, ligne 15."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La prévision d’une dispute, ligne 18."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "De quel bois quelqu’un se chauffe, ligne 28."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le tour de la maison, ligne 29."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Une formulation proverbiale",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A imagem da lenha usada para aquecer-se não é literal nesse contexto. A locução corresponde a descobrir de que alguém é capaz."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2022-exame-unico-frances-18",
+      "examSourceKey": "uerj-2022-exame-unico-frances",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qu’est-ce qui explique le malaise éprouvé par le narrateur au moment de sa mission?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Alain Mabanckou, Mémoires de porc-épic. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 18. Caderno oficial, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=13",
+          "provider": "UERJ",
+          "page": 13
+        }
+      ],
+      "searchText": "Le malaise au dénouement Qu’est-ce qui explique le malaise éprouvé par le narrateur au moment de sa mission?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+      "page": 13,
+      "metadata": {
+        "topic": "Le malaise au dénouement",
+        "edition": 2022,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+        "originalNumber": 18,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+          "sourcePage": 21,
+          "percentCorrect": 33.09,
+          "sourceSha256": "ff08de2d929ff7a9a86b7ef2956407afd860433a4153374d6bb24fc85e6ba81b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Son jugement général sur la gratuité de l’acte."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L’identité de la victime choisie."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La rapidité de la décision."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le motif initial de la vengeance."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Le malaise au dénouement",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "É a descoberta de quem seria atingido que desencadeia o desconforto no desfecho. A razão do conflito e o juízo anterior sobre o ato pertencem a outros momentos."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    }
+  ]
+}

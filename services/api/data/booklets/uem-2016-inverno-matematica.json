@@ -1,0 +1,3409 @@
+{
+  "exam": {
+    "sourceKey": "uem-2016-inverno-matematica",
+    "institutionSlug": "uem",
+    "year": 2016,
+    "phase": "Prova 3",
+    "booklet": "Inverno · Matemática · Gabarito 1",
+    "title": "UEM · Inverno 2016 · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+    "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+    "questionCount": 20,
+    "metadata": {
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito 1",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+      "coverage": "Todas as questões do PDF específico publicado pela Comissão do Vestibular Unificado.",
+      "questionCount": 20,
+      "sourceHosting": "Fac-símile da CVU/UEM hospedado por Qconcursos.",
+      "originalProof": "https://www.vestibular.uem.br/8/P3G1-MAT.pdf",
+      "officialDocumentSha256": "38e96384bdeada12fb65596557b9e825812a4dcb2993dafb58fe34017b8cca4d",
+      "officialKeySha256": "4376522c443a3862e8c5cf4e92e676ed50b7a8a23623c144ee242c22afe95484",
+      "totalOriginal": 20
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2016-inverno-matematica--1",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare os valores reais das expressões. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A soma \\(23/2+2/23\\) supera \\(25/25\\)."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O produto \\(\\sqrt{25}\\sqrt{36}\\) vale \\(\\sqrt{900}\\)."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Vale \\(\\sqrt{120}+\\sqrt{169}=\\sqrt{289}\\)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O quadrado de \\(5/2+2/3\\) é \\(25/4+4/9\\)."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dividir \\(49/8\\) por \\(7/2\\) equivale a multiplicar \\(49/8\\) por \\(2/7\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Operações com frações e radicais Compare os valores reais das expressões. A soma \\(23/2+2/23\\) supera \\(25/25\\). O produto \\(\\sqrt{25}\\sqrt{36}\\) vale \\(\\sqrt{900}\\). Vale \\(\\sqrt{120}+\\sqrt{169}=\\sqrt{289}\\). O quadrado de \\(5/2+2/3\\) é \\(25/4+4/9\\). Dividir \\(49/8\\) por \\(7/2\\) equivale a multiplicar \\(49/8\\) por \\(2/7\\).",
+      "answer": "19 (01 + 02 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "16"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Operações com frações e radicais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Só a parcela 23/2 já supera 1, que é o valor do lado direito. A outra parcela é positiva."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As raízes principais são 5, 6 e 30. Assim, o produto dos dois primeiros números dá o terceiro."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O lado direito vale 17 e a segunda parcela do lado esquerdo vale 13. A igualdade exigiria que a raiz de 120 fosse 4."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A expansão exige ainda o dobro do produto das duas parcelas, igual a 10/3."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O inverso multiplicativo de 7/2 é 2/7. Assim, os dois cálculos resultam em 7/4."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--2",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use coordenadas cartesianas ortogonais, com abscissa x e ordenada y. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As circunferências de centros (1,1) e (1,1/2), ambas de raio 1/4, não têm ponto comum."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A reta \\(y=2x+5\\) corta a circunferência \\((x-2)^2+y^2=6\\) nos pontos (1,7) e (0,5)."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A curva \\(x^2-6x+y^2-2y=-6\\) é a circunferência de centro (3,1) e raio 2."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O ponto (1,3) pertence à curva \\((x-1)^2+(y-2)^2=1\\)."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As retas \\(y=-3x/2+3\\) e \\(y=2x/3\\) formam um ângulo reto."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Retas e circunferências no plano Use coordenadas cartesianas ortogonais, com abscissa x e ordenada y. As circunferências de centros (1,1) e (1,1/2), ambas de raio 1/4, não têm ponto comum. A reta \\(y=2x+5\\) corta a circunferência \\((x-2)^2+y^2=6\\) nos pontos (1,7) e (0,5). A curva \\(x^2-6x+y^2-2y=-6\\) é a circunferência de centro (3,1) e raio 2. O ponto (1,3) pertence à curva \\((x-1)^2+(y-2)^2=1\\). As retas \\(y=-3x/2+3\\) e \\(y=2x/3\\) formam um ângulo reto.",
+      "answer": "28 (04 + 08 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["04", "08", "16"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Retas e circunferências no plano",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A distância entre os centros vale 1/2, igual à soma dos raios. Elas se tocam em (1,3/4)."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Ambos satisfazem a reta, mas na equação da circunferência fornecem, respectivamente, 50 e 29 no lado esquerdo, em vez de 6."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Ao completar os quadrados, obtém-se \\((x-3)^2+(y-1)^2=4\\). O raio é a raiz de 4."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Substituir as coordenadas no lado esquerdo dá \\(0^2+1^2=1\\)."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os coeficientes angulares são −3/2 e 2/3. O produto é −1, condição de perpendicularidade."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--3",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise as curvas no sistema cartesiano ortogonal. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A diretriz \\(x=-2\\) e o foco (2,0) dão à parábola a equação \\(y^2=2x\\)."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A elipse centrada na origem com extremos horizontais (−1,0), (1,0) e verticais (0,±1/2) satisfaz \\(x^2+4y^2=1\\)."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A elipse \\(x^2/25+y^2/16=1\\) tem focos em (±3,0)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os focos da hipérbole \\(4x^2-25y^2=100\\) pertencem ao eixo y."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Na elipse \\(x^2/25+y^2/4=1\\), a excentricidade vale \\(\\sqrt{21}/5\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Elementos das cônicas Analise as curvas no sistema cartesiano ortogonal. A diretriz \\(x=-2\\) e o foco (2,0) dão à parábola a equação \\(y^2=2x\\). A elipse centrada na origem com extremos horizontais (−1,0), (1,0) e verticais (0,±1/2) satisfaz \\(x^2+4y^2=1\\). A elipse \\(x^2/25+y^2/16=1\\) tem focos em (±3,0). Os focos da hipérbole \\(4x^2-25y^2=100\\) pertencem ao eixo y. Na elipse \\(x^2/25+y^2/4=1\\), a excentricidade vale \\(\\sqrt{21}/5\\).",
+      "answer": "22 (02 + 04 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 3,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "16"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "comparação ou inferência",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Elementos das cônicas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Iguale as distâncias ao foco e à diretriz. Após elevar ao quadrado, \\((x-2)^2+y^2=(x+2)^2\\) dá \\(y^2=8x\\)."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os semieixos medem 1 e 1/2. A forma reduzida tem denominadores 1 e 1/4, equivalendo à equação dada."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O eixo maior é horizontal e \\(c^2=25-16=9\\). Logo a distância de cada foco ao centro é 3."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A forma reduzida é \\(x^2/25-y^2/4=1\\). O termo positivo é o de x e os focos pertencem ao eixo horizontal."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Aqui \\(a=5\\) e \\(c^2=25-4=21\\). A razão \\(c/a\\) é a indicada."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--4",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Respeite, em cada igualdade, as exclusões do domínio indicadas. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para \\(x\\ne1,-1\\), tem-se \\((3x-3)/(x^2-1)=3/(x+1)\\)."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se \\(x\\ne-3\\), então \\((x^2-6x+9)/(x+3)=x+3\\)."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para \\(x\\ne2\\), a divisão de \\(x^3+x^2-5x-2\\) por \\(x-2\\) resulta em \\(x^2+3x+1\\)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se \\(x\\ne-1,-2\\), a razão entre \\(x^2+3x+2\\) e \\((x+2)(x+1)\\) é 1."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para \\(x\\ne-5\\), vale \\((x+5)/(x/5+1)=5\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Simplificação de expressões racionais Respeite, em cada igualdade, as exclusões do domínio indicadas. Para \\(x\\ne1,-1\\), tem-se \\((3x-3)/(x^2-1)=3/(x+1)\\). Se \\(x\\ne-3\\), então \\((x^2-6x+9)/(x+3)=x+3\\). Para \\(x\\ne2\\), a divisão de \\(x^3+x^2-5x-2\\) por \\(x-2\\) resulta em \\(x^2+3x+1\\). Se \\(x\\ne-1,-2\\), a razão entre \\(x^2+3x+2\\) e \\((x+2)(x+1)\\) é 1. Para \\(x\\ne-5\\), vale \\((x+5)/(x/5+1)=5\\).",
+      "answer": "29 (01 + 04 + 08 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "originalFormat": "Somatória",
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "08", "16"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Simplificação de expressões racionais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As fatorações são \\(3(x-1)\\) e \\((x-1)(x+1)\\). Pode-se cancelar o fator comum nas condições dadas."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O numerador é \\((x-3)^2\\). Por exemplo, em x=3 a fração se anula e a expressão proposta vale 6."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Multiplicar o quociente proposto por \\(x-2\\) recupera o dividendo, pois os coeficientes após a expansão são 1, 1, −5 e −2."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O produto no denominador é a fatoração do numerador. As exclusões impedem divisão por zero."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O denominador é \\((x+5)/5\\). O fator \\(x+5\\) não se anula e pode ser cancelado."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--5",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sejam \\(z_1=1+5i\\) e \\(z_2=3+4i\\), com \\(i^2=-1\\). A barra superior indica conjugação. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O produto \\(z_1\\overline{z_1}\\) vale 26."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A soma \\(z_1+z_2\\) é igual à soma dos respectivos conjugados."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O produto \\(z_1z_2\\) é \\(3+20i\\)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O quociente \\(z_1/z_2\\) é \\(23/25+(11/25)i\\)."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A soma de \\(z_1\\) e seu conjugado é zero."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dois números complexos Sejam \\(z_1=1+5i\\) e \\(z_2=3+4i\\), com \\(i^2=-1\\). A barra superior indica conjugação. O produto \\(z_1\\overline{z_1}\\) vale 26. A soma \\(z_1+z_2\\) é igual à soma dos respectivos conjugados. O produto \\(z_1z_2\\) é \\(3+20i\\). O quociente \\(z_1/z_2\\) é \\(23/25+(11/25)i\\). A soma de \\(z_1\\) e seu conjugado é zero.",
+      "answer": "09 (01 + 08).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 5,
+        "originalFormat": "Somatória",
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "08"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dois números complexos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Um complexo vezes seu conjugado dá o quadrado do módulo. Aqui ele vale \\(1^2+5^2=26\\)."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A soma original é \\(4+9i\\), enquanto a soma dos conjugados é \\(4-9i\\)."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Expandindo o produto, a parte real é \\(3-20=-17\\) e a parte imaginária é \\(4+15=19\\)."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Multiplicar por \\(3-4i\\) em cima e embaixo dá numerador \\(23+11i\\) e denominador 25."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. As partes imaginárias se cancelam, mas as duas partes reais valem 1 cada, dando 2."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--6",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 6,
+      "code": "06",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere funções reais de variável real. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se \\(f(x)=x^2+1\\) e \\(g(x)=x\\), então \\(f(x)>g(x)\\) em toda a reta."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os gráficos de \\(f(x)=\\lvert x+1\\rvert\\) e \\(g(x)=\\lvert x-1\\rvert\\) são disjuntos."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para \\(f(x)=\\lvert 2x\\rvert\\) e \\(g(x)=10\\), vale \\(f\\le g\\) em [−5,5] e \\(f>g\\) fora desse intervalo."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para \\(f(x)=5-\\lvert x+1\\rvert\\), a raiz quadrada de \\(f(x)\\) existe nos reais para qualquer \\(x\\ge0\\)."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O conjunto imagem de \\(f(x)=\\lvert x+1\\rvert\\) é \\([1,+\\infty)\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Gráficos, módulos e raízes Considere funções reais de variável real. Se \\(f(x)=x^2+1\\) e \\(g(x)=x\\), então \\(f(x)>g(x)\\) em toda a reta. Os gráficos de \\(f(x)=\\lvert x+1\\rvert\\) e \\(g(x)=\\lvert x-1\\rvert\\) são disjuntos. Para \\(f(x)=\\lvert 2x\\rvert\\) e \\(g(x)=10\\), vale \\(f\\le g\\) em [−5,5] e \\(f>g\\) fora desse intervalo. Para \\(f(x)=5-\\lvert x+1\\rvert\\), a raiz quadrada de \\(f(x)\\) existe nos reais para qualquer \\(x\\ge0\\). O conjunto imagem de \\(f(x)=\\lvert x+1\\rvert\\) é \\([1,+\\infty)\\).",
+      "answer": "05 (01 + 04).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 6,
+        "originalFormat": "Somatória",
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Gráficos, módulos e raízes",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A diferença é \\(x^2-x+1=(x-1/2)^2+3/4\\), sempre estritamente positiva."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Em x=0, os valores de ambas são 1. Assim os gráficos têm o ponto (0,1) em comum."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Dividir \\(\\lvert 2x\\rvert\\le10\\) por 2 equivale a exigir \\(\\lvert x\\rvert\\le5\\). A desigualdade se inverte para estritamente maior fora desse intervalo."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Em x=5, por exemplo, \\(f(5)=5-6=-1\\), que não tem raiz quadrada real."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Em x=−1 a função já vale zero. Todo valor não negativo t ocorre em x=t−1, dando imagem \\([0,+\\infty)\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--7",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 7,
+      "code": "07",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As linhas de A são (2,3) e (1,−1). As de B são (7,8) e (14,16). O denota a matriz nula de ordem 2. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(A-B\\) é inversível."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O sistema matricial \\(X+Y=A-B\\), \\(X+O=A\\) não admite solução para X e Y quadradas de ordem 2."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O determinante de \\(A^{-1}\\) é −1/5."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para \\(X=(x,y)^t\\) e \\(C=(1,2)^t\\), o sistema \\(BX=C\\) tem uma única solução."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Vale \\(\\det(AB)=\\det(BA)\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Determinantes e sistemas matriciais As linhas de A são (2,3) e (1,−1). As de B são (7,8) e (14,16). O denota a matriz nula de ordem 2. \\(A-B\\) é inversível. O sistema matricial \\(X+Y=A-B\\), \\(X+O=A\\) não admite solução para X e Y quadradas de ordem 2. O determinante de \\(A^{-1}\\) é −1/5. Para \\(X=(x,y)^t\\) e \\(C=(1,2)^t\\), o sistema \\(BX=C\\) tem uma única solução. Vale \\(\\det(AB)=\\det(BA)\\).",
+      "answer": "21 (01 + 04 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 7,
+        "originalFormat": "Somatória",
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "16"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "integração de conceitos avançados",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Determinantes e sistemas matriciais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A diferença tem linhas (−5,−5) e (−13,−17). O determinante é 85−65=20, que não se anula."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A segunda equação fixa X=A e a primeira dá Y=−B. Esses valores satisfazem o sistema."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O determinante de A é \\(2(-1)-3=-5\\). O determinante da inversa é o recíproco."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A segunda linha é o dobro da primeira, inclusive no lado direito. Obtém-se apenas \\(7x+8y=1\\), com infinitos pares solução."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os produtos dos determinantes são iguais em qualquer das duas ordens. Neste exemplo, ambos valem zero porque B é singular."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--8",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 8,
+      "code": "08",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Resolva em ℝ as equações e inequações exponenciais. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As soluções de \\(3^{x^2-3x}=81\\) são 2 e −4."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A equação \\(5\\cdot4^{x+1}=40\\) tem solução única 2."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A inequação \\((1/3)^{x+5}\\ge9^{x-1}\\) tem solução \\([-1,+\\infty)\\)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A inequação \\((1/2)^{x^2-2x+3}<(1/2)^2\\) vale para todos os reais exceto 1."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Não há solução real de \\(5^{x^2+6x+3}<(1/5)^6\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Comparação de potências Resolva em ℝ as equações e inequações exponenciais. As soluções de \\(3^{x^2-3x}=81\\) são 2 e −4. A equação \\(5\\cdot4^{x+1}=40\\) tem solução única 2. A inequação \\((1/3)^{x+5}\\ge9^{x-1}\\) tem solução \\([-1,+\\infty)\\). A inequação \\((1/2)^{x^2-2x+3}<(1/2)^2\\) vale para todos os reais exceto 1. Não há solução real de \\(5^{x^2+6x+3}<(1/5)^6\\).",
+      "answer": "24 (08 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 8,
+        "originalFormat": "Somatória",
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["08", "16"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Comparação de potências",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Como \\(81=3^4\\), resolva \\(x^2-3x-4=(x-4)(x+1)=0\\). As raízes são 4 e −1."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Dividir por 5 dá \\(4^{x+1}=8=4^{3/2}\\), portanto x=1/2."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Reescreva em base 3. A condição é \\(-x-5\\ge2x-2\\), ou seja, \\(x\\le-1\\)."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A base é decrescente, então o expoente da esquerda deve superar 2. Isso equivale a \\((x-1)^2>0\\)."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Na base 5, a condição nos expoentes é \\(x^2+6x+3<-6\\). Ela exigiria \\((x+3)^2<0\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--9",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 9,
+      "code": "09",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois setores de abertura \\(\\pi/4\\) formam as superfícies laterais de cones retos de papel. Os raios dos setores são 8 cm e 4 cm, respectivamente. Ao fechar o cone, o arco vira a circunferência da base. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A área da primeira base é o dobro da segunda."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em ambos os cones, a razão raio da base/geratriz é a mesma."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O setor do primeiro cone tem área quatro vezes a do segundo."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O volume do primeiro cone é o dobro do volume do segundo."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O primeiro cone tem altura 7 cm."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dois cones feitos com setores Dois setores de abertura \\(\\pi/4\\) formam as superfícies laterais de cones retos de papel. Os raios dos setores são 8 cm e 4 cm, respectivamente. Ao fechar o cone, o arco vira a circunferência da base. A área da primeira base é o dobro da segunda. Em ambos os cones, a razão raio da base/geratriz é a mesma. O setor do primeiro cone tem área quatro vezes a do segundo. O volume do primeiro cone é o dobro do volume do segundo. O primeiro cone tem altura 7 cm.",
+      "answer": "06 (02 + 04).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 9,
+        "originalFormat": "Somatória",
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dois cones feitos com setores",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Para o setor de raio g, o arco mede \\(g\\pi/4=2\\pi r\\), portanto \\(r=g/8\\). Os raios das bases são 1 e 1/2 cm. As áreas estão na razão 4."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A geratriz coincide com o raio g do setor. A relação entre comprimento do arco e circunferência dá \\(r/g=1/8\\) nos dois casos."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A abertura é fixa e a área de um setor é proporcional ao quadrado do raio. Dobrar o raio multiplica essa área por quatro."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os cones são semelhantes com razão linear 2. A razão entre volumes é \\(2^3=8\\)."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O corte axial contém um triângulo retângulo com hipotenusa 8 e cateto 1. A altura vale \\(\\sqrt{64-1}=3\\sqrt7\\) cm."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--10",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um simulado tem 32 questões de somatória, cada qual com códigos 01, 02, 04, 08 e 16. Cada resposta inteira de 0 a 31 ocorre exatamente uma vez. Uma questão é sorteada uniformemente. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Duas afirmações verdadeiras e três verdadeiras têm a mesma probabilidade."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quatro verdadeiras e uma verdadeira têm a mesma probabilidade."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A chance de haver pelo menos três verdadeiras é 1/2."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A chance de haver exatamente quatro verdadeiras é 1/16."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A chance de haver exatamente três verdadeiras é o dobro da chance de haver só uma."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Todas as somas de cinco códigos Um simulado tem 32 questões de somatória, cada qual com códigos 01, 02, 04, 08 e 16. Cada resposta inteira de 0 a 31 ocorre exatamente uma vez. Uma questão é sorteada uniformemente. Duas afirmações verdadeiras e três verdadeiras têm a mesma probabilidade. Quatro verdadeiras e uma verdadeira têm a mesma probabilidade. A chance de haver pelo menos três verdadeiras é 1/2. A chance de haver exatamente quatro verdadeiras é 1/16. A chance de haver exatamente três verdadeiras é o dobro da chance de haver só uma.",
+      "answer": "23 (01 + 02 + 04 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 10,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "04", "16"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Todas as somas de cinco códigos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Cada subconjunto de códigos tem soma própria. Há \\(\\binom52=10\\) subconjuntos de tamanho 2 e \\(\\binom53=10\\) de tamanho 3."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Uma escolha de quatro corresponde univocamente ao único código omitido. São cinco situações em cada caso."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os tamanhos 3, 4 e 5 contribuem com 10, 5 e 1 subconjuntos. A fração é 16/32."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Há cinco escolhas do código omitido, portanto a chance é 5/32, diferente de 1/16."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os números de subconjuntos são 10 e 5. Como as chances têm denominador comum 32, a primeira é o dobro da segunda."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--11",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nos primeiros quatro meses, um estudante resolve, em cada mês, 30% dos problemas que faltavam no início daquele mês. No quinto mês, termina o livro. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Foi no primeiro mês que ele resolveu a maior quantidade."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O quinto mês respondeu por mais de um quarto do livro."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As quantidades pendentes no início do trabalho e nos finais dos meses 1, 2 e 3 são termos consecutivos de uma PG."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O segundo mês respondeu por 21% do livro."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A soma do que foi resolvido nos meses 3 e 4 supera o que foi resolvido no mês 5."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Um livro resolvido em cinco meses Nos primeiros quatro meses, um estudante resolve, em cada mês, 30% dos problemas que faltavam no início daquele mês. No quinto mês, termina o livro. Foi no primeiro mês que ele resolveu a maior quantidade. O quinto mês respondeu por mais de um quarto do livro. As quantidades pendentes no início do trabalho e nos finais dos meses 1, 2 e 3 são termos consecutivos de uma PG. O segundo mês respondeu por 21% do livro. A soma do que foi resolvido nos meses 3 e 4 supera o que foi resolvido no mês 5.",
+      "answer": "29 (01 + 04 + 08 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 11,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "08", "16"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Um livro resolvido em cinco meses",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As frações do livro resolvidas nos cinco meses foram 30%, 21%, 14,7%, 10,29% e 24,01%. A maior é 30%."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Depois dos quatro primeiros meses resta a fração \\(0,7^4=0,2401\\), menor que 0,25."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Se N era a quantidade inicial, os termos são N, 0,7N, 0,49N e 0,343N. A razão é 0,7."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Ao começar o segundo mês restavam 70% dos problemas. Resolver 30% disso corresponde a \\(0,3\\times0,7=0,21\\) do total."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os meses 3 e 4 somam 14,7%+10,29%=24,99%, um pouco acima dos 24,01% restantes no quinto."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--12",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para \\(A\\subseteq\\mathbb R\\), a função característica \\(f_A:\\mathbb R\\to\\mathbb R\\) vale 1 em A e 0 fora dele. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(f_{\\mathbb Q}(\\sqrt2)=0\\)."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se A e B são disjuntos, então \\(f_{A\\cup B}(x)=f_A(x)+f_B(x)\\) para todo x."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A função característica de qualquer subconjunto de ℝ é sobrejetora em ℝ."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para A e B quaisquer, vale \\(f_{A\\cap B}(x)=f_A(x)f_B(x)\\) em todo real."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O gráfico de \\(f_{\\mathbb R}\\) é uma reta horizontal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Indicadores de subconjuntos Para \\(A\\subseteq\\mathbb R\\), a função característica \\(f_A:\\mathbb R\\to\\mathbb R\\) vale 1 em A e 0 fora dele. \\(f_{\\mathbb Q}(\\sqrt2)=0\\). Se A e B são disjuntos, então \\(f_{A\\cup B}(x)=f_A(x)+f_B(x)\\) para todo x. A função característica de qualquer subconjunto de ℝ é sobrejetora em ℝ. Para A e B quaisquer, vale \\(f_{A\\cap B}(x)=f_A(x)f_B(x)\\) em todo real. O gráfico de \\(f_{\\mathbb R}\\) é uma reta horizontal.",
+      "answer": "27 (01 + 02 + 08 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 12,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "08", "16"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Indicadores de subconjuntos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A raiz quadrada de 2 é irracional. Logo está fora do conjunto dos racionais e seu indicador vale zero."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Para conjuntos disjuntos, no máximo um dos dois indicadores vale 1. A soma é 1 exatamente nos elementos da união."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O número 2, por exemplo, jamais aparece como valor de um indicador, qualquer que seja o subconjunto."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O produto de dois indicadores só vale 1 quando ambos valem 1, isto é, quando x pertence aos dois conjuntos."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Todo x real pertence a ℝ. Assim, o gráfico inteiro é a reta y=1."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--13",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise os triângulos e as relações entre as funções trigonométricas onde estão definidas. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Um triângulo isósceles de base 10 e ângulos da base de \\(\\pi/4\\) tem perímetro \\(10+10\\sqrt2\\)."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Vale \\(\\operatorname{sen}(\\pi/6+\\pi/3)=\\sqrt2/2\\)."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se \\(y=[\\operatorname{cotg}(3\\pi/2)+\\operatorname{cossec}(3\\pi/2)]/\\operatorname{sen}(3\\pi/2)\\) e \\(\\cos(3\\pi/2)=0\\), então \\(y=1\\)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se \\(\\operatorname{tg}x=a\\) e \\(\\operatorname{cotg}x=b\\), então \\(ab=1\\)."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Supondo \\(\\operatorname{sen}x=3/4\\) e \\(\\operatorname{tg}x=1/2\\), conclui-se \\(\\sec x=1/4\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ângulos, recíprocas e razões trigonométricas Analise os triângulos e as relações entre as funções trigonométricas onde estão definidas. Um triângulo isósceles de base 10 e ângulos da base de \\(\\pi/4\\) tem perímetro \\(10+10\\sqrt2\\). Vale \\(\\operatorname{sen}(\\pi/6+\\pi/3)=\\sqrt2/2\\). Se \\(y=[\\operatorname{cotg}(3\\pi/2)+\\operatorname{cossec}(3\\pi/2)]/\\operatorname{sen}(3\\pi/2)\\) e \\(\\cos(3\\pi/2)=0\\), então \\(y=1\\). Se \\(\\operatorname{tg}x=a\\) e \\(\\operatorname{cotg}x=b\\), então \\(ab=1\\). Supondo \\(\\operatorname{sen}x=3/4\\) e \\(\\operatorname{tg}x=1/2\\), conclui-se \\(\\sec x=1/4\\).",
+      "answer": "13 (01 + 04 + 08).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 13,
+        "originalFormat": "Somatória",
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "08"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "editorialNote": "O código 16 supõe valores incompatíveis de seno e tangente para um ângulo real. A chave não lhe atribui pontos.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ângulos, recíprocas e razões trigonométricas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O ângulo do vértice é 90° e a base de comprimento 10 é a hipotenusa. Cada cateto mede \\(10/\\sqrt2=5\\sqrt2\\), dando o perímetro proposto."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os ângulos somam \\(\\pi/2\\), cujo seno é 1."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Nesse ângulo, o seno é −1, a cotangente é 0 e a cossecante é −1. A divisão resulta em 1."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Sempre que as duas razões existem, elas são recíprocas, pois uma é seno/cosseno e a outra cosseno/seno."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. As premissas são incompatíveis em ℝ. Pela razão seno/tangente, o cosseno teria de valer 3/2. Além disso, uma secante real definida não pode ter módulo 1/4. A chave deixa o código de fora."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--14",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere os intervalos e as equações trigonométricas indicadas. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para \\(0<x<\\pi/2\\), o produto \\(\\operatorname{sen}x\\cos x\\) é positivo."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As soluções de \\(\\operatorname{sen}(2x-\\pi/3)=1\\) são \\(x=5\\pi/12+k\\pi\\) para \\(k\\in\\mathbb Z\\)."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se \\(\\cos^2 x=1\\), então \\(\\operatorname{sen}x=0\\)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A função seno, de \\((0,\\pi)\\) em \\([-1,1]\\), é bijetora."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A equação \\(\\operatorname{sen}x=0,9\\) tem uma solução com \\(\\pi<x<2\\pi\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Equações no círculo trigonométrico Considere os intervalos e as equações trigonométricas indicadas. Para \\(0<x<\\pi/2\\), o produto \\(\\operatorname{sen}x\\cos x\\) é positivo. As soluções de \\(\\operatorname{sen}(2x-\\pi/3)=1\\) são \\(x=5\\pi/12+k\\pi\\) para \\(k\\in\\mathbb Z\\). Se \\(\\cos^2 x=1\\), então \\(\\operatorname{sen}x=0\\). A função seno, de \\((0,\\pi)\\) em \\([-1,1]\\), é bijetora. A equação \\(\\operatorname{sen}x=0,9\\) tem uma solução com \\(\\pi<x<2\\pi\\).",
+      "answer": "07 (01 + 02 + 04).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 14,
+        "originalFormat": "Somatória",
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "04"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Equações no círculo trigonométrico",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. No primeiro quadrante, tanto o seno quanto o cosseno são estritamente positivos."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O argumento deve ser \\(\\pi/2+2k\\pi\\). Somar \\(\\pi/3\\) e dividir por 2 dá \\(x=5\\pi/12+k\\pi\\)."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Da identidade fundamental segue \\(\\operatorname{sen}^2x=1-\\cos^2x=0\\)."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Nesse domínio o seno não assume valores negativos, e ângulos como \\(\\pi/6\\) e \\(5\\pi/6\\) têm o mesmo seno. Falham as duas condições de bijetividade."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Entre π e 2π o seno é negativo, incompatível com 0,9."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--15",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use as definições da geometria euclidiana no espaço tridimensional. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se duas retas não têm ponto comum, só podem ser paralelas."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Três pontos colineares no espaço não podem pertencer a um mesmo plano."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A interseção de três planos distintos pode ser uma reta, um ponto ou o conjunto vazio."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Sendo r e s reversas, existe um plano que contém s e é paralelo a r."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "De um ponto P fora do plano α, a distância até α se obtém ligando P a qualquer ponto Q de α."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Interseções e distância entre ponto e plano Use as definições da geometria euclidiana no espaço tridimensional. Se duas retas não têm ponto comum, só podem ser paralelas. Três pontos colineares no espaço não podem pertencer a um mesmo plano. A interseção de três planos distintos pode ser uma reta, um ponto ou o conjunto vazio. Sendo r e s reversas, existe um plano que contém s e é paralelo a r. De um ponto P fora do plano α, a distância até α se obtém ligando P a qualquer ponto Q de α.",
+      "answer": "12 (04 + 08).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 15,
+        "originalFormat": "Somatória",
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["04", "08"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Interseções e distância entre ponto e plano",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Retas reversas também não têm ponto comum, e suas direções não são paralelas."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A reta que contém os três pontos pertence a infinitos planos. Cada um deles contém os três."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Três planos que passam pela mesma reta podem ter essa reta em comum. Os três planos coordenados só têm a origem em comum. Se dois dos planos forem paralelos distintos, a interseção dos três será vazia."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Por um ponto de s, trace a paralela a r. Ela e s determinam um plano. Se r o encontrasse, estaria nele por ter direção paralela ao plano, contrariando a hipótese de reversas."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A distância é o menor dos comprimentos PQ. Ele ocorre quando Q é a projeção ortogonal de P sobre o plano."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--16",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine as afirmações para figuras planas euclidianas não degeneradas. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O quadrado do maior lado de um triângulo só iguala a soma dos quadrados dos demais se o ângulo oposto a ele for reto."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ter os quatro lados iguais basta para um quadrilátero ser quadrado."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os três ângulos internos de um triângulo somam 360°."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Um quadrilátero que é retângulo também é paralelogramo."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em qualquer triângulo, a soma de dois lados é maior que o terceiro."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Relações métricas e quadriláteros Examine as afirmações para figuras planas euclidianas não degeneradas. O quadrado do maior lado de um triângulo só iguala a soma dos quadrados dos demais se o ângulo oposto a ele for reto. Ter os quatro lados iguais basta para um quadrilátero ser quadrado. Os três ângulos internos de um triângulo somam 360°. Um quadrilátero que é retângulo também é paralelogramo. Em qualquer triângulo, a soma de dois lados é maior que o terceiro.",
+      "answer": "25 (01 + 08 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 16,
+        "originalFormat": "Somatória",
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "08", "16"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Relações métricas e quadriláteros",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Pela lei dos cossenos, \\(c^2=a^2+b^2-2ab\\cos C\\). Para haver a igualdade indicada, o cosseno do ângulo entre os lados a e b precisa valer zero."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Um losango com ângulos internos de 60° e 120° tem os quatro lados iguais e não é quadrado."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A soma é 180°. Uma paralela a um dos lados traçada pelo vértice oposto permite vê-la como um ângulo raso."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Em um retângulo, lados opostos são perpendiculares a um mesmo lado e, por isso, paralelos. Os dois pares opostos satisfazem a definição."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A desigualdade triangular é estrita para vértices não colineares. A distância direta entre dois vértices é menor que o percurso quebrado passando pelo terceiro."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--17",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A senha é uma sequência de quatro cores sem repetição escolhidas dentre amarelo, azul, vermelho, branco, preto e verde. Todas as senhas têm a mesma chance. A cada palpite, o jogador recebe as quantidades de cores que acertou e de posições corretas. Para vencer, precisa descobrir a ordem em até seis palpites. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O total de senhas distintas é 360."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "No primeiro palpite, a chance de escolher as quatro cores certas, ignorada a ordem, é 1/15."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Sabendo que as quatro cores foram acertadas no primeiro palpite, a chance de que a ordem também esteja certa é 1/10."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Todo palpite com quatro cores distintas inclui pelo menos duas cores da senha, ainda que em outra posição."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A chance de acertar a primeira cor na primeira posição do primeiro palpite é 1/4."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Senhas de quatro cores A senha é uma sequência de quatro cores sem repetição escolhidas dentre amarelo, azul, vermelho, branco, preto e verde. Todas as senhas têm a mesma chance. A cada palpite, o jogador recebe as quantidades de cores que acertou e de posições corretas. Para vencer, precisa descobrir a ordem em até seis palpites. O total de senhas distintas é 360. No primeiro palpite, a chance de escolher as quatro cores certas, ignorada a ordem, é 1/15. Sabendo que as quatro cores foram acertadas no primeiro palpite, a chance de que a ordem também esteja certa é 1/10. Todo palpite com quatro cores distintas inclui pelo menos duas cores da senha, ainda que em outra posição. A chance de acertar a primeira cor na primeira posição do primeiro palpite é 1/4.",
+      "answer": "11 (01 + 02 + 08).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 17,
+        "originalFormat": "Somatória",
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "08"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Senhas de quatro cores",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Há 6 opções para a primeira posição, depois 5, 4 e 3. O produto é 360."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O conjunto correto é um entre \\(\\binom64=15\\) conjuntos de quatro cores, todos igualmente prováveis."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. As quatro cores podem ser ordenadas de \\(4!=24\\) formas. A chance condicional é 1/24."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Dois conjuntos de quatro cores dentro de um conjunto de seis têm no mínimo \\(4+4-6=2\\) elementos comuns."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Como cada uma das seis cores tem a mesma chance de iniciar a senha, o primeiro acerto nessa posição tem probabilidade 1/6."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--18",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Seja \\(p(x)=x^3-5x^2+ax-1\\), com a real. Conte as raízes complexas com suas multiplicidades. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quando a=0, p tem uma só raiz de multiplicidade três."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O produto das três raízes é 1."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se 1 é raiz, então a=5."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A soma das três raízes é 5."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se 1 é raiz, as outras duas necessariamente deixam de ser reais."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Relações de Viète numa cúbica Seja \\(p(x)=x^3-5x^2+ax-1\\), com a real. Conte as raízes complexas com suas multiplicidades. Quando a=0, p tem uma só raiz de multiplicidade três. O produto das três raízes é 1. Se 1 é raiz, então a=5. A soma das três raízes é 5. Se 1 é raiz, as outras duas necessariamente deixam de ser reais.",
+      "answer": "14 (02 + 04 + 08).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 18,
+        "originalFormat": "Somatória",
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "08"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Relações de Viète numa cúbica",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Uma raiz tripla r daria \\(p(x)=(x-r)^3\\). A constante −1 imporia \\(r^3=1\\) e o coeficiente de x, que seria \\(3r^2\\), não poderia ser zero."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Em uma cúbica mônica, o produto das raízes é o oposto do termo constante, portanto 1."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Em x=1 obtemos \\(1-5+a-1=a-5\\). Anular esse resultado exige a=5."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O oposto do coeficiente de \\(x^2\\), dividido pelo coeficiente principal, dá 5."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Com a=5 a fatoração é \\((x-1)(x^2-4x+1)\\). As outras raízes são \\(2\\pm\\sqrt3\\), ambas reais."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--19",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 19,
+      "code": "19",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine os critérios e as consequências da congruência na geometria plana. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Basta que dois triângulos tenham áreas iguais para que sejam congruentes."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A área é igual em triângulos congruentes."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Todos os pares de triângulos semelhantes são congruentes."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Triângulos congruentes também são semelhantes."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se AB=DE, BC=EF e os ângulos ABC e DEF são iguais, então AC=DF."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Semelhança e congruência de triângulos Examine os critérios e as consequências da congruência na geometria plana. Basta que dois triângulos tenham áreas iguais para que sejam congruentes. A área é igual em triângulos congruentes. Todos os pares de triângulos semelhantes são congruentes. Triângulos congruentes também são semelhantes. Se AB=DE, BC=EF e os ângulos ABC e DEF são iguais, então AC=DF.",
+      "answer": "26 (02 + 08 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 19,
+        "originalFormat": "Somatória",
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "08", "16"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Semelhança e congruência de triângulos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Um triângulo retângulo de catetos 1 e 4 e outro de catetos 2 e 2 têm área 2, porém não têm as mesmas medidas de lados."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Uma isometria que sobrepõe os triângulos preserva base e altura e, logo, preserva a área."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Dois equiláteros de lados 1 e 2 têm os mesmos ângulos e lados proporcionais, mas não são congruentes."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os ângulos correspondentes coincidem e a razão de todos os lados correspondentes é 1."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os ângulos indicados ficam entre os dois lados dados em cada triângulo. O caso lado–ângulo–lado garante a congruência, inclusive a igualdade dos terceiros lados."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2016-inverno-matematica--20",
+      "examSourceKey": "uem-2016-inverno-matematica",
+      "number": 20,
+      "code": "20",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sejam \\(f(x)=-x^2+20x-16\\) e \\(g(x)=-5x+10\\), ambas definidas de ℝ em ℝ. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(f(x)\\le84\\) para todo x real."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A soma das funções em x=1 vale 8."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os gráficos de f e g não têm pontos em comum."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O gráfico de g é uma parábola voltada para cima."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "f não é invertível em ℝ e \\(g^{-1}(x)=-x/5+2\\) para todo real x."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Máximo de uma quadrática e inversa afim Sejam \\(f(x)=-x^2+20x-16\\) e \\(g(x)=-5x+10\\), ambas definidas de ℝ em ℝ. \\(f(x)\\le84\\) para todo x real. A soma das funções em x=1 vale 8. Os gráficos de f e g não têm pontos em comum. O gráfico de g é uma parábola voltada para cima. f não é invertível em ℝ e \\(g^{-1}(x)=-x/5+2\\) para todo real x.",
+      "answer": "19 (01 + 02 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-prova.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 20,
+        "originalFormat": "Somatória",
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_8.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "16"],
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Máximo de uma quadrática e inversa afim",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Completando quadrado, \\(f(x)=84-(x-10)^2\\). O máximo 84 ocorre em x=10."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Temos \\(f(1)=-1+20-16=3\\) e \\(g(1)=5\\). Somando, obtém-se 8."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A igualdade das duas funções leva a \\(x^2-25x+26=0\\). O discriminante \\(625-104=521\\) é positivo, dando dois encontros."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A expressão de g é do primeiro grau. Seu gráfico é uma reta decrescente."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Por exemplo, \\(f(9)=f(11)\\), então f não é injetora. Em \\(y=-5x+10\\), isolando x resulta \\(x=2-y/5\\), que fornece a inversa alegada."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73677/uem-2016-uem-vestibular-de-inverno-matematica-3-prova-gabarito.pdf"
+      }
+    }
+  ]
+}

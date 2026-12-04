@@ -1,0 +1,3392 @@
+{
+  "exam": {
+    "sourceKey": "ita-2015-exame-de-escolaridade-matematica",
+    "institutionSlug": "ita",
+    "year": 2015,
+    "phase": "Exame de escolaridade",
+    "booklet": "Matemática",
+    "title": "ITA 2015 · Exame de escolaridade · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+    "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+    "questionCount": 30,
+    "metadata": {
+      "questionCount": 30,
+      "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+      "coverage": "Íntegra de Matemática: 20 objetivas e 10 discursivas. A chave oficial é a coluna Matemática e contempla a parte objetiva.",
+      "totalOriginal": 30
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--1",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Julgue: I, toda expansão decimal infinita periódica representa um racional; II, a soma para n ≥ 0 de 1/[(√2 − 1)√(2ⁿ)] vale √2/(1 − 2√2); III, ln(∛(e²)) + log₃2·log₄9 é racional."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dízimas, séries e logaritmos Julgue: I, toda expansão decimal infinita periódica representa um racional; II, a soma para n ≥ 0 de 1/[(√2 − 1)√(2ⁿ)] vale √2/(1 − 2√2); III, ln(∛(e²)) + log₃2·log₄9 é racional.",
+      "answer": "D",
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "137cbbdb8f26c8257616007cf07e3a1f35d7aa753dbebaed7882153fd37f8a86",
+            "skill": "Dízimas, séries e logaritmos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Nenhuma."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II apenas."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Todas."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "I decorre da soma de uma PG para a parte periódica. Em II todos os termos são positivos, mas o valor proposto é negativo. Em III o primeiro termo é 2/3, e log₄9 = log₂3 é o recíproco de log₃2. A soma é 5/3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Dízimas, séries e logaritmos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--2",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No plano complexo, sejam A definido por |z + 2 − 3i| < √19, B por |z + i| < 7/2 e C pelas raízes de z² + 6z + 10 = 0. Calcule (A ∖ B) ∩ C."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Interseção de discos com raízes complexas No plano complexo, sejam A definido por |z + 2 − 3i| < √19, B por |z + i| < 7/2 e C pelas raízes de z² + 6z + 10 = 0. Calcule (A ∖ B) ∩ C.",
+      "answer": "C",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "3f913de99ced3e4c771b4b445f49fe52c0e6a24553a0bc2045372e9bb21ba231",
+            "skill": "Interseção de discos com raízes complexas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "{−1 − 3i, −1 + 3i}"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "{−3 − i, −3 + i}"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "{−3 + i}"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "{−3 − i}"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "{−1 + 3i}"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As raízes são −3 ± i. Ambas estão em A, pois os quadrados das distâncias a −2 + 3i são 17 e 5. Em B só está −3 − i, à distância 3 de −i, enquanto −3 + i dista √13 > 7/2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Interseção de discos com raízes complexas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--3",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Tome z = [(1 + i√3)/(1 − i√3)]¹⁰. Calcule 2arcsen(Re z) + 5arctan(2Im z), usando os ramos principais."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Módulo e argumento em funções inversas Tome z = [(1 + i√3)/(1 − i√3)]¹⁰. Calcule 2arcsen(Re z) + 5arctan(2Im z), usando os ramos principais.",
+      "answer": "D",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "3fd771473c679c6e44776cd2ca3c93207f6f60b746bc603beb4a36a7045f7d3a",
+            "skill": "Módulo e argumento em funções inversas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−2π/3"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−π/3"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2π/3"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4π/3"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5π/3"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O quociente tem módulo 1 e argumento 2π/3. A décima potência tem o mesmo argumento módulo 2π. Logo Re z = −1/2 e Im z = √3/2. O resultado fica 2(−π/6) + 5(π/3) = 4π/3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Módulo e argumento em funções inversas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--4",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual a área de um disco que tangencia simultaneamente as retas 3x + 4y − 4 = 0 e 3x + 4y − 19 = 0?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Círculo entre retas paralelas Qual a área de um disco que tangencia simultaneamente as retas 3x + 4y − 4 = 0 e 3x + 4y − 19 = 0?",
+      "answer": "E",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "10c9042734377c980379a85b041424c53b60d13bca0c8a40aaf1291037aa34c3",
+            "skill": "Círculo entre retas paralelas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5π/7"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4π/5"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3π/2"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "8π/3"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "9π/4"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A distância entre as paralelas é 15/√(3² + 4²) = 3. O diâmetro é essa distância, e a área é π(3/2)²."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Círculo entre retas paralelas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--5",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Se a₁ = a₂ = 1 e aₙ = aₙ₋₁ + aₙ₋₂, julgue: I, alguns três termos consecutivos, na ordem, formam PG; II, a₇ é primo; III, aₙ é par quando 3 divide n."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Três propriedades da sequência de Fibonacci Se a₁ = a₂ = 1 e aₙ = aₙ₋₁ + aₙ₋₂, julgue: I, alguns três termos consecutivos, na ordem, formam PG; II, a₇ é primo; III, aₙ é par quando 3 divide n.",
+      "answer": "D",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "d3cc8b9e27cd21b5eccfadaf8bf642adc578bbb781a031b54090ed9532cbb1e8",
+            "skill": "Três propriedades da sequência de Fibonacci"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II apenas."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Todas."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A razão de três termos em PG precisaria satisfazer q² = q + 1, impossível para a razão racional de dois termos positivos inteiros. O sétimo termo é 13. Módulo 2, o par inicial gera a repetição 1, 1, 0, voltando ao mesmo par a cada três etapas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Três propriedades da sequência de Fibonacci",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--6",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para inteiros a, b positivos considere a/(1 − x²) − b/(x − 1/2) = 5. Julgue: I, x = 0 resolve o caso (a,b) = (1,2); II, x não pode ser 1/2, −1 ou 1; III, x = 2/3 nunca resolve a equação."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Equação racional com parâmetros inteiros Para inteiros a, b positivos considere a/(1 − x²) − b/(x − 1/2) = 5. Julgue: I, x = 0 resolve o caso (a,b) = (1,2); II, x não pode ser 1/2, −1 ou 1; III, x = 2/3 nunca resolve a equação.",
+      "answer": "E",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "821509eb315230050ca55be2703890bff02339ecafd3c2b87907b431c9cdfe66",
+            "skill": "Equação racional com parâmetros inteiros"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II apenas."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Todas."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Substituir zero no primeiro caso dá 1 + 4. Os três valores listados em II zeram denominadores. Para x = 2/3 seria necessário 9a − 30b = 25, impossível pois o membro esquerdo é múltiplo de 3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Equação racional com parâmetros inteiros",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--7",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Se 2x³ + ax² + bx − 16 tem uma raiz de multiplicidade dois e 2 também é raiz, quanto vale b − a?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Raiz dupla em cúbica Se 2x³ + ax² + bx − 16 tem uma raiz de multiplicidade dois e 2 também é raiz, quanto vale b − a?",
+      "answer": "B",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "0678b659545bbc9b7c3092e452a24eb8b5cb7b209a94a72de9183a7ec7c1cc85",
+            "skill": "Raiz dupla em cúbica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−36"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−12"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "6"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "12"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "24"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O produto das três raízes é 8. Se 2 fosse a dupla, a terceira teria de ser 2 também, dando multiplicidade três. Logo a dupla é r, com 2r² = 8 e r ≠ 2, isto é, r = −2. A expansão de 2(x − 2)(x + 2)² fornece a = 4 e b = −8."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Raiz dupla em cúbica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--8",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um polinômio real de grau 15 satisfaz p(i) = 0 e p(2) = 1. Qual o resto da divisão por x³ − 2x² + x − 2?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Resto determinado por três valores Um polinômio real de grau 15 satisfaz p(i) = 0 e p(2) = 1. Qual o resto da divisão por x³ − 2x² + x − 2?",
+      "answer": "B",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 8,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "16196bd756eb719985f369d04eae757eec51a537bf7fef419f524b24a7604667",
+            "skill": "Resto determinado por três valores"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(x² − 1)/5"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(x² + 1)/5"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(2x² + 2)/5"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(3x² − 3)/5"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(3x² + 1)/5"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O divisor é (x − 2)(x² + 1). O resto, de grau menor que 3, se anula em ±i e por isso tem forma k(x² + 1). Em 2 vale p(2) = 1; segue k = 1/5."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Resto determinado por três valores",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--9",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere todos os triângulos retângulos de lados a, 2√a e √a. Qual o menor ângulo do triângulo que possui a maior hipotenusa?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dois possíveis triângulos retângulos Considere todos os triângulos retângulos de lados a, 2√a e √a. Qual o menor ângulo do triângulo que possui a maior hipotenusa?",
+      "answer": "C",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "94dd3b6ed0064aba9c76f1ceb14defdc513c98f1ed2f987dff5331fda413fc32",
+            "skill": "Dois possíveis triângulos retângulos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "arctan(√3/4)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "arctan(√3/3)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "arctan(1/2)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "arctan(3/5)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "arctan(4/5)"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se a é hipotenusa, a² = 5a, e a = 5. Se 2√a é hipotenusa, 4a = a² + a, logo a = 3 e a hipotenusa vale 2√3. O caso maior tem catetos √5 e 2√5, dando tangente 1/2 para o menor ângulo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Dois possíveis triângulos retângulos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--10",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais x em [0, 2π] resolvem 2sen x − cos x = 1?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma equação linear em seno e cosseno Quais x em [0, 2π] resolvem 2sen x − cos x = 1?",
+      "answer": "A",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "76649172b285005ddb4f203ee40b18bc77fbfeb00e1ce76ebb4e7a1c800eb162",
+            "skill": "Uma equação linear em seno e cosseno"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "arccos(3/5) e π."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "arcsen(3/5) e π."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "arcsen(−4/5) e π."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "arccos(−4/5) e π."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "arccos(4/5) e π."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ponha s = sen x e cos x = 2s − 1. Em s² + (2s − 1)² = 1, resulta s = 0 ou 4/5. No primeiro caso cos x = −1, e no segundo cos x = 3/5, com seno positivo; isso fixa os dois ângulos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Uma equação linear em seno e cosseno",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--11",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "α, β e α + β estão entre zero e 2π, sem extremos. Sabe-se que cos²(α/2) = (4/5)cos⁴(α/2) + 1/5 e cos²(β/3) = (4/7)cos⁴(β/3) + 3/7. Qual o menor cos(α + β)?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Extremo entre ângulos admissíveis α, β e α + β estão entre zero e 2π, sem extremos. Sabe-se que cos²(α/2) = (4/5)cos⁴(α/2) + 1/5 e cos²(β/3) = (4/7)cos⁴(β/3) + 3/7. Qual o menor cos(α + β)?",
+      "answer": "B",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 11,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "326fba955ff8805fb783268a55f2795fa5dd2a0131341afcb4ffb7c986f1c512",
+            "skill": "Extremo entre ângulos admissíveis"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−1"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−√3/2"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−√2/2"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−1/2"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As quadráticas em cos² têm raízes {1,1/4} e {1,3/4}, respectivamente. O valor 1 não proporciona α ou β no intervalo. Assim α = 2π/3 ou 4π/3 e β = π/2. Os cossenos das somas são −√3/2 e √3/2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Extremo entre ângulos admissíveis",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--12",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para i,j entre 1 e 5, defina aᵢⱼ = 2^(i−1)(2j − 1). Julgue: I, cada linha i é PA de razão 2ⁱ; II, cada coluna é PG de razão 2; III, o traço é primo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Padrões em linhas e colunas Para i,j entre 1 e 5, defina aᵢⱼ = 2^(i−1)(2j − 1). Julgue: I, cada linha i é PA de razão 2ⁱ; II, cada coluna é PG de razão 2; III, o traço é primo.",
+      "answer": "E",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 12,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "420180edb1c180eceab95714f34d15189adba38e54c09cccf59d997499d82523",
+            "skill": "Padrões em linhas e colunas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I apenas."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Todas."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença horizontal é 2·2^(i−1) = 2ⁱ. Ao descer uma linha, o valor dobra. A diagonal soma 1 + 6 + 20 + 56 + 144 = 227, que não se divide por 2, 3, 5, 7, 11 ou 13, os primos até sua raiz quadrada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Padrões em linhas e colunas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--13",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na matriz M de ordem 2, mᵢⱼ = j − i + 1. O determinante de [Σₖ₌₁ⁿ Mᵏ] − nJ vale 252, em que J tem linhas (1,0) e (1,1). Determine n."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Determinante de uma soma de potências Na matriz M de ordem 2, mᵢⱼ = j − i + 1. O determinante de [Σₖ₌₁ⁿ Mᵏ] − nJ vale 252, em que J tem linhas (1,0) e (1,1). Determine n.",
+      "answer": "C",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 13,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1368a74bc6d1c8be290cb7b0785c3e74fac413bcd1bd9e7f5da6de0d5a6e4c72",
+            "skill": "Determinante de uma soma de potências"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "6"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "7"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "8"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "M tem linhas (1, 2), (0, 1), e Mᵏ troca o 2 por 2k. Após somar e subtrair nJ, a diagonal é zero, a entrada superior direita é n(n + 1), e a inferior esquerda é −n. O determinante n²(n + 1) é 252 em n = 6 e é crescente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Determinante de uma soma de potências",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--14",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com A = (0, −1), B = (0, 5) e r: 2x − 3y + 6 = 0, julgue: I, A e B distam igualmente de r; II, B é a reflexão de A em r; III, o vértice restante de um equilátero de base AB é (−3√3, 2) ou (3√3, 2)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Distância e simetria em torno de uma reta Com A = (0, −1), B = (0, 5) e r: 2x − 3y + 6 = 0, julgue: I, A e B distam igualmente de r; II, B é a reflexão de A em r; III, o vértice restante de um equilátero de base AB é (−3√3, 2) ou (3√3, 2).",
+      "answer": "D",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 14,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f43d289b3c85898001bffff01552b62a3f94121eda6bae1a1e4d1e46da366c3b",
+            "skill": "Distância e simetria em torno de uma reta"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As distâncias valem |±9|/√13. Porém AB é vertical e r não é horizontal; r não é sua mediatriz. Para o equilátero, parta do ponto médio (0, 2) e avance horizontalmente a altura 3√3 em qualquer sentido."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Distância e simetria em torno de uma reta",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--15",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A = (4, 25/6), a base BC está na reta 3x + 4y − 12 = 0 e AB = AC = 25/6. Encontre área e perímetro do triângulo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área e perímetro num triângulo isósceles A = (4, 25/6), a base BC está na reta 3x + 4y − 12 = 0 e AB = AC = 25/6. Encontre área e perímetro do triângulo.",
+      "answer": "E",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 15,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "37506436e6bd3bc920f0950681d2abb01960e220c25c9535d4224b13ecf1dc44",
+            "skill": "Área e perímetro num triângulo isósceles"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "22/3 e 40/3."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "23/3 e 40/3."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "25/3 e 31/3."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "25/3 e 35/3."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "25/3 e 40/3."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A distância de A à reta é (4·25/6)/5 = 10/3. A semibase mede √[(25/6)² − (10/3)²] = 5/2. A base é 5, a área 5·(10/3)/2 e o perímetro 5 + 2·25/6."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Área e perímetro num triângulo isósceles",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--16",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Julgue: I, os pontos médios de segmentos de comprimento fixo ℓ com uma extremidade em cada eixo formam uma circunferência; II, 6x³ + x²y − xy² − 4x² − 2xy = 0 tem apenas finitos pontos reais; III, (2, 3), (4, −1) e (3, 1) pertencem a uma circunferência."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Lugares geométricos no plano Julgue: I, os pontos médios de segmentos de comprimento fixo ℓ com uma extremidade em cada eixo formam uma circunferência; II, 6x³ + x²y − xy² − 4x² − 2xy = 0 tem apenas finitos pontos reais; III, (2, 3), (4, −1) e (3, 1) pertencem a uma circunferência.",
+      "answer": "A",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 16,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "4d72a7de58d36e6e8e9048458f9cef922f86627e321f2a20dcedad20a4a2aaa0",
+            "skill": "Lugares geométricos no plano"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I apenas."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II apenas."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III apenas."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com extremos (u,0) e (0,v) tem-se u² + v² = ℓ²; os pontos médios (u/2,v/2) percorrem o círculo de raio ℓ/2. A curva de II contém todo o eixo x = 0. Em III os três pontos são colineares, pois (3,1) é o ponto médio dos outros dois."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Lugares geométricos no plano",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--17",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No trapézio isósceles ABCD, AB é a base maior, AB = 15, AD = 9 e ADB é reto. A que distância de AB está o cruzamento das diagonais?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Altura da interseção das diagonais No trapézio isósceles ABCD, AB é a base maior, AB = 15, AD = 9 e ADB é reto. A que distância de AB está o cruzamento das diagonais?",
+      "answer": "E",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 17,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "990783e8de471ed919eb28034f7619666eb6c477e08f79a834b2f40699b1cf00",
+            "skill": "Altura da interseção das diagonais"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "21/8"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "27/8"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "35/8"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "37/8"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "45/8"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No triângulo retângulo ADB, a hipotenusa é 15, o outro cateto 12, a altura à hipotenusa é 36/5 e a projeção de AD sobre AB é 27/5. Assim a base menor CD mede 15 − 2·27/5 = 21/5."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela semelhança entre os dois triângulos que as diagonais formam com as bases, a altura até a interseção é a fração 15/(15 + 21/5) da altura total. Multiplicar por 36/5 dá 45/8."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Altura da interseção das diagonais",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--18",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No triângulo PQR, de perímetro 25 e base QR = 10, um segmento MN une pontos dos lados PQ e PR e é tangente à circunferência inscrita, separando P do círculo. Calcule o perímetro de PMN."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tangente que corta dois lados No triângulo PQR, de perímetro 25 e base QR = 10, um segmento MN une pontos dos lados PQ e PR e é tangente à circunferência inscrita, separando P do círculo. Calcule o perímetro de PMN.",
+      "answer": "A",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 18,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "54a0f64900a49da6114eaa9c5ada5288f30c4e7137c541162a621a410635cc5f",
+            "skill": "Tangente que corta dois lados"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "6"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "8"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "10"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "15"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O comprimento tangente de P até cada contato do incírculo nos lados é s − QR = 12,5 − 10 = 2,5. Dos pontos M e N partem pares de tangentes de comprimentos iguais. Portanto PM + PN + MN é a soma dos dois comprimentos tangentes a partir de P, que vale 5."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Tangente que corta dois lados",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--19",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 19,
+      "code": "19",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma circunferência do primeiro quadrante toca o eixo x e a reta y = x. A potência da origem é 4. Escrevendo o centro como (2, r), qual opção dá o centro e o raio r?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Potência da origem e duas tangências Uma circunferência do primeiro quadrante toca o eixo x e a reta y = x. A potência da origem é 4. Escrevendo o centro como (2, r), qual opção dá o centro e o raio r?",
+      "answer": "A",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 19,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1b1dd66cb7a031631f17458eeb584cbd65588227449ef7565851cae89abad051",
+            "skill": "Potência da origem e duas tangências"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "r = 2√2 − 2."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "r = √2/2 − 1/2."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "r = √2 − 1."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "r = 2 − √2."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "r = 4√2 − 4."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com centro (h,r), a potência na origem é h² + r² − r² = h², logo h = 2. A distância a y = x impõe |2 − r|/√2 = r. A única raiz positiva é 2/(1 + √2) = 2√2 − 2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Potência da origem e duas tangências",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--20",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 20,
+      "code": "20",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O líquido em uma taça cônica atinge a altura h medida do vértice. Ao acrescentar o mesmo volume que ela já contém, de quanto sobe o nível?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volume duplicado em um cone O líquido em uma taça cônica atinge a altura h medida do vértice. Ao acrescentar o mesmo volume que ela já contém, de quanto sobe o nível?",
+      "answer": "C",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 20,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "7478d28dab178d1478236c38ed863113362c45fb4830a2b90292ac2390c15710",
+            "skill": "Volume duplicado em um cone"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "∛2 − h"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "∛2 − 1"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(∛2 − 1)h"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "h"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "h/2"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Por semelhança, o volume a uma dada altura é proporcional ao cubo dessa altura. Dobrar o volume leva o nível a ∛2·h; subtraia o h inicial."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Volume duplicado em um cone",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--21",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 21,
+      "code": "21",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sejam f₁(x) = |x|/2 + 3, f₂(x) = 3|x + 1|/2 e f(x) = max(f₁(x), f₂(x))."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quando f₁ = f₂?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual é o menor valor de f?"
+                }
+              ]
+            },
+            {
+              "label": "c",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Resolva f(x) = 5."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Máximo de duas funções modulares Sejam f₁(x) = |x|/2 + 3, f₂(x) = 3|x + 1|/2 e f(x) = max(f₁(x), f₂(x)). Quando f₁ = f₂? Qual é o menor valor de f? Resolva f(x) = 5.",
+      "answer": "a) −9/2 e 3/2. b) 3. c) −4 e 7/3.",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 21,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "5989dced3f5c37f6711398e4aa16d7646323e50aee127c5f305904a3631bff9d",
+            "skill": "Máximo de duas funções modulares"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em x < −1, a igualdade reduz a −x + 6 = −3(x + 1), dando −9/2. Entre −1 e 0 não há solução admissível. Em x ≥ 0 fica x + 6 = 3(x + 1), dando 3/2."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Sempre f ≥ f₁ ≥ 3. Em x = 0, f₁ = 3 e f₂ = 3/2, realizando o mínimo."
+              }
+            ]
+          },
+          {
+            "label": "c",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Um dos termos precisa valer 5 e o outro não pode exceder 5. f₁ = 5 em ±4, dos quais só −4 atende; f₂ = 5 em −13/3 e 7/3, dos quais só 7/3 atende."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Máximo de duas funções modulares",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--22",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 22,
+      "code": "22",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Seja p(z) = 18z³ + βz² − 7z − β com β real."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quais β dão uma raiz não real de módulo 1?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para cada β admissível, encontre as três raízes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Raiz unitária de uma cúbica real Seja p(z) = 18z³ + βz² − 7z − β com β real. Quais β dão uma raiz não real de módulo 1? Para cada β admissível, encontre as três raízes.",
+      "answer": "a) β = ±15. b) Para t = β/18, as raízes são t e −t ± i√11/6.",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 22,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e98bc40b404e381bc1bb245513fab9aa59bb5fead82551ce73e4c6a5e5ac3889",
+            "skill": "Raiz unitária de uma cúbica real"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O conjugado é outra raiz e o produto desse par é 1. A raiz real t vale β/18 pelo produto total, e a soma do par é −2t pela soma total. A soma dos produtos aos pares é 1 − 2t² = −7/18. Logo t = ±5/6 e β = ±15."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O par conjugado tem parte real −t, e, como o módulo é 1, partes imaginárias ±√(1 − 25/36) = ±√11/6. O terceiro número é t."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Raiz unitária de uma cúbica real",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--23",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 23,
+      "code": "23",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "B, C, D e E são reais distintos entre si. As listas (1,B,C) e (1,C,E) são PAs, e (B,C,D,E) é uma PG. Determine B, C, D, E."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma sequência sob condições aritméticas e geométricas B, C, D e E são reais distintos entre si. As listas (1,B,C) e (1,C,E) são PAs, e (B,C,D,E) é uma PG. Determine B, C, D, E.",
+      "answer": "(1/4, −1/2, 1, −2).",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 23,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a3fdf4e904704e61d233b56c210894f0d1464aed2a4d6fa7f2fd57cd5c31d594",
+            "skill": "Uma sequência sob condições aritméticas e geométricas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se q é a razão geométrica, Bq = 2B − 1 e Bq³ = 2Bq − 1. A primeira dá B(2 − q) = 1; substituindo na segunda, q³ − 3q + 2 = (q − 1)²(q + 2) = 0. O valor 1 repetiria os termos. Com q = −2, o primeiro valor é 1/4, e multiplicações sucessivas dão o restante."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Uma sequência sob condições aritméticas e geométricas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--24",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para a real, encontre o maior valor de |z² + az − 1| sujeito a |z| = 1."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Módulo de um polinômio no círculo unitário Para a real, encontre o maior valor de |z² + az − 1| sujeito a |z| = 1.",
+      "answer": "√(a² + 4).",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 24,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "84a1c02e07ec5365f20e6db5aa3ce10c1ef890d6ccf9198496de972ccc602a74",
+            "skill": "Módulo de um polinômio no círculo unitário"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como 1/z é o conjugado de z, o módulo é |z|·|a + z − conjugado(z)| = |a + 2i Im z|. Seu quadrado é a² + 4(Im z)² e é máximo em z = i ou −i."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Módulo de um polinômio no círculo unitário",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--25",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Seja S o conjunto das quárticas que têm três coeficientes 2 e dois coeficientes 1."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule |S|."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quais elementos têm −1 como raiz?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Polinômios com coeficientes repetidos Seja S o conjunto das quárticas que têm três coeficientes 2 e dois coeficientes 1. Calcule |S|. Quais elementos têm −1 como raiz?",
+      "answer": "a) 10. b) x⁴ + 2x³ + x² + 2x + 2; x⁴ + 2x³ + 2x² + 2x + 1; 2x⁴ + 2x³ + x² + 2x + 1.",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 25,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a7593d4891431d8bb6e8479d91bf696d77f3e52612330d01fa277227f7e4a3c3",
+            "skill": "Polinômios com coeficientes repetidos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Escolha as duas posições que receberão coeficiente 1 entre cinco disponíveis: C(5,2) = 10."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A soma dos cinco coeficientes é 8. Para p(−1) = 0, as potências ímpares devem reunir soma 4: x e x³ têm coeficiente 2. O outro coeficiente 2 pode ficar na constante, em x² ou em x⁴."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Polinômios com coeficientes repetidos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--26",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A escreve + com probabilidade 1/3 e − caso contrário. B e depois C decidem manter ou inverter o sinal recebido, cada qual invertendo-o com probabilidade 2/3, independentemente. Sabendo que o sinal final é +, qual a chance de A ter escrito +?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Bayes e duas possíveis trocas A escreve + com probabilidade 1/3 e − caso contrário. B e depois C decidem manter ou inverter o sinal recebido, cada qual invertendo-o com probabilidade 2/3, independentemente. Sabendo que o sinal final é +, qual a chance de A ter escrito +?",
+      "answer": "5/13.",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 26,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1a8ded3baf381b6e49580f31d001ae22d4a6d81cdf7ce4fd41d46937b1b35c3d",
+            "skill": "Bayes e duas possíveis trocas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O sinal se conserva quando ambos trocam ou nenhum troca: 4/9 + 1/9 = 5/9. Ele se altera com probabilidade 4/9. Assim a chance conjunta de + inicial e final é 5/27; a marginal de + final é 5/27 + (2/3)(4/9) = 13/27. Faça a divisão."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Bayes e duas possíveis trocas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--27",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para n inteiro positivo, sen(π/(2n)) = √[(2 − √3)/4]."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre n."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule sen(π/24)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Aplicação da fórmula do arco metade Para n inteiro positivo, sen(π/(2n)) = √[(2 − √3)/4]. Encontre n. Calcule sen(π/24).",
+      "answer": "a) n = 6. b) sen(π/24) = (1/2)√[2 − √(2 + √3)].",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 27,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "834f858f5b96750a22f1d452ab7d6e5cd7b38c0f9a300e3b8eef773dd992c611",
+            "skill": "Aplicação da fórmula do arco metade"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O lado direito é o seno de π/12 pela fórmula do arco metade aplicada a π/6. No intervalo (0,π/2], o seno é injetivo, então π/(2n) = π/12."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Aplique a fórmula novamente. Como cos(π/12) = √(2 + √3)/2 e o seno é positivo no intervalo, resulta a raiz indicada."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Aplicação da fórmula do arco metade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--28",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 28,
+      "code": "28",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para α e β reais não nulos, os dois sistemas são: S, com 2x + by = α e cx + y = β; T, com cx + 3y = α e 4x + dy = β. Quando ambos têm infinitas soluções? Determine b, c, d e a relação entre α e β."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Proporcionalidade em dois sistemas Para α e β reais não nulos, os dois sistemas são: S, com 2x + by = α e cx + y = β; T, com cx + 3y = α e 4x + dy = β. Quando ambos têm infinitas soluções? Determine b, c, d e a relação entre α e β.",
+      "answer": "Para t = ±√2, β = tα, b = 1/t, c = 2t e d = 3t.",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 28,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1237c13d9a0fc45a877c0fcd8d348818e9c39f870ea21f5b29fbb051853373f1",
+            "skill": "Proporcionalidade em dois sistemas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em cada sistema, a segunda linha aumentada deve ser t vezes a primeira, com t = β/α. De S vêm c = 2t e 1 = bt. De T vêm 4 = ct e d = 3t. Logo t² = 2, e ambas as famílias encontradas de fato geram linhas proporcionais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Proporcionalidade em dois sistemas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--29",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 29,
+      "code": "29",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A equação 3x² + 5xy − 2y² − 3x + 8y − 6 = 0 representa a união de duas retas concorrentes. Qual a tangente do ângulo agudo entre elas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ângulo entre duas retas de uma equação quadrática A equação 3x² + 5xy − 2y² − 3x + 8y − 6 = 0 representa a união de duas retas concorrentes. Qual a tangente do ângulo agudo entre elas?",
+      "answer": "7.",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 29,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f560d529a31af03940996d8103a82db5b5207ad88c09ef2bc8013fdc5e6bcb03",
+            "skill": "Ângulo entre duas retas de uma equação quadrática"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os termos de grau dois são (3x − y)(x + 2y); determinam as direções das retas, de inclinações 3 e −1/2. A tangente do ângulo agudo vale |(3 + 1/2)/(1 − 3/2)| = 7."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Ângulo entre duas retas de uma equação quadrática",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-matematica--30",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-matematica",
+      "number": 30,
+      "code": "30",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um retângulo de 3 cm por 4 cm é dobrado ao longo de uma diagonal até os dois triângulos da folha ficarem em planos perpendiculares. Eles formam duas faces de um tetraedro, que se completa pelas outras duas faces. Quais as seis arestas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tetraedro formado por dobra de papel Um retângulo de 3 cm por 4 cm é dobrado ao longo de uma diagonal até os dois triângulos da folha ficarem em planos perpendiculares. Eles formam duas faces de um tetraedro, que se completa pelas outras duas faces. Quais as seis arestas?",
+      "answer": "3, 3, 4, 4, 5 e √337/5 cm.",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2015.pdf",
+      "metadata": {
+        "originalNumber": 30,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "589196eb676e8ed2609f6925806f6c11a222dfa2c064af6b0e68d4d6404b77fc",
+            "skill": "Tetraedro formado por dobra de papel"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Quatro arestas são os lados originais; a diagonal, de comprimento 5, é a quinta. Os outros dois vértices distam da diagonal a altura 12/5 de cada triângulo retângulo. Suas projeções sobre a diagonal estão a 9/5 e 16/5 de uma mesma extremidade, diferença 7/5."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Após a dobra, as alturas são perpendiculares uma à outra e à diagonal. A distância procurada ao quadrado é [(7)² + 12² + 12²]/25 = 337/25."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Tetraedro formado por dobra de papel",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

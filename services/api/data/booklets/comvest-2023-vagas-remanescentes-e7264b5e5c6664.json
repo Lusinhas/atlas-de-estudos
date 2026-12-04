@@ -1,0 +1,576 @@
+{
+  "exam": {
+    "sourceKey": "comvest-2023-vagas-remanescentes-e7264b5e5c6664",
+    "institutionSlug": "unicamp",
+    "year": 2023,
+    "phase": "Vagas Remanescentes",
+    "booklet": "Ciências Exatas e Tecnológicas · Dissertativa",
+    "title": "Unicamp 2023 · Vagas Remanescentes · Ciências Exatas e Tecnológicas · Dissertativa",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T-dissertativas.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "modality": "Vagas Remanescentes",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2023/vagas-remanescentes-2023/provas-e-gabaritos/",
+      "originalQuestionCount": 5,
+      "questionCount": 5,
+      "includedNumbers": [1, 2, 3, 4, 5],
+      "pageCount": 7,
+      "totalOriginal": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "comvest-2023-vagas-remanescentes-e7264b5e5c6664--1",
+      "examSourceKey": "comvest-2023-vagas-remanescentes-e7264b5e5c6664",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Seja \\(g(x)=x^3+8x^2+5\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Localize os pontos críticos e classifique-os. Verifique também onde ocorre a inflexão."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Esboce a curva."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Extremos e esboço de uma cúbica Seja g(x)=x^3+8x^2+5. Localize os pontos críticos e classifique-os. Verifique também onde ocorre a inflexão. Esboce a curva.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T-dissertativas.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2023/vagas-remanescentes-2023/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Extremos e esboço de uma cúbica",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A derivada \\(x(3x+16)\\) zera em −16/3 e 0. Como \\(g''=6x+16\\), o primeiro é máximo local (altura 2183/27) e o segundo é mínimo local (altura 5). A concavidade muda em −8/3; a altura ali é 1159/27 e a derivada não é zero."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A curva vem de valores negativos muito grandes, sobe até o máximo, desce até (0,5) e volta a subir. A passagem de côncava para baixo a côncava para cima ocorre entre os extremos. Há um único cruzamento com o eixo x, à esquerda do máximo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2023-vagas-remanescentes-e7264b5e5c6664--2",
+      "examSourceKey": "comvest-2023-vagas-remanescentes-e7264b5e5c6664",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A região fica entre \\(y=x^4(5-x)\\), \\(y=0\\) e \\(x=5\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Descreva o gráfico e a parte limitada que deve ser sombreada."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule sua área."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área sob uma função de quinto grau A região fica entre y=x^4(5-x), y=0 e x=5. Descreva o gráfico e a parte limitada que deve ser sombreada. Calcule sua área.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T-dissertativas.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2023/vagas-remanescentes-2023/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Área sob uma função de quinto grau",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A curva toca o eixo em x=0 e o cruza em x=5. Em (0,5) fica acima dele. Como a derivada é \\(5x^3(4-x)\\), o contorno passa por um máximo em x=4 antes de voltar ao eixo."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Integre a altura vertical: \\(\\int_0^5(5x^4-x^5)\\,dx=[x^5-x^6/6]_0^5=3125/6\\) unidades de área."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2023-vagas-remanescentes-e7264b5e5c6664--3",
+      "examSourceKey": "comvest-2023-vagas-remanescentes-e7264b5e5c6664",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O modelo geométrico gira em torno do eixo x a região sob \\(h(x)=\\sqrt{81-9x^2}/3\\). As medidas são dadas em centímetros. Em um modelo hipotético, o volume varia segundo \\(V(t)=V_0e^{-0{,}3t}\\), com t em meses."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine o volume inicial."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em quanto tempo o modelo prevê metade do volume inicial?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volume inicial e tempo de meia redução O modelo geométrico gira em torno do eixo x a região sob h(x)=\\sqrt{81-9x^2}/3. As medidas são dadas em centímetros. Em um modelo hipotético, o volume varia segundo V(t)=V_0e^{-0{,}3t}, com t em meses. Determine o volume inicial. Em quanto tempo o modelo prevê metade do volume inicial?",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T-dissertativas.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2023/vagas-remanescentes-2023/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Volume inicial e tempo de meia redução",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A altura simplifica para \\(\\sqrt{9-x^2}\\), definida de −3 a 3. É um semicírculo de raio 3; sua rotação forma uma esfera de volume \\(4\\pi3^3/3=36\\pi\\) cm³."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Para \\(V(t)=V_0/2\\), tem-se \\(e^{-0{,}3t}=1/2\\). Tirando o logaritmo, \\(t=\\ln2/0{,}3\\approx2{,}31\\) meses."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2023-vagas-remanescentes-e7264b5e5c6664--4",
+      "examSourceKey": "comvest-2023-vagas-remanescentes-e7264b5e5c6664",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A aplicação leva (x,y,z) a \\((2x-4y+3z+a,6x+byz)\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Mostre que ela é linear exatamente quando a=b=0."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Nesse caso, encontre sua matriz canônica."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quando um mapa é linear? A aplicação leva (x,y,z) a (2x-4y+3z+a,6x+byz). Mostre que ela é linear exatamente quando a=b=0. Nesse caso, encontre sua matriz canônica.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T-dissertativas.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2023/vagas-remanescentes-2023/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "demonstração ou generalização",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quando um mapa é linear?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Uma aplicação linear leva zero a zero, logo a=0. A soma das imagens de (0,1,0) e (0,0,1) tem segunda coordenada zero, mas a imagem da soma tem segunda coordenada b. A aditividade exige b=0. Reciprocamente, sem esses termos cada saída é uma combinação linear das entradas."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As linhas reúnem os coeficientes dos dois componentes: \\(\\begin{pmatrix}2&-4&3\\\\6&0&0\\end{pmatrix}\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2023-vagas-remanescentes-e7264b5e5c6664--5",
+      "examSourceKey": "comvest-2023-vagas-remanescentes-e7264b5e5c6664",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um mapa do plano ao espaço tem, nas bases ordenadas (1,1),(0,1) e (1,1,0),(1,0,1),(0,1,1), a matriz com linhas (1,2), (−1,0) e (1,1)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Escreva as três componentes de f(x,y) em coordenadas usuais."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dê a matriz nas bases canônicas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Da matriz em bases dadas às coordenadas usuais Um mapa do plano ao espaço tem, nas bases ordenadas (1,1),(0,1) e (1,1,0),(1,0,1),(0,1,1), a matriz com linhas (1,2), (−1,0) e (1,1). Escreva as três componentes de f(x,y) em coordenadas usuais. Dê a matriz nas bases canônicas.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T-dissertativas.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2023/vagas-remanescentes-2023/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Da matriz em bases dadas às coordenadas usuais",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As coordenadas de entrada são a=x e b=y−x. A matriz fornece (a+2b,−a,a+b) na base de saída. Voltar aos vetores usuais dá \\((2y-2x,3y-x,y-x)\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Leia os coeficientes da expressão anterior: as três linhas da matriz são (−2,2), (−1,3) e (−1,1)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/10/CE_T.pdf",
+        "sourcePage": null
+      }
+    }
+  ]
+}

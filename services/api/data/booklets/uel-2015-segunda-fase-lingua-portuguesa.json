@@ -1,0 +1,382 @@
+{
+  "exam": {
+    "sourceKey": "uel-2015-segunda-fase-lingua-portuguesa",
+    "institutionSlug": "uel",
+    "year": 2015,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UEL · 2015 · 2ª fase · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTlkNDg4MzVmMmZjZDUwZWRjMzI0ZmUyNzNiNzQwZDI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTlkNDg4MzVmMmZjZDUwZWRjMzI0ZmUyNzNiNzQwZDI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+      "sourceSha256": "9f44e717f2c2c543462e725f63980856d8be68e46d770916ffd1ed2ef2c5707c",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2015-segunda-fase-lingua-portuguesa--1",
+      "examSourceKey": "uel-2015-segunda-fase-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No poema de Paulo Leminski reproduzido no caderno, o eu lírico começa tentando ordenar à palavra que rime. Relacione os dois versos iniciais ao restante considerando som, rima, jogos verbais e sentido."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A palavra que não obedece em Leminski No poema de Paulo Leminski reproduzido no caderno, o eu lírico começa tentando ordenar à palavra que rime. Relacione os dois versos iniciais ao restante considerando som, rima, jogos verbais e sentido.",
+      "answer": "A palavra torna-se personagem capaz de desobedecer. Ao longo do poema, ecos sonoros e rimas surgem de modo irregular, em percursos que contrariam a ideia de comando absoluto. A imagem final de dar ordens para conquistar um império já extinto reforça a ironia: fazer poesia envolve lidar com uma linguagem que não se deixa governar inteiramente.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTlkNDg4MzVmMmZjZDUwZWRjMzI0ZmUyNzNiNzQwZDI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 1,
+      "metadata": {
+        "topic": "A palavra que não obedece em Leminski",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 1,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTlkNDg4MzVmMmZjZDUwZWRjMzI0ZmUyNzNiNzQwZDI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A palavra que não obedece em Leminski",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A palavra torna-se personagem capaz de desobedecer. Ao longo do poema, ecos sonoros e rimas surgem de modo irregular, em percursos que contrariam a ideia de comando absoluto. A imagem final de dar ordens para conquistar um império já extinto reforça a ironia: fazer poesia envolve lidar com uma linguagem que não se deixa governar inteiramente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTlkNDg4MzVmMmZjZDUwZWRjMzI0ZmUyNzNiNzQwZDI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2015-segunda-fase-lingua-portuguesa--2",
+      "examSourceKey": "uel-2015-segunda-fase-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No trecho em que Cabeleira cogita atacar um viajante, identifique elementos que o aproximam e afastam do herói romântico."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Violência e idealização em O Cabeleira No trecho em que Cabeleira cogita atacar um viajante, identifique elementos que o aproximam e afastam do herói romântico.",
+      "answer": "A disposição para matar e roubar comida recupera seu passado violento e o distancia do herói idealizado. Mas a lembrança da amada intervém como limite moral, e ele se deixa transformar pelo sentimento. A narrativa atribui ao amor uma potência redentora característica do romantismo.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTlkNDg4MzVmMmZjZDUwZWRjMzI0ZmUyNzNiNzQwZDI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Violência e idealização em O Cabeleira",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 3,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTlkNDg4MzVmMmZjZDUwZWRjMzI0ZmUyNzNiNzQwZDI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Violência e idealização em O Cabeleira",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A disposição para matar e roubar comida recupera seu passado violento e o distancia do herói idealizado. Mas a lembrança da amada intervém como limite moral, e ele se deixa transformar pelo sentimento. A narrativa atribui ao amor uma potência redentora característica do romantismo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTlkNDg4MzVmMmZjZDUwZWRjMzI0ZmUyNzNiNzQwZDI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2015-segunda-fase-lingua-portuguesa--3",
+      "examSourceKey": "uel-2015-segunda-fase-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine na peça de Dias Gomes o espaço da igreja e o diálogo entre Zé e o padre."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique como o sincretismo e o conflito se manifestam no espaço e na ação."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Caracterize a fala dos dois personagens e exemplifique com marcas do trecho."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O sagrado e as vozes de O pagador de promessas Examine na peça de Dias Gomes o espaço da igreja e o diálogo entre Zé e o padre. Explique como o sincretismo e o conflito se manifestam no espaço e na ação. Caracterize a fala dos dois personagens e exemplifique com marcas do trecho.",
+      "answer": "Santa Bárbara e Iansã aproximam devoções diferentes na promessa e na festa. A escadaria reúne grupos da cidade, enquanto a recusa de entrada marca o limite que a autoridade católica pretende impor à devoção de Zé. Zé conta o episódio com construções coloquiais, regionalismos e vocabulário concreto ligado ao curral. O padre formula perguntas elaboradas e usa estruturas mais próximas da norma culta. As diferenças ajudam a caracterizar posições sociais, sem tornar uma variedade linguística intrinsecamente inferior.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTlkNDg4MzVmMmZjZDUwZWRjMzI0ZmUyNzNiNzQwZDI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 5,
+      "metadata": {
+        "topic": "O sagrado e as vozes de O pagador de promessas",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 5,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTlkNDg4MzVmMmZjZDUwZWRjMzI0ZmUyNzNiNzQwZDI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O sagrado e as vozes de O pagador de promessas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Santa Bárbara e Iansã aproximam devoções diferentes na promessa e na festa. A escadaria reúne grupos da cidade, enquanto a recusa de entrada marca o limite que a autoridade católica pretende impor à devoção de Zé."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Zé conta o episódio com construções coloquiais, regionalismos e vocabulário concreto ligado ao curral. O padre formula perguntas elaboradas e usa estruturas mais próximas da norma culta. As diferenças ajudam a caracterizar posições sociais, sem tornar uma variedade linguística intrinsecamente inferior."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTlkNDg4MzVmMmZjZDUwZWRjMzI0ZmUyNzNiNzQwZDI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=6",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "uel-2015-segunda-fase-lingua-portuguesa--4",
+      "examSourceKey": "uel-2015-segunda-fase-lingua-portuguesa",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o desfecho do trecho de Marina Colasanti no caderno, em que a insistência de Lânia não lhe assegura o afeto desejado."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Transcreva as subordinadas dos dois últimos períodos e classifique-as."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique a relação entre o que Lânia consegue e o vínculo do rapaz com a outra personagem."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Proporção e oposição em Colasanti Leia o desfecho do trecho de Marina Colasanti no caderno, em que a insistência de Lânia não lhe assegura o afeto desejado. Transcreva as subordinadas dos dois últimos períodos e classifique-as. Explique a relação entre o que Lânia consegue e o vínculo do rapaz com a outra personagem.",
+      "answer": "“Quanto mais exigia” e “Quanto mais o buscava para si” são orações subordinadas adverbiais proporcionais. Elas estabelecem uma escala em relação ao que se afirma nas orações principais. As escalas contrastam: intensificar a exigência diminui o que Lânia obtém, enquanto se fortalece o vínculo do moço com Lisíope. A relação de oposição de resultado aparece dentro das construções proporcionais.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTlkNDg4MzVmMmZjZDUwZWRjMzI0ZmUyNzNiNzQwZDI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 7,
+      "metadata": {
+        "topic": "Proporção e oposição em Colasanti",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 7,
+        "answerSourcePage": 8,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTlkNDg4MzVmMmZjZDUwZWRjMzI0ZmUyNzNiNzQwZDI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=8",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Proporção e oposição em Colasanti",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "“Quanto mais exigia” e “Quanto mais o buscava para si” são orações subordinadas adverbiais proporcionais. Elas estabelecem uma escala em relação ao que se afirma nas orações principais."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As escalas contrastam: intensificar a exigência diminui o que Lânia obtém, enquanto se fortalece o vínculo do moço com Lisíope. A relação de oposição de resultado aparece dentro das construções proporcionais."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTlkNDg4MzVmMmZjZDUwZWRjMzI0ZmUyNzNiNzQwZDI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=8",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

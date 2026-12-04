@@ -1,0 +1,1382 @@
+{
+  "entries": {
+    "espanhol-01-01": {
+      "sourceKey": "prova-enem-2026-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Primeiras pistas para ler um aviso",
+      "support": "Refugio de animales. Aunque la puerta de la jaula esté abierta, no saque al conejo. Deje que salga solo.",
+      "prompt": "Um visitante vê a porta aberta. Ele deve pegar o animal? Indique a expressão decisiva.",
+      "method": "Localize quem deve agir e qual ação o aviso pede.",
+      "steps": [
+        "“Aunque” admite que a porta esteja aberta. A orientação continua sendo “no saque”; o animal deve decidir quando sair."
+      ],
+      "answer": "Não. “No saque al conejo” proíbe retirá-lo.",
+      "board": "Enem",
+      "year": 2026,
+      "number": 2
+    },
+    "espanhol-01-02": {
+      "sourceKey": "uece-2025-2-primeira-fase-gabarito-1-espanhol-81",
+      "focus": "Primeiras pistas para ler um aviso",
+      "support": "Museo del Prado. Hoy la entrada principal está cerrada. Los grupos escolares deben acceder por la puerta norte.",
+      "prompt": "Por onde uma turma entra hoje? Como o aviso delimita seu público?",
+      "method": "Separe a informação de contexto da instrução que o leitor deve seguir.",
+      "steps": [
+        "“Los grupos escolares” nomeia o público da segunda frase. “Por la puerta norte” fornece a rota; “cerrada” descreve a entrada principal."
+      ],
+      "answer": "A turma entra pela porta norte. O aviso se dirige expressamente aos grupos escolares.",
+      "board": "UECE",
+      "year": 2025,
+      "number": 81
+    },
+    "espanhol-01-03": {
+      "sourceKey": "prova-enem-2018-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Primeiras pistas para ler um aviso",
+      "support": "Obra de montaje rápido. Paso peatonal abierto hasta las 18:00. Después de esa hora, utilice la acera de enfrente.",
+      "prompt": "A passagem ao lado da obra continua disponível às 19h? Mostre a instrução que vale a essa hora.",
+      "method": "Localize quem deve agir e qual ação o aviso pede.",
+      "steps": [
+        "As 19 horas são posteriores às 18, limite de uso da passagem.",
+        "“Después de esa hora” introduz o percurso alternativo."
+      ],
+      "answer": "Às 19h a pessoa deve usar a calçada do outro lado da rua.",
+      "board": "Enem",
+      "year": 2018,
+      "number": 2
+    },
+    "espanhol-01-04": {
+      "sourceKey": "prova-enem-2019-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Primeiras pistas para ler um aviso",
+      "support": "Taller sobre la vida antes de internet. Traiga una foto impresa; no es necesario traer el teléfono.",
+      "prompt": "Qual objeto é solicitado? O telefone está proibido?",
+      "method": "Separe a informação de contexto da instrução que o leitor deve seguir.",
+      "steps": [
+        "“Traiga” pede a fotografia. “No es necesario” dispensa o telefone, mas não proíbe levá-lo."
+      ],
+      "answer": "É solicitada uma foto impressa. O telefone é opcional.",
+      "board": "Enem",
+      "year": 2019,
+      "number": 2
+    },
+    "espanhol-01-05": {
+      "sourceKey": "prova-enem-2020-digital-1o-dia-azul-espanhol--2",
+      "focus": "Primeiras pistas para ler um aviso",
+      "support": "Lectura a dos voces. Si participa como poeta, llegue a las ocho para ensayar. El público entra a las nueve.",
+      "prompt": "Dois amigos vão ao evento: um lê versos e o outro assiste. Devem chegar no mesmo horário?",
+      "method": "Localize quem deve agir e qual ação o aviso pede.",
+      "steps": [
+        "“Si participa como poeta” limita o horário das oito a quem ensaia. “El público” indica o horário dos ouvintes."
+      ],
+      "answer": "O poeta chega às oito. O ouvinte entra às nove.",
+      "board": "Enem",
+      "year": 2020,
+      "number": 2
+    },
+    "espanhol-01-06": {
+      "sourceKey": "uerj-2027-discursivo-espanhol-01",
+      "focus": "Primeiras pistas para ler um aviso",
+      "support": "Exposición sobre la memoria del hielo. No toque el bloque de la primera sala. Puede tocar la muestra del patio.",
+      "prompt": "Uma criança quer tocar o gelo. Em qual espaço o aviso permite isso?",
+      "method": "Separe a informação de contexto da instrução que o leitor deve seguir.",
+      "steps": [
+        "A negação refere-se ao bloco “de la primera sala”. A frase afirmativa concede a possibilidade apenas para a amostra “del patio”."
+      ],
+      "answer": "Na amostra do pátio.",
+      "board": "UERJ",
+      "year": 2027,
+      "number": 1
+    },
+    "espanhol-01-07": {
+      "sourceKey": "uem-2026-inverno-lingua-espanhol--11",
+      "focus": "Primeiras pistas para ler um aviso",
+      "support": "Grabación del programa. Durante la entrevista, guarden silencio. Aplaudan cuando se encienda la luz verde.",
+      "prompt": "Quando a plateia pode aplaudir? Que sinal define o momento?",
+      "method": "Localize quem deve agir e qual ação o aviso pede.",
+      "steps": [
+        "“Cuando” introduz a condição temporal. O verbo “se encienda” indica o acendimento da luz, e não o começo da entrevista."
+      ],
+      "answer": "Quando a luz verde acender.",
+      "board": "UEM",
+      "year": 2026,
+      "number": 11
+    },
+    "espanhol-01-08": {
+      "sourceKey": "prova-enem-2021-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Primeiras pistas para ler um aviso",
+      "support": "Archivo de los escritores. Para consultar cartas, pida una cita. Para devolver libros, basta con dejarlos en recepción.",
+      "prompt": "Quem apenas devolve um livro precisa agendar uma visita?",
+      "method": "Separe a informação de contexto da instrução que o leitor deve seguir.",
+      "steps": [
+        "Cada expressão com “para” introduz uma finalidade diferente. “Basta con” informa a única providência exigida para a devolução."
+      ],
+      "answer": "Não. Basta deixar o livro na recepção.",
+      "board": "Enem",
+      "year": 2021,
+      "number": 2
+    },
+    "espanhol-01-09": {
+      "sourceKey": "prova-enem-2022-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--3",
+      "focus": "Primeiras pistas para ler um aviso",
+      "support": "Mapa de palabras para amigo. Escriba la expresión que usa en su barrio e indique dónde la oyó. No hace falta traducirla.",
+      "prompt": "Quais duas informações precisam aparecer numa contribuição ao mapa?",
+      "method": "Localize quem deve agir e qual ação o aviso pede.",
+      "steps": [
+        "O aviso coordena dois pedidos com “e”: registrar a expressão e indicar onde foi ouvida. A última frase dispensa a tradução."
+      ],
+      "answer": "A expressão local e o lugar em que a pessoa a ouviu.",
+      "board": "Enem",
+      "year": 2022,
+      "number": 3
+    },
+    "espanhol-01-10": {
+      "sourceKey": "uece-2026-1-primeira-fase-gabarito-1-espanhol-78",
+      "focus": "Primeiras pistas para ler um aviso",
+      "support": "Muestra de fósiles patagónicos. La pieza original está tras el cristal. Para la actividad, utilicen la réplica de la mesa.",
+      "prompt": "Qual peça a turma pode manusear? Encontre a palavra que a distingue da peça exposta.",
+      "method": "Separe a informação de contexto da instrução que o leitor deve seguir.",
+      "steps": [
+        "O original está atrás do vidro. A orientação usa “utilicen” com “la réplica”, a cópia colocada na mesa."
+      ],
+      "answer": "A réplica da mesa.",
+      "board": "UECE",
+      "year": 2026,
+      "number": 78
+    },
+    "espanhol-02-01": {
+      "sourceKey": "prova-enem-2026-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Quem fala, de onde e em que momento?",
+      "support": "El lunes 3, desde el refugio, Inés escribe: «Aquí el conejo se esconde hasta que salimos. Mañana os mando otra foto».",
+      "prompt": "Em que dia virá a foto e a que lugar se refere “aquí”?",
+      "method": "Reconstrua o lugar e a data de quem enviou a mensagem.",
+      "steps": [
+        "A data de referência é a segunda-feira, dia 3. Um dia depois é terça, dia 4. “Aquí” aponta para o lugar de Inés ao escrever."
+      ],
+      "answer": "Terça-feira, dia 4. “Aquí” é o abrigo.",
+      "board": "Enem",
+      "year": 2026,
+      "number": 2
+    },
+    "espanhol-02-02": {
+      "sourceKey": "uece-2025-2-primeira-fase-gabarito-1-espanhol-81",
+      "focus": "Quem fala, de onde e em que momento?",
+      "support": "Desde la sala de retratos, un guía envía este mensaje a la recepción: «Hay veinte visitantes aquí. ¿Queda sitio allí?»",
+      "prompt": "Onde estão os vinte visitantes e a que espaço se refere “allí”?",
+      "method": "Pergunte a que pessoa ou lugar a expressão apontava no momento da fala.",
+      "steps": [
+        "O emissor está na sala de retratos. O lugar distante dele, mas conhecido pelo destinatário do recado, é a recepção."
+      ],
+      "answer": "Os vinte estão na sala de retratos; “allí” aponta para a recepção.",
+      "board": "UECE",
+      "year": 2025,
+      "number": 81
+    },
+    "espanhol-02-03": {
+      "sourceKey": "prova-enem-2018-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Quem fala, de onde e em que momento?",
+      "support": "El jueves, una ingeniera habla desde la planta 57: «Desde aquí se ve la grúa. Ayer acabamos el montaje».",
+      "prompt": "O que uma transcrição publicada no sábado deve chamar de “ayer” se quiser preservar a data do fato?",
+      "method": "Reconstrua o lugar e a data de quem enviou a mensagem.",
+      "steps": [
+        "O leitor recebe o texto no sábado, mas o centro temporal da fala é a quinta-feira. “Ayer” recua um dia a partir dela."
+      ],
+      "answer": "A quarta-feira anterior à fala.",
+      "board": "Enem",
+      "year": 2018,
+      "number": 2
+    },
+    "espanhol-02-04": {
+      "sourceKey": "prova-enem-2019-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Quem fala, de onde e em que momento?",
+      "support": "Mi abuela me escribió el domingo desde su pueblo: «Aquí aún guardamos cartas. Ven mañana y te las enseño».",
+      "prompt": "Quem se inclui no grupo que guarda as cartas e em que dia a avó espera a visita?",
+      "method": "Pergunte a que pessoa ou lugar a expressão apontava no momento da fala.",
+      "steps": [
+        "“Guardamos” inclui a avó no grupo, sem identificar as demais pessoas.",
+        "A mensagem foi escrita no domingo, portanto “mañana” é segunda-feira."
+      ],
+      "answer": "A avó faz parte do grupo que guarda as cartas. A visita é proposta para segunda-feira.",
+      "board": "Enem",
+      "year": 2019,
+      "number": 2
+    },
+    "espanhol-02-05": {
+      "sourceKey": "prova-enem-2020-digital-1o-dia-azul-espanhol--2",
+      "focus": "Quem fala, de onde e em que momento?",
+      "support": "Durante un recital, Ana dice al público: «Mi compañero está detrás del telón. Ahora leeremos juntos».",
+      "prompt": "Quem está incluído em “leeremos”? Por que “ahora” não indica a hora em que a notícia será publicada?",
+      "method": "Reconstrua o lugar e a data de quem enviou a mensagem.",
+      "steps": [
+        "A primeira pessoa do plural retoma a poeta e o companheiro. O presente da fala é o momento do recital."
+      ],
+      "answer": "Ana e o companheiro vão ler. “Ahora” se refere ao recital.",
+      "board": "Enem",
+      "year": 2020,
+      "number": 2
+    },
+    "espanhol-02-06": {
+      "sourceKey": "uerj-2027-discursivo-espanhol-01",
+      "focus": "Quem fala, de onde e em que momento?",
+      "support": "En una carta fechada en enero, un hombre recuerda: «Mi padre me trajo aquí cuando era niño. Este verano volveré con mi hija».",
+      "prompt": "“Aquí” fornece o nome do lugar? Que informação adicional seria necessária para localizá-lo?",
+      "method": "Pergunte a que pessoa ou lugar a expressão apontava no momento da fala.",
+      "steps": [
+        "A palavra só situa o lugar em relação ao remetente. Pai, filha e estação do ano não identificam por si mesmos uma cidade."
+      ],
+      "answer": "Não. É preciso saber de onde o homem escreveu ou a que lugar a carta se refere.",
+      "board": "UERJ",
+      "year": 2027,
+      "number": 1
+    },
+    "espanhol-02-07": {
+      "sourceKey": "uem-2026-inverno-lingua-espanhol--11",
+      "focus": "Quem fala, de onde e em que momento?",
+      "support": "El martes, desde el estudio, una concursante dice: «En casa pensaban que yo ya había salido, pero sigo aquí».",
+      "prompt": "Em que espaço está a narradora e de quem é a suposição de que ela já teria saído?",
+      "method": "Reconstrua o lugar e a data de quem enviou a mensagem.",
+      "steps": [
+        "“Sigo aquí” é o ponto de vista de quem permanece no estúdio. “En casa pensaban” atribui a suposição às pessoas em casa."
+      ],
+      "answer": "Ela está no estúdio; a suposição pertence às pessoas em casa.",
+      "board": "UEM",
+      "year": 2026,
+      "number": 11
+    },
+    "espanhol-02-08": {
+      "sourceKey": "prova-enem-2021-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Quem fala, de onde e em que momento?",
+      "support": "Una voluntaria habla por teléfono desde el archivo: «Tengo estas cartas conmigo. Deje aquellas cajas en su oficina».",
+      "prompt": "O que está perto de quem fala? Onde devem ficar as caixas?",
+      "method": "Pergunte a que pessoa ou lugar a expressão apontava no momento da fala.",
+      "steps": [
+        "“Estas” e “conmigo” aproximam as cartas da voluntária. “Su oficina” designa o lugar da pessoa a quem ela dá a orientação."
+      ],
+      "answer": "As cartas estão com a voluntária. As caixas devem ficar no escritório do interlocutor.",
+      "board": "Enem",
+      "year": 2021,
+      "number": 2
+    },
+    "espanhol-02-09": {
+      "sourceKey": "prova-enem-2022-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--3",
+      "focus": "Quem fala, de onde e em que momento?",
+      "support": "Desde Lima, un estudiante escribe a su amiga en Buenos Aires: «Aquí digo pata. ¿Cómo le dicen allí a un amigo?»",
+      "prompt": "De onde o estudante diz “aquí”? Ao responder em Buenos Aires, para onde a amiga apontará com a mesma palavra?",
+      "method": "Identifique a posição de cada falante para interpretar os advérbios de lugar.",
+      "steps": [
+        "No envio, “aquí” acompanha a localização do estudante e “allí” remete ao lugar da destinatária.",
+        "Na resposta, a destinatária torna-se enunciadora e o ponto de referência muda."
+      ],
+      "answer": "No envio, “aquí” indica Lima e “allí”, Buenos Aires. Para a amiga que responde de Buenos Aires, “aquí” indica sua cidade.",
+      "board": "Enem",
+      "year": 2022,
+      "number": 3
+    },
+    "espanhol-02-10": {
+      "sourceKey": "uece-2026-1-primeira-fase-gabarito-1-espanhol-78",
+      "focus": "Quem fala, de onde e em que momento?",
+      "support": "El viernes, la paleontóloga escribe desde el museo: «El fósil llegó ayer de la Patagonia. Hoy lo examinamos aquí».",
+      "prompt": "“Aquí” significa Patagônia? Em que dia chegou o fóssil?",
+      "method": "Pergunte a que pessoa ou lugar a expressão apontava no momento da fala.",
+      "steps": [
+        "A Patagônia é a origem do objeto, e o museu é o local da fala. “Ayer”, relativo a sexta, é quinta-feira."
+      ],
+      "answer": "“Aquí” é o museu. O fóssil chegou na quinta-feira.",
+      "board": "UECE",
+      "year": 2026,
+      "number": 78
+    },
+    "espanhol-03-01": {
+      "sourceKey": "prova-enem-2026-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Como uma frase muda a expectativa criada pela anterior?",
+      "support": "Le abrieron la jaula al conejo. Sin embargo, en vez de salir corriendo, se acercó a los barrotes del fondo.",
+      "prompt": "Que expectativa a primeira frase cria, e o que a segunda mostra?",
+      "method": "Identifique primeiro o que seria de esperar. Depois leia o que a segunda oração confirma ou contraria.",
+      "steps": [
+        "Uma porta aberta torna a saída possível. “Sin embargo” e “en vez de” preparam a ação oposta: o animal recua."
+      ],
+      "answer": "Esperava-se que saísse. Ele se recolhe ao fundo.",
+      "board": "Enem",
+      "year": 2026,
+      "number": 2
+    },
+    "espanhol-03-02": {
+      "sourceKey": "uece-2025-2-primeira-fase-gabarito-1-espanhol-81",
+      "focus": "Como uma frase muda a expectativa criada pela anterior?",
+      "support": "La entrada del museo era gratuita; aun así, el grupo tuvo que reservar con una semana de antelación.",
+      "prompt": "Que conclusão apressada “aun así” impede?",
+      "method": "Compare os dois lados do conector e descreva a mudança de expectativa.",
+      "steps": [
+        "É possível confundir gratuidade com acesso sem condições. A reserva diz respeito à disponibilidade de vagas, não ao preço."
+      ],
+      "answer": "Mesmo sem pagar, o grupo precisou reservar.",
+      "board": "UECE",
+      "year": 2025,
+      "number": 81
+    },
+    "espanhol-03-03": {
+      "sourceKey": "prova-enem-2018-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Como uma frase muda a expectativa criada pela anterior?",
+      "support": "El edificio se montó en pocas semanas. Eso no significa, sin embargo, que el proyecto naciera aquel mes.",
+      "prompt": "O contraste recai sobre a duração de que duas etapas?",
+      "method": "Identifique primeiro o que seria de esperar. Depois leia o que a segunda oração confirma ou contraria.",
+      "steps": [
+        "A primeira frase mede a montagem. A segunda limita o que se pode deduzir sobre o tempo de planejamento."
+      ],
+      "answer": "Montagem rápida não implica planejamento igualmente rápido.",
+      "board": "Enem",
+      "year": 2018,
+      "number": 2
+    },
+    "espanhol-03-04": {
+      "sourceKey": "prova-enem-2019-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Como uma frase muda a expectativa criada pela anterior?",
+      "support": "Crecí rodeada de pantallas. Con todo, nunca había hecho una videollamada hasta que me mudé.",
+      "prompt": "A locutora nega que teve contato com telas enquanto crescia? Qual experiência distingue das demais?",
+      "method": "Compare os dois lados do conector e descreva a mudança de expectativa.",
+      "steps": [
+        "“Con todo” mantém a primeira informação e introduz algo contrário à expectativa.",
+        "Ter contato com telas não implica ter participado de uma videochamada."
+      ],
+      "answer": "Ela cresceu cercada de telas e só experimentou uma videochamada por ocasião da mudança ou depois dela.",
+      "board": "Enem",
+      "year": 2019,
+      "number": 2
+    },
+    "espanhol-03-05": {
+      "sourceKey": "prova-enem-2020-digital-1o-dia-azul-espanhol--2",
+      "focus": "Como uma frase muda a expectativa criada pela anterior?",
+      "support": "Pensaban que uno de los poetas hablaría y el otro escucharía. En cambio, terminaron cada frase entre los dos.",
+      "prompt": "Que distribuição de papéis é substituída?",
+      "method": "Identifique primeiro o que seria de esperar. Depois leia o que a segunda oração confirma ou contraria.",
+      "steps": [
+        "A previsão separava quem falaria de quem ouviria. “En cambio” anuncia uma atuação compartilhada."
+      ],
+      "answer": "Ambos constroem as falas, em vez de um falar sozinho.",
+      "board": "Enem",
+      "year": 2020,
+      "number": 2
+    },
+    "espanhol-03-06": {
+      "sourceKey": "uerj-2027-discursivo-espanhol-01",
+      "focus": "Como uma frase muda a expectativa criada pela anterior?",
+      "support": "De niño recordaba el hielo como algo gigantesco. Al volver, en cambio, lo que más le impresionó fue el silencio.",
+      "prompt": "O que muda entre a lembrança e a nova visita?",
+      "method": "Compare os dois lados do conector e descreva a mudança de expectativa.",
+      "steps": [
+        "Os dois períodos destacam impressões diferentes. O texto não diz que o tamanho físico do gelo mudou."
+      ],
+      "answer": "O foco passa do tamanho na infância ao silêncio na volta.",
+      "board": "UERJ",
+      "year": 2027,
+      "number": 1
+    },
+    "espanhol-03-07": {
+      "sourceKey": "uem-2026-inverno-lingua-espanhol--11",
+      "focus": "Como uma frase muda a expectativa criada pela anterior?",
+      "support": "El público podía votar, pero solo entre los dos finalistas elegidos por la producción.",
+      "prompt": "A segunda oração contradiz ou limita o direito de votar?",
+      "method": "Identifique primeiro o que seria de esperar. Depois leia o que a segunda oração confirma ou contraria.",
+      "steps": [
+        "“Pero solo” introduz um limite. O público decide o resultado dentro de um conjunto escolhido pela produção."
+      ],
+      "answer": "Limita. Vota-se apenas entre dois finalistas.",
+      "board": "UEM",
+      "year": 2026,
+      "number": 11
+    },
+    "espanhol-03-08": {
+      "sourceKey": "prova-enem-2021-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Como uma frase muda a expectativa criada pela anterior?",
+      "support": "La escritora no pagaba a la ayudante. Aun así, la joven volvía cada tarde para ordenar las cartas.",
+      "prompt": "Que ideia implícita é contrariada pela volta da jovem?",
+      "method": "Compare os dois lados do conector e descreva a mudança de expectativa.",
+      "steps": [
+        "A ausência de pagamento poderia fazer supor que ela deixaria a atividade. A segunda frase relata sua continuidade."
+      ],
+      "answer": "Ela continuou a ajudar, contrariando a previsão de abandono.",
+      "board": "Enem",
+      "year": 2021,
+      "number": 2
+    },
+    "espanhol-03-09": {
+      "sourceKey": "prova-enem-2022-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--3",
+      "focus": "Como uma frase muda a expectativa criada pela anterior?",
+      "support": "En ambos lugares reconocieron la palabra amigo. Sin embargo, nadie conocía todas las expresiones del mapa.",
+      "prompt": "Reconhecer uma palavra comum implica conhecer todas as variantes?",
+      "method": "Identifique primeiro o que seria de esperar. Depois leia o que a segunda oração confirma ou contraria.",
+      "steps": [
+        "A primeira frase trata apenas de “amigo”. O contraste amplia o domínio para muitas expressões e nega conhecimento universal."
+      ],
+      "answer": "Não. Entender o termo comum não garante conhecer todas as formas locais.",
+      "board": "Enem",
+      "year": 2022,
+      "number": 3
+    },
+    "espanhol-03-10": {
+      "sourceKey": "uece-2026-1-primeira-fase-gabarito-1-espanhol-78",
+      "focus": "Como uma frase muda a expectativa criada pela anterior?",
+      "support": "Parecía un cocodrilo pequeño. No obstante, los restos hallados junto a él cambiaron la primera interpretación.",
+      "prompt": "Que afirmação continua sendo apenas uma impressão inicial?",
+      "method": "Compare os dois lados do conector e descreva a mudança de expectativa.",
+      "steps": [
+        "“Parecía” marca aparência. “No obstante” anuncia a necessidade de rever a interpretação a partir de outros vestígios."
+      ],
+      "answer": "A caracterização inicial do animal a partir de seu aspecto.",
+      "board": "UECE",
+      "year": 2026,
+      "number": 78
+    },
+    "espanhol-04-01": {
+      "sourceKey": "prova-enem-2026-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "O que já aconteceu e o que ainda se espera?",
+      "support": "Ya abrimos la jaula. Esperamos que el conejo se atreva a cruzar la puerta.",
+      "prompt": "O animal já saiu? O que está confirmado?",
+      "method": "Coloque cada ação em uma linha do tempo. Separe resultado confirmado de plano ou desejo.",
+      "steps": [
+        "“Ya abrimos” apresenta a abertura como concluída. A saída pertence à expectativa introduzida por “esperamos que”."
+      ],
+      "answer": "A jaula foi aberta. A saída ainda é esperada.",
+      "board": "Enem",
+      "year": 2026,
+      "number": 2
+    },
+    "espanhol-04-02": {
+      "sourceKey": "uece-2025-2-primeira-fase-gabarito-1-espanhol-81",
+      "focus": "O que já aconteceu e o que ainda se espera?",
+      "support": "El museo recibió los cuadros ayer. La exposición se inaugurará el mes próximo.",
+      "prompt": "Que evento já ocorreu e qual tem data futura?",
+      "method": "Use o tempo verbal junto de pistas como “ya”, “todavía” e “espera”.",
+      "steps": [
+        "“Recibió” com “ayer” situa o recebimento no passado. “Se inaugurará” anuncia a abertura futura da exposição."
+      ],
+      "answer": "Os quadros chegaram; a exposição abrirá no mês seguinte.",
+      "board": "UECE",
+      "year": 2025,
+      "number": 81
+    },
+    "espanhol-04-03": {
+      "sourceKey": "prova-enem-2018-regular-d1-c1-padrao-espanhol--2",
+      "focus": "O que já aconteceu e o que ainda se espera?",
+      "support": "Han terminado de montar la torre, pero aún falta revisar los ascensores.",
+      "prompt": "Pode-se anunciar que a inspeção dos elevadores terminou?",
+      "method": "Coloque cada ação em uma linha do tempo. Separe resultado confirmado de plano ou desejo.",
+      "steps": [
+        "“Han terminado de” fecha a etapa da montagem. “Aún falta” mantém a revisão entre as tarefas pendentes."
+      ],
+      "answer": "Não. O que terminou foi a montagem da torre.",
+      "board": "Enem",
+      "year": 2018,
+      "number": 2
+    },
+    "espanhol-04-04": {
+      "sourceKey": "prova-enem-2019-regular-d1-c1-padrao-espanhol--2",
+      "focus": "O que já aconteceu e o que ainda se espera?",
+      "support": "Al entrar por primera vez en internet, Elena ya había escrito cien cartas en papel.",
+      "prompt": "Qual experiência veio antes: escrever cartas ou entrar na internet?",
+      "method": "Use o tempo verbal junto de pistas como “ya”, “todavía” e “espera”.",
+      "steps": [
+        "“Había escrito” localiza as cartas antes de outro ponto passado, a primeira entrada na internet."
+      ],
+      "answer": "As cartas já existiam quando Elena entrou na internet.",
+      "board": "Enem",
+      "year": 2019,
+      "number": 2
+    },
+    "espanhol-04-05": {
+      "sourceKey": "prova-enem-2020-digital-1o-dia-azul-espanhol--2",
+      "focus": "O que já aconteceu e o que ainda se espera?",
+      "support": "Los poetas habían ensayado juntos, pero todavía no han decidido quién empezará el recital.",
+      "prompt": "Qual decisão continuava em aberto no momento do comunicado?",
+      "method": "Coloque cada ação em uma linha do tempo. Separe resultado confirmado de plano ou desejo.",
+      "steps": [
+        "Ensaiar é apresentado como fato anterior. “Todavía no han decidido” deixa em aberto a ordem de entrada."
+      ],
+      "answer": "Quem começará a leitura.",
+      "board": "Enem",
+      "year": 2020,
+      "number": 2
+    },
+    "espanhol-04-06": {
+      "sourceKey": "uerj-2027-discursivo-espanhol-01",
+      "focus": "O que já aconteceu e o que ainda se espera?",
+      "support": "De niño vio el hielo una sola vez. Hoy espera volver al lugar con su hija.",
+      "prompt": "A viagem com a filha é uma segunda visita já realizada?",
+      "method": "Use o tempo verbal junto de pistas como “ya”, “todavía” e “espera”.",
+      "steps": [
+        "“Vio” apresenta uma visita anterior. “Espera volver” expressa um desejo presente cujo cumprimento não é afirmado."
+      ],
+      "answer": "Não. A visita da infância ocorreu; a volta é desejada.",
+      "board": "UERJ",
+      "year": 2027,
+      "number": 1
+    },
+    "espanhol-04-07": {
+      "sourceKey": "uem-2026-inverno-lingua-espanhol--11",
+      "focus": "O que já aconteceu e o que ainda se espera?",
+      "support": "La producción anunció a los finalistas, pero los espectadores no votarán hasta mañana.",
+      "prompt": "Qual informação já pode aparecer num resumo do episódio de hoje?",
+      "method": "Coloque cada ação em uma linha do tempo. Separe resultado confirmado de plano ou desejo.",
+      "steps": [
+        "“Anunció” diz o que já ocorreu. A construção “no… hasta mañana” coloca a votação a partir do dia seguinte."
+      ],
+      "answer": "O anúncio dos finalistas. O voto ainda não aconteceu.",
+      "board": "UEM",
+      "year": 2026,
+      "number": 11
+    },
+    "espanhol-04-08": {
+      "sourceKey": "prova-enem-2021-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "O que já aconteceu e o que ainda se espera?",
+      "support": "Ayer la voluntaria devolvió tres cartas; le quedan otras dos por ordenar.",
+      "prompt": "Quantas cartas já foram devolvidas e qual trabalho ainda resta?",
+      "method": "Use o tempo verbal junto de pistas como “ya”, “todavía” e “espera”.",
+      "steps": [
+        "“Devolvió” conta uma ação concluída. “Le quedan… por” identifica o que está por fazer."
+      ],
+      "answer": "Três foram devolvidas e outras duas ainda precisam ser organizadas.",
+      "board": "Enem",
+      "year": 2021,
+      "number": 2
+    },
+    "espanhol-04-09": {
+      "sourceKey": "prova-enem-2022-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--3",
+      "focus": "O que já aconteceu e o que ainda se espera?",
+      "support": "Ya reunimos apodos de cinco barrios; cuando lleguen los del sexto, cerraremos el mapa.",
+      "prompt": "O sexto bairro já está no mapa? Que forma verbal sinaliza isso?",
+      "method": "Coloque cada ação em uma linha do tempo. Separe resultado confirmado de plano ou desejo.",
+      "steps": [
+        "“Ya” confirma os cinco primeiros. “Cuando lleguen” trata a chegada dos dados do sexto como evento futuro."
+      ],
+      "answer": "Ainda não. “Lleguen” apresenta a chegada esperada.",
+      "board": "Enem",
+      "year": 2022,
+      "number": 3
+    },
+    "espanhol-04-10": {
+      "sourceKey": "uece-2026-1-primeira-fase-gabarito-1-espanhol-78",
+      "focus": "O que já aconteceu e o que ainda se espera?",
+      "support": "Los especialistas hallaron el fósil en marzo. El equipo espera determinar su edad este año.",
+      "prompt": "Qual seria o erro de escrever que a idade do fóssil já foi determinada?",
+      "method": "Use o tempo verbal junto de pistas como “ya”, “todavía” e “espera”.",
+      "steps": [
+        "A descoberta está no pretérito. O segundo período apresenta a datação como objetivo, não como resultado."
+      ],
+      "answer": "Transformaria uma expectativa em fato consumado.",
+      "board": "UECE",
+      "year": 2026,
+      "number": 78
+    },
+    "espanhol-05-01": {
+      "sourceKey": "prova-enem-2026-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Por que um elogio pode funcionar como crítica?",
+      "support": "La puerta llevaba horas abierta y nadie había dejado una rampa para que el animal bajara. «¡Qué fácil se lo hemos puesto!», comentó la cuidadora.",
+      "prompt": "A cuidadora está satisfeita? Qual detalhe muda o sentido de “fácil”?",
+      "method": "Confronte o sentido literal do elogio com o fato que o antecede.",
+      "steps": [
+        "A falta de rampa dificulta a saída. A exclamação elogia uma facilidade que a situação desmente."
+      ],
+      "answer": "Não. Ela critica a ajuda incompleta.",
+      "board": "Enem",
+      "year": 2026,
+      "number": 2
+    },
+    "espanhol-05-02": {
+      "sourceKey": "uece-2025-2-primeira-fase-gabarito-1-espanhol-81",
+      "focus": "Por que um elogio pode funcionar como crítica?",
+      "support": "La visita guiada entró en la sala a las diez en punto, tal como se había prometido. «¡Qué puntualidad!», dijo una alumna.",
+      "prompt": "Há evidência suficiente de ironia neste elogio?",
+      "method": "Pergunte que interpretação explicaria a fala naquele contexto, inclusive se ela for literal.",
+      "steps": [
+        "O horário combinado e o horário real coincidem. Não há conflito entre a palavra “puntualidad” e o fato relatado."
+      ],
+      "answer": "Não. O contexto sustenta um elogio literal.",
+      "board": "UECE",
+      "year": 2025,
+      "number": 81
+    },
+    "espanhol-05-03": {
+      "sourceKey": "prova-enem-2018-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Por que um elogio pode funcionar como crítica?",
+      "support": "El cartel decía «edificio listo», pero aún faltaban las escaleras. Al pie de la obra, la vecina comentó: «Una entrega impecable».",
+      "prompt": "Que indício permite ler a fala da vizinha como uma crítica à entrega?",
+      "method": "Confronte o sentido literal do elogio com o fato que o antecede.",
+      "steps": [
+        "O cartaz anuncia um edifício pronto.",
+        "As escadas ainda ausentes contradizem o elogio à entrega."
+      ],
+      "answer": "“Una entrega impecable” põe em dúvida a alegação de que a obra estava pronta.",
+      "board": "Enem",
+      "year": 2018,
+      "number": 2
+    },
+    "espanhol-05-04": {
+      "sourceKey": "prova-enem-2019-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Por que um elogio pode funcionar como crítica?",
+      "support": "El vídeo tardó una hora en cargar. «¡Qué veloz es nuestra conexión!», escribió Julia.",
+      "prompt": "Se a conexão carregasse o vídeo em um segundo, o efeito seria o mesmo?",
+      "method": "Pergunte que interpretação explicaria a fala naquele contexto, inclusive se ela for literal.",
+      "steps": [
+        "A demora de uma hora é o indício que contradiz “veloz”. Com a carga instantânea o elogio poderia ser sincero."
+      ],
+      "answer": "Não. A ironia depende da demora.",
+      "board": "Enem",
+      "year": 2019,
+      "number": 2
+    },
+    "espanhol-05-05": {
+      "sourceKey": "prova-enem-2020-digital-1o-dia-azul-espanhol--2",
+      "focus": "Por que um elogio pode funcionar como crítica?",
+      "support": "Uno de los poetas habló durante todo el recital y no dejó intervenir al otro. «Qué hermoso diálogo», murmuró una espectadora.",
+      "prompt": "Qual palavra do comentário depende de haver duas vozes?",
+      "method": "Confronte o sentido literal do elogio com o fato que o antecede.",
+      "steps": [
+        "“Diálogo” pressupõe troca. O recital descrito foi monopolizado por um só poeta."
+      ],
+      "answer": "“Diálogo” critica, por contraste, a falta de participação do segundo.",
+      "board": "Enem",
+      "year": 2020,
+      "number": 2
+    },
+    "espanhol-05-06": {
+      "sourceKey": "uerj-2027-discursivo-espanhol-01",
+      "focus": "Por que um elogio pode funcionar como crítica?",
+      "support": "Para recordar la visita al hielo, el guía entregó fotos del desierto por error. «Un recuerdo muy fiel», dijo la niña.",
+      "prompt": "O adjetivo “fiel” descreve a foto ou critica a troca?",
+      "method": "Pergunte que interpretação explicaria a fala naquele contexto, inclusive se ela for literal.",
+      "steps": [
+        "Uma foto do deserto não registra aquela visita ao gelo. A aparente aprovação leva o leitor a notar o erro."
+      ],
+      "answer": "Critica a troca das fotos.",
+      "board": "UERJ",
+      "year": 2027,
+      "number": 1
+    },
+    "espanhol-05-07": {
+      "sourceKey": "uem-2026-inverno-lingua-espanhol--11",
+      "focus": "Por que um elogio pode funcionar como crítica?",
+      "support": "El presentador proclamó que el programa era espontáneo y repitió tres veces la escena siguiendo el guion. «¡Todo tan natural!», comentó Sara.",
+      "prompt": "Que fato permite ler “natural” como uma crítica?",
+      "method": "Confronte o sentido literal do elogio com o fato que o antecede.",
+      "steps": [
+        "A repetição segundo um roteiro contraria a espontaneidade proclamada. O elogio aparente destaca o caráter encenado."
+      ],
+      "answer": "A cena foi repetida e dirigida pelo roteiro.",
+      "board": "UEM",
+      "year": 2026,
+      "number": 11
+    },
+    "espanhol-05-08": {
+      "sourceKey": "prova-enem-2021-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Por que um elogio pode funcionar como crítica?",
+      "support": "La ayudante mandó un índice con cada carta fechada y ordenada. «Esto sí que nos ahorra trabajo», respondió la escritora.",
+      "prompt": "O contexto favorece gratidão ou censura disfarçada?",
+      "method": "Pergunte que interpretação explicaria a fala naquele contexto, inclusive se ela for literal.",
+      "steps": [
+        "O índice pronto realmente reduz o trabalho de busca. A consequência anunciada combina com a ação da ajudante."
+      ],
+      "answer": "Gratidão; faltam indícios de ironia.",
+      "board": "Enem",
+      "year": 2021,
+      "number": 2
+    },
+    "espanhol-05-09": {
+      "sourceKey": "prova-enem-2022-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--3",
+      "focus": "Por que um elogio pode funcionar como crítica?",
+      "support": "El mapa prometía recoger todas las formas de decir amigo, pero solo aceptaba una palabra por país. «Qué variedad», apuntó un lector.",
+      "prompt": "Que limite da pesquisa o comentário põe em destaque?",
+      "method": "Confronte o sentido literal do elogio com o fato que o antecede.",
+      "steps": [
+        "Uma só palavra por país deixa de fora diferenças regionais. A observação contrasta com a abrangência prometida."
+      ],
+      "answer": "Critica a coleta estreita diante da diversidade anunciada.",
+      "board": "Enem",
+      "year": 2022,
+      "number": 3
+    },
+    "espanhol-05-10": {
+      "sourceKey": "uece-2026-1-primeira-fase-gabarito-1-espanhol-78",
+      "focus": "Por que um elogio pode funcionar como crítica?",
+      "support": "Un folleto de hace veinte años llama al fósil «el hallazgo más reciente». Al lado, una vitrina presenta un fósil descubierto el año pasado. «Muy actualizado», dice el visitante.",
+      "prompt": "Que contradição dá à fala do visitante um sentido irônico?",
+      "method": "Pergunte que interpretação explicaria a fala naquele contexto, inclusive se ela for literal.",
+      "steps": [
+        "O folheto chama o fóssil de descoberta mais recente.",
+        "A vitrine informa a existência de uma descoberta posterior, o que contradiz o superlativo."
+      ],
+      "answer": "“Muy actualizado” critica um folheto cujo destaque foi desatualizado por outra descoberta.",
+      "board": "UECE",
+      "year": 2026,
+      "number": 78
+    },
+    "espanhol-06-01": {
+      "sourceKey": "prova-enem-2026-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Busco a alguien que sepa: de quem o anúncio está falando?",
+      "support": "El refugio busca a alguien que sepa cuidar animales asustados. Julia conoce a una vecina que sabe hacerlo.",
+      "prompt": "Em qual frase já há uma pessoa identificada? Explique “sepa” e “sabe”.",
+      "method": "Verifique se o falante já reconhece a pessoa ou o objeto, ou se descreve um perfil procurado.",
+      "steps": [
+        "O abrigo define um perfil, sem afirmar que já encontrou alguém. Julia identifica uma vizinha existente e atribui a ela a habilidade."
+      ],
+      "answer": "Na segunda. “Sepa” descreve o perfil procurado e “sabe” caracteriza a vizinha conhecida.",
+      "board": "Enem",
+      "year": 2026,
+      "number": 2
+    },
+    "espanhol-06-02": {
+      "sourceKey": "uece-2025-2-primeira-fase-gabarito-1-espanhol-81",
+      "focus": "Busco a alguien que sepa: de quem o anúncio está falando?",
+      "support": "Conocemos a la guía que explica los cuadros. Ahora necesitamos a otra que explique también las esculturas.",
+      "prompt": "A segunda guia já foi identificada? Em que se baseia sua resposta?",
+      "method": "Compare indicativo e subjuntivo na oração introduzida por “que”.",
+      "steps": [
+        "“La guía” é a pessoa conhecida. “Otra que explique” descreve a habilidade exigida de uma pessoa ainda procurada."
+      ],
+      "answer": "Não. A identificação está na primeira oração.",
+      "board": "UECE",
+      "year": 2025,
+      "number": 81
+    },
+    "espanhol-06-03": {
+      "sourceKey": "prova-enem-2018-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Busco a alguien que sepa: de quem o anúncio está falando?",
+      "support": "El ingeniero tiene un plano que muestra las uniones. Le falta uno que muestre los ascensores.",
+      "prompt": "Qual planta o engenheiro pode apresentar imediatamente?",
+      "method": "Verifique se o falante já reconhece a pessoa ou o objeto, ou se descreve um perfil procurado.",
+      "steps": [
+        "“Tiene” e “muestra” descrevem uma planta em sua posse. “Le falta” e “muestre” introduzem a que ainda não está disponível."
+      ],
+      "answer": "A planta que mostra as junções.",
+      "board": "Enem",
+      "year": 2018,
+      "number": 2
+    },
+    "espanhol-06-04": {
+      "sourceKey": "prova-enem-2019-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Busco a alguien que sepa: de quem o anúncio está falando?",
+      "support": "No encuentro a nadie que recuerde cómo era la plaza sin wifi. Mi tía dice que sí lo recuerda.",
+      "prompt": "O subjuntivo prova que ninguém no mundo se lembra?",
+      "method": "Compare indicativo e subjuntivo na oração introduzida por “que”.",
+      "steps": [
+        "“No encuentro” limita a afirmação à busca do narrador. A tia se apresenta como uma possível exceção a uma afirmação mais ampla."
+      ],
+      "answer": "Não. O narrador relata o insucesso da própria busca.",
+      "board": "Enem",
+      "year": 2019,
+      "number": 2
+    },
+    "espanhol-06-05": {
+      "sourceKey": "prova-enem-2020-digital-1o-dia-azul-espanhol--2",
+      "focus": "Busco a alguien que sepa: de quem o anúncio está falando?",
+      "support": "Llamaron al poeta que lee con Ana. Buscan, además, a alguien que lea con ella mañana.",
+      "prompt": "Quem já foi chamado e quem ainda precisa ser encontrado para o recital?",
+      "method": "Verifique se o falante já reconhece a pessoa ou o objeto, ou se descreve um perfil procurado.",
+      "steps": [
+        "“Al poeta que lee” identifica o parceiro que já lê com Ana.",
+        "“A alguien que lea” apresenta as características da pessoa procurada para amanhã."
+      ],
+      "answer": "Foi chamado o parceiro conhecido. Para a leitura do dia seguinte, ainda se procura uma pessoa.",
+      "board": "Enem",
+      "year": 2020,
+      "number": 2
+    },
+    "espanhol-06-06": {
+      "sourceKey": "uerj-2027-discursivo-espanhol-01",
+      "focus": "Busco a alguien que sepa: de quem o anúncio está falando?",
+      "support": "Quiero un testigo que haya visto el bloque de hielo aquel año. Aquí está el hombre que lo vio.",
+      "prompt": "Em qual frase o falante apresenta o testemunho como ocorrido?",
+      "method": "Compare indicativo e subjuntivo na oração introduzida por “que”.",
+      "steps": [
+        "“Haya visto” define a condição que um candidato deve cumprir. “Lo vio” atribui o fato ao homem apresentado."
+      ],
+      "answer": "Na segunda frase.",
+      "board": "UERJ",
+      "year": 2027,
+      "number": 1
+    },
+    "espanhol-06-07": {
+      "sourceKey": "uem-2026-inverno-lingua-espanhol--11",
+      "focus": "Busco a alguien que sepa: de quem o anúncio está falando?",
+      "support": "El canal necesita concursantes que acepten el horario. Ya están en el estudio los dos que lo aceptaron.",
+      "prompt": "O primeiro período afirma que todos os concorrentes aceitaram?",
+      "method": "Verifique se o falante já reconhece a pessoa ou o objeto, ou se descreve um perfil procurado.",
+      "steps": [
+        "A oração com “acepten” define um critério de seleção. O segundo período confirma a aceitação apenas de duas pessoas específicas."
+      ],
+      "answer": "Não. Só os dois presentes têm aceitação confirmada.",
+      "board": "UEM",
+      "year": 2026,
+      "number": 11
+    },
+    "espanhol-06-08": {
+      "sourceKey": "prova-enem-2021-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Busco a alguien que sepa: de quem o anúncio está falando?",
+      "support": "Busco una carta que mencione el primer encuentro. Guardé la carta que lo menciona en un sobre azul.",
+      "prompt": "Que mudança na forma de mencionar a carta explica a mudança de verbo?",
+      "method": "Compare indicativo e subjuntivo na oração introduzida por “que”.",
+      "steps": [
+        "Na busca ela é definida pelo conteúdo desejado. No segundo período o falante se refere a uma carta determinada que já guardou."
+      ],
+      "answer": "De uma carta procurada a uma carta identificada.",
+      "board": "Enem",
+      "year": 2021,
+      "number": 2
+    },
+    "espanhol-06-09": {
+      "sourceKey": "prova-enem-2022-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--3",
+      "focus": "Busco a alguien que sepa: de quem o anúncio está falando?",
+      "support": "¿Tienen un diccionario que recoja voces de este barrio? Sí, tenemos uno que las recoge.",
+      "prompt": "Por que a pergunta e a resposta usam modos diferentes para o mesmo dicionário?",
+      "method": "Verifique se o falante já reconhece a pessoa ou o objeto, ou se descreve um perfil procurado.",
+      "steps": [
+        "A pergunta não garante a existência de um dicionário desse tipo. A resposta afirma a posse de um exemplar com a característica pedida."
+      ],
+      "answer": "“Recoja” marca a procura; “recoge” confirma um exemplar existente.",
+      "board": "Enem",
+      "year": 2022,
+      "number": 3
+    },
+    "espanhol-06-10": {
+      "sourceKey": "uece-2026-1-primeira-fase-gabarito-1-espanhol-78",
+      "focus": "Busco a alguien que sepa: de quem o anúncio está falando?",
+      "support": "El museo quiere una réplica que conserve la forma del cráneo. La pieza que conserva esa forma aún está en el taller.",
+      "prompt": "É legítimo concluir que a última frase fala de uma peça imaginária?",
+      "method": "Compare indicativo e subjuntivo na oração introduzida por “que”.",
+      "steps": [
+        "O presente “conserva” e a localização “en el taller” identificam um objeto existente. O desejo da primeira frase, isolado, não teria feito isso."
+      ],
+      "answer": "Não. A peça é apresentada como existente e localizada.",
+      "board": "UECE",
+      "year": 2026,
+      "number": 78
+    },
+    "espanhol-07-01": {
+      "sourceKey": "prova-enem-2026-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Se buscan guías e se busca a los guías: leia a concordância",
+      "support": "Se buscan cuidadores para el refugio. Se busca a los dueños del conejo.",
+      "prompt": "Por que só a primeira frase usa “buscan”?",
+      "method": "Localize o verbo, a marca pessoal “a” e o grupo nominal. Depois teste a passagem do singular ao plural.",
+      "steps": [
+        "“Cuidadores” funciona como sujeito paciente plural. “A los dueños” é objeto com a marca pessoal a; a segunda construção é impessoal."
+      ],
+      "answer": "“Buscan” concorda com “cuidadores”; “se busca a” fica no singular.",
+      "board": "Enem",
+      "year": 2026,
+      "number": 2
+    },
+    "espanhol-07-02": {
+      "sourceKey": "uece-2025-2-primeira-fase-gabarito-1-espanhol-81",
+      "focus": "Se buscan guías e se busca a los guías: leia a concordância",
+      "support": "Se venden entradas para el Prado. Se atiende a las familias en la puerta norte.",
+      "prompt": "Qual frase admite “Se vende una entrada” sem mudar de construção?",
+      "method": "Na passiva com “se”, o sujeito paciente governa o número do verbo. Na impessoal, o verbo permanece no singular.",
+      "steps": [
+        "Na primeira, “entradas” é o sujeito paciente. Trocá-lo pelo singular muda o número do verbo. Na segunda, as famílias são atendidas por uma ação impessoal."
+      ],
+      "answer": "A primeira: “Se vende una entrada”.",
+      "board": "UECE",
+      "year": 2025,
+      "number": 81
+    },
+    "espanhol-07-03": {
+      "sourceKey": "prova-enem-2018-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Se buscan guías e se busca a los guías: leia a concordância",
+      "support": "Se necesitan dos grúas para la torre. Se llama a los operarios antes de empezar.",
+      "prompt": "Se a obra precisar de só uma grua, que palavra muda junto com o número de gruas?",
+      "method": "Localize o verbo, a marca pessoal “a” e o grupo nominal. Depois teste a passagem do singular ao plural.",
+      "steps": [
+        "“Dos grúas” é sujeito de “se necesitan”. A mudança em “a los operarios” não controlaria a concordância de “se llama”."
+      ],
+      "answer": "“Se necesita una grúa.”",
+      "board": "Enem",
+      "year": 2018,
+      "number": 2
+    },
+    "espanhol-07-04": {
+      "sourceKey": "prova-enem-2019-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Se buscan guías e se busca a los guías: leia a concordância",
+      "support": "Se guardan fotos de la infancia en internet. Se entrevista a los vecinos que aparecen en ellas.",
+      "prompt": "A quem o verbo “entrevista” se refere como agente?",
+      "method": "Na passiva com “se”, o sujeito paciente governa o número do verbo. Na impessoal, o verbo permanece no singular.",
+      "steps": [
+        "A construção não nomeia o agente. “A los vecinos” indica quem recebe a ação. Já “fotos” governa o plural de “guardan”."
+      ],
+      "answer": "O agente não é especificado; os vizinhos são os entrevistados.",
+      "board": "Enem",
+      "year": 2019,
+      "number": 2
+    },
+    "espanhol-07-05": {
+      "sourceKey": "prova-enem-2020-digital-1o-dia-azul-espanhol--2",
+      "focus": "Se buscan guías e se busca a los guías: leia a concordância",
+      "support": "Se anuncian dos recitales. Se invita a las poetas a leer juntas.",
+      "prompt": "Por que “se invitan a las poetas” não mantém a construção impessoal da segunda frase?",
+      "method": "Localize o verbo, a marca pessoal “a” e o grupo nominal. Depois teste a passagem do singular ao plural.",
+      "steps": [
+        "A preposição pessoal “a” introduz o objeto. Na impessoal com se, a forma normativa do verbo é singular mesmo com objeto plural."
+      ],
+      "answer": "A forma é “se invita a las poetas”.",
+      "board": "Enem",
+      "year": 2020,
+      "number": 2
+    },
+    "espanhol-07-06": {
+      "sourceKey": "uerj-2027-discursivo-espanhol-01",
+      "focus": "Se buscan guías e se busca a los guías: leia a concordância",
+      "support": "Se conservan los recuerdos de la visita. Se escucha a los mayores que la recuerdan.",
+      "prompt": "Na primeira frase, que alteração faria o verbo passar a “conserva”?",
+      "method": "Na passiva com “se”, o sujeito paciente governa o número do verbo. Na impessoal, o verbo permanece no singular.",
+      "steps": [
+        "O verbo concorda com os elementos conservados. Usar um único “recuerdo” muda o sujeito paciente para o singular."
+      ],
+      "answer": "“Se conserva el recuerdo de la visita.”",
+      "board": "UERJ",
+      "year": 2027,
+      "number": 1
+    },
+    "espanhol-07-07": {
+      "sourceKey": "uem-2026-inverno-lingua-espanhol--11",
+      "focus": "Se buscan guías e se busca a los guías: leia a concordância",
+      "support": "Se seleccionan participantes para el programa. Se entrevista a los finalistas en directo.",
+      "prompt": "Como se escreveria a primeira informação para apenas um participante?",
+      "method": "Localize o verbo, a marca pessoal “a” e o grupo nominal. Depois teste a passagem do singular ao plural.",
+      "steps": [
+        "O número de “participantes” controla o de “seleccionan”. “A los finalistas” não é o sujeito de “entrevista”."
+      ],
+      "answer": "“Se selecciona un participante para el programa.”",
+      "board": "UEM",
+      "year": 2026,
+      "number": 11
+    },
+    "espanhol-07-08": {
+      "sourceKey": "prova-enem-2021-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Se buscan guías e se busca a los guías: leia a concordância",
+      "support": "Se ordenan las cartas por fecha. Se agradece a las voluntarias su ayuda.",
+      "prompt": "O grupo plural introduzido por “a” controla a concordância na segunda frase? Compare com “las cartas” na primeira.",
+      "method": "Na passiva com “se”, o sujeito paciente governa o número do verbo. Na impessoal, o verbo permanece no singular.",
+      "steps": [
+        "“Ordenan” está no plural porque “las cartas” é o sujeito paciente da ordenação.",
+        "Na segunda, as voluntárias são destinatárias do agradecimento. O número delas não exige “agradecen”."
+      ],
+      "answer": "O plural de “las cartas” determina “ordenan”. “A las voluntarias” é complemento e não determina a forma verbal.",
+      "board": "Enem",
+      "year": 2021,
+      "number": 2
+    },
+    "espanhol-07-09": {
+      "sourceKey": "prova-enem-2022-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--3",
+      "focus": "Se buscan guías e se busca a los guías: leia a concordância",
+      "support": "Se registran expresiones de amistad. Se consulta a los hablantes del barrio.",
+      "prompt": "Um editor propõe “se consultan a los hablantes”. Como corrigir e justificar?",
+      "method": "Localize o verbo, a marca pessoal “a” e o grupo nominal. Depois teste a passagem do singular ao plural.",
+      "steps": [
+        "“A los hablantes” mantém a marca pessoal de objeto. A construção impessoal pede “consulta”."
+      ],
+      "answer": "Escreva “se consulta a los hablantes”.",
+      "board": "Enem",
+      "year": 2022,
+      "number": 3
+    },
+    "espanhol-07-10": {
+      "sourceKey": "uece-2026-1-primeira-fase-gabarito-1-espanhol-78",
+      "focus": "Se buscan guías e se busca a los guías: leia a concordância",
+      "support": "Se muestran los fósiles en la vitrina. Se recibe a los visitantes en el patio.",
+      "prompt": "Qual verbo deve ficar no singular mesmo se chegarem cinquenta visitantes?",
+      "method": "Na passiva com “se”, o sujeito paciente governa o número do verbo. Na impessoal, o verbo permanece no singular.",
+      "steps": [
+        "Na recepção dos visitantes, “a los visitantes” é objeto da ação. O número de pessoas não muda a forma impessoal."
+      ],
+      "answer": "“Se recibe a los visitantes”.",
+      "board": "UECE",
+      "year": 2026,
+      "number": 78
+    },
+    "espanhol-08-01": {
+      "sourceKey": "prova-enem-2026-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Como o aspecto verbal muda a narrativa em espanhol",
+      "support": "Mientras cuidaba al conejo, Inés oyó un ruido y cerró la ventana.",
+      "prompt": "Que ação serve de fundo e que duas ações fazem a história avançar?",
+      "method": "Separe a ação em andamento ou habitual do acontecimento apresentado como completo.",
+      "steps": [
+        "O imperfeito “cuidaba” situa Inés numa atividade em curso. Os pretéritos “oyó” e “cerró” recortam dois acontecimentos sucessivos."
+      ],
+      "answer": "Cuidar do animal é o fundo. Ouvir o ruído e fechar a janela fazem a narrativa avançar.",
+      "board": "Enem",
+      "year": 2026,
+      "number": 2
+    },
+    "espanhol-08-02": {
+      "sourceKey": "uece-2025-2-primeira-fase-gabarito-1-espanhol-81",
+      "focus": "Como o aspecto verbal muda a narrativa em espanhol",
+      "support": "Visitábamos el museo cada viernes. Un viernes vimos por primera vez aquel retrato.",
+      "prompt": "Por que dois verbos ligados à visita aparecem em tempos diferentes?",
+      "method": "Observe se o narrador mostra o meio de uma ação, seu início ou seu término.",
+      "steps": [
+        "“Cada viernes” apresenta uma rotina sem enumerar todas as visitas. “Un viernes” individualiza a ocasião em que o retrato foi visto."
+      ],
+      "answer": "“Visitábamos” descreve hábito, e “vimos” delimita um episódio.",
+      "board": "UECE",
+      "year": 2025,
+      "number": 81
+    },
+    "espanhol-08-03": {
+      "sourceKey": "prova-enem-2018-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Como o aspecto verbal muda a narrativa em espanhol",
+      "support": "La grúa levantaba la última pieza cuando se cortó la luz.",
+      "prompt": "É possível afirmar que a peça já estava no lugar quando faltou luz?",
+      "method": "Separe a ação em andamento ou habitual do acontecimento apresentado como completo.",
+      "steps": [
+        "“Levantaba” mostra a operação a partir de seu interior. “Se cortó” marca a interrupção, sem confirmar o fim da montagem."
+      ],
+      "answer": "Não. A elevação estava em andamento.",
+      "board": "Enem",
+      "year": 2018,
+      "number": 2
+    },
+    "espanhol-08-04": {
+      "sourceKey": "prova-enem-2019-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Como o aspecto verbal muda a narrativa em espanhol",
+      "support": "Antes del primer móvil, escribía cartas. En 2001 escribió una carta de despedida.",
+      "prompt": "Que diferença de sentido produziria trocar “escribía” por “escribió” na primeira frase?",
+      "method": "Observe se o narrador mostra o meio de uma ação, seu início ou seu término.",
+      "steps": [
+        "O imperfeito permite interpretar as cartas como hábito anterior. O pretérito passaria a apresentar a escrita como acontecimento delimitado."
+      ],
+      "answer": "Perderia força a leitura habitual.",
+      "board": "Enem",
+      "year": 2019,
+      "number": 2
+    },
+    "espanhol-08-05": {
+      "sourceKey": "prova-enem-2020-digital-1o-dia-azul-espanhol--2",
+      "focus": "Como o aspecto verbal muda a narrativa em espanhol",
+      "support": "Los dos poetas improvisaban mientras el público entraba. A las nueve terminaron el poema.",
+      "prompt": "Qual verbo informa que o poema chegou ao fim?",
+      "method": "Separe a ação em andamento ou habitual do acontecimento apresentado como completo.",
+      "steps": [
+        "“Improvisaban” e “entraba” descrevem ações simultâneas vistas em desenvolvimento. “Terminaron” acrescenta um limite final."
+      ],
+      "answer": "“Terminaron”.",
+      "board": "Enem",
+      "year": 2020,
+      "number": 2
+    },
+    "espanhol-08-06": {
+      "sourceKey": "uerj-2027-discursivo-espanhol-01",
+      "focus": "Como o aspecto verbal muda a narrativa em espanhol",
+      "support": "La niña miraba el hielo cuando su padre le ofreció tocarlo. Ella lo tocó un instante.",
+      "prompt": "O que diferencia “miraba” de “tocó” além do significado de olhar e tocar?",
+      "method": "Observe se o narrador mostra o meio de uma ação, seu início ou seu término.",
+      "steps": [
+        "A primeira ação está em curso quando ocorre o convite. O toque é apresentado como episódio breve e encerrado."
+      ],
+      "answer": "“Miraba” fornece o cenário; “tocó” relata o acontecimento pontual.",
+      "board": "UERJ",
+      "year": 2027,
+      "number": 1
+    },
+    "espanhol-08-07": {
+      "sourceKey": "uem-2026-inverno-lingua-espanhol--11",
+      "focus": "Como o aspecto verbal muda a narrativa em espanhol",
+      "support": "El programa buscaba audiencia. Esa noche consiguió su primer récord.",
+      "prompt": "O texto relata duas conquistas ou distingue tentativa de resultado?",
+      "method": "Separe a ação em andamento ou habitual do acontecimento apresentado como completo.",
+      "steps": [
+        "“Buscaba” caracteriza uma busca em andamento. “Consiguió” introduz uma conquista efetiva numa noite específica."
+      ],
+      "answer": "Distingue uma busca de audiência do recorde alcançado.",
+      "board": "UEM",
+      "year": 2026,
+      "number": 11
+    },
+    "espanhol-08-08": {
+      "sourceKey": "prova-enem-2021-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Como o aspecto verbal muda a narrativa em espanhol",
+      "support": "La voluntaria ordenaba las cajas cuando encontró una carta sin firma.",
+      "prompt": "A descoberta prova que todas as caixas foram organizadas?",
+      "method": "Observe se o narrador mostra o meio de uma ação, seu início ou seu término.",
+      "steps": [
+        "O imperfeito mostra a organização em processo. O pretérito recorta a descoberta, sem informar o término do trabalho."
+      ],
+      "answer": "Não. Só a descoberta da carta é apresentada como concluída.",
+      "board": "Enem",
+      "year": 2021,
+      "number": 2
+    },
+    "espanhol-08-09": {
+      "sourceKey": "prova-enem-2022-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--3",
+      "focus": "Como o aspecto verbal muda a narrativa em espanhol",
+      "support": "En mi barrio decíamos compa. Ayer, al grabar la entrevista, dije compañero.",
+      "prompt": "Uma entrevista com “dije” é suficiente para provar que o bairro abandonou “compa”?",
+      "method": "Separe a ação em andamento ou habitual do acontecimento apresentado como completo.",
+      "steps": [
+        "“Decíamos” descreve um uso costumeiro. “Dije” registra uma escolha individual em uma situação específica."
+      ],
+      "answer": "Não. Um evento isolado não redefine o hábito do grupo.",
+      "board": "Enem",
+      "year": 2022,
+      "number": 3
+    },
+    "espanhol-08-10": {
+      "sourceKey": "uece-2026-1-primeira-fase-gabarito-1-espanhol-78",
+      "focus": "Como o aspecto verbal muda a narrativa em espanhol",
+      "support": "Los investigadores examinaban la roca cuando apareció un pequeño diente.",
+      "prompt": "A frase afirma que os pesquisadores terminaram o exame antes de ver o dente?",
+      "method": "Observe se o narrador mostra o meio de uma ação, seu início ou seu término.",
+      "steps": [
+        "O imperfeito situa o exame como pano de fundo. “Apareció” indica uma descoberta durante esse processo."
+      ],
+      "answer": "Não. O dente apareceu enquanto examinavam a rocha.",
+      "board": "UECE",
+      "year": 2026,
+      "number": 78
+    },
+    "espanhol-09-01": {
+      "sourceKey": "prova-enem-2026-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Como o espanhol constrói um passado alternativo",
+      "support": "Si hubiéramos dejado la jaula cerrada, no habríamos visto si el conejo salía por voluntad propia.",
+      "prompt": "Se a frase imagina uma condição contrária aos fatos, qual foi a decisão real a respeito da porta?",
+      "method": "Identifique o fato ocorrido e o cenário passado imaginado. Na explicação, mantenha distintos os dois planos.",
+      "steps": [
+        "A condição hipotética é tê-la deixado fechada. A consequência trata da possibilidade de observar, sem afirmar que o animal efetivamente saiu."
+      ],
+      "answer": "A porta foi aberta; isso permitiu observar a escolha do animal.",
+      "board": "Enem",
+      "year": 2026,
+      "number": 2
+    },
+    "espanhol-09-02": {
+      "sourceKey": "uece-2025-2-primeira-fase-gabarito-1-espanhol-81",
+      "focus": "Como o espanhol constrói um passado alternativo",
+      "support": "Si el grupo hubiera reservado las entradas, habría visitado la sala cerrada al público general.",
+      "prompt": "Qual ação anterior o falante apresenta como oportunidade perdida?",
+      "method": "Leia “si hubiera…” como condição passada não realizada e verifique sua consequência.",
+      "steps": [
+        "A reserva aparece no mais-que-perfeito do subjuntivo. “Habría visitado” descreve a visita que essa condição teria permitido."
+      ],
+      "answer": "Fazer a reserva antes da visita.",
+      "board": "UECE",
+      "year": 2025,
+      "number": 81
+    },
+    "espanhol-09-03": {
+      "sourceKey": "prova-enem-2018-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Como o espanhol constrói um passado alternativo",
+      "support": "Habrían acabado el montaje el lunes si la última pieza hubiera llegado a tiempo.",
+      "prompt": "Em que oração está o atraso implícito e em que oração está a consequência imaginada?",
+      "method": "Identifique o fato ocorrido e o cenário passado imaginado. Na explicação, mantenha distintos os dois planos.",
+      "steps": [
+        "“Si… hubiera llegado” estabelece a condição frustrada. A oração com “habrían acabado” indica o desfecho que ela mudaria."
+      ],
+      "answer": "A peça não chegou a tempo; a conclusão na segunda-feira é o resultado imaginado.",
+      "board": "Enem",
+      "year": 2018,
+      "number": 2
+    },
+    "espanhol-09-04": {
+      "sourceKey": "prova-enem-2019-regular-d1-c1-padrao-espanhol--2",
+      "focus": "Como o espanhol constrói um passado alternativo",
+      "support": "Si mi abuela hubiera guardado sus correos, ahora podríamos leerlos como leemos sus cartas.",
+      "prompt": "A consequência imaginada se situa no passado ou no presente?",
+      "method": "Leia “si hubiera…” como condição passada não realizada e verifique sua consequência.",
+      "steps": [
+        "A condição é passada. “Ahora podríamos” desloca para o presente a leitura que se tornaria possível."
+      ],
+      "answer": "No presente; a condição de guardar os e-mails pertence ao passado.",
+      "board": "Enem",
+      "year": 2019,
+      "number": 2
+    },
+    "espanhol-09-05": {
+      "sourceKey": "prova-enem-2020-digital-1o-dia-azul-espanhol--2",
+      "focus": "Como o espanhol constrói um passado alternativo",
+      "support": "Sin la intervención del segundo poeta, el discurso habría terminado con el primer verso.",
+      "prompt": "Reescreva a condição com “si” e conserve o sentido contrafactual.",
+      "method": "Identifique o fato ocorrido e o cenário passado imaginado. Na explicação, mantenha distintos os dois planos.",
+      "steps": [
+        "A locução “sin la intervención” imagina a ausência de algo que ocorreu. A reformulação pede o subjuntivo composto."
+      ],
+      "answer": "“Si el segundo poeta no hubiera intervenido, el discurso habría terminado con el primer verso.”",
+      "board": "Enem",
+      "year": 2020,
+      "number": 2
+    },
+    "espanhol-09-06": {
+      "sourceKey": "uerj-2027-discursivo-espanhol-01",
+      "focus": "Como o espanhol constrói um passado alternativo",
+      "support": "Si el padre no la hubiera llevado a ver el hielo, aquella escena no formaría parte de sus recuerdos de hoy.",
+      "prompt": "O que a lembrança atual deve a uma ação passada?",
+      "method": "Leia “si hubiera…” como condição passada não realizada e verifique sua consequência.",
+      "steps": [
+        "“No la hubiera llevado” apaga imaginariamente a visita. “No formaría parte” mostra a consequência que isso teria hoje."
+      ],
+      "answer": "A lembrança existe porque, no passado, o pai a levou para ver o gelo.",
+      "board": "UERJ",
+      "year": 2027,
+      "number": 1
+    },
+    "espanhol-09-07": {
+      "sourceKey": "uem-2026-inverno-lingua-espanhol--11",
+      "focus": "Como o espanhol constrói um passado alternativo",
+      "support": "Si el canal hubiera mostrado el ensayo, los espectadores habrían sabido que la escena se repetía.",
+      "prompt": "Quem teria adquirido uma informação e em que condição?",
+      "method": "Identifique o fato ocorrido e o cenário passado imaginado. Na explicação, mantenha distintos os dois planos.",
+      "steps": [
+        "Os espectadores são o sujeito de “habrían sabido”. A exibição do ensaio é a condição não realizada no cenário narrado."
+      ],
+      "answer": "Os espectadores teriam sabido da repetição se o canal tivesse mostrado o ensaio.",
+      "board": "UEM",
+      "year": 2026,
+      "number": 11
+    },
+    "espanhol-09-08": {
+      "sourceKey": "prova-enem-2021-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--2",
+      "focus": "Como o espanhol constrói um passado alternativo",
+      "support": "De haber leído la firma, la voluntaria habría devuelto la carta a su dueña.",
+      "prompt": "Que construção com “si” equivale a “de haber leído”?",
+      "method": "Leia “si hubiera…” como condição passada não realizada e verifique sua consequência.",
+      "steps": [
+        "“De” mais infinitivo composto introduz aqui a condição passada. A leitura da assinatura precederia a devolução."
+      ],
+      "answer": "“Si hubiera leído la firma, la voluntaria habría devuelto la carta a su dueña.”",
+      "board": "Enem",
+      "year": 2021,
+      "number": 2
+    },
+    "espanhol-09-09": {
+      "sourceKey": "prova-enem-2022-1o-dia-caderno-1-azul-espanhol-questoes-1-a-5--3",
+      "focus": "Como o espanhol constrói um passado alternativo",
+      "support": "Si solo hubiéramos preguntado en la capital, el mapa no habría incluido las voces de la costa.",
+      "prompt": "O que o período sugere sobre a extensão da pesquisa efetivamente realizada?",
+      "method": "Identifique o fato ocorrido e o cenário passado imaginado. Na explicação, mantenha distintos os dois planos.",
+      "steps": [
+        "A condição reduz a coleta hipotética à capital. No cenário real pressuposto, a equipe ouviu também pessoas de fora dela."
+      ],
+      "answer": "A coleta alcançou outras localidades, o que permitiu incluir as formas da costa.",
+      "board": "Enem",
+      "year": 2022,
+      "number": 3
+    },
+    "espanhol-09-10": {
+      "sourceKey": "uece-2026-1-primeira-fase-gabarito-1-espanhol-78",
+      "focus": "Como o espanhol constrói um passado alternativo",
+      "support": "Si el equipo no hubiera revisado la roca, el fósil seguiría sin identificar.",
+      "prompt": "O que pertence ao passado alternativo e o que pertence ao efeito que ele teria hoje?",
+      "method": "Leia “si hubiera…” como condição passada não realizada e verifique sua consequência.",
+      "steps": [
+        "A falta de revisão é imaginada no passado. “Seguiría” expressa uma situação que persistiria no presente."
+      ],
+      "answer": "O passado alternativo é não ter revisto a rocha; hoje o fóssil permaneceria sem identificação.",
+      "board": "UECE",
+      "year": 2026,
+      "number": 78
+    }
+  },
+  "lessons": {
+    "ampliacao--espanhol-contexto": [
+      "espanhol-01-01",
+      "espanhol-01-02",
+      "espanhol-01-03",
+      "espanhol-01-04",
+      "espanhol-01-05",
+      "espanhol-01-06",
+      "espanhol-01-07",
+      "espanhol-01-08",
+      "espanhol-01-09",
+      "espanhol-01-10"
+    ],
+    "ampliacao--espanhol-ponto-de-vista": [
+      "espanhol-02-01",
+      "espanhol-02-02",
+      "espanhol-02-03",
+      "espanhol-02-04",
+      "espanhol-02-05",
+      "espanhol-02-06",
+      "espanhol-02-07",
+      "espanhol-02-08",
+      "espanhol-02-09",
+      "espanhol-02-10"
+    ],
+    "ampliacao--espanhol-contraste": [
+      "espanhol-03-01",
+      "espanhol-03-02",
+      "espanhol-03-03",
+      "espanhol-03-04",
+      "espanhol-03-05",
+      "espanhol-03-06",
+      "espanhol-03-07",
+      "espanhol-03-08",
+      "espanhol-03-09",
+      "espanhol-03-10"
+    ],
+    "ampliacao--espanhol-tempo": [
+      "espanhol-04-01",
+      "espanhol-04-02",
+      "espanhol-04-03",
+      "espanhol-04-04",
+      "espanhol-04-05",
+      "espanhol-04-06",
+      "espanhol-04-07",
+      "espanhol-04-08",
+      "espanhol-04-09",
+      "espanhol-04-10"
+    ],
+    "ampliacao--espanhol-efeito": [
+      "espanhol-05-01",
+      "espanhol-05-02",
+      "espanhol-05-03",
+      "espanhol-05-04",
+      "espanhol-05-05",
+      "espanhol-05-06",
+      "espanhol-05-07",
+      "espanhol-05-08",
+      "espanhol-05-09",
+      "espanhol-05-10"
+    ],
+    "ampliacao--espanhol-relativas-e-modo-verbal": [
+      "espanhol-06-01",
+      "espanhol-06-02",
+      "espanhol-06-03",
+      "espanhol-06-04",
+      "espanhol-06-05",
+      "espanhol-06-06",
+      "espanhol-06-07",
+      "espanhol-06-08",
+      "espanhol-06-09",
+      "espanhol-06-10"
+    ],
+    "ampliacao--espanhol-se-e-concordancia": [
+      "espanhol-07-01",
+      "espanhol-07-02",
+      "espanhol-07-03",
+      "espanhol-07-04",
+      "espanhol-07-05",
+      "espanhol-07-06",
+      "espanhol-07-07",
+      "espanhol-07-08",
+      "espanhol-07-09",
+      "espanhol-07-10"
+    ],
+    "ampliacao--espanhol-graduacao-aspecto-narrativa": [
+      "espanhol-08-01",
+      "espanhol-08-02",
+      "espanhol-08-03",
+      "espanhol-08-04",
+      "espanhol-08-05",
+      "espanhol-08-06",
+      "espanhol-08-07",
+      "espanhol-08-08",
+      "espanhol-08-09",
+      "espanhol-08-10"
+    ],
+    "ampliacao--espanhol-graduacao-condicionais-contrafactuais": [
+      "espanhol-09-01",
+      "espanhol-09-02",
+      "espanhol-09-03",
+      "espanhol-09-04",
+      "espanhol-09-05",
+      "espanhol-09-06",
+      "espanhol-09-07",
+      "espanhol-09-08",
+      "espanhol-09-09",
+      "espanhol-09-10"
+    ]
+  }
+}

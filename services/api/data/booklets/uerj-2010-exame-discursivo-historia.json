@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2010-exame-discursivo-historia",
+    "institutionSlug": "uerj",
+    "year": 2010,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "kind": "vestibular",
+    "title": "UERJ 2010 · Exame Discursivo · História",
+    "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf",
+    "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+      "coverage": "Caderno integral de História, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2010-discursivo-historia-01",
+      "examSourceKey": "uerj-2010-exame-discursivo-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique dois interesses portugueses na costa ocidental africana. Como as posições nessa costa ajudaram a navegação para a Ásia?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa das navegações portuguesas nos séculos XV e XVI. Consulte o material na página 3 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Da costa africana à Ásia Indique dois interesses portugueses na costa ocidental africana. Como as posições nessa costa ajudaram a navegação para a Ásia?",
+      "answer": "Obter ouro e participar do tráfico de pessoas escravizadas eram interesses da expansão. Feitorias e portos ao longo da costa permitiram abastecimento e apoio à rota pelo cabo da Boa Esperança.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Da costa africana à Ásia",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 3,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Da costa africana à Ásia",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Separe os objetivos de exploração da costa da função logística das escalas atlânticas no comércio com o Índico."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-historia-02",
+      "examSourceKey": "uerj-2010-exame-discursivo-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que relação havia entre o apresamento de indígenas e a economia vicentina? Dê uma consequência dessas expedições para a colônia."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto histórico sobre as expedições da capitania de São Vicente. Consulte o material na página 4 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Expedições de apresamento Que relação havia entre o apresamento de indígenas e a economia vicentina? Dê uma consequência dessas expedições para a colônia.",
+      "answer": "A captura fornecia mão de obra escravizada às atividades agrícolas e possibilitava a venda de cativos. Um efeito foi a penetração colonial no interior para além das áreas litorâneas.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Expedições de apresamento",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 4,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Expedições de apresamento",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A expansão dos domínios portugueses esteve ligada também à coerção e ao deslocamento forçado dos povos indígenas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-historia-03",
+      "examSourceKey": "uerj-2010-exame-discursivo-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que elemento do poema participa da elaboração de uma identidade brasileira e por que ganhou destaque no Romantismo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gonçalves Dias, Canção do Tamoio. Consulte o material na página 5 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O indígena na formação da identidade nacional Que elemento do poema participa da elaboração de uma identidade brasileira e por que ganhou destaque no Romantismo?",
+      "answer": "A idealização do indígena como herói, ou indianismo. Ela oferecia uma origem simbólica distinta da portuguesa para uma nação que afirmava sua independência.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "O indígena na formação da identidade nacional",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 5,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O indígena na formação da identidade nacional",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A seleção de um ancestral heroico foi um projeto cultural e deixou em segundo plano conflitos e presenças fundamentais, como a africana."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-historia-04",
+      "examSourceKey": "uerj-2010-exame-discursivo-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual corrente influenciou a reformulação republicana da bandeira e como justificava sua oposição à monarquia?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comparação entre bandeiras do Império e da República do Brasil. Consulte o material na página 6 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O lema da bandeira republicana Qual corrente influenciou a reformulação republicana da bandeira e como justificava sua oposição à monarquia?",
+      "answer": "Positivismo. Seus defensores associavam a monarquia ao passado e apresentavam a república como caminho para ordem, modernização e progresso.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "O lema da bandeira republicana",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 6,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O lema da bandeira republicana",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O lema remete a um projeto político específico, mesmo que aspectos visuais da bandeira imperial tenham sido conservados."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-historia-05",
+      "examSourceKey": "uerj-2010-exame-discursivo-historia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê uma transformação da cidade industrial inglesa e uma consequência para a vida dos operários."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Imagem de Birmingham e trecho de Charles Dickens, Tempos difíceis. Consulte o material na página 7 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Birmingham e a vida dos operários Dê uma transformação da cidade industrial inglesa e uma consequência para a vida dos operários.",
+      "answer": "A concentração de fábricas e moradias operárias em certos bairros expôs os trabalhadores a fumaça, insalubridade e habitações precárias.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Birmingham e a vida dos operários",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 7,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Birmingham e a vida dos operários",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Conecte a alteração na estrutura urbana à população particularmente afetada, evitando tratar a industrialização apenas como inovação técnica."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-historia-06",
+      "examSourceKey": "uerj-2010-exame-discursivo-historia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual era o problema agrário apresentado e como alimentou a Revolução Mexicana de 1910?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Américo Nunes, As revoluções do México. Consulte o material na página 8 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O problema agrário mexicano Qual era o problema agrário apresentado e como alimentou a Revolução Mexicana de 1910?",
+      "answer": "A concentração das terras em grandes propriedades havia destituído comunidades e camponeses de meios de subsistência. A reivindicação de restituição e redistribuição da terra mobilizou forças revolucionárias.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "O problema agrário mexicano",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 8,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O problema agrário mexicano",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A questão agrária explica a adesão de grupos rurais cujos objetivos iam além da troca de presidente."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-historia-07",
+      "examSourceKey": "uerj-2010-exame-discursivo-historia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Exemplifique o Big Stick na América Latina. Que nova orientação prevaleceu no contexto da Segunda Guerra e como funcionava?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Charge sobre o Big Stick no Caribe e material sobre a política externa dos EUA. Consulte o material na página 9 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Da política do porrete à boa vizinhança Exemplifique o Big Stick na América Latina. Que nova orientação prevaleceu no contexto da Segunda Guerra e como funcionava?",
+      "answer": "O apoio à separação do Panamá e o controle da zona do canal exemplificam a intervenção norte-americana. A Política da Boa Vizinhança privilegiou cooperação diplomática, econômica e cultural para assegurar apoio continental.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Da política do porrete à boa vizinhança",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 9,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Da política do porrete à boa vizinhança",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A mudança de instrumentos não implicava abandono de interesses estratégicos: buscavam-se parceiros, mercados e menor influência das potências do Eixo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-historia-08",
+      "examSourceKey": "uerj-2010-exame-discursivo-historia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique e explique uma prática fascista que contribuiu para obter apoio popular nas crises do entreguerras."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Fotografia da equipe inglesa em amistoso de 1938 e documentos sobre a atração do fascismo. Consulte o material na página 10 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A adesão a regimes fascistas Indique e explique uma prática fascista que contribuiu para obter apoio popular nas crises do entreguerras.",
+      "answer": "Propaganda de massa e mobilizações públicas promoviam o líder como resposta à instabilidade econômica e política, alimentando sentimentos de pertencimento nacional.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "A adesão a regimes fascistas",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 10,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A adesão a regimes fascistas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A resposta precisa explicar por que a prática persuadia determinados grupos, sem confundir adesão de parcela da sociedade com consenso."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-historia-09",
+      "examSourceKey": "uerj-2010-exame-discursivo-historia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cite uma reforma econômica implementada após Mao e contraste-a com a orientação maoísta correspondente."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de Daniel Aarão Reis Filho sobre os caminhos do socialismo chinês. Consulte o material na página 11 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "As Quatro Modernizações chinesas Cite uma reforma econômica implementada após Mao e contraste-a com a orientação maoísta correspondente.",
+      "answer": "A criação de zonas econômicas especiais abriu espaço a investimento estrangeiro e produção voltada ao mercado externo, afastando-se do modelo de controle estatal mais restritivo dos meios de produção.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "As Quatro Modernizações chinesas",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 11,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "As Quatro Modernizações chinesas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O contraste é econômico: a incorporação de mecanismos de mercado não correspondeu ao abandono do domínio político do Partido Comunista."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-historia-10",
+      "examSourceKey": "uerj-2010-exame-discursivo-historia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual a principal mudança da reforma partidária de 1979 e por que interessava à abertura conduzida pela ditadura?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Charge de O Globo sobre a trajetória dos partidos, setembro de 2009. Consulte o material na página 12 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Reforma partidária na abertura Qual a principal mudança da reforma partidária de 1979 e por que interessava à abertura conduzida pela ditadura?",
+      "answer": "O bipartidarismo deu lugar ao pluripartidarismo. A medida permitia dispersar a oposição reunida no MDB e ampliar a capacidade governista de controlar o ritmo da transição.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e0fc22b8-f2d7-4f69-a2ba-90f665375122/prova.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Reforma partidária na abertura",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 12,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Reforma partidária na abertura",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma mudança que alargava formalmente a competição podia, ao mesmo tempo, integrar a estratégia de preservação de poder do regime."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/e04a5cd4-de38-4676-8b44-3501ad51fc2e/prova.pdf"
+      }
+    }
+  ]
+}

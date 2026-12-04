@@ -1,0 +1,314 @@
+{
+  "exam": {
+    "sourceKey": "uel-2025-segunda-fase-quimica",
+    "institutionSlug": "uel",
+    "year": 2025,
+    "phase": "2ª fase",
+    "booklet": "Química",
+    "title": "UEL · 2025 · 2ª fase · Química",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZiZTg0ZTg1OTE0ODNhNzIxNGNhYmE2MTk2MzI1YjRmNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZiZTg0ZTg1OTE0ODNhNzIxNGNhYmE2MTk2MzI1YjRmNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+    "questionCount": 3,
+    "metadata": {
+      "totalOriginal": 3,
+      "questionCount": 3,
+      "includedNumbers": [1, 2, 3],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+      "sourceSha256": "16351abf65b3567d75e2ae457fc3e757b641fcfe101b00e7d9e31ed65c9be02c",
+      "nativeCoverage": "Bloco disciplinar completo, com 3 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2025-segunda-fase-quimica--1",
+      "examSourceKey": "uel-2025-segunda-fase-quimica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma solução de Zn(NO₃)₂ tem concentração 0,30 mol/L. A 298 K, Kps do Zn(OH)₂ é 0,30 × 10⁻¹⁶ e pH + pOH = 14. Determine o pH no limiar de precipitação, desprezando variação de [Zn²⁺] até esse ponto."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Início da precipitação de Zn(OH)₂ Uma solução de Zn(NO₃)₂ tem concentração 0,30 mol/L. A 298 K, Kps do Zn(OH)₂ é 0,30 × 10⁻¹⁶ e pH + pOH = 14. Determine o pH no limiar de precipitação, desprezando variação de [Zn²⁺] até esse ponto.",
+      "answer": "A condição de saturação é [Zn²⁺][OH⁻]² = Kps. Dividir 0,30 × 10⁻¹⁶ por 0,30 dá [OH⁻]² = 10⁻¹⁶, portanto [OH⁻] = 10⁻⁸ mol/L. Assim pOH = 8 e pH = 6; elevar o pH além desse limiar favorece precipitação.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZiZTg0ZTg1OTE0ODNhNzIxNGNhYmE2MTk2MzI1YjRmNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Início da precipitação de Zn(OH)₂",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2025,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZiZTg0ZTg1OTE0ODNhNzIxNGNhYmE2MTk2MzI1YjRmNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Início da precipitação de Zn(OH)₂",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A condição de saturação é [Zn²⁺][OH⁻]² = Kps. Dividir 0,30 × 10⁻¹⁶ por 0,30 dá [OH⁻]² = 10⁻¹⁶, portanto [OH⁻] = 10⁻⁸ mol/L. Assim pOH = 8 e pH = 6; elevar o pH além desse limiar favorece precipitação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZiZTg0ZTg1OTE0ODNhNzIxNGNhYmE2MTk2MzI1YjRmNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2025-segunda-fase-quimica--2",
+      "examSourceKey": "uel-2025-segunda-fase-quimica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o diagrama de temperaturas de fusão do ácido dodecanoico, do octanoico e de sua mistura eutética na página 2."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique o estado físico das três amostras a 25 °C."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A mistura é adequada para extrair solutos fortemente polares de gasolina? Justifique."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ácidos graxos e mistura eutética Considere o diagrama de temperaturas de fusão do ácido dodecanoico, do octanoico e de sua mistura eutética na página 2. Identifique o estado físico das três amostras a 25 °C. A mistura é adequada para extrair solutos fortemente polares de gasolina? Justifique.",
+      "answer": "A 25 °C o ácido octanoico está líquido e o dodecanoico, sólido. A mistura eutética apresenta temperatura de fusão mais baixa que as dos componentes puros e está líquida nessa temperatura. As moléculas têm carboxila, mas longas cadeias hidrocarbonadas dão caráter predominantemente apolar ao conjunto. Não se espera boa seletividade para compostos fortemente polares numa fase também apolar; essa mistura é mais compatível com espécies pouco polares.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZiZTg0ZTg1OTE0ODNhNzIxNGNhYmE2MTk2MzI1YjRmNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Ácidos graxos e mistura eutética",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2025,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZiZTg0ZTg1OTE0ODNhNzIxNGNhYmE2MTk2MzI1YjRmNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "leitura de evidência visual",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ácidos graxos e mistura eutética",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A 25 °C o ácido octanoico está líquido e o dodecanoico, sólido. A mistura eutética apresenta temperatura de fusão mais baixa que as dos componentes puros e está líquida nessa temperatura."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As moléculas têm carboxila, mas longas cadeias hidrocarbonadas dão caráter predominantemente apolar ao conjunto. Não se espera boa seletividade para compostos fortemente polares numa fase também apolar; essa mistura é mais compatível com espécies pouco polares."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZiZTg0ZTg1OTE0ODNhNzIxNGNhYmE2MTk2MzI1YjRmNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2025-segunda-fase-quimica--3",
+      "examSourceKey": "uel-2025-segunda-fase-quimica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma seringa contém inicialmente 0,32 g de O₂ e 0,28 g de N₂. Depois da adição de O₂ produzido por uma planta, o gás ideal ocupa 0,500 L a 300 K e 1,20 atm. Use R = 0,082 L·atm/(mol·K), M(O₂) = 32 e M(N₂) = 28 g/mol."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a massa de O₂ produzida pela planta."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ache a contribuição desse oxigênio novo à pressão e ao volume parciais, sob as condições finais."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fotossíntese e composição de uma mistura gasosa Uma seringa contém inicialmente 0,32 g de O₂ e 0,28 g de N₂. Depois da adição de O₂ produzido por uma planta, o gás ideal ocupa 0,500 L a 300 K e 1,20 atm. Use R = 0,082 L·atm/(mol·K), M(O₂) = 32 e M(N₂) = 28 g/mol. Calcule a massa de O₂ produzida pela planta. Ache a contribuição desse oxigênio novo à pressão e ao volume parciais, sob as condições finais.",
+      "answer": "Inicialmente há 0,010 mol de cada gás. No fim, ntotal = 1,20 × 0,500/(0,082 × 300) ≈ 0,02439 mol. A planta acrescentou 0,00439 mol de O₂, ou aproximadamente 0,140 g. A contribuição à pressão é nRT/V ≈ 0,216 atm. A esse número de mols corresponde volume parcial nRT/P ≈ 0,090 L. Ambos se referem apenas ao O₂ acrescentado, não ao oxigênio que já estava na seringa.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZiZTg0ZTg1OTE0ODNhNzIxNGNhYmE2MTk2MzI1YjRmNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Fotossíntese e composição de uma mistura gasosa",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2025,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZiZTg0ZTg1OTE0ODNhNzIxNGNhYmE2MTk2MzI1YjRmNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Fotossíntese e composição de uma mistura gasosa",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Inicialmente há 0,010 mol de cada gás. No fim, ntotal = 1,20 × 0,500/(0,082 × 300) ≈ 0,02439 mol. A planta acrescentou 0,00439 mol de O₂, ou aproximadamente 0,140 g."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A contribuição à pressão é nRT/V ≈ 0,216 atm. A esse número de mols corresponde volume parcial nRT/P ≈ 0,090 L. Ambos se referem apenas ao O₂ acrescentado, não ao oxigênio que já estava na seringa."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZiZTg0ZTg1OTE0ODNhNzIxNGNhYmE2MTk2MzI1YjRmNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=3",
+        "sourcePage": 3
+      }
+    }
+  ]
+}

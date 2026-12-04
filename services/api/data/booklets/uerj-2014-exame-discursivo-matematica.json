@@ -1,0 +1,742 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2014-exame-discursivo-matematica",
+    "institutionSlug": "uerj",
+    "year": 2014,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UERJ 2014 · Exame Discursivo · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Matematica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Matematica.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "questionCount": 10,
+      "coverage": "Todas as dez questões numeradas do caderno, com redação independente, dados matemáticos preservados e resoluções do Atlas conferidas com o padrão da UERJ.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2014-discursivo-matematica-01",
+      "examSourceKey": "uerj-2014-exame-discursivo-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma campanha atribui um prêmio em gramas a partir de uma redução inteira de massa. Para uma redução de até 5 kg, concede 1 g por kg; de 6 a 10 kg, 2 g por kg; acima de 10 kg, 3 g por kg. A taxa da faixa vale para todos os quilogramas perdidos. Se o prêmio foi 16 g e a massa final é de 93 kg, qual era a inicial?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Taxa por faixa Uma campanha atribui um prêmio em gramas a partir de uma redução inteira de massa. Para uma redução de até 5 kg, concede 1 g por kg; de 6 a 10 kg, 2 g por kg; acima de 10 kg, 3 g por kg. A taxa da faixa vale para todos os quilogramas perdidos. Se o prêmio foi 16 g e a massa final é de 93 kg, qual era a inicial?",
+      "answer": "101 kg.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Matematica.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Taxa por faixa",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na primeira faixa, o prêmio máximo seria de 5 g. Na última, a menor perda inteira seria de 11 kg e renderia 33 g. Só a faixa intermediária comporta o prêmio dado."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A perda foi de \\(16/2=8\\) kg. Somando essa perda aos 93 kg finais, chegam-se a 101 kg iniciais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Taxa por faixa",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-matematica-02",
+      "examSourceKey": "uerj-2014-exame-discursivo-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um histograma de alturas tem classes de largura 0,10 m. Nas classes consecutivas de 1,60 a 1,70, de 1,70 a 1,80, de 1,80 a 1,90 e de 1,90 a 2,00 m, as frequências são 3, 9, 6 e 2. Localize a abscissa que divide a área desse histograma ao meio. Interpole dentro da respectiva barra."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Mediana em histograma Um histograma de alturas tem classes de largura 0,10 m. Nas classes consecutivas de 1,60 a 1,70, de 1,70 a 1,80, de 1,80 a 1,90 e de 1,90 a 2,00 m, as frequências são 3, 9, 6 e 2. Localize a abscissa que divide a área desse histograma ao meio. Interpole dentro da respectiva barra.",
+      "answer": "\\(16/9\\) m (aproximadamente 1,778 m).",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Matematica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Mediana em histograma",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A metade da área corresponde à metade das 20 observações. Até 1,70 m acumulam-se três. Faltam sete das nove observações representadas na segunda barra."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nessa barra a altura é constante. Avance sete nonos de 0,10 m a partir de 1,70 m: \\(1{,}70+0{,}10\\cdot 7/9=16/9\\) m."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Mediana em histograma",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-matematica-03",
+      "examSourceKey": "uerj-2014-exame-discursivo-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma turma tem 20 alunos, distribuídos por quatro faixas de altura com frequências 3, 9, 6 e 2. Constrói-se um gráfico de setores com ângulos proporcionais às frequências. Qual é o ângulo central do maior setor?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Frequência e ângulo central Uma turma tem 20 alunos, distribuídos por quatro faixas de altura com frequências 3, 9, 6 e 2. Constrói-se um gráfico de setores com ângulos proporcionais às frequências. Qual é o ângulo central do maior setor?",
+      "answer": "162°.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Matematica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Frequência e ângulo central",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A maior frequência é 9, logo seu setor representa \\(9/20\\) da volta."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Multiplicando essa fração por 360°, obtemos \\(9\\cdot18=162\\) graus."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Frequência e ângulo central",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-matematica-04",
+      "examSourceKey": "uerj-2014-exame-discursivo-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um preço foi reduzido em 10% duas vezes, sempre sobre o valor que acabava de ser obtido. Por fim, subtraíram-se R$ 100,00 e o preço chegou a R$ 710,00. Qual era o preço inicial?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Desfazer três descontos Um preço foi reduzido em 10% duas vezes, sempre sobre o valor que acabava de ser obtido. Por fim, subtraíram-se R$ 100,00 e o preço chegou a R$ 710,00. Qual era o preço inicial?",
+      "answer": "R$ 1.000,00.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Desfazer três descontos",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Antes do desconto em reais, o preço era \\(710+100=810\\). Esse montante representa \\(0{,}9^2=0{,}81\\) do valor inicial."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Divida 810 por 0,81 para obter 1.000 reais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Desfazer três descontos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-matematica-05",
+      "examSourceKey": "uerj-2014-exame-discursivo-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escrevem-se os inteiros não negativos em matrizes \\(A_1,A_2,\\dots\\) de ordem 4, preenchendo as linhas da esquerda para a direita. Assim, \\(A_1\\) contém de 0 a 15 e \\(A_2\\), de 16 a 31. Qual o índice da matriz que contém 75432 e quais são a linha e a coluna desse termo? Linhas e colunas começam em 1."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Endereço de um termo em matrizes Escrevem-se os inteiros não negativos em matrizes \\(A_1,A_2,\\dots\\) de ordem 4, preenchendo as linhas da esquerda para a direita. Assim, \\(A_1\\) contém de 0 a 15 e \\(A_2\\), de 16 a 31. Qual o índice da matriz que contém 75432 e quais são a linha e a coluna desse termo? Linhas e colunas começam em 1.",
+      "answer": "\\(n=4715,\\ i=3,\\ j=1\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Matematica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Endereço de um termo em matrizes",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada matriz consome 16 inteiros. Como \\(75\\,432=16\\cdot4\\,714+8\\), são puladas 4.714 matrizes completas. O termo está na seguinte."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O resto 8 é a posição contada a partir de zero dentro dela. Duas linhas completas ocupam os deslocamentos de 0 a 7; o deslocamento 8 abre a terceira linha, na coluna 1."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Endereço de um termo em matrizes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-matematica-06",
+      "examSourceKey": "uerj-2014-exame-discursivo-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No instante inicial, A contém 720 L e B contém 60 L. A perde 10 L por hora, enquanto B recebe 12 L por hora. Após quantas horas os volumes serão iguais?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Encontro entre dois volumes No instante inicial, A contém 720 L e B contém 60 L. A perde 10 L por hora, enquanto B recebe 12 L por hora. Após quantas horas os volumes serão iguais?",
+      "answer": "30 horas.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Matematica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Encontro entre dois volumes",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 6,
+        "sourcePage": 8,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença inicial é de 660 L. Em uma hora ela diminui \\(10+12=22\\) L, pois os volumes se aproximam em sentidos opostos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O encontro ocorre após \\(660/22=30\\) horas. Os dois reservatórios terão 420 L."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Encontro entre dois volumes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-matematica-07",
+      "examSourceKey": "uerj-2014-exame-discursivo-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para \\(P(x)=2x^3-6x^2+3x+2\\), o gráfico intercepta o eixo horizontal em \\(x=2\\) e em outras duas abscissas. Determine todos os reais para os quais \\(P(x)>0\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Sinal de um polinômio cúbico Para \\(P(x)=2x^3-6x^2+3x+2\\), o gráfico intercepta o eixo horizontal em \\(x=2\\) e em outras duas abscissas. Determine todos os reais para os quais \\(P(x)>0\\).",
+      "answer": "\\(\\left((1-\\sqrt3)/2,(1+\\sqrt3)/2\\right)\\cup(2,+\\infty)\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Matematica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Sinal de um polinômio cúbico",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 7,
+        "sourcePage": 9,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Façamos a divisão pelo fator já identificado: \\(P(x)=(x-2)(2x^2-2x-1)\\). As raízes do segundo fator são \\((1-\\sqrt3)/2\\) e \\((1+\\sqrt3)/2\\), ambas menores que 2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As três raízes são simples. À direita de 2 o sinal é positivo e ele se alterna a cada raiz atravessada. Resultam o intervalo entre as duas raízes menores e o intervalo acima de 2, sempre sem as extremidades."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Sinal de um polinômio cúbico",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-matematica-08",
+      "examSourceKey": "uerj-2014-exame-discursivo-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um sorteio apresenta exatamente um entre três resultados, I, II e III. As probabilidades satisfazem \\(p_{II}=3p_I\\) e \\(p_{III}=2p_{II}\\). Em duas realizações independentes, qual a probabilidade de obter I em ambas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dois resultados independentes Um sorteio apresenta exatamente um entre três resultados, I, II e III. As probabilidades satisfazem \\(p_{II}=3p_I\\) e \\(p_{III}=2p_{II}\\). Em duas realizações independentes, qual a probabilidade de obter I em ambas?",
+      "answer": "1%.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Matematica.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Dois resultados independentes",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 8,
+        "sourcePage": 10,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As probabilidades são proporcionais a 1, 3 e 6. Como sua soma é 1, o primeiro resultado tem probabilidade \\(1/(1+3+6)=1/10\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nas duas realizações independentes, a probabilidade conjunta é \\((1/10)^2=1/100\\), ou 1%."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Dois resultados independentes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-matematica-09",
+      "examSourceKey": "uerj-2014-exame-discursivo-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma circunferência em coordenadas dadas em decímetros tem centro na origem e raio 2. De \\(P=(0,-1)\\) partem duas semirretas, uma passando por \\((1,0)\\) e a outra por \\((-1,0)\\). Elas chegam à circunferência em J e K, respectivamente. Determine JK."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Comprimento de corda por simetria Uma circunferência em coordenadas dadas em decímetros tem centro na origem e raio 2. De \\(P=(0,-1)\\) partem duas semirretas, uma passando por \\((1,0)\\) e a outra por \\((-1,0)\\). Elas chegam à circunferência em J e K, respectivamente. Determine JK.",
+      "answer": "\\(1+\\sqrt7\\) dm.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Matematica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Comprimento de corda por simetria",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 9,
+        "sourcePage": 11,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "J pertence à reta \\(y=x-1\\) e à circunferência \\(x^2+y^2=4\\). Substitua para obter \\(2x^2-2x-3=0\\). Na semirreta de interesse, \\(x_J=(1+\\sqrt7)/2\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A outra semirreta é a reflexão da primeira no eixo vertical; a circunferência também é simétrica. Os dois pontos têm a mesma altura e abscissas opostas. Portanto \\(JK=2x_J=1+\\sqrt7\\) dm."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Comprimento de corda por simetria",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-matematica-10",
+      "examSourceKey": "uerj-2014-exame-discursivo-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "São fixos \\(C=(0,1)\\), \\(A=(1,0)\\) e \\(B=(2,1)\\). Um ponto P avança de C a A enquanto Q avança de A a B, de modo que \\(x_P=y_Q\\) o tempo todo. Qual a maior área de PAQ?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área máxima de um triângulo móvel São fixos \\(C=(0,1)\\), \\(A=(1,0)\\) e \\(B=(2,1)\\). Um ponto P avança de C a A enquanto Q avança de A a B, de modo que \\(x_P=y_Q\\) o tempo todo. Qual a maior área de PAQ?",
+      "answer": "\\(1/4\\) unidade de área.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Matematica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Área máxima de um triângulo móvel",
+        "institution": "UERJ",
+        "edition": 2014,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 10,
+        "sourcePage": 12,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Chame \\(x_P=y_Q=t\\), com \\(0\\le t\\le1\\). Nas duas retas dos segmentos, obtemos \\(P=(t,1-t)\\) e \\(Q=(1+t,t)\\). Os catetos AP e AQ são perpendiculares e medem \\(\\sqrt2(1-t)\\) e \\(\\sqrt2t\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A área é \\(t(1-t)=1/4-(t-1/2)^2\\). O máximo de 1/4 ocorre em \\(t=1/2\\), um ponto permitido."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Área máxima de um triângulo móvel",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "exam": {
+    "sourceKey": "uem-pas-2023-etapa-1",
+    "institutionSlug": "uem",
+    "year": 2023,
+    "phase": "Etapa 1",
+    "booklet": "Etapa 1 · Gabarito 1",
+    "title": "PAS/UEM 2023 · Etapa 1 · Gabarito 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/pas23/E1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/pas23/pasdef.pdf",
+    "questionCount": 1,
+    "metadata": {
+      "totalOriginal": 40,
+      "originalQuestionCount": 40,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito Definitivo",
+      "sourceIndexUrl": "https://cvu.uem.br/provas-gabaritos.html",
+      "sourceSha256": "979184a107fa8e2e8c999519da6566fa9b5ad23847ef02ffcbabee07a2f4ca61",
+      "includedNumbers": [
+        8
+      ]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-pas-2023-etapa-1--8",
+      "examSourceKey": "uem-pas-2023-etapa-1",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uem.br/provas/pas23/E1.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "O sociólogo Norbert Elias foi um dos grandes estudiosos da relação entre o eu e os outros. Acerca dessa relação proposta por ele, assinale o que for correto. A formação da individualidade é resultado de um longo processo que teve início nos primórdios da civilização. O processo de individualização teve um retrocesso a partir do Renascimento. O processo de formação da individualidade surge na relação com o outro. Para Elias, a individualidade é uma característica da modernidade. Segundo Elias, o ser humano adquire maior consciência de si na medida em que a sociedade se torna mais complexa.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para Norbert Elias, o indivíduo se forma em redes de interdependência. As proposições 01 e 04 destacam a duração histórica desse processo e a relação com os outros. Os itens 08 e 16 identificam a intensificação da individualização e da consciência de si nas sociedades modernas mais diferenciadas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O item 02 inverte a direção do processo ao apresentar o período posterior ao Renascimento como retrocesso geral da individualização."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 01 + 04 + 08 + 16 = 29."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Definitivo",
+        "sourceUrl": "https://www.vestibular.uem.br/provas/pas23/pasdef.pdf",
+        "sourcePage": 1
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "O sociólogo Norbert Elias foi um dos grandes estudiosos da relação entre o eu e os outros. Acerca dessa relação proposta por ele, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A formação da individualidade é resultado de um longo processo que teve início nos primórdios da civilização."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O processo de individualização teve um retrocesso a partir do Renascimento."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O processo de formação da individualidade surge na relação com o outro."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para Elias, a individualidade é uma característica da modernidade."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Segundo Elias, o ser humano adquire maior consciência de si na medida em que a sociedade se torna mais complexa."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "29 (01 + 04 + 08 + 16)."
+    }
+  ]
+}

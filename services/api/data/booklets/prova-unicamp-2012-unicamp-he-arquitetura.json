@@ -1,0 +1,372 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2012-unicamp-he-arquitetura",
+    "institutionSlug": "unicamp",
+    "year": 2012,
+    "phase": "Habilidades específicas",
+    "booklet": "Arquitetura",
+    "kind": "vestibular",
+    "title": "Unicamp · 2012 · Habilidades específicas · Arquitetura",
+    "sourceUrl": "https://www.comvest.unicamp.br/vest2012/F2/provas/he/arquitetura2012.pdf",
+    "answerUrl": null,
+    "questionCount": 5,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2012-unicamp-he-arquitetura",
+      "label": "Habilidades específicas · Arquitetura",
+      "aliases": [],
+      "wholeOnly": false,
+      "officialArchive": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2012/1a-fase-2a-fase-habilidades-especificas-2012/",
+      "pageCount": 3,
+      "totalOriginal": 5,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2012/",
+      "questionCount": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2012-unicamp-he-arquitetura--1",
+      "examSourceKey": "prova-unicamp-2012-unicamp-he-arquitetura",
+      "number": 1,
+      "code": "1.1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura mostra como encaixar cinco peças de três formatos. Represente o conjunto montado do lado oposto, à mesma altura de observação. Mostre as divisões entre peças, dispensando os pinos."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 1."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Montagem vista do lado oposto A figura mostra como encaixar cinco peças de três formatos. Represente o conjunto montado do lado oposto, à mesma altura de observação. Mostre as divisões entre peças, dispensando os pinos.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2012/F2/provas/he/arquitetura2012.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2012/",
+        "originalLabel": "1.1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "1",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Montagem vista do lado oposto",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Assente primeiro as peças de baixo nos lugares indicados pelas sombras. As linhas interrompidas ligam cada peça suspensa ao seu apoio, portanto o intervalo entre ambos desaparece depois da montagem. Para trocar o ponto de vista, gire o conjunto meio giro sobre o plano. O que estava à frente fica ao fundo e o observador continua vendo os topos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2012-unicamp-he-arquitetura--2",
+      "examSourceKey": "prova-unicamp-2012-unicamp-he-arquitetura",
+      "number": 2,
+      "code": "1.2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Transforme as cinco vistas do enunciado em uma perspectiva vista de cima. Os blocos têm altura igual. Represente suas juntas e omita os pinos."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Reconstrução a partir de cinco projeções Transforme as cinco vistas do enunciado em uma perspectiva vista de cima. Os blocos têm altura igual. Represente suas juntas e omita os pinos.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2012/F2/provas/he/arquitetura2012.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2012/",
+        "originalLabel": "1.2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Reconstrução a partir de cinco projeções",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Desenhe na planta a posição de cada junta visível no topo. Sobreponha a silhueta frontal a cada coluna de posições e as laterais a cada fileira. A interseção informa os níveis que cada pilha pode ocupar. A vista posterior distingue juntas da mesma coluna que a frente encobre. Desenhe em perspectiva a partir dessa planta anotada, apagando apenas as arestas ocultas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2012-unicamp-he-arquitetura--3",
+      "examSourceKey": "prova-unicamp-2012-unicamp-he-arquitetura",
+      "number": 3,
+      "code": "1.3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Complete com blocos vermelhos de 2×2, 4×2 ou 1×4 as lacunas das três bases brancas de 6×6 módulos. Empilhe as camadas na ordem indicada. Remova as peças brancas e represente o restante de duas perspectivas que mostrem pares diferentes de faces laterais."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O volume que sobra entre as peças Complete com blocos vermelhos de 2×2, 4×2 ou 1×4 as lacunas das três bases brancas de 6×6 módulos. Empilhe as camadas na ordem indicada. Remova as peças brancas e represente o restante de duas perspectivas que mostrem pares diferentes de faces laterais.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2012/F2/provas/he/arquitetura2012.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2012/",
+        "originalLabel": "1.3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["argumentação em perspectivas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O volume que sobra entre as peças",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Copie os três quadriculados com os mesmos cantos de referência. Em cada um, pinte apenas o complemento das peças brancas e subdivida essa área nos retângulos permitidos. O primeiro quadriculado dá o piso da montagem, o segundo a camada intermediária e o terceiro a superior."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em cada perspectiva desenhe primeiro as peças vermelhas posteriores e sobreponha as dianteiras. Os vazios são parte do resultado: preencher com vermelho a projeção inteira das camadas ocultaria os recortes deixados pela retirada das peças brancas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2012-unicamp-he-arquitetura--4",
+      "examSourceKey": "prova-unicamp-2012-unicamp-he-arquitetura",
+      "number": 4,
+      "code": "2.0",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Comece pela imagem do casal chegando à cidade. Continue a história em uma folha A3 com quatro a nove quadros em grafite, usando mudanças de ponto de vista para construir o percurso."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A chegada à cidade em sequência Comece pela imagem do casal chegando à cidade. Continue a história em uma folha A3 com quatro a nove quadros em grafite, usando mudanças de ponto de vista para construir o percurso.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2012/F2/provas/he/arquitetura2012.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2012/",
+        "originalLabel": "2.0",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A chegada à cidade em sequência",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em cinco quadros, o casal pode sair do panorama inicial, entrar numa rua estreita, passar sob uma marquise e chegar a uma praça aberta. Faça reaparecer uma torre que no primeiro quadro é minúscula e no último já está próxima. A faixa escura sob a marquise prepara a abertura luminosa da praça. A marca que se repete torna a sequência um percurso reconhecível."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2012-unicamp-he-arquitetura--5",
+      "examSourceKey": "prova-unicamp-2012-unicamp-he-arquitetura",
+      "number": 5,
+      "code": "3.0",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Inspirando-se no transatlântico de E la nave va, crie em cores um corte longitudinal à mão livre que revele áreas externas e internas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma viagem vista pelo corte do navio Inspirando-se no transatlântico de E la nave va, crie em cores um corte longitudinal à mão livre que revele áreas externas e internas.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2012/F2/provas/he/arquitetura2012.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2012/",
+        "originalLabel": "3.0",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma viagem vista pelo corte do navio",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Abra o casco imaginariamente da proa à popa. Desenhe o salão dos cantores sobre a sala de máquinas e os porões embaixo da linha d’água. As escadas conectam os níveis, e figuras de mesmo tamanho relativo tornam a altura de cada convés legível. Uma cor escura contínua nas paredes interceptadas pelo corte distingue a espessura do casco dos objetos que se veem ao fundo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "exam": {
+    "slug": "espcex-2022-2o-dia-modelo-d",
+    "sourceKey": "espcex-2022-2o-dia-modelo-d",
+    "institutionSlug": "espcex",
+    "year": 2022,
+    "edition": "2022/2023",
+    "phase": "2º dia",
+    "booklet": "Modelo D",
+    "title": "EsPCEx 2022/2023 · 2º dia · Modelo D",
+    "kind": "vestibular",
+    "sourceUrl": "https://hdocurso.com.br/cursos-preparatorios-militares/preparatorio-espcex/2022/provas/2022%20PROVA%20DIA%202%20MODELO%20D.pdf",
+    "answerUrl": "https://hdocurso.com.br/cursos-preparatorios-militares/preparatorio-espcex/2022/gabarito/2022-gabarito-2-dia-de-prova.pdf",
+    "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+    "yearType": "concurso",
+    "admissionYear": 2023,
+    "metadata": {
+      "originalQuestionCount": 56,
+      "coverage": "Três questões originais de matemática confrontadas com materiais do usuário e gabarito do modelo D.",
+      "officialArchiveStatus": "O índice da EsPCEx aponta para Provas2022.zip (HTTP 404 em 2/12/2026). Os espelhos HDO e Cursos Azambuja fornecem exemplares idênticos da prova, com SHA-256 registrado.",
+      "includedNumbers": [3, 13, 18]
+    },
+    "questionCount": 3
+  },
+  "questions": [
+    {
+      "sourceKey": "espcex-2022-2o-dia-modelo-d--3",
+      "examSourceKey": "espcex-2022-2o-dia-modelo-d",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A largura \\(MN\\) e a medida \\(IL\\) (distância do pênalti ao gol) são, respectivamente, iguais a"
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Utilize os dados da figura abaixo para responder às questões 3 e 4."
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/15f4b95d64cc0cf857169be4.webp",
+            "alt": "Campo de futebol com a hipérbole h, a circunferência j e os pontos B, R, A, S, I, L, M e N indicados."
+          }
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dados:"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "\\(BL\\) é um segmento horizontal e \\(A\\) é o seu ponto médio."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O campo tem comprimento \\(BL=118\\,\\mathrm m\\) e largura \\(MN\\)."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Os segmentos \\(RS\\) e \\(MN\\) são, respectivamente, os eixos real e imaginário da hipérbole \\(h\\), dada pela equação:"
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "\\frac{x^2}{1600}-\\frac{y^2}{900}=1"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O ponto \\(I\\), usado para o pênalti, é um dos focos dessa hipérbole."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "\\(R\\) e \\(S\\) são vértices (extremidades do eixo real) da hipérbole \\(h\\)."
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "60m e 9m."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "60m e 10m."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "80m e 9m."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "80m e 10m."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "80m e 19m."
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://hdocurso.com.br/cursos-preparatorios-militares/preparatorio-espcex/2022/provas/2022%20PROVA%20DIA%202%20MODELO%20D.pdf",
+      "page": 3,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Largura do campo e distância entre o foco e o gol",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na equação da hipérbole, os denominadores são os quadrados dos semieixos. O semieixo real é \\(a=40\\,\\mathrm m\\), e o imaginário é \\(b=30\\,\\mathrm m\\). A largura do campo corresponde ao eixo imaginário inteiro, logo \\(MN=2b=60\\,\\mathrm m\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A distância do centro \\(A\\) ao foco \\(I\\) é \\(c\\). Numa hipérbole, \\(c^2=a^2+b^2\\)."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "AI=\\sqrt{40^2+30^2}=50\\,\\mathrm m."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como \\(A\\) é o ponto médio do comprimento de 118 m, \\(AL=59\\,\\mathrm m\\). O foco está entre o centro e o gol. Portanto, \\(IL=AL-AI=59-50=9\\,\\mathrm m\\). Alternativa A."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESPCEX · gabarito definitivo",
+        "sourceUrl": "https://hdocurso.com.br/cursos-preparatorios-militares/preparatorio-espcex/2022/gabarito/2022-gabarito-2-dia-de-prova.pdf",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 3,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "A",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "A largura \\(MN\\) e a medida \\(IL\\) (distância do pênalti ao gol) são, respectivamente, iguais a"
+    },
+    {
+      "sourceKey": "espcex-2022-2o-dia-modelo-d--13",
+      "examSourceKey": "espcex-2022-2o-dia-modelo-d",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um polígono regular tem 36 diagonais passando pelo seu centro. Cada ângulo interno desse polígono mede"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "350º."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "180º."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "175º."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "170º."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "72º."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://hdocurso.com.br/cursos-preparatorios-militares/preparatorio-espcex/2022/provas/2022%20PROVA%20DIA%202%20MODELO%20D.pdf",
+      "page": 8,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Quantos vértices são extremos das diagonais centrais?",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma diagonal que passa pelo centro une dois vértices diametralmente opostos. Cada vértice possui exatamente um oposto e, por isso, pertence a uma única dessas diagonais. Assim, as 36 diagonais centrais correspondem a \\(n=2\\cdot36=72\\) vértices."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ângulo externo de um polígono regular com \\(n\\) lados mede \\(360^\\circ/n\\). O ângulo interno é seu suplementar."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "\\theta=180^\\circ-\\frac{360^\\circ}{72}=180^\\circ-5^\\circ=175^\\circ."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A resposta é a alternativa C."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESPCEX · gabarito definitivo",
+        "sourceUrl": "https://hdocurso.com.br/cursos-preparatorios-militares/preparatorio-espcex/2022/gabarito/2022-gabarito-2-dia-de-prova.pdf",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 13,
+        "sourcePage": 8,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "C",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil"
+        }
+      },
+      "searchText": "Um polígono regular tem 36 diagonais passando pelo seu centro. Cada ângulo interno desse polígono mede"
+    },
+    {
+      "sourceKey": "espcex-2022-2o-dia-modelo-d--18",
+      "examSourceKey": "espcex-2022-2o-dia-modelo-d",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dado o polinômio \\(p(x)=(m+39)x+x^3-36-14x^2\\) e sabendo-se que 1 é uma raiz de \\(p(x)\\), é correto afirmar que as outras duas raízes de \\(p(x)\\) são números"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "inteiros primos."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "irracionais."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "inteiros quadrados perfeitos."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "inteiros cubos perfeitos."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "inteiros múltiplos de 5."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://hdocurso.com.br/cursos-preparatorios-militares/preparatorio-espcex/2022/provas/2022%20PROVA%20DIA%202%20MODELO%20D.pdf",
+      "page": 10,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Use a raiz conhecida para obter o fator quadrático",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como \\(p(1)=0\\), substitua \\(x=1\\) para determinar o parâmetro."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "p(1)=m+39+1-36-14=m-10=0\\quad\\Longrightarrow\\quad m=10."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Reordenando os termos, fica \\(p(x)=x^3-14x^2+49x-36\\). A raiz conhecida fornece o fator \\(x-1\\)."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "p(x)=(x-1)(x^2-13x+36)=(x-1)(x-4)(x-9)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As outras raízes são \\(4=2^2\\) e \\(9=3^2\\), dois quadrados perfeitos. Alternativa C."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESPCEX · gabarito definitivo",
+        "sourceUrl": "https://hdocurso.com.br/cursos-preparatorios-militares/preparatorio-espcex/2022/gabarito/2022-gabarito-2-dia-de-prova.pdf",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 18,
+        "sourcePage": 10,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "C",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "Dado o polinômio \\(p(x)=(m+39)x+x^3-36-14x^2\\) e sabendo-se que 1 é uma raiz de \\(p(x)\\), é correto afirmar que as outras duas raízes de \\(p(x)\\) são números"
+    }
+  ]
+}

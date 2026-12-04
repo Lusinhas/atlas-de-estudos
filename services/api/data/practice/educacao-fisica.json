@@ -1,0 +1,1929 @@
+{
+  "entries": {
+    "ef-00f565abca1f0ce": {
+      "sourceKey": "prova-enem-2010-regular-d2-c7-padrao--120",
+      "focus": "Corrigir a anotação",
+      "prompt": "Uma planilha fez a ordem avançar de B para C após um ponto do time que já estava sacando. Qual erro deve ser corrigido no modelo de rodízio?",
+      "method": "Marque cada recuperação de saque antes de avançar a ordem.",
+      "steps": [
+        "O evento registrado aumentou o placar.",
+        "O direito de saque continuou com o mesmo time."
+      ],
+      "answer": "Manter B no saque e avançar somente quando o time recuperar o saque.",
+      "board": "Enem",
+      "year": 2010,
+      "number": 120
+    },
+    "ef-05ebd780c8aecdf": {
+      "sourceKey": "unesp-2017-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--64",
+      "focus": "Dois apoios, posições diferentes",
+      "prompt": "Dois estudantes têm quatro pontos de contato com o chão. Um os concentra em uma área estreita e outro os afasta. É correto concluir que têm a mesma estabilidade?",
+      "method": "Localize os pontos de apoio e a projeção do centro de massa.",
+      "steps": [
+        "O número de contatos é igual, mas não define a área e o formato da base.",
+        "A margem depende também da projeção do centro de massa."
+      ],
+      "answer": "Não. É preciso conhecer a geometria desses contatos.",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 64
+    },
+    "ef-08460460dbf973e": {
+      "sourceKey": "famema-2024-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--11",
+      "focus": "Regra para ampliar participação",
+      "prompt": "A turma exige que todos toquem na bola antes de marcar. Uma colega recebe sempre um passe sem possibilidade de escolher o lance seguinte. Ela já está participando das decisões?",
+      "method": "Examine quem pode participar e quem pode decidir.",
+      "steps": [
+        "O toque obrigatório atende à regra formal.",
+        "Para verificar participação, é preciso saber se ela consegue escolher entre ações relevantes."
+      ],
+      "answer": "Não necessariamente. Conte também decisões tomadas em situações reais.",
+      "board": "FAMEMA",
+      "year": 2024,
+      "number": 11
+    },
+    "ef-0dbf74bc1378155": {
+      "sourceKey": "unesp-2024-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--55",
+      "focus": "Acesso e desafio",
+      "prompt": "Uma escola quer incluir participantes com diferentes níveis de visão. Ela mantém o guizo e as marcas táteis e padroniza as vendas. Qual desafio continua presente?",
+      "method": "Identifique as pistas perceptivas necessárias ao jogo.",
+      "steps": [
+        "A adaptação torna as condições de percepção comparáveis.",
+        "Ainda é preciso localizar o som, orientar o corpo e coordenar a defesa."
+      ],
+      "answer": "O desafio técnico continua sendo resolver o jogo com informação auditiva e tátil.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 55
+    },
+    "ef-1160c9ef632c2b3": {
+      "sourceKey": "famema-2024-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--11",
+      "focus": "O que a preferência não explica",
+      "prompt": "Numa pesquisa escolar, poucas meninas escolhem futsal. O professor conclui que elas não se interessam pelo jogo. Que informação falta antes dessa conclusão?",
+      "method": "Distinga presença, condições de acesso e poder de decisão.",
+      "steps": [
+        "A preferência observada pode refletir o acesso anterior, os horários e a acolhida.",
+        "Compare oportunidades e ouça as estudantes."
+      ],
+      "answer": "Verificar as condições de participação e as experiências anteriores.",
+      "board": "FAMEMA",
+      "year": 2024,
+      "number": 11
+    },
+    "ef-1649d33d8e4eeb3": {
+      "sourceKey": "prova-fuvest-2026-1a-fase-caderno-v1--10",
+      "focus": "Memória e autoria",
+      "prompt": "Um folheto usa uma pintura sobre capoeira como se fosse fotografia de todas as rodas brasileiras. O que uma leitura crítica deve identificar?",
+      "method": "Observe como o saber circula entre quem ensina e quem participa.",
+      "steps": [
+        "A pintura tem autora, data e escolhas de representação.",
+        "Outros grupos podem organizar suas rodas de modos diferentes."
+      ],
+      "answer": "Situar a obra e confrontar sua representação com relatos de praticantes.",
+      "board": "Fuvest",
+      "year": 2026,
+      "number": 10
+    },
+    "ef-1685e82cc4f6652": {
+      "sourceKey": "unesp-2017-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--64",
+      "focus": "O mesmo peso, outro braço",
+      "prompt": "Duas pessoas sustentam cargas iguais com os cotovelos a 90°. Uma segura a carga mais longe do cotovelo. De quem se exige maior momento muscular?",
+      "method": "Identifique forças, apoios e movimentos envolvidos.",
+      "steps": [
+        "O torque externo aumenta com a distância perpendicular entre a carga e o eixo.",
+        "O torque muscular precisa compensá-lo para manter a postura."
+      ],
+      "answer": "Da pessoa cuja carga está mais distante do cotovelo.",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 64
+    },
+    "ef-178fa809aadbdf7": {
+      "sourceKey": "unesp-2017-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--64",
+      "focus": "Linha da carga",
+      "prompt": "Em pé, uma aluna aproxima uma mochila do tronco sem mudar sua massa. O que tende a acontecer com o momento exercido pela mochila sobre as articulações que sustentam a postura?",
+      "method": "Identifique forças, apoios e movimentos envolvidos.",
+      "steps": [
+        "O peso é o mesmo.",
+        "Aproximar a linha de ação do peso reduz seu braço de alavanca."
+      ],
+      "answer": "Diminui o torque externo a compensar.",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 64
+    },
+    "ef-189e634a2e00108": {
+      "sourceKey": "famerp-2010-1-fase-unicamp-comvest-questoes-discursivas-discursiva--6",
+      "focus": "Teste de localização",
+      "prompt": "Uma turma deseja saber se o ruído afeta a identificação da direção de uma bola sonora. No teste ruidoso, também troca a bola e a distância. Como melhorar o desenho?",
+      "method": "Identifique as pistas perceptivas necessárias ao jogo.",
+      "steps": [
+        "Bola e distância também alteram o sinal percebido.",
+        "Repita trajetos equivalentes com a mesma bola, mudando apenas o ruído."
+      ],
+      "answer": "Separar o efeito do ruído dos efeitos da bola e da distância.",
+      "board": "FAMERP",
+      "year": 2010,
+      "number": 6
+    },
+    "ef-1ade9527acef83b": {
+      "sourceKey": "unesp-2024-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--55",
+      "focus": "Cobertura de uma campeã",
+      "prompt": "Uma reportagem sobre uma campeã paralímpica descreve apenas sua biografia e omite o tempo, a técnica e a prova. Que alteração reconheceria melhor seu trabalho esportivo?",
+      "method": "Distinga presença, condições de acesso e poder de decisão.",
+      "steps": [
+        "História pessoal pode contextualizar.",
+        "Mas o resultado esportivo se entende também pelos critérios da prova e pela preparação."
+      ],
+      "answer": "Apresentar a prova, os dados de desempenho e a análise da própria atleta.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 55
+    },
+    "ef-1ca9311c3079eb7": {
+      "sourceKey": "prova-unicamp-2025-2a-fase-2o-dia-humanas-e-artes--4",
+      "focus": "Quem definiu o critério?",
+      "prompt": "Depois de crescer a participação feminina entre duas edições olímpicas, um dirigente atribui o aumento a uma consulta às atletas. Que evidência ligaria a consulta à mudança?",
+      "method": "Distinga presença, condições de acesso e poder de decisão.",
+      "steps": [
+        "O número final registra o efeito observado.",
+        "As atas e os critérios de seleção mostram se propostas das atletas alteraram as vagas ou a convocação."
+      ],
+      "answer": "Uma proposta identificável das atletas incorporada ao critério efetivamente usado.",
+      "board": "Unicamp",
+      "year": 2025,
+      "number": 4
+    },
+    "ef-1d809a84b624bca": {
+      "sourceKey": "prova-enem-2010-regular-d2-c7-padrao--120",
+      "focus": "Registro mínimo",
+      "prompt": "Uma tabela anota quem fez cada ponto, mas omite o sacador inicial. Em que situação essa omissão muda a conclusão sobre o primeiro rodízio?",
+      "method": "Marque cada recuperação de saque antes de avançar a ordem.",
+      "steps": [
+        "Se o vencedor do primeiro ponto começou recebendo, ele rodou.",
+        "Se começou sacando, conservou a posição."
+      ],
+      "answer": "É preciso conhecer a posse inicial para interpretar o primeiro ponto.",
+      "board": "Enem",
+      "year": 2010,
+      "number": 120
+    },
+    "ef-1e2898575e6fbc2": {
+      "sourceKey": "unesp-2022-2-fase-vestibular-regular-conhecimentos-especificos-objetiva--51",
+      "focus": "Quantas voltas cabem?",
+      "prompt": "Em um voo didático de 0,8 s, a atleta gira a 2,5 voltas por segundo durante todo o intervalo. Quantas voltas completa?",
+      "method": "Relacione a postura à distribuição de massa em torno do eixo.",
+      "steps": [
+        "Multiplique taxa por tempo: \\(2{,}5\\times0{,}8=2\\).",
+        "Esse cálculo supõe taxa constante."
+      ],
+      "answer": "Duas voltas.",
+      "board": "Unesp",
+      "year": 2022,
+      "number": 51
+    },
+    "ef-26bc28b79015cdb": {
+      "sourceKey": "unifesp-2012-prova-complementar-2-dia-conhecimentos-especificos-discursiva--16",
+      "focus": "Determinar o que melhorou",
+      "prompt": "Uma atleta reduz a chegada de 42 para 40 s mantendo a mesma classe, distância e estilo. Isso prova que sua força muscular aumentou?",
+      "method": "Compare os registros dentro de suas condições de prova.",
+      "steps": [
+        "O tempo mede o desempenho global.",
+        "Saída, virada, técnica e estratégia de ritmo também podem ter mudado."
+      ],
+      "answer": "A melhora do tempo é observável; sua causa exige outras medidas.",
+      "board": "Unifesp",
+      "year": 2012,
+      "number": 16
+    },
+    "ef-2891bc19947ec44": {
+      "sourceKey": "unesp-2024-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--55",
+      "focus": "O que a classificação informa",
+      "prompt": "Uma transmissão divulga apenas a classe da campeã e conclui que ela treinou menos que a segunda colocada. O dado sustenta a conclusão?",
+      "method": "Compare os registros dentro de suas condições de prova.",
+      "steps": [
+        "A classe organiza a disputa segundo critérios funcionais da modalidade.",
+        "Não é uma medida do volume de treino."
+      ],
+      "answer": "Não. Seriam necessários registros de preparação.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 55
+    },
+    "ef-2a26469f3996aa1": {
+      "sourceKey": "famerp-2017-etapa-unica-2-dia-conhecimentos-especificos-discursiva--2",
+      "focus": "Duas tarefas, duas demandas",
+      "prompt": "Uma prova dura dez segundos e outra exige manter ritmo por vinte minutos. Por que a mesma classificação de força máxima não ordena necessariamente os resultados?",
+      "method": "Identifique forças, apoios e movimentos envolvidos.",
+      "steps": [
+        "A duração muda a importância relativa de potência rápida e sustentação do esforço.",
+        "Técnica e eficiência também afetam os resultados."
+      ],
+      "answer": "O desempenho depende da demanda específica de cada prova.",
+      "board": "FAMERP",
+      "year": 2017,
+      "number": 2
+    },
+    "ef-2fe601e3c0c8594": {
+      "sourceKey": "unesp-2022-2-fase-vestibular-regular-conhecimentos-especificos-objetiva--51",
+      "focus": "Forma do corpo no giro",
+      "prompt": "Uma ginasta já está em rotação no ar. Ela aproxima os braços do tronco, com torque externo desprezível. O que acontece com a velocidade angular?",
+      "method": "Relacione a postura à distribuição de massa em torno do eixo.",
+      "steps": [
+        "A massa se aproxima do eixo e o momento de inércia diminui.",
+        "Para conservar \\(L=I\\omega\\), a velocidade angular aumenta."
+      ],
+      "answer": "O giro acelera.",
+      "board": "Unesp",
+      "year": 2022,
+      "number": 51
+    },
+    "ef-36be666d036a348": {
+      "sourceKey": "prova-unicamp-2025-2a-fase-2o-dia-humanas-e-artes--4",
+      "focus": "Maioria em duas listas",
+      "prompt": "Na lista de convocação há 31 mulheres e 29 homens. Na comissão que escolheu a delegação há três mulheres e sete homens. Que manchete os dados permitem sustentar?",
+      "method": "Distinga presença, condições de acesso e poder de decisão.",
+      "steps": [
+        "Compare as duas listas separadamente.",
+        "As mulheres são maioria entre os atletas, mas ocupam 30% dos lugares na comissão."
+      ],
+      "answer": "Há maioria feminina na delegação; ela não se repete na comissão de seleção.",
+      "board": "Unicamp",
+      "year": 2025,
+      "number": 4
+    },
+    "ef-390d14240f8565e": {
+      "sourceKey": "unesp-2011-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--16",
+      "focus": "Registrar o contexto",
+      "prompt": "Um arquivo guarda só a contagem dos passos de uma manifestação de roda. O que registrar junto para que outra turma compreenda seu sentido cultural?",
+      "method": "Observe como o saber circula entre quem ensina e quem participa.",
+      "steps": [
+        "Número e sequência ajudam a reproduzir uma forma.",
+        "Para interpretar seu significado, registre o canto, a ocasião da roda e quem ensina os passos."
+      ],
+      "answer": "Incluir som, situação de realização e relatos dos participantes.",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 16
+    },
+    "ef-399eb63652a49fa": {
+      "sourceKey": "prova-santa-casa-2020-1dia-especificos--5",
+      "focus": "Capacidade que limita a tarefa",
+      "prompt": "Uma ginasta completa uma elevação difícil, mas não mantém várias elevações leves durante um minuto. Qual capacidade a segunda tarefa evidencia melhor?",
+      "method": "Identifique forças, apoios e movimentos envolvidos.",
+      "steps": [
+        "A primeira exige vencer uma alta resistência uma vez.",
+        "A segunda exige sustentar movimentos repetidos ao longo do tempo."
+      ],
+      "answer": "Resistência muscular localizada.",
+      "board": "Santa Casa",
+      "year": 2020,
+      "number": 5
+    },
+    "ef-3a7894aacbb00fe": {
+      "sourceKey": "prova-santa-casa-2020-1dia-especificos--5",
+      "focus": "Tempo e potência",
+      "prompt": "Duas atletas elevam a mesma carga pela mesma altura. Lia leva 2 s e Ana, 4 s. Como se comparam o trabalho sobre a carga e a potência média?",
+      "method": "Identifique forças, apoios e movimentos envolvidos.",
+      "steps": [
+        "O ganho de energia potencial é igual nas duas elevações.",
+        "Como \\(P=W/\\Delta t\\), usar metade do tempo duplica a potência média."
+      ],
+      "answer": "Mesmo trabalho; Lia desenvolve o dobro da potência média.",
+      "board": "Santa Casa",
+      "year": 2020,
+      "number": 5
+    },
+    "ef-3b65b2b5a197fb9": {
+      "sourceKey": "unesp-2024-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--55",
+      "focus": "Quem fica invisível no total",
+      "prompt": "Um relatório apresenta apenas o aumento geral de mulheres no esporte. Que divisão dos dados permite avaliar se mulheres com deficiência tiveram a mesma ampliação de acesso?",
+      "method": "Distinga presença, condições de acesso e poder de decisão.",
+      "steps": [
+        "Um total pode aumentar mesmo quando um subgrupo permanece estável.",
+        "Separe modalidades, condições de acesso e grupos de praticantes com critérios consistentes."
+      ],
+      "answer": "Comparar séries específicas de participação, com o mesmo denominador.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 55
+    },
+    "ef-3dc19dd8a42bf0a": {
+      "sourceKey": "famerp-2016-etapa-unica-2-dia-conhecimentos-especificos-discursiva--16",
+      "focus": "Regra da parcial",
+      "prompt": "Uma turma quer premiar a bola que percorreu o maior caminho antes de parar, mesmo longe do bolim. Essa regra mantém o desafio central da bocha?",
+      "method": "Identifique o objetivo que define o resultado da jogada.",
+      "steps": [
+        "Na bocha compara-se a posição final das bolas com o alvo.",
+        "Um caminho longo pode terminar muito longe dele."
+      ],
+      "answer": "Não. A nova regra mede percurso e deixa de premiar precisão final.",
+      "board": "FAMERP",
+      "year": 2016,
+      "number": 16
+    },
+    "ef-40c8181f7b9e74e": {
+      "sourceKey": "unesp-2011-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--56",
+      "focus": "Efeito da adaptação",
+      "prompt": "Duas turmas encurtaram a quadra. Uma distribuiu as recepções; a outra aglomerou os jogadores em torno da bola. Que conclusão os dois casos permitem?",
+      "method": "Examine quem pode participar e quem pode decidir.",
+      "steps": [
+        "A mudança física é a mesma.",
+        "A ocupação do espaço e as regras de circulação produziram efeitos diferentes."
+      ],
+      "answer": "Reduzir a quadra não é suficiente para garantir inclusão.",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 56
+    },
+    "ef-40cda141484ca73": {
+      "sourceKey": "unesp-2024-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--55",
+      "focus": "Desclassificação na planilha",
+      "prompt": "Uma planilha registra ausência de marca como 0 s e calcula a média do grupo. O que ocorre com a interpretação?",
+      "method": "Compare os registros dentro de suas condições de prova.",
+      "steps": [
+        "Zero segundo representaria completar a prova instantaneamente.",
+        "Uma ausência deve ser identificada fora dos tempos válidos."
+      ],
+      "answer": "Separar resultados sem marca antes de calcular a média.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 55
+    },
+    "ef-49488b88d5c844e": {
+      "sourceKey": "prova-enem-2020-1o-dia-caderno-1-azul-ingles--21",
+      "focus": "Aprender o passo da ciranda",
+      "prompt": "Numa ciranda, uma recém-chegada observa os pés da pessoa ao lado e entra no compasso do canto. Que aprendizagem está ocorrendo?",
+      "method": "Observe como o saber circula entre quem ensina e quem participa.",
+      "steps": [
+        "Ela relaciona ritmo e deslocamento por observação e participação.",
+        "O grupo oferece referência contínua para ajustar o passo."
+      ],
+      "answer": "Aprendizagem corporal e coletiva durante a própria roda.",
+      "board": "Enem",
+      "year": 2020,
+      "number": 21
+    },
+    "ef-49cdce9a995ea6b": {
+      "sourceKey": "prova-unicamp-2027-1a-fase-caderno-q-y--16",
+      "focus": "Quando a última jogada não muda o placar",
+      "prompt": "A melhor rival está a 20 cm; um lado já tem bolas a 5 e 15 cm. Uma nova bola desse lado para a 21 cm sem deslocar as demais. Qual é o efeito no placar?",
+      "method": "Compare as distâncias finais com a bola-alvo.",
+      "steps": [
+        "Somente as duas primeiras estão mais próximas que a melhor rival.",
+        "A nova bola fica fora desse conjunto."
+      ],
+      "answer": "O placar continua em dois pontos para o mesmo lado.",
+      "board": "Unicamp",
+      "year": 2027,
+      "number": 16
+    },
+    "ef-4b9f34f86d88812": {
+      "sourceKey": "unesp-2024-2-fase-meio-de-ano-linguagens-dia-2-discursiva--36",
+      "focus": "Orçamento e prioridade",
+      "prompt": "As equipes têm o mesmo número de atletas, mas uma recebe sistematicamente o último horário e menos viagens. Por que comparar só o tamanho dos elencos é insuficiente?",
+      "method": "Distinga presença, condições de acesso e poder de decisão.",
+      "steps": [
+        "O número de vagas não mede a qualidade das condições de treino.",
+        "Horário, deslocamento e orçamento influem nas possibilidades competitivas."
+      ],
+      "answer": "Avaliar também a distribuição de recursos e como essas escolhas são feitas.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 36
+    },
+    "ef-4f2ef4d22676056": {
+      "sourceKey": "prova-enem-2023-ppl-1o-dia-azul-ingles--13",
+      "focus": "Voz e entrada na roda",
+      "prompt": "Em uma ciranda, alguns acompanham o refrão antes de dominar os passos. Isso conta como participação cultural?",
+      "method": "Observe como o saber circula entre quem ensina e quem participa.",
+      "steps": [
+        "O canto sustenta a roda e aproxima o iniciante do repertório comum.",
+        "A participação não precisa começar pelo domínio de toda a sequência motora."
+      ],
+      "answer": "Sim. Cantar pode ser uma porta de entrada na prática.",
+      "board": "Enem",
+      "year": 2023,
+      "number": 13
+    },
+    "ef-528a278cc5cb5ef": {
+      "sourceKey": "unesp-2017-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--64",
+      "focus": "Contato externo",
+      "prompt": "Uma atleta gira no ar e depois apoia uma mão no solo fora da linha do centro de massa. A conservação do momento angular vale nas duas etapas da mesma forma?",
+      "method": "Relacione a postura à distribuição de massa em torno do eixo.",
+      "steps": [
+        "No voo, o torque externo em torno do centro de massa costuma ser pequeno.",
+        "A força de contato fora desse centro pode produzir torque."
+      ],
+      "answer": "A etapa com contato exige reexaminar a hipótese de conservação.",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 64
+    },
+    "ef-52a9a56d06eb9b8": {
+      "sourceKey": "unifesp-2012-prova-complementar-2-dia-conhecimentos-especificos-discursiva--16",
+      "focus": "Escolher o denominador",
+      "prompt": "Uma final registra 6 de 8 nadadores melhorando o próprio tempo. Outra, 5 de 6. Qual teve a maior proporção de melhorias?",
+      "method": "Compare os registros dentro de suas condições de prova.",
+      "steps": [
+        "Converta as contagens em frações: \\(6/8=75\\%\\) e \\(5/6\\approx83{,}3\\%\\)."
+      ],
+      "answer": "A segunda final teve maior proporção.",
+      "board": "Unifesp",
+      "year": 2012,
+      "number": 16
+    },
+    "ef-54e34f64328a1e1": {
+      "sourceKey": "prova-enem-2010-regular-d2-c7-padrao--120",
+      "focus": "Sequência observável",
+      "prompt": "Um time começa recebendo e ganha três pontos seguidos. Quantas vezes avançou na ordem do saque, se vale a regra de rodar apenas ao recuperar o saque?",
+      "method": "Marque cada recuperação de saque antes de avançar a ordem.",
+      "steps": [
+        "No primeiro ponto o time passa de recebedor a sacador.",
+        "Nos dois seguintes já estava sacando."
+      ],
+      "answer": "Uma vez.",
+      "board": "Enem",
+      "year": 2010,
+      "number": 120
+    },
+    "ef-553b8ef056d9651": {
+      "sourceKey": "famema-2024-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--11",
+      "focus": "Alvo do jogo",
+      "prompt": "No vôlei a bola toca o chão dentro da quadra adversária. No handebol ela quica dentro da área, mas não atravessa a linha do gol. Houve pontuação nos dois lances?",
+      "method": "Identifique o objetivo que define o resultado da jogada.",
+      "steps": [
+        "No vôlei, a queda válida encerra o ponto.",
+        "No handebol, atingir o chão não equivale a atravessar o gol."
+      ],
+      "answer": "Apenas a equipe de vôlei pontuou.",
+      "board": "FAMEMA",
+      "year": 2024,
+      "number": 11
+    },
+    "ef-5a9b67d82ae2161": {
+      "sourceKey": "famema-2024-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--11",
+      "focus": "Transferência",
+      "prompt": "Depois de praticar passes em fila, uma equipe acerta quase todos no mesmo exercício. Que teste avalia se o aprendizado se transfere ao jogo?",
+      "method": "Compare desempenho imediato, retenção e transferência.",
+      "steps": [
+        "Repetir a fila preserva as pistas do treino.",
+        "Um jogo reduzido exige reconhecer receptores e ajustar a força com oposição real."
+      ],
+      "answer": "Aplicar o passe em situação nova com decisão e comparar os resultados.",
+      "board": "FAMEMA",
+      "year": 2024,
+      "number": 11
+    },
+    "ef-5c5111da289124e": {
+      "sourceKey": "prova-enem-2016-regular-d2-c7-padrao--130",
+      "focus": "Rede ou invasão",
+      "prompt": "Num jogo com rede, Lia envia a bola a um espaço vazio do lado adversário. Em outro, passa a uma colega que avança para a meta no mesmo espaço compartilhado. Qual ação depende de uma linha de passe entre parceiras?",
+      "method": "Identifique o objetivo que define o resultado da jogada.",
+      "steps": [
+        "Na primeira situação, a trajetória termina no campo oposto.",
+        "Na segunda, a recebedora precisa ficar acessível apesar das defensoras."
+      ],
+      "answer": "O segundo lance depende da linha de passe.",
+      "board": "Enem",
+      "year": 2016,
+      "number": 130
+    },
+    "ef-5fe7e13768de268": {
+      "sourceKey": "prova-enem-2010-regular-d2-c7-padrao--120",
+      "focus": "Quem inicia a disputa",
+      "prompt": "Uma turma de vôlei decide que quem acabou de marcar sempre saca, sem rodízio. Qual incentivo novo pode surgir em uma equipe com uma sacadora muito eficiente?",
+      "method": "Identifique o objetivo que define o resultado da jogada.",
+      "steps": [
+        "Uma série de pontos mantém a mesma aluna no saque.",
+        "O time pode depender dela e reduzir as oportunidades das colegas."
+      ],
+      "answer": "A regra valoriza a especialização da sacadora e pode concentrar a participação.",
+      "board": "Enem",
+      "year": 2010,
+      "number": 120
+    },
+    "ef-678809cfba3c800": {
+      "sourceKey": "unesp-2022-2-fase-vestibular-regular-conhecimentos-especificos-objetiva--51",
+      "focus": "Teste comparável de postura",
+      "prompt": "Uma turma compara duas posturas, mas a primeira foi testada no piso firme e a segunda sobre espuma. O que ela deve igualar antes de atribuir a diferença à base de apoio?",
+      "method": "Localize os pontos de apoio e a projeção do centro de massa.",
+      "steps": [
+        "A superfície muda a estabilidade e a informação sensorial.",
+        "Mantenha o mesmo piso, o mesmo tempo e a mesma tarefa."
+      ],
+      "answer": "Alterar uma característica da postura por vez.",
+      "board": "Unesp",
+      "year": 2022,
+      "number": 51
+    },
+    "ef-688b1319708f4f5": {
+      "sourceKey": "prova-unicamp-2027-1a-fase-caderno-q-y--16",
+      "focus": "Identificar o limite da contagem",
+      "prompt": "Na parcial, a vermelha mais próxima ficou a 11 cm. As azuis estão a 4, 9 e 17 cm. Por que a terceira azul não entra na contagem?",
+      "method": "Compare as distâncias finais com a bola-alvo.",
+      "steps": [
+        "A equipe azul tem a bola mais próxima.",
+        "O limite é a melhor distância vermelha, mesmo que haja outras vermelhas bem mais longe."
+      ],
+      "answer": "A terceira azul está além de 11 cm. A parcial vale dois pontos azuis.",
+      "board": "Unicamp",
+      "year": 2027,
+      "number": 16
+    },
+    "ef-690591764092b99": {
+      "sourceKey": "unesp-2022-2-fase-vestibular-regular-conhecimentos-especificos-objetiva--51",
+      "focus": "Duas fases de giro",
+      "prompt": "Uma atleta gira durante 0,4 s a 2 voltas/s e durante 0,2 s a 4 voltas/s. Quanto gira no total?",
+      "method": "Relacione a postura à distribuição de massa em torno do eixo.",
+      "steps": [
+        "Some as voltas de cada trecho: \\(0{,}4\\cdot2+0{,}2\\cdot4=1{,}6\\)."
+      ],
+      "answer": "Um giro completo e mais 0,6 de volta.",
+      "board": "Unesp",
+      "year": 2022,
+      "number": 51
+    },
+    "ef-694d692b337d777": {
+      "sourceKey": "prova-fuvest-2018-2a-fase-3o-dia-matematica--M01",
+      "focus": "Duas recuperações",
+      "prompt": "Em uma fila de seis sacadores, D está na vez. O time perde o saque, recupera, volta a perder e recupera novamente. Quem é o próximo a sacar?",
+      "method": "Marque cada recuperação de saque antes de avançar a ordem.",
+      "steps": ["Cada recuperação avança uma posição: D passa a E e depois a F."],
+      "answer": "A próxima pessoa a sacar é F.",
+      "board": "Fuvest",
+      "year": 2018,
+      "number": 1
+    },
+    "ef-6ace5a7dae6766c": {
+      "sourceKey": "unesp-2017-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--64",
+      "focus": "Articulação e alavanca",
+      "prompt": "Ao subir na ponta dos pés, uma pessoa mantém contato pelo antepé. Identifique o apoio e o efeito da contração da panturrilha sobre o calcanhar.",
+      "method": "Identifique forças, apoios e movimentos envolvidos.",
+      "steps": [
+        "O antepé transmite força ao chão.",
+        "O tendão ligado à musculatura da panturrilha traciona o calcanhar e produz rotação do pé."
+      ],
+      "answer": "O apoio está no antepé e o calcanhar se eleva.",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 64
+    },
+    "ef-6c24b3e2999f4df": {
+      "sourceKey": "famema-2026-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--14",
+      "focus": "Capitania e autoridade",
+      "prompt": "Uma capitã é escolhida pelas colegas, mas não participa das conversas sobre o calendário que afeta o time. Qual mudança aproxima representação e decisão?",
+      "method": "Distinga presença, condições de acesso e poder de decisão.",
+      "steps": [
+        "A escolha reconhece sua liderança.",
+        "Para representar efetivamente as colegas, deve poder levar demandas ao espaço que delibera."
+      ],
+      "answer": "Dar assento à representação das atletas na discussão do calendário.",
+      "board": "FAMEMA",
+      "year": 2026,
+      "number": 14
+    },
+    "ef-6cfd951daa4d75f": {
+      "sourceKey": "uem-2024-verao-matematica--18",
+      "focus": "Função do guizo",
+      "prompt": "Em uma atividade de goalball, substitui-se a bola sonora por outra bola do mesmo peso, mas silenciosa. Por que a tarefa não preserva a informação essencial?",
+      "method": "Identifique as pistas perceptivas necessárias ao jogo.",
+      "steps": [
+        "O peso conserva parte da sensação de contato.",
+        "A equipe precisa também acompanhar a bola à distância pela audição."
+      ],
+      "answer": "A bola silenciosa elimina a pista necessária para localizar a trajetória.",
+      "board": "UEM",
+      "year": 2024,
+      "number": 18
+    },
+    "ef-6f80d8f370a8b83": {
+      "sourceKey": "famerp-2010-1-fase-unicamp-comvest-questoes-discursivas-discursiva--6",
+      "focus": "Mascaramento sonoro",
+      "prompt": "Durante uma atividade de goalball, o público bate palmas durante a trajetória da bola. O volume do guizo não muda. Por que a localização pode piorar?",
+      "method": "Identifique as pistas perceptivas necessárias ao jogo.",
+      "steps": [
+        "A informação relevante compete com as palmas.",
+        "A dificuldade depende do contraste entre o sinal e o ruído."
+      ],
+      "answer": "O ruído de fundo mascara parte do som da bola.",
+      "board": "FAMERP",
+      "year": 2010,
+      "number": 6
+    },
+    "ef-703caa1ccbc31d4": {
+      "sourceKey": "unesp-2022-2-fase-vestibular-regular-conhecimentos-especificos-objetiva--51",
+      "focus": "Recuperar o equilíbrio",
+      "prompt": "Ao inclinar-se para alcançar um alvo, uma aluna precisa dar um passo para não cair. Que grandeza geométrica o passo altera de imediato?",
+      "method": "Localize os pontos de apoio e a projeção do centro de massa.",
+      "steps": [
+        "O novo contato desloca e amplia a região de sustentação.",
+        "A projeção do centro de massa pode voltar a ficar dentro dessa região."
+      ],
+      "answer": "A base de apoio.",
+      "board": "Unesp",
+      "year": 2022,
+      "number": 51
+    },
+    "ef-70fc803d5e58339": {
+      "sourceKey": "uem-2024-verao-matematica--18",
+      "focus": "Feedback para orientar",
+      "prompt": "Dois alunos defendem uma bola sonora. Um antecipa corretamente a direção e chega atrasado; outro vai cedo para o lado errado. Um único placar de defesas explica os erros?",
+      "method": "Identifique as pistas perceptivas necessárias ao jogo.",
+      "steps": [
+        "O primeiro caso envolve tempo de resposta.",
+        "O segundo é um erro de localização.",
+        "A mesma ausência de defesa pode ter causas diferentes."
+      ],
+      "answer": "Registrar separadamente direção escolhida e tempo do deslocamento.",
+      "board": "UEM",
+      "year": 2024,
+      "number": 18
+    },
+    "ef-73f46ae8e1e3b9b": {
+      "sourceKey": "unesp-2017-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--64",
+      "focus": "Inclinação possível",
+      "prompt": "Em apoio estático, a projeção do centro de massa está a 6 cm da borda anterior e a 2 cm da borda lateral. Em qual direção uma translação de 3 cm cruza a borda primeiro?",
+      "method": "Localize os pontos de apoio e a projeção do centro de massa.",
+      "steps": [
+        "Compare a variação com a margem em cada direção.",
+        "Três centímetros superam 2 cm, mas não 6 cm."
+      ],
+      "answer": "Na direção lateral, se o apoio não mudar.",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 64
+    },
+    "ef-75ab1a077100d99": {
+      "sourceKey": "unesp-2014-1-fase-meio-de-ano-conhecimentos-gerais-versao-1-objetiva--77",
+      "focus": "Mesma distância, outra exigência",
+      "prompt": "Um protocolo cronometra um único sprint de 30 m. Outro mede o tempo em dez sprints separados por pausas curtas. Que aspecto o segundo pode revelar que o primeiro não mede?",
+      "method": "Identifique forças, apoios e movimentos envolvidos.",
+      "steps": [
+        "O primeiro observa uma execução isolada.",
+        "No segundo, é possível acompanhar a perda de velocidade com a repetição."
+      ],
+      "answer": "A capacidade de sustentar o desempenho em esforços repetidos.",
+      "board": "Unesp",
+      "year": 2014,
+      "number": 77
+    },
+    "ef-769c1122cae2a52": {
+      "sourceKey": "unesp-2022-2-fase-vestibular-regular-conhecimentos-especificos-objetiva--51",
+      "focus": "Observar a hipótese",
+      "prompt": "Para avaliar o efeito de fechar os braços, uma turma compara um salto de frente com um salto lateral impulsionado por um colega. Por que essa comparação não isola a postura?",
+      "method": "Relacione a postura à distribuição de massa em torno do eixo.",
+      "steps": [
+        "Mudaram o eixo e a forma de impulsão.",
+        "Para estudar a distribuição de massa, compare a velocidade antes e depois da mudança no mesmo voo."
+      ],
+      "answer": "Comparar posturas mantendo o mesmo eixo e o mesmo momento angular inicial.",
+      "board": "Unesp",
+      "year": 2022,
+      "number": 51
+    },
+    "ef-76b7f6ab204c1a5": {
+      "sourceKey": "famema-2024-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--11",
+      "focus": "Duas versões da regra",
+      "prompt": "Em uma atividade, a ordem do saque muda a cada ponto. Na outra, só quando a recepção ganha o ponto. Após três pontos seguidos da equipe que já sacava, as duas ordens ainda coincidem?",
+      "method": "Marque cada recuperação de saque antes de avançar a ordem.",
+      "steps": [
+        "Na primeira regra, a ordem avançou três lugares.",
+        "Na segunda, esses pontos não causaram recuperação do saque."
+      ],
+      "answer": "Não. A mesma sequência de pontos produziu posições diferentes.",
+      "board": "FAMEMA",
+      "year": 2024,
+      "number": 11
+    },
+    "ef-7f8b937d632fafd": {
+      "sourceKey": "famema-2027-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--13",
+      "focus": "Divisões dentro da prova",
+      "prompt": "Uma final de 100 m tem parciais de 38 s e 42 s nos dois trechos de 50 m. Em que trecho o ritmo foi maior?",
+      "method": "Compare os registros dentro de suas condições de prova.",
+      "steps": [
+        "As distâncias são iguais.",
+        "O trecho com menor tempo tem maior velocidade média."
+      ],
+      "answer": "Nos primeiros 50 metros.",
+      "board": "FAMEMA",
+      "year": 2027,
+      "number": 13
+    },
+    "ef-807c19e80b72e96": {
+      "sourceKey": "famema-2026-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--14",
+      "focus": "Quem passa também se move",
+      "prompt": "Depois de tocar a bola, a capitã fica parada atrás da marcadora. Uma colega conduz, mas não encontra devolução. O que faltou à jogada?",
+      "method": "Relacione a trajetória da bola com a posição das pessoas.",
+      "steps": [
+        "A posse se manteve, porém a marcação fechou o retorno.",
+        "A passadora pode procurar outro espaço e oferecer apoio."
+      ],
+      "answer": "Deslocamento sem bola depois do passe.",
+      "board": "FAMEMA",
+      "year": 2026,
+      "number": 14
+    },
+    "ef-81f9a41438be5b3": {
+      "sourceKey": "prova-enem-2016-regular-d2-c7-padrao--130",
+      "focus": "Posse ou progressão",
+      "prompt": "Um jogo escolar premia dez passes onde quer que sejam feitos. O time passa perto da própria linha de fundo e vence sem avançar. Que mudança aproximaria a regra da lógica do handebol?",
+      "method": "Identifique o objetivo que define o resultado da jogada.",
+      "steps": [
+        "Contar passes recompensa conservação.",
+        "Exigir finalização depois que o grupo alcança a zona de ataque volta a premiar progressão em direção ao alvo."
+      ],
+      "answer": "Condicionar o ponto à finalização na zona de ataque.",
+      "board": "Enem",
+      "year": 2016,
+      "number": 130
+    },
+    "ef-84fa2fa3f007602": {
+      "sourceKey": "unesp-2022-2-fase-vestibular-regular-conhecimentos-especificos-objetiva--51",
+      "focus": "Efeito de baixar o corpo",
+      "prompt": "Um pequeno empurrão inclina duas figuras rígidas de mesma base pelo mesmo ângulo. Uma tem o centro de massa mais baixo. Qual tende a manter sua projeção mais longe da borda?",
+      "method": "Localize os pontos de apoio e a projeção do centro de massa.",
+      "steps": [
+        "Para o mesmo ângulo, o ponto mais alto se desloca horizontalmente mais.",
+        "O centro mais baixo conserva maior margem antes da borda."
+      ],
+      "answer": "A figura com centro de massa mais baixo.",
+      "board": "Unesp",
+      "year": 2022,
+      "number": 51
+    },
+    "ef-87704ee183562ea": {
+      "sourceKey": "unesp-2011-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--16",
+      "focus": "Mudança e permanência",
+      "prompt": "Duas comunidades preservam a organização em roda, mas cantam versos diferentes. A variação prova que uma perdeu sua tradição?",
+      "method": "Observe como o saber circula entre quem ensina e quem participa.",
+      "steps": [
+        "Uma prática aprendida entre pessoas pode conservar formas de participação e renovar o repertório.",
+        "É preciso perguntar quem reconhece e transmite a variante."
+      ],
+      "answer": "Não. A variação pode fazer parte da continuidade da tradição.",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 16
+    },
+    "ef-87a42c8039d3ad6": {
+      "sourceKey": "unesp-2022-2-fase-vestibular-regular-conhecimentos-especificos-objetiva--51",
+      "focus": "Giro e altura",
+      "prompt": "Dois saltos têm o mesmo tempo de voo. A atleta faz mais voltas no segundo. É obrigatório concluir que saltou mais alto?",
+      "method": "Relacione a postura à distribuição de massa em torno do eixo.",
+      "steps": [
+        "Número de voltas depende também da velocidade angular.",
+        "Mudar a postura modifica essa velocidade sem aumentar o tempo no ar."
+      ],
+      "answer": "Não. O giro adicional pode decorrer da mudança de postura.",
+      "board": "Unesp",
+      "year": 2022,
+      "number": 51
+    },
+    "ef-8b6f680f4e6258a": {
+      "sourceKey": "unesp-2024-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--55",
+      "focus": "Inclusão na torcida",
+      "prompt": "Em um evento escolar, sugerem proibir toda manifestação da torcida até o fim da partida de goalball. Há uma solução mais ajustada à finalidade da regra?",
+      "method": "Identifique as pistas perceptivas necessárias ao jogo.",
+      "steps": [
+        "A informação auditiva precisa ser protegida durante a disputa.",
+        "As pausas permitem combinar momentos de celebração sem encobrir a bola."
+      ],
+      "answer": "Orientar silêncio durante a jogada e manifestações nas pausas indicadas.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 55
+    },
+    "ef-8cfd89e5a6cefd9": {
+      "sourceKey": "unesp-2022-2-fase-vestibular-regular-conhecimentos-especificos-objetiva--51",
+      "focus": "Criar o giro",
+      "prompt": "Uma atleta parte do repouso num salto e tenta iniciar toda a rotação apenas encolhendo o corpo já no ar. O que está faltando no modelo?",
+      "method": "Relacione a postura à distribuição de massa em torno do eixo.",
+      "steps": [
+        "Encolher altera o momento de inércia, mas não cria momento angular total.",
+        "O impulso angular pode ser obtido durante o contato com o apoio."
+      ],
+      "answer": "É necessário considerar o torque antes de perder o contato com o solo.",
+      "board": "Unesp",
+      "year": 2022,
+      "number": 51
+    },
+    "ef-8df317588a60411": {
+      "sourceKey": "famema-2027-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--13",
+      "focus": "Dois relógios",
+      "prompt": "Um tempo é registrado manualmente e o outro por cronometragem eletrônica. A diferença é 0,02 s. Por que esse dado recomenda cautela?",
+      "method": "Compare os registros dentro de suas condições de prova.",
+      "steps": [
+        "Os sistemas não têm necessariamente a mesma resolução e o mesmo atraso.",
+        "A diferença pode ser menor que a incerteza da medida."
+      ],
+      "answer": "Verificar o protocolo e a precisão antes de interpretar a diferença.",
+      "board": "FAMEMA",
+      "year": 2027,
+      "number": 13
+    },
+    "ef-8fed14b082f4c01": {
+      "sourceKey": "uem-2021-verao-especifica-educacao-fisica--33",
+      "focus": "Patrimônio vivo",
+      "prompt": "Um museu exibe um berimbau e afirma que a exposição garante sozinha a continuidade da capoeira na comunidade. Qual elo ficou de fora?",
+      "method": "Observe como o saber circula entre quem ensina e quem participa.",
+      "steps": [
+        "O objeto documenta a prática.",
+        "Sua continuidade depende de pessoas que toquem, joguem, cantem e ensinem em situações reais."
+      ],
+      "answer": "A transmissão dos saberes entre praticantes e gerações.",
+      "board": "UEM",
+      "year": 2021,
+      "number": 33
+    },
+    "ef-92218e90c025464": {
+      "sourceKey": "famerp-2016-etapa-unica-2-dia-conhecimentos-especificos-discursiva--16",
+      "focus": "Distância e unidade",
+      "prompt": "Dois registros de bocha anotam 0,12 m para a bola azul e 10 cm para a vermelha. Julgar apenas os números levaria ao resultado certo?",
+      "method": "Compare as distâncias finais com a bola-alvo.",
+      "steps": [
+        "Converta a distância azul: \\(0{,}12\\,\\mathrm m=12\\,\\mathrm{cm}\\).",
+        "A distância vermelha é menor."
+      ],
+      "answer": "Não. A vermelha está mais próxima.",
+      "board": "FAMERP",
+      "year": 2016,
+      "number": 16
+    },
+    "ef-95f640604964f23": {
+      "sourceKey": "unifesp-2012-prova-complementar-2-dia-conhecimentos-especificos-discursiva--16",
+      "focus": "Comparar tempo e velocidade",
+      "prompt": "Duas finais são disputadas em uma piscina de 25 m. A prova A tem 50 m em 40 s; a B, 100 m em 75 s. Qual apresenta maior velocidade média dos vencedores?",
+      "method": "Compare os registros dentro de suas condições de prova.",
+      "steps": [
+        "Calcule \\(50/40=1{,}25\\,\\mathrm{m/s}\\) e \\(100/75\\approx1{,}33\\,\\mathrm{m/s}\\).",
+        "O menor tempo bruto corresponde à prova mais curta."
+      ],
+      "answer": "B tem a maior velocidade média.",
+      "board": "Unifesp",
+      "year": 2012,
+      "number": 16
+    },
+    "ef-97148b782746d9d": {
+      "sourceKey": "unesp-2022-2-fase-vestibular-regular-conhecimentos-especificos-objetiva--51",
+      "focus": "Base e projeção",
+      "prompt": "Uma ginasta passa da posição com os pés afastados para um apoio unipodal. O centro de massa permanece à mesma altura. Por que a segunda postura pode ser menos estável?",
+      "method": "Localize os pontos de apoio e a projeção do centro de massa.",
+      "steps": [
+        "A base de apoio fica menor.",
+        "Um deslocamento horizontal mais curto pode levar a projeção do centro de massa para fora dela."
+      ],
+      "answer": "Diminui a margem de equilíbrio lateral.",
+      "board": "Unesp",
+      "year": 2022,
+      "number": 51
+    },
+    "ef-9b00ee23e3773e6": {
+      "sourceKey": "famerp-2016-etapa-unica-2-dia-conhecimentos-especificos-discursiva--16",
+      "focus": "Pontuação por proximidade",
+      "prompt": "Numa parcial didática, cada bola mais perto do alvo que a melhor bola adversária vale um ponto. As vermelhas pararam a 8, 12 e 18 cm. As azuis, a 13 e 22 cm. Qual o placar?",
+      "method": "Compare as distâncias finais com a bola-alvo.",
+      "steps": [
+        "A melhor azul está a 13 cm.",
+        "Duas vermelhas ficaram abaixo dessa distância."
+      ],
+      "answer": "Vermelha 2, azul 0.",
+      "board": "FAMERP",
+      "year": 2016,
+      "number": 16
+    },
+    "ef-9f1e19e946ae61e": {
+      "sourceKey": "famema-2026-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--14",
+      "focus": "Conservar a posse",
+      "prompt": "Uma atacante tem uma colega livre atrás e um alvo à frente bloqueado por duas defensoras. Recuar a bola pode ser uma boa decisão mesmo sem ganhar metros?",
+      "method": "Relacione a trajetória da bola com a posição das pessoas.",
+      "steps": [
+        "Forçar o passe à frente aumenta o risco de perder a posse.",
+        "Recuar abre tempo para a equipe se reorganizar e tentar progredir depois."
+      ],
+      "answer": "Sim. A conservação pode preparar a progressão seguinte.",
+      "board": "FAMEMA",
+      "year": 2026,
+      "number": 14
+    },
+    "ef-a20bd2f7bf6b4ae": {
+      "sourceKey": "unesp-2024-2-fase-meio-de-ano-linguagens-dia-2-discursiva--35",
+      "focus": "Presença e decisão",
+      "prompt": "Metade das atletas de uma delegação é mulher, mas apenas uma das doze pessoas que escolhem os horários de treino é mulher. O que os dois indicadores medem?",
+      "method": "Distinga presença, condições de acesso e poder de decisão.",
+      "steps": [
+        "O primeiro mede quem participa como atleta.",
+        "O segundo descreve acesso ao órgão que toma decisões."
+      ],
+      "answer": "A paridade na delegação não implica paridade nas decisões.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 35
+    },
+    "ef-a319f6312220402": {
+      "sourceKey": "unesp-2024-2-fase-meio-de-ano-linguagens-dia-2-discursiva--36",
+      "focus": "Tempo de exposição",
+      "prompt": "Duas equipes femininas recebem o mesmo número de notícias. Uma aparece em transmissões completas; a outra, só em notas curtas. Como medir visibilidade de modo mais informativo?",
+      "method": "Distinga presença, condições de acesso e poder de decisão.",
+      "steps": [
+        "Contar matérias mede frequência.",
+        "A duração e o espaço oferecido à fala das atletas medem dimensões diferentes da cobertura."
+      ],
+      "answer": "Comparar tempo de transmissão e oportunidades de fala, além do número de notícias.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 36
+    },
+    "ef-a5ad89ce285423d": {
+      "sourceKey": "uem-2021-verao-especifica-educacao-fisica--33",
+      "focus": "Função do canto de resposta",
+      "prompt": "Uma turma repete os movimentos de uma roda de capoeira, mas retira os cânticos e pede silêncio. Que forma de aprendizagem deixa de ser observável?",
+      "method": "Observe como o saber circula entre quem ensina e quem participa.",
+      "steps": [
+        "O coro estabelece uma resposta coletiva e ensina o repertório a quem entra.",
+        "A sequência de movimentos sozinha não exerce essas duas funções."
+      ],
+      "answer": "A participação no diálogo cantado entre a roda e quem conduz o canto.",
+      "board": "UEM",
+      "year": 2021,
+      "number": 33
+    },
+    "ef-abe17c31ab707f1": {
+      "sourceKey": "prova-unicamp-2027-1a-fase-caderno-q-y--16",
+      "focus": "Alvo deslocado",
+      "prompt": "Uma jogada desloca a bola-alvo para o lado, mantendo as demais bolas paradas. É correto manter a ordenação de distâncias anotada antes?",
+      "method": "Compare as distâncias finais com a bola-alvo.",
+      "steps": [
+        "As medidas anteriores usavam a posição antiga do centro.",
+        "A nova referência pode aproximar umas bolas e afastar outras."
+      ],
+      "answer": "É preciso medir de novo em relação ao alvo deslocado.",
+      "board": "Unicamp",
+      "year": 2027,
+      "number": 16
+    },
+    "ef-ac0eb1e65c4b6b3": {
+      "sourceKey": "prova-unicamp-2027-1a-fase-caderno-q-y--16",
+      "focus": "Precisão e marca",
+      "prompt": "No curling e no salto em distância, a fita métrica ajuda a arbitrar. Por que apenas no salto vence necessariamente a maior medida válida?",
+      "method": "Identifique o objetivo que define o resultado da jogada.",
+      "steps": [
+        "No salto, a distância alcançada é a marca.",
+        "No curling, avalia-se a proximidade entre a pedra e o centro do alvo, em relação às pedras do outro lado."
+      ],
+      "answer": "A função da medida muda: maximizar alcance no salto e minimizar distância ao alvo no curling.",
+      "board": "Unicamp",
+      "year": 2027,
+      "number": 16
+    },
+    "ef-b05586c4dd79f71": {
+      "sourceKey": "famema-2027-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--13",
+      "focus": "Ritmo de treino",
+      "prompt": "Uma nadadora faz quatro séries de 100 m em 80, 81, 82 e 83 s; outra faz 72, 80, 89 e 97 s. Qual sequência indica maior estabilidade de ritmo?",
+      "method": "Identifique forças, apoios e movimentos envolvidos.",
+      "steps": [
+        "Compare a variação entre primeira e última série: 3 s contra 25 s.",
+        "O melhor tempo isolado responde a outra pergunta."
+      ],
+      "answer": "A primeira nadadora manteve ritmo mais estável.",
+      "board": "FAMEMA",
+      "year": 2027,
+      "number": 13
+    },
+    "ef-b0bcd35ef7c4813": {
+      "sourceKey": "unesp-2022-2-fase-vestibular-regular-conhecimentos-especificos-objetiva--51",
+      "focus": "Mesma massa, outro efeito",
+      "prompt": "Duas atletas de mesma massa têm diferentes velocidades de giro após a mesma impulsão angular. Que informação sobre a postura ajuda a explicar a diferença?",
+      "method": "Relacione a postura à distribuição de massa em torno do eixo.",
+      "steps": [
+        "A massa total não informa a distância das partes do corpo ao eixo.",
+        "Um menor momento de inércia permite maior velocidade para o mesmo momento angular."
+      ],
+      "answer": "Compare a distribuição da massa em torno do eixo.",
+      "board": "Unesp",
+      "year": 2022,
+      "number": 51
+    },
+    "ef-b83238ea0880323": {
+      "sourceKey": "famema-2027-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--13",
+      "focus": "Aprendizagem ou fadiga",
+      "prompt": "Após uma série longa, os tempos pioram. No dia seguinte, a nadadora volta aos tempos anteriores. A queda na primeira sessão prova que desaprendeu?",
+      "method": "Compare desempenho imediato, retenção e transferência.",
+      "steps": [
+        "A fadiga afeta a execução temporariamente.",
+        "A recuperação posterior enfraquece a hipótese de perda duradoura da habilidade."
+      ],
+      "answer": "Não. Separe o efeito imediato da fadiga da retenção.",
+      "board": "FAMEMA",
+      "year": 2027,
+      "number": 13
+    },
+    "ef-ba598eafdf05d78": {
+      "sourceKey": "famema-2027-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--13",
+      "focus": "Evolução individual",
+      "prompt": "Uma nadadora baixa de 80 para 76 s nos mesmos 100 m, com a mesma classe e protocolo. Qual a redução percentual no tempo?",
+      "method": "Compare os registros dentro de suas condições de prova.",
+      "steps": ["A base é o tempo inicial.", "Faça \\(100(80-76)/80=5\\%\\)."],
+      "answer": "Redução de 5% no tempo.",
+      "board": "FAMEMA",
+      "year": 2027,
+      "number": 13
+    },
+    "ef-ba78bdb1b82eff4": {
+      "sourceKey": "unesp-2022-2-fase-vestibular-regular-conhecimentos-especificos-objetiva--51",
+      "focus": "Aterrissagem com flexão",
+      "prompt": "Uma ginasta aterrissa e flexiona as pernas sem perder o equilíbrio. Seus músculos pararam de agir porque o corpo está descendo?",
+      "method": "Identifique forças, apoios e movimentos envolvidos.",
+      "steps": [
+        "O peso e a velocidade da descida precisam ser controlados.",
+        "Músculos podem conter o movimento enquanto se alongam sob tensão."
+      ],
+      "answer": "Não. Há ação muscular que desacelera e controla a flexão.",
+      "board": "Unesp",
+      "year": 2022,
+      "number": 51
+    },
+    "ef-bd852dcc0eb75b5": {
+      "sourceKey": "unesp-2022-2-fase-vestibular-regular-conhecimentos-especificos-objetiva--51",
+      "focus": "Abrir antes de aterrissar",
+      "prompt": "Uma atleta que gira rapidamente estende braços e pernas antes de tocar o chão. Por que o movimento ajuda a reduzir a rotação?",
+      "method": "Relacione a postura à distribuição de massa em torno do eixo.",
+      "steps": [
+        "A extensão aumenta a distribuição de massa longe do eixo.",
+        "Durante o voo, o momento angular permanece aproximadamente constante."
+      ],
+      "answer": "A velocidade angular diminui.",
+      "board": "Unesp",
+      "year": 2022,
+      "number": 51
+    },
+    "ef-c0e1a729e8488db": {
+      "sourceKey": "uem-2024-verao-matematica--18",
+      "focus": "Classificação pelo objetivo",
+      "prompt": "Dois jogos usam bolas: num, todos tentam colocá-las perto de um alvo fixo; no outro, precisam enviá-las a um gol defendido. O material basta para classificá-los juntos?",
+      "method": "Identifique o objetivo que define o resultado da jogada.",
+      "steps": [
+        "A mesma bola permite problemas motores distintos.",
+        "Um resultado depende da precisão da colocação, o outro de superar a oposição no alvo."
+      ],
+      "answer": "É preciso analisar o objetivo e a oposição.",
+      "board": "UEM",
+      "year": 2024,
+      "number": 18
+    },
+    "ef-c11a5232f8a0868": {
+      "sourceKey": "prova-fuvest-2018-2a-fase-3o-dia-matematica--M01",
+      "focus": "Placar insuficiente",
+      "prompt": "Dois times vencem uma sequência por seis a quatro. Em um jogo os pontos se alternaram; no outro ocorreram séries longas. É possível deduzir o número de rodízios só com o placar final?",
+      "method": "Marque cada recuperação de saque antes de avançar a ordem.",
+      "steps": [
+        "O rodízio no modelo depende das mudanças de posse do saque.",
+        "O total de pontos não registra a ordem dos vencedores."
+      ],
+      "answer": "Não. É necessário saber quem sacava e quando o saque mudou de lado.",
+      "board": "Fuvest",
+      "year": 2018,
+      "number": 1
+    },
+    "ef-c595aa0e1c27875": {
+      "sourceKey": "famerp-2016-etapa-unica-2-dia-conhecimentos-especificos-discursiva--16",
+      "focus": "Praticar variações",
+      "prompt": "Um grupo só lança a bocha a 3 m; outro varia a distância. Ambos acertam igualmente a 3 m. Qual novo teste diferencia a transferência?",
+      "method": "Compare desempenho imediato, retenção e transferência.",
+      "steps": [
+        "Repetir 3 m avalia a tarefa familiar.",
+        "Uma distância nova, igual para ambos e com o mesmo alvo, exige adaptar a força."
+      ],
+      "answer": "Testar ambos numa distância não treinada.",
+      "board": "FAMERP",
+      "year": 2016,
+      "number": 16
+    },
+    "ef-c9dbc625de3e4f9": {
+      "sourceKey": "unesp-2024-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--55",
+      "focus": "Classe e distância",
+      "prompt": "Uma atleta vence 50 m livres em uma classe funcional e outra vence 100 m em outra classe. Faz sentido apontar a mais rápida usando apenas quem trouxe ouro?",
+      "method": "Compare os registros dentro de suas condições de prova.",
+      "steps": [
+        "A medalha informa colocação dentro de cada prova.",
+        "As distâncias e as classes são diferentes."
+      ],
+      "answer": "Não. É preciso identificar a comparação pretendida e controlar as condições relevantes.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 55
+    },
+    "ef-cef47dda619337c": {
+      "sourceKey": "uem-2021-verao-especifica-educacao-fisica--33",
+      "focus": "Quem interpreta o registro",
+      "prompt": "Uma gravação conserva perfeitamente o som da roda, mas reúne depoimentos apenas do organizador do evento. Qual acréscimo melhora o registro?",
+      "method": "Relacione os elementos da roda com as funções de seus participantes.",
+      "steps": [
+        "Os sentidos do toque e do canto variam com o papel desempenhado.",
+        "Jogadores, músicos e aprendizes podem explicar aspectos diferentes."
+      ],
+      "answer": "Reunir depoimentos de participantes em funções e gerações distintas.",
+      "board": "UEM",
+      "year": 2021,
+      "number": 33
+    },
+    "ef-d02e6f42f2ec974": {
+      "sourceKey": "famerp-2016-etapa-unica-2-dia-conhecimentos-especificos-discursiva--16",
+      "focus": "Troca de liderança",
+      "prompt": "As duas melhores bolas estão a 10 cm, vermelha, e 14 cm, azul. Na última jogada, uma azul para a 7 cm sem mover as demais. Como muda a parcial?",
+      "method": "Compare as distâncias finais com a bola-alvo.",
+      "steps": [
+        "Antes, a vermelha de 10 cm superava a azul.",
+        "Agora só a azul de 7 cm supera os 10 cm."
+      ],
+      "answer": "A liderança muda para a equipe azul, por um ponto.",
+      "board": "FAMERP",
+      "year": 2016,
+      "number": 16
+    },
+    "ef-d0878431f244930": {
+      "sourceKey": "uem-2024-verao-matematica--18",
+      "focus": "Marcas táteis",
+      "prompt": "Uma quadra tem linhas pintadas e linhas em relevo. As pessoas jogam com vendas. Qual marca continua útil para reencontrar a posição inicial e por quê?",
+      "method": "Identifique as pistas perceptivas necessárias ao jogo.",
+      "steps": [
+        "A cor exige visão para distinguir a marca.",
+        "O relevo pode ser localizado pelo toque."
+      ],
+      "answer": "A linha em relevo fornece a referência espacial acessível.",
+      "board": "UEM",
+      "year": 2024,
+      "number": 18
+    },
+    "ef-d6dbb76b1617c4d": {
+      "sourceKey": "prova-fuvest-2018-2a-fase-3o-dia-matematica--M01",
+      "focus": "Critério de desempate",
+      "prompt": "Um torneio usa vitórias como primeiro critério e saldo de pontos apenas em caso de empate. Lila tem três vitórias e saldo +2. Rosa tem duas vitórias e saldo +10. Quem fica à frente e por quê?",
+      "method": "Identifique o objetivo que define o resultado da jogada.",
+      "steps": [
+        "Leia a hierarquia antes dos números.",
+        "Os times não estão empatados no primeiro critério."
+      ],
+      "answer": "Lila, com três vitórias.",
+      "board": "Fuvest",
+      "year": 2018,
+      "number": 1
+    },
+    "ef-d7a8da45ce491b2": {
+      "sourceKey": "unesp-2011-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--56",
+      "focus": "Ensinar sem substituir",
+      "prompt": "Uma menina aprende uma brincadeira vendo outra criança fazê-la. Quando muda de dupla, explica a regra e ajusta o espaço. Que indício vai além da simples cópia?",
+      "method": "Observe como o saber circula entre quem ensina e quem participa.",
+      "steps": [
+        "Ela consegue verbalizar a lógica e mantê-la apesar de mudar a configuração.",
+        "Isso indica compreensão aplicável a outra situação."
+      ],
+      "answer": "A explicação da regra e sua adaptação para a nova dupla.",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 56
+    },
+    "ef-e0e960211375a88": {
+      "sourceKey": "prova-enem-2016-regular-d2-c7-padrao--130",
+      "focus": "Sair da sombra da marcação",
+      "prompt": "Em um jogo de invasão, Bia está sem adversária ao lado, mas a defensora está entre ela e a portadora. Qual deslocamento cria uma opção de passe sem exigir que Bia receba imediatamente?",
+      "method": "Relacione a trajetória da bola com a posição das pessoas.",
+      "steps": [
+        "A posição atual esconde Bia atrás da defensora.",
+        "Um deslocamento lateral muda o ângulo e oferece uma trajetória livre."
+      ],
+      "answer": "Abrir-se em diagonal e voltar a observar a linha da bola.",
+      "board": "Enem",
+      "year": 2016,
+      "number": 130
+    },
+    "ef-e5bf7b04d6c9a18": {
+      "sourceKey": "prova-fuvest-2018-2a-fase-3o-dia-matematica--M01",
+      "focus": "Giro ao recuperar o saque",
+      "prompt": "Nesta atividade, a equipe ocupa as posições A, B, C, D, E, F em ordem de saque e só avança uma posição quando recupera o direito de sacar. A saca duas vezes, perde a disputa seguinte e o time recupera o saque. Quem serve agora?",
+      "method": "Marque cada recuperação de saque antes de avançar a ordem.",
+      "steps": [
+        "Os pontos com o próprio saque não mudam a ordem.",
+        "Houve uma recuperação de saque desde A."
+      ],
+      "answer": "A próxima sacadora é B.",
+      "board": "Fuvest",
+      "year": 2018,
+      "number": 1
+    },
+    "ef-ec50724e79f8e09": {
+      "sourceKey": "famema-2024-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--11",
+      "focus": "Participação e rodízio",
+      "prompt": "A turma quer que todos iniciem ao menos uma jogada sem depender de uma longa série de pontos. Que regra escolar simples produz esse efeito?",
+      "method": "Marque cada recuperação de saque antes de avançar a ordem.",
+      "steps": [
+        "Com saque por recuperação, um participante pode esperar muito.",
+        "Fixar ordem e troca por número de rallies garante oportunidades previsíveis aos iniciantes."
+      ],
+      "answer": "Em um bloco de treino, alternar a função segundo uma ordem e um número fixo de rallies.",
+      "board": "FAMEMA",
+      "year": 2024,
+      "number": 11
+    },
+    "ef-ec6857cab2a03ac": {
+      "sourceKey": "unesp-2014-1-fase-meio-de-ano-conhecimentos-gerais-versao-1-objetiva--77",
+      "focus": "Diferença entre rivais",
+      "prompt": "Em duas finais de 50 m, as diferenças entre primeira e segunda são 0,12 s e 0,45 s. O que pode ser concluído sem supor igualdade entre classes?",
+      "method": "Compare os registros dentro de suas condições de prova.",
+      "steps": [
+        "Compare a margem entre posições dentro de cada prova.",
+        "Isso não informa por si só a qualidade geral da turma nem o esforço individual."
+      ],
+      "answer": "A chegada da primeira final foi mais apertada.",
+      "board": "Unesp",
+      "year": 2014,
+      "number": 77
+    },
+    "ef-ec83b729c8b8656": {
+      "sourceKey": "famerp-2017-etapa-unica-2-dia-conhecimentos-especificos-discursiva--2",
+      "focus": "Manter ou deslocar",
+      "prompt": "Uma atleta segura um objeto parado com o braço flexionado; depois o eleva. Em qual etapa há força muscular embora não se observe deslocamento da carga?",
+      "method": "Identifique forças, apoios e movimentos envolvidos.",
+      "steps": [
+        "O peso permanece mesmo quando a carga não se move.",
+        "A ação isométrica pode equilibrar seu momento."
+      ],
+      "answer": "Na sustentação estática já existe força muscular.",
+      "board": "FAMERP",
+      "year": 2017,
+      "number": 2
+    },
+    "ef-ed32ad1d927ea27": {
+      "sourceKey": "prova-enem-2016-regular-d2-c7-padrao--130",
+      "focus": "Indicador de apoio",
+      "prompt": "O grupo conta toques na bola para escolher quem melhor cria apoio. Uma jogadora abriu seis linhas livres, mas só recebeu uma vez. O indicador sustenta a escolha?",
+      "method": "Relacione a trajetória da bola com a posição das pessoas.",
+      "steps": [
+        "Quem decide passar é outra pessoa.",
+        "Contar só os toques ignora opções criadas e não utilizadas."
+      ],
+      "answer": "Registrar linhas livres oferecidas enquanto o time tem a posse.",
+      "board": "Enem",
+      "year": 2016,
+      "number": 130
+    },
+    "ef-ef4b96d0f310054": {
+      "sourceKey": "unesp-2024-2-fase-meio-de-ano-linguagens-dia-2-discursiva--35",
+      "focus": "Comparar proporções",
+      "prompt": "Em dois clubes há 12 mulheres em cada conselho. O primeiro tem 20 cadeiras e o segundo, 40. Qual tem maior representação proporcional?",
+      "method": "Distinga presença, condições de acesso e poder de decisão.",
+      "steps": [
+        "Calcule \\(12/20=60\\%\\) e \\(12/40=30\\%\\).",
+        "A contagem igual esconde denominadores diferentes."
+      ],
+      "answer": "O primeiro clube.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 35
+    },
+    "ef-f10471d121effab": {
+      "sourceKey": "prova-fuvest-2026-1a-fase-caderno-v1--10",
+      "focus": "Ler a roda na imagem",
+      "prompt": "Em uma pintura de capoeira, a legenda proposta pela turma nomeia apenas os dois jogadores do centro. Que informação sobre a prática se perde?",
+      "method": "Observe como o saber circula entre quem ensina e quem participa.",
+      "steps": [
+        "A pintura permite examinar também quem forma o círculo, observa, canta e acompanha.",
+        "Essas pessoas dão suporte ao acontecimento central."
+      ],
+      "answer": "A roda é uma produção coletiva, e a legenda precisa incluir os papéis de quem a sustenta.",
+      "board": "Fuvest",
+      "year": 2026,
+      "number": 10
+    },
+    "ef-f240e2ba65102e2": {
+      "sourceKey": "prova-enem-2023-ppl-1o-dia-azul-ingles--13",
+      "focus": "Roda aberta",
+      "prompt": "Uma ciranda numa praça permite a entrada de novos participantes no decorrer do canto. Compare essa condição com uma apresentação fechada para bailarinos ensaiados.",
+      "method": "Observe como o saber circula entre quem ensina e quem participa.",
+      "steps": [
+        "Na praça, a fronteira entre público e praticantes pode mudar.",
+        "Na apresentação, os papéis já estão definidos para aquela sessão."
+      ],
+      "answer": "A primeira organização favorece o pertencimento por participação direta.",
+      "board": "Enem",
+      "year": 2023,
+      "number": 13
+    },
+    "ef-f4ea2d9b445c314": {
+      "sourceKey": "unesp-2022-2-fase-vestibular-regular-conhecimentos-especificos-objetiva--51",
+      "focus": "Razão de velocidades",
+      "prompt": "No voo, o momento de inércia passa de 6 para 4 unidades e o corpo girava a 2 voltas por segundo. Qual a nova velocidade, sem torque externo?",
+      "method": "Relacione a postura à distribuição de massa em torno do eixo.",
+      "steps": ["Conserve o produto entre os dois fatores: \\(6\\cdot2=4\\omega_f\\)."],
+      "answer": "Três voltas por segundo.",
+      "board": "Unesp",
+      "year": 2022,
+      "number": 51
+    },
+    "ef-fa3146b4c80fcfc": {
+      "sourceKey": "famema-2024-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--11",
+      "focus": "Largura do campo",
+      "prompt": "Três atacantes ocupam o mesmo corredor estreito. Ao abrir um segundo corredor lateral, o professor aumenta as opções. O que se deve observar para verificar se a mudança funcionou?",
+      "method": "Relacione a trajetória da bola com a posição das pessoas.",
+      "steps": [
+        "Espaço disponível não garante uso.",
+        "Observe se alguém ocupa o corredor e passa a poder receber sem uma defesa entre ela e a bola."
+      ],
+      "answer": "Comparar as linhas de passe utilizáveis antes e depois.",
+      "board": "FAMEMA",
+      "year": 2024,
+      "number": 11
+    },
+    "ef-fd9413dc93eb2be": {
+      "sourceKey": "prova-fuvest-2018-2a-fase-3o-dia-matematica--M01",
+      "focus": "Completar um ciclo",
+      "prompt": "Num treino com seis posições, C é a sacadora inicial. Quantas recuperações do saque são necessárias para que C volte à vez pela primeira vez?",
+      "method": "Marque cada recuperação de saque antes de avançar a ordem.",
+      "steps": [
+        "Cada recuperação desloca a ordem em uma posição.",
+        "É preciso percorrer as seis posições para retornar ao início."
+      ],
+      "answer": "Seis recuperações.",
+      "board": "Fuvest",
+      "year": 2018,
+      "number": 1
+    },
+    "ef-fdd759afdc89a72": {
+      "sourceKey": "prova-enem-2020-1o-dia-caderno-1-azul-ingles--21",
+      "focus": "Crédito do repertório",
+      "prompt": "Uma escola mantém o passo da ciranda, troca as músicas e não menciona os grupos que a ensinaram. O que seria necessário para documentar a adaptação?",
+      "method": "Considere o ritmo, o espaço e as relações entre participantes da roda.",
+      "steps": [
+        "O passo isolado não identifica sua trajetória.",
+        "Nomear os grupos e distinguir o repertório aprendido das mudanças permite reconhecer continuidade e autoria."
+      ],
+      "answer": "Registrar as fontes comunitárias e o que a escola transformou.",
+      "board": "Enem",
+      "year": 2020,
+      "number": 21
+    },
+    "n-04345002bb48a872": {
+      "sourceKey": "unesp-2025-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--54",
+      "focus": "Compare o que muda e o que fica parado durante o lance",
+      "prompt": "Por que as linhas do chão não compensam a informação que a música encobre?",
+      "method": "Compare o que muda e o que fica parado durante o lance.",
+      "steps": [
+        "As marcas no chão continuam disponíveis e informam a posição relativa às linhas da quadra.",
+        "A bola muda de lugar. Para localizá-la, a pessoa precisa distinguir os guizos dos outros sons, algo que as linhas fixas não resolvem."
+      ],
+      "answer": "As linhas ajudam a orientação espacial, mas o silêncio continua necessário para ouvir a trajetória da bola.",
+      "support": "O problema de cartografia da prova apresenta um mapa tátil que distingue áreas pelo toque. Imagine ajudar uma turma a reconhecer a quadra de goalball: há linhas percebidas com as mãos ou os pés e há uma bola com guizos.\n\nUm organizador conserva as marcas táteis, mas liga música alta durante a jogada.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 54
+    },
+    "n-15463b8606564a5b": {
+      "sourceKey": "famerp-2010-2-fase-unicamp-comvest-3-dia-fisica-geografia-discursiva--2",
+      "focus": "Observe primeiro o instante decisivo da regra",
+      "prompt": "O atacante pode correr para o espaço à esquerda depois de o colega tocar a bola?",
+      "method": "Observe primeiro o instante decisivo da regra. Depois examine o espaço disponível.",
+      "steps": [
+        "Quem estava atrás da bola no momento em que o colega tocou nela não estava em posição de impedimento nesse lance.",
+        "Ao correr para o espaço à esquerda, o atacante oferece uma opção em movimento. A velocidade do zagueiro pode dificultar o passe, mas não muda a posição anterior."
+      ],
+      "answer": "Sim. Ele saiu de posição legal e pode aproveitar o espaço livre após o passe.",
+      "support": "Na questão sobre futebol, um colega lança a bola, um atacante tenta recebê-la e um zagueiro acompanha a jogada. Nesta adaptação, o atacante está no campo adversário. No instante do passe, ele está atrás da bola e tem espaço livre à sua esquerda.",
+      "board": "FAMERP",
+      "year": 2010,
+      "number": 2
+    },
+    "n-1fc7857a6055177d": {
+      "sourceKey": "unesp-2014-1-fase-meio-de-ano-conhecimentos-gerais-versao-1-objetiva--77",
+      "focus": "Confira a duração e a medida de cada teste antes de comparar os corredores",
+      "prompt": "Qual resultado ajuda mais a avaliar quem sustentou um esforço de corrida por mais tempo?",
+      "method": "Confira a duração e a medida de cada teste antes de comparar os corredores.",
+      "steps": [
+        "O tempo dos 100 m revela quem fez mais depressa uma corrida curta.",
+        "Em 12 minutos, o tempo é igual para ambos. A distância maior indica que Beto sustentou maior velocidade média nesse teste prolongado."
+      ],
+      "answer": "O teste de 12 minutos é o indicador mais adequado para essa comparação de resistência.",
+      "support": "Na prova, dois corredores são comparados nos 100 metros rasos. Um treinador acrescenta um segundo teste, uma corrida de 12 minutos. Ele registra o tempo dos 100 metros e a distância total dos 12 minutos.\n\nLia ganha nos 100 m. Beto percorre a maior distância em 12 minutos.",
+      "board": "Unesp",
+      "year": 2014,
+      "number": 77
+    },
+    "n-2a8b28f4796f459f": {
+      "sourceKey": "famema-2026-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--14",
+      "focus": "Imagine uma linha reta ligando as duas colegas e localize quem a bloqueia",
+      "prompt": "Como Ana pode ajudar antes mesmo de tocar na bola?",
+      "method": "Imagine uma linha reta ligando as duas colegas e localize quem a bloqueia.",
+      "steps": [
+        "Enquanto a defensora está no meio dessa linha, ela pode interceptar um passe rasteiro ali.",
+        "Se Ana se deslocar para o lado e procurar um espaço desmarcado, Marta passa a ter outro ângulo para o passe."
+      ],
+      "answer": "Ana pode sair da sombra da defensora e abrir uma linha de passe.",
+      "support": "Na questão, Marta e Érica são capitãs de equipes de futebol. Para o treino adaptado, sua turma organiza um jogo reduzido. Um passe só chega se houver um caminho livre entre quem está com a bola e quem vai recebê-la.\n\nMarta está com a bola. Ana fica atrás de uma defensora, precisamente na mesma linha.",
+      "board": "FAMEMA",
+      "year": 2026,
+      "number": 14
+    },
+    "n-2d57649d9ea5ada1": {
+      "sourceKey": "unesp-2011-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--31",
+      "focus": "Observe se as pessoas ao redor somente assistem ou se suas ações fazem parte da prática",
+      "prompt": "Qual observação ajudaria a corrigir essa ficha?",
+      "method": "Observe se as pessoas ao redor somente assistem ou se suas ações fazem parte da prática.",
+      "steps": [
+        "Quem toca e canta ajuda a sustentar o ritmo e o andamento do jogo. A resposta do coro participa dessa organização.",
+        "Se a ficha chama todos de espectadores passivos, deixa de reconhecer tarefas indispensáveis de quem está na roda."
+      ],
+      "answer": "A ficha pode registrar quem toca, quem responde ao canto e como o jogo corporal se relaciona com a música.",
+      "support": "A questão sobre jogos da Grécia antiga explica que uma disputa também fazia parte de cerimônias coletivas. Aplique a mesma pergunta sobre contexto cultural a duas apresentações de capoeira: uma roda com jogo e canto e um torneio que registra só o resultado de cada disputa.\n\nUma ficha descreve a roda apenas como “duas pessoas disputam enquanto as outras assistem”.",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 31
+    },
+    "n-2e9c83a4f1f81f0b": {
+      "sourceKey": "unesp-2024-2-fase-meio-de-ano-linguagens-dia-2-discursiva--35",
+      "focus": "Confira se as duas condições, produzir e perceber uma pista, continuam presentes",
+      "prompt": "Essa mudança preserva as condições essenciais da jogada de goalball?",
+      "method": "Confira se as duas condições, produzir e perceber uma pista, continuam presentes.",
+      "steps": [
+        "O silêncio reduz os ruídos concorrentes e facilita ouvir uma pista já existente.",
+        "A bola comum perde os guizos que produzem a referência específica. O silêncio, sozinho, não repõe essa informação."
+      ],
+      "answer": "É preciso preservar a bola sonora e as condições para ouvi-la durante a jogada.",
+      "support": "O texto do banco cita o futebol de cegos nos Jogos Paralímpicos. O exemplo compara esse uso de pistas sonoras com o goalball. No goalball, as pessoas em quadra usam vendas e localizam a bola pelo som dos guizos dentro dela.\n\nO professor propõe usar uma bola comum e manter a turma em silêncio.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 35
+    },
+    "n-37080dfb898cd463": {
+      "sourceKey": "unesp-2011-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--56",
+      "focus": "Pense em uma decisão que as crianças possam realmente discutir e experimentar",
+      "prompt": "Que decisão o adulto pode deixar com as crianças para que elas tenham voz ao aprender a brincadeira?",
+      "method": "Pense em uma decisão que as crianças possam realmente discutir e experimentar.",
+      "steps": [
+        "Uma pessoa que conhece a cantiga pode ensinar o refrão e mostrar como entrar no passo.",
+        "A roda pode decidir quando repetir o refrão para os iniciantes e quem fará a próxima demonstração. A condução passa a ser construída entre participantes."
+      ],
+      "answer": "As crianças podem negociar o ritmo de aprendizagem e revezar quem ensina cada entrada.",
+      "support": "A questão discute um recreio em que adultos organizam as brincadeiras das crianças. No recreio adaptado, parte do grupo conhece uma cantiga de roda. Outra parte nunca a ouviu e quer participar.",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 56
+    },
+    "n-379c6e58845a38cc": {
+      "sourceKey": "unesp-2014-1-fase-meio-de-ano-conhecimentos-gerais-versao-1-objetiva--72",
+      "focus": "Anote as distâncias depois da última jogada, quando a parcial terminou",
+      "prompt": "Qual equipe pontua?",
+      "method": "Anote as distâncias depois da última jogada, quando a parcial terminou.",
+      "steps": [
+        "A menor distância final é 12 cm, de uma vermelha. A melhor azul, que antes parecia ganhar, terminou a 19 cm.",
+        "Também a vermelha de 18 cm supera a melhor azul. A antiga marca de 7 cm deixou de valer para o placar final."
+      ],
+      "answer": "Vermelho 2, azul 0.",
+      "support": "Na questão sobre curling, duas equipes procuram deixar uma pedra perto de um alvo no gelo. Compare com uma parcial de bocha: vence a cor da bola mais próxima do alvo, e pontua cada bola dessa cor que superar a melhor adversária.\n\nEm outra parcial de bocha, a azul mais próxima estava a 7 cm. Uma jogada final muda sua posição para 19 cm. As vermelhas terminam a 12 e 18 cm, e a segunda azul está a 24 cm.",
+      "board": "Unesp",
+      "year": 2014,
+      "number": 72
+    },
+    "n-3df32b76b8762e2b": {
+      "sourceKey": "famema-2024-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--11",
+      "focus": "Verifique qual alvo conta para a pontuação em cada jogo",
+      "prompt": "Algum dos ataques pontuou?\n\nO que orientou sua decisão?",
+      "method": "Verifique qual alvo conta para a pontuação em cada jogo.",
+      "steps": [
+        "No vôlei, fazer a bola tocar o chão dentro da quadra adversária encerra a disputa daquele ponto.",
+        "No handebol, o gol depende de a bola ultrapassar completamente a linha do gol, entre os postes e sob o travessão. O lance descrito não fez isso."
+      ],
+      "answer": "O ataque de vôlei marcou ponto. O ataque de handebol terminou sem gol.",
+      "support": "Na prova, um professor pergunta à turma qual esporte prefere entre futebol, vôlei, basquete e handebol. Para experimentar dois deles, a turma prepara uma rede de vôlei e dois gols de handebol.\n\nNo vôlei, a bola cai dentro da quadra adversária após um ataque legal. No handebol, a bola cai no chão perto do gol, sem entrar.",
+      "board": "FAMEMA",
+      "year": 2024,
+      "number": 11
+    },
+    "n-7039b4e5c5cbedad": {
+      "sourceKey": "unesp-2011-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--17",
+      "focus": "Procure as pistas que permitem reconstruir como o grupo sustenta o jogo",
+      "prompt": "O que o segundo ajuda a aprender?",
+      "method": "Procure as pistas que permitem reconstruir como o grupo sustenta o jogo.",
+      "steps": [
+        "O primeiro registro mostra gestos, deslocamentos e esquivas. Não permite ouvir como começam nem como mudam em relação à música.",
+        "O segundo permite observar o jogo enquanto se ouve o toque e a resposta do coro. Essa combinação mostra a participação de quem está em volta."
+      ],
+      "answer": "O segundo registro conserva a ligação entre jogo, música e participação coletiva.",
+      "support": "O texto do banco mostra que uma apresentação de bumba meu boi pode comunicar uma crítica por meio do canto e das personagens. Transfira a pergunta sobre o que uma prática comunica para uma roda de capoeira, com berimbau, coro e jogo corporal.\n\nDois registros da mesma roda têm a mesma duração. Um mostra só os movimentos de duas pessoas. O outro permite ouvir o berimbau, o canto e a resposta do grupo.",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 17
+    },
+    "n-7c0245e7b7008824": {
+      "sourceKey": "unesp-2014-1-fase-meio-de-ano-conhecimentos-gerais-versao-1-objetiva--72",
+      "focus": "Use o critério final de proximidade, comum aos jogos de alvo apresentados",
+      "prompt": "Por que a ordem em que foram jogadas não é necessária para descobrir os pontos da parcial já encerrada?",
+      "method": "Use o critério final de proximidade, comum aos jogos de alvo apresentados.",
+      "steps": [
+        "A vermelha de 9 cm vence a melhor azul, que está a 14 cm. A vermelha de 11 cm também fica mais perto.",
+        "A vermelha de 22 cm está além da adversária mais próxima. O placar depende das posições finais medidas."
+      ],
+      "answer": "A equipe vermelha faz dois pontos, pelas bolas a 9 e 11 cm.",
+      "support": "Na questão sobre curling, duas equipes procuram deixar uma pedra perto de um alvo no gelo. Compare com uma parcial de bocha: vence a cor da bola mais próxima do alvo, e pontua cada bola dessa cor que superar a melhor adversária.\n\nNa bocha, a melhor azul está a 14 cm do alvo. As vermelhas ficam a 9, 11 e 22 cm.",
+      "board": "Unesp",
+      "year": 2014,
+      "number": 72
+    },
+    "n-85b81326216d888d": {
+      "sourceKey": "famema-2026-etapa-unica-prova-ii-conhecimentos-gerais-objetiva--14",
+      "focus": "Identifique primeiro que condição nova precisa ser atendida antes do gol",
+      "prompt": "Por que uma terceira atacante pode se afastar de um grupo que corre todo junto?",
+      "method": "Identifique primeiro que condição nova precisa ser atendida antes do gol.",
+      "steps": [
+        "O time precisa envolver três pessoas. Agrupar todas num corredor estreito facilita o bloqueio dos passes.",
+        "Ao ocupar outro espaço, a terceira atacante oferece uma direção de passe diferente. A equipe ganha uma opção para cumprir a regra."
+      ],
+      "answer": "A regra incentiva a abrir linhas de passe e distribuir a participação entre mais jogadoras.",
+      "support": "Na questão, Marta e Érica são capitãs de equipes de futebol. Para o treino adaptado, sua turma organiza um jogo reduzido. Um passe só chega se houver um caminho livre entre quem está com a bola e quem vai recebê-la.\n\nAgora o gol só vale se três colegas diferentes tocarem na bola durante a jogada.",
+      "board": "FAMEMA",
+      "year": 2026,
+      "number": 14
+    },
+    "n-8a8776633a44220b": {
+      "sourceKey": "unesp-2011-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--17",
+      "focus": "Pense no que a lista consegue contar e nos saberes que ela deixa de registrar",
+      "prompt": "Que outro registro ajudaria a transmitir a memória de uma roda local?",
+      "method": "Pense no que a lista consegue contar e nos saberes que ela deixa de registrar.",
+      "steps": [
+        "O placar identifica o resultado de uma disputa. Ele não ensina as cantigas, a organização da roda nem a história narrada por participantes.",
+        "Com autorização do grupo, um registro de uma roda com depoimentos de mestres e praticantes mostra esses saberes em uso e explica seu sentido local."
+      ],
+      "answer": "Documentar a roda e ouvir quem a mantém complementa o registro esportivo com memória, música e modos de aprender.",
+      "support": "O texto do banco mostra que uma apresentação de bumba meu boi pode comunicar uma crítica por meio do canto e das personagens. Transfira a pergunta sobre o que uma prática comunica para uma roda de capoeira, com berimbau, coro e jogo corporal.\n\nUma escola guardou apenas a lista dos vencedores de um torneio inspirado na capoeira.",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 17
+    },
+    "n-a3d0ad8c25bdf0b8": {
+      "sourceKey": "famerp-2016-etapa-unica-2-dia-conhecimentos-especificos-discursiva--16",
+      "focus": "Comece pela menor distância de cada cor",
+      "prompt": "Qual é o placar dessa parcial?",
+      "method": "Comece pela menor distância de cada cor. Depois procure quantas bolas vencedoras superam a melhor adversária.",
+      "steps": [
+        "A vermelha de 8 cm é a mais próxima de todas. A melhor azul está a 17 cm.",
+        "Das vermelhas, só 8 cm é menor que 17 cm. As de 21 e 34 cm não acrescentam pontos."
+      ],
+      "answer": "Vermelho 1, azul 0 na parcial.",
+      "support": "O problema de Física do banco acompanha duas bolas de bocha. Aqui, elas participam de uma parcial de pontuação. Ao fim da parcial, vence a equipe com a bola mais próxima do alvo. Cada bola sua mais próxima que a melhor adversária vale um ponto.\n\nNo fim de uma parcial, as bolas vermelhas estão a 8, 21 e 34 cm do alvo. As azuis estão a 17 e 29 cm.",
+      "board": "FAMERP",
+      "year": 2016,
+      "number": 16
+    },
+    "n-ba69ada3d96bbe7d": {
+      "sourceKey": "unesp-2011-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--56",
+      "focus": "Compare o que acontece depois do primeiro erro de quem ainda está aprendendo",
+      "prompt": "Qual mudança favorece a transmissão da brincadeira?",
+      "method": "Compare o que acontece depois do primeiro erro de quem ainda está aprendendo.",
+      "steps": [
+        "Na primeira rodada, sair cedo reduz o tempo de observar e praticar.",
+        "Na segunda, repetir junto de alguém permite escutar a cantiga novamente e ajustar o movimento dentro da roda."
+      ],
+      "answer": "A formação de duplas mantém o iniciante na prática e permite aprender com outra pessoa.",
+      "support": "A questão discute um recreio em que adultos organizam as brincadeiras das crianças. No recreio adaptado, parte do grupo conhece uma cantiga de roda. Outra parte nunca a ouviu e quer participar.\n\nNuma primeira rodada, quem erra o passo precisa sair. Na segunda, quem já sabe forma uma dupla com quem está aprendendo.",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 56
+    },
+    "n-bf1b5ca93633de58": {
+      "sourceKey": "unesp-2011-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--31",
+      "focus": "Procure um saber transmitido que não apareça na lista de resultados",
+      "prompt": "Que pergunta a uma mestra ou a um mestre da roda complementaria melhor uma tabela de vitórias do torneio para entender como se aprende capoeira naquele grupo?",
+      "method": "Procure um saber transmitido que não apareça na lista de resultados.",
+      "steps": [
+        "Vitórias informam quem venceu disputas segundo certo regulamento. Não explicam como se aprende a ouvir o toque, responder ao canto e participar.",
+        "Perguntar quem ensina as entradas na roda e como se reconhece a mudança de toque permite descrever esse processo."
+      ],
+      "answer": "Uma pergunta possível é “Como vocês ensinam quem chega a ouvir o berimbau e reconhecer o momento de entrar no jogo?”",
+      "support": "A questão sobre jogos da Grécia antiga explica que uma disputa também fazia parte de cerimônias coletivas. Aplique a mesma pergunta sobre contexto cultural a duas apresentações de capoeira: uma roda com jogo e canto e um torneio que registra só o resultado de cada disputa.",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 31
+    },
+    "n-c86929dc1fb2c15a": {
+      "sourceKey": "famerp-2010-2-fase-unicamp-comvest-3-dia-fisica-geografia-discursiva--2",
+      "focus": "Verifique separadamente a posição legal e o caminho que a bola teria de percorrer",
+      "prompt": "Mesmo sem impedimento, por que pode ser difícil receber um passe rasteiro?",
+      "method": "Verifique separadamente a posição legal e o caminho que a bola teria de percorrer.",
+      "steps": [
+        "A regra de impedimento descreve uma condição para participar da jogada. Ela não garante que o passe possa atravessar a defesa.",
+        "Um zagueiro entre passador e receptor pode bloquear a trajetória. Mover-se diagonalmente para um espaço livre cria outro ângulo."
+      ],
+      "answer": "Ele está legalmente disponível, mas precisa abrir uma linha de passe que o zagueiro não bloqueie.",
+      "support": "Na questão sobre futebol, um colega lança a bola, um atacante tenta recebê-la e um zagueiro acompanha a jogada. Nesta adaptação, o atacante está no campo adversário. No instante do passe, ele está atrás da bola e tem espaço livre à sua esquerda.\n\nO atacante corre sempre exatamente atrás do zagueiro, na linha de visão de quem tem a bola.",
+      "board": "FAMERP",
+      "year": 2010,
+      "number": 2
+    },
+    "n-d7a91dc3b12f1633": {
+      "sourceKey": "unesp-2025-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--54",
+      "focus": "Associe cada informação a sua fonte e a uma pergunta: “onde estou?” ou “de onde vem a bola?”",
+      "prompt": "Qual pista ajuda a jogadora a descobrir onde ela própria está?\n\nQual pista indica o movimento da bola?",
+      "method": "Associe cada informação a sua fonte e a uma pergunta: “onde estou?” ou “de onde vem a bola?”.",
+      "steps": [
+        "A linha tátil está fixa no chão. Ela serve como referência para reconhecer a posição em quadra.",
+        "O guizo se move junto com a bola. Sua direção sonora ajuda a orientar a defesa durante o lance."
+      ],
+      "answer": "A linha orienta a posição da jogadora. O som orienta a localização da bola em movimento.",
+      "support": "O problema de cartografia da prova apresenta um mapa tátil que distingue áreas pelo toque. Imagine ajudar uma turma a reconhecer a quadra de goalball: há linhas percebidas com as mãos ou os pés e há uma bola com guizos.\n\nUma jogadora toca uma linha da quadra e ouve um guizo à direita.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 54
+    },
+    "n-fdf0ffca619e292b": {
+      "sourceKey": "unesp-2024-2-fase-meio-de-ano-linguagens-dia-2-discursiva--35",
+      "focus": "Comece pelo que a defesa precisa saber antes de escolher para onde se deslocar",
+      "prompt": "Que informação a defesa perde quando os aplausos encobrem os guizos?\n\nComo isso afeta seu movimento?",
+      "method": "Comece pelo que a defesa precisa saber antes de escolher para onde se deslocar.",
+      "steps": [
+        "Os guizos ajudam a ouvir a direção da bola e perceber sua aproximação.",
+        "Se o aplauso encobre a pista, a pessoa pode se mover para o lado errado ou iniciar o bloqueio tarde."
+      ],
+      "answer": "A defesa perde uma referência de direção e tempo da bola. O silêncio durante a jogada preserva essa informação.",
+      "support": "O texto do banco cita o futebol de cegos nos Jogos Paralímpicos. O exemplo compara esse uso de pistas sonoras com o goalball. No goalball, as pessoas em quadra usam vendas e localizam a bola pelo som dos guizos dentro dela.\n\nDurante uma jogada de goalball, o público começa a aplaudir e encobre os guizos.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 35
+    }
+  },
+  "lessons": {
+    "educacao-fisica--o-que-vale-ponto-e-o-que-posso-fazer-para-consegui-lo": [
+      "n-7c0245e7b7008824",
+      "ef-553b8ef056d9651",
+      "ef-81f9a41438be5b3",
+      "ef-d6dbb76b1617c4d",
+      "ef-ac0eb1e65c4b6b3",
+      "ef-3dc19dd8a42bf0a",
+      "ef-c0e1a729e8488db",
+      "ef-5fe7e13768de268",
+      "n-3df32b76b8762e2b",
+      "n-a3d0ad8c25bdf0b8"
+    ],
+    "educacao-fisica--como-descobrir-o-problema-central-de-um-esporte": [
+      "n-7c0245e7b7008824",
+      "ef-553b8ef056d9651",
+      "ef-81f9a41438be5b3",
+      "ef-d6dbb76b1617c4d",
+      "ef-ac0eb1e65c4b6b3",
+      "ef-3dc19dd8a42bf0a",
+      "ef-c0e1a729e8488db",
+      "ef-5fe7e13768de268",
+      "n-3df32b76b8762e2b",
+      "n-a3d0ad8c25bdf0b8"
+    ],
+    "educacao-fisica--como-abrir-uma-linha-de-passe-sem-tocar-na-bola": [
+      "n-15463b8606564a5b",
+      "ef-5c5111da289124e",
+      "ef-807c19e80b72e96",
+      "ef-fa3146b4c80fcfc",
+      "n-c86929dc1fb2c15a",
+      "ef-e0e960211375a88",
+      "ef-9f1e19e946ae61e",
+      "n-2a8b28f4796f459f",
+      "ef-ed32ad1d927ea27",
+      "n-85b81326216d888d"
+    ],
+    "educacao-fisica--jogo-esporte-e-regras-que-mudam-a-participacao": [
+      "ef-81f9a41438be5b3",
+      "ef-d6dbb76b1617c4d",
+      "ef-c0e1a729e8488db",
+      "ef-807c19e80b72e96",
+      "ef-fa3146b4c80fcfc",
+      "ef-5fe7e13768de268",
+      "ef-40c8181f7b9e74e",
+      "ef-6f80d8f370a8b83",
+      "ef-0dbf74bc1378155",
+      "n-37080dfb898cd463"
+    ],
+    "educacao-fisica--pontuar-e-comparar-distancias-numa-parcial-de-bocha": [
+      "n-7c0245e7b7008824",
+      "ef-ac0eb1e65c4b6b3",
+      "ef-3dc19dd8a42bf0a",
+      "n-379c6e58845a38cc",
+      "ef-9b00ee23e3773e6",
+      "ef-688b1319708f4f5",
+      "ef-d02e6f42f2ec974",
+      "ef-49cdce9a995ea6b",
+      "ef-92218e90c025464",
+      "ef-abe17c31ab707f1"
+    ],
+    "sub--educacao-fisica--uma-regra-cria-um-incentivo-tatico-inesperado": [
+      "n-15463b8606564a5b",
+      "ef-81f9a41438be5b3",
+      "ef-d6dbb76b1617c4d",
+      "ef-3dc19dd8a42bf0a",
+      "ef-c0e1a729e8488db",
+      "ef-807c19e80b72e96",
+      "ef-fa3146b4c80fcfc",
+      "ef-5fe7e13768de268",
+      "ef-40c8181f7b9e74e",
+      "ef-49cdce9a995ea6b"
+    ],
+    "educacao-fisica--como-musculos-e-articulacoes-movem-o-corpo": [
+      "ef-6ace5a7dae6766c",
+      "ef-ec83b729c8b8656",
+      "ef-399eb63652a49fa",
+      "ef-75ab1a077100d99",
+      "ef-b05586c4dd79f71",
+      "ef-ba78bdb1b82eff4",
+      "ef-1685e82cc4f6652",
+      "ef-3a7894aacbb00fe",
+      "ef-2a26469f3996aa1",
+      "ef-8cfd89e5a6cefd9"
+    ],
+    "educacao-fisica--a-mesma-tarefa-pode-pedir-forca-potencia-ou-resistencia": [
+      "ef-6ace5a7dae6766c",
+      "ef-ec83b729c8b8656",
+      "ef-399eb63652a49fa",
+      "ef-75ab1a077100d99",
+      "ef-b05586c4dd79f71",
+      "ef-95f640604964f23",
+      "ef-f4ea2d9b445c314",
+      "n-1fc7857a6055177d",
+      "ef-3a7894aacbb00fe",
+      "ef-2a26469f3996aa1"
+    ],
+    "educacao-fisica--base-de-apoio-e-equilibrio-em-duas-posturas": [
+      "ef-6ace5a7dae6766c",
+      "ef-ba78bdb1b82eff4",
+      "ef-1685e82cc4f6652",
+      "ef-97148b782746d9d",
+      "ef-178fa809aadbdf7",
+      "ef-703caa1ccbc31d4",
+      "ef-73f46ae8e1e3b9b",
+      "ef-84fa2fa3f007602",
+      "ef-05ebd780c8aecdf",
+      "ef-678809cfba3c800"
+    ],
+    "educacao-fisica--no-goalball-o-silencio-e-condicao-tecnica": [
+      "n-fdf0ffca619e292b",
+      "n-d7a91dc3b12f1633",
+      "ef-6cfd951daa4d75f",
+      "ef-6f80d8f370a8b83",
+      "ef-0dbf74bc1378155",
+      "n-2e9c83a4f1f81f0b",
+      "n-04345002bb48a872",
+      "ef-d0878431f244930",
+      "ef-189e634a2e00108",
+      "ef-8b6f680f4e6258a"
+    ],
+    "sub--educacao-fisica--quando-o-indicador-mede-a-tarefa-errada": [
+      "ef-ed32ad1d927ea27",
+      "ef-9b00ee23e3773e6",
+      "ef-e5bf7b04d6c9a18",
+      "ef-00f565abca1f0ce",
+      "ef-399eb63652a49fa",
+      "ef-2a26469f3996aa1",
+      "ef-75ab1a077100d99",
+      "ef-b05586c4dd79f71",
+      "ef-178fa809aadbdf7",
+      "ef-678809cfba3c800"
+    ],
+    "educacao-fisica--como-se-aprende-uma-brincadeira-com-outras-pessoas": [
+      "ef-08460460dbf973e",
+      "ef-40c8181f7b9e74e",
+      "ef-a5ad89ce285423d",
+      "ef-f10471d121effab",
+      "ef-390d14240f8565e",
+      "ef-49488b88d5c844e",
+      "ef-f240e2ba65102e2",
+      "ef-8fed14b082f4c01",
+      "ef-87704ee183562ea",
+      "ef-1649d33d8e4eeb3"
+    ],
+    "educacao-fisica--mulheres-no-esporte-e-participacao-nas-decisoes": [
+      "ef-a20bd2f7bf6b4ae",
+      "ef-1ade9527acef83b",
+      "ef-1160c9ef632c2b3",
+      "ef-a319f6312220402",
+      "ef-6c24b3e2999f4df",
+      "ef-36be666d036a348",
+      "ef-ef4b96d0f310054",
+      "ef-3b65b2b5a197fb9",
+      "ef-4b9f34f86d88812",
+      "ef-1ca9311c3079eb7"
+    ],
+    "educacao-fisica--roda-de-capoeira-memoria-e-transmissao": [
+      "n-7039b4e5c5cbedad",
+      "n-2d57649d9ea5ada1",
+      "ef-a5ad89ce285423d",
+      "ef-f10471d121effab",
+      "ef-390d14240f8565e",
+      "n-8a8776633a44220b",
+      "n-bf1b5ca93633de58",
+      "ef-8fed14b082f4c01",
+      "ef-87704ee183562ea",
+      "ef-1649d33d8e4eeb3"
+    ],
+    "educacao-fisica--como-uma-roda-de-ciranda-produz-pertencimento": [
+      "ef-390d14240f8565e",
+      "ef-cef47dda619337c",
+      "ef-49488b88d5c844e",
+      "ef-f240e2ba65102e2",
+      "ef-d7a8da45ce491b2",
+      "n-37080dfb898cd463",
+      "ef-87704ee183562ea",
+      "ef-fdd759afdc89a72",
+      "ef-4f2ef4d22676056",
+      "n-ba69ada3d96bbe7d"
+    ],
+    "sub--educacao-fisica--um-recorte-esportivo-pode-apagar-a-musica-da-roda": [
+      "n-7039b4e5c5cbedad",
+      "n-2d57649d9ea5ada1",
+      "ef-a5ad89ce285423d",
+      "ef-f10471d121effab",
+      "ef-390d14240f8565e",
+      "ef-49488b88d5c844e",
+      "ef-f240e2ba65102e2",
+      "n-8a8776633a44220b",
+      "n-bf1b5ca93633de58",
+      "ef-8fed14b082f4c01"
+    ],
+    "unidade--educacao-fisica--logica-das-praticas": [
+      "ef-553b8ef056d9651",
+      "ef-81f9a41438be5b3",
+      "ef-d6dbb76b1617c4d",
+      "ef-ac0eb1e65c4b6b3",
+      "ef-3dc19dd8a42bf0a",
+      "ef-c0e1a729e8488db",
+      "ef-807c19e80b72e96",
+      "ef-5fe7e13768de268",
+      "ef-40c8181f7b9e74e",
+      "ef-5c5111da289124e"
+    ],
+    "ampliacao--educacao-fisica-graduacao-aprendizagem-motora": [
+      "ef-e0e960211375a88",
+      "ef-abe17c31ab707f1",
+      "ef-97148b782746d9d",
+      "ef-6f80d8f370a8b83",
+      "ef-70fc803d5e58339",
+      "ef-26bc28b79015cdb",
+      "ef-d7a8da45ce491b2",
+      "ef-5a9b67d82ae2161",
+      "ef-b83238ea0880323",
+      "ef-c595aa0e1c27875"
+    ],
+    "ampliacao--voleibol-reconstruir-rodizio": [
+      "ef-5fe7e13768de268",
+      "ef-e5bf7b04d6c9a18",
+      "ef-76b7f6ab204c1a5",
+      "ef-c11a5232f8a0868",
+      "ef-00f565abca1f0ce",
+      "ef-ec50724e79f8e09",
+      "ef-694d692b337d777",
+      "ef-54e34f64328a1e1",
+      "ef-fd9413dc93eb2be",
+      "ef-1d809a84b624bca"
+    ],
+    "unidade--educacao-fisica--corpo-esforco-e-ambiente": [
+      "ef-6ace5a7dae6766c",
+      "ef-ec83b729c8b8656",
+      "ef-399eb63652a49fa",
+      "ef-75ab1a077100d99",
+      "ef-b05586c4dd79f71",
+      "ef-ba78bdb1b82eff4",
+      "ef-6cfd951daa4d75f",
+      "ef-6f80d8f370a8b83",
+      "ef-0dbf74bc1378155",
+      "ef-95f640604964f23"
+    ],
+    "ampliacao--natacao-classes-comparacao-de-tempos": [
+      "ef-c9dbc625de3e4f9",
+      "ef-95f640604964f23",
+      "ef-7f8b937d632fafd",
+      "ef-ec6857cab2a03ac",
+      "ef-2891bc19947ec44",
+      "ef-ba598eafdf05d78",
+      "ef-52a9a56d06eb9b8",
+      "ef-8df317588a60411",
+      "ef-40cda141484ca73",
+      "ef-26bc28b79015cdb"
+    ],
+    "ampliacao--educacao-fisica-graduacao-giros-biomecanica": [
+      "ef-2fe601e3c0c8594",
+      "ef-528a278cc5cb5ef",
+      "ef-bd852dcc0eb75b5",
+      "ef-f4ea2d9b445c314",
+      "ef-87a42c8039d3ad6",
+      "ef-8cfd89e5a6cefd9",
+      "ef-b0bcd35ef7c4813",
+      "ef-1e2898575e6fbc2",
+      "ef-690591764092b99",
+      "ef-769c1122cae2a52"
+    ],
+    "unidade--educacao-fisica--praticas-corporais-e-cultura": [
+      "ef-a5ad89ce285423d",
+      "ef-f10471d121effab",
+      "ef-390d14240f8565e",
+      "ef-49488b88d5c844e",
+      "ef-f240e2ba65102e2",
+      "ef-d7a8da45ce491b2",
+      "ef-a20bd2f7bf6b4ae",
+      "ef-1ade9527acef83b",
+      "ef-1160c9ef632c2b3",
+      "ef-a319f6312220402"
+    ]
+  }
+}

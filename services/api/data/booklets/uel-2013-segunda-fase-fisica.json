@@ -1,0 +1,463 @@
+{
+  "exam": {
+    "sourceKey": "uel-2013-segunda-fase-fisica",
+    "institutionSlug": "uel",
+    "year": 2013,
+    "phase": "2ª fase",
+    "booklet": "Física",
+    "title": "UEL · 2013 · 2ª fase · Física",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmI4MGIyMGM3OWUxN2JmZTkwMzJiOWRjMDE0ZDQzYWM3NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmI4MGIyMGM3OWUxN2JmZTkwMzJiOWRjMDE0ZDQzYWM3NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+      "sourceSha256": "ef298dfc77e50fed28001ca8489b749fd215b59881e3ef265b93f17b6e1e1874",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2013-segunda-fase-fisica--1",
+      "examSourceKey": "uel-2013-segunda-fase-fisica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um móvel de 1.200 kg parte do repouso em A e atinge B após 10 s, a 108 km/h. De B em diante a propulsão deixa de atuar e ele sobe uma rampa sem atrito de 30°. Adote g = 10 m/s² e energia potencial nula na altura de B."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a força resultante no trecho AB, percorrido com aceleração constante."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O móvel chega a C no instante 15 s. Calcule BC e a energia mecânica em C."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Movimento horizontal seguido de subida Um móvel de 1.200 kg parte do repouso em A e atinge B após 10 s, a 108 km/h. De B em diante a propulsão deixa de atuar e ele sobe uma rampa sem atrito de 30°. Adote g = 10 m/s² e energia potencial nula na altura de B. Calcule a força resultante no trecho AB, percorrido com aceleração constante. O móvel chega a C no instante 15 s. Calcule BC e a energia mecânica em C.",
+      "answer": "A velocidade em B é 30 m/s. Logo a = 30/10 = 3 m/s² e F = 1.200 × 3 = 3.600 N no sentido do movimento. Na subida a = −g sen30° = −5 m/s². Em 5 s percorre 30 × 5 − 5 × 5²/2 = 87,5 m e chega a 5 m/s. A energia é 1.200 × 10 × 43,75 + 1.200 × 5²/2 = 540.000 J, igual à energia cinética em B. A expectativa oficial encontra os 5 m/s, mas substitui 3 m/s na conta final e registra 530.400 J.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmI4MGIyMGM3OWUxN2JmZTkwMzJiOWRjMDE0ZDQzYWM3NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 1,
+      "metadata": {
+        "topic": "Movimento horizontal seguido de subida",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmI4MGIyMGM3OWUxN2JmZTkwMzJiOWRjMDE0ZDQzYWM3NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Movimento horizontal seguido de subida",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A velocidade em B é 30 m/s. Logo a = 30/10 = 3 m/s² e F = 1.200 × 3 = 3.600 N no sentido do movimento."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na subida a = −g sen30° = −5 m/s². Em 5 s percorre 30 × 5 − 5 × 5²/2 = 87,5 m e chega a 5 m/s. A energia é 1.200 × 10 × 43,75 + 1.200 × 5²/2 = 540.000 J, igual à energia cinética em B. A expectativa oficial encontra os 5 m/s, mas substitui 3 m/s na conta final e registra 530.400 J."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmI4MGIyMGM3OWUxN2JmZTkwMzJiOWRjMDE0ZDQzYWM3NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-fisica--2",
+      "examSourceKey": "uel-2013-segunda-fase-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois mols de gás ideal partem de A a 30 °C e 1 atm. São comprimidos isotermicamente até B, a 3 atm, e aquecidos a volume constante até C, a 5 atm. Use R = 8,31 J/(mol·K)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Descreva o diagrama p × V e determine a razão Vₐ/Vᵦ."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a temperatura em C."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Compressão isotérmica e aquecimento isocórico Dois mols de gás ideal partem de A a 30 °C e 1 atm. São comprimidos isotermicamente até B, a 3 atm, e aquecidos a volume constante até C, a 5 atm. Use R = 8,31 J/(mol·K). Descreva o diagrama p × V e determine a razão Vₐ/Vᵦ. Calcule a temperatura em C.",
+      "answer": "De A a B a curva é uma isoterma, indo para a esquerda e para cima; de B a C é um segmento vertical ascendente. Como pₐVₐ = pᵦVᵦ, a razão de compressão é 3. Tᵦ = Tₐ ≈ 303 K. Em volume constante, p/T permanece constante; assim T𝒸 = 303 × 5/3 = 505 K.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmI4MGIyMGM3OWUxN2JmZTkwMzJiOWRjMDE0ZDQzYWM3NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 3,
+      "metadata": {
+        "topic": "Compressão isotérmica e aquecimento isocórico",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmI4MGIyMGM3OWUxN2JmZTkwMzJiOWRjMDE0ZDQzYWM3NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Compressão isotérmica e aquecimento isocórico",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "De A a B a curva é uma isoterma, indo para a esquerda e para cima; de B a C é um segmento vertical ascendente. Como pₐVₐ = pᵦVᵦ, a razão de compressão é 3."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Tᵦ = Tₐ ≈ 303 K. Em volume constante, p/T permanece constante; assim T𝒸 = 303 × 5/3 = 505 K."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmI4MGIyMGM3OWUxN2JmZTkwMzJiOWRjMDE0ZDQzYWM3NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-fisica--3",
+      "examSourceKey": "uel-2013-segunda-fase-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um raio se propaga no ar a 45° da normal. Interpõe-se uma lâmina de faces paralelas ao anteparo e índice √2; a sombra se desloca 0,7 cm no plano do anteparo. Adote √3 ≈ 1,7."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Descreva como desenhar a trajetória ao atravessar a lâmina."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule sua espessura a partir do deslocamento."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Deslocamento de sombra em lâmina paralela Um raio se propaga no ar a 45° da normal. Interpõe-se uma lâmina de faces paralelas ao anteparo e índice √2; a sombra se desloca 0,7 cm no plano do anteparo. Adote √3 ≈ 1,7. Descreva como desenhar a trajetória ao atravessar a lâmina. Calcule sua espessura a partir do deslocamento.",
+      "answer": "Na primeira face o raio se aproxima da normal: sen r = sen45°/√2 = 1/2, logo r = 30°. Na saída retorna a 45° com a normal; o raio emergente é paralelo ao incidente, mas deslocado. Na espessura h, o deslocamento no anteparo é h(tg45° − tg30°). Portanto h = 0,7/(1 − 1/√3) cm, aproximadamente 1,7 cm com os dados fornecidos.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmI4MGIyMGM3OWUxN2JmZTkwMzJiOWRjMDE0ZDQzYWM3NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 5,
+      "metadata": {
+        "topic": "Deslocamento de sombra em lâmina paralela",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 5,
+        "answerSourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmI4MGIyMGM3OWUxN2JmZTkwMzJiOWRjMDE0ZDQzYWM3NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=5",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Deslocamento de sombra em lâmina paralela",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na primeira face o raio se aproxima da normal: sen r = sen45°/√2 = 1/2, logo r = 30°. Na saída retorna a 45° com a normal; o raio emergente é paralelo ao incidente, mas deslocado."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na espessura h, o deslocamento no anteparo é h(tg45° − tg30°). Portanto h = 0,7/(1 − 1/√3) cm, aproximadamente 1,7 cm com os dados fornecidos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmI4MGIyMGM3OWUxN2JmZTkwMzJiOWRjMDE0ZDQzYWM3NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=5",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-fisica--4",
+      "examSourceKey": "uel-2013-segunda-fase-fisica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No modelo escolar do LHC, 2,0 × 10¹⁴ prótons ocupam uma órbita circular de perímetro 27 km e rapidez aproximadamente 3,0 × 10⁸ m/s. Use e = 1,6 × 10⁻¹⁹ C, μ₀ ≈ 1,26 × 10⁻⁶ T·m/A e π = 3."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine a corrente associada ao movimento das cargas."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine o campo devido a essa corrente no centro do anel."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Feixe circular como corrente elétrica No modelo escolar do LHC, 2,0 × 10¹⁴ prótons ocupam uma órbita circular de perímetro 27 km e rapidez aproximadamente 3,0 × 10⁸ m/s. Use e = 1,6 × 10⁻¹⁹ C, μ₀ ≈ 1,26 × 10⁻⁶ T·m/A e π = 3. Determine a corrente associada ao movimento das cargas. Determine o campo devido a essa corrente no centro do anel.",
+      "answer": "Uma volta leva 2,7 × 10⁴/(3,0 × 10⁸) = 9,0 × 10⁻⁵ s. Por seção passam 3,2 × 10⁻⁵ C nesse tempo, dando cerca de 0,36 A. O raio é 27.000/(2π) ≈ 4.500 m. Para a espira B = μ₀I/(2r) ≈ 1,26 × 10⁻⁶ × 0,36/9.000 ≈ 5,0 × 10⁻¹¹ T. É o campo da corrente do feixe, não o dos ímãs do aparelho.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmI4MGIyMGM3OWUxN2JmZTkwMzJiOWRjMDE0ZDQzYWM3NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 7,
+      "metadata": {
+        "topic": "Feixe circular como corrente elétrica",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 7,
+        "answerSourcePage": 7,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmI4MGIyMGM3OWUxN2JmZTkwMzJiOWRjMDE0ZDQzYWM3NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=7",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Feixe circular como corrente elétrica",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Uma volta leva 2,7 × 10⁴/(3,0 × 10⁸) = 9,0 × 10⁻⁵ s. Por seção passam 3,2 × 10⁻⁵ C nesse tempo, dando cerca de 0,36 A."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O raio é 27.000/(2π) ≈ 4.500 m. Para a espira B = μ₀I/(2r) ≈ 1,26 × 10⁻⁶ × 0,36/9.000 ≈ 5,0 × 10⁻¹¹ T. É o campo da corrente do feixe, não o dos ímãs do aparelho."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmI4MGIyMGM3OWUxN2JmZTkwMzJiOWRjMDE0ZDQzYWM3NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=7",
+        "sourcePage": 7
+      }
+    }
+  ]
+}

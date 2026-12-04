@@ -1,0 +1,313 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2020-segunda-fase-design",
+    "institutionSlug": "ufpr",
+    "year": 2020,
+    "phase": "2ª fase",
+    "booklet": "Design (PHE)",
+    "kind": "vestibular",
+    "title": "UFPR · 2020 · 2ª fase · Design (PHE)",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/design.pdf",
+    "answerUrl": null,
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+      "totalOriginal": 4,
+      "originalQuestionCount": 4,
+      "pageCount": 3,
+      "sourceSha256": "ed37b1f7e63b201efa429cb99a392b822bb8a8d4d0f812d644ee9e88bcdf6da5",
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4]
+    },
+    "questionCount": 4
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-design--1",
+      "examSourceKey": "ufpr-2020-segunda-fase-design",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em uma folha A3, preferencialmente horizontal, represente a grafite, em perspectiva, o objeto recebido na aplicação. Use luz e sombra para evidenciar o volume e o acabamento de sua superfície."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Design (PHE) · material da questão 1, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/design.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "Desenho do objeto entregue Em uma folha A3, preferencialmente horizontal, represente a grafite, em perspectiva, o objeto recebido na aplicação. Use luz e sombra para evidenciar o volume e o acabamento de sua superfície.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/design.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Desenho do objeto entregue",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Fixe o ponto de vista, compare alturas e larguras e construa o volume principal antes dos detalhes. Escolha a direção da luz a partir da observação; separe sombra própria e projetada e varie a intensidade do grafite conforme a superfície. A forma final depende do objeto físico entregue, que o caderno não especifica."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": null,
+        "sourceProvider": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-design--2",
+      "examSourceKey": "ufpr-2020-segunda-fase-design",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na mesma folha da primeira atividade, acrescente de memória um copo de vidro, um garfo de metal e um ovo. Trabalhe a grafite, com tamanho coerente em relação ao objeto observado e atenção ao volume e à superfície."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Design (PHE) · material da questão 2, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/design.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "Vidro, metal e casca de ovo Na mesma folha da primeira atividade, acrescente de memória um copo de vidro, um garfo de metal e um ovo. Trabalhe a grafite, com tamanho coerente em relação ao objeto observado e atenção ao volume e à superfície.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/design.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Vidro, metal e casca de ovo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Coloque todos sobre um plano comum. No vidro, preserve áreas claras e indique contornos vistos através do copo. No metal, use transições mais abruptas entre brilhos e sombras. No ovo, passe gradualmente da luz à sombra. Verifique a escala dos três objetos em relação ao da primeira atividade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": null,
+        "sourceProvider": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-design--3",
+      "examSourceKey": "ufpr-2020-segunda-fase-design",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Interprete o trecho de Eduardo Galeano sobre os preconceitos enfrentados pelo imigrante. Crie uma ilustração colorida sobre o tema na segunda folha A3. O acabamento pede canetas coloridas ou lápis de cor."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Design (PHE) · material da questão 3, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/design.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "Ilustração sobre imigração Interprete o trecho de Eduardo Galeano sobre os preconceitos enfrentados pelo imigrante. Crie uma ilustração colorida sobre o tema na segunda folha A3. O acabamento pede canetas coloridas ou lápis de cor.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/design.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ilustração sobre imigração",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma possibilidade é desenhar duas figuras com a mesma bagagem vistas através de molduras sociais diferentes: uma é recebida com confiança, a outra sob suspeita. O contraste de cor pode representar os olhares de quem recebe, sem reduzir o migrante a uma caricatura. Reserve espaço para a inscrição pedida na atividade seguinte."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": null,
+        "sourceProvider": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-design--4",
+      "examSourceKey": "ufpr-2020-segunda-fase-design",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe as letras da frase de Elie Wiesel, “Nenhum ser humano é ilegal”, integrando sua forma e suas cores à ilustração sobre imigração da atividade anterior."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Design (PHE) · material da questão 4, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/design.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "Letras como parte da imagem Desenhe as letras da frase de Elie Wiesel, “Nenhum ser humano é ilegal”, integrando sua forma e suas cores à ilustração sobre imigração da atividade anterior.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/design.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Letras como parte da imagem",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Faça o percurso de leitura acompanhar o movimento das figuras da ilustração. As letras podem atravessar uma fronteira desenhada ou constituir uma ponte entre as duas partes do papel. Confira legibilidade, contraste e repetição de formas e cores para que inscrição e imagem componham um único conjunto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": null,
+        "sourceProvider": null,
+        "sourcePage": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,622 @@
+{
+  "exam": {
+    "sourceKey": "comvest-2022-vagas-remanescentes-b609ef8cf9ae02",
+    "institutionSlug": "unicamp",
+    "year": 2022,
+    "phase": "Vagas Remanescentes",
+    "booklet": "Ciências Humanas e Artes · Dissertativa",
+    "title": "Unicamp 2022 · Vagas Remanescentes · Ciências Humanas e Artes · Dissertativa",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CH_ARTES-dissertativas.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CH_VR2021.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "modality": "Vagas Remanescentes",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2022/vagas-remanescentes-2022/provas-e-gabaritos/",
+      "originalQuestionCount": 5,
+      "questionCount": 5,
+      "includedNumbers": [1, 2, 3, 4, 5],
+      "pageCount": 7,
+      "totalOriginal": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "comvest-2022-vagas-remanescentes-b609ef8cf9ae02--1",
+      "examSourceKey": "comvest-2022-vagas-remanescentes-b609ef8cf9ae02",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "García Canclini discute respostas nacionais a crises que atravessam fronteiras. A prova toma como exemplo a concentração de vacinas durante a pandemia."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O que se entende por desglobalização? Indique uma expressão político-econômica do processo."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em que sentido o acúmulo de vacinas por alguns países contradiz a lógica da globalização?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 3 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CH_ARTES-dissertativas.pdf#page=3",
+          "page": 3,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Desglobalização e distribuição das vacinas García Canclini discute respostas nacionais a crises que atravessam fronteiras. A prova toma como exemplo a concentração de vacinas durante a pandemia. O que se entende por desglobalização? Indique uma expressão político-econômica do processo. Em que sentido o acúmulo de vacinas por alguns países contradiz a lógica da globalização?",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CH_ARTES-dissertativas.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2022/vagas-remanescentes-2022/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CH_VR2021.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Desglobalização e distribuição das vacinas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "É o enfraquecimento ou a reorientação de vínculos internacionais em favor de estratégias nacionais ou regionais. Barreiras comerciais e a prioridade dada ao abastecimento interno são sinais desse movimento, mesmo quando as cadeias de produção continuam transnacionais."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Pesquisa, insumos e circulação de pessoas conectam os países, e o controle de uma pandemia depende das condições de saúde em muitos lugares. Quando Estados com maior poder de compra reservam doses em excesso, o acesso continua segmentado por fronteiras e riqueza, apesar da interdependência."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CH_VR2021.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2022-vagas-remanescentes-b609ef8cf9ae02--2",
+      "examSourceKey": "comvest-2022-vagas-remanescentes-b609ef8cf9ae02",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O historiador entrevistado na prova critica a simples substituição de estátuas como resposta a disputas de memória."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Reconstitua a razão apresentada pelo entrevistado para se opor à derrubada."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Construa um argumento que divirja dessa posição e justifique-o."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 4 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CH_ARTES-dissertativas.pdf#page=4",
+          "page": 4,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "O que fazer com monumentos contestados? O historiador entrevistado na prova critica a simples substituição de estátuas como resposta a disputas de memória. Reconstitua a razão apresentada pelo entrevistado para se opor à derrubada. Construa um argumento que divirja dessa posição e justifique-o.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CH_ARTES-dissertativas.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2022/vagas-remanescentes-2022/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CH_VR2021.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O que fazer com monumentos contestados?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Monumentos representam escolhas de uma época, sujeitas a releituras. Para o historiador, retirar uma peça e instalar outra não resolve quem define a memória pública. Contextualizar os objetos pode tornar essas escolhas visíveis e debatidas."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Uma posição divergente distingue conservar um documento e manter uma homenagem em posição de honra. Transferir um monumento para um museu, com explicação e participação da comunidade, pode preservar a história e permitir outra ocupação do espaço público."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CH_VR2021.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2022-vagas-remanescentes-b609ef8cf9ae02--3",
+      "examSourceKey": "comvest-2022-vagas-remanescentes-b609ef8cf9ae02",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O excerto discute como sindicatos e leis regulam uma relação marcada por desigualdade de poder entre trabalhador e empregador."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Por que não basta tratar a força de trabalho como uma mercadoria qualquer?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Relacione as mudanças trabalhistas brasileiras posteriores a 2016 à efetividade dos direitos sociais consagrados em 1988."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 5 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CH_ARTES-dissertativas.pdf#page=5",
+          "page": 5,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "O trabalho como relação social O excerto discute como sindicatos e leis regulam uma relação marcada por desigualdade de poder entre trabalhador e empregador. Por que não basta tratar a força de trabalho como uma mercadoria qualquer? Relacione as mudanças trabalhistas brasileiras posteriores a 2016 à efetividade dos direitos sociais consagrados em 1988.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CH_ARTES-dissertativas.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2022/vagas-remanescentes-2022/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CH_VR2021.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O trabalho como relação social",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Quem vende sua força de trabalho compromete tempo, saúde e condições de subsistência. Como a negociação individual ocorre sob poder desigual, regras de jornada e segurança e a negociação coletiva estabelecem limites ao uso desse trabalho."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A reforma de 2017 instituiu, por exemplo, o contrato intermitente e ampliou as matérias em que convenções coletivas podem prevalecer sobre a lei, com limites legais. A oscilação entre convocação e inatividade pode reduzir a previsibilidade de renda. É preciso distinguir a permanência dos direitos constitucionais das condições concretas para exercê-los."
+              },
+              {
+                "type": "source",
+                "text": "Brasil · Lei nº 13.467, de 13 de julho de 2017.",
+                "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13467.htm"
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CH_VR2021.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2022-vagas-remanescentes-b609ef8cf9ae02--4",
+      "examSourceKey": "comvest-2022-vagas-remanescentes-b609ef8cf9ae02",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No trecho de A ideologia alemã, Marx e Engels propõem partir da atividade concreta das pessoas para explicar ideias e representações."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique e explique o princípio defendido e sua importância para a teoria marxista."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Apresente outro fundamento teórico marxista e mostre sua contribuição às ciências humanas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 6 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CH_ARTES-dissertativas.pdf#page=6",
+          "page": 6,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Vida material e consciência No trecho de A ideologia alemã, Marx e Engels propõem partir da atividade concreta das pessoas para explicar ideias e representações. Identifique e explique o princípio defendido e sua importância para a teoria marxista. Apresente outro fundamento teórico marxista e mostre sua contribuição às ciências humanas.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CH_ARTES-dissertativas.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2022/vagas-remanescentes-2022/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CH_VR2021.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Vida material e consciência",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O materialismo histórico toma a produção e a reprodução da vida social como ponto de partida. Em vez de explicar uma sociedade apenas pelas ideias que ela formula sobre si, pergunta em que relações de trabalho e de poder essas ideias surgem."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A luta de classes relaciona conflitos históricos às diferentes posições ocupadas na produção. Aplicada à industrialização, por exemplo, permite investigar por que jornada, salário e organização sindical se tornam objetos de disputa entre grupos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CH_VR2021.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2022-vagas-remanescentes-b609ef8cf9ae02--5",
+      "examSourceKey": "comvest-2022-vagas-remanescentes-b609ef8cf9ae02",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em artigo de 2021, Eliane Brum relaciona a proteção de territórios indígenas à preservação da Amazônia e à sobrevivência de seus habitantes."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Por que a autora trata as questões ambiental e territorial como inseparáveis?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Defina genocídio e explique por que a autora associa o debate territorial à história iniciada com a colonização."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 7 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CH_ARTES-dissertativas.pdf#page=7",
+          "page": 7,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Terra, floresta e continuidade de um povo Em artigo de 2021, Eliane Brum relaciona a proteção de territórios indígenas à preservação da Amazônia e à sobrevivência de seus habitantes. Por que a autora trata as questões ambiental e territorial como inseparáveis? Defina genocídio e explique por que a autora associa o debate territorial à história iniciada com a colonização.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CH_ARTES-dissertativas.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2022/vagas-remanescentes-2022/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CH_VR2021.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [7],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Terra, floresta e continuidade de um povo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O território sustenta formas de manejo, alimentação e reprodução cultural. A pressão de invasões e desmatamento pode comprometer tanto a floresta quanto as comunidades que a mantêm. A relação apontada é concreta e histórica, não uma característica inata de todos os povos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Genocídio envolve a intenção de destruir, no todo ou em parte, um grupo nacional, étnico, racial ou religioso como tal. Brum interpreta a retirada das condições materiais de existência de povos indígenas como continuidade de um longo processo de expropriação. Essa é a argumentação do artigo; a qualificação jurídica de um caso requer demonstrar os elementos do crime."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CH_VR2021.pdf",
+        "sourcePage": null
+      }
+    }
+  ]
+}

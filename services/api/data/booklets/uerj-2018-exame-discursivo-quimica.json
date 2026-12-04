@@ -1,0 +1,790 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2018-exame-discursivo-quimica",
+    "institutionSlug": "uerj",
+    "year": 2018,
+    "phase": "2ª fase",
+    "booklet": "Química",
+    "kind": "vestibular",
+    "title": "UERJ 2018 · Exame Discursivo · Química",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Caderno integral de Química, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2018-discursivo-quimica-01",
+      "examSourceKey": "uerj-2018-exame-discursivo-quimica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual já apresenta o octeto completo e qual possui mais camadas eletrônicas? Classifique a ligação entre Na e F e dê a fórmula do composto."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Os elementos da comparação são flúor, neônio e sódio. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Estabilidade e ligação química Qual já apresenta o octeto completo e qual possui mais camadas eletrônicas? Classifique a ligação entre Na e F e dê a fórmula do composto.",
+      "answer": "Neônio, Na, ligação iônica e NaF.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Estabilidade e ligação química",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Estabilidade e ligação química",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O neônio tem configuração de gás nobre e o sódio está no terceiro período. A transferência representada de um elétron gera Na⁺ e F⁻ em proporção 1:1."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-quimica-02",
+      "examSourceKey": "uerj-2018-exame-discursivo-quimica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual metal de transição interna da lista tem menor Z? Qual elemento do grupo do Te tem maior primeira energia de ionização? Para o mais eletronegativo do logotipo, classifique a ligação com H e a geometria do hidreto mais leve."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O logotipo é formado por C, Ho, Co, La e Te. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Símbolos químicos em uma marca Qual metal de transição interna da lista tem menor Z? Qual elemento do grupo do Te tem maior primeira energia de ionização? Para o mais eletronegativo do logotipo, classifique a ligação com H e a geometria do hidreto mais leve.",
+      "answer": "La e oxigênio. A ligação C–H é covalente fracamente polar na classificação da prova. O CH₄ é tetraédrico.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Símbolos químicos em uma marca",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Símbolos químicos em uma marca",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "La precede Ho na tabela. O oxigênio ocupa o alto do grupo 16. O carbono forma quatro ligações em CH₄ e a simetria cancela os pequenos dipolos de ligação."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-quimica-03",
+      "examSourceKey": "uerj-2018-exame-discursivo-quimica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique A e B, nomeie o gás de maior massa molar e o sal da segunda reação."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "I: CaCO₃ → CaO + A. II: Mg + 2 HCl → MgCl₂ + B. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Produtos gasosos e sais Identifique A e B, nomeie o gás de maior massa molar e o sal da segunda reação.",
+      "answer": "A = CO₂ e B = H₂. O dióxido de carbono é o mais pesado por mol. O sal é cloreto de magnésio.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Produtos gasosos e sais",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Produtos gasosos e sais",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Conserve o carbono e os oxigênios na primeira equação e os hidrogênios na segunda. As massas molares dos gases são aproximadamente 44 e 2 g/mol."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-quimica-04",
+      "examSourceKey": "uerj-2018-exame-discursivo-quimica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual função distingue as moléculas? A qual sensação a tabela associa a de menor massa? Qual admite isomeria óptica e qual sua fórmula molecular?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "A tabela relaciona a dopamina à felicidade e a adrenalina ao medo como simplificação didática, e mostra as duas estruturas. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Estruturas de neurotransmissores Qual função distingue as moléculas? A qual sensação a tabela associa a de menor massa? Qual admite isomeria óptica e qual sua fórmula molecular?",
+      "answer": "A função álcool está presente apenas na adrenalina. A dopamina é a mais leve e aparece associada à felicidade. Adrenalina é quiral e tem fórmula C₉H₁₃NO₃.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Estruturas de neurotransmissores",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "leitura de evidência visual",
+            "conceito ou informação explícita"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Estruturas de neurotransmissores",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As hidroxilas do anel são fenólicas em ambas. A hidroxila alifática da adrenalina está num carbono com quatro ligantes diferentes."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-quimica-05",
+      "examSourceKey": "uerj-2018-exame-discursivo-quimica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nomeie A, represente o isômero cetônico de B e escreva a reação entre C e etanol, nomeando o produto orgânico."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "A = C₆H₅CH₂CH₂OH, B = C₆H₅CH₂CHO e C = CH₃COOH. A prancha compara esses compostos do aroma de chocolate. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Compostos de aroma Nomeie A, represente o isômero cetônico de B e escreva a reação entre C e etanol, nomeando o produto orgânico.",
+      "answer": "A é 2-feniletanol. O isômero é C₆H₅–CO–CH₃. CH₃COOH + HOCH₂CH₃ ⇌ CH₃COOCH₂CH₃ + H₂O. O éster é etanoato de etila.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Compostos de aroma",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Compostos de aroma",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Deslocar a carbonila terminal do aldeído para o interior da cadeia dá a cetona de mesma fórmula. Na esterificação, o álcool contribui com o grupo etila."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-quimica-06",
+      "examSourceKey": "uerj-2018-exame-discursivo-quimica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Classifique a isomeria dos álcoois de cadeia normal. Calcule a fração molar de álcool entre as moléculas orgânicas ao fim da oxidação e represente os ácidos produzidos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Há 3 mol de propan-1-ol, 2 de propan-2-ol, 1 de 2-metilpropan-1-ol e 4 de 2-metilpropan-2-ol. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Oxidação de uma mistura de álcoois Classifique a isomeria dos álcoois de cadeia normal. Calcule a fração molar de álcool entre as moléculas orgânicas ao fim da oxidação e represente os ácidos produzidos.",
+      "answer": "Isomeria de posição. A fração é 0,40. Os ácidos são CH₃CH₂COOH e (CH₃)₂CHCOOH.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Oxidação de uma mistura de álcoois",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Oxidação de uma mistura de álcoois",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os álcoois primários originam ácidos e o secundário origina cetona. Somente os quatro mols de álcool terciário permanecem, entre dez mols de moléculas orgânicas no modelo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-quimica-07",
+      "examSourceKey": "uerj-2018-exame-discursivo-quimica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique o caminho catalisado, a energia de ativação, a variação de entalpia do diagrama e o produto da hidrogenação de pent-2-eno."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Os reagentes estão em 10 kJ/mol, os produtos em 30 e o pico mais baixo, da curva B, em 70. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Catálise no diagrama de entalpia Identifique o caminho catalisado, a energia de ativação, a variação de entalpia do diagrama e o produto da hidrogenação de pent-2-eno.",
+      "answer": "B, 60 kJ/mol, +20 kJ/mol e pentano.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Catálise no diagrama de entalpia",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "conceito ou informação explícita"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Catálise no diagrama de entalpia",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A barreira do percurso catalisado é 70 − 10. A variação entre produtos e reagentes é 30 − 10 independentemente da barreira. H₂ satura a dupla do alceno."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-quimica-08",
+      "examSourceKey": "uerj-2018-exame-discursivo-quimica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Represente a estrutura do ozônio, determine o NOX de Cl em ClO⁻ e indique a espécie de maior poder oxidante no modelo da questão."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Potenciais de redução indicados: ozônio +1,24 V e hipoclorito +0,89 V. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Poder oxidante e ressonância Represente a estrutura do ozônio, determine o NOX de Cl em ClO⁻ e indique a espécie de maior poder oxidante no modelo da questão.",
+      "answer": "O=O⁺–O⁻ ↔ ⁻O–O⁺=O. Cl tem NOX +1. O ozônio tem maior poder oxidante nas condições do quadro.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Poder oxidante e ressonância",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Poder oxidante e ressonância",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O conjunto de cargas em ClO⁻ deve somar −1. O par do ozônio apresenta maior potencial de redução e, portanto, maior tendência a receber elétrons."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-quimica-09",
+      "examSourceKey": "uerj-2018-exame-discursivo-quimica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Calcule o pH, classifique o papel da água segundo Brønsted e preveja a variação da concentração de NH₃ após adição de HCl."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. A concentração inicial medida de OH⁻ na solução a 25 °C é 10⁻² mol/L. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Equilíbrio da amônia Calcule o pH, classifique o papel da água segundo Brønsted e preveja a variação da concentração de NH₃ após adição de HCl.",
+      "answer": "pH 12. A água é ácido doador de próton nessa reação. A concentração de NH₃ diminui.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Equilíbrio da amônia",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Equilíbrio da amônia",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O pOH é 2. O ácido adicionado consome OH⁻ e favorece a formação de NH₄⁺, convertendo parte da amônia em seu ácido conjugado."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-quimica-10",
+      "examSourceKey": "uerj-2018-exame-discursivo-quimica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Calcule [Na⁺], dê o nome do sal de menor concentração molar e identifique a propriedade coligativa associada ao movimento de água."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Solução com Na₂HPO₄ a 142 g/L e NaH₂PO₄ a 60 g/L, com massas molares de 142 e 120 g/mol. Admita dissociação completa. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Dissociação de fosfatos e osmose Calcule [Na⁺], dê o nome do sal de menor concentração molar e identifique a propriedade coligativa associada ao movimento de água.",
+      "answer": "2,5 mol/L. O di-hidrogenofosfato de sódio está em menor concentração. A propriedade é a pressão osmótica.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Quimica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Dissociação de fosfatos e osmose",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dissociação de fosfatos e osmose",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro sal fornece 2 × 1,0 mol/L de Na⁺ e o segundo fornece 0,5 mol/L. A diferença de concentração de partículas favorece o fluxo osmótico de água."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Quimica.pdf"
+      }
+    }
+  ]
+}

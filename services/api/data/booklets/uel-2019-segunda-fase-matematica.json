@@ -1,0 +1,327 @@
+{
+  "exam": {
+    "sourceKey": "uel-2019-segunda-fase-matematica",
+    "institutionSlug": "uel",
+    "year": 2019,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UEL 2019 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkZDVmMTZiZDdmMmI4MzEwNzBjMDlmMzM5ODlmODNlMjA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkZDVmMTZiZDdmMmI4MzEwNzBjMDlmMzM5ODlmODNlMjA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "questionCount": 4,
+    "metadata": {
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+      "questionCount": 4,
+      "coverage": "Todas as questões e subitens do caderno específico publicado pela banca.",
+      "totalOriginal": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2019-segunda-fase-matematica--1",
+      "examSourceKey": "uel-2019-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe um quadrado e acrescente externamente um semicírculo em cada lado, usando o lado inteiro como diâmetro. O contorno da figura de quatro folhas mede 28π cm. Determine sua área."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área de um quadrifólio Desenhe um quadrado e acrescente externamente um semicírculo em cada lado, usando o lado inteiro como diâmetro. O contorno da figura de quatro folhas mede 28π cm. Determine sua área.",
+      "answer": "196 + 98π cm².",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkZDVmMTZiZDdmMmI4MzEwNzBjMDlmMzM5ODlmODNlMjA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkZDVmMTZiZDdmMmI4MzEwNzBjMDlmMzM5ODlmODNlMjA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 1,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Área de um quadrifólio",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os quatro meios arcos medem 4πr; logo r = 7 cm. O quadrado central tem lado 14 e área 196. Os quatro semidiscos acrescentam a área de dois discos de raio 7, igual a 98π."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkZDVmMTZiZDdmMmI4MzEwNzBjMDlmMzM5ODlmODNlMjA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2019-segunda-fase-matematica--2",
+      "examSourceKey": "uel-2019-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um dos 30 profissionais de um instituto será sorteado uniformemente. Cada um é biólogo ou matemático. Os matemáticos fluentes em inglês representam 40% do total e são o dobro dos biólogos fluentes. Há tantos biólogos não fluentes quanto matemáticos não fluentes. Julgue as duas afirmações."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "I",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A chance de sortear alguém fluente supera a chance de sortear um matemático."
+                }
+              ]
+            },
+            {
+              "label": "II",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Sortear alguém não fluente tem a mesma probabilidade que sortear um biólogo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Comparação de probabilidades Um dos 30 profissionais de um instituto será sorteado uniformemente. Cada um é biólogo ou matemático. Os matemáticos fluentes em inglês representam 40% do total e são o dobro dos biólogos fluentes. Há tantos biólogos não fluentes quanto matemáticos não fluentes. Julgue as duas afirmações. I. A chance de sortear alguém fluente supera a chance de sortear um matemático. II. Sortear alguém não fluente tem a mesma probabilidade que sortear um biólogo.",
+      "answer": "I é falsa; II é verdadeira.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkZDVmMTZiZDdmMmI4MzEwNzBjMDlmMzM5ODlmODNlMjA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 2,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkZDVmMTZiZDdmMmI4MzEwNzBjMDlmMzM5ODlmODNlMjA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 2,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Comparação de probabilidades",
+        "steps": [],
+        "parts": [
+          {
+            "label": "I",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "São 12 matemáticos e 6 biólogos fluentes. Os 12 não fluentes se dividem igualmente entre as duas profissões. Portanto há 18 fluentes e 18 matemáticos, com a mesma probabilidade de 18/30."
+              }
+            ]
+          },
+          {
+            "label": "II",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Há 12 não fluentes e 6 + 6 = 12 biólogos. Cada probabilidade é 12/30."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkZDVmMTZiZDdmMmI4MzEwNzBjMDlmMzM5ODlmODNlMjA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2019-segunda-fase-matematica--3",
+      "examSourceKey": "uel-2019-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A capacidade de cada caixa, na ordem brinquedos grandes, médios e pequenos, é (2, 8, 10) para a amarela, (2, 20, 16) para a verde e (1, 10, 14) para a azul. Foram acomodados exatamente 12 grandes, 72 médios e 84 pequenos, preenchendo as capacidades indicadas. Quantas caixas de cada cor foram usadas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Organização de brinquedos por tamanho A capacidade de cada caixa, na ordem brinquedos grandes, médios e pequenos, é (2, 8, 10) para a amarela, (2, 20, 16) para a verde e (1, 10, 14) para a azul. Foram acomodados exatamente 12 grandes, 72 médios e 84 pequenos, preenchendo as capacidades indicadas. Quantas caixas de cada cor foram usadas?",
+      "answer": "4 amarelas, 1 verde e 2 azuis.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkZDVmMTZiZDdmMmI4MzEwNzBjMDlmMzM5ODlmODNlMjA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkZDVmMTZiZDdmMmI4MzEwNzBjMDlmMzM5ODlmODNlMjA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 4,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Organização de brinquedos por tamanho",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com a, v e z caixas, os grandes dão 2a + 2v + z = 12. Subtrair dez vezes essa equação da contagem dos médios dá −12a = −48. Logo a = 4 e 2v + z = 4."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os pequenos agora exigem 16v + 14z = 44. Substituir z = 4 − 2v dá v = 1 e z = 2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkZDVmMTZiZDdmMmI4MzEwNzBjMDlmMzM5ODlmODNlMjA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2019-segunda-fase-matematica--4",
+      "examSourceKey": "uel-2019-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para o mês inteiro t de 1 a 12 de 2017, considere o lucro L(t) = a·cos(π/3 + πt/2) + b, com a e b positivos. Abril rendeu 50 mil reais e junho rendeu 30 mil. Qual foi o lucro em dezembro?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Lucro por mês com periodicidade Para o mês inteiro t de 1 a 12 de 2017, considere o lucro L(t) = a·cos(π/3 + πt/2) + b, com a e b positivos. Abril rendeu 50 mil reais e junho rendeu 30 mil. Qual foi o lucro em dezembro?",
+      "answer": "R$ 50.000,00.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkZDVmMTZiZDdmMmI4MzEwNzBjMDlmMzM5ODlmODNlMjA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkZDVmMTZiZDdmMmI4MzEwNzBjMDlmMzM5ODlmODNlMjA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 6,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Lucro por mês com periodicidade",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O cosseno repete seu valor quando t aumenta 4, pois o argumento cresce 2π. De abril a dezembro passaram dois períodos; L(12) = L(4) = 50 mil reais. Os dois dados também são compatíveis com a = 20 mil e b = 40 mil."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkZDVmMTZiZDdmMmI4MzEwNzBjMDlmMzM5ODlmODNlMjA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 6
+      }
+    }
+  ]
+}

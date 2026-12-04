@@ -1,0 +1,856 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2016-exame-discursivo-ingles",
+    "institutionSlug": "uerj",
+    "year": 2016,
+    "phase": "2ª fase",
+    "booklet": "Inglês",
+    "title": "UERJ 2016 · Exame Discursivo · Inglês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Questões 01–10 da prova específica de Inglês (integral).",
+      "sectionPages": [16, 22],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2016-discursivo-ingles-01",
+      "examSourceKey": "uerj-2016-exame-discursivo-ingles",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cite duas qualidades atribuídas ao filme e dois temas abordados nele."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto crítico de Filmsite sobre To Kill a Mockingbird. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 1 e trechos destacados, página 17.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=17",
+          "page": 17
+        }
+      ],
+      "searchText": "O filme e seus temas Cite duas qualidades atribuídas ao filme e dois temas abordados nele.",
+      "answer": "A crítica menciona a atuação excepcional e a mensagem progressista. Dois temas são o preconceito racial e a coragem moral.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 17,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O filme e seus temas",
+        "originalNumber": 1,
+        "edition": 2016,
+        "sourcePage": 17,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O filme e seus temas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Distinga o que se apresenta como qualidade estética ou crítica dos problemas que as personagens enfrentam na trama."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-ingles-02",
+      "examSourceKey": "uerj-2016-exame-discursivo-ingles",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Traduza o grupo nominal sobre o romance de Harper Lee e indique duas características sociais do cenário."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto crítico de Filmsite sobre To Kill a Mockingbird. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 17.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=17",
+          "page": 17
+        }
+      ],
+      "searchText": "Um título premiado e um lugar Traduza o grupo nominal sobre o romance de Harper Lee e indique duas características sociais do cenário.",
+      "answer": "O romance autobiográfico de Harper Lee, vencedor do Pulitzer. O lugar é marcado, por exemplo, por pobreza e conflitos raciais.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 17,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Um título premiado e um lugar",
+        "originalNumber": 2,
+        "edition": 2016,
+        "sourcePage": 17,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Um título premiado e um lugar",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No grupo nominal inglês, as informações sobre prêmio e autoria qualificam o romance; na descrição, os traços referem-se à cidade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-ingles-03",
+      "examSourceKey": "uerj-2016-exame-discursivo-ingles",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Traduza os dois enunciados destacados sobre o roteiro e a recriação do lugar."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto crítico de Filmsite sobre To Kill a Mockingbird. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 18.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=18",
+          "page": 18
+        }
+      ],
+      "searchText": "Do livro ao cenário Traduza os dois enunciados destacados sobre o roteiro e a recriação do lugar.",
+      "answer": "O roteiro de Horton Foote adaptou fielmente o livro. A pobre cidade sulista e suas casas deterioradas foram recriadas com autenticidade em um cenário da Universal Studios.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 18,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Do livro ao cenário",
+        "originalNumber": 3,
+        "edition": 2016,
+        "sourcePage": 18,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Do livro ao cenário",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No segundo trecho, mantenha a voz passiva: as casas são objeto da recriação, e o estúdio informa onde ela ocorreu."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-ingles-04",
+      "examSourceKey": "uerj-2016-exame-discursivo-ingles",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como o texto descreve Atticus? Que causa ele defende e que consequência isso traz à família?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto crítico de Filmsite sobre To Kill a Mockingbird. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 18.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=18",
+          "page": 18
+        }
+      ],
+      "searchText": "A causa defendida por Atticus Como o texto descreve Atticus? Que causa ele defende e que consequência isso traz à família?",
+      "answer": "É viúvo, honesto e advogado respeitado. Defende um homem negro acusado injustamente de atacar uma mulher branca. A paz da família é ameaçada, inclusive por uma agressão aos filhos.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 18,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A causa defendida por Atticus",
+        "originalNumber": 4,
+        "edition": 2016,
+        "sourcePage": 18,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A causa defendida por Atticus",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A hostilidade está ligada ao racismo presente na cidade, não a uma falta de prestígio profissional anterior."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-ingles-05",
+      "examSourceKey": "uerj-2016-exame-discursivo-ingles",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nomeie a narradora e sua relação com Atticus e Jem. Copie a frase inglesa que mostra como ela compara o pai aos dos colegas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Harper Lee, To Kill a Mockingbird; lembranças de Scout sobre Atticus. Caderno oficial, página 19.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=19",
+          "page": 19,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 5 e trechos destacados, página 20.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=20",
+          "page": 20
+        }
+      ],
+      "searchText": "Quem narra as lembranças? Nomeie a narradora e sua relação com Atticus e Jem. Copie a frase inglesa que mostra como ela compara o pai aos dos colegas.",
+      "answer": "Scout Finch é filha de Atticus e irmã de Jem. A frase procurada começa em “He was much older” e termina com a fala interrompida dos colegas sobre o próprio pai.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 20,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Quem narra as lembranças?",
+        "originalNumber": 5,
+        "edition": 2016,
+        "sourcePage": 20,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [19],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Quem narra as lembranças?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A narradora inclui a si e a Jem na mesma comparação, observando a idade e a aparente falta de feitos que permitissem vangloriar-se na escola."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-ingles-06",
+      "examSourceKey": "uerj-2016-exame-discursivo-ingles",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como a afirmação sobre a inatividade de Atticus pode ser entendida como verdadeira e como falsa?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Harper Lee, To Kill a Mockingbird; lembranças de Scout sobre Atticus. Caderno oficial, página 19.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=19",
+          "page": 19,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 20.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=20",
+          "page": 20
+        }
+      ],
+      "searchText": "O pai que parecia não fazer nada Como a afirmação sobre a inatividade de Atticus pode ser entendida como verdadeira e como falsa?",
+      "answer": "Ele não pratica as atividades que Scout admira em outros pais de sua comunidade. Entretanto trabalha como advogado, portanto está longe de ser inativo.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 20,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O pai que parecia não fazer nada",
+        "originalNumber": 6,
+        "edition": 2016,
+        "sourcePage": 20,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [19],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O pai que parecia não fazer nada",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na perspectiva infantil, fazer algo significa também realizar feitos visíveis ou valorizados pelos colegas; a interpretação literal produz outra resposta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-ingles-07",
+      "examSourceKey": "uerj-2016-exame-discursivo-ingles",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que Atticus usava óculos e como procurava ver melhor? Cite dois costumes dos outros pais que ele não compartilhava."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Harper Lee, To Kill a Mockingbird; lembranças de Scout sobre Atticus. Caderno oficial, página 19.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=19",
+          "page": 19,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 21.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=21",
+          "page": 21
+        }
+      ],
+      "searchText": "A aparência e os hábitos do pai Por que Atticus usava óculos e como procurava ver melhor? Cite dois costumes dos outros pais que ele não compartilhava.",
+      "answer": "Tinha visão muito reduzida no olho esquerdo e virava a cabeça para olhar com o direito. Não costumava caçar nem jogar pôquer, por exemplo.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 21,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A aparência e os hábitos do pai",
+        "originalNumber": 7,
+        "edition": 2016,
+        "sourcePage": 21,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [19],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A aparência e os hábitos do pai",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A caracterização reúne uma limitação física e escolhas de comportamento. Não é necessário tomar a primeira como explicação para todos os hábitos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-ingles-08",
+      "examSourceKey": "uerj-2016-exame-discursivo-ingles",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O comando original solicitava duas expressões em inglês, no quinto parágrafo, sobre comentários dirigidos a Atticus e Scout na escola. Qual foi a situação do item no padrão definitivo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Harper Lee, To Kill a Mockingbird; lembranças de Scout sobre Atticus. Caderno oficial, página 19.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=19",
+          "page": 19,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 21.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=21",
+          "page": 21
+        }
+      ],
+      "searchText": "Comentários na escola O comando original solicitava duas expressões em inglês, no quinto parágrafo, sobre comentários dirigidos a Atticus e Scout na escola. Qual foi a situação do item no padrão definitivo?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 21,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Comentários na escola",
+        "originalNumber": 8,
+        "edition": 2016,
+        "sourcePage": 21,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [19],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "annulled": true,
+        "officialStatus": "anulada",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Comentários na escola",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O padrão publicado identifica a anulação sem atribuir resposta oficial. O enunciado e o fragmento estão preservados pelas referências da edição."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-ingles-09",
+      "examSourceKey": "uerj-2016-exame-discursivo-ingles",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que atitudes diferentes têm Atticus e o tio Jack diante do pedido das crianças? Copie a preferência que Atticus exprime em inglês."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Harper Lee, To Kill a Mockingbird; lembranças de Scout sobre Atticus. Caderno oficial, página 19.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=19",
+          "page": 19,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 22.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=22",
+          "page": 22
+        }
+      ],
+      "searchText": "A reação dos adultos Que atitudes diferentes têm Atticus e o tio Jack diante do pedido das crianças? Copie a preferência que Atticus exprime em inglês.",
+      "answer": "Atticus se recusa a ensinar as crianças; o tio Jack se incumbe disso. O pai diz “I’d rather you shot at tin cans in the back yard”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 22,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A reação dos adultos",
+        "originalNumber": 9,
+        "edition": 2016,
+        "sourcePage": 22,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [19],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A reação dos adultos",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A construção I’d rather expressa preferência. O sentido da cena está no contraste entre a conduta dos adultos e a restrição ética que o pai introduz."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-ingles-10",
+      "examSourceKey": "uerj-2016-exame-discursivo-ingles",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que advertência faz Atticus a respeito dos tordos? Dê duas razões apresentadas para justificá-la."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Harper Lee, To Kill a Mockingbird; lembranças de Scout sobre Atticus. Caderno oficial, página 19.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=19",
+          "page": 19,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 22.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf#page=22",
+          "page": 22
+        }
+      ],
+      "searchText": "O significado do pássaro Que advertência faz Atticus a respeito dos tordos? Dê duas razões apresentadas para justificá-la.",
+      "answer": "Ele considera pecado matá-los. Eles não danificam os jardins nem incomodam os celeiros e oferecem seu canto às pessoas.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 22,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O significado do pássaro",
+        "originalNumber": 10,
+        "edition": 2016,
+        "sourcePage": 22,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [19],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O significado do pássaro",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O pássaro é caracterizado por não causar dano e por produzir algo de que outros desfrutam. Esses elementos fundamentam a advertência."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

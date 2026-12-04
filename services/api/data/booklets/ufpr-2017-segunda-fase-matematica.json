@@ -1,0 +1,1103 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2017-segunda-fase-matematica",
+    "institutionSlug": "ufpr",
+    "year": 2017,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UFPR 2017 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://quantaaulas.com/estudar/ufpr/",
+    "answerUrl": null,
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+      "questionCount": 10,
+      "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2017/provas2fase/matematica.pdf",
+      "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/",
+      "coverage": "Caderno completo de Matemática. As figuras necessárias estão descritas no enunciado.",
+      "mirrorFormat": "Reproduções do caderno disponibilizadas por questão; cada registro contém o endereço individual.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2017-segunda-fase-matematica--1",
+      "examSourceKey": "ufpr-2017-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Resolva em ℝ cada inequação."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "5 − x ≤ x + 2."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "|3x + 1| < 3."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Duas inequações reais Resolva em ℝ cada inequação. 5 − x ≤ x + 2. |3x + 1| < 3.",
+      "answer": "a) [3/2, +∞). b) (−4/3, 2/3).",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q001/",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2017/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q001/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Duas inequações reais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Somar x e subtrair 2 em ambos os lados dá 3 ≤ 2x."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A condição equivale a −3 < 3x + 1 < 3. Subtraia 1 e divida por 3."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2017-segunda-fase-matematica--2",
+      "examSourceKey": "ufpr-2017-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um reservatório cilíndrico deve ter 120 cm de diâmetro e capacidade de 1,5 m³. Sua lateral será feita de uma chapa retangular, sem perdas nem sobreposição. Use π = 3,14 e apresente duas casas decimais."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual o comprimento da chapa que vai circundar o cilindro?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual a altura da chapa?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Chapa para a lateral de um cilindro Um reservatório cilíndrico deve ter 120 cm de diâmetro e capacidade de 1,5 m³. Sua lateral será feita de uma chapa retangular, sem perdas nem sobreposição. Use π = 3,14 e apresente duas casas decimais. Qual o comprimento da chapa que vai circundar o cilindro? Qual a altura da chapa?",
+      "answer": "a) 3,77 m. b) 1,33 m.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q002/",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2017/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q002/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Chapa para a lateral de um cilindro",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em metros, o comprimento é π·1,2 = 3,768, ou 3,77 m arredondados."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O raio vale 0,60 m, e π·0,60²·h = 1,5. Dividindo, h ≈ 1,33 m."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2017-segunda-fase-matematica--3",
+      "examSourceKey": "ufpr-2017-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Entre 1.075 entrevistados, 344 manifestaram preferência por A e 731 por B."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual foi o percentual favorável a A?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A amostra contém 571 mulheres e 504 homens. Se 25% dos homens preferem A, quantas mulheres preferem B?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Distribuição das intenções de voto Entre 1.075 entrevistados, 344 manifestaram preferência por A e 731 por B. Qual foi o percentual favorável a A? A amostra contém 571 mulheres e 504 homens. Se 25% dos homens preferem A, quantas mulheres preferem B?",
+      "answer": "a) 32%. b) 353 mulheres.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q003/",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2017/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q003/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Distribuição das intenções de voto",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A razão 344/1.075 é 0,32."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "São 126 homens com A. As mulheres com A são 344 − 126 = 218. Logo 571 − 218 = 353 preferem B."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2017-segunda-fase-matematica--4",
+      "examSourceKey": "ufpr-2017-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere g(x) = (3x − 4)/(1 − 4x)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual o domínio real de g?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre sua inversa."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Inversa de uma função racional Considere g(x) = (3x − 4)/(1 − 4x). Qual o domínio real de g? Encontre sua inversa.",
+      "answer": "a) ℝ sem 1/4. b) g⁻¹(x) = (x + 4)/(4x + 3), x ≠ −3/4.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q004/",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2017/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q004/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Inversa de uma função racional",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O denominador deve ser diferente de zero, o que elimina somente x = 1/4."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Partindo de y(1 − 4x) = 3x − 4, reúna os termos com x: y + 4 = x(3 + 4y). Isole x e troque o nome da variável de entrada."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2017-segunda-fase-matematica--5",
+      "examSourceKey": "ufpr-2017-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um agricultor tem 120 m de arame e quer usar tudo para cercar três lados de uma horta retangular."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual a área se a horta for quadrada?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Sem exigir lados iguais, qual a maior área?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Retângulo cercado em três lados Um agricultor tem 120 m de arame e quer usar tudo para cercar três lados de uma horta retangular. Qual a área se a horta for quadrada? Sem exigir lados iguais, qual a maior área?",
+      "answer": "a) 1.600 m². b) 1.800 m².",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q005/",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2017/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q005/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Retângulo cercado em três lados",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os três lados cercados medem 40 m cada, dando 40² m²."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Com duas laterais de medida x e um fundo de 120 − 2x, a área é x(120 − 2x). Seu máximo ocorre em x = 30, com fundo 60 e área 1.800."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2017-segunda-fase-matematica--6",
+      "examSourceKey": "ufpr-2017-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma circunferência C₁ tem centro P = (3, 4) e raio 2. C₂ satisfaz x² + y² = ρ²."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Escreva uma equação de C₁."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para quais raios de C₂ existe um ponto comum às duas circunferências?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Interseção de duas circunferências Uma circunferência C₁ tem centro P = (3, 4) e raio 2. C₂ satisfaz x² + y² = ρ². Escreva uma equação de C₁. Para quais raios de C₂ existe um ponto comum às duas circunferências?",
+      "answer": "a) (x − 3)² + (y − 4)² = 4. b) 3 ≤ ρ ≤ 7 para raio ρ não negativo.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q006/",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2017/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q006/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Interseção de duas circunferências",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os pontos de C₁ distam 2 de P. Eleve a fórmula da distância ao quadrado."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os centros distam 5. O ponto de C₁ mais próximo da origem dista 5 − 2 = 3, e o mais distante, 5 + 2 = 7. Incluem-se os extremos, que dão tangência. Se ρ for tratado como parâmetro real sem restrição de sinal, a condição equivalente é 3 ≤ |ρ| ≤ 7."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2017-segunda-fase-matematica--7",
+      "examSourceKey": "ufpr-2017-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a função f(x) = 4 cos(πx/4) − 3, para x real."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual o menor valor da função?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para quais argumentos f(x) = −1?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cosseno com período modificado Considere a função f(x) = 4 cos(πx/4) − 3, para x real. Qual o menor valor da função? Para quais argumentos f(x) = −1?",
+      "answer": "a) −7. b) x = 8k ± 4/3, com k inteiro.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q007/",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2017/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q007/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cosseno com período modificado",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O mínimo do cosseno é −1; a expressão então vale −4 − 3."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "É necessário cos(πx/4) = 1/2. Assim πx/4 = 2kπ ± π/3, fornecendo as duas famílias."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2017-segunda-fase-matematica--8",
+      "examSourceKey": "ufpr-2017-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma impressora produz 15 páginas por minuto no modo preto e branco, e 8 por minuto no modo colorido."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quanto tempo leva para imprimir 230 páginas em preto e branco?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em 30 minutos sem interrupção ela imprimiu 366 páginas nos dois modos. Quantas eram coloridas?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dois ritmos de impressão Uma impressora produz 15 páginas por minuto no modo preto e branco, e 8 por minuto no modo colorido. Quanto tempo leva para imprimir 230 páginas em preto e branco? Em 30 minutos sem interrupção ela imprimiu 366 páginas nos dois modos. Quantas eram coloridas?",
+      "answer": "a) 15 min 20 s. b) 96 páginas em cores.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q008/",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 8,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2017/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q008/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dois ritmos de impressão",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "230/15 = 15 + 1/3 minuto. Um terço de minuto corresponde a 20 segundos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Se c minutos foram em cores, 8c + 15(30 − c) = 366. Isso dá c = 12 minutos, correspondendo a 8·12 páginas."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2017-segunda-fase-matematica--9",
+      "examSourceKey": "ufpr-2017-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A base de um triângulo mede 8 cm e os ângulos nas suas extremidades medem 75° e 60°. Denote o ângulo do vértice restante por α e o lado oposto a 60° por x."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre α."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule x."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ângulos e lados de um triângulo A base de um triângulo mede 8 cm e os ângulos nas suas extremidades medem 75° e 60°. Denote o ângulo do vértice restante por α e o lado oposto a 60° por x. Encontre α. Calcule x.",
+      "answer": "a) 45°. b) 4√6 cm.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q009/",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2017/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q009/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ângulos e lados de um triângulo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Subtraia os dois ângulos dados da soma interna de 180°."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A lei dos senos dá x/sen 60° = 8/sen 45°. A razão dos senos fornece x = 4√6."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2017-segunda-fase-matematica--10",
+      "examSourceKey": "ufpr-2017-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Seja p(x) = x³ + 2x² − 7x − 2."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule p(−2/5)."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quais são as raízes de p?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Valor e raízes de um polinômio Seja p(x) = x³ + 2x² − 7x − 2. Calcule p(−2/5). Quais são as raízes de p?",
+      "answer": "a) 132/125. b) 2 e −2 ± √3.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q010/",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2017/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2017-2fase-prova-matematica-mat-q010/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Valor e raízes de um polinômio",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em denominador 125, os termos dão −8 + 40 + 350 − 250 = 132."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "p(2) = 0, então (x − 2) é fator. Dividindo, resta x² + 4x + 1, cujas raízes são −2 ± √3."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    }
+  ]
+}

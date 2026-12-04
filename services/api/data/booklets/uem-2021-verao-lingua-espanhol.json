@@ -1,0 +1,893 @@
+{
+  "exam": {
+    "sourceKey": "uem-2021-verao-lingua-espanhol",
+    "institutionSlug": "uem",
+    "year": 2021,
+    "phase": "Prova única",
+    "booklet": "Verão · Língua estrangeira · Espanhol",
+    "title": "UEM · Verão 2021 · Língua estrangeira · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "totalOriginal": 50,
+      "includedNumbers": [26, 27, 28, 29, 30],
+      "questionCount": 5,
+      "nativeCoverage": "Opção alternativa de língua estrangeira do mesmo caderno, números 26–30. São 5 questões próprias. As demais questões comuns são compartilhadas com a versão de referência.",
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito definitivo da CVU",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+      "sourceSha256": "db7c9e949f706f92d467db9b993b77d72ad7e604bd45d38f26950b2430f635a8",
+      "coverage": "Opção alternativa de língua estrangeira do mesmo caderno, números 26–30. São 5 questões próprias. As demais questões comuns são compartilhadas com a versão de referência.",
+      "courseExample": "Engenharia Química",
+      "courseManual": "https://www.vestibular.uem.br/manuais/manual_candidato_27.pdf#page=25",
+      "relatedExamSourceKey": "uem-2021-verao-matematica",
+      "language": "espanhol",
+      "alternativeTo": "ingles",
+      "sectionSize": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2021-verao-lingua-espanhol--26",
+      "examSourceKey": "uem-2021-verao-lingua-espanhol",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Lee el fragmento de Yo, Claudio, de Alejandra Costamagna, en las páginas 12–13. Examina quién narra y qué ocurre. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El título identificaría a Claudio como narrador en primera persona de una novela intimista."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Sería una entrevista entre dos jóvenes con el mismo nombre."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La historia trataría de una madre que visita dos veces a su hija hospitalizada."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Las respuestas de Claudia a Claudio revelan falta de convicción."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "En los dos encuentros, uno de los personajes le pide al otro que lo acompañe."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "El narrador y los encuentros Lee el fragmento de Yo, Claudio, de Alejandra Costamagna, en las páginas 12–13. Examina quién narra y qué ocurre. El título identificaría a Claudio como narrador en primera persona de una novela intimista. Sería una entrevista entre dos jóvenes con el mismo nombre. La historia trataría de una madre que visita dos veces a su hija hospitalizada. Las respuestas de Claudia a Claudio revelan falta de convicción. En los dos encuentros, uno de los personajes le pide al otro que lo acompañe.",
+      "answer": "24 (08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+      "page": 13,
+      "metadata": {
+        "originalNumber": 26,
+        "originalFormat": "Somatória",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "El narrador y los encuentros",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A pessoa do título não define a voz narrativa. O fragmento acompanha os personagens em terceira pessoa, e a classificação proposta não decorre do texto."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Há diálogo dentro de narrativa ficcional. Os personagens se chamam Claudio e Claudia, e o gênero não é entrevista."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. As visitas e relações descritas não correspondem a esse resumo."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As hesitações e a forma de responder participam do clima de incerteza que envolve a visita."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A solicitação de companhia reaparece e liga os dois momentos narrativos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2021-verao-lingua-espanhol--27",
+      "examSourceKey": "uem-2021-verao-lingua-espanhol",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Recupera las referencias del texto de las páginas 12–13. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La paciente a la que visita la pareja se llama Sonia Vera Castro."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Al final Claudio abre el bolso de Claudia y observa un objeto que estaba allí."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ambos encuentros tienen como referencia el mismo lugar, Morandé."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "En el primer trayecto el vehículo estaría lleno de mujeres con las venas abiertas."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Claudia pregunta por Alejandra Costamagna en el hospital."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Personajes y detalles de la visita Recupera las referencias del texto de las páginas 12–13. La paciente a la que visita la pareja se llama Sonia Vera Castro. Al final Claudio abre el bolso de Claudia y observa un objeto que estaba allí. Ambos encuentros tienen como referencia el mismo lugar, Morandé. En el primer trayecto el vehículo estaría lleno de mujeres con las venas abiertas. Claudia pregunta por Alejandra Costamagna en el hospital.",
+      "answer": "07 (01 + 02 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+      "page": 13,
+      "metadata": {
+        "originalNumber": 27,
+        "originalFormat": "Somatória",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "04"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Personajes y detalles de la visita",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Esse é o nome informado no episódio hospitalar."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A ação de abrir o fecho e olhar os pertences é atribuída a Claudio."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A repetição do ponto de encontro ajuda a ligar as duas cenas; o nome integra a identificação da rua ou esquina."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A descrição de veias visíveis em uma pessoa não significa ferimentos nem se estende a todas as passageiras."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Costamagna é a autora; a paciente perguntada no relato tem outro nome."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2021-verao-lingua-espanhol--28",
+      "examSourceKey": "uem-2021-verao-lingua-espanhol",
+      "number": 28,
+      "code": "28",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Clasifica los ejemplos señalados en la página 13. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Segunda y catorce serían, respectivamente, cardinal y ordinal."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Un banquito y una libretita serían dos diminutivos introducidos por el mismo artículo definido masculino singular."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Venas gruesas y estómago hinchado presentan nombre de parte del cuerpo seguido de adjetivo."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Una micro y la micro llevarían, respectivamente, un numeral y un artículo apocopado."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ojos abiertos tiene nombre y adjetivo masculinos plurales; muy abierta combina adverbio y adjetivo femenino singular."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Palabras y concordancia Clasifica los ejemplos señalados en la página 13. Segunda y catorce serían, respectivamente, cardinal y ordinal. Un banquito y una libretita serían dos diminutivos introducidos por el mismo artículo definido masculino singular. Venas gruesas y estómago hinchado presentan nombre de parte del cuerpo seguido de adjetivo. Una micro y la micro llevarían, respectivamente, un numeral y un artículo apocopado. Ojos abiertos tiene nombre y adjetivo masculinos plurales; muy abierta combina adverbio y adjetivo femenino singular.",
+      "answer": "20 (04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+      "page": 13,
+      "metadata": {
+        "originalNumber": 28,
+        "originalFormat": "Somatória",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["04", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Palabras y concordancia",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Segunda indica ordem, enquanto catorce expressa quantidade."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Há diminutivos, mas un e una são indefinidos, com gêneros diferentes."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O modificador concorda com o nome em cada expressão."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. No trecho, una e la desempenham função de artigos femininos, indefinido e definido, sem a análise de apócope proposta."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Muy intensifica aberta e não recebe flexão de gênero ou número."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2021-verao-lingua-espanhol--29",
+      "examSourceKey": "uem-2021-verao-lingua-espanhol",
+      "number": 29,
+      "code": "29",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Retoma los tiempos y personas de las formas en las páginas 12–13. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se quedaron, informaron y hubiera pertenecerían todos al pretérito indefinido."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Viajaba, tenía y parecían corresponden al imperfecto del indicativo."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Tengo, sabes y tiene corresponden a la primera, segunda y tercera persona singular del presente de indicativo."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Caminaron y recorrieron son formas de tercera persona plural del pretérito indefinido."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se había puesto sería una forma de poder en pretérito perfecto compuesto."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Flexión de los verbos del cuento Retoma los tiempos y personas de las formas en las páginas 12–13. Se quedaron, informaron y hubiera pertenecerían todos al pretérito indefinido. Viajaba, tenía y parecían corresponden al imperfecto del indicativo. Tengo, sabes y tiene corresponden a la primera, segunda y tercera persona singular del presente de indicativo. Caminaron y recorrieron son formas de tercera persona plural del pretérito indefinido. Se había puesto sería una forma de poder en pretérito perfecto compuesto.",
+      "answer": "14 (02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+      "page": 13,
+      "metadata": {
+        "originalNumber": 29,
+        "originalFormat": "Somatória",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["02", "04", "08"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Flexión de los verbos del cuento",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. As duas primeiras são indefinido plural; hubiera é imperfeito do subjuntivo."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As terminações variam conforme conjugação e número, mas todas descrevem o quadro passado."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os sujeitos compatíveis são yo, tú e él/ella, respectivamente."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os verbos caminar e recorrer registram ações concluídas no passado narrado."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. É forma de ponerse construída com había e o particípio puesto; o tempo é pluscuamperfecto."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2021-verao-lingua-espanhol--30",
+      "examSourceKey": "uem-2021-verao-lingua-espanhol",
+      "number": 30,
+      "code": "30",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "En la página 13, comprueba los referentes y el vocabulario del cuento. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Crema y gris designan los colores asociados en el relato a los dientes y a la libreta, respectivamente."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Descifrar significaría convertir algo en cifras numéricas."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El cierre que Claudio descorre pertenece al bolso que abre."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Venas, en la descripción de su grosor y color, significaría viviendas."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Medio destapada describiría a Claudia tendida sobre las sábanas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Objetos y sentidos del relato En la página 13, comprueba los referentes y el vocabulario del cuento. Crema y gris designan los colores asociados en el relato a los dientes y a la libreta, respectivamente. Descifrar significaría convertir algo en cifras numéricas. El cierre que Claudio descorre pertenece al bolso que abre. Venas, en la descripción de su grosor y color, significaría viviendas. Medio destapada describiría a Claudia tendida sobre las sábanas.",
+      "answer": "05 (01 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve21/P1.pdf",
+      "page": 13,
+      "metadata": {
+        "originalNumber": 30,
+        "originalFormat": "Somatória",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve21/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "04"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Objetos y sentidos del relato",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os nomes de cor especificam como são percebidos esses dois objetos distintos."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. No trecho, descifrar significa decifrar ou compreender algo difícil de interpretar."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A expressão descreve o movimento de abrir o fecho do objeto antes de examinar o conteúdo."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Designa vasos sanguíneos, não moradias."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A referência é à mulher observada na cama do hospital; é preciso distinguir a visitante da paciente."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

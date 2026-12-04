@@ -1,0 +1,352 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2025-unicamp-he-artes-cenicas",
+    "institutionSlug": "unicamp",
+    "year": 2025,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Cênicas",
+    "kind": "vestibular",
+    "title": "Unicamp · 2025 · Habilidades específicas · Artes Cênicas",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/06/HE_ACenicas.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/06/HE_ACenicas.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2025-unicamp-he-artes-cenicas",
+      "label": "Habilidades específicas · Artes Cênicas",
+      "aliases": [],
+      "wholeOnly": false,
+      "pageCount": 11,
+      "totalOriginal": 5,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2025/",
+      "questionCount": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2025-unicamp-he-artes-cenicas--1",
+      "examSourceKey": "prova-unicamp-2025-unicamp-he-artes-cenicas",
+      "number": 1,
+      "code": "Teórica · 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione a presença coletiva do teatro a uma possível transformação do uso de ruas e praças. Apoie a análise na bibliografia da edição."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O que o teatro pode mudar numa praça? Relacione a presença coletiva do teatro a uma possível transformação do uso de ruas e praças. Apoie a análise na bibliografia da edição.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/06/HE_ACenicas.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2025/",
+        "originalLabel": "Teórica · 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O que o teatro pode mudar numa praça?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma praça destinada à passagem rápida pode tornar-se local de encontro quando uma roda de atores reorganiza a circulação. Voz, ritmo e disposição dos corpos convidam transeuntes a parar ou a assistir de posições diferentes. O acesso livre amplia quem pode encontrar o espetáculo, embora não garanta por si só que todas as pessoas se sintam incluídas. Examinar as decisões do grupo torna a ideia de transformação mais concreta."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2025-unicamp-he-artes-cenicas--2",
+      "examSourceKey": "prova-unicamp-2025-unicamp-he-artes-cenicas",
+      "number": 2,
+      "code": "Teórica · 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise uma experiência em festividade ou performance aberta. Se não a presenciou, formule uma situação possível a partir de seu repertório e da bibliografia. Identifique elementos de teatralidade."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Identificar teatralidade numa prática pública Analise uma experiência em festividade ou performance aberta. Se não a presenciou, formule uma situação possível a partir de seu repertório e da bibliografia. Identifique elementos de teatralidade.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/06/HE_ACenicas.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2025/",
+        "originalLabel": "Teórica · 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Identificar teatralidade numa prática pública",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Num cortejo, uma mudança de música pode anunciar uma figura, separar os participantes, abrir caminho e dirigir os olhares. Esses sinais organizam uma ação para uma comunidade presente, mesmo sem um palco elevado. Se a resposta for hipotética, explique essa condição e mostre de que prática conhecida retirou as observações."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2025-unicamp-he-artes-cenicas--3",
+      "examSourceKey": "prova-unicamp-2025-unicamp-he-artes-cenicas",
+      "number": 3,
+      "code": "Teórica · 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare um espetáculo concebido para um edifício teatral com outro concebido para o espaço público."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Do edifício teatral ao espaço público Compare um espetáculo concebido para um edifício teatral com outro concebido para o espaço público.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/06/HE_ACenicas.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2025/",
+        "originalLabel": "Teórica · 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Do edifício teatral ao espaço público",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No edifício, luz, acústica, distância e horário de entrada podem ser relativamente controlados. Na rua, ruídos, travessias e públicos que chegam em momentos distintos tornam-se condições de composição. Um motivo musical repetido pode informar a quem chega agora qual é o foco da ação. A diferença é de concepção e de relação com o lugar, não apenas de atuar sob teto ou ao ar livre."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2025-unicamp-he-artes-cenicas--4",
+      "examSourceKey": "prova-unicamp-2025-unicamp-he-artes-cenicas",
+      "number": 4,
+      "code": "Sala de aula",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Realize os exercícios de criação de corporeidades e vocalidades propostos em sala de aula. Observe como sua ação se modifica em relação ao grupo."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 3–4."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Experimentar corpo e voz com parceiros Realize os exercícios de criação de corporeidades e vocalidades propostos em sala de aula. Observe como sua ação se modifica em relação ao grupo.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/06/HE_ACenicas.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2025/",
+        "originalLabel": "Sala de aula",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "3–4",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Experimentar corpo e voz com parceiros",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tome uma frase e experimente como diferentes apoios e durações alteram a voz. Depois responda à proposta sonora de outra pessoa mantendo a escuta do conjunto. A prática testa disponibilidade, não a reprodução de uma coreografia inventada de antemão. O acompanhamento e a sequência ao vivo constam do contexto da avaliação."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2025-unicamp-he-artes-cenicas--5",
+      "examSourceKey": "prova-unicamp-2025-unicamp-he-artes-cenicas",
+      "number": 5,
+      "code": "Palco",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Apresente a cena preparada, demonstrando compreensão do texto, presença cênica e organização espacial conforme os critérios da edição."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Interpretar o texto no espaço Apresente a cena preparada, demonstrando compreensão do texto, presença cênica e organização espacial conforme os critérios da edição.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/06/HE_ACenicas.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2025/",
+        "originalLabel": "Palco",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Interpretar o texto no espaço",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Desenhe o percurso da personagem em função da relação que ela tenta modificar. Uma aproximação pode coincidir com uma tentativa de persuadir, e uma parada brusca pode mostrar que a resposta do interlocutor mudou a situação. A clareza dessas mudanças permite avaliar a leitura do texto na ação apresentada."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

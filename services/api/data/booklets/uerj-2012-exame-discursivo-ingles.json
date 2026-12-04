@@ -1,0 +1,847 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2012-exame-discursivo-ingles",
+    "institutionSlug": "uerj",
+    "year": 2012,
+    "phase": "2ª fase",
+    "booklet": "Inglês",
+    "title": "UERJ 2012 · Exame Discursivo · Inglês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Questões 01–10 da prova específica de Inglês (integral).",
+      "sectionPages": [23, 29],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2012-discursivo-ingles-01",
+      "examSourceKey": "uerj-2012-exame-discursivo-ingles",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para que serviria o newspad de 2001: Uma odisseia no espaço? Por que a ficção científica mais antiga pode satisfazer leitores de hoje?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Andy Sawyer, artigo sobre ficção científica e previsões. Caderno oficial, página 23.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=23",
+          "page": 23,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 1 e trechos destacados, página 24.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=24",
+          "page": 24
+        }
+      ],
+      "searchText": "Uma máquina de ler notícias Para que serviria o newspad de 2001: Uma odisseia no espaço? Por que a ficção científica mais antiga pode satisfazer leitores de hoje?",
+      "answer": "O aparelho permite consultar o jornal escolhido. O leitor pode reconhecer na invenção imaginada um antecessor de tecnologia que se tornou familiar.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 24,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma máquina de ler notícias",
+        "originalNumber": 1,
+        "edition": 2012,
+        "sourcePage": 24,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [23],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma máquina de ler notícias",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A satisfação decorre da comparação entre os tempos da invenção literária e de sua concretização."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-ingles-02",
+      "examSourceKey": "uerj-2012-exame-discursivo-ingles",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que tese é ilustrada pelos exemplos do segundo parágrafo? Indique duas invenções citadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Andy Sawyer, artigo sobre ficção científica e previsões. Caderno oficial, página 23.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=23",
+          "page": 23,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 24.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=24",
+          "page": 24
+        }
+      ],
+      "searchText": "Inventar o futuro Que tese é ilustrada pelos exemplos do segundo parágrafo? Indique duas invenções citadas.",
+      "answer": "É antiga a preocupação com a maneira como a ciência transformaria o futuro. Entre os exemplos estão camas de ar e máquinas de ordenha.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 24,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Inventar o futuro",
+        "originalNumber": 2,
+        "edition": 2012,
+        "sourcePage": 24,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [23],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Inventar o futuro",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O autor não situa essas previsões apenas na ficção moderna; os exemplos ampliam sua perspectiva histórica."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-ingles-03",
+      "examSourceKey": "uerj-2012-exame-discursivo-ingles",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ao considerar inacreditável Paris no século XX, o editor rejeitou o livro pela coerência interna ou pela relação com a realidade? Justifique."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Andy Sawyer, artigo sobre ficção científica e previsões. Caderno oficial, página 23.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=23",
+          "page": 23,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 25.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=25",
+          "page": 25
+        }
+      ],
+      "searchText": "A recusa do editor de Verne Ao considerar inacreditável Paris no século XX, o editor rejeitou o livro pela coerência interna ou pela relação com a realidade? Justifique.",
+      "answer": "Pela relação com a realidade. As previsões lhe pareciam afastadas demais das possibilidades reconhecíveis na época.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 25,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A recusa do editor de Verne",
+        "originalNumber": 3,
+        "edition": 2012,
+        "sourcePage": 25,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [23],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A recusa do editor de Verne",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma narrativa pode ser internamente coerente e ainda assim parecer inverossímil diante do mundo conhecido pelo editor."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-ingles-04",
+      "examSourceKey": "uerj-2012-exame-discursivo-ingles",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Traduza as duas frases sobre uma revista de ficção científica e um periódico britânico."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Andy Sawyer, artigo sobre ficção científica e previsões. Caderno oficial, página 23.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=23",
+          "page": 23,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 25.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=25",
+          "page": 25
+        }
+      ],
+      "searchText": "Duas publicações e o ano 2000 Traduza as duas frases sobre uma revista de ficção científica e um periódico britânico.",
+      "answer": "Em 1926, a primeira edição de Amazing Stories anunciava com entusiasmo que a ficção extravagante de hoje poderia ser fato amanhã. Em 1928, o Daily Mail publicou previsões para 2000, inclusive grandes televisores planos em lugares públicos, quase sem causar espanto.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 25,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Duas publicações e o ano 2000",
+        "originalNumber": 4,
+        "edition": 2012,
+        "sourcePage": 25,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [23],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas publicações e o ano 2000",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na tradução, conserve as datas e distinga o entusiasmo da primeira reação da pouca surpresa diante da segunda."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-ingles-05",
+      "examSourceKey": "uerj-2012-exame-discursivo-ingles",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que duas áreas se unem na previsão do futuro discutida no último parágrafo? Como o exemplo do escritor esclarece isso?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Andy Sawyer, artigo sobre ficção científica e previsões. Caderno oficial, página 23.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=23",
+          "page": 23,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 5 e trechos destacados, página 26.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=26",
+          "page": 26
+        }
+      ],
+      "searchText": "Entre arte e ciência Que duas áreas se unem na previsão do futuro discutida no último parágrafo? Como o exemplo do escritor esclarece isso?",
+      "answer": "Arte e ciência. O autor de ficção recorre à imaginação, mas também à sua formação científica e às pesquisas de seu tempo.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 26,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Entre arte e ciência",
+        "originalNumber": 5,
+        "edition": 2012,
+        "sourcePage": 26,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [23],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Entre arte e ciência",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Identifique tanto a criação artística do enredo quanto a base de conhecimento disponível para projetá-lo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-ingles-06",
+      "examSourceKey": "uerj-2012-exame-discursivo-ingles",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Retire do artigo dois verbos ingleses associados à previsão e dois substantivos que designem publicações."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Andy Sawyer, artigo sobre ficção científica e previsões. Caderno oficial, página 23.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=23",
+          "page": 23,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 26.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=26",
+          "page": 26
+        }
+      ],
+      "searchText": "Dois campos vocabulares Retire do artigo dois verbos ingleses associados à previsão e dois substantivos que designem publicações.",
+      "answer": "Verbos: project e foretell. Substantivos: magazine e newspaper.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 26,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Dois campos vocabulares",
+        "originalNumber": 6,
+        "edition": 2012,
+        "sourcePage": 26,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [23],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Dois campos vocabulares",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os primeiros descrevem antecipação do futuro; os segundos denominam meios pelos quais os textos circulam."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-ingles-07",
+      "examSourceKey": "uerj-2012-exame-discursivo-ingles",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que suposição do narrador é desfeita ao encontrar a vidente? Indique em inglês a passagem que corrige sua expectativa."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "The Fortune Teller, narrativa publicada em Helium. Caderno oficial, página 27.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=27",
+          "page": 27,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A imagem preconcebida da vidente Que suposição do narrador é desfeita ao encontrar a vidente? Indique em inglês a passagem que corrige sua expectativa.",
+      "answer": "Ele não imaginava que uma vidente pudesse ser bonita. A correção está no parágrafo em que enumera idades, corpos e condições econômicas variados e termina com “But this one was pretty”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 27,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A imagem preconcebida da vidente",
+        "originalNumber": 7,
+        "edition": 2012,
+        "sourcePage": 27,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [27],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A imagem preconcebida da vidente",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A enumeração desfaz a ideia de que a profissão determine um tipo físico. Para a transcrição integral, localize as duas frases finais do parágrafo indicado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-ingles-08",
+      "examSourceKey": "uerj-2012-exame-discursivo-ingles",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique o tempo das formas verbais destacadas e o momento a que elas se referem. Qual o efeito dessa escolha?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "The Fortune Teller, narrativa publicada em Helium. Caderno oficial, página 27.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=27",
+          "page": 27,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 28.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=28",
+          "page": 28
+        }
+      ],
+      "searchText": "Um presente que narra o passado Indique o tempo das formas verbais destacadas e o momento a que elas se referem. Qual o efeito dessa escolha?",
+      "answer": "Estão no presente simples, mas contam acontecimentos passados. O recurso aproxima o leitor da cena e a torna mais imediata.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 28,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Um presente que narra o passado",
+        "originalNumber": 8,
+        "edition": 2012,
+        "sourcePage": 28,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [27],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Um presente que narra o passado",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "É preciso distinguir a forma gramatical do lugar que o acontecimento ocupa na cronologia da história."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-ingles-09",
+      "examSourceKey": "uerj-2012-exame-discursivo-ingles",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais referentes são retomados nas quatro ocorrências pronominais apontadas na questão, na ordem em que aparecem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "The Fortune Teller, narrativa publicada em Helium. Caderno oficial, página 27.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=27",
+          "page": 27,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 28.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=28",
+          "page": 28
+        }
+      ],
+      "searchText": "Retomadas no conto Quais referentes são retomados nas quatro ocorrências pronominais apontadas na questão, na ordem em que aparecem?",
+      "answer": "O destino do narrador; a possibilidade de uma vidente ser bonita; o olhar sugestivo de uma cantada; o aviso na porta.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 28,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Retomadas no conto",
+        "originalNumber": 9,
+        "edition": 2012,
+        "sourcePage": 28,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [27],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Retomadas no conto",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Reconstrua para cada ocorrência a situação focalizada: o mesmo pronome pode remeter a uma ideia inteira ou a algo material que acaba de ser mencionado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-ingles-10",
+      "examSourceKey": "uerj-2012-exame-discursivo-ingles",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Traduza a mensagem final de fechamento do consultório e explique a graça."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "The Fortune Teller, narrativa publicada em Helium. Caderno oficial, página 27.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=27",
+          "page": 27,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 29.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=29",
+          "page": 29
+        }
+      ],
+      "searchText": "O aviso na porta Traduza a mensagem final de fechamento do consultório e explique a graça.",
+      "answer": "“Fechado hoje por circunstâncias imprevistas.” A justificativa inesperada parte justamente de quem anuncia ser capaz de prever o futuro.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 29,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O aviso na porta",
+        "originalNumber": 10,
+        "edition": 2012,
+        "sourcePage": 29,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [27],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O aviso na porta",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O humor surge da incoerência entre a profissão da pessoa e sua explicação para a ausência."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

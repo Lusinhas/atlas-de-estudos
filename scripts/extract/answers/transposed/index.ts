@@ -1,0 +1,1 @@
+export { transposed } from "./rows";

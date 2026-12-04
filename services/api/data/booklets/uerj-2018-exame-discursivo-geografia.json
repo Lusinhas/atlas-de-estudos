@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2018-exame-discursivo-geografia",
+    "institutionSlug": "uerj",
+    "year": 2018,
+    "phase": "2ª fase",
+    "booklet": "Geografia",
+    "kind": "vestibular",
+    "title": "UERJ 2018 · Exame Discursivo · Geografia",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Caderno integral de Geografia, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2018-discursivo-geografia-01",
+      "examSourceKey": "uerj-2018-exame-discursivo-geografia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual continente tem o menor número de países na categoria? Que setor predomina no PIB de economias desenvolvidas e por quê?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa dos países com participação superior a 0,4% no produto mundial. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O peso dos serviços no PIB Qual continente tem o menor número de países na categoria? Que setor predomina no PIB de economias desenvolvidas e por quê?",
+      "answer": "África. O terciário concentra serviços diversificados e de alto valor, como finanças e produção de informação, em mercados urbanos amplos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "O peso dos serviços no PIB",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O peso dos serviços no PIB",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare a quantidade de países da classe selecionada, e não a extensão continental. O crescimento dos serviços pode coexistir com indústria avançada."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-geografia-02",
+      "examSourceKey": "uerj-2018-exame-discursivo-geografia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê uma vantagem econômica e outra geopolítica para a China associadas ao projeto."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Notícia sobre investimentos chineses em infraestrutura de transporte. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Os corredores da Nova Rota da Seda Dê uma vantagem econômica e outra geopolítica para a China associadas ao projeto.",
+      "answer": "Corredores logísticos podem reduzir custos de comércio e de acesso a insumos. O financiamento e a articulação de rotas ampliam influência chinesa e relações com países parceiros.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Os corredores da Nova Rota da Seda",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Os corredores da Nova Rota da Seda",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A infraestrutura tem um efeito comercial e outro sobre a capacidade de organizar relações e dependências em escala internacional."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-geografia-03",
+      "examSourceKey": "uerj-2018-exame-discursivo-geografia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual o erro na fala sobre a duração do dia no solstício de inverno? Onde no planeta essa duração quase não varia no ano e por quê?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Tirinha sobre o solstício de inverno reproduzida na prova. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O que ocorre no solstício? Qual o erro na fala sobre a duração do dia no solstício de inverno? Onde no planeta essa duração quase não varia no ano e por quê?",
+      "answer": "No hemisfério em inverno é o dia mais curto, não o mais longo. No equador, a trajetória diária fica aproximadamente dividida em partes iluminada e escura iguais durante o ano, com dias próximos de doze horas.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "O que ocorre no solstício?",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O que ocorre no solstício?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A inclinação axial afeta a duração do dia mais intensamente em latitudes elevadas. Distinga duração do dia de intensidade instantânea da radiação solar."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-geografia-04",
+      "examSourceKey": "uerj-2018-exame-discursivo-geografia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que característica fundiária os gráficos evidenciam? Entre os ecossistemas florestais mostrados, quais os biomas de maior e de menor percentual de redução, respectivamente?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gráficos da estrutura fundiária e mapa do percentual de redução de vegetação por bioma. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Terras e desmatamento Que característica fundiária os gráficos evidenciam? Entre os ecossistemas florestais mostrados, quais os biomas de maior e de menor percentual de redução, respectivamente?",
+      "answer": "A área rural concentra-se em parcela pequena dos proprietários. No mapa comparado, Mata Atlântica é a de maior redução proporcional e Amazônia a de menor proporção desmatada.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Terras e desmatamento",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Terras e desmatamento",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O indicador é percentual da cobertura original. Uma proporção menor em bioma de grande extensão ainda pode corresponder a uma grande área absoluta perdida."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-geografia-05",
+      "examSourceKey": "uerj-2018-exame-discursivo-geografia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Associe nível educacional e forma da pirâmide em cada país empregando dois indicadores demográficos diferentes."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pirâmides de Burkina Faso e Sri Lanka com indicadores de escolarização. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Educação e pirâmides etárias Associe nível educacional e forma da pirâmide em cada país empregando dois indicadores demográficos diferentes.",
+      "answer": "Em Burkina Faso, menor acesso médio à escolarização se relaciona, em conjunto com outros fatores, à fecundidade mais elevada e à base mais larga. No Sri Lanka, melhores condições educacionais se associam a melhores condições de saúde e maior longevidade, perceptível no topo.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Educação e pirâmides etárias",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Educação e pirâmides etárias",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Evite tratar a escola como causa exclusiva. O exercício compara relações demográficas e de desenvolvimento em grupos populacionais."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-geografia-06",
+      "examSourceKey": "uerj-2018-exame-discursivo-geografia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique duas mudanças territoriais entre os anos 1950 e 1990 e duas características agropecuárias posteriores."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Série de mapas da evolução político-administrativa e geoeconômica da região. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O Centro-Oeste em transformação Indique duas mudanças territoriais entre os anos 1950 e 1990 e duas características agropecuárias posteriores.",
+      "answer": "Instalação do Distrito Federal e divisão de Mato Grosso com a criação de Mato Grosso do Sul. Entre os traços econômicos estão agricultura de grãos de alta produtividade e grandes propriedades mecanizadas.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "O Centro-Oeste em transformação",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O Centro-Oeste em transformação",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Distinguir criação de unidades políticas e expansão de sistemas produtivos permite responder aos dois planos da questão."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-geografia-07",
+      "examSourceKey": "uerj-2018-exame-discursivo-geografia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que tipo de chuva caracteriza o lugar e como o relevo participa de sua formação?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Perfil topográfico e dados sobre Quinault Ranger, no caderno de Geografia. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A chuva na costa oeste dos EUA Que tipo de chuva caracteriza o lugar e como o relevo participa de sua formação?",
+      "answer": "Chuva orográfica. O ar úmido proveniente do Pacífico é forçado a subir a vertente, resfria-se e condensa vapor, produzindo precipitação no lado de barlavento.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "A chuva na costa oeste dos EUA",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A chuva na costa oeste dos EUA",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare as condições antes e depois da barreira montanhosa. O relevo determina o movimento ascendente que favorece a chuva."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-geografia-08",
+      "examSourceKey": "uerj-2018-exame-discursivo-geografia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O que favoreceu o crescimento do Médio Vale do Paraíba e das Baixadas Litorâneas, respectivamente?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa das regiões de governo do Rio de Janeiro e dados de crescimento urbano. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Duas regiões fluminenses O que favoreceu o crescimento do Médio Vale do Paraíba e das Baixadas Litorâneas, respectivamente?",
+      "answer": "Industrialização metal-mecânica e automobilística ao longo do eixo Rio–São Paulo no Médio Vale. Turismo e veraneio nas Baixadas Litorâneas estimularam residência, comércio e serviços.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Duas regiões fluminenses",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Duas regiões fluminenses",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A semelhança no crescimento urbano não exige que a base econômica das duas regiões seja a mesma."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-geografia-09",
+      "examSourceKey": "uerj-2018-exame-discursivo-geografia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como se chama a técnica, qual seu benefício e por que cheias eram consideradas bênçãos em determinados contextos agrícolas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Trecho sobre plantar seguindo o contorno e sobre as antigas cheias fluviais. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Plantio e deposição nos vales Como se chama a técnica, qual seu benefício e por que cheias eram consideradas bênçãos em determinados contextos agrícolas?",
+      "answer": "Plantio em curvas de nível. Ele reduz a velocidade do escoamento em encostas e a perda de solo. Nas várzeas, cheias podiam depositar sedimentos férteis e renovar as condições de plantio.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Plantio e deposição nos vales",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Plantio e deposição nos vales",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os dois processos envolvem água e solo, mas um ocorre na vertente e o outro na planície de deposição."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-geografia-10",
+      "examSourceKey": "uerj-2018-exame-discursivo-geografia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O processo descrito exemplifica melhor conservação ou preservação da natureza? Justifique."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Notícia sobre uso e proteção de nascentes, reproduzida pela UERJ. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Conservar uma nascente O processo descrito exemplifica melhor conservação ou preservação da natureza? Justifique.",
+      "answer": "Conservação: o projeto compatibiliza proteção do manancial com uso planejado e racional da água. A ideia de preservação estrita enfatiza proteger sem uso direto.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_Geografia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Conservar uma nascente",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2018,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Conservar uma nascente",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A resposta depende do que se propõe fazer com o recurso, e não da simples ocorrência das palavras na reportagem."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_Geografia.pdf"
+      }
+    }
+  ]
+}

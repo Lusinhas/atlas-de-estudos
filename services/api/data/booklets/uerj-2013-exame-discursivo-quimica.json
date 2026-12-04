@@ -1,0 +1,786 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2013-exame-discursivo-quimica",
+    "institutionSlug": "uerj",
+    "year": 2013,
+    "phase": "2ª fase",
+    "booklet": "Química",
+    "kind": "vestibular",
+    "title": "UERJ 2013 · Exame Discursivo · Química",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Caderno integral de Química, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2013-discursivo-quimica-01",
+      "examSourceKey": "uerj-2013-exame-discursivo-quimica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escreva a fórmula, classifique a ligação segundo o modelo escolar e indique um alótropo do carbono diferente do diamante."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O óxido empregado em algumas joias tem dois átomos de oxigênio para cada átomo de zircônio. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Óxido de zircônio e alótropos Escreva a fórmula, classifique a ligação segundo o modelo escolar e indique um alótropo do carbono diferente do diamante.",
+      "answer": "ZrO₂, ligação predominantemente iônica. Um alótropo é a grafite.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Óxido de zircônio e alótropos",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Óxido de zircônio e alótropos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Zr⁴⁺ e dois O²⁻ formam um conjunto neutro. Grafite e diamante apresentam arranjos distintos de átomos do mesmo elemento."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-quimica-02",
+      "examSourceKey": "uerj-2013-exame-discursivo-quimica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique o núcleo e as partículas pelo balanço de A e Z. Quantos elétrons há em um átomo neutro de Rf?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O registro apresenta Pu-242, um núcleo do elemento de maior primeira energia de ionização do segundo período e os produtos Rf-260 e quatro partículas iguais. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Conservação em equações nucleares Identifique o núcleo e as partículas pelo balanço de A e Z. Quantos elétrons há em um átomo neutro de Rf?",
+      "answer": "²⁴²₉₄Pu + ²²₁₀Ne → ²⁶⁰₁₀₄Rf + 4 ¹₀n. O átomo neutro de Rf tem 104 elétrons.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Conservação em equações nucleares",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Conservação em equações nucleares",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O gás nobre do segundo período é o neônio. A carga total à esquerda já é 104, então as quatro partículas não têm carga. A conservação das massas exige 22 para o neônio."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-quimica-03",
+      "examSourceKey": "uerj-2013-exame-discursivo-quimica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Segundo a hipótese da prova, calcule a concentração inicial do sal de chumbo e escreva sua fórmula."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Misturam-se 500 mL de KBr 0,040 mol/L e 500 mL de nitrato de chumbo(II), atingindo a saturação de PbBr₂. Kps = 4 × 10⁻⁶. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Solubilidade do brometo de chumbo Segundo a hipótese da prova, calcule a concentração inicial do sal de chumbo e escreva sua fórmula.",
+      "answer": "0,020 mol/L de Pb(NO₃)₂.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Solubilidade do brometo de chumbo",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Solubilidade do brometo de chumbo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diluição reduz [Br⁻] a 0,020 mol/L. Com Kps = [Pb²⁺][Br⁻]², a concentração final de chumbo é 0,010 mol/L. Antes da mistura, o mesmo soluto ocupava metade do volume."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-quimica-04",
+      "examSourceKey": "uerj-2013-exame-discursivo-quimica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine a diferença de potencial da reação espontânea e nomeie o reagente orgânico oxidado."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Os pares quinona/hidroquinona e Ag⁺/Ag têm potenciais de +0,7 V e +0,8 V, respectivamente. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Potenciais de redução Determine a diferença de potencial da reação espontânea e nomeie o reagente orgânico oxidado.",
+      "answer": "+0,1 V e benzeno-1,4-diol ou hidroquinona.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Potenciais de redução",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Potenciais de redução",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A prata iônica, do par de maior potencial, recebe elétrons. Invertemos a semirreação do par orgânico. A diferença é 0,8 − 0,7."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-quimica-05",
+      "examSourceKey": "uerj-2013-exame-discursivo-quimica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que grupo funcional origina o sal pela reação com a base e por que esse sal dissolve melhor em água?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "A figura mostra a estrutura da fluoresceína e a prova compara sua solubilidade à do sal monossódico. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Solubilidade da fluoresceína Que grupo funcional origina o sal pela reação com a base e por que esse sal dissolve melhor em água?",
+      "answer": "O grupo carboxila origina o carboxilato. Seus íons são hidratados por interações íon-dipolo.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Solubilidade da fluoresceína",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Solubilidade da fluoresceína",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A retirada do próton da carboxila gera uma carga, distribuída entre os oxigênios. A água polar estabiliza as espécies carregadas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-quimica-06",
+      "examSourceKey": "uerj-2013-exame-discursivo-quimica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use a lei de Hess para obter a energia necessária à formação de 1 kg de H₂ em C + H₂O(g) → CO + H₂. Nomeie o agente redutor."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Dados do caderno em kJ por reação: formação de H₂O(g), −242,0; formação de CO₂, −393,5; oxidação de 2 CO a 2 CO₂, −477,0. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Entalpia de reação e massa Use a lei de Hess para obter a energia necessária à formação de 1 kg de H₂ em C + H₂O(g) → CO + H₂. Nomeie o agente redutor.",
+      "answer": "4,35 × 10⁴ kJ com os dados fornecidos. O redutor é o carbono.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Entalpia de reação e massa",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "integração de conceitos avançados",
+            "conceito ou informação explícita"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Entalpia de reação e massa",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Inverta a formação de água, some a formação de CO₂ e subtraia meia reação de oxidação do CO. O saldo é +87 kJ por mol. Um quilograma de H₂ corresponde a 500 mol."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-quimica-07",
+      "examSourceKey": "uerj-2013-exame-discursivo-quimica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual substância leva menos tempo na fusão? Que técnica separa a mistura homogênea e qual propriedade física torna a separação possível?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "A e B são líquidos à temperatura ambiente e têm pontos de ebulição diferentes, como mostram as curvas de aquecimento. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Mudanças de fase Qual substância leva menos tempo na fusão? Que técnica separa a mistura homogênea e qual propriedade física torna a separação possível?",
+      "answer": "A. Uma destilação permite separar os líquidos pela diferença entre suas temperaturas de ebulição.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Mudanças de fase",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Mudanças de fase",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare a duração horizontal do primeiro patamar de cada curva. Na destilação, a fase de vapor é enriquecida no componente mais volátil."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-quimica-08",
+      "examSourceKey": "uerj-2013-exame-discursivo-quimica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique os dois gases e calcule os volumes correspondentes nas condições normais."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "A sequência industrial da prova forma um mol de SO₂ e um mol de CO para cada mol de Cu₂S. Admita transformação integral de 477 kg e volume molar de 22,4 L. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Gases da metalurgia do cobre Identifique os dois gases e calcule os volumes correspondentes nas condições normais.",
+      "answer": "Dióxido de enxofre e monóxido de carbono, com 67 200 L de cada.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Gases da metalurgia do cobre",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Gases da metalurgia do cobre",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cu₂S tem massa molar de aproximadamente 159 g/mol. Logo, 477 000 g representam 3000 mol. Cada produto gasoso tem 3000 × 22,4 L."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-quimica-09",
+      "examSourceKey": "uerj-2013-exame-discursivo-quimica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Balanceie a formação de iodato, iodeto e água por reação de I₂ com KOH. Calcule a massa de íon iodato em 1 kg de sal."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O sal contém 0,005% de iodato de potássio em massa. KIO₃ e IO₃⁻ têm massas molares aproximadas de 214 e 175 g/mol. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Iodato e composição mássica Balanceie a formação de iodato, iodeto e água por reação de I₂ com KOH. Calcule a massa de íon iodato em 1 kg de sal.",
+      "answer": "3 I₂ + 6 KOH → KIO₃ + 5 KI + 3 H₂O. Há aproximadamente 0,041 g de IO₃⁻.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Iodato e composição mássica",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Iodato e composição mássica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um quilograma contém 0,050 g de KIO₃. Apenas a fração 175/214 dessa massa corresponde ao íon iodato."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-quimica-10",
+      "examSourceKey": "uerj-2013-exame-discursivo-quimica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual a massa calculada de Pd para o gás consumido? Descreva as configurações dos dois alcenos resultantes."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "12,24 g de pent-2-ino passam a pent-2-eno. O paládio adsorve 900 volumes de H₂ por volume de metal. Densidades: H₂ = 0,08 g/L e Pd = 12,0 g/mL. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Hidrogenação parcial e geometria Qual a massa calculada de Pd para o gás consumido? Descreva as configurações dos dois alcenos resultantes.",
+      "answer": "60 g. Em CH₃–CH=CH–CH₂CH₃, metila e etila ficam do mesmo lado da dupla no isômero Z e de lados opostos no E.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Quimica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Hidrogenação parcial e geometria",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Hidrogenação parcial e geometria",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "12,24/68 = 0,18 mol requerem 0,36 g de H₂, equivalentes a 4,5 L. O volume de Pd é 4500/900 = 5 mL. Multiplicando pela densidade, obtêm-se 60 g."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Quimica.pdf"
+      }
+    }
+  ]
+}

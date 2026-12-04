@@ -1,0 +1,689 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2019-qualificacao-1-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2019,
+    "phase": "1ª fase",
+    "booklet": "1º Exame de Qualificação · Espanhol",
+    "title": "UERJ · 2019 · 1º Exame de Qualificação · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2018/09/2019_1eq_gabarito-1.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "language": "espanhol",
+      "qualificationExam": 1,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "questionCount": 5,
+      "includedNumbers": [24, 25, 26, 27, 28],
+      "sectionSize": 5,
+      "languageRange": [24, 28],
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6445",
+      "relatedExamSourceKey": "uerj-2019-qualificacao-1-ingles",
+      "alternativeTo": "ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2019-qualificacao-1-espanhol-24",
+      "examSourceKey": "uerj-2019-qualificacao-1-espanhol",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué elemento ambiental aparece en los dos textos sobre salud y epidemias?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Espanhol · leitura de apoio no caderno, página 14.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 24 e materiais de apoio no caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "¿Qué elemento ambiental aparece en los dos textos sobre salud y epidemias?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Alteraciones del ambiente"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Migración de primates"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Falta de vacunación"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Reforestación de la Amazonia"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2019,
+        "institution": "UERJ",
+        "qualificationExam": 1,
+        "originalNumber": 24,
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6445",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2018/09/2019_1eq_gabarito-1.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/32.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/32.pdf",
+          "sourcePage": 22,
+          "sourceSha256": "b6f8c88267b5a1e658122e5c24d2367696621b02d960b090a314234a213054ba"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os textos aproximam a discussão sobre saúde das mudanças ambientais. A resposta depende de reconhecer o ponto comum, mesmo quando os lugares descritos diferem."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2018/09/2019_1eq_gabarito-1.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-qualificacao-1-espanhol-25",
+      "examSourceKey": "uerj-2019-qualificacao-1-espanhol",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Según la lectura, ¿qué consecuencia del zika generó especial preocupación internacional?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Espanhol · leitura de apoio no caderno, página 14.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 25 e materiais de apoio no caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Según la lectura, ¿qué consecuencia del zika generó especial preocupación internacional?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Las epidemias anteriores en el Caribe"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La llegada de enfermos a Guatemala"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Los posibles daños durante el desarrollo prenatal"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La mortalidad en asentamientos"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2019,
+        "institution": "UERJ",
+        "qualificationExam": 1,
+        "originalNumber": 25,
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6445",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2018/09/2019_1eq_gabarito-1.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/32.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/32.pdf",
+          "sourcePage": 22,
+          "sourceSha256": "b6f8c88267b5a1e658122e5c24d2367696621b02d960b090a314234a213054ba"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A leitura destaca complicações no desenvolvimento de bebês quando a gestante é infectada, razão da preocupação citada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2018/09/2019_1eq_gabarito-1.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-qualificacao-1-espanhol-26",
+      "examSourceKey": "uerj-2019-qualificacao-1-espanhol",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué relación se establece entre los datos anteriores y la declaración oficial de que todo estaba controlado?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Espanhol · leitura de apoio no caderno, página 14.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 26 e materiais de apoio no caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "¿Qué relación se establece entre los datos anteriores y la declaración oficial de que todo estaba controlado?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Repetición"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Conclusión"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Corrección"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Contradicción"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2019,
+        "institution": "UERJ",
+        "qualificationExam": 1,
+        "originalNumber": 26,
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6445",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2018/09/2019_1eq_gabarito-1.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/32.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/32.pdf",
+          "sourcePage": 23,
+          "sourceSha256": "b6f8c88267b5a1e658122e5c24d2367696621b02d960b090a314234a213054ba"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O discurso tranquilizador da autoridade conflita com a situação relatada. As duas informações são colocadas em oposição."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2018/09/2019_1eq_gabarito-1.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-qualificacao-1-espanhol-27",
+      "examSourceKey": "uerj-2019-qualificacao-1-espanhol",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué expresión cumple en el texto la misma función concesiva que “aunque”?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Espanhol · leitura de apoio no caderno, página 14.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 27 e materiais de apoio no caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "¿Qué expresión cumple en el texto la misma función concesiva que “aunque”?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Pero"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Pese a"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Luego de"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "En efecto"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2019,
+        "institution": "UERJ",
+        "qualificationExam": 1,
+        "originalNumber": 27,
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6445",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2018/09/2019_1eq_gabarito-1.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/32.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "dificil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/32.pdf",
+          "sourcePage": 23,
+          "sourceSha256": "b6f8c88267b5a1e658122e5c24d2367696621b02d960b090a314234a213054ba"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "“Pese a” admite um obstáculo que não impede o acontecimento seguinte. É o mesmo valor concessivo de “aunque”."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2018/09/2019_1eq_gabarito-1.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-qualificacao-1-espanhol-28",
+      "examSourceKey": "uerj-2019-qualificacao-1-espanhol",
+      "number": 28,
+      "code": "28",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué medida de prevención pública señala la lectura sobre Guatemala?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Espanhol · leitura de apoio no caderno, página 14.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 28 e materiais de apoio no caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "¿Qué medida de prevención pública señala la lectura sobre Guatemala?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_1eq_prova.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Cerrar las fronteras"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Restringir la vivienda rural"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Eliminar criaderos de mosquitos"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Aislar solo a enfermos graves"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2019,
+        "institution": "UERJ",
+        "qualificationExam": 1,
+        "originalNumber": 28,
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6445",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2018/09/2019_1eq_gabarito-1.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/32.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/32.pdf",
+          "sourcePage": 24,
+          "sourceSha256": "b6f8c88267b5a1e658122e5c24d2367696621b02d960b090a314234a213054ba"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A intervenção descrita atua sobre os criadouros como medida coletiva de prevenção. As demais ações não correspondem ao que o texto informa."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2018/09/2019_1eq_gabarito-1.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

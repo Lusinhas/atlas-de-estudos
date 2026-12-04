@@ -1,0 +1,449 @@
+{
+  "exam": {
+    "sourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-2",
+    "institutionSlug": "unesp",
+    "year": 2018,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Cênicas · IA/São Paulo · Grupo 2",
+    "kind": "vestibular",
+    "title": "Unesp · 2018 · Habilidades específicas · Artes Cênicas · IA/São Paulo · Grupo 2",
+    "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-cenicas-2018.pdf",
+    "answerUrl": null,
+    "questionCount": 5,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "unesp-2018-he-artes-cenicas-ia-sp-grupo-2",
+      "label": "Habilidades específicas · Artes Cênicas · IA/São Paulo · Grupo 2",
+      "wholeOnly": false,
+      "totalOriginal": 5,
+      "questionCount": 5,
+      "applicationDate": "2017-12-15",
+      "course": "Bacharelado em Artes Cênicas",
+      "campus": "Instituto de Artes, São Paulo",
+      "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "sourceIndexUrl": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "officialDocument": "Caderno 009 · Grupo 2",
+      "sourceSha256": "be0818d2398bc0b8faebfef1736442b6a22bfd2c217eb41374bd4eeab12cf04e",
+      "pageCount": 21,
+      "coverage": "Todas as questões deste caderno; obras, imagens, excertos e matrizes visuais identificados por página no PDF.",
+      "answerProvenance": "Resoluções e exemplos de trabalho elaborados pelo Atlas, sem simular espelho de correção da banca."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-2--1",
+      "examSourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-2",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique as classes em conflito e escolha duas personagens cujas características revelem como Górki apresenta esse confronto."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto ou a referência indicada pela banca é Máximo Górki, Os inimigos. Consulte no caderno a passagem e seus termos. Quando a pergunta envolve o conjunto de uma obra, o candidato deve considerar também o texto de leitura prévia."
+        }
+      ],
+      "choices": [],
+      "answer": "O conflito opõe o poder dos donos da fábrica à organização dos trabalhadores.",
+      "page": 10,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-cenicas-2018.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2017-12-15",
+        "edition": 2018,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "01",
+        "sourcePage": 10,
+        "printedPage": 3,
+        "topic": "Classes sociais em Os inimigos",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Classes sociais em Os inimigos Identifique as classes em conflito e escolha duas personagens cujas características revelem como Górki apresenta esse confronto.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Mikhail Skrobotov, sócio na empresa, trata a pretensão de decidir sobre o trabalho como prerrogativa dos patrões. Sua reação ao conflito com os operários insiste na disciplina e na força. Síntzov tem a posição social de empregado e se vincula à organização operária; responde às pressões calculando o que sua atitude significará para os companheiros."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A oposição mostra que as decisões de cada um têm consequências diferentes: de um lado há propriedade e acesso à repressão; do outro, capacidade de criar força pela ação coletiva."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Classes sociais em Os inimigos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-2--2",
+      "examSourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-2",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha uma figura feminina de Ponto de partida e caracterize-a física, psicológica e comportamentalmente, sobretudo quanto à verdade sobre a morte de Birdo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto ou a referência indicada pela banca é Gianfrancesco Guarnieri, Ponto de partida. Consulte no caderno a passagem e seus termos. Quando a pergunta envolve o conjunto de uma obra, o candidato deve considerar também o texto de leitura prévia."
+        }
+      ],
+      "choices": [],
+      "answer": "Maíra é uma jovem grávida que confronta a versão oferecida pelos próprios pais.",
+      "page": 11,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-cenicas-2018.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2017-12-15",
+        "edition": 2018,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "02",
+        "sourcePage": 11,
+        "printedPage": 4,
+        "topic": "Maíra e a versão oficial",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Maíra e a versão oficial Escolha uma figura feminina de Ponto de partida e caracterize-a física, psicológica e comportamentalmente, sobretudo quanto à verdade sobre a morte de Birdo.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ela carrega o filho de Birdo e pertence à família de Aida e D. Félix. A gravidez torna o vínculo com o pastor uma presença concreta em seu corpo, enquanto sua posição na família governante a coloca diante de uma decisão difícil."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Maíra recusa a explicação do suicídio e o encerramento das buscas. O luto se transforma em contestação; sua coragem é visível na disposição de contrariar a autoridade familiar e pública."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Maíra e a versão oficial",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-2--3",
+      "examSourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-2",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que o treinamento pode tornar o corpo cênico mais expressivo que o corpo cotidiano? Apresente um procedimento de Oida para trabalhar essa expansão."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto ou a referência indicada pela banca é Yoshi Oida, O ator invisível, capítulo A interpretação. Consulte no caderno a passagem e seus termos. Quando a pergunta envolve o conjunto de uma obra, o candidato deve considerar também o texto de leitura prévia."
+        }
+      ],
+      "choices": [],
+      "answer": "O treino torna disponíveis modos de organizar a atenção e a energia que não se confundem com simplesmente aumentar o gesto.",
+      "page": 12,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-cenicas-2018.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2017-12-15",
+        "edition": 2018,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "03",
+        "sourcePage": 12,
+        "printedPage": 5,
+        "topic": "Expansão do corpo do ator",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Expansão do corpo do ator Por que o treinamento pode tornar o corpo cênico mais expressivo que o corpo cotidiano? Apresente um procedimento de Oida para trabalhar essa expansão.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nos exercícios de Oida, a repetição consciente de movimentos, inclusive os que mobilizam a coluna e a respiração, permite perceber onde há tensão desnecessária e articular o corpo inteiro numa ação. O movimento ganha direção antes mesmo de crescer em amplitude."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao deslocar-se, por exemplo, o intérprete pode manter simultaneamente a consciência do apoio no chão e do espaço a que se dirige. A plateia vê uma presença organizada; a habilidade técnica não precisa aparecer como exibição de virtuosismo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Expansão do corpo do ator",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-2--4",
+      "examSourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-2",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No contexto revolucionário das primeiras décadas do século XX, defina o teatro de agit-prop e descreva dois de seus recursos teatrais."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto ou a referência indicada pela banca é Odette Aslan, O ator no século XX. Consulte no caderno a passagem e seus termos. Quando a pergunta envolve o conjunto de uma obra, o candidato deve considerar também o texto de leitura prévia."
+        }
+      ],
+      "choices": [],
+      "answer": "É um teatro de intervenção política que procura informar, mobilizar e discutir questões urgentes com públicos amplos.",
+      "page": 13,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-cenicas-2018.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2017-12-15",
+        "edition": 2018,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "04",
+        "sourcePage": 13,
+        "printedPage": 6,
+        "topic": "Agitação e propaganda",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Agitação e propaganda No contexto revolucionário das primeiras décadas do século XX, defina o teatro de agit-prop e descreva dois de seus recursos teatrais.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um recurso espacial é levar a apresentação a locais de trabalho, ruas e reuniões, com cenografia portátil capaz de se adaptar. Um recurso de escrita e atuação é montar cenas curtas, falas corais ou canções em torno de acontecimentos reconhecíveis, endereçando argumentos diretamente à plateia."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Essas escolhas atendem à circulação e ao debate imediato, em vez de depender da ilusão contínua de um espaço doméstico fechado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Agitação e propaganda",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-2--5",
+      "examSourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-2",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Defina programa de performance no sentido de Fabião e relacione programa, dramaturgia, experiência e ritual. Dê um exemplo retirado do artigo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto ou a referência indicada pela banca é Eleonora Fabião, Performance e teatro: poéticas e políticas da cena contemporânea. Consulte no caderno a passagem e seus termos. Quando a pergunta envolve o conjunto de uma obra, o candidato deve considerar também o texto de leitura prévia."
+        }
+      ],
+      "choices": [],
+      "answer": "O programa é uma formulação de ações a executar que estrutura a experiência sem determinar previamente todos os seus efeitos.",
+      "page": 14,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-cenicas-2018.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2017-12-15",
+        "edition": 2018,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "05",
+        "sourcePage": 14,
+        "printedPage": 7,
+        "topic": "Programa, experiência e ritual",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Programa, experiência e ritual Defina programa de performance no sentido de Fabião e relacione programa, dramaturgia, experiência e ritual. Dê um exemplo retirado do artigo.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ele pode ter a concisão de uma instrução e funcionar como dramaturgia da ação. Executá-lo implica duração, exposição e encontro com condições que o corpo não domina inteiramente. Nesse sentido aproxima-se de um rito ou prova: uma passagem que transforma quem a realiza e pode afetar quem a testemunha."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Empurrar gelo pelas ruas até seu desaparecimento é o exemplo que abre o texto. A regra organiza a experiência, enquanto temperatura, percurso e reação dos passantes fazem parte do que efetivamente ocorre."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Programa, experiência e ritual",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

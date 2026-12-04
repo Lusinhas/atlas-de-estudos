@@ -1,0 +1,1 @@
+export { formatStudyTables } from "./tables";

@@ -1,0 +1,360 @@
+{
+  "exam": {
+    "sourceKey": "uel-2025-segunda-fase-fisica",
+    "institutionSlug": "uel",
+    "year": 2025,
+    "phase": "2ª fase",
+    "booklet": "Física",
+    "title": "UEL · 2025 · 2ª fase · Física",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjNkM2Q3ODZlYjIxYmFkMjlmZTZmYTQ2NzcxMmJkNmFkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjNkM2Q3ODZlYjIxYmFkMjlmZTZmYTQ2NzcxMmJkNmFkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+    "questionCount": 3,
+    "metadata": {
+      "totalOriginal": 3,
+      "questionCount": 3,
+      "includedNumbers": [1, 2, 3],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+      "sourceSha256": "4caa1021d16980f9f6d39727b3b546b425df0f30d840f3485a3a0c4c9a0646c1",
+      "nativeCoverage": "Bloco disciplinar completo, com 3 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2025-segunda-fase-fisica--1",
+      "examSourceKey": "uel-2025-segunda-fase-fisica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um lustre de peso 500 N está preso pelo fio vertical 3 a um nó. Os fios superiores 1 e 2 formam configuração simétrica com inclinação de 45°. Considere fios ideais e cos45° = 0,707."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Represente as forças e determine a tração no fio 3."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine a tração no fio 2."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Equilíbrio de um lustre suspenso Um lustre de peso 500 N está preso pelo fio vertical 3 a um nó. Os fios superiores 1 e 2 formam configuração simétrica com inclinação de 45°. Considere fios ideais e cos45° = 0,707. Represente as forças e determine a tração no fio 3. Determine a tração no fio 2.",
+      "answer": "No lustre, peso para baixo e tração 3 para cima têm o mesmo módulo: T₃ = 500 N. No nó, o fio 3 puxa para baixo e os outros dois puxam ao longo de suas direções, para cima e para lados opostos. Por simetria T₁ = T₂ e as componentes horizontais se cancelam. As verticais sustentam o fio inferior: 2T₂ cos45° = 500. Portanto T₂ ≈ 353,6 N.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjNkM2Q3ODZlYjIxYmFkMjlmZTZmYTQ2NzcxMmJkNmFkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 1,
+      "metadata": {
+        "topic": "Equilíbrio de um lustre suspenso",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2025,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjNkM2Q3ODZlYjIxYmFkMjlmZTZmYTQ2NzcxMmJkNmFkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Equilíbrio de um lustre suspenso",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No lustre, peso para baixo e tração 3 para cima têm o mesmo módulo: T₃ = 500 N. No nó, o fio 3 puxa para baixo e os outros dois puxam ao longo de suas direções, para cima e para lados opostos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Por simetria T₁ = T₂ e as componentes horizontais se cancelam. As verticais sustentam o fio inferior: 2T₂ cos45° = 500. Portanto T₂ ≈ 353,6 N."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjNkM2Q3ODZlYjIxYmFkMjlmZTZmYTQ2NzcxMmJkNmFkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2025-segunda-fase-fisica--2",
+      "examSourceKey": "uel-2025-segunda-fase-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use o sentido da corrente mostrado na figura da página 3. O solenoide longo possui 1.000 espiras por metro e conduz 4,0 A. Tome μ₀ = 4π × 10⁻⁷ T·m/A."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Represente as linhas internas e identifique norte e sul no esquema."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a intensidade do campo interno."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Campo no interior de um solenoide Use o sentido da corrente mostrado na figura da página 3. O solenoide longo possui 1.000 espiras por metro e conduz 4,0 A. Tome μ₀ = 4π × 10⁻⁷ T·m/A. Represente as linhas internas e identifique norte e sul no esquema. Calcule a intensidade do campo interno.",
+      "answer": "Aplique os dedos da mão direita no sentido da corrente nas espiras: o polegar indica o campo interno ao longo do eixo, para a direita no desenho. As linhas internas aproximadamente paralelas vão da extremidade sul, à esquerda, para a norte, à direita. Para solenoide longo, B = μ₀nI = (4π × 10⁻⁷) × 1.000 × 4,0 = 1,6π × 10⁻³ T, ou aproximadamente 5,0 mT.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjNkM2Q3ODZlYjIxYmFkMjlmZTZmYTQ2NzcxMmJkNmFkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 3,
+      "metadata": {
+        "topic": "Campo no interior de um solenoide",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2025,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjNkM2Q3ODZlYjIxYmFkMjlmZTZmYTQ2NzcxMmJkNmFkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Campo no interior de um solenoide",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Aplique os dedos da mão direita no sentido da corrente nas espiras: o polegar indica o campo interno ao longo do eixo, para a direita no desenho. As linhas internas aproximadamente paralelas vão da extremidade sul, à esquerda, para a norte, à direita."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Para solenoide longo, B = μ₀nI = (4π × 10⁻⁷) × 1.000 × 4,0 = 1,6π × 10⁻³ T, ou aproximadamente 5,0 mT."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjNkM2Q3ODZlYjIxYmFkMjlmZTZmYTQ2NzcxMmJkNmFkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2025-segunda-fase-fisica--3",
+      "examSourceKey": "uel-2025-segunda-fase-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma lente delgada representa o visor descrito no caderno. Uma pessoa a 60 cm produz imagem direita, virtual e com metade da altura do objeto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que tipo de lente reproduz esse comportamento e qual o sinal de seu foco?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a distância focal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Imagem virtual em um visor Uma lente delgada representa o visor descrito no caderno. Uma pessoa a 60 cm produz imagem direita, virtual e com metade da altura do objeto. Que tipo de lente reproduz esse comportamento e qual o sinal de seu foco? Calcule a distância focal.",
+      "answer": "É uma lente divergente, com distância focal negativa. Para um objeto real, uma lente convergente só produz imagem virtual direita no caso em que ela é ampliada. O aumento é +0,5 = −p′/p, então p′ = −30 cm. Pela equação 1/f = 1/60 − 1/30 = −1/60 cm⁻¹. Logo f = −60 cm.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjNkM2Q3ODZlYjIxYmFkMjlmZTZmYTQ2NzcxMmJkNmFkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 4,
+      "metadata": {
+        "topic": "Imagem virtual em um visor",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2025,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjNkM2Q3ODZlYjIxYmFkMjlmZTZmYTQ2NzcxMmJkNmFkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "composição artística com critérios",
+            "cálculo ou transformação",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Imagem virtual em um visor",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "É uma lente divergente, com distância focal negativa. Para um objeto real, uma lente convergente só produz imagem virtual direita no caso em que ela é ampliada."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O aumento é +0,5 = −p′/p, então p′ = −30 cm. Pela equação 1/f = 1/60 − 1/30 = −1/60 cm⁻¹. Logo f = −60 cm."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjNkM2Q3ODZlYjIxYmFkMjlmZTZmYTQ2NzcxMmJkNmFkNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

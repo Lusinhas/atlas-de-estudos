@@ -1,0 +1,3295 @@
+{
+  "exam": {
+    "sourceKey": "ita-2012-exame-de-escolaridade-matematica",
+    "institutionSlug": "ita",
+    "year": 2012,
+    "phase": "Exame de escolaridade",
+    "booklet": "Matemática",
+    "title": "ITA 2012 · Exame de escolaridade · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+    "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+    "questionCount": 30,
+    "metadata": {
+      "questionCount": 30,
+      "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+      "coverage": "Íntegra de Matemática: 20 objetivas e 10 discursivas. A chave oficial é a coluna Matemática e contempla a parte objetiva.",
+      "totalOriginal": 30
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--1",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "De quantas maneiras se formam 25 centavos usando apenas moedas de 1, 5 e 10 centavos, podendo faltar algum tipo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Troco com três moedas De quantas maneiras se formam 25 centavos usando apenas moedas de 1, 5 e 10 centavos, podendo faltar algum tipo?",
+      "answer": "D",
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a4dffd0ecac4065dac085ce1f6d0a11529cd22308fed64135d9eee382a1b560f",
+            "skill": "Troco com três moedas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "6"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "8"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "10"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "12"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "14"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com nenhuma moeda de 10, a quantidade de moedas de 5 pode ir de 0 a 5, somando seis opções. Com uma de 10 restam quatro opções; com duas restam duas. As moedas de 1 completam cada caso: 6 + 4 + 2 = 12."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Troco com três moedas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--2",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em duas tentativas simultâneas e independentes sobre um mesmo alvo, cada participante tem probabilidade 1/3 de acertar. Qual a probabilidade de pelo menos um acerto?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Chance de pelo menos um acerto Em duas tentativas simultâneas e independentes sobre um mesmo alvo, cada participante tem probabilidade 1/3 de acertar. Qual a probabilidade de pelo menos um acerto?",
+      "answer": "D",
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "345517af3d3b94d517c7c0530437ad86fb439c473a3cb8f06fa029459f8ce69d",
+            "skill": "Chance de pelo menos um acerto"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2/9"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/3"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4/9"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5/9"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2/3"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A probabilidade de nenhum acertar é (2/3)² = 4/9. O evento complementar tem probabilidade 5/9."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Chance de pelo menos um acerto",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--3",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Tome o menor inteiro n > 0 tal que (1 + i)ⁿ seja real. Para z = n²(cos 45° + i sen 45°) e w = n(cos 15° + i sen 15°), calcule z/w."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quociente em forma polar Tome o menor inteiro n > 0 tal que (1 + i)ⁿ seja real. Para z = n²(cos 45° + i sen 45°) e w = n(cos 15° + i sen 15°), calcule z/w.",
+      "answer": "B",
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "0a06f98a91ab41a03edca4ee6db373dd3658229580b99a3a576bbb0df097a8c1",
+            "skill": "Quociente em forma polar"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3 + i"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2(√3 + i)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2(√2 + i)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2(√2 − i)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2(√3 − i)"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira potência de argumento múltiplo de 180° corresponde a n = 4. O quociente tem módulo 4 e argumento 30°; em forma cartesiana vale 2√3 + 2i."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Quociente em forma polar",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--4",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Se um argumento de z é π/4, qual alternativa apresenta um argumento de −2iz?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Rotação por número imaginário Se um argumento de z é π/4, qual alternativa apresenta um argumento de −2iz?",
+      "answer": "E",
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "74857f95be5f27fb0e55f4f204df7e5497fd188629b4f46c9323a26164517719",
+            "skill": "Rotação por número imaginário"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−π/2"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "π/4"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "π/2"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3π/4"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "7π/4"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O fator −2i gira o vetor de −π/2. Resulta −π/4, que é congruente a 7π/4 módulo 2π."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Rotação por número imaginário",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--5",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Suponha r₁ − r₂ e r₁ + r₂ + r₃ racionais. Julgue: I, se r₁ ou r₂ for racional, r₃ também será; II, se r₃ for racional, r₁ + r₂ será racional; III, se r₃ for racional, r₁ e r₂ serão racionais. Quais afirmações valem sempre?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Racionalidade de somas e diferenças Suponha r₁ − r₂ e r₁ + r₂ + r₃ racionais. Julgue: I, se r₁ ou r₂ for racional, r₃ também será; II, se r₃ for racional, r₁ + r₂ será racional; III, se r₃ for racional, r₁ e r₂ serão racionais. Quais afirmações valem sempre?",
+      "answer": "E",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c5dce15792369f5fed2823216711f9dee30657bfc80ede70cdf7240ce85efc14",
+            "skill": "Racionalidade de somas e diferenças"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I somente."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II somente."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III somente."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II somente."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I, II e III."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela diferença racional, r₁ e r₂ são racionais quando qualquer um o é; subtraí-los da soma total prova I. Subtrair r₃ racional prova II. Em III, soma e diferença racionais determinam r₁ e r₂ por suas semissomas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Racionalidade de somas e diferenças",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--6",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As raízes x₁, x₂ e x₃ de x³ − (4 + √2)x² + ax + 16 satisfazem x₁ + 2x₂ + x₃/2 = 2 e x₁ − 2x₂ − √2x₃ = 0. Encontre a."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Coeficiente de uma cúbica pelas raízes As raízes x₁, x₂ e x₃ de x³ − (4 + √2)x² + ax + 16 satisfazem x₁ + 2x₂ + x₃/2 = 2 e x₁ − 2x₂ − √2x₃ = 0. Encontre a.",
+      "answer": "C",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "keyDisputed": true,
+        "answerDiscrepancy": true,
+        "editorialAnswer": "E",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b0f16cde9d0fb5884d2a67bfc38284a1053f312cf9566b70413b5d8745276fc1",
+            "skill": "Coeficiente de uma cúbica pelas raízes"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2(1 − √2)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√2 − 4"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2(2 + √2)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4 + √2"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4(√2 − 1)"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela soma de Viète, x₁ + x₂ + x₃ = 4 + √2. Essas três equações lineares dão (x₁, x₂, x₃) = (2√2, −√2, 4). Conferindo, o produto é −16. A soma dos produtos dois a dois é −4 − 4√2 + 8√2 = 4(√2 − 1)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A coluna Matemática do gabarito oficial traz C. No caderno publicado, o valor deduzido das raízes está em E; a opção C vale 2(2 + √2)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Coeficiente de uma cúbica pelas raízes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--7",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A sequência x + 2y, 3x − 5y, 8x − 2y, 11x − 7y + 2z é aritmética e termina em −127. Determine xyz."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quatro termos de uma PA A sequência x + 2y, 3x − 5y, 8x − 2y, 11x − 7y + 2z é aritmética e termina em −127. Determine xyz.",
+      "answer": "A",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "2ecda10a87ff8740254e55130d3464c5ab249421a5ee8f4cf5cf566ccb2a5226",
+            "skill": "Quatro termos de uma PA"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−60"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−30"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "30"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "60"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Igualar as duas primeiras diferenças dá 3x + 10y = 0. Igualar a segunda à terceira dá z = x + 4y. Na última parcela, 13x + y = −127. Assim x = −10, y = 3, z = 2 e o produto é −60."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Quatro termos de uma PA",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--8",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um polinômio real de grau 5 anula-se em −2i, −√3 + i e 5. Sabendo que p(1) = 20(5 + 2√3), encontre p(−1)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Polinômio real de grau cinco Um polinômio real de grau 5 anula-se em −2i, −√3 + i e 5. Sabendo que p(1) = 20(5 + 2√3), encontre p(−1).",
+      "answer": "C",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 8,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c548e7961103d021bdd2127911ad8eed1a41fd2b831acbfcc7924b1a25489b1c",
+            "skill": "Polinômio real de grau cinco"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5(5 − 2√3)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "15(5 − 2√3)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "30(5 − 2√3)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "45(5 − 2√3)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "50(5 − 2√3)"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os conjugados também são raízes. Assim p(x) = k(x² + 4)[(x + √3)² + 1](x − 5). Em x = 1, isso fixa k = −1. Em x = −1, resulta 30(5 − 2√3)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Polinômio real de grau cinco",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--9",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um triângulo de lados a = √3/2, b = 1 e c = 1/2 cm, calcule o raio do círculo que toca o lado a e os prolongamentos dos outros dois."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Raio de um excírculo Em um triângulo de lados a = √3/2, b = 1 e c = 1/2 cm, calcule o raio do círculo que toca o lado a e os prolongamentos dos outros dois.",
+      "answer": "A",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "443e51f74d2ef9628aa375eb950d915136daabf9896675fa1ddec9a116a589d3",
+            "skill": "Raio de um excírculo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(√3 + 1)/4"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3/4"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(√3 + 1)/3"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3/2"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(√3 + 2)/4"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como a² + c² = b², trata-se de um triângulo retângulo de área √3/8. Para o excírculo oposto a a, r = área/(s − a), sendo s o semiperímetro. Com s − a = (3 − √3)/4, resulta (√3 + 1)/4."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Raio de um excírculo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--10",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O triângulo tem vértices A = (0, 0), B = (0, 6) e C = (4, 3). Quanto mede a distância de A ao baricentro?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Distância ao baricentro O triângulo tem vértices A = (0, 0), B = (0, 6) e C = (4, 3). Quanto mede a distância de A ao baricentro?",
+      "answer": "B",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "0a57b60b8a2c0b601495994af5081f5d31f95c57a2733f5cb74af3286a0354cb",
+            "skill": "Distância ao baricentro"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5/3"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√97/3"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√109/3"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√5/3"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "10/3"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O baricentro é (4/3, 3). A distância até a origem é √(16/9 + 9) = √97/3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Distância ao baricentro",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--11",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Calcule a área do quadrilátero limitado pelos eixos coordenados e pelas retas x − 3y + 3 = 0 e 3x + y − 21 = 0."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quadrilátero limitado por retas e eixos Calcule a área do quadrilátero limitado pelos eixos coordenados e pelas retas x − 3y + 3 = 0 e 3x + y − 21 = 0.",
+      "answer": "D",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 11,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "51cc48c0541e79eb9d63153c2d194948d296a31966268b9231e171cba298d3c5",
+            "skill": "Quadrilátero limitado por retas e eixos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "19/2"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "10"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "25/2"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "27/2"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "29/2"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os vértices do quadrilátero são (0, 0), (0, 1), (6, 3) e (7, 0). Divida-o pela diagonal da origem a (6, 3). As duas áreas são 6/2 e 7·3/2, totalizando 27/2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Quadrilátero limitado por retas e eixos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--12",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A = (0, 0), B = (2, 0) e C = (1, 1). Qual par de retas está a distância 2 da reta bissetriz interna do ângulo A?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Paralelas a uma bissetriz A = (0, 0), B = (2, 0) e C = (1, 1). Qual par de retas está a distância 2 da reta bissetriz interna do ângulo A?",
+      "answer": "E",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 12,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "9ca12c516dbc13dab9a1981f8c6ac8b286ea91450809c5a98e6ec2758846af3f",
+            "skill": "Paralelas a uma bissetriz"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√2 y − x ± 2√(4 + √2) = 0."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(√2/2)y − x ± 2√(10 + √2) = 0."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2y − x ± 2√(10 + √2) = 0."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(√2 + 1)y − x ± √(2 + 4√2) = 0."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(√2 + 1)y − x ± 2√(4 + 2√2) = 0."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ângulo em A é 45°, portanto sua bissetriz tem inclinação tan(22,5°) = √2 − 1. Uma equação é (√2 + 1)y − x = 0. A distância de um ponto a essa reta é o módulo do primeiro membro dividido por √(4 + 2√2). Igualá-la a 2 fornece o último par."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Paralelas a uma bissetriz",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--13",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para A, B e C no universo U, use o sobrescrito c para complemento. Julgue: I, (A ∖ Bᶜ) ∖ Cᶜ = A ∩ (B ∪ C); II, (A ∖ Bᶜ) ∖ C = A ∪ (B ∩ Cᶜ)ᶜ; III, Bᶜ ∪ Cᶜ = (B ∩ C)ᶜ. Quais identidades sempre valem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Diferença e complemento de conjuntos Para A, B e C no universo U, use o sobrescrito c para complemento. Julgue: I, (A ∖ Bᶜ) ∖ Cᶜ = A ∩ (B ∪ C); II, (A ∖ Bᶜ) ∖ C = A ∪ (B ∩ Cᶜ)ᶜ; III, Bᶜ ∪ Cᶜ = (B ∩ C)ᶜ. Quais identidades sempre valem?",
+      "answer": "C",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 13,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "8014375053386988a2fc0bf8152c2b473fe8518dd8da4b37288e5e137343ac5d",
+            "skill": "Diferença e complemento de conjuntos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro lado de I vale A ∩ B ∩ C, distinto do alegado em geral. Em II, tomando A, B e C vazios em universo não vazio, os lados são respectivamente vazio e U. III é uma lei de De Morgan."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Diferença e complemento de conjuntos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--14",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A e B são não vazios, finitos e disjuntos. Escreva P para conjunto das partes e suponha |P(A) ∪ P(B)| + 1 = |P(A ∪ B)|. Quantos valores pode assumir |A| − |B|?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Conjuntos de subconjuntos A e B são não vazios, finitos e disjuntos. Escreva P para conjunto das partes e suponha |P(A) ∪ P(B)| + 1 = |P(A ∪ B)|. Quantos valores pode assumir |A| − |B|?",
+      "answer": "A",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 14,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f1dcb0caa506a7fec45b39f6fa5a9355a121474469cf17086201dea316140e67",
+            "skill": "Conjuntos de subconjuntos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Um único valor."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Dois valores."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Três valores."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Quatro valores."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Mais de quatro valores."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com m = |A| e n = |B|, apenas o vazio pertence aos dois conjuntos das partes. A hipótese se reduz a 2ᵐ + 2ⁿ = 2^(m + n), ou 2⁻ᵐ + 2⁻ⁿ = 1. Ambas as parcelas são no máximo 1/2. As duas devem ser 1/2, dando m = n = 1."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Conjuntos de subconjuntos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--15",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Fixe a > 0, a ≠ 1, e β real. Na equação a²ˣ + 2βaˣ − β = 0, julgue: I, todo β < 0 dá duas soluções; II, β = −1 dá uma solução; III, β = 0 não dá solução; IV, todo β > 0 dá duas soluções. Quais são sempre corretas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Número de soluções de uma exponencial Fixe a > 0, a ≠ 1, e β real. Na equação a²ˣ + 2βaˣ − β = 0, julgue: I, todo β < 0 dá duas soluções; II, β = −1 dá uma solução; III, β = 0 não dá solução; IV, todo β > 0 dá duas soluções. Quais são sempre corretas?",
+      "answer": "C",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 15,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ee5196af914b61dd63709d28048cc15b6588469f6c62df7d7465f0bf481033f3",
+            "skill": "Número de soluções de uma exponencial"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e IV."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I, III e IV."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ponha t = aˣ > 0. Em β = −1 aparece (t − 1)², e em β = 0, t², impossível com t positivo. Para −1 < β < 0, o discriminante 4β(β + 1) é negativo. Para β > 0, as duas raízes têm sinais contrários e somente uma é admissível."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Número de soluções de uma exponencial",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--16",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Seja S o conjunto real em que arcsen[(e⁻ˣ − eˣ)/2] + arccos[(eˣ − e⁻ˣ)/2] = π/2. Qual é S?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ramos principais de funções inversas Seja S o conjunto real em que arcsen[(e⁻ˣ − eˣ)/2] + arccos[(eˣ − e⁻ˣ)/2] = π/2. Qual é S?",
+      "answer": "B",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 16,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f1836b380f72d0b2bec5b724ae55a231f4a56079984243141ee9e7cdfd060c44",
+            "skill": "Ramos principais de funções inversas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Vazio."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "{0}."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Reais positivos."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Reais não negativos."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Todos os reais."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com t = (eˣ − e⁻ˣ)/2, o lado esquerdo é −arcsen t + π/2 − arcsen t no domínio dos arcos. Logo arcsen t = 0, o que implica t = 0 e x = 0."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Ramos principais de funções inversas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--17",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para 0 ≤ x ≤ 2π, sen x·cos x = 2/5. Qual o produto e qual a soma dos distintos valores de tan x, nessa ordem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Possíveis valores da tangente Para 0 ≤ x ≤ 2π, sen x·cos x = 2/5. Qual o produto e qual a soma dos distintos valores de tan x, nessa ordem?",
+      "answer": "B",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 17,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c57ea527abb7ecb5bcbe7e735764addb6c71b0fcb2aebf48c8d9a6dd1696fc8a",
+            "skill": "Possíveis valores da tangente"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 e 0."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 e 5/2."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−1 e 0."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 e 5."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−1 e −5/2."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com t = tan x, a equação equivale a t/(1 + t²) = 2/5, ou 2t² − 5t + 2 = 0. As raízes 2 e 1/2 aparecem no intervalo e têm produto 1 e soma 5/2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Possíveis valores da tangente",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--18",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para α entre 0 e 2π, considere a soma dos termos cos(α + kπ), de k = 0 até k = n. Qual afirmação vale para todo α?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Soma com alternância de sinal Para α entre 0 e 2π, considere a soma dos termos cos(α + kπ), de k = 0 até k = n. Qual afirmação vale para todo α?",
+      "answer": "E",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 18,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e7211007ef2dcd171e125c3d446558c51bce023010bf662b37b18f67a944acea",
+            "skill": "Soma com alternância de sinal"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Vale −cos α se n é par."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Vale −sen α se n é ímpar."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Vale cos α se n é ímpar."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Vale sen α se n é par."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Vale zero se n é ímpar."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada termo é (−1)ᵏcos α. Com n ímpar, há número par de parcelas, que se cancelam duas a duas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Soma com alternância de sinal",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--19",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 19,
+      "code": "19",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um cone reto tem altura 1 cm e geratriz 2√3/3 cm. Um corte paralelo à base destaca um cone de volume igual ao de um cubo de aresta (π/243)^(1/3) cm. Qual a distância do plano à base original?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Corte paralelo no cone Um cone reto tem altura 1 cm e geratriz 2√3/3 cm. Um corte paralelo à base destaca um cone de volume igual ao de um cubo de aresta (π/243)^(1/3) cm. Qual a distância do plano à base original?",
+      "answer": "D",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 19,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "216cf6b86eaef684aaad8c6153365e49f01e332140ec632a78264d6ef81646c3",
+            "skill": "Corte paralelo no cone"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/4 cm"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/3 cm"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/2 cm"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2/3 cm"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3/4 cm"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O raio original ao quadrado é 4/3 − 1 = 1/3, logo o volume é π/9. O cone menor ocupa (π/243)/(π/9) = 1/27 do volume, então sua altura é 1/3 da original. O plano dista 2/3 cm da base."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Corte paralelo no cone",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--20",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 20,
+      "code": "20",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ao planificar a lateral de um cone, obtém-se um setor de 120° e área 3π cm². Determine área total em cm² e volume em cm³, respectivamente."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Planificação de um cone reto Ao planificar a lateral de um cone, obtém-se um setor de 120° e área 3π cm². Determine área total em cm² e volume em cm³, respectivamente.",
+      "answer": "A",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 20,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2012.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "546986432722ecf3521b9775e8a5f6adc74188ddaf49da7259431ce8e907bfc1",
+            "skill": "Planificação de um cone reto"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4π e 2π√2/3."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4π e π√2/3."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4π e π√2."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3π e 2π√2/3."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "π e 2π√2."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O setor ocupa 1/3 do disco de raio g, logo g = 3 cm. O arco mede 2π, dando raio da base 1 cm e altura √(9 − 1) = 2√2 cm. Somam-se 3π e π para a área; o volume é π·2√2/3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Planificação de um cone reto",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--21",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 21,
+      "code": "21",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dez cartões distintos numerados de 1 a 10 são embaralhados e separados em dois grupos de cinco. Qual a chance de 9 e 10 caírem no mesmo grupo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cartões em dois grupos Dez cartões distintos numerados de 1 a 10 são embaralhados e separados em dois grupos de cinco. Qual a chance de 9 e 10 caírem no mesmo grupo?",
+      "answer": "4/9.",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 21,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "55d778efbd65d26585c82d22f5261318bc4e28904123609b7ba1afbbb30132cb",
+            "skill": "Cartões em dois grupos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Fixada a posição do 9, há nove posições livres e quatro delas pertencem ao mesmo grupo. O 10 tem a mesma chance em cada uma."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Cartões em dois grupos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--22",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 22,
+      "code": "22",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine todo x real que maximiza sen(2x) − √3 cos(2x)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Maximização de expressão trigonométrica Determine todo x real que maximiza sen(2x) − √3 cos(2x).",
+      "answer": "x = 5π/12 + kπ, k inteiro.",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 22,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b977ab2cf0ad7ad95a8f039f448a69228ce398b3a9217b67ab42e7837bcb4f61",
+            "skill": "Maximização de expressão trigonométrica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A expressão equivale a 2 sen(2x − π/3). Seu máximo ocorre quando 2x − π/3 = π/2 + 2kπ."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Maximização de expressão trigonométrica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--23",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 23,
+      "code": "23",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma matriz tem diagonal 1, 1 + x₁, …, 1 + xₙ; fora dela todas as entradas valem 1. Os xⱼ formam uma PG de primeiro termo 1/2 e razão 4. Qual a ordem quando o determinante é 256?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Determinante e ordem de matriz Uma matriz tem diagonal 1, 1 + x₁, …, 1 + xₙ; fora dela todas as entradas valem 1. Os xⱼ formam uma PG de primeiro termo 1/2 e razão 4. Qual a ordem quando o determinante é 256?",
+      "answer": "Ordem 5.",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 23,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "332c058fb3caf97eae2ad52c72784a0a2b57852143b18abaa806b3ff4a3d7697",
+            "skill": "Determinante e ordem de matriz"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Subtraia a primeira linha das demais. O determinante da triangular resultante é o produto dos xⱼ, ou 2^(−n)·4^[n(n − 1)/2] = 2^[n(n − 2)]. A igualdade com 2⁸ dá n = 4; a ordem é n + 1."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Determinante e ordem de matriz",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--24",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A matriz A tem linhas (n, log₂2, −log₂(1/2)), (n + 5, log₃(3ⁿ), log₃243) e (−5, log₅(1/125), −log₅25). Se det A = 9 e n é natural, determine n e a soma da primeira coluna de A⁻¹."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Soma de entradas da inversa A matriz A tem linhas (n, log₂2, −log₂(1/2)), (n + 5, log₃(3ⁿ), log₃243) e (−5, log₅(1/125), −log₅25). Se det A = 9 e n é natural, determine n e a soma da primeira coluna de A⁻¹.",
+      "answer": "n = 3 e soma −1.",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 24,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f1f01fb68d08d8a8688c38c58626dd394a2885a48e433907e7649605cd00d400",
+            "skill": "Soma de entradas da inversa"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os logaritmos simplificam as linhas para (n, 1, 1), (n + 5, n, 5) e (−5, −3, −2). Expandindo, det A = −(n − 2)(2n − 15). Igualado a 9, dá n = 3 ou 13/2, só o primeiro natural."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira coluna da inversa resolve Av = (1, 0, 0). Com n = 3, o vetor (1, −1, −1) fornece o lado direito; sua soma é −1."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Soma de entradas da inversa",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--25",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um círculo de raio 2 cm tem centro O. O ponto P está a 2√2 cm de O e determina tangentes PA e PB. Gira-se a região entre os dois segmentos tangentes e o arco menor AB em torno da reta por O perpendicular a PA."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a área total da superfície gerada."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine o volume do sólido."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Rotação de região limitada por tangentes Um círculo de raio 2 cm tem centro O. O ponto P está a 2√2 cm de O e determina tangentes PA e PB. Gira-se a região entre os dois segmentos tangentes e o arco menor AB em torno da reta por O perpendicular a PA. Calcule a área total da superfície gerada. Determine o volume do sólido.",
+      "answer": "a) 20π cm². b) 8π/3 cm³.",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 25,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "2b3b903bd3db3e85d6633ba219d457f06c5980a35bb9ce94aaefe904c45d9fd0",
+            "skill": "Rotação de região limitada por tangentes"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Escolha O = (0, 0), A = (0, 2), P = (2, 2) e B = (2, 0). Girando em torno do eixo vertical, aparecem a tampa circular de área 4π, a lateral cilíndrica de área 8π e a parede hemisférica interna de área 8π."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "É a diferença entre o cilindro de raio e altura 2 e a semiesfera de raio 2. O volume é 8π − 16π/3 = 8π/3."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Rotação de região limitada por tangentes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--26",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As retas x − 3y + 3 = 0, x + 2y − 7 = 0 e x + 7y − 7 = 0, tomadas aos pares, dão os vértices da base de um prisma reto de altura 2."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a área total."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule o volume."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Prisma de base triangular As retas x − 3y + 3 = 0, x + 2y − 7 = 0 e x + 7y − 7 = 0, tomadas aos pares, dão os vértices da base de um prisma reto de altura 2. Calcule a área total. Calcule o volume.",
+      "answer": "a) 10 + 4√5 + 10√2 + 2√10. b) 10.",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 26,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "958345f9a4e7ba81fb0575cc73012102946e1080ff77e57b7a0673f0c4252b83",
+            "skill": "Prisma de base triangular"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As interseções são (3, 2), (7, 0) e (0, 1). Os lados medem 2√5, 5√2 e √10. A área da base é |3·(−1) − 1·7|/2 = 5 usando vetores a partir de (0, 1). Some as duas bases e o perímetro vezes a altura."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A base de área 5 multiplicada por 2 dá 10 unidades cúbicas."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Prisma de base triangular",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--27",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Todos os n estudantes cursam ao menos uma entre Matemática, Química e Física, com percentuais respectivos 48%, 32% e 36%. Apenas Matemática e Física correspondem a 8%, e 4% estudam as três disciplinas. Os que cursam apenas Química e Física mais os que cursam apenas Matemática e Química totalizam 63. Determine n."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Contagens incompatíveis em três disciplinas Todos os n estudantes cursam ao menos uma entre Matemática, Química e Física, com percentuais respectivos 48%, 32% e 36%. Apenas Matemática e Física correspondem a 8%, e 4% estudam as três disciplinas. Os que cursam apenas Química e Física mais os que cursam apenas Matemática e Química totalizam 63. Determine n.",
+      "answer": "Não existe n que satisfaça os dados publicados.",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 27,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "7848dae8b0a6a515f8e929a5c57e2338771079d123238fdef4e421bd162bf469",
+            "skill": "Contagens incompatíveis em três disciplinas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das contagens por disciplina é 116% de n. O excesso sobre 100% é o número que cursa exatamente duas disciplinas mais duas vezes o que cursa três. As duas parcelas conhecidas já somam 8% + 2·4% = 16%. Assim as outras duas interseções exclusivas teriam de somar zero, em contradição com os 63 informados."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Contagens incompatíveis em três disciplinas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--28",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 28,
+      "code": "28",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise se é bijetora f: ℝ → ℝ que vale 3 + x² para x ≥ 0 e 3 − x² para x < 0. Em caso afirmativo determine sua inversa."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Inversa de uma função por partes Analise se é bijetora f: ℝ → ℝ que vale 3 + x² para x ≥ 0 e 3 − x² para x < 0. Em caso afirmativo determine sua inversa.",
+      "answer": "Sim. Para y ≥ 3, f⁻¹(y) = √(y − 3); para y < 3, f⁻¹(y) = −√(3 − y).",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 28,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c172f20923e04a25facab22b05e5cf2d51a6b07bae64e2e102416cc1df958346",
+            "skill": "Inversa de uma função por partes"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os dois ramos são crescentes nos domínios respectivos e têm imagens disjuntas, [3, +∞) e (−∞, 3). Cada real aparece exatamente uma vez. Inverter cada fórmula com o sinal exigido pela faixa de x fornece a resposta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Inversa de uma função por partes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--29",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 29,
+      "code": "29",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em [0, 2π], encontre os θ tais que log na base tan θ de e^(sen θ) seja não negativo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Logaritmo com base tangente Em [0, 2π], encontre os θ tais que log na base tan θ de e^(sen θ) seja não negativo.",
+      "answer": "(π/4, π/2) ∪ (π, 5π/4).",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 29,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "0ef89cb46e76c8a2539a35c2c3d9d2e88d31c9436e5b9bc2b8a1da7300365502",
+            "skill": "Logaritmo com base tangente"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A base precisa ser positiva, finita e diferente de 1. Nos quadrantes I e III, únicos possíveis, o quociente sen θ/ln(tan θ) precisa ser não negativo. No primeiro, isso exige tan θ > 1; no terceiro, tan θ < 1. Os extremos não pertencem ao domínio."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Logaritmo com base tangente",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2012-exame-de-escolaridade-matematica--30",
+      "examSourceKey": "ita-2012-exame-de-escolaridade-matematica",
+      "number": 30,
+      "code": "30",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "De um ponto exterior P traçam-se a tangente PA e uma secante que passa pelos extremos B e C de um diâmetro. O arco menor AC mede 60° e PA = √2 cm. Ache a área do setor menor correspondente a AB."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área de setor e tangente exterior De um ponto exterior P traçam-se a tangente PA e uma secante que passa pelos extremos B e C de um diâmetro. O arco menor AC mede 60° e PA = √2 cm. Ache a área do setor menor correspondente a AB.",
+      "answer": "2π/9 cm².",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2012.pdf",
+      "metadata": {
+        "originalNumber": 30,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b8fb2d3203fb947dc770d563229119251ea52ba01dde192bb4488bef8e821a07",
+            "skill": "Área de setor e tangente exterior"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No triângulo retângulo OAP, com O o centro, o ângulo em O é agudo; portanto o raio OC é o que aponta para P e o ângulo AOP mede 60°. Segue PA = OA·tan 60°, logo r² = 2/3. O arco AB mede 120°, e o seu setor ocupa um terço de πr²."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Área de setor e tangente exterior",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

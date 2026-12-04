@@ -1,0 +1,3418 @@
+{
+  "exam": {
+    "sourceKey": "ita-2010-exame-de-escolaridade-matematica",
+    "institutionSlug": "ita",
+    "year": 2010,
+    "phase": "Exame de escolaridade",
+    "booklet": "Matemática",
+    "title": "ITA 2010 · Exame de escolaridade · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+    "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+    "questionCount": 30,
+    "metadata": {
+      "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+      "originalQuestionCount": 30,
+      "questionCount": 30,
+      "coverage": "Caderno completo em formulação independente. Numeração, dados e objetivos matemáticos do original preservados.",
+      "totalOriginal": 30
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--1",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique quais das regras seguintes são falsas para conjuntos quaisquer. I. Negar x∈A∩B equivale a exigir x∉A ou x∉B. II. A∩(B∪C)=(A∩B)∪(A∩C). III. A união das diferenças A∖B e B∖A equivale a retirar A∩B de A∪B."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Identidades de conjuntos Identifique quais das regras seguintes são falsas para conjuntos quaisquer. I. Negar x∈A∩B equivale a exigir x∉A ou x∉B. II. A∩(B∪C)=(A∩B)∪(A∩C). III. A união das diferenças A∖B e B∖A equivale a retirar A∩B de A∪B.",
+      "answer": "E",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Identidades de conjuntos",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "0a8448ec6f9c18c3de2addf8de299827ed7be07cb413631816c3f4fc137ac580",
+            "skill": "Identidades de conjuntos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Apenas I."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Apenas II."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Apenas III."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Nenhuma."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira regra é a lei de De Morgan. Na segunda, pertencer a A e a pelo menos um dentre B e C equivale a pertencer a A∩B ou a A∩C. A terceira descreve a diferença simétrica por duas expressões equivalentes."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: Nenhuma."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Identidades de conjuntos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--2",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "C está contido em A∪B. Esta união é o domínio de ln(x−√π); A∩C e B∩C são os domínios de √(−x²+6x−8) e √((x−π)/(5−x)), respectivamente. Qual é C?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "União de domínios C está contido em A∪B. Esta união é o domínio de ln(x−√π); A∩C e B∩C são os domínios de √(−x²+6x−8) e √((x−π)/(5−x)), respectivamente. Qual é C?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "União de domínios",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1e2995408fcdad6694e12a1fe6b133495f476cab85a13f70e7425ed65d6ee27a",
+            "skill": "União de domínios"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(√π,5)"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "[2,π]"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "[2,5)"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "[π,4]"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "C não é um intervalo."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro radical permite [2,4] e o segundo permite [π,5). A união desses dois intervalos é C, pois C⊆A∪B. Ambos estão no domínio do logaritmo."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: [2,5)"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "União de domínios",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--3",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Faça K=(√2+i)[(√2−1)−i(√2+1)]/3. Para um complexo z satisfazendo z−conj(z)+|z|²=−K¹², qual das cinco propriedades vale?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Potências complexas e módulo Faça K=(√2+i)[(√2−1)−i(√2+1)]/3. Para um complexo z satisfazendo z−conj(z)+|z|²=−K¹², qual das cinco propriedades vale?",
+      "answer": "E",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Potências complexas e módulo",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "98d29e87bcd8f4c68a4273adc6ec20aa5e6947a0ddd1c4acdbb8a94b6b11e708",
+            "skill": "Potências complexas e módulo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "i(z−conj(z))<0."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "i(z−conj(z))>0."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5≤|z|≤6."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "6≤|z|≤7."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "|z+1/conj(z)|>8."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O produto K vale 1−i, logo K¹²=−64. A parte imaginária impõe que z seja real; a parte real dá z=±8. Nas duas possibilidades o módulo pedido é 8+1/8."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: |z+1/conj(z)|>8."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Potências complexas e módulo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--4",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em qual intervalo estão todos os argumentos principais, medidos entre 0 e 2π, das soluções de iz + 3conj(z) + [z+conj(z)]² = i?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Argumentos de raízes complexas Em qual intervalo estão todos os argumentos principais, medidos entre 0 e 2π, das soluções de iz + 3conj(z) + [z+conj(z)]² = i?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Argumentos de raízes complexas",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 4,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "27da080c10a5434532970425b9e37b3925539fb2a74a58eb7f3915b4fc0a5e1f",
+            "skill": "Argumentos de raízes complexas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(π/4,3π/4)"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(3π/4,5π/4)"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "[5π/4,3π/2)"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(π/4,π/2) ∪ (3π/2,7π/4)"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(0,π/4) ∪ (7π/4,2π)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com z=x+iy, a parte imaginária fornece y=(x−1)/3; a real dá 12x²+8x+1=0. Os pares (−1/2,−1/2) e (−1/6,−7/18) estão no terceiro quadrante e têm |y|≥|x|."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: [5π/4,3π/2)"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Argumentos de raízes complexas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--5",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Os 50 primeiros termos de uma PA de razão d totalizam 4550; os dez primeiros totalizam 10+25d. Qual a diferença entre a razão e o primeiro termo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Duas somas de uma PA Os 50 primeiros termos de uma PA de razão d totalizam 4550; os dez primeiros totalizam 10+25d. Qual a diferença entre a razão e o primeiro termo?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Duas somas de uma PA",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 5,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "d91cb064edbd3dea5f1a7952cfe55a62863565b099bcb7cc0de65bc10a896de0",
+            "skill": "Duas somas de uma PA"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "6"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "9"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "11"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "14"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma curta dá 10a₁+45d=10+25d. Substitua a₁=1−2d na igualdade 50a₁+1225d=4550: d=4, a₁=−7."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: 11"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Duas somas de uma PA",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--6",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Se f é par e g é ímpar em ℝ, quais afirmações seguem sempre? I. fg é ímpar. II. f composta com g é par. III. g composta com f é ímpar."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Paridade de produto e composições Se f é par e g é ímpar em ℝ, quais afirmações seguem sempre? I. fg é ímpar. II. f composta com g é par. III. g composta com f é ímpar.",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Paridade de produto e composições",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ff3f405ae7b49ae1fba7ed750b0e430b1b883bc2ed10c3fa50baf49d516f1c12",
+            "skill": "Paridade de produto e composições"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Apenas I."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Apenas II."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Apenas III."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As três."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao substituir −x, o produto muda de sinal e f(g(−x))=f(−g(x))=f(g(x)). Já g(f(−x))=g(f(x)); por exemplo, f constante 1 e g identidade dão uma composição que não é ímpar."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: I e II."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Paridade de produto e composições",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--7",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para x real não nulo, resolva arctan(eˣ+2) − arccot(eˣ/(e²ˣ−1)) = π/4, usando arccot com valores em (0,π). Quantas soluções existem e qual seu sinal?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Equação com arcos inversos Para x real não nulo, resolva arctan(eˣ+2) − arccot(eˣ/(e²ˣ−1)) = π/4, usando arccot com valores em (0,π). Quantas soluções existem e qual seu sinal?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Equação com arcos inversos",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ee9e3d64c8b6e1ca25690c1e995d8ca1867c2536a65010f0a83f524c3406168f",
+            "skill": "Equação com arcos inversos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Infinitas, todas positivas."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Exatamente uma, positiva."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Três, todas entre −5/2 e 3/2."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Apenas negativas."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Nenhuma solução."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escreva t=eˣ. A arccotangente deve estar entre 0 e π/4, então t>1. Sua tangente é (t²−1)/t; pela diferença arctan(t+2)−π/4, ela também é (t+1)/(t+3). O valor admissível satisfaz t²+t−3=0, logo t=(√13−1)/2>1."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: Exatamente uma, positiva."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Equação com arcos inversos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--8",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "−i anula x⁵−ax³+ax²−1, com a real. Quais das afirmações são verdadeiras? I. Quatro raízes são imaginárias puras. II. Há uma raiz dupla. III. Há exatamente uma raiz real."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fatores de um polinômio real −i anula x⁵−ax³+ax²−1, com a real. Quais das afirmações são verdadeiras? I. Quatro raízes são imaginárias puras. II. Há uma raiz dupla. III. Há exatamente uma raiz real.",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Fatores de um polinômio real",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 8,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1e99a12c1c400ca7d016835bacbfecf6dc078bbfcf08ce512fbe0f1c4ceb4914",
+            "skill": "Fatores de um polinômio real"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I apenas."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II apenas."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III apenas."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A substituição de −i impõe a=−1. O polinômio é (x²+1)(x³−1). Somente ±i são imaginárias puras; as cinco raízes são simples e apenas 1 é real."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: III apenas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Fatores de um polinômio real",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--9",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um polinômio de grau 5 tem coeficiente líder 4 e raízes a,b,c distintas com a+2b+5c=0, a+4b+2c=6 e 2a+2b+2c=5. A maior é simples e as outras são duplas. Calcule o valor do polinômio em 1."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Raízes e multiplicidades Um polinômio de grau 5 tem coeficiente líder 4 e raízes a,b,c distintas com a+2b+5c=0, a+4b+2c=6 e 2a+2b+2c=5. A maior é simples e as outras são duplas. Calcule o valor do polinômio em 1.",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Raízes e multiplicidades",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 9,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "fa4668b69990512b1b3ca73440f1eba9568fd9ee7ae1403e1582afd90838c614",
+            "skill": "Raízes e multiplicidades"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−4"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−2"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "6"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A solução do sistema é a=2, b=3/2, c=−1. Assim, em x=1 o produto 4(x−2)(x−3/2)²(x+1)² vale −4."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: −4"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Raízes e multiplicidades",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--10",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use a₀=−1 e aₙ=1+i aₙ₋₁ para formar p(x)=Σₙ₌₀¹⁵ aₙxⁿ. Quais afirmativas valem? I. p(−1) não é real. II. |p(x)|≤4(3+√2+√5) sempre que −1≤x≤1. III. a₈=a₄."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Coeficientes complexos periódicos Use a₀=−1 e aₙ=1+i aₙ₋₁ para formar p(x)=Σₙ₌₀¹⁵ aₙxⁿ. Quais afirmativas valem? I. p(−1) não é real. II. |p(x)|≤4(3+√2+√5) sempre que −1≤x≤1. III. a₈=a₄.",
+      "answer": "E",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Coeficientes complexos periódicos",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 10,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "20d6831df27db6df2200b15ff3eab99e76fb8614cd0e2a3a17a2656dccaa6737",
+            "skill": "Coeficientes complexos periódicos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente I."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente II."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente III."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ciclo de quatro coeficientes é −1, 1−i, 2+i, 2i. Sua soma alternada é zero, logo p(−1)=0. Os módulos em cada ciclo somam 3+√2+√5 e |x|≤1, o que prova o limite. A repetição garante a igualdade final."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: II e III."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Coeficientes complexos periódicos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--11",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Simplifique (2√3+√5)⁵ − (2√3−√5)⁵."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Diferença de potências conjugadas Simplifique (2√3+√5)⁵ − (2√3−√5)⁵.",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Diferença de potências conjugadas",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 11,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b006ead72a848d14e1a0ba13a7e2bddcccedd24702f123bb43470659001930e8",
+            "skill": "Diferença de potências conjugadas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2630√5"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2690√5"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2712√5"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1584√15"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1604√15"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na subtração só ficam as potências ímpares de √5. Dividindo por 2√5, sobra 5·(2√3)⁴+10·(2√3)²·5+25 = 1345."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: 2690√5"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Diferença de potências conjugadas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--12",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Seis lâmpadas acendem de forma independente, cada qual com chance 2/3. Qual a probabilidade de ficarem acesas exatamente quatro ou exatamente cinco?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Probabilidade binomial Seis lâmpadas acendem de forma independente, cada qual com chance 2/3. Qual a probabilidade de ficarem acesas exatamente quatro ou exatamente cinco?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Probabilidade binomial",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 12,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "84d64e3312d27549cb632ccaf9148230fec18ff65683afbb0ed4b4e9721beea0",
+            "skill": "Probabilidade binomial"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "16/27"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "49/81"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "151/243"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "479/729"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "16/81 + 32/243"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Some C(6,4)·(2/3)⁴(1/3)² e C(6,5)·(2/3)⁵(1/3). O numerador com denominador 729 é 240+192=432."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: 16/27"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Probabilidade binomial",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--13",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Preencha o triângulo superior de uma matriz 3×3, linha por linha, com seis termos de uma PA crescente de razão d, deixando zeros abaixo da diagonal. O quarto termo é 10 e o determinante é −1000. Quanto vale a₁/d?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Determinante triangular e PA Preencha o triângulo superior de uma matriz 3×3, linha por linha, com seis termos de uma PA crescente de razão d, deixando zeros abaixo da diagonal. O quarto termo é 10 e o determinante é −1000. Quanto vale a₁/d?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Determinante triangular e PA",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 13,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "41c2ca6e8e0a61dabdfc904349241f6eaa99c51310743ee167e05703d339fedf",
+            "skill": "Determinante triangular e PA"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−4"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−3"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−2"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−1"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diagonal é a₁, a₄, a₆. Portanto 10(10−3d)(10+2d)=−1000. A raiz positiva da quadrática é d=5; o primeiro termo vale −5."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: −1"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Determinante triangular e PA",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--14",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As duas primeiras linhas de A são quatro termos consecutivos de PG: razões 3 e 4, somas 80 e 255, respectivamente. As duas últimas linhas são (0,0,0,1) e (1,0,0,0). Determine, na ordem, det(A⁻¹) e a entrada de linha 2, coluna 3 de A⁻¹."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Inversa de matriz por um sistema As duas primeiras linhas de A são quatro termos consecutivos de PG: razões 3 e 4, somas 80 e 255, respectivamente. As duas últimas linhas são (0,0,0,1) e (1,0,0,0). Determine, na ordem, det(A⁻¹) e a entrada de linha 2, coluna 3 de A⁻¹.",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Inversa de matriz por um sistema",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 14,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "28d45f966a2582b92d4a42e7877686867aa31f6faf7b5f54bb04989bef0b155f",
+            "skill": "Inversa de matriz por um sistema"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(1/72,12)"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(−1/72,−12)"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(−1/72,12)"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(−1/72,1/12)"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(1/72,1/12)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As PG são (2,6,18,54) e (3,12,48,192). Expandindo pelas duas últimas linhas, det A = −(6·48−18·12)=−72. Para a terceira coluna da inversa, resolva Av=(0,0,1,0): v₄=1, v₁=0, 6v₂+18v₃=−54 e 12v₂+48v₃=−192. Obtemos v₃=−7, v₂=12."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: (−1/72,12)"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Inversa de matriz por um sistema",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--15",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para n de 1 a 6, some os produtos sen(2α/3ⁿ)·sen(α/3ⁿ). Qual expressão representa a soma?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Soma telescópica de cossenos Para n de 1 a 6, some os produtos sen(2α/3ⁿ)·sen(α/3ⁿ). Qual expressão representa a soma?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Soma telescópica de cossenos",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 15,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "33a67aee15de41bf2977099a5688d2db8d746b67f0415b8784158560e701c659",
+            "skill": "Soma telescópica de cossenos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "[cos(α/729)−cos α]/2"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "[sen(α/243)−sen(α/729)]/2"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "cos(α/243)−cos(α/729)"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "[cos(α/729)−cos(α/243)]/2"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "cos(α/729)−cos α"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Duas vezes o termo n é cos(α/3ⁿ)−cos(α/3ⁿ⁻¹), pela identidade de produto em soma. O cancelamento deixa apenas os cossenos de α/729 e de α."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: [cos(α/729)−cos α]/2"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Soma telescópica de cossenos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--16",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com 0≤α≤β e soma α+β=4π/3, qual α torna máxima a soma dos senos dos dois ângulos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Máximo de soma de senos Com 0≤α≤β e soma α+β=4π/3, qual α torna máxima a soma dos senos dos dois ângulos?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Máximo de soma de senos",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 16,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "56ad72772b2f420ba362a4f33c5daaf91308f67140077c7347a5298c10317443",
+            "skill": "Máximo de soma de senos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "π√3/3"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2π/3"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3π/5"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5π/8"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "7π/12"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma é 2 sen(2π/3) cos((β−α)/2). O primeiro fator é positivo; o cosseno chega a 1 quando os dois ângulos coincidem. O intervalo das diferenças exclui qualquer outra possibilidade."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: 2π/3"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Máximo de soma de senos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--17",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois círculos têm centros (4,3) e (10,11) e raios 2 e 3. Sobre uma tangente comum que cruza o segmento entre os centros, qual a distância entre os contatos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tangência interna de dois círculos Dois círculos têm centros (4,3) e (10,11) e raios 2 e 3. Sobre uma tangente comum que cruza o segmento entre os centros, qual a distância entre os contatos?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Tangência interna de dois círculos",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 17,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6a6822140588b595489d55f9f9dba1fa217931293a3d7616b447405ceceb69f5",
+            "skill": "Tangência interna de dois círculos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5√3"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4√5"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3√6"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "25/3"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "9"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A separação entre centros é 10. Na direção perpendicular à tangente, a separação é a soma dos raios, 5, porque os centros ficam em lados opostos. A distância ao longo da tangente é √(10²−5²)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: 5√3"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Tangência interna de dois círculos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--18",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dentro de um tetraedro regular de aresta 3 cm inscreve-se um cilindro reto com uma base apoiada numa face e altura √6/3 cm. Qual seu volume?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volume de cilindro inscrito Dentro de um tetraedro regular de aresta 3 cm inscreve-se um cilindro reto com uma base apoiada numa face e altura √6/3 cm. Qual seu volume?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Volume de cilindro inscrito",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 18,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "33f48b573b76d441ec17123bffefc341d1c2afc159939bfeed19a42934dc5175",
+            "skill": "Volume de cilindro inscrito"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "π√3/4 cm³"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "π√3/6 cm³"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "π√6/6 cm³"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "π√6/9 cm³"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "π/3 cm³"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O tetraedro tem altura √6 cm. À altura de um terço do total, sua seção paralela à base é equilátera de lado 2 cm. O raio do cilindro é o inraio dessa seção, √3/3 cm. Aplique V=πr²h."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: π√6/9 cm³"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Volume de cilindro inscrito",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--19",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 19,
+      "code": "19",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O triângulo ABC é equilátero, com B=(2,1) e C=(5,5). Quais condições valem para A? I. Está na reta y=−3x/4+11/2. II. Está na reta y=−3x/4+45/8 e no círculo de centro B e raio 5. III. Pertence ao círculo de centro C e raio 5 e ao de centro (7/2,3) e raio 5√3/2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Mediatriz e terceiro vértice equilátero O triângulo ABC é equilátero, com B=(2,1) e C=(5,5). Quais condições valem para A? I. Está na reta y=−3x/4+11/2. II. Está na reta y=−3x/4+45/8 e no círculo de centro B e raio 5. III. Pertence ao círculo de centro C e raio 5 e ao de centro (7/2,3) e raio 5√3/2.",
+      "answer": "E",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Mediatriz e terceiro vértice equilátero",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 19,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "60689f6522e0e74e318efd5ca7645c14fb4341c73ee2bbd5dff02e36138efa48",
+            "skill": "Mediatriz e terceiro vértice equilátero"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I apenas."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II apenas."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III apenas."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A mediatriz passa pelo ponto médio (7/2,3), com inclinação −3/4; seu intercepto vertical é 45/8. O lado vale 5 e a altura do equilátero é 5√3/2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: II e III."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Mediatriz e terceiro vértice equilátero",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--20",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 20,
+      "code": "20",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um tetraedro regular ABCD de aresta 1 cm, M e N são os pontos médios de AB e CD, respectivamente. Qual a área de MND?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Triângulo de pontos médios Em um tetraedro regular ABCD de aresta 1 cm, M e N são os pontos médios de AB e CD, respectivamente. Qual a área de MND?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Triângulo de pontos médios",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 20,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2010.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b148c1c662bcfc80b257c9f7a50981079a2309f5b72ba5ecebb5cc616d75968f",
+            "skill": "Triângulo de pontos médios"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√2/6 cm²"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√2/8 cm²"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3/6 cm²"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3/8 cm²"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3/9 cm²"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "MD=MC=√3/2 cm, pelas alturas das faces equiláteras. No triângulo isósceles MCD, MN é perpendicular a CD e vale √[(3/4)−(1/4)]=√2/2 cm. Multiplique MN por ND=1/2 e divida por 2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resposta: √2/8 cm²"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Triângulo de pontos médios",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--21",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 21,
+      "code": "21",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Suponha C⊆B, |B∖C|=3|B∩C|=6|A∩B| e |A∪B|=22. Na ordem |C|, |A|, |B| há uma PG de razão positiva. (a) Quantos elementos tem C? (b) E quantos subconjuntos distintos tem B∖C?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cardinalidade e conjunto das partes Suponha C⊆B, |B∖C|=3|B∩C|=6|A∩B| e |A∪B|=22. Na ordem |C|, |A|, |B| há uma PG de razão positiva. (a) Quantos elementos tem C? (b) E quantos subconjuntos distintos tem B∖C?",
+      "answer": "(a) 4. (b) 4096.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Cardinalidade e conjunto das partes",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 21,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "789c6fc29bebab614122742ec4bad8ad7e484c7c6f710e6adb373c5b1f2cbb06",
+            "skill": "Cardinalidade e conjunto das partes"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com |C|=c, temos |B|=4c e |A∩B|=c/2. Pelo termo médio da PG, |A|=2c. O caso c=0 contradiz a união de 22 elementos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela inclusão-exclusão, 22 = 2c + 4c − c/2, ou c=4. B∖C tem 12 elementos, logo seu conjunto de partes tem 2¹² elementos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Cardinalidade e conjunto das partes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--22",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 22,
+      "code": "22",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma PG convergente com razão negativa r tem soma 8 nos termos de índices 1,6,11,… e soma 2 nos de índices 5,10,15,… . Ache a soma de todos os termos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Séries geométricas intercaladas Uma PG convergente com razão negativa r tem soma 8 nos termos de índices 1,6,11,… e soma 2 nos de índices 5,10,15,… . Ache a soma de todos os termos.",
+      "answer": "14 − 6√2.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Séries geométricas intercaladas",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 22,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "75f8b3f1bcfd945c84f90cec1e84d121d9be45e0d1223dca9af4d28e9bf127aa",
+            "skill": "Séries geométricas intercaladas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A segunda soma é a primeira multiplicada por r⁴. Logo r⁴=1/4 e r=−1/√2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Agrupe a sequência de cinco em cinco. A soma total é 8(1+r+r²+r³+r⁴), o que dá 14−6√2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Séries geométricas intercaladas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--23",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 23,
+      "code": "23",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para f(x)=(3ˣ−3⁻ˣ)/2, em ℝ, investigue se cada real tem exatamente uma preimagem e, em caso positivo, forneça f⁻¹."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Inversa de uma diferença de exponenciais Para f(x)=(3ˣ−3⁻ˣ)/2, em ℝ, investigue se cada real tem exatamente uma preimagem e, em caso positivo, forneça f⁻¹.",
+      "answer": "É bijetora e f⁻¹(y)=log₃(y+√(y²+1)).",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Inversa de uma diferença de exponenciais",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 23,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ad8effc2e9cee5c18d428304ae127867bdd366361c1371fb20444648dc4a6e1d",
+            "skill": "Inversa de uma diferença de exponenciais"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dado y real, faça t=3ˣ>0. A equação vira t²−2yt−1=0, cujas raízes têm sinais opostos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A única raiz positiva é y+√(y²+1). Ela define exatamente um x por logaritmo e, assim, garante ao mesmo tempo sobrejetividade e injetividade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Inversa de uma diferença de exponenciais",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--24",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dada uma bijeção ímpar de ℝ em ℝ, estabeleça a identidade de paridade para sua inversa."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Paridade da inversa Dada uma bijeção ímpar de ℝ em ℝ, estabeleça a identidade de paridade para sua inversa.",
+      "answer": "f⁻¹(−y)=−f⁻¹(y) para todo real y.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Paridade da inversa",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 24,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "cb74a72225c6fd0746a172e2a2c2f1fd01eac870dc29ea23d08ea6ed3dea8149",
+            "skill": "Paridade da inversa"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para qualquer y tome a única preimagem x. Se f(x)=y, a imparidade de f dá f(−x)=−y. A unicidade da preimagem de −y permite concluir f⁻¹(−y)=−x."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Paridade da inversa",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--25",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere p real, mônico, de grau 6, com termo constante não nulo. Seu conjunto de raízes é invariante pela troca de sinal. Julgue: (I) havendo dois zeros reais de módulos distintos, qualquer zero não real é imaginário puro; (II) uma raiz dupla tem de ser real ou imaginária pura; (III) o termo constante é negativo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Simetrias no conjunto de raízes Considere p real, mônico, de grau 6, com termo constante não nulo. Seu conjunto de raízes é invariante pela troca de sinal. Julgue: (I) havendo dois zeros reais de módulos distintos, qualquer zero não real é imaginário puro; (II) uma raiz dupla tem de ser real ou imaginária pura; (III) o termo constante é negativo.",
+      "answer": "I verdadeira; II e III falsas.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Simetrias no conjunto de raízes",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 25,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "77d41b7d175b1b2ef1a2ed2bf6c38e8610478ec280b707b7f343e59d3a9161c9",
+            "skill": "Simetrias no conjunto de raízes"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "I: os dois módulos reais distintos já exigem quatro zeros, contando os opostos. Um zero z fora dos dois eixos exigiria ainda quatro zeros distintos z, −z, conj(z), −conj(z), excedendo o grau."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "II: escolha z=1+i. O produto (x−z)²(x−conj(z))²(x+z)(x+conj(z)) é mônico, real e tem conjunto simétrico; z é dupla fora dos eixos. III: (x²+1)³ tem termo constante positivo e também satisfaz as condições."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Simetrias no conjunto de raízes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--26",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Embaralhe 90 fichas numeradas de 1 a 90. (a) Qual a chance de a primeira exibir múltiplo de 5 ou de 6? (b) Sem devolver a primeira, qual a chance de a segunda não ser múltiplo de 6?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Inclusão-exclusão e posição do sorteio Embaralhe 90 fichas numeradas de 1 a 90. (a) Qual a chance de a primeira exibir múltiplo de 5 ou de 6? (b) Sem devolver a primeira, qual a chance de a segunda não ser múltiplo de 6?",
+      "answer": "(a) 1/3. (b) 5/6.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Inclusão-exclusão e posição do sorteio",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 26,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6103120b377f59e21d9d6dfe4dca9b851f58bce2ee3c6bb1cbc0587c3dbfa307",
+            "skill": "Inclusão-exclusão e posição do sorteio"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Há 18 múltiplos de 5 e 15 de 6, dos quais 3 são múltiplos de 30. A união ocupa 30 das 90 posições possíveis."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Sem conhecer o resultado da primeira retirada, qualquer ficha tem a mesma chance de ocupar a segunda posição. Há 90−15 fichas admissíveis."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Inclusão-exclusão e posição do sorteio",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--27",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A tem linhas (a,1,b,1), (b,1,a,0), (0,2,0,0) e (−a,2,b,1). (a) Para quais a,b reais o sistema A(x,y,z,w)ᵀ=B tem solução única para todo B? (b) Se b²=a², a ≠ 0 e B=(1,1,2,4)ᵀ, encontre a solução."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Sistema com parâmetros A tem linhas (a,1,b,1), (b,1,a,0), (0,2,0,0) e (−a,2,b,1). (a) Para quais a,b reais o sistema A(x,y,z,w)ᵀ=B tem solução única para todo B? (b) Se b²=a², a ≠ 0 e B=(1,1,2,4)ᵀ, encontre a solução.",
+      "answer": "(a) a ≠ 0, para qualquer b. (b) (−1/a, 1, b/a², 0).",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Sistema com parâmetros",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 27,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "99b70432272faed6585cb1f80cc634ebd98872e8dbb6475beb2d788520d02e36",
+            "skill": "Sistema com parâmetros"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A terceira linha fixa y. A quarta menos a primeira dá −2ax+y; se a≠0, fixa x. A segunda então fixa z e a primeira fixa w. Quando a=0, a diferença das linhas quatro e um é metade da terceira, logo A é singular."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para o B especificado, y=1, −2ax+1=3 e az=−bx; segue x=−1/a e z=b/a². A primeira linha dá w=1−b²/a²=0."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Sistema com parâmetros",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--28",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 28,
+      "code": "28",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Resolva (3−2cos²x)[1+tan²(x/2)] = 6tan(x/2). (a) Encontre todos os x em [0,π). (b) Calcule a cotangente em cada solução."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Redução de arco metade Resolva (3−2cos²x)[1+tan²(x/2)] = 6tan(x/2). (a) Encontre todos os x em [0,π). (b) Calcule a cotangente em cada solução.",
+      "answer": "(a) π/6, π/2 e 5π/6. (b) √3, 0 e −√3, respectivamente.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Redução de arco metade",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 28,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "9449dd7916b6c51b6a82aebe9e63569aa67b48ac02f4cbcbb688ee9013c07b93",
+            "skill": "Redução de arco metade"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Divida por 1+tan²(x/2), positivo e definido nesse intervalo. A fórmula do arco duplo reduz o lado direito a 3 sen x."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com s=sen x, temos 1+2s²=3s, ou s=1/2 ou s=1. Leia os três ângulos no círculo e calcule cos x/sen x."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Redução de arco metade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--29",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 29,
+      "code": "29",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Encontre a equação do incírculo do triângulo com vértices (1,1), (1,7) e (5,4)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Circunferência inscrita Encontre a equação do incírculo do triângulo com vértices (1,1), (1,7) e (5,4).",
+      "answer": "(x−5/2)² + (y−4)² = 9/4.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Circunferência inscrita",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 29,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "dff4810c43872b6739bb056953a55f64b67511f05130bc75d71df451596b5a96",
+            "skill": "Circunferência inscrita"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A base mede 6 e os lados iguais medem 5. A área é 12 e o semiperímetro 8; seu quociente é o raio 3/2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Por simetria o incentro tem ordenada 4. Por estar à direita da base x=1 e à distância 3/2 dela, sua abscissa é 5/2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Circunferência inscrita",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2010-exame-de-escolaridade-matematica--30",
+      "examSourceKey": "ita-2010-exame-de-escolaridade-matematica",
+      "number": 30,
+      "code": "30",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Duas esferas de raios 2 cm e 3/2 cm cortam-se com planos tangentes mutuamente perpendiculares. Calcule (a) a distância entre centros e (b) a área da fronteira do volume comum."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Interseção ortogonal de esferas Duas esferas de raios 2 cm e 3/2 cm cortam-se com planos tangentes mutuamente perpendiculares. Calcule (a) a distância entre centros e (b) a área da fronteira do volume comum.",
+      "answer": "(a) 5/2 cm. (b) 17π/5 cm².",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2010.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Interseção ortogonal de esferas",
+        "institution": "ITA",
+        "edition": "2010",
+        "originalNumber": 30,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "cb2ac16417f77cbe8b228ae3ed5cb2a2deab7a356cf94a427b9d6c9d13ab115c",
+            "skill": "Interseção ortogonal de esferas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ligue os centros a um ponto da interseção. Esses raios são normais aos planos tangentes e formam um triângulo retângulo. A distância d entre os centros é a hipotenusa √(4+9/4)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A altura sobre a hipotenusa encontra o plano do círculo de interseção. As projeções dos raios na hipotenusa são 4/d=8/5 e (9/4)/d=9/10. As calotas expostas no corpo comum têm alturas 2/5 e 3/5. Some as áreas 2π·2·(2/5) e 2π·(3/2)·(3/5)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Interseção ortogonal de esferas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

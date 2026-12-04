@@ -1,0 +1,786 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2026-exame-discursivo-geografia",
+    "institutionSlug": "uerj",
+    "year": 2026,
+    "phase": "2ª fase",
+    "booklet": "Geografia",
+    "kind": "vestibular",
+    "title": "UERJ 2026 · Exame Discursivo · Geografia",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+      "coverage": "Caderno integral de Geografia, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2026-discursivo-geografia-01",
+      "examSourceKey": "uerj-2026-exame-discursivo-geografia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Aponte duas razões socioeconômicas que expliquem o ritmo de crescimento da produção de eletricidade na China no período representado."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gráfico comparativo dos principais produtores mundiais de eletricidade, 1985–2024, reproduzido no caderno. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Demanda elétrica na China Aponte duas razões socioeconômicas que expliquem o ritmo de crescimento da produção de eletricidade na China no período representado.",
+      "answer": "A rápida expansão da indústria aumentou a demanda produtiva por energia. A urbanização e a ampliação do consumo de bens e serviços elevaram também a demanda residencial e urbana.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Demanda elétrica na China",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Demanda elétrica na China",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os mecanismos são complementares. Cadeias industriais requerem fornecimento contínuo em grande escala, e o crescimento urbano implica novas redes, equipamentos e consumidores. A ampliação da capacidade instalada responde a esse conjunto de usos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-geografia-02",
+      "examSourceKey": "uerj-2026-exame-discursivo-geografia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê duas razões para o aumento da procura de moradias na zona portuária carioca. Cite um possível benefício para o transporte metropolitano."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem sobre empreendimento residencial no Santo Cristo e a transformação da zona portuária do Rio. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Moradia perto do porto do Rio Dê duas razões para o aumento da procura de moradias na zona portuária carioca. Cite um possível benefício para o transporte metropolitano.",
+      "answer": "A proximidade do centro de empregos e a requalificação de serviços e transportes, como o VLT, aumentam a atratividade. Morar mais perto do trabalho pode reduzir distâncias percorridas e deslocamentos pendulares.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Moradia perto do porto do Rio",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Moradia perto do porto do Rio",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Relacione a transformação de uma antiga área portuária à sua posição na rede urbana. O benefício para o conjunto da metrópole depende de que a localização reduza viagens longas ou favoreça o transporte coletivo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-geografia-03",
+      "examSourceKey": "uerj-2026-exame-discursivo-geografia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma rota com rumo definido por um círculo máximo sobre o globo pode aparecer curva na projeção plana mostrada? A figura contradiz o título da questão? Justifique."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa de uma rota marítima contínua da Índia ao Alasca, com indicação de cerca de 29.800 km. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Um trajeto marítimo sobre o globo Uma rota com rumo definido por um círculo máximo sobre o globo pode aparecer curva na projeção plana mostrada? A figura contradiz o título da questão? Justifique.",
+      "answer": "A representação não contradiz o título. Uma geodésica na superfície aproximadamente esférica não precisa aparecer como segmento de reta em um planisfério.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Um trajeto marítimo sobre o globo",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Um trajeto marítimo sobre o globo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A linha reta do título deve ser entendida como rota sem desvio lateral na superfície da esfera. Projetar o globo sobre o plano altera a aparência de trajetos; por isso não se deve avaliar a rota apenas com uma régua sobre o mapa."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-geografia-04",
+      "examSourceKey": "uerj-2026-exame-discursivo-geografia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare nas duas pirâmides um indicador demográfico e apresente uma justificativa para a diferença."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pirâmides etárias sobrepostas do Censo 2022 para a população indígena e o conjunto da população brasileira. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Estruturas etárias da população indígena e do país Compare nas duas pirâmides um indicador demográfico e apresente uma justificativa para a diferença.",
+      "answer": "A parcela com mais de sessenta anos é menor na população indígena do que no conjunto nacional. Barreiras históricas ao atendimento de saúde e ao saneamento em muitos territórios contribuem para a diferença na sobrevivência até idades avançadas.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Estruturas etárias da população indígena e do país",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Estruturas etárias da população indígena e do país",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare as larguras relativas no topo, não simplesmente os totais de habitantes. O indicador é agregado e não elimina a diversidade de experiências entre os povos indígenas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-geografia-05",
+      "examSourceKey": "uerj-2026-exame-discursivo-geografia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual macrorregião apresenta o maior percentual de acesso e qual apresenta o menor? Cite duas consequências da insuficiência desse serviço."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa do acesso à rede de esgotamento sanitário no Brasil, adaptado de Nexo, fevereiro de 2024. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Rede de esgotos nas macrorregiões Qual macrorregião apresenta o maior percentual de acesso e qual apresenta o menor? Cite duas consequências da insuficiência desse serviço.",
+      "answer": "Maior: Sudeste. Menor: Norte. O descarte inadequado pode poluir recursos hídricos e elevar a incidência de doenças relacionadas à contaminação da água e do ambiente.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Rede de esgotos nas macrorregiões",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Rede de esgotos nas macrorregiões",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A legenda informa percentuais de atendimento e não o número absoluto de domicílios. Os efeitos envolvem tanto a qualidade dos mananciais quanto a saúde das comunidades expostas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-geografia-06",
+      "examSourceKey": "uerj-2026-exame-discursivo-geografia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Descreva um efeito negativo das mudanças climáticas sobre povos indígenas e indique uma ação que reduza a vulnerabilidade."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem da Agência Brasil sobre encontro de povos indígenas, abril de 2025. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Povos indígenas e mudanças climáticas Descreva um efeito negativo das mudanças climáticas sobre povos indígenas e indique uma ação que reduza a vulnerabilidade.",
+      "answer": "Secas intensas podem dificultar a pesca e o transporte fluvial, afetando alimentação e acesso a serviços. Proteger territórios e apoiar planos de adaptação construídos com as comunidades ajuda a preservar recursos e práticas locais.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Povos indígenas e mudanças climáticas",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Povos indígenas e mudanças climáticas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um mesmo evento climático tem consequências diferentes conforme a dependência do rio e as alternativas de deslocamento ou alimentação. A participação dos povos na decisão torna a resposta adequada ao território."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-geografia-07",
+      "examSourceKey": "uerj-2026-exame-discursivo-geografia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que fenômeno social a charge critica? Identifique dois de seus impactos socioambientais negativos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Charge sobre o lançamento de um novo celular, reproduzida na prova. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A troca frequente de celulares Que fenômeno social a charge critica? Identifique dois de seus impactos socioambientais negativos.",
+      "answer": "Consumismo. A substituição frequente pressiona a extração de matérias-primas e eleva a geração de resíduos eletrônicos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "A troca frequente de celulares",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "conceito ou informação explícita"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A troca frequente de celulares",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Diferencie consumo necessário de renovação induzida por moda. Cada troca envolve recursos na produção e descarte do aparelho anterior, mesmo quando ele ainda poderia funcionar."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-geografia-08",
+      "examSourceKey": "uerj-2026-exame-discursivo-geografia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique duas causas que ajudam a explicar a diminuição do uso do transporte público no período analisado."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem sobre a queda de passageiros nos transportes do Rio, G1, janeiro de 2025. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Passageiros no transporte coletivo carioca Indique duas causas que ajudam a explicar a diminuição do uso do transporte público no período analisado.",
+      "answer": "A adoção do trabalho remoto reduziu parte das viagens pendulares. O preço das tarifas e a concorrência de alternativas individuais ou por aplicativo também podem afastar passageiros.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Passageiros no transporte coletivo carioca",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Passageiros no transporte coletivo carioca",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira causa reduz a necessidade da viagem; a segunda altera a escolha do modo de deslocamento. Identificar mecanismos diferentes evita atribuir toda a queda a uma única preferência."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-geografia-09",
+      "examSourceKey": "uerj-2026-exame-discursivo-geografia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Descreva duas vantagens socioambientais de instalar jardins de chuva em áreas muito urbanizadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Fotografias do jardim de chuva na Fundição Progresso, Rio de Janeiro. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Jardins de chuva e drenagem urbana Descreva duas vantagens socioambientais de instalar jardins de chuva em áreas muito urbanizadas.",
+      "answer": "Ao reter e infiltrar parte da água, reduzem picos de escoamento e o risco de alagamentos. O solo e a vegetação também podem filtrar parte dos sedimentos e poluentes carregados até a drenagem.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Jardins de chuva e drenagem urbana",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Jardins de chuva e drenagem urbana",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As duas vantagens decorrem de substituir superfícies impermeáveis por uma área de retenção vegetada. Isso retarda a chegada da água à rede e melhora parte de sua qualidade, sem eliminar por si só as enchentes."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-geografia-10",
+      "examSourceKey": "uerj-2026-exame-discursivo-geografia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que dois aspectos da globalização contemporânea ajudaram a viabilizar a viagem dos torcedores do Rio a Buenos Aires?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Notícia sobre torcedores do Botafogo em Buenos Aires para a final da Libertadores. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Uma torcida atravessa fronteiras Que dois aspectos da globalização contemporânea ajudaram a viabilizar a viagem dos torcedores do Rio a Buenos Aires?",
+      "answer": "A ampliação das redes de transporte aéreo e rodoviário facilita o deslocamento. Sistemas digitais de comunicação e compra permitem coordenar grupos, passagens e hospedagem entre países.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Geografia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Uma torcida atravessa fronteiras",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma torcida atravessa fronteiras",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro aspecto trata da circulação física, e o segundo da circulação de informações que organiza a viagem. Em conjunto, ajudam a transformar um evento local em destino de público transnacional."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Geografia.pdf"
+      }
+    }
+  ]
+}

@@ -1,0 +1,742 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2020-exame-discursivo-matematica",
+    "institutionSlug": "uerj",
+    "year": 2020,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UERJ 2020 · Exame Discursivo · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Matematica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Matematica.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+      "questionCount": 10,
+      "coverage": "Todas as dez questões numeradas do caderno, com redação independente, dados matemáticos preservados e resoluções do Atlas conferidas com o padrão da UERJ.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2020-discursivo-matematica-01",
+      "examSourceKey": "uerj-2020-exame-discursivo-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em cinco dias de setembro de 2018, as temperaturas mínima e máxima observadas em Pinheiros (SP) foram, em °C: dia 4, 11 e 18; dia 10, 14 e 24; dia 16, 15 e 27; dia 22, 18 e 29; dia 28, 19 e 22. Qual foi a maior amplitude dentro de um único dia?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Amplitude de temperatura no mesmo dia Em cinco dias de setembro de 2018, as temperaturas mínima e máxima observadas em Pinheiros (SP) foram, em °C: dia 4, 11 e 18; dia 10, 14 e 24; dia 16, 15 e 27; dia 22, 18 e 29; dia 28, 19 e 22. Qual foi a maior amplitude dentro de um único dia?",
+      "answer": "12 °C.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Matematica.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Amplitude de temperatura no mesmo dia",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Faça a subtração dentro de cada par. As diferenças em ordem cronológica são 7, 10, 12, 11 e 3 °C."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A maior diferença é 12 °C, no dia 16. Comparar a maior máxima de todo o período com a menor mínima misturaria dias distintos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Amplitude de temperatura no mesmo dia",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-matematica-02",
+      "examSourceKey": "uerj-2020-exame-discursivo-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cada estante exige um painel, cinco prateleiras, duas peças laterais, 24 parafusos pequenos e quatro grandes. Há, respectivamente, 18, 70, 33, 320 e 60 unidades desses materiais. Qual o máximo de estantes completas que o estoque permite montar?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Recurso que limita a produção Cada estante exige um painel, cinco prateleiras, duas peças laterais, 24 parafusos pequenos e quatro grandes. Há, respectivamente, 18, 70, 33, 320 e 60 unidades desses materiais. Qual o máximo de estantes completas que o estoque permite montar?",
+      "answer": "13 estantes.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Matematica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Recurso que limita a produção",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Considerados separadamente, os materiais permitem \\(18,14,16,13,15\\) estantes inteiras. Para os parafusos pequenos, por exemplo, \\(320=13\\cdot24+8\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para que todos os requisitos sejam satisfeitos ao mesmo tempo, tome o menor desses limites. Há parafusos pequenos para 13 estantes, e os demais materiais bastam para essa quantidade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Recurso que limita a produção",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-matematica-03",
+      "examSourceKey": "uerj-2020-exame-discursivo-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em cada comando, um robô avança um metro para norte (N), sul (S), leste (L) ou oeste (O). Partindo da origem, ele executa O, O, N, L, N, L, N, L, S, L, S, S, O, O e fecha um polígono. Determine o perímetro e a área dessa região."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Contorno e área em uma malha Em cada comando, um robô avança um metro para norte (N), sul (S), leste (L) ou oeste (O). Partindo da origem, ele executa O, O, N, L, N, L, N, L, S, L, S, S, O, O e fecha um polígono. Determine o perímetro e a área dessa região.",
+      "answer": "Perímetro de 14 m e área de 8 m².",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Matematica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Contorno e área em uma malha",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os 14 comandos traçam segmentos de um metro no contorno, sem refazer nenhum segmento. Logo, o perímetro é 14 m."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tome o leste como sentido positivo de x. A faixa entre as alturas 0 e 1 vai de x = −2 a x = 2; a seguinte, de −1 a 2; e a faixa superior, de 0 a 1. Somando as áreas dessas faixas de altura 1, obtemos 4 + 3 + 1 = 8 m²."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Contorno e área em uma malha",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-matematica-04",
+      "examSourceKey": "uerj-2020-exame-discursivo-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na sequência \\((16,a,b,43,Y)\\), cada termo interior é a média dos dois vizinhos. Determine \\(Y\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Termo de uma sequência por médias Na sequência \\((16,a,b,43,Y)\\), cada termo interior é a média dos dois vizinhos. Determine \\(Y\\).",
+      "answer": "52.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Termo de uma sequência por médias",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A propriedade \\(2a_n=a_{n-1}+a_{n+1}\\) torna constantes as diferenças sucessivas. Há três dessas diferenças entre 16 e 43."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada diferença vale \\((43-16)/3=9\\). O próximo termo é \\(43+9=52\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Termo de uma sequência por médias",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-matematica-05",
+      "examSourceKey": "uerj-2020-exame-discursivo-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma função satisfaz \\(f(x)=x^2-2x\\) e tem domínio formado apenas por números positivos. Sua imagem é exatamente \\(\\{-1,0,3,8\\}\\). Determine \\(f(4)\\) e todos os elementos do domínio."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Encontrar o domínio a partir da imagem Uma função satisfaz \\(f(x)=x^2-2x\\) e tem domínio formado apenas por números positivos. Sua imagem é exatamente \\(\\{-1,0,3,8\\}\\). Determine \\(f(4)\\) e todos os elementos do domínio.",
+      "answer": "\\(f(4)=8\\); domínio \\(\\{1,2,3,4\\}\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Matematica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Encontrar o domínio a partir da imagem",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escreva \\(f(x)=(x-1)^2-1\\). Para imagens −1, 0, 3 e 8, respectivamente, os possíveis valores de \\((x-1)^2\\) são 0, 1, 4 e 9."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Retendo só as raízes positivas para x, obtêm-se 1, 2, 3 e 4. Cada uma precisa estar no domínio para produzir sua imagem correspondente. Substituir 4 dá \\(16-8=8\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Encontrar o domínio a partir da imagem",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-matematica-06",
+      "examSourceKey": "uerj-2020-exame-discursivo-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dentro de um cilindro reto de raio 10 cm e altura 20 cm ficam dois cones congruentes. Cada um tem por base uma das bases do cilindro e ambos alcançam o mesmo vértice interior. Determine a altura de cada cone e o volume interno ao cilindro que fica fora dos cones."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volume livre entre dois cones Dentro de um cilindro reto de raio 10 cm e altura 20 cm ficam dois cones congruentes. Cada um tem por base uma das bases do cilindro e ambos alcançam o mesmo vértice interior. Determine a altura de cada cone e o volume interno ao cilindro que fica fora dos cones.",
+      "answer": "Altura 10 cm; volume livre \\(4000\\pi/3\\) cm³.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Matematica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Volume livre entre dois cones",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 6,
+        "sourcePage": 8,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As alturas dos cones são iguais pela congruência e somam a altura do cilindro. Cada uma mede 10 cm, e a área comum das bases é \\(100\\pi\\) cm²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O cilindro tem volume \\(2000\\pi\\); os cones ocupam juntos \\(2\\cdot100\\pi\\cdot10/3=2000\\pi/3\\). A diferença é \\(4000\\pi/3\\) cm³."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Volume livre entre dois cones",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-matematica-07",
+      "examSourceKey": "uerj-2020-exame-discursivo-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma circunferência com centro no primeiro quadrante é tangente aos dois eixos coordenados e tangencia externamente a circunferência \\(x^2+y^2=4\\). Encontre o raio e uma equação da primeira."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Circunferência tangente aos eixos Uma circunferência com centro no primeiro quadrante é tangente aos dois eixos coordenados e tangencia externamente a circunferência \\(x^2+y^2=4\\). Encontre o raio e uma equação da primeira.",
+      "answer": "\\(r=2+2\\sqrt2\\); \\((x-r)^2+(y-r)^2=r^2\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Matematica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Circunferência tangente aos eixos",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 7,
+        "sourcePage": 9,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As duas distâncias do centro aos eixos são iguais ao raio. Seu centro é, portanto, \\((r,r)\\), a uma distância \\(r\\sqrt2\\) da origem."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A tangência externa exige distância entre centros igual à soma dos raios: \\(r\\sqrt2=r+2\\). Assim \\(r=2/(\\sqrt2-1)=2+2\\sqrt2\\). Usar esse raio e esse centro fornece a equação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Circunferência tangente aos eixos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-matematica-08",
+      "examSourceKey": "uerj-2020-exame-discursivo-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As nove letras de CAVALIERI são representadas por cartas individuais. Após embaralhá-las, as primeiras quatro cartas já saíram na ordem CAVA. Entre as cinco restantes, qual a probabilidade de todas as vogais ocuparem suas posições corretas no restante do nome, sem restrição para a ordem relativa das consoantes?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Posições das vogais em um anagrama As nove letras de CAVALIERI são representadas por cartas individuais. Após embaralhá-las, as primeiras quatro cartas já saíram na ordem CAVA. Entre as cinco restantes, qual a probabilidade de todas as vogais ocuparem suas posições corretas no restante do nome, sem restrição para a ordem relativa das consoantes?",
+      "answer": "\\(1/30\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Matematica.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Posições das vogais em um anagrama",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 8,
+        "sourcePage": 10,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Restam L, I, E, R e I. Desconsiderada a troca entre as duas letras I, há 5!/2! = 60 sequências igualmente prováveis."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para manter corretas as posições e identidades das vogais, resta apenas escolher a ordem de L e R nos dois lugares livres. Há duas sequências favoráveis; 2/60 = 1/30."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Posições das vogais em um anagrama",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-matematica-09",
+      "examSourceKey": "uerj-2020-exame-discursivo-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o quadrado de vértices \\(A=(0,0), C=(10,0), E=(10,10), G=(0,10)\\), de centro J. Os pontos B, D, F e H ficam respectivamente em AC, CE, EG e GA. Os segmentos que os unem a J e o segmento AJ determinam cinco partes de áreas iguais: ABJ, BCDJ, DEFJ, FGHJ e HAJ. Se AB mede 8, determine GH e a tangente do ângulo GFJ."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Divisão de um quadrado em áreas iguais Considere o quadrado de vértices \\(A=(0,0), C=(10,0), E=(10,10), G=(0,10)\\), de centro J. Os pontos B, D, F e H ficam respectivamente em AC, CE, EG e GA. Os segmentos que os unem a J e o segmento AJ determinam cinco partes de áreas iguais: ABJ, BCDJ, DEFJ, FGHJ e HAJ. Se AB mede 8, determine GH e a tangente do ângulo GFJ.",
+      "answer": "\\(GH=2\\) e \\(\\tan(\\widehat{GFJ})=5\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Matematica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Divisão de um quadrado em áreas iguais",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 9,
+        "sourcePage": 11,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada parte mede 20 unidades quadradas. No triângulo HAJ, a altura em relação a HA é 5, então HA = 8 e GH = 2. O triângulo GHJ tem área 5. No quadrilátero FGHJ sobram 15 unidades para o triângulo FGJ; com altura 5, sua base FG mede 6."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Projete J perpendicularmente no lado GE, obtendo K a 5 unidades de G. Assim \\(FK=6-5=1\\), e \\(JK=5\\). O triângulo retângulo FKJ fornece a tangente pedida, \\(5/1=5\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Divisão de um quadrado em áreas iguais",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-matematica-10",
+      "examSourceKey": "uerj-2020-exame-discursivo-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O polinômio \\(P(x)=x^4-4x^3+13x^2-36x+36\\) é divisível por \\((x-2)^2\\). Calcule \\(P(2)\\) e determine todas as raízes da equação \\(P(x)=0\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Raiz dupla e fator quadrático O polinômio \\(P(x)=x^4-4x^3+13x^2-36x+36\\) é divisível por \\((x-2)^2\\). Calcule \\(P(2)\\) e determine todas as raízes da equação \\(P(x)=0\\).",
+      "answer": "\\(P(2)=0\\); as raízes são 2 (dupla), \\(3i\\) e \\(-3i\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Matematica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Raiz dupla e fator quadrático",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 10,
+        "sourcePage": 12,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A divisibilidade dada já garante \\(P(2)=0\\). Dividindo por \\(x^2-4x+4\\), ou conferindo pela multiplicação, obtemos \\(P=(x-2)^2(x^2+9)\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O fator quadrático remanescente se anula quando \\(x^2=-9\\), o que acrescenta as raízes complexas \\(3i\\) e \\(-3i\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Raiz dupla e fator quadrático",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

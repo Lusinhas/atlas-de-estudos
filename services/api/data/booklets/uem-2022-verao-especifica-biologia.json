@@ -1,0 +1,1719 @@
+{
+  "exam": {
+    "sourceKey": "uem-2022-verao-especifica-biologia",
+    "institutionSlug": "uem",
+    "year": 2022,
+    "phase": "Prova única",
+    "booklet": "Verão · Conhecimentos específicos · Biologia",
+    "title": "UEM · 2022 · Conhecimentos específicos · Biologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "totalOriginal": 50,
+      "includedNumbers": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40],
+      "questionCount": 10,
+      "nativeCoverage": "Bloco integral de uma disciplina de conhecimentos específicos, com 10 números próprios e posições conforme o curso. Não constitui prova de 50 questões sozinho.",
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito definitivo da CVU",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+      "sourceSha256": "e0a7e6be2b6fe70221d5377bb8ef0bc96a3e2e25f677a04755fb88136a797b2d",
+      "coverage": "Bloco integral de uma disciplina de conhecimentos específicos, com 10 números próprios e posições conforme o curso. Não constitui prova de 50 questões sozinho.",
+      "courseManual": "https://www.vestibular.uem.br/manuais/manual_candidato_30.pdf#page=24",
+      "sectionSize": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2022-verao-especifica-biologia--31",
+      "examSourceKey": "uem-2022-verao-especifica-biologia",
+      "number": 31,
+      "code": "31",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere um organismo aeróbio unicelular de um grupo heterotrófico que forma prolongamentos temporários do citoplasma. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A banca reconhece nesse organismo um centro organizador de microtúbulos denominado centrossomo."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O organismo seria necessariamente Euglena viridis."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Tratar-se-ia de um procarioto do domínio Archaea."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A célula seria uma célula vegetal eucariótica."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Sua principal obtenção de ATP seria por fermentação lática ou alcoólica."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Organismo unicelular com pseudópodes Considere um organismo aeróbio unicelular de um grupo heterotrófico que forma prolongamentos temporários do citoplasma. A banca reconhece nesse organismo um centro organizador de microtúbulos denominado centrossomo. O organismo seria necessariamente Euglena viridis. Tratar-se-ia de um procarioto do domínio Archaea. A célula seria uma célula vegetal eucariótica. Sua principal obtenção de ATP seria por fermentação lática ou alcoólica.",
+      "answer": "01 (01).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 20,
+      "metadata": {
+        "originalNumber": 31,
+        "originalFormat": "Somatória",
+        "sourcePage": 20,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Organismo unicelular com pseudópodes",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A combinação de traços remete a um eucarioto ameboide no modelo usado na questão. Esses indícios não identificam por si uma espécie nem todos os detalhes de seu citoesqueleto."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Essa euglena utiliza flagelo e pode realizar fotossíntese; os indícios apontam para outro modo de locomoção e nutrição."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O organismo ameboide estudado é eucariótico, com núcleo delimitado e organização celular distinta."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A condição eucariótica não basta para classificá-la como vegetal. A heterotrofia e os pseudópodes apontam a outro grupo."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Para o organismo aeróbio do enunciado, a respiração com oxigênio é a principal via indicada."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-biologia--32",
+      "examSourceKey": "uem-2022-verao-especifica-biologia",
+      "number": 32,
+      "code": "32",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em camundongos, A dá pelagem amarela em heterozigose, aa dá pelagem cinza e AA é letal antes da observação da descendência viva. Compare concepções e sobreviventes. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dois camundongos aa produzem apenas filhotes cinza."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ao cruzar um amarelo vivo com um cinza, esperam-se metade amarelos e metade cinzas."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O cruzamento de heterozigotos produz na concepção um quarto AA, metade Aa e um quarto aa."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Entre os descendentes vivos de dois amarelos, a proporção esperada é dois terços amarelos e um terço cinzas."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Não há camundongos amarelos homozigotos vivos nas condições do problema."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Alelos letais e cor da pelagem Em camundongos, A dá pelagem amarela em heterozigose, aa dá pelagem cinza e AA é letal antes da observação da descendência viva. Compare concepções e sobreviventes. Dois camundongos aa produzem apenas filhotes cinza. Ao cruzar um amarelo vivo com um cinza, esperam-se metade amarelos e metade cinzas. O cruzamento de heterozigotos produz na concepção um quarto AA, metade Aa e um quarto aa. Entre os descendentes vivos de dois amarelos, a proporção esperada é dois terços amarelos e um terço cinzas. Não há camundongos amarelos homozigotos vivos nas condições do problema.",
+      "answer": "31 (01 + 02 + 04 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 20,
+      "metadata": {
+        "originalNumber": 32,
+        "originalFormat": "Somatória",
+        "sourcePage": 20,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "04", "08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Alelos letais e cor da pelagem",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Cada parental só transmite a, portanto todos os descendentes são aa."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Aa × aa produz Aa e aa em frequências iguais."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O quadro de segregação tem quatro combinações igualmente prováveis: AA, Aa, aA e aa."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Exclui-se AA, que é letal. Das três combinações sobreviventes, duas têm pelagem amarela."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O genótipo AA pode surgir na fecundação, mas não aparece entre os sobreviventes avaliados."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-biologia--33",
+      "examSourceKey": "uem-2022-verao-especifica-biologia",
+      "number": 33,
+      "code": "33",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere invertebrados de corpo não segmentado revestido de cutícula com espécies aquáticas e terrestres. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os nematódeos não apresentam cílios locomotores nem espermatozoides flagelados."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A cavidade corporal dos nematódeos seria um celoma verdadeiro."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Teriam digestório incompleto e circulação fechada."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O embrião apresenta três folhetos germinativos."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O crescimento das formas juvenis inclui trocas de cutícula."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Plano corporal dos nematódeos Considere invertebrados de corpo não segmentado revestido de cutícula com espécies aquáticas e terrestres. Os nematódeos não apresentam cílios locomotores nem espermatozoides flagelados. A cavidade corporal dos nematódeos seria um celoma verdadeiro. Teriam digestório incompleto e circulação fechada. O embrião apresenta três folhetos germinativos. O crescimento das formas juvenis inclui trocas de cutícula.",
+      "answer": "25 (01 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 20,
+      "metadata": {
+        "originalNumber": 33,
+        "originalFormat": "Somatória",
+        "sourcePage": 20,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Plano corporal dos nematódeos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Seus espermatozoides têm movimento ameboide. O original generaliza a ausência de cílios; existem cílios sensoriais em neurônios de nematódeos."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. É um pseudoceloma, sem revestimento mesodérmico completo."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O tubo digestivo tem boca e ânus e não há um sistema circulatório fechado."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Ectoderma, mesoderma e endoderma caracterizam animais triblásticos."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A ecdise permite que o corpo cresça além dos limites da cobertura anterior."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-biologia--34",
+      "examSourceKey": "uem-2022-verao-especifica-biologia",
+      "number": 34,
+      "code": "34",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare a geração e a condução de sinais nos dois tecidos. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Tanto neurônios quanto células cardíacas dependeriam de corpo celular e axônio para transmitir o impulso."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O nó sinoatrial é o marca-passo habitual do coração."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A entrada de sódio por canais abertos com despolarização caracterizaria o repouso neuronal."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A mielina aumentaria a velocidade de ação dos neurotransmissores."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Fibras de Purkinje atrasariam o sinal para permitir fluxo dos ventrículos aos átrios."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Impulsos elétricos em neurônios e no coração Compare a geração e a condução de sinais nos dois tecidos. Tanto neurônios quanto células cardíacas dependeriam de corpo celular e axônio para transmitir o impulso. O nó sinoatrial é o marca-passo habitual do coração. A entrada de sódio por canais abertos com despolarização caracterizaria o repouso neuronal. A mielina aumentaria a velocidade de ação dos neurotransmissores. Fibras de Purkinje atrasariam o sinal para permitir fluxo dos ventrículos aos átrios.",
+      "answer": "02 (02).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 20,
+      "metadata": {
+        "originalNumber": 34,
+        "originalFormat": "Somatória",
+        "sourcePage": 20,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["02"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "comparação ou inferência",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Impulsos elétricos em neurônios e no coração",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Células cardíacas excitáveis não possuem axônios. O que há em comum é a mudança de potencial de membrana."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Suas células geram despolarizações espontâneas e iniciam o ritmo cardíaco normal."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Essa abertura participa da fase ascendente do potencial de ação; o repouso tem outra distribuição de permeabilidades."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A mielinização acelera a condução do impulso ao longo do axônio, não a ação química do transmissor na sinapse."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O atraso fisiológico ocorre principalmente no nó atrioventricular; Purkinje distribui o sinal aos ventrículos, que recebem sangue dos átrios."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-biologia--35",
+      "examSourceKey": "uem-2022-verao-especifica-biologia",
+      "number": 35,
+      "code": "35",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Julgue as afirmações sobre gametogênese, ciclo e métodos contraceptivos. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A cada ciclo menstrual novas ovogônias iniciariam a primeira divisão meiótica."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Na pílula combinada, hormônios sintéticos atuam por retroalimentação sobre FSH e LH."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se um ciclo de 28 dias começa em 10 de setembro, o dia de maior probabilidade de gravidez seria 8 de outubro."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A vasectomia reduziria a testosterona porque o epidídimo fabricaria esse hormônio e os ductos deferentes o distribuiriam."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O diafragma bloquearia os espermatozoides e o DIU, como regra geral, impediria a implantação do óvulo fecundado."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ciclo reprodutivo e contracepção Julgue as afirmações sobre gametogênese, ciclo e métodos contraceptivos. A cada ciclo menstrual novas ovogônias iniciariam a primeira divisão meiótica. Na pílula combinada, hormônios sintéticos atuam por retroalimentação sobre FSH e LH. Se um ciclo de 28 dias começa em 10 de setembro, o dia de maior probabilidade de gravidez seria 8 de outubro. A vasectomia reduziria a testosterona porque o epidídimo fabricaria esse hormônio e os ductos deferentes o distribuiriam. O diafragma bloquearia os espermatozoides e o DIU, como regra geral, impediria a implantação do óvulo fecundado.",
+      "answer": "18 no gabarito (02 + 16). Considerados os mecanismos principais dos DIUs, apenas 02 é inteiramente correta.",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 20,
+      "metadata": {
+        "originalNumber": 35,
+        "originalFormat": "Somatória",
+        "sourcePage": 20,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["02", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "officialDiscrepancy": "Atribuir ao DIU em geral um mecanismo de impedir implantação não corresponde aos mecanismos principais descritos pela OMS.",
+        "editorialSum": 2,
+        "clarificationUrl": "https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ciclo reprodutivo e contracepção",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os ovócitos primários já iniciaram a meiose antes do nascimento; no ciclo há retomada da maturação."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A supressão da estimulação folicular e do pico de LH ajuda a impedir a ovulação."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Essa data fica perto do início esperado de outro ciclo. A ovulação tende a ocorrer antes e o calendário não a determina com precisão individual."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A testosterona é produzida principalmente pelas células de Leydig e circula no sangue; os ductos transportam espermatozoides."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Aceita pela CVU com ressalva de saúde. A primeira parte descreve uma barreira. O DIU de cobre atua sobretudo antes da fecundação; o hormonal dificulta a passagem dos espermatozoides, entre outros efeitos. O gabarito aceitou uma descrição imprecisa do segundo método."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-biologia--36",
+      "examSourceKey": "uem-2022-verao-especifica-biologia",
+      "number": 36,
+      "code": "36",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare imunização, higiene e diferenças gerais entre agentes virais e bacterianos. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O original atribui proteção equivalente a sabão e álcool a 30% e a explica por uma capa proteica viral."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Antibióticos agiriam sobre proteínas que constituiriam o próprio RNA e o material hereditário bacteriano."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A resposta a vacinas pode formar células de memória que favorecem a proteção em contato futuro."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O ciclo lisogênico de um bacteriófago seria definido por destruição imediata da bactéria e formação de um envelope com sua membrana."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Antibióticos e vacinas teriam o mesmo efeito sobre uma infecção respiratória causada por vírus."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Memória imunitária e prevenção Compare imunização, higiene e diferenças gerais entre agentes virais e bacterianos. O original atribui proteção equivalente a sabão e álcool a 30% e a explica por uma capa proteica viral. Antibióticos agiriam sobre proteínas que constituiriam o próprio RNA e o material hereditário bacteriano. A resposta a vacinas pode formar células de memória que favorecem a proteção em contato futuro. O ciclo lisogênico de um bacteriófago seria definido por destruição imediata da bactéria e formação de um envelope com sua membrana. Antibióticos e vacinas teriam o mesmo efeito sobre uma infecção respiratória causada por vírus.",
+      "answer": "04 (04).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 21,
+      "metadata": {
+        "originalNumber": 36,
+        "originalFormat": "Somatória",
+        "sourcePage": 21,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["04"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Memória imunitária e prevenção",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. As duas alegações não se sustentam. A composição do envoltório também não se reduz à capa proteica mencionada."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. RNA é ácido nucleico, não proteína; a informação hereditária das bactérias está principalmente no DNA."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A memória imunitária permite que uma nova resposta ao antígeno seja mais rápida ou mais eficaz."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Essa descrição confunde lisogenia e lise; um envelope também não é uma característica geral dos bacteriófagos."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Antibióticos têm alvos bacterianos; vacinas induzem proteção imunológica e não equivalem a tratamento antibacteriano."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-biologia--37",
+      "examSourceKey": "uem-2022-verao-especifica-biologia",
+      "number": 37,
+      "code": "37",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Distinga sementes, polinizadores, estruturas de trocas gasosas e tecidos condutores. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O pinhão da araucária seria um fruto seco."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Entomofilia é polinização por animais de simetria bilateral, exoesqueleto quitinoso e corpo dividido em cabeça, tórax e abdome."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Toda linhagem de plantas vasculares incluiria polinização pelo vento."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os estômatos da epiderme regulam as trocas gasosas e a perda de água por transpiração."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Elementos de tubo crivado maduros do floema são células vivas sem núcleo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Polinização e tecidos vegetais Distinga sementes, polinizadores, estruturas de trocas gasosas e tecidos condutores. O pinhão da araucária seria um fruto seco. Entomofilia é polinização por animais de simetria bilateral, exoesqueleto quitinoso e corpo dividido em cabeça, tórax e abdome. Toda linhagem de plantas vasculares incluiria polinização pelo vento. Os estômatos da epiderme regulam as trocas gasosas e a perda de água por transpiração. Elementos de tubo crivado maduros do floema são células vivas sem núcleo.",
+      "answer": "26 (02 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 21,
+      "metadata": {
+        "originalNumber": 37,
+        "originalFormat": "Somatória",
+        "sourcePage": 21,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["02", "08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Polinização e tecidos vegetais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Araucária é gimnosperma; o pinhão é semente e não deriva de um ovário."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Esse conjunto caracteriza insetos; o transporte de pólen por eles define a entomofilia."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Plantas vasculares sem sementes, como samambaias, não produzem pólen. Polinização também difere de fecundação."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A abertura do poro afeta a entrada de gás carbônico e a difusão de vapor de água."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Nas angiospermas, células companheiras sustentam seu metabolismo e o transporte de fotoassimilados."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-biologia--38",
+      "examSourceKey": "uem-2022-verao-especifica-biologia",
+      "number": 38,
+      "code": "38",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine o significado dos termos empregados na descrição de um ecossistema. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indivíduos da mesma espécie que vivem e interagem em uma área compõem uma população."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quem come carne de um herbívoro e vegetais atua, respectivamente, como consumidor secundário e primário."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os decompositores formariam o primeiro nível trófico por serem essenciais ao fluxo energético."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Produção secundária líquida seria a energia gasta por consumidores para manter suas atividades."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Onça, jacaré e capivara do Pantanal teriam o mesmo nicho por pertencerem à mesma comunidade."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "População e níveis tróficos Examine o significado dos termos empregados na descrição de um ecossistema. Indivíduos da mesma espécie que vivem e interagem em uma área compõem uma população. Quem come carne de um herbívoro e vegetais atua, respectivamente, como consumidor secundário e primário. Os decompositores formariam o primeiro nível trófico por serem essenciais ao fluxo energético. Produção secundária líquida seria a energia gasta por consumidores para manter suas atividades. Onça, jacaré e capivara do Pantanal teriam o mesmo nicho por pertencerem à mesma comunidade.",
+      "answer": "03 (01 + 02).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 21,
+      "metadata": {
+        "originalNumber": 38,
+        "originalFormat": "Somatória",
+        "sourcePage": 21,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "População e níveis tróficos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A comunidade, por sua vez, inclui populações de diferentes espécies."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. No primeiro percurso há um consumidor intermediário; no segundo o alimento provém diretamente de produtores."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os produtores formam o primeiro nível; os decompositores usam matéria orgânica de diferentes níveis."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. É a parte incorporada a nova biomassa, descontados custos como a respiração."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Compartilhar uma região não iguala dieta, modo de uso do ambiente nem interações ecológicas."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-biologia--39",
+      "examSourceKey": "uem-2022-verao-especifica-biologia",
+      "number": 39,
+      "code": "39",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Julgue as explicações para divergência entre populações e adaptação. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A especiação alopátrica dispensaria isolamento reprodutivo bastando a separação geográfica."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os membros anteriores de macaco, leopardo, golfinho, tatu e morcego exemplificam evolução divergente."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Lamarck teria explicado a diversidade pelo conceito moderno de mutação genética."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A seleção natural pode alterar frequências alélicas através das gerações."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Camuflagem consistiria na semelhança entre duas espécies reconhecida por uma terceira."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Especiação, homologia e seleção Julgue as explicações para divergência entre populações e adaptação. A especiação alopátrica dispensaria isolamento reprodutivo bastando a separação geográfica. Os membros anteriores de macaco, leopardo, golfinho, tatu e morcego exemplificam evolução divergente. Lamarck teria explicado a diversidade pelo conceito moderno de mutação genética. A seleção natural pode alterar frequências alélicas através das gerações. Camuflagem consistiria na semelhança entre duas espécies reconhecida por uma terceira.",
+      "answer": "10 (02 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 21,
+      "metadata": {
+        "originalNumber": 39,
+        "originalFormat": "Somatória",
+        "sourcePage": 21,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["02", "08"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Especiação, homologia e seleção",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A barreira pode reduzir o fluxo gênico e iniciar divergência. No conceito biológico de espécie, importa a evolução de isolamento reprodutivo."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Um plano anatômico herdado diversificou-se para locomoção arbórea, corrida, natação, escavação ou voo."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Sua explicação clássica envolvia uso e desuso e herança de caracteres adquiridos, anterior à genética moderna."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Diferenças hereditárias associadas ao sucesso reprodutivo alteram a contribuição dos indivíduos à geração seguinte."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Essa descrição remete ao mimetismo; camuflagem reduz a detecção pela semelhança com o ambiente."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-biologia--40",
+      "examSourceKey": "uem-2022-verao-especifica-biologia",
+      "number": 40,
+      "code": "40",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare os participantes das transformações do oxigênio, nitrogênio, carbono, fósforo e água. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Apenas eucariotos participariam da liberação biológica de oxigênio."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Na classificação escolar utilizada em 2022, a fixação biológica do nitrogênio atmosférico era atribuída a procariotos."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O ciclo da água dependeria apenas de processos físicos sem participação dos seres vivos."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os principais fixadores de carbono seriam os herbívoros."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Animais obtêm fosfato pela ingestão de alimentos e água."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Transformações nos ciclos biogeoquímicos Compare os participantes das transformações do oxigênio, nitrogênio, carbono, fósforo e água. Apenas eucariotos participariam da liberação biológica de oxigênio. Na classificação escolar utilizada em 2022, a fixação biológica do nitrogênio atmosférico era atribuída a procariotos. O ciclo da água dependeria apenas de processos físicos sem participação dos seres vivos. Os principais fixadores de carbono seriam os herbívoros. Animais obtêm fosfato pela ingestão de alimentos e água.",
+      "answer": "18 (02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 21,
+      "metadata": {
+        "originalNumber": 40,
+        "originalFormat": "Somatória",
+        "sourcePage": 21,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["02", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Transformações nos ciclos biogeoquímicos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Cianobactérias também fazem fotossíntese oxigênica."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Bactérias e arqueias diazotróficas são os exemplos clássicos. Posteriormente se descreveu em uma alga um nitroplasto fixador de origem cianobacteriana, que exige qualificar a exclusividade."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Plantas devolvem vapor à atmosfera por transpiração; organismos incorporam e liberam água."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Autótrofos incorporam carbono inorgânico a moléculas orgânicas; os herbívoros obtêm-no indiretamente ao se alimentar."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Na descrição escolar, o fósforo ingressa na cadeia alimentar pelos produtores e passa aos consumidores, podendo também ser obtido pela água."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

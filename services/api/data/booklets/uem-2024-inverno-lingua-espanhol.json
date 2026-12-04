@@ -1,0 +1,716 @@
+{
+  "exam": {
+    "sourceKey": "uem-2024-inverno-lingua-espanhol",
+    "institutionSlug": "uem",
+    "year": 2024,
+    "phase": "Prova única",
+    "booklet": "Inverno · Língua estrangeira · Espanhol",
+    "title": "UEM · Inverno 2024 · Língua estrangeira · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/in24/P1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/in24/gabdef.pdf",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 50,
+      "includedNumbers": [11, 12, 13, 14],
+      "questionCount": 4,
+      "nativeCoverage": "Opção alternativa de língua estrangeira do mesmo caderno, números 11–14. São 4 questões próprias. As demais questões comuns são compartilhadas com a versão de referência.",
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito definitivo da CVU",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+      "sourceSha256": "212d2dbbaec18663ccc3c2af4261723aaf9b2e96f77d7c0af3b80cc57b121bdb",
+      "coverage": "Opção alternativa de língua estrangeira do mesmo caderno, números 11–14. São 4 questões próprias. As demais questões comuns são compartilhadas com a versão de referência.",
+      "relatedExamSourceKey": "uem-2024-inverno-matematica",
+      "language": "espanhol",
+      "alternativeTo": "ingles",
+      "sectionSize": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2024-inverno-lingua-espanhol--11",
+      "examSourceKey": "uem-2024-inverno-lingua-espanhol",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Lee el artículo de Vanessa Kerry y Mamta Murthi en la página 9. Contrasta las afirmaciones con las consecuencias y decisiones que el texto relata. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El desajuste del clima repercute tanto en la salud como en la alimentación."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "En la COP28 se dio un paso hacia dejar atrás los combustibles fósiles."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Los fenómenos climáticos descritos ayudarían a la economía y a la producción de alimentos para toda la población."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La OMS habría contabilizado la muerte por hambre de 21 millones de personas en el pasaje."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El cambio climático contribuye a empujar a más personas hacia la pobreza."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Salud y cambio climático Lee el artículo de Vanessa Kerry y Mamta Murthi en la página 9. Contrasta las afirmaciones con las consecuencias y decisiones que el texto relata. El desajuste del clima repercute tanto en la salud como en la alimentación. En la COP28 se dio un paso hacia dejar atrás los combustibles fósiles. Los fenómenos climáticos descritos ayudarían a la economía y a la producción de alimentos para toda la población. La OMS habría contabilizado la muerte por hambre de 21 millones de personas en el pasaje. El cambio climático contribuye a empujar a más personas hacia la pobreza.",
+      "answer": "19 (01 + 02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in24/P1.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 11,
+        "originalFormat": "Somatória",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in24/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Salud y cambio climático",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os exemplos do artigo abrangem segurança alimentar e riscos sanitários, não apenas temperatura."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A prova aceita essa leitura do acordo. O compromisso se refere a uma transição, não ao encerramento imediato de todo o uso."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O texto destaca danos e pressão sobre recursos, em vez de um benefício geral."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A proposição troca o significado do indicador citado por uma contagem de mortes por fome que o texto não apresenta."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Perdas de meios de vida e custos associados aos impactos climáticos são parte do argumento social do artigo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2024-inverno-lingua-espanhol--12",
+      "examSourceKey": "uem-2024-inverno-lingua-espanhol",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relee en la página 9 la argumentación sobre salud pública y condiciones económicas. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Según el texto, la población mundial vive en la pobreza desde hace muchos años."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Las alteraciones climáticas contribuyen, según el texto, a un aumento del riesgo de pandemias."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La economía se ve afectada por los cambios del clima."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La amenaza constituye una cuestión de salud pública de alcance mundial."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Según el artículo, la concienciación y las inversiones acelerarán las soluciones y salvarán vidas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Consecuencias de la crisis climática Relee en la página 9 la argumentación sobre salud pública y condiciones económicas. Según el texto, la población mundial vive en la pobreza desde hace muchos años. Las alteraciones climáticas contribuyen, según el texto, a un aumento del riesgo de pandemias. La economía se ve afectada por los cambios del clima. La amenaza constituye una cuestión de salud pública de alcance mundial. Según el artículo, la concienciación y las inversiones acelerarán las soluciones y salvarán vidas.",
+      "answer": "14 (02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in24/P1.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 12,
+        "originalFormat": "Somatória",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in24/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["02", "04", "08"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Consecuencias de la crisis climática",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A proposição sobre uma pobreza antiga não reproduz a relação específica que o texto estabelece entre o agravamento climático e as condições de vida."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Essa é uma das relações entre ambiente e saúde destacadas. Refere-se a risco, sem estabelecer que todo evento climático gere uma pandemia."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os impactos sobre trabalho, alimentação e condições de sobrevivência têm dimensão econômica."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Trata-se da tese anunciada no título e sustentada por consequências em diversas regiões."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. No fechamento, o apelo é a decisões e ações concretas compatíveis com a gravidade do problema. A formulação proposta não equivale ao encaminhamento do artigo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2024-inverno-lingua-espanhol--13",
+      "examSourceKey": "uem-2024-inverno-lingua-espanhol",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observa en la página 9 las formas españolas destacadas en los ejemplos. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Delante de impulsando, inestabilidad e inversiones se usa e en vez de y ante el sonido inicial /i/."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Primer, delante de paso, es una forma apocopada de primero."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Está provocando, está cambiando y están aumentando expresan acciones futuras."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Audaces es el plural de audaz."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Pandemias sería un sustantivo de género diferente en español y en portugués."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Conjunción, apócope y acento Observa en la página 9 las formas españolas destacadas en los ejemplos. Delante de impulsando, inestabilidad e inversiones se usa e en vez de y ante el sonido inicial /i/. Primer, delante de paso, es una forma apocopada de primero. Está provocando, está cambiando y están aumentando expresan acciones futuras. Audaces es el plural de audaz. Pandemias sería un sustantivo de género diferente en español y en portugués.",
+      "answer": "11 (01 + 02 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in24/P1.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 13,
+        "originalFormat": "Somatória",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in24/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "08"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Conjunción, apócope y acento",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A alternância evita a repetição imediata do mesmo som nessas sequências."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O ordinal perde o −o antes do substantivo masculino singular."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Estar com gerúndio põe em destaque ações em curso nos contextos indicados."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Antes de −es, a grafia espanhola muda o z para c."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. É feminino nas duas línguas: la pandemia e a pandemia."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2024-inverno-lingua-espanhol--14",
+      "examSourceKey": "uem-2024-inverno-lingua-espanhol",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examina en el artículo de la página 9 los ejemplos de acentuación, numerales y formas verbales. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Limitado es llana terminada en vocal y no lleva tilde."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Migración es aguda y climático es esdrújula."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "2030 y 2050 se escriben dos mil treinta y dos mil cincuenta, respectivamente."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Muestran sería una forma regular de la segunda persona plural de mostrar."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Fue y se celebró son formas de tercera persona singular del pretérito perfecto simple de indicativo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Flexión y acentuación Examina en el artículo de la página 9 los ejemplos de acentuación, numerales y formas verbales. Limitado es llana terminada en vocal y no lleva tilde. Migración es aguda y climático es esdrújula. 2030 y 2050 se escriben dos mil treinta y dos mil cincuenta, respectivamente. Muestran sería una forma regular de la segunda persona plural de mostrar. Fue y se celebró son formas de tercera persona singular del pretérito perfecto simple de indicativo.",
+      "answer": "23 (01 + 02 + 04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in24/P1.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 14,
+        "originalFormat": "Somatória",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in24/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "04", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Flexión y acentuación",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A sílaba tônica é a penúltima; a grafia segue a regra regular."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As sílabas tônicas recaem, respectivamente, na última e na antepenúltima."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Ao milhar se acrescentam as dezenas treinta e cincuenta."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. É terceira pessoa plural do presente e apresenta ditongação o→ue."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Ambas situam fatos concluídos no passado, apesar de pertencerem a verbos de flexões diferentes."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

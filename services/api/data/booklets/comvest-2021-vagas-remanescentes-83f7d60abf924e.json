@@ -1,0 +1,620 @@
+{
+  "exam": {
+    "sourceKey": "comvest-2021-vagas-remanescentes-83f7d60abf924e",
+    "institutionSlug": "unicamp",
+    "year": 2021,
+    "phase": "Vagas Remanescentes",
+    "booklet": "Ciências Humanas e Artes · Dissertativa",
+    "title": "Unicamp 2021 · Vagas Remanescentes · Ciências Humanas e Artes · Dissertativa",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CH_ARTES.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_HUM_edicao.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "modality": "Vagas Remanescentes",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2021-comvest/vagas-remanescentes-2021/provas-e-gabarito/",
+      "originalQuestionCount": 5,
+      "questionCount": 5,
+      "includedNumbers": [1, 2, 3, 4, 5],
+      "pageCount": 7,
+      "totalOriginal": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "comvest-2021-vagas-remanescentes-83f7d60abf924e--1",
+      "examSourceKey": "comvest-2021-vagas-remanescentes-83f7d60abf924e",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A Agenda 2030 reúne objetivos de desenvolvimento sustentável. A questão pede que se relacionem seus compromissos à Declaração Universal dos Direitos Humanos de 1948."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique a relação entre os dois documentos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Escolha um ODS e mostre como ações pessoais, coletivas e estatais podem contribuir para realizá-lo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 3 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CH_ARTES.pdf#page=3",
+          "page": 3,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Dos direitos declarados aos objetivos de desenvolvimento A Agenda 2030 reúne objetivos de desenvolvimento sustentável. A questão pede que se relacionem seus compromissos à Declaração Universal dos Direitos Humanos de 1948. Explique a relação entre os dois documentos. Escolha um ODS e mostre como ações pessoais, coletivas e estatais podem contribuir para realizá-lo.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CH_ARTES.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2021-comvest/vagas-remanescentes-2021/provas-e-gabarito/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_HUM_edicao.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dos direitos declarados aos objetivos de desenvolvimento",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A Declaração afirma a dignidade e os direitos de cada pessoa. A Agenda formula objetivos que ajudam a concretizar condições para exercê-los, como educação, saúde e redução das desigualdades. Seus indicadores permitem acompanhar resultados; não substituem a declaração de direitos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No ODS 4, uma pessoa pode participar do conselho escolar; associações podem identificar alunos sem acesso à escola; o poder público precisa garantir vagas, transporte, orçamento e professores. A mobilização comunitária ajuda a identificar prioridades, mas não substitui a responsabilidade estatal."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_HUM_edicao.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2021-vagas-remanescentes-83f7d60abf924e--2",
+      "examSourceKey": "comvest-2021-vagas-remanescentes-83f7d60abf924e",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto de Concha Elizalde apresenta os estudos decoloniais como um campo com história e divergências internas."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Defina colonialidade do saber."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Formule uma crítica às teorias decoloniais a partir de outra perspectiva teórica e explique seu fundamento."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 4 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CH_ARTES.pdf#page=4",
+          "page": 4,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Colonialidade do saber e crítica social O texto de Concha Elizalde apresenta os estudos decoloniais como um campo com história e divergências internas. Defina colonialidade do saber. Formule uma crítica às teorias decoloniais a partir de outra perspectiva teórica e explique seu fundamento.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CH_ARTES.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2021-comvest/vagas-remanescentes-2021/provas-e-gabarito/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_HUM_edicao.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Colonialidade do saber e crítica social",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "É a permanência de uma hierarquia que toma algumas tradições, sobretudo europeias, como medida universal do conhecimento e rebaixa outras a objetos de estudo. Essa desigualdade pode sobreviver à independência política de antigas colônias."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Uma crítica inspirada na análise de classes perguntaria se uma explicação centrada na hierarquia dos conhecimentos dá conta, sozinha, da propriedade da terra e da exploração do trabalho. O argumento identifica um limite possível da explicação, sem negar que desigualdades econômicas e epistêmicas possam atuar juntas."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_HUM_edicao.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2021-vagas-remanescentes-83f7d60abf924e--3",
+      "examSourceKey": "comvest-2021-vagas-remanescentes-83f7d60abf924e",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O infográfico do caderno registra 4.519 mulheres assassinadas em 2018. Entre essas vítimas, 68% eram negras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique o que caracteriza um feminicídio."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Use os dados para explicar o conceito de interseccionalidade."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 5 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CH_ARTES.pdf#page=5",
+          "page": 5,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Gênero, raça e leitura dos dados de violência O infográfico do caderno registra 4.519 mulheres assassinadas em 2018. Entre essas vítimas, 68% eram negras. Explique o que caracteriza um feminicídio. Use os dados para explicar o conceito de interseccionalidade.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CH_ARTES.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2021-comvest/vagas-remanescentes-2021/provas-e-gabarito/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_HUM_edicao.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Gênero, raça e leitura dos dados de violência",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Feminicídio é o homicídio de uma mulher por razões vinculadas à sua condição de mulher, como violência doméstica e familiar ou menosprezo e discriminação. O total de homicídios de mulheres do gráfico não informa sozinho quantos casos foram classificados dessa forma."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Interseccionalidade examina como diferentes eixos de desigualdade operam juntos. O infográfico também compara trajetórias: de 2008 a 2018, cresceram os homicídios de mulheres negras, enquanto caíram os de mulheres não negras. O recorte de gênero, sem o de raça, esconderia essa diferença."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_HUM_edicao.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2021-vagas-remanescentes-83f7d60abf924e--4",
+      "examSourceKey": "comvest-2021-vagas-remanescentes-83f7d60abf924e",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A questão apresenta a representação cartográfica Terra Brasilis, de 1519. Observe como a paisagem e as atividades humanas são dispostas no mapa."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Como a natureza é representada e que interesse esse olhar tinha para os colonizadores?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Aponte uma ligação entre essa representação e um debate ambiental brasileiro contemporâneo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 6 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CH_ARTES.pdf#page=6",
+          "page": 6,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Terra Brasilis e a apropriação da natureza A questão apresenta a representação cartográfica Terra Brasilis, de 1519. Observe como a paisagem e as atividades humanas são dispostas no mapa. Como a natureza é representada e que interesse esse olhar tinha para os colonizadores? Aponte uma ligação entre essa representação e um debate ambiental brasileiro contemporâneo.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CH_ARTES.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2021-comvest/vagas-remanescentes-2021/provas-e-gabarito/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_HUM_edicao.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Terra Brasilis e a apropriação da natureza",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Árvores, animais e cenas de extração de madeira apresentam um território abundante em bens apropriáveis. O mapa informava e também projetava uma expectativa de exploração. A escolha do que destacar torna visível o ponto de vista europeu."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O debate sobre desmatamento também envolve escolhas sobre quem pode decidir o uso de um território. Confrontar o mapa com saberes dos povos que habitam a floresta permite distinguir a visão de um estoque de recursos da de um espaço de vida e reprodução cultural."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_HUM_edicao.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2021-vagas-remanescentes-83f7d60abf924e--5",
+      "examSourceKey": "comvest-2021-vagas-remanescentes-83f7d60abf924e",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A Comvest aproxima Bacurau, de Kleber Mendonça Filho e Juliano Dornelles, e Parasita, de Bong Joon-ho, ambos lançados em 2019."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Por que é importante que diferentes países produzam filmes? Aborde as dimensões estética e política."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Discuta a relação entre identidade local e linguagem global usando um filme produzido fora dos Estados Unidos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 7 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CH_ARTES.pdf#page=7",
+          "page": 7,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "O cinema e as identidades locais A Comvest aproxima Bacurau, de Kleber Mendonça Filho e Juliano Dornelles, e Parasita, de Bong Joon-ho, ambos lançados em 2019. Por que é importante que diferentes países produzam filmes? Aborde as dimensões estética e política. Discuta a relação entre identidade local e linguagem global usando um filme produzido fora dos Estados Unidos.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CH_ARTES.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2021-comvest/vagas-remanescentes-2021/provas-e-gabarito/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_HUM_edicao.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [7],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O cinema e as identidades locais",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A diversidade de centros produtores amplia as possibilidades de montagem, representação e ponto de vista. Politicamente, permite que grupos narrem suas próprias experiências e disputem espaço em circuitos de exibição concentrados."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em Parasita, desníveis físicos entre casas, ruas e bairros traduzem desigualdades da sociedade sul-coreana. O filme combina esse cenário particular com recursos do suspense reconhecíveis em muitos países. Forma de circulação global e interpretação de uma realidade local podem coexistir."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_HUM_edicao.pdf",
+        "sourcePage": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,794 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2026-exame-discursivo-ingles",
+    "institutionSlug": "uerj",
+    "year": 2026,
+    "phase": "2ª fase",
+    "booklet": "Inglês",
+    "title": "UERJ 2026 · Exame Discursivo · Inglês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "coverage": "Inglês, seção integral (questões 01–10), páginas 16–22 do PDF.",
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+      "sectionPages": [16, 22],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2026-discursivo-ingles-01",
+      "examSourceKey": "uerj-2026-exame-discursivo-ingles",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O que Amy descobre no começo do fragmento? Como isso altera as expectativas dela quanto ao casamento? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gillian Flynn, Gone Girl: A Novel. Crown Publishers, 2012. Trecho na página 16 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=16",
+          "page": 16
+        }
+      ],
+      "searchText": "Um plano frustrado O que Amy descobre no começo do fragmento? Como isso altera as expectativas dela quanto ao casamento? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Ela descobre a infidelidade de Nick. Esperava reconquistá-lo, mas a traição frustra essa perspectiva.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 17,
+      "metadata": {
+        "topic": "Um plano frustrado",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 1,
+        "sourcePage": 17,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourceSupportPages": [16],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Um plano frustrado",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Diferencie o que Amy imaginava fazer antes da descoberta do que efetivamente encontra. A cena muda o sentido dos preparativos para aproximar o casal."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-ingles-02",
+      "examSourceKey": "uerj-2026-exame-discursivo-ingles",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare os dois empregos de would nas linhas 2–3. Explique o valor de cada um e traduza os dois trechos destacados na prova. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gillian Flynn, Gone Girl: A Novel. Crown Publishers, 2012. Trecho na página 16 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=16",
+          "page": 16
+        }
+      ],
+      "searchText": "Dois usos de would Compare os dois empregos de would nas linhas 2–3. Explique o valor de cada um e traduza os dois trechos destacados na prova. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "No primeiro, hábito passado: “como Nick e eu costumávamos fazer”. No segundo, ação imaginada: “eu o surpreenderia no The Bar”.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 17,
+      "metadata": {
+        "topic": "Dois usos de would",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 2,
+        "sourcePage": 17,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourceSupportPages": [16],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Dois usos de would",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Always ajuda a reconhecer a repetição do passado. Na outra passagem Amy projeta uma situação que gostaria de realizar e o bar é o lugar do encontro imaginado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-ingles-03",
+      "examSourceKey": "uerj-2026-exame-discursivo-ingles",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A que Amy se refere ao dizer que não escolheu sua nova persona? Transcreva o verbo inglês criado no terceiro parágrafo para resumir o efeito de Nick sobre ela e explique seu sentido. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gillian Flynn, Gone Girl: A Novel. Crown Publishers, 2012. Trecho na página 16 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=16",
+          "page": 16
+        }
+      ],
+      "searchText": "Uma identidade atribuída A que Amy se refere ao dizer que não escolheu sua nova persona? Transcreva o verbo inglês criado no terceiro parágrafo para resumir o efeito de Nick sobre ela e explique seu sentido. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "A nova identidade lhe foi imposta. O verbo é de-amazed, no sentido de tê-la tornado menos admirável ou extraordinária.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 18,
+      "metadata": {
+        "topic": "Uma identidade atribuída",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 3,
+        "sourcePage": 18,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourceSupportPages": [16],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Uma identidade atribuída",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O prefixo inventado desfaz a qualidade que o nome de Amy evoca. A imagem de si que ela atribuía à própria singularidade foi modificada pela traição."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-ingles-04",
+      "examSourceKey": "uerj-2026-exame-discursivo-ingles",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual sentimento Amy nutre pelas mulheres que descreve? Cite duas das dificuldades que atribui a elas e explique como ela se apresenta diante dessas mulheres. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gillian Flynn, Gone Girl: A Novel. Crown Publishers, 2012. Trecho na página 16 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=16",
+          "page": 16
+        }
+      ],
+      "searchText": "A solidariedade encenada Qual sentimento Amy nutre pelas mulheres que descreve? Cite duas das dificuldades que atribui a elas e explique como ela se apresenta diante dessas mulheres. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Ela as despreza. Cita, por exemplo, um chefe que as ignora ou um parceiro que não as valoriza. Finge demonstrar solidariedade.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 18,
+      "metadata": {
+        "topic": "A solidariedade encenada",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 4,
+        "sourcePage": 18,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourceSupportPages": [16],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "A solidariedade encenada",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O contraste está entre o juízo formulado no relato interior e a atitude oferecida em público. As dificuldades são apresentadas segundo a perspectiva da personagem."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-ingles-05",
+      "examSourceKey": "uerj-2026-exame-discursivo-ingles",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha no fragmento duas expressões cujo sentido não resulte apenas da tradução palavra por palavra. Transcreva as formas inglesas e traduza-as no contexto. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gillian Flynn, Gone Girl: A Novel. Crown Publishers, 2012. Trecho na página 16 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=16",
+          "page": 16
+        }
+      ],
+      "searchText": "Expressões idiomáticas Escolha no fragmento duas expressões cujo sentido não resulte apenas da tradução palavra por palavra. Transcreva as formas inglesas e traduza-as no contexto. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Beyond the pale: inaceitável; take the high road: agir com dignidade, adotando a conduta considerada mais nobre.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 19,
+      "metadata": {
+        "topic": "Expressões idiomáticas",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 5,
+        "sourcePage": 19,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourceSupportPages": [16],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Expressões idiomáticas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira expressão avalia o limite moral de uma atitude. A segunda descreve uma escolha ética. Em nenhum caso seria suficiente interpretar literalmente um limite físico ou um caminho."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-ingles-06",
+      "examSourceKey": "uerj-2026-exame-discursivo-ingles",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que plano Amy anuncia? O que imagina que os outros diriam se soubessem dele, e para que ela acredita que Nick precisa aprender uma lição? Apresente as duas possibilidades. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gillian Flynn, Gone Girl: A Novel. Crown Publishers, 2012. Trecho na página 16 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=16",
+          "page": 16
+        }
+      ],
+      "searchText": "As finalidades do plano Que plano Amy anuncia? O que imagina que os outros diriam se soubessem dele, e para que ela acredita que Nick precisa aprender uma lição? Apresente as duas possibilidades. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Ela pretende atribuir a Nick a culpa por sua morte. Acredita que os outros defenderiam uma separação digna. Espera torná-lo uma pessoa melhor ou ao menos fazê-lo sentir maior arrependimento.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 19,
+      "metadata": {
+        "topic": "As finalidades do plano",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 6,
+        "sourcePage": 19,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourceSupportPages": [16],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "As finalidades do plano",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Separe a decisão de Amy da conduta que ela atribui ao público. No encerramento, uma alternativa mais modesta reformula a expectativa de mudança moral de Nick."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-ingles-07",
+      "examSourceKey": "uerj-2026-exame-discursivo-ingles",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na última parte do romance, que frase em inglês põe o leitor em cena como interlocutor? Qual seu efeito narrativo? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gillian Flynn, Gone Girl: A Novel. Crown Publishers, 2012. Trecho na página 16 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=16",
+          "page": 16
+        }
+      ],
+      "searchText": "A interpelação do leitor Na última parte do romance, que frase em inglês põe o leitor em cena como interlocutor? Qual seu efeito narrativo? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "“I want you to know I know that.” O apelo direto aproxima quem lê da personagem e do raciocínio que ela expõe.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 20,
+      "metadata": {
+        "topic": "A interpelação do leitor",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 7,
+        "sourcePage": 20,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourceSupportPages": [16],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "A interpelação do leitor",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O pronome da segunda pessoa abre um espaço para quem acompanha o relato. Amy deixa de apenas narrar os acontecimentos e passa a comentar como sua conduta poderia ser julgada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-ingles-08",
+      "examSourceKey": "uerj-2026-exame-discursivo-ingles",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que tema aproxima a narrativa de Amy e a discussão com o diretor de arte na tira? Identifique nos quadrinhos o substantivo inglês correspondente. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gillian Flynn, Gone Girl, e Thaves, tira de Frank e Ernie. Materiais do caderno de Inglês. Trecho nas páginas 16 e 21 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=16",
+          "page": 16
+        }
+      ],
+      "searchText": "O tema comum do romance e da tira Que tema aproxima a narrativa de Amy e a discussão com o diretor de arte na tira? Identifique nos quadrinhos o substantivo inglês correspondente. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Vingança; revenge.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 21,
+      "metadata": {
+        "topic": "O tema comum do romance e da tira",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 8,
+        "sourcePage": 21,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourceSupportPages": [16, 21],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "O tema comum do romance e da tira",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nos dois materiais, uma reação a uma ofensa anterior move a ação. Um traz o conflito conjugal e o outro explora a retaliação como recurso de humor."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-ingles-09",
+      "examSourceKey": "uerj-2026-exame-discursivo-ingles",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que Frank não espera uma represália do diretor de arte? Dê duas razões e transcreva a expressão do quinto quadrinho que introduz sua conclusão. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Thaves, tira de Frank e Ernie. Reproduzida pela banca a partir de thecomics.com. Trecho na página 21 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=21",
+          "page": 21
+        }
+      ],
+      "searchText": "Os argumentos de Frank Por que Frank não espera uma represália do diretor de arte? Dê duas razões e transcreva a expressão do quinto quadrinho que introduz sua conclusão. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Ele invoca, por exemplo, o profissionalismo do diretor e o risco de o diretor perder o emprego ao afrontar as estrelas. A expressão é after all.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 22,
+      "metadata": {
+        "topic": "Os argumentos de Frank",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 9,
+        "sourcePage": 22,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourceSupportPages": [21],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Os argumentos de Frank",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Frank considera o papel profissional e os riscos institucionais que, segundo ele, limitariam a resposta do diretor. A expressão inglesa acrescenta uma justificativa para a confiança de Frank."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-ingles-10",
+      "examSourceKey": "uerj-2026-exame-discursivo-ingles",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O que faz Frank rever sua opinião, que conselho dá a Ernie e com que argumento o justifica? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Thaves, tira de Frank e Ernie. Reproduzida pela banca a partir de thecomics.com. Trecho na página 21 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=21",
+          "page": 21
+        }
+      ],
+      "searchText": "A metamorfose no último quadro O que faz Frank rever sua opinião, que conselho dá a Ernie e com que argumento o justifica? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Os dois viraram sapos. Frank sugere brigar com um escritor da próxima vez, alegando que escritores são mais sensíveis.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 22,
+      "metadata": {
+        "topic": "A metamorfose no último quadro",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 10,
+        "sourcePage": 22,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourceSupportPages": [21],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "A metamorfose no último quadro",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O desenhista dispõe de um recurso que os personagens haviam desprezado: alterar a própria aparência deles. O conselho final tenta escolher um adversário que reagiria de outra maneira."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Ingles.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+.divisionTranscript {
+  display: none;
+}
+@media print, (scripting: none) {
+  .divisionNavigation,
+  .divisionMethod {
+    display: none;
+  }
+  .divisionTerms button {
+    pointer-events: none;
+  }
+  .divisionTranscript {
+    display: grid;
+    gap: 1rem;
+    margin: 0;
+    padding: 0.85rem 1rem;
+  }
+  .divisionTranscript > div {
+    display: grid;
+    gap: 0.3rem;
+    break-inside: avoid;
+  }
+  .divisionResult,
+  .divisionResult .divisionAnswerPair {
+    transition: none;
+  }
+  .divisionResult[data-pending] {
+    visibility: visible;
+    grid-template-rows: 1fr;
+  }
+  .divisionResult[data-pending] .divisionAnswerPair {
+    opacity: 1;
+  }
+}

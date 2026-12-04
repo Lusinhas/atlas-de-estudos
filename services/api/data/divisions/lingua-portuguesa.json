@@ -1,0 +1,1959 @@
+[
+  {
+    "before": [
+      {
+        "title": "Vírgula, aposto e oração relativa",
+        "content": [
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Quais caixas devem ir para a sala 2?"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Como reconhecer o “que” relativo"
+          },
+          {
+            "type": "paragraph",
+            "text": "No depósito há dez caixas. Leia os avisos. “As caixas que têm etiqueta azul vão para a sala 2.” “As caixas, que têm etiqueta azul, vão para a sala 2.”\n\nNo primeiro, é preciso olhar a etiqueta para saber se o aviso se aplica a determinada caixa. No segundo, “as caixas” já identifica o conjunto de que se fala. Quem escreve acrescenta que essas caixas têm etiqueta azul e manda todas elas para a sala 2. Em ambos os casos, comece pela pergunta de quem organiza a mudança: de quais caixas estamos falando?",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Quando a oração seleciona"
+          },
+          {
+            "type": "paragraph",
+            "text": "Uma oração é uma construção organizada em torno de um verbo, palavra que pode indicar ação, estado ou acontecimento. Em “as caixas que têm etiqueta”, o verbo é “têm”. Quem tem etiqueta? As caixas.\n\nO “que” ocupa dentro da oração o lugar dessas caixas. Por retomar uma expressão anterior, recebe o nome de pronome relativo. A expressão retomada, “as caixas”, é seu antecedente. Você pode ouvir a relação ao desdobrar a frase: “Estamos falando de caixas. Essas caixas têm etiqueta”.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Quando a oração acrescenta"
+          },
+          {
+            "type": "paragraph",
+            "text": "Em “As caixas que têm etiqueta azul vão para a sala 2”, o trecho iniciado por “que” estabelece um critério de seleção. É uma oração relativa restritiva, também chamada subordinada adjetiva restritiva. A frase continua correta se, por coincidência, as dez caixas tiverem etiqueta azul. Fixar um critério não prova que exista alguma caixa fora dele. Se houver caixas verdes, o aviso tampouco indica seu destino.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Quando uma expressão dá outro nome"
+          },
+          {
+            "type": "paragraph",
+            "text": "Agora a encarregada aponta para três caixas da primeira pilha e diz “Estas caixas, que têm etiqueta azul, vão para a sala 2”. O gesto e a expressão “estas caixas” já identificam o trio.\n\nEntre vírgulas, a oração relativa explicativa acrescenta uma informação que vale para as três. O comentário não se estende às caixas da outra pilha. Em meio de frase, há duas bordas para marcar: antes de “que” e depois de “azul”.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Quem é chamado, quem recebe a lista"
+          },
+          {
+            "type": "paragraph",
+            "text": "Também se pode acrescentar uma explicação com outro nome. Em “Jana, a responsável pelo depósito, recebeu a lista”, Jana e “a responsável pelo depósito” identificam a mesma pessoa. Esse segundo modo de nomeá-la é um aposto explicativo.\n\nCompare “Jana, que cuida do depósito, recebeu a lista”: a informação parecida vem agora numa oração, com o relativo “que” e o verbo “cuida”. A expressão “o rio Amazonas” mostra ainda outra relação: o nome “Amazonas” especifica qual rio está em questão e aparece sem o par de vírgulas.",
+            "role": "body"
+          },
+          {
+            "type": "paragraph",
+            "text": "Quem ouve a fala também importa. Em “Jana, a gerente recebeu a lista”, alguém se dirige a Jana e conta o que a gerente fez. “Jana” é vocativo, o chamamento.\n\nAcrescente uma vírgula: “Jana, a gerente, recebeu a lista”. Agora é Jana quem recebe a lista, e “a gerente” explica quem ela é. Compare quem pratica a ação nas duas frases. A duração de uma pausa, sozinha, não resolve a questão.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Exemplo resolvido"
+          },
+          {
+            "type": "paragraph",
+            "text": "Leia as duas versões de um aviso de um arquivo. I. “Os arquivos que têm cópia serão transferidos hoje.” II. “Os arquivos, que têm cópia, serão transferidos hoje.” Considere o mesmo conjunto de arquivos nas duas versões.",
+            "role": "lead"
+          },
+          {
+            "type": "paragraph",
+            "text": "Qual leitura respeita os dois avisos? A) I afirma que existem arquivos sem cópia. B) II apresenta a existência de cópia como informação sobre todo o conjunto identificado. C) Apenas a pausa muda. D) Em II, “que” retoma “cópia”.",
+            "role": "question"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Identifique o antecedente. Quem tem cópia são os arquivos, o que elimina D. Em I, “que têm cópia” delimita o grupo abrangido pelo aviso. Um critério de seleção pode até ser satisfeito por todos, o que elimina A.",
+              "Em II, o leitor já sabe a que arquivos o aviso se refere. As duas vírgulas apresentam a existência de cópia como comentário sobre o conjunto inteiro.",
+              "Se um dos arquivos identificados estiver sem cópia, a informação adicional de II estará errada. A mesma situação é perfeitamente compatível com I. Há diferença de sentido, o que elimina C."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "success",
+            "text": "B. Em I, ter cópia é o critério que delimita os arquivos abrangidos. Em II, o aviso dá o grupo por identificado, informa que todos têm cópia e anuncia a transferência deles.",
+            "title": "Resposta"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Problema de aprofundamento"
+          },
+          {
+            "type": "paragraph",
+            "text": "A exposição tem seis painéis no salão. Dois receberam tradução para o guarani. Uma legenda deve anunciar que esses dois irão para a escola. Outra deve informar que Joana, responsável pela tradução, acompanhará o transporte.",
+            "role": "lead"
+          },
+          {
+            "type": "paragraph",
+            "text": "Escreva a primeira legenda usando uma oração relativa e a segunda usando um aposto explicativo. Justifique as vírgulas e explique o problema de acrescentar duas vírgulas à sua primeira legenda.",
+            "role": "question"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Construa o primeiro grupo a partir de “os painéis” e escolha um critério que identifique os dois: “que receberam tradução para o guarani”. Insira o trecho sem vírgulas entre “painéis” e “irão”.",
+              "Na segunda legenda, Joana já está nomeada. Acrescente “a responsável pela tradução” e marque as duas bordas dessa explicação com vírgulas.",
+              "Se a primeira relativa fosse isolada, o leitor poderia tomar “os painéis” como os seis já apresentados. O texto passaria a atribuir a tradução a todos os seis e a anunciar o envio desse conjunto."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "success",
+            "text": "“Os painéis que receberam tradução para o guarani irão para a escola.” A relativa restringe o aviso aos dois traduzidos. “Joana, a responsável pela tradução, acompanhará o transporte.” O aposto dá outra identificação a Joana. Isolar “que receberam tradução para o guarani” faria da tradução um comentário sobre o conjunto já identificado, inadequado à cena dos seis painéis.",
+            "title": "Resposta"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Qual é o grupo?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cubra por um instante o trecho entre vírgulas ou iniciado por “que”. Veja se ele é necessário para saber de quais objetos se fala ou se apenas acrescenta informação sobre objetos já identificados.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Selecionar algumas cartas"
+          },
+          {
+            "type": "paragraph",
+            "text": "Em “As cartas que chegaram ontem estão na pasta”, a data de chegada seleciona as cartas mencionadas.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Comentar todas elas"
+          },
+          {
+            "type": "paragraph",
+            "text": "Em “As cartas, que chegaram ontem, estão na pasta”, a chegada de ontem é atribuída ao grupo inteiro já identificado.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Dar outro nome"
+          },
+          {
+            "type": "paragraph",
+            "text": "Em “As cartas, última lembrança da viagem, estão na pasta”, “última lembrança da viagem” dá outro nome às cartas e indica seu valor afetivo. Esse segundo modo de nomeá-las é o aposto.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "O que fica em aberto"
+          },
+          {
+            "type": "paragraph",
+            "text": "Uma relativa restritiva estabelece o critério para selecionar um grupo, mas não assegura que existam membros fora dele: por coincidência, todas as cartas poderiam ter chegado ontem.",
+            "role": "body"
+          },
+          {
+            "type": "paragraph",
+            "text": "Experimente retirar “que assinou” das duas primeiras frases. Em uma delas se perde a pista que distingue a restauradora das demais.",
+            "role": "body"
+          },
+          {
+            "type": "table",
+            "caption": "Quatro maneiras de falar de uma restauradora",
+            "headers": [
+              "Trecho",
+              "Quem se identifica ou se chama?"
+            ],
+            "rows": [
+              [
+                "“A restauradora que assinou entrou.”",
+                "A assinatura seleciona a restauradora."
+              ],
+              [
+                "“A restauradora, que assinou, entrou.”",
+                "Já se sabe quem é a restauradora. A frase acrescenta que ela assinou."
+              ],
+              [
+                "“Nara, a restauradora, entrou.”",
+                "“A restauradora” dá outro nome a Nara."
+              ],
+              [
+                "“Nara, a restauradora entrou.”",
+                "Quem fala chama Nara para contar que a restauradora entrou."
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Sem vírgulas, a assinatura ajuda a escolher de qual restauradora se fala. Entre vírgulas, o trecho acrescenta algo sobre uma pessoa que o leitor já consegue identificar.",
+            "role": "body"
+          },
+          {
+            "type": "table",
+            "caption": "Quatro maneiras de falar de uma restauradora",
+            "headers": [
+              "Trecho",
+              "Pergunta que resolve",
+              "Leitura"
+            ],
+            "rows": [
+              [
+                "“A restauradora que assinou entrou.”",
+                "Qual restauradora?",
+                "A assinatura identifica de quem se fala."
+              ],
+              [
+                "“A restauradora, que assinou, entrou.”",
+                "O que se acrescenta sobre a pessoa já identificada?",
+                "Ela assinou. A relativa acrescenta essa informação."
+              ],
+              [
+                "“Nara, a restauradora, entrou.”",
+                "A quem o segundo nome se refere?",
+                "A Nara. “A restauradora” é aposto explicativo."
+              ],
+              [
+                "“Nara, a restauradora entrou.”",
+                "Com quem o falante conversa?",
+                "Com Nara. Quem entrou foi a restauradora."
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Como escolher o método"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "O trecho começa com “que” e contém um verbo."
+          },
+          {
+            "type": "paragraph",
+            "text": "Compare “os atletas que chegaram” e “os atletas, que chegaram”. Identifique em cada caso de quais atletas se fala.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "O trecho entre vírgulas apenas renomeia alguém."
+          },
+          {
+            "type": "paragraph",
+            "text": "Teste a retirada. Em “Lia, a capitã, entrou”, “a capitã” dá outro nome ao mesmo referente e funciona como aposto.",
+            "role": "body"
+          },
+          {
+            "type": "callout",
+            "tone": "note",
+            "text": "Procure o nome retomado e pergunte de quais pessoas ou coisas se fala. Depois veja se o trecho escolhe membros do grupo, acrescenta uma explicação sobre eles ou chama alguém para a conversa.",
+            "title": "Para lembrar"
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "text": "Em “os livros que chegaram”, o pronome “que” retoma “livros”. Localize o termo retomado para verificar se a oração seleciona alguns livros ou acrescenta uma observação sobre todos os já identificados.",
+            "title": "Retomada: Como descobrir a que um pronome se refere"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Rever em aulas anteriores"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "O pronome relativo e seu antecedente"
+            ]
+          },
+          {
+            "type": "source",
+            "text": "Brasil Escola · Aposto e vocativo · Contrasta o termo que explica um nome com aquele que chama um interlocutor e oferece exemplos.",
+            "url": "https://brasilescola.uol.com.br/gramatica/aposto-vocativo.htm"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · Orações relativas explicativas, apostos e predicativos · Discute a semelhança de função entre um aposto e uma relativa que acrescenta uma explicação.",
+            "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/oracoes-relativas-explicativas-apostos-predicativos/27511"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · Orações adjetivas, adjunto adnominal e aposto · Distingue a descrição de uma oração relativa do valor explicativo que ela pode ter.",
+            "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/oracoes-adjectivas-adjunto-adnominal-e-aposto/7908"
+          },
+          {
+            "type": "source",
+            "text": "Câmara dos Deputados · Manual de redação · A seção de pontuação exemplifica o isolamento de termos intercalados, entre eles apostos e vocativos.",
+            "url": "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Senado Federal · Manual de elaboração de textos · O capítulo sobre vírgula expõe quando isolar uma explicação e quando separar um chamamento.",
+            "url": "https://www2.senado.leg.br/bdsf/bitstream/handle/id/70468/Manual%20de%20Elaboracao%20de%20Textos.pdf?isAllowed=y&sequence=2"
+          },
+          {
+            "type": "source",
+            "text": "TJDFT · Manual de redação oficial · Sistematiza os usos da vírgula e oferece exemplos de expressões intercaladas.",
+            "url": "https://www.tjdft.jus.br/publicacoes/edicoes/manuais/op-5296-16-manual-de-redacao-oficial-2a-edicao_210x230.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Presidência da República · Manual de redação · A seção de pontuação exemplifica a separação de vocativos, apostos e orações adjetivas explicativas.",
+            "url": "https://portaldalegislacao-classico.presidencia.gov.br/assets/docs/manual-de-redacao.pdf"
+          },
+          {
+            "type": "source",
+            "text": "MEC, Proinfantil · Linguagens e códigos · Propõe atividades para identificar o aposto e o vocativo pelo papel que desempenham na frase.",
+            "url": "https://portaldoprofessor.mec.gov.br/storage/materiais/0000012760.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Mundo Educação · Aposto e vocativo · Apresenta exemplos contrastivos e discute o termo ao qual se liga o aposto.",
+            "url": "https://mundoeducacao.uol.com.br/gramatica/aposto-vocativo.htm"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · As vírgulas e os epítetos ou apostos · Analisa uma frase em que o aposto aparece entre o nome e o verbo e precisa ser delimitado.",
+            "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/as-virgulas-e-os-epitetos-ou-apostos/29432"
+          },
+          {
+            "type": "source",
+            "text": "CEJA e Fundação Cecierj · Língua Portuguesa · Explica os tipos de aposto e compara a pontuação do explicativo com a do especificativo.",
+            "url": "https://cejarj.cecierj.edu.br/ava_arquivos/material_impresso/fundamental/lingua_portuguesa/ceja_fundamental_lingua_portuguesa_fasciculo_8.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Tribunal de Contas de Goiás · O uso da vírgula · Apresenta exemplos de isolamento do aposto explicativo e do vocativo.",
+            "url": "https://portal.tce.go.gov.br/documents/20181/91170/008%20-%20O%20uso%20da%20v%C3%ADrgula/9a2f6376-b523-4b75-84f5-2b122744238c"
+          },
+          {
+            "type": "source",
+            "text": "UNIFAL, PET Letras · Aposto x vocativo · Diferencia a expressão que identifica ou explica de outra que se dirige ao ouvinte.",
+            "url": "https://www.unifal-mg.edu.br/petletras/lingua-portuguesa-aposto-x-vocativo/"
+          },
+          {
+            "type": "source",
+            "text": "FUNAG · Manual de revisão, vírgula · A seção sobre os termos da oração exemplifica o isolamento de uma expressão explicativa intercalada.",
+            "url": "https://funag.gov.br/manual/index.php?title=V%C3%ADrgula"
+          },
+          {
+            "type": "source",
+            "text": "CEFOSPE · Português para elaboração de textos · O material didático sobre pontuação apresenta o aposto entre os termos separados por vírgula.",
+            "url": "https://www.cefospe.pe.gov.br/images/media/1665420160_Apostila%20Portugus%20para%20Elaborao%20de%20Textos.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Mundo Educação · Tipos de aposto · Contrasta o aposto explicativo, isolado, com o nome que especifica outro nome.",
+            "url": "https://mundoeducacao.uol.com.br/gramatica/caracteristicas-aposto.htm"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · Orações subordinadas adjetivas · Discute de que modo as vírgulas assinalam uma explicação sobre um referente já identificado.",
+            "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/oracoes-subordinadas-adjectivas-novamente/18580"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · Pontuação e sentido em frases com “que” · Compara as leituras de construções restritivas e explicativas aplicadas a um mesmo conjunto.",
+            "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/pontuacao/2531"
+          },
+          {
+            "type": "source",
+            "text": "UEPB · Estratégias de relativização no português brasileiro · O capítulo teórico relaciona o pronome relativo ao termo retomado e distingue as funções de restrição e explicação.",
+            "url": "https://dspace.bc.uepb.edu.br/jspui/bitstream/123456789/30526/1/PDF%20-%20Ellen%20Flavianny%20dos%20Santos%20Silva.pdf"
+          },
+          {
+            "type": "source",
+            "text": "TJMG · Orações subordinadas adjetivas · Exemplos de linguagem institucional mostram como a pontuação pode mudar o conjunto ao qual se aplica uma informação.",
+            "url": "https://bd-login.tjmg.jus.br/jspui/bitstream/tjmg/13774/1/243%20Ora%C3%A7%C3%B5es%20subordinadas%20adjetivas%20%28explicativas%20e%20restritivas%29.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Fórum de Estudos Linguísticos da UERJ · Vivências em língua portuguesa · A discussão sobre construções relativas contrasta seu funcionamento na língua e a apresentação escolar do tema.",
+            "url": "https://felin.pro.br/wp-content/uploads/2024/03/FELIN_2022_Ebook_01_VF_siteN.pdf"
+          },
+          {
+            "type": "source",
+            "text": "STF · O emprego da vírgula em quatro lições · A aula 3 compara a oração que restringe o antecedente com a que introduz um comentário sobre ele.",
+            "url": "https://ead.stf.jus.br/cursos/empregodavirgula/aula3/index.php?pg=11"
+          },
+          {
+            "type": "source",
+            "text": "Editora do Brasil · Linguagens e suas tecnologias, volume 3 · O manual do professor diferencia o papel das subordinadas adjetivas na construção do sentido.",
+            "url": "https://pnldensinomedio.editoradobrasil.com.br/wp-content/uploads/2024/11/INLP3_P26_LM_001-368_DIVULGACAO.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Araribá Conecta · Português, 9º ano · O manual didático propõe comparar a informação acrescentada pelas relativas restritivas e explicativas.",
+            "url": "https://pnld.moderna.com.br/wp-content/uploads/2023/05/EDIT-Ararib%C3%A1-Conecta-Portugu%C3%AAs-9-ano-.pdf"
+          },
+          {
+            "type": "source",
+            "text": "RTP Ensina · A frase complexa · O material distingue as relativas restritivas das explicativas e exemplifica o que cada uma faz.",
+            "url": "https://ensina.rtp.pt/explicador/a-frase-complexa-oracoes-coordenadas-e-subordinadas/"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas e Antena 2 · A vírgula nas relativas · A explicação em texto e áudio mostra como duas vírgulas alteram a referência de um nome.",
+            "url": "https://ciberduvidas.iscte-iul.pt/artigos/rubricas/idioma/a-virgula-nas-relativas/5084"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · Ainda as orações relativas · Examina a relação entre a oração adjetiva, seu antecedente e sua interpretação.",
+            "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/ainda-as-oracoes-relativas/18605"
+          },
+          {
+            "type": "source",
+            "text": "UERN · As estratégias de relativização no português falado · O capítulo de A sociolinguística em perspectiva descreve as diferenças entre os dois tipos de relativas.",
+            "url": "https://portal.uern.br/wp-content/uploads/sites/14/2024/08/E-book-A-Sociolinguistica-em-Perspectiva-pesquisa-e-ensino-de-linguas.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Brasil Escola · Orações subordinadas adjetivas · Exemplos e exercícios relacionam a classificação, o pronome relativo e o uso de vírgulas.",
+            "url": "https://brasilescola.uol.com.br/gramatica/as-oracoes-subordinadas-adjetivasum-olhar-minucioso.htm"
+          },
+          {
+            "type": "source",
+            "text": "Vídeo complementar · Orações subordinadas adjetivas · Professor Noslen · Recurso complementar que já acompanhava a aula no Atlas.",
+            "url": "https://www.youtube.com/watch?v=HQcPjCQ72bo"
+          },
+          {
+            "type": "source",
+            "text": "Material da videoaula · Como usar a vírgula, parte 1 | Descomplica · Recurso complementar que já acompanhava a aula no Atlas.",
+            "url": "https://filmot.com/sidebyside/MZi2YeOfacg/en/en/English/English/V%C3%ADrgulas%2B1%2B%281%29%2B-%2BPortugu%C3%AAs%2B%7C%2BDescomplica/Descomplica"
+          },
+          {
+            "type": "source",
+            "text": "Professor Noslen · CNU | Pontuação #concurso #concursopublico · Recurso complementar que já acompanhava a aula no Atlas.",
+            "url": "https://www.youtube.com/watch?v=MF5FQw7pZY0"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Primeiro olhar"
+          },
+          {
+            "type": "paragraph",
+            "text": "Compare “Os ingressos que têm selo dão acesso à oficina” com “Os ingressos, que têm selo, dão acesso à oficina”.",
+            "role": "body"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Sem vírgulas, a informação sobre o selo seleciona os ingressos que dão acesso. A frase estabelece um critério.",
+              "Com vírgulas, a informação vira um comentário sobre o conjunto de ingressos já identificado na conversa. Ela apresenta todos os ingressos desse conjunto como portadores de selo."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Oração relativa"
+          },
+          {
+            "type": "paragraph",
+            "text": "Trecho que retoma um nome para descrever ou delimitar aquilo a que ele se refere.",
+            "role": "body"
+          },
+          {
+            "type": "paragraph",
+            "text": "Qual versão serve para avisar que apenas os ingressos com selo dão acesso?",
+            "role": "question"
+          },
+          {
+            "type": "callout",
+            "tone": "success",
+            "text": "A primeira. “Que têm selo” ajuda a identificar quais ingressos valem.",
+            "title": "Resposta"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Resolução comentada"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Na primeira frase, pergunte “quais casas?”. A resposta é “as antigas”. As novas ficam fora do grupo mencionado.",
+              "Na segunda, retire o trecho entre vírgulas e leia “As casas foram vistoriadas”. Agora “antigas” comenta a idade das casas de que se falava.",
+              "A idade seleciona as casas na primeira frase. Nas duas, o grupo de referência depende do contexto da rua."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Qual frase seleciona um grupo: “Os métodos que usam entrevistas serão discutidos” ou “Os métodos, que usam entrevistas, serão discutidos”?",
+            "role": "question"
+          },
+          {
+            "type": "paragraph",
+            "text": "Em uma rua há casas novas e antigas. Compare “As casas antigas foram vistoriadas” e “As casas, antigas, foram vistoriadas”. Em qual frase a idade ajuda a selecionar as casas?",
+            "role": "question"
+          },
+          {
+            "type": "paragraph",
+            "text": "Sem vírgulas, o trecho faz uma seleção entre métodos possíveis. São os que usam entrevistas que entram na discussão. Com vírgulas, o texto já fala de um grupo identificado de métodos e acrescenta uma informação sobre ele. Portanto, é a primeira frase que utiliza a relativa para selecionar o grupo.",
+            "role": "body"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Sem vírgulas, o trecho faz uma seleção entre métodos possíveis. São os que usam entrevistas que entram na discussão.",
+              "Com vírgulas, o texto já fala de um grupo identificado de métodos e acrescenta uma informação sobre ele. Portanto, é a primeira frase que utiliza a relativa para selecionar o grupo."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Mudar as vírgulas muda quem fica de fora"
+          },
+          {
+            "type": "paragraph",
+            "text": "Um regulamento diz “Os livros que perderam a etiqueta voltarão ao balcão”. É possível obedecer a essa regra deixando na estante os livros com etiqueta. Com vírgulas em torno da oração, a perda da etiqueta passa a ser uma informação adicional sobre todo o conjunto de livros já identificado.",
+            "role": "body"
+          },
+          {
+            "type": "source",
+            "text": "Toda Matéria · Orações subordinadas adjetivas (restritiva e explicativa)",
+            "url": "https://www.todamateria.com.br/oracoes-subordinadas-adjetivas/"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "O acervo que mudou de sala"
+          },
+          {
+            "type": "paragraph",
+            "text": "Uma placa diz “Os mapas que estão emoldurados foram transferidos”. Outra diz “Os mapas, que estão emoldurados, foram transferidos”. Onde procurar um mapa sem moldura?",
+            "role": "question"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Sem vírgulas, foram transferidos os mapas com moldura. Um mapa sem moldura pode ter ficado no lugar antigo.",
+              "Com vírgulas, a placa apresenta todos os mapas mencionados como emoldurados. Ela não informa onde localizar um mapa de outro grupo."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text": "O efeito das vírgulas muda a extensão da afirmação dentro de um contexto. Elas não ampliam automaticamente a afirmação para todo o museu."
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · A vírgula nas relativas",
+            "url": "https://ciberduvidas.iscte-iul.pt/artigos/rubricas/idioma/a-virgula-nas-relativas/5084"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "1"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ciberdúvidas · O que a vírgula muda nas orações relativas",
+            "role": "note"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · O que a vírgula muda nas orações relativas",
+            "url": "https://ciberduvidas.iscte-iul.pt/artigos/rubricas/idioma/a-virgula-nas-relativas/5084"
+          },
+          {
+            "type": "source",
+            "text": "Questão 9 · Prova complementar · Unifesp 2011 · Compare duas orações iniciadas por “que” e decida qual delas limita o sentido do termo anterior."
+          },
+          {
+            "type": "source",
+            "text": "Questão 18 · 1ª fase · Unesp 2013 · Retire o aposto e verifique como fica a frase na norma-padrão."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Quais vizinhos receberam o bilhete?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Em “Os vizinhos que têm cachorro receberam um bilhete”, ache primeiro os vizinhos. Depois use “que têm cachorro” para selecionar o grupo. Sobre os demais, a frase fica em silêncio.",
+            "role": "lead"
+          },
+          {
+            "type": "paragraph",
+            "text": "Em “Os vizinhos, que têm cachorro, receberam um bilhete”, as vírgulas apresentam o cachorro como informação adicional sobre todo o grupo de vizinhos já mencionado. A parte com “que” é uma oração relativa, um trecho com verbo que se liga a um nome.",
+            "role": "body"
+          },
+          {
+            "type": "paragraph",
+            "text": "As vírgulas também têm outros usos. Em “Rita, a síndica, entregou o bilhete”, “a síndica” explica quem é Rita e recebe o nome de aposto. Em “Rita, entregue o bilhete”, quem fala chama Rita. Esse chamamento é o vocativo.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Explicação ou seleção"
+          },
+          {
+            "type": "paragraph",
+            "text": "Das cinco chaves, só duas enferrujaram. “As chaves que enferrujaram ficaram presas” seleciona essas duas: a oração é restritiva. Se o grupo já está identificado, “As chaves, que enferrujaram, ficaram presas” atribui a condição ao grupo inteiro: a oração é explicativa.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Informação sobre alguém ou chamamento"
+          },
+          {
+            "type": "paragraph",
+            "text": "Em “Minha irmã, Joana, voltou”, Joana nomeia a irmã e funciona como aposto. Em “Minha irmã voltou, Joana”, Joana é quem ouve o aviso: vocativo. Pergunte se o nome identifica a pessoa mencionada ou chama a interlocutora.",
+            "role": "body"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · O que a vírgula muda nas orações relativas",
+            "url": "https://ciberduvidas.iscte-iul.pt/artigos/rubricas/idioma/a-virgula-nas-relativas/5084"
+          }
+        ],
+        "subtitle": "Se uma escola diz “os alunos que entregaram o projeto passaram”, todos entregaram?",
+        "kind": "base"
+      },
+      {
+        "title": "Vírgula, aposto e oração relativa",
+        "content": [
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Quais caixas devem ir para a sala 2?"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No depósito há dez caixas. Leia os avisos. “As caixas que têm etiqueta azul vão para a sala 2.” “As caixas, que têm etiqueta azul, vão para a sala 2.”\n\nNo primeiro, é preciso olhar a etiqueta para saber se o aviso se aplica a determinada caixa. No segundo, “as caixas” já identifica o conjunto de que se fala. Quem escreve acrescenta que essas caixas têm etiqueta azul e manda todas elas para a sala 2. Em ambos os casos, comece pela pergunta de quem organiza a mudança: de quais caixas estamos falando?"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Como reconhecer o “que” relativo",
+            "id": "aula-secao-2"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma oração é uma construção organizada em torno de um verbo, palavra que pode indicar ação, estado ou acontecimento. Em “as caixas que têm etiqueta”, o verbo é “têm”. Quem tem etiqueta? As caixas.\n\nO “que” ocupa dentro da oração o lugar dessas caixas. Por retomar uma expressão anterior, recebe o nome de pronome relativo. A expressão retomada, “as caixas”, é seu antecedente. Você pode ouvir a relação ao desdobrar a frase: “Estamos falando de caixas. Essas caixas têm etiqueta”."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Quando a oração seleciona",
+            "id": "aula-secao-4"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em “As caixas que têm etiqueta azul vão para a sala 2”, o trecho iniciado por “que” estabelece um critério de seleção. É uma oração relativa restritiva, também chamada subordinada adjetiva restritiva. A frase continua correta se, por coincidência, as dez caixas tiverem etiqueta azul. Fixar um critério não prova que exista alguma caixa fora dele. Se houver caixas verdes, o aviso tampouco indica seu destino."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Quando a oração acrescenta",
+            "id": "aula-secao-6"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Agora a encarregada aponta para três caixas da primeira pilha e diz “Estas caixas, que têm etiqueta azul, vão para a sala 2”. O gesto e a expressão “estas caixas” já identificam o trio.\n\nEntre vírgulas, a oração relativa explicativa acrescenta uma informação que vale para as três. O comentário não se estende às caixas da outra pilha. Em meio de frase, há duas bordas para marcar: antes de “que” e depois de “azul”."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Quando uma expressão dá outro nome",
+            "id": "aula-secao-8"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Também se pode acrescentar uma explicação com outro nome. Em “Jana, a responsável pelo depósito, recebeu a lista”, Jana e “a responsável pelo depósito” identificam a mesma pessoa. Esse segundo modo de nomeá-la é um aposto explicativo.\n\nCompare “Jana, que cuida do depósito, recebeu a lista”: a informação parecida vem agora numa oração, com o relativo “que” e o verbo “cuida”. A expressão “o rio Amazonas” mostra ainda outra relação: o nome “Amazonas” especifica qual rio está em questão e aparece sem o par de vírgulas."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Quem é chamado, quem recebe a lista",
+            "id": "aula-secao-10"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Quem ouve a fala também importa. Em “Jana, a gerente recebeu a lista”, alguém se dirige a Jana e conta o que a gerente fez. “Jana” é vocativo, o chamamento.\n\nAcrescente uma vírgula: “Jana, a gerente, recebeu a lista”. Agora é Jana quem recebe a lista, e “a gerente” explica quem ela é. Compare quem pratica a ação nas duas frases. A duração de uma pausa, sozinha, não resolve a questão."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Exemplo resolvido"
+          },
+          {
+            "type": "paragraph",
+            "role": "lead",
+            "text": "Leia as duas versões de um aviso de um arquivo. I. “Os arquivos que têm cópia serão transferidos hoje.” II. “Os arquivos, que têm cópia, serão transferidos hoje.” Considere o mesmo conjunto de arquivos nas duas versões."
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Qual leitura respeita os dois avisos? A) I afirma que existem arquivos sem cópia. B) II apresenta a existência de cópia como informação sobre todo o conjunto identificado. C) Apenas a pausa muda. D) Em II, “que” retoma “cópia”."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Identifique o antecedente. Quem tem cópia são os arquivos, o que elimina D. Em I, “que têm cópia” delimita o grupo abrangido pelo aviso. Um critério de seleção pode até ser satisfeito por todos, o que elimina A.",
+              "Em II, o leitor já sabe a que arquivos o aviso se refere. As duas vírgulas apresentam a existência de cópia como comentário sobre o conjunto inteiro.",
+              "Se um dos arquivos identificados estiver sem cópia, a informação adicional de II estará errada. A mesma situação é perfeitamente compatível com I. Há diferença de sentido, o que elimina C."
+            ],
+            "ordered": true
+          },
+          {
+            "type": "callout",
+            "title": "Resposta",
+            "text": "B. Em I, ter cópia é o critério que delimita os arquivos abrangidos. Em II, o aviso dá o grupo por identificado, informa que todos têm cópia e anuncia a transferência deles.",
+            "tone": "success"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Problema de aprofundamento"
+          },
+          {
+            "type": "paragraph",
+            "role": "lead",
+            "text": "A exposição tem seis painéis no salão. Dois receberam tradução para o guarani. Uma legenda deve anunciar que esses dois irão para a escola. Outra deve informar que Joana, responsável pela tradução, acompanhará o transporte."
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Escreva a primeira legenda usando uma oração relativa e a segunda usando um aposto explicativo. Justifique as vírgulas e explique o problema de acrescentar duas vírgulas à sua primeira legenda."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Construa o primeiro grupo a partir de “os painéis” e escolha um critério que identifique os dois: “que receberam tradução para o guarani”. Insira o trecho sem vírgulas entre “painéis” e “irão”.",
+              "Na segunda legenda, Joana já está nomeada. Acrescente “a responsável pela tradução” e marque as duas bordas dessa explicação com vírgulas.",
+              "Se a primeira relativa fosse isolada, o leitor poderia tomar “os painéis” como os seis já apresentados. O texto passaria a atribuir a tradução a todos os seis e a anunciar o envio desse conjunto."
+            ],
+            "ordered": true
+          },
+          {
+            "type": "callout",
+            "title": "Resposta",
+            "text": "“Os painéis que receberam tradução para o guarani irão para a escola.” A relativa restringe o aviso aos dois traduzidos. “Joana, a responsável pela tradução, acompanhará o transporte.” O aposto dá outra identificação a Joana. Isolar “que receberam tradução para o guarani” faria da tradução um comentário sobre o conjunto já identificado, inadequado à cena dos seis painéis.",
+            "tone": "success"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Qual é o grupo?"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cubra por um instante o trecho entre vírgulas ou iniciado por “que”. Veja se ele é necessário para saber de quais objetos se fala ou se apenas acrescenta informação sobre objetos já identificados."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Selecionar algumas cartas"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em “As cartas que chegaram ontem estão na pasta”, a data de chegada seleciona as cartas mencionadas."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Comentar todas elas"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em “As cartas, que chegaram ontem, estão na pasta”, a chegada de ontem é atribuída ao grupo inteiro já identificado."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Dar outro nome"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em “As cartas, última lembrança da viagem, estão na pasta”, “última lembrança da viagem” dá outro nome às cartas e indica seu valor afetivo. Esse segundo modo de nomeá-las é o aposto."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "O que fica em aberto"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma relativa restritiva estabelece o critério para selecionar um grupo, mas não assegura que existam membros fora dele: por coincidência, todas as cartas poderiam ter chegado ontem."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Experimente retirar “que assinou” das duas primeiras frases. Em uma delas se perde a pista que distingue a restauradora das demais.",
+            "activity": {
+              "kind": "example",
+              "id": "revisao-exemplo-33",
+              "title": "Quatro maneiras de falar de uma restauradora"
+            }
+          },
+          {
+            "type": "table",
+            "caption": "Quatro maneiras de falar de uma restauradora",
+            "rows": [
+              [
+                "“A restauradora que assinou entrou.”",
+                "A assinatura seleciona a restauradora."
+              ],
+              [
+                "“A restauradora, que assinou, entrou.”",
+                "Já se sabe quem é a restauradora. A frase acrescenta que ela assinou."
+              ],
+              [
+                "“Nara, a restauradora, entrou.”",
+                "“A restauradora” dá outro nome a Nara."
+              ],
+              [
+                "“Nara, a restauradora entrou.”",
+                "Quem fala chama Nara para contar que a restauradora entrou."
+              ]
+            ],
+            "headers": [
+              "Trecho",
+              "Quem se identifica ou se chama?"
+            ],
+            "activity": {
+              "kind": "example",
+              "id": "revisao-exemplo-33",
+              "title": "Quatro maneiras de falar de uma restauradora"
+            }
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Sem vírgulas, a assinatura ajuda a escolher de qual restauradora se fala. Entre vírgulas, o trecho acrescenta algo sobre uma pessoa que o leitor já consegue identificar.",
+            "activity": {
+              "kind": "example",
+              "id": "revisao-exemplo-35",
+              "title": "Quatro maneiras de falar de uma restauradora"
+            }
+          },
+          {
+            "type": "table",
+            "caption": "Quatro maneiras de falar de uma restauradora",
+            "rows": [
+              [
+                "“A restauradora que assinou entrou.”",
+                "Qual restauradora?",
+                "A assinatura identifica de quem se fala."
+              ],
+              [
+                "“A restauradora, que assinou, entrou.”",
+                "O que se acrescenta sobre a pessoa já identificada?",
+                "Ela assinou. A relativa acrescenta essa informação."
+              ],
+              [
+                "“Nara, a restauradora, entrou.”",
+                "A quem o segundo nome se refere?",
+                "A Nara. “A restauradora” é aposto explicativo."
+              ],
+              [
+                "“Nara, a restauradora entrou.”",
+                "Com quem o falante conversa?",
+                "Com Nara. Quem entrou foi a restauradora."
+              ]
+            ],
+            "headers": [
+              "Trecho",
+              "Pergunta que resolve",
+              "Leitura"
+            ],
+            "activity": {
+              "kind": "example",
+              "id": "revisao-exemplo-35",
+              "title": "Quatro maneiras de falar de uma restauradora"
+            }
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Como escolher o método"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "O trecho começa com “que” e contém um verbo."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare “os atletas que chegaram” e “os atletas, que chegaram”. Identifique em cada caso de quais atletas se fala."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "O trecho entre vírgulas apenas renomeia alguém."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Teste a retirada. Em “Lia, a capitã, entrou”, “a capitã” dá outro nome ao mesmo referente e funciona como aposto."
+          },
+          {
+            "type": "callout",
+            "title": "Para lembrar",
+            "text": "Procure o nome retomado e pergunte de quais pessoas ou coisas se fala. Depois veja se o trecho escolhe membros do grupo, acrescenta uma explicação sobre eles ou chama alguém para a conversa.",
+            "tone": "note"
+          },
+          {
+            "type": "callout",
+            "title": "Retomada: Como descobrir a que um pronome se refere",
+            "text": "Em “os livros que chegaram”, o pronome “que” retoma “livros”. Localize o termo retomado para verificar se a oração seleciona alguns livros ou acrescenta uma observação sobre todos os já identificados.",
+            "tone": "info"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Rever em aulas anteriores"
+          },
+          {
+            "type": "list",
+            "items": [
+              "O pronome relativo e seu antecedente"
+            ],
+            "ordered": false
+          },
+          {
+            "type": "source",
+            "text": "Brasil Escola · Aposto e vocativo · Contrasta o termo que explica um nome com aquele que chama um interlocutor e oferece exemplos.",
+            "url": "https://brasilescola.uol.com.br/gramatica/aposto-vocativo.htm"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · Orações relativas explicativas, apostos e predicativos · Discute a semelhança de função entre um aposto e uma relativa que acrescenta uma explicação.",
+            "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/oracoes-relativas-explicativas-apostos-predicativos/27511"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · Orações adjetivas, adjunto adnominal e aposto · Distingue a descrição de uma oração relativa do valor explicativo que ela pode ter.",
+            "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/oracoes-adjectivas-adjunto-adnominal-e-aposto/7908"
+          },
+          {
+            "type": "source",
+            "text": "Câmara dos Deputados · Manual de redação · A seção de pontuação exemplifica o isolamento de termos intercalados, entre eles apostos e vocativos.",
+            "url": "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Senado Federal · Manual de elaboração de textos · O capítulo sobre vírgula expõe quando isolar uma explicação e quando separar um chamamento.",
+            "url": "https://www2.senado.leg.br/bdsf/bitstream/handle/id/70468/Manual%20de%20Elaboracao%20de%20Textos.pdf?isAllowed=y&sequence=2"
+          },
+          {
+            "type": "source",
+            "text": "TJDFT · Manual de redação oficial · Sistematiza os usos da vírgula e oferece exemplos de expressões intercaladas.",
+            "url": "https://www.tjdft.jus.br/publicacoes/edicoes/manuais/op-5296-16-manual-de-redacao-oficial-2a-edicao_210x230.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Presidência da República · Manual de redação · A seção de pontuação exemplifica a separação de vocativos, apostos e orações adjetivas explicativas.",
+            "url": "https://portaldalegislacao-classico.presidencia.gov.br/assets/docs/manual-de-redacao.pdf"
+          },
+          {
+            "type": "source",
+            "text": "MEC, Proinfantil · Linguagens e códigos · Propõe atividades para identificar o aposto e o vocativo pelo papel que desempenham na frase.",
+            "url": "https://portaldoprofessor.mec.gov.br/storage/materiais/0000012760.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Mundo Educação · Aposto e vocativo · Apresenta exemplos contrastivos e discute o termo ao qual se liga o aposto.",
+            "url": "https://mundoeducacao.uol.com.br/gramatica/aposto-vocativo.htm"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · As vírgulas e os epítetos ou apostos · Analisa uma frase em que o aposto aparece entre o nome e o verbo e precisa ser delimitado.",
+            "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/as-virgulas-e-os-epitetos-ou-apostos/29432"
+          },
+          {
+            "type": "source",
+            "text": "CEJA e Fundação Cecierj · Língua Portuguesa · Explica os tipos de aposto e compara a pontuação do explicativo com a do especificativo.",
+            "url": "https://cejarj.cecierj.edu.br/ava_arquivos/material_impresso/fundamental/lingua_portuguesa/ceja_fundamental_lingua_portuguesa_fasciculo_8.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Tribunal de Contas de Goiás · O uso da vírgula · Apresenta exemplos de isolamento do aposto explicativo e do vocativo.",
+            "url": "https://portal.tce.go.gov.br/documents/20181/91170/008%20-%20O%20uso%20da%20v%C3%ADrgula/9a2f6376-b523-4b75-84f5-2b122744238c"
+          },
+          {
+            "type": "source",
+            "text": "UNIFAL, PET Letras · Aposto x vocativo · Diferencia a expressão que identifica ou explica de outra que se dirige ao ouvinte.",
+            "url": "https://www.unifal-mg.edu.br/petletras/lingua-portuguesa-aposto-x-vocativo/"
+          },
+          {
+            "type": "source",
+            "text": "FUNAG · Manual de revisão, vírgula · A seção sobre os termos da oração exemplifica o isolamento de uma expressão explicativa intercalada.",
+            "url": "https://funag.gov.br/manual/index.php?title=V%C3%ADrgula"
+          },
+          {
+            "type": "source",
+            "text": "CEFOSPE · Português para elaboração de textos · O material didático sobre pontuação apresenta o aposto entre os termos separados por vírgula.",
+            "url": "https://www.cefospe.pe.gov.br/images/media/1665420160_Apostila%20Portugus%20para%20Elaborao%20de%20Textos.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Mundo Educação · Tipos de aposto · Contrasta o aposto explicativo, isolado, com o nome que especifica outro nome.",
+            "url": "https://mundoeducacao.uol.com.br/gramatica/caracteristicas-aposto.htm"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · Orações subordinadas adjetivas · Discute de que modo as vírgulas assinalam uma explicação sobre um referente já identificado.",
+            "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/oracoes-subordinadas-adjectivas-novamente/18580"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · Pontuação e sentido em frases com “que” · Compara as leituras de construções restritivas e explicativas aplicadas a um mesmo conjunto.",
+            "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/pontuacao/2531"
+          },
+          {
+            "type": "source",
+            "text": "UEPB · Estratégias de relativização no português brasileiro · O capítulo teórico relaciona o pronome relativo ao termo retomado e distingue as funções de restrição e explicação.",
+            "url": "https://dspace.bc.uepb.edu.br/jspui/bitstream/123456789/30526/1/PDF%20-%20Ellen%20Flavianny%20dos%20Santos%20Silva.pdf"
+          },
+          {
+            "type": "source",
+            "text": "TJMG · Orações subordinadas adjetivas · Exemplos de linguagem institucional mostram como a pontuação pode mudar o conjunto ao qual se aplica uma informação.",
+            "url": "https://bd-login.tjmg.jus.br/jspui/bitstream/tjmg/13774/1/243%20Ora%C3%A7%C3%B5es%20subordinadas%20adjetivas%20%28explicativas%20e%20restritivas%29.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Fórum de Estudos Linguísticos da UERJ · Vivências em língua portuguesa · A discussão sobre construções relativas contrasta seu funcionamento na língua e a apresentação escolar do tema.",
+            "url": "https://felin.pro.br/wp-content/uploads/2024/03/FELIN_2022_Ebook_01_VF_siteN.pdf"
+          },
+          {
+            "type": "source",
+            "text": "STF · O emprego da vírgula em quatro lições · A aula 3 compara a oração que restringe o antecedente com a que introduz um comentário sobre ele.",
+            "url": "https://ead.stf.jus.br/cursos/empregodavirgula/aula3/index.php?pg=11"
+          },
+          {
+            "type": "source",
+            "text": "Editora do Brasil · Linguagens e suas tecnologias, volume 3 · O manual do professor diferencia o papel das subordinadas adjetivas na construção do sentido.",
+            "url": "https://pnldensinomedio.editoradobrasil.com.br/wp-content/uploads/2024/11/INLP3_P26_LM_001-368_DIVULGACAO.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Araribá Conecta · Português, 9º ano · O manual didático propõe comparar a informação acrescentada pelas relativas restritivas e explicativas.",
+            "url": "https://pnld.moderna.com.br/wp-content/uploads/2023/05/EDIT-Ararib%C3%A1-Conecta-Portugu%C3%AAs-9-ano-.pdf"
+          },
+          {
+            "type": "source",
+            "text": "RTP Ensina · A frase complexa · O material distingue as relativas restritivas das explicativas e exemplifica o que cada uma faz.",
+            "url": "https://ensina.rtp.pt/explicador/a-frase-complexa-oracoes-coordenadas-e-subordinadas/"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas e Antena 2 · A vírgula nas relativas · A explicação em texto e áudio mostra como duas vírgulas alteram a referência de um nome.",
+            "url": "https://ciberduvidas.iscte-iul.pt/artigos/rubricas/idioma/a-virgula-nas-relativas/5084"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · Ainda as orações relativas · Examina a relação entre a oração adjetiva, seu antecedente e sua interpretação.",
+            "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/ainda-as-oracoes-relativas/18605"
+          },
+          {
+            "type": "source",
+            "text": "UERN · As estratégias de relativização no português falado · O capítulo de A sociolinguística em perspectiva descreve as diferenças entre os dois tipos de relativas.",
+            "url": "https://portal.uern.br/wp-content/uploads/sites/14/2024/08/E-book-A-Sociolinguistica-em-Perspectiva-pesquisa-e-ensino-de-linguas.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Brasil Escola · Orações subordinadas adjetivas · Exemplos e exercícios relacionam a classificação, o pronome relativo e o uso de vírgulas.",
+            "url": "https://brasilescola.uol.com.br/gramatica/as-oracoes-subordinadas-adjetivasum-olhar-minucioso.htm"
+          },
+          {
+            "type": "source",
+            "text": "Vídeo complementar · Orações subordinadas adjetivas · Professor Noslen · Recurso complementar que já acompanhava a aula no Atlas.",
+            "url": "https://www.youtube.com/watch?v=HQcPjCQ72bo"
+          },
+          {
+            "type": "source",
+            "text": "Material da videoaula · Como usar a vírgula, parte 1 | Descomplica · Recurso complementar que já acompanhava a aula no Atlas.",
+            "url": "https://filmot.com/sidebyside/MZi2YeOfacg/en/en/English/English/V%C3%ADrgulas%2B1%2B%281%29%2B-%2BPortugu%C3%AAs%2B%7C%2BDescomplica/Descomplica"
+          },
+          {
+            "type": "source",
+            "text": "Professor Noslen · CNU | Pontuação #concurso #concursopublico · Recurso complementar que já acompanhava a aula no Atlas.",
+            "url": "https://www.youtube.com/watch?v=MF5FQw7pZY0"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Primeiro olhar"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare “Os ingressos que têm selo dão acesso à oficina” com “Os ingressos, que têm selo, dão acesso à oficina”."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Sem vírgulas, a informação sobre o selo seleciona os ingressos que dão acesso. A frase estabelece um critério.",
+              "Com vírgulas, a informação vira um comentário sobre o conjunto de ingressos já identificado na conversa. Ela apresenta todos os ingressos desse conjunto como portadores de selo."
+            ],
+            "ordered": true
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Oração relativa"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Trecho que retoma um nome para descrever ou delimitar aquilo a que ele se refere."
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Qual versão serve para avisar que apenas os ingressos com selo dão acesso?"
+          },
+          {
+            "type": "callout",
+            "title": "Resposta",
+            "text": "A primeira. “Que têm selo” ajuda a identificar quais ingressos valem.",
+            "tone": "success"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Resolução comentada"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Na primeira frase, pergunte “quais casas?”. A resposta é “as antigas”. As novas ficam fora do grupo mencionado.",
+              "Na segunda, retire o trecho entre vírgulas e leia “As casas foram vistoriadas”. Agora “antigas” comenta a idade das casas de que se falava.",
+              "A idade seleciona as casas na primeira frase. Nas duas, o grupo de referência depende do contexto da rua."
+            ],
+            "ordered": true
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Qual frase seleciona um grupo: “Os métodos que usam entrevistas serão discutidos” ou “Os métodos, que usam entrevistas, serão discutidos”?"
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Em uma rua há casas novas e antigas. Compare “As casas antigas foram vistoriadas” e “As casas, antigas, foram vistoriadas”. Em qual frase a idade ajuda a selecionar as casas?"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Sem vírgulas, o trecho faz uma seleção entre métodos possíveis. São os que usam entrevistas que entram na discussão. Com vírgulas, o texto já fala de um grupo identificado de métodos e acrescenta uma informação sobre ele. Portanto, é a primeira frase que utiliza a relativa para selecionar o grupo."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Sem vírgulas, o trecho faz uma seleção entre métodos possíveis. São os que usam entrevistas que entram na discussão.",
+              "Com vírgulas, o texto já fala de um grupo identificado de métodos e acrescenta uma informação sobre ele. Portanto, é a primeira frase que utiliza a relativa para selecionar o grupo."
+            ],
+            "ordered": true
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Mudar as vírgulas muda quem fica de fora"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um regulamento diz “Os livros que perderam a etiqueta voltarão ao balcão”. É possível obedecer a essa regra deixando na estante os livros com etiqueta. Com vírgulas em torno da oração, a perda da etiqueta passa a ser uma informação adicional sobre todo o conjunto de livros já identificado.",
+            "activity": {
+              "kind": "example",
+              "id": "revisao-exemplo-92",
+              "title": "Mudar as vírgulas muda quem fica de fora"
+            }
+          },
+          {
+            "type": "source",
+            "text": "Toda Matéria · Orações subordinadas adjetivas (restritiva e explicativa)",
+            "url": "https://www.todamateria.com.br/oracoes-subordinadas-adjetivas/"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "O acervo que mudou de sala"
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Uma placa diz “Os mapas que estão emoldurados foram transferidos”. Outra diz “Os mapas, que estão emoldurados, foram transferidos”. Onde procurar um mapa sem moldura?"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Sem vírgulas, foram transferidos os mapas com moldura. Um mapa sem moldura pode ter ficado no lugar antigo.",
+              "Com vírgulas, a placa apresenta todos os mapas mencionados como emoldurados. Ela não informa onde localizar um mapa de outro grupo."
+            ],
+            "ordered": true
+          },
+          {
+            "type": "callout",
+            "text": "O efeito das vírgulas muda a extensão da afirmação dentro de um contexto. Elas não ampliam automaticamente a afirmação para todo o museu.",
+            "tone": "warning"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · A vírgula nas relativas",
+            "url": "https://ciberduvidas.iscte-iul.pt/artigos/rubricas/idioma/a-virgula-nas-relativas/5084"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "1"
+          },
+          {
+            "type": "paragraph",
+            "role": "note",
+            "text": "Ciberdúvidas · O que a vírgula muda nas orações relativas"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · O que a vírgula muda nas orações relativas",
+            "url": "https://ciberduvidas.iscte-iul.pt/artigos/rubricas/idioma/a-virgula-nas-relativas/5084"
+          },
+          {
+            "type": "source",
+            "text": "Questão 9 · Prova complementar · Unifesp 2011 · Compare duas orações iniciadas por “que” e decida qual delas limita o sentido do termo anterior."
+          },
+          {
+            "type": "source",
+            "text": "Questão 18 · 1ª fase · Unesp 2013 · Retire o aposto e verifique como fica a frase na norma-padrão."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Quais vizinhos receberam o bilhete?"
+          },
+          {
+            "type": "paragraph",
+            "role": "lead",
+            "text": "Em “Os vizinhos que têm cachorro receberam um bilhete”, ache primeiro os vizinhos. Depois use “que têm cachorro” para selecionar o grupo. Sobre os demais, a frase fica em silêncio."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em “Os vizinhos, que têm cachorro, receberam um bilhete”, as vírgulas apresentam o cachorro como informação adicional sobre todo o grupo de vizinhos já mencionado. A parte com “que” é uma oração relativa, um trecho com verbo que se liga a um nome."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As vírgulas também têm outros usos. Em “Rita, a síndica, entregou o bilhete”, “a síndica” explica quem é Rita e recebe o nome de aposto. Em “Rita, entregue o bilhete”, quem fala chama Rita. Esse chamamento é o vocativo."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Explicação ou seleção"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Das cinco chaves, só duas enferrujaram. “As chaves que enferrujaram ficaram presas” seleciona essas duas: a oração é restritiva. Se o grupo já está identificado, “As chaves, que enferrujaram, ficaram presas” atribui a condição ao grupo inteiro: a oração é explicativa."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Informação sobre alguém ou chamamento"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em “Minha irmã, Joana, voltou”, Joana nomeia a irmã e funciona como aposto. Em “Minha irmã voltou, Joana”, Joana é quem ouve o aviso: vocativo. Pergunte se o nome identifica a pessoa mencionada ou chama a interlocutora."
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · O que a vírgula muda nas orações relativas",
+            "url": "https://ciberduvidas.iscte-iul.pt/artigos/rubricas/idioma/a-virgula-nas-relativas/5084"
+          }
+        ],
+        "subtitle": "Se uma escola diz “os alunos que entregaram o projeto passaram”, todos entregaram?",
+        "kind": "base"
+      }
+    ],
+    "parts": [
+      {
+        "sourceKey": "lingua-portuguesa--virgula-aposto-e-oracao-relativa",
+        "slug": "lingua-portuguesa--virgula-aposto-e-oracao-relativa",
+        "title": "Orações relativas: quais elementos entram no grupo?",
+        "subtitle": "As duas vírgulas mudam a quais caixas o aviso se aplica?",
+        "readingMinutes": 6,
+        "kind": "base",
+        "content": [
+          {
+            "type": "heading",
+            "level": 2,
+            "id": "aula-abertura",
+            "text": "Uma regra para dez caixas"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No depósito há dez caixas. Leia os avisos. “As caixas que têm etiqueta azul vão para a sala 2.” “As caixas, que têm etiqueta azul, vão para a sala 2.”\n\nNo primeiro, é preciso olhar a etiqueta para saber se o aviso se aplica a determinada caixa. No segundo, “as caixas” já identifica o conjunto de que se fala. Quem escreve acrescenta que essas caixas têm etiqueta azul e manda todas elas para a sala 2. Em ambos os casos, comece pela pergunta de quem organiza a mudança: de quais caixas estamos falando?"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Encontre o antecedente",
+            "id": "aula-secao-1"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma oração é uma construção organizada em torno de um verbo, palavra que pode indicar ação, estado ou acontecimento. Em “as caixas que têm etiqueta”, o verbo é “têm”. Quem tem etiqueta? As caixas.\n\nO “que” ocupa dentro da oração o lugar dessas caixas. Por retomar uma expressão anterior, recebe o nome de pronome relativo. A expressão retomada, “as caixas”, é seu antecedente. Você pode ouvir a relação ao desdobrar a frase: “Estamos falando de caixas. Essas caixas têm etiqueta”."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Qual caixa deve seguir?",
+            "id": "aula-secao-2"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em “As caixas que têm etiqueta azul vão para a sala 2”, o trecho iniciado por “que” estabelece um critério de seleção. É uma oração relativa restritiva, também chamada subordinada adjetiva restritiva. A frase continua correta se, por coincidência, as dez caixas tiverem etiqueta azul. Fixar um critério não prova que exista alguma caixa fora dele. Se houver caixas verdes, o aviso tampouco indica seu destino."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Agora a encarregada aponta para três caixas da primeira pilha e diz “Estas caixas, que têm etiqueta azul, vão para a sala 2”. O gesto e a expressão “estas caixas” já identificam o trio.\n\nEntre vírgulas, a oração relativa explicativa acrescenta uma informação que vale para as três. O comentário não se estende às caixas da outra pilha. Em meio de frase, há duas bordas para marcar: antes de “que” e depois de “azul”."
+          },
+          {
+            "type": "table",
+            "caption": "Duas leituras de um aviso",
+            "headers": [
+              "Redação",
+              "O que é preciso saber para aplicar o aviso"
+            ],
+            "rows": [
+              [
+                "“Os cadernos que têm selo irão para a sala.”",
+                "Primeiro se verifica quais cadernos têm selo."
+              ],
+              [
+                "“Estes cadernos, que têm selo, irão para a sala.”",
+                "O gesto de apontar já identifica os cadernos. A oração informa algo sobre esse conjunto."
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Uma restrição não faz a contagem",
+            "id": "aula-secao-3"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Imagine que alguém abra a caixa dos cadernos e encontre selo em todos. A versão sem vírgulas continua verdadeira. O critério “ter selo” funciona mesmo quando ninguém fica de fora. A hipótese de que existiam cadernos sem selo poderia vir de outra frase, como “os demais aguardam conferência”."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Uma dúvida real ao revisar",
+            "id": "aula-secao-4"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O bilhete de uma escola diz: “Os alunos, que entregaram o projeto, passaram”. O professor queria informar a regra de aprovação, mas o leitor pode tomar “os alunos” como toda a turma. Ao rever um texto, pergunte primeiro se o grupo está identificado antes da oração. Só depois decida onde pontuar."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se só os que entregaram passaram, retire as duas vírgulas. Se o grupo já identificado é o de alunos do turno noturno e todos eles entregaram, explicite esse referente antes de manter o comentário. A correção depende do que a escola sabe e pretende comunicar."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Exemplo resolvido no arquivo",
+            "id": "aula-secao-5",
+            "activity": {
+              "kind": "example",
+              "id": "exemplo-1",
+              "title": "Exemplo resolvido no arquivo"
+            }
+          },
+          {
+            "type": "paragraph",
+            "role": "lead",
+            "text": "Leia as duas versões de um aviso de um arquivo. I. “Os arquivos que têm cópia serão transferidos hoje.” II. “Os arquivos, que têm cópia, serão transferidos hoje.” Considere o mesmo conjunto de arquivos nas duas versões.",
+            "activity": {
+              "kind": "example",
+              "id": "exemplo-1",
+              "title": "Exemplo resolvido no arquivo"
+            }
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Qual leitura respeita os dois avisos? A) I afirma que existem arquivos sem cópia. B) II apresenta a existência de cópia como informação sobre todo o conjunto identificado. C) Apenas a pausa muda. D) Em II, “que” retoma “cópia”.",
+            "activity": {
+              "kind": "example",
+              "id": "exemplo-1",
+              "title": "Exemplo resolvido no arquivo"
+            }
+          },
+          {
+            "type": "list",
+            "items": [
+              "Identifique o antecedente. Quem tem cópia são os arquivos, o que elimina D. Em I, “que têm cópia” delimita o grupo abrangido pelo aviso. Um critério de seleção pode até ser satisfeito por todos, o que elimina A.",
+              "Em II, o leitor já sabe a que arquivos o aviso se refere. As duas vírgulas apresentam a existência de cópia como comentário sobre o conjunto inteiro.",
+              "Se um dos arquivos identificados estiver sem cópia, a informação adicional de II estará errada. A mesma situação é perfeitamente compatível com I. Há diferença de sentido, o que elimina C."
+            ],
+            "ordered": true,
+            "activity": {
+              "kind": "example",
+              "id": "exemplo-1",
+              "title": "Exemplo resolvido no arquivo"
+            }
+          },
+          {
+            "type": "callout",
+            "title": "Resposta",
+            "text": "B. Em I, ter cópia é o critério que delimita os arquivos abrangidos. Em II, o aviso dá o grupo por identificado, informa que todos têm cópia e anuncia a transferência deles.",
+            "tone": "success",
+            "activity": {
+              "kind": "example",
+              "id": "exemplo-1",
+              "title": "Exemplo resolvido no arquivo"
+            }
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Teste de transferência",
+            "id": "aula-secao-6"
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Seis painéis estão no salão e apenas dois têm tradução para o guarani. Escreva uma frase que envie somente esses dois à escola. O que mudaria se você acrescentasse duas vírgulas?"
+          },
+          {
+            "type": "callout",
+            "tone": "success",
+            "title": "Resposta",
+            "text": "“Os painéis que receberam tradução para o guarani irão para a escola.” A tradução identifica os dois painéis. Com o trecho entre vírgulas, o grupo “os painéis” pareceria já identificado e a tradução seria atribuída a todos os seus membros."
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · Orações subordinadas adjetivas · Discute de que modo as vírgulas assinalam uma explicação sobre um referente já identificado.",
+            "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/oracoes-subordinadas-adjectivas-novamente/18580"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · Orações relativas explicativas, apostos e predicativos · Discute a semelhança de função entre um aposto e uma relativa que acrescenta uma explicação.",
+            "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/oracoes-relativas-explicativas-apostos-predicativos/27511"
+          },
+          {
+            "type": "source",
+            "text": "Câmara dos Deputados · Manual de redação · A seção de pontuação exemplifica o isolamento de termos intercalados, entre eles apostos e vocativos.",
+            "url": "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Exercício · Os crachás do festival",
+            "activity": {
+              "kind": "exercise",
+              "id": "pratica-1",
+              "title": "Os crachás do festival"
+            },
+            "id": "aula-secao-7"
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "A equipe cadastrou dez fotógrafos. Três apresentaram credencial internacional. O comunicado deve permitir só a esses três o acesso antecipado. Escreva uma frase com “que” e justifique a pontuação.",
+            "activity": {
+              "kind": "exercise",
+              "id": "pratica-1",
+              "title": "Os crachás do festival"
+            }
+          },
+          {
+            "type": "callout",
+            "tone": "success",
+            "title": "Resposta",
+            "text": "“Os fotógrafos que apresentaram credencial internacional terão acesso antecipado.” A oração sem vírgulas identifica o grupo que satisfaz a condição. Com vírgulas, a redação apresentaria a credencial como informação sobre fotógrafos já identificados.",
+            "activity": {
+              "kind": "exercise",
+              "id": "pratica-1",
+              "title": "Os crachás do festival"
+            }
+          }
+        ],
+        "tags": [
+          "pronome relativo",
+          "antecedente",
+          "restrição",
+          "explicação"
+        ],
+        "id": "aba0e827-8261-5916-a957-f5bce9c36f1e",
+        "study": {
+          "examples": [],
+          "guided": null,
+          "concept": {
+            "title": "Orações relativas: quais elementos entram no grupo?",
+            "definition": "Uma oração relativa retoma um nome e pode delimitar sua referência ou acrescentar uma informação ao grupo já identificado.",
+            "outline": "Antecedente · Restrição e comentário · Alcance",
+            "sections": [
+              {
+                "title": "Antecedente",
+                "text": "Refaça a oração com o nome no lugar do pronome."
+              },
+              {
+                "title": "Restrição e comentário",
+                "text": "Verifique se é necessário aplicar um critério antes de identificar o grupo."
+              },
+              {
+                "title": "Alcance",
+                "text": "Uma condição de seleção não informa quantos elementos ficam de fora."
+              }
+            ]
+          },
+          "unit": {
+            "title": "Sintaxe e relações de sentido",
+            "opening": [],
+            "terms": [
+              [
+                "Referente",
+                "Pessoa, objeto ou ideia para que aponta uma expressão."
+              ],
+              [
+                "Conector",
+                "Palavra ou expressão que orienta a ligação entre ideias."
+              ],
+              [
+                "Escopo",
+                "Parte da frase atingida por uma negação ou limitação."
+              ],
+              [
+                "Regência",
+                "Relação de uma palavra com seu complemento, às vezes marcada por preposição."
+              ],
+              [
+                "Ambiguidade",
+                "Possibilidade de entender o mesmo trecho de mais de uma maneira."
+              ],
+              [
+                "Pronome relativo",
+                "Uma oração relativa retoma um nome e pode delimitar sua referência ou acrescentar uma informação ao grupo já identificado."
+              ]
+            ],
+            "lessons": [
+              {
+                "sourceKey": "lingua-portuguesa--como-encontrar-o-verbo-e-o-sujeito-de-uma-oracao"
+              },
+              {
+                "sourceKey": "ampliacao--elipse-na-frase"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--como-descobrir-a-que-um-pronome-se-refere"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--quando-um-complemento-encontra-dois-caminhos"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--virgula-aposto-e-oracao-relativa"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--aposto-e-vocativo"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--regencia-e-pronomes-relativos-em-acao"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--o-conector-cria-uma-expectativa-verificavel"
+              },
+              {
+                "sourceKey": "ampliacao--concessao-oposicao-e-reescrita"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--o-alcance-de-so-e-da-negacao"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--funcoes-do-se-e-concordancia-na-voz-passiva"
+              }
+            ]
+          },
+          "application": {
+            "sourceKey": "unifesp-2011-prova-complementar-1-dia-lingua-portuguesa-e-lingua-inglesa-objetiva--9",
+            "title": "Compare a relativa explicativa e a restritiva e identifique o alcance de cada uma."
+          },
+          "assessment": [
+            {
+              "prompt": "Uma biblioteca possui doze mapas. Só os quatro restaurados serão emprestados. Qual redação transmite essa regra?",
+              "choices": [
+                "Os mapas que foram restaurados serão emprestados.",
+                "Os mapas, que foram restaurados, serão emprestados.",
+                "Os mapas foram restaurados e serão emprestados."
+              ],
+              "answer": "A",
+              "explanation": "Na primeira frase, a oração sem vírgulas funciona como critério para selecionar os quatro mapas."
+            },
+            {
+              "prompt": "Em “Estes mapas, que vieram do arquivo, ficarão aqui”, a procedência é apresentada como quê?",
+              "choices": [
+                "Condição para decidir quais mapas são estes.",
+                "Comentário sobre o conjunto indicado por “estes”.",
+                "Informação apenas sobre um mapa anterior."
+              ],
+              "answer": "B",
+              "explanation": "O demonstrativo identifica o conjunto, e a relativa explicativa atribui a ele a procedência."
+            },
+            {
+              "prompt": "“Os atletas que chegaram cedo foram ouvidos.” Que conclusão sobre a chegada dos demais é autorizada?",
+              "choices": [
+                "Todos os demais chegaram cedo.",
+                "Algum atleta necessariamente se atrasou.",
+                "A frase não determina se há atletas fora do grupo que chegou cedo."
+              ],
+              "answer": "C",
+              "explanation": "Uma condição de seleção não estabelece por si quantos indivíduos deixam de satisfazê-la."
+            }
+          ]
+        }
+      },
+      {
+        "sourceKey": "lingua-portuguesa--aposto-e-vocativo",
+        "slug": "lingua-portuguesa--aposto-e-vocativo",
+        "title": "Aposto e vocativo: quem é nomeado e quem é chamado?",
+        "subtitle": "Em “Nara, a restauradora entrou”, quem recebe a notícia e quem entra?",
+        "readingMinutes": 6,
+        "kind": "base",
+        "content": [
+          {
+            "type": "heading",
+            "level": 2,
+            "id": "aula-abertura",
+            "text": "Um nome na borda da frase"
+          },
+          {
+            "type": "paragraph",
+            "role": "lead",
+            "text": "A comissão precisa avisar a restauradora Nara que outra colega já entrou na sala. A atendente escreve “Nara, a restauradora entrou”. Se escrever “Nara, a restauradora, entrou”, muda quem entrou. Leia as duas versões como recados e procure a pessoa a quem cada fala é dirigida."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Dar outro nome à mesma pessoa",
+            "id": "aula-secao-1"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Também se pode acrescentar uma explicação com outro nome. Em “Jana, a responsável pelo depósito, recebeu a lista”, Jana e “a responsável pelo depósito” identificam a mesma pessoa. Esse segundo modo de nomeá-la é um aposto explicativo.\n\nCompare “Jana, que cuida do depósito, recebeu a lista”: a informação parecida vem agora numa oração, com o relativo “que” e o verbo “cuida”. A expressão “o rio Amazonas” mostra ainda outra relação: o nome “Amazonas” especifica qual rio está em questão e aparece sem o par de vírgulas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "“A responsável pelo depósito” pode substituir “Jana” como sujeito de “recebeu a lista”. Na frase em que as duas expressões aparecem, elas apontam para uma pessoa só. Eis o teste da correferência: substitua uma expressão pela outra e confira se continua falando de quem recebeu a lista."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Chamar para ouvir o recado",
+            "id": "aula-secao-2"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Quem ouve a fala também importa. Em “Jana, a gerente recebeu a lista”, alguém se dirige a Jana e conta o que a gerente fez. “Jana” é vocativo, o chamamento.\n\nAcrescente uma vírgula: “Jana, a gerente, recebeu a lista”. Agora é Jana quem recebe a lista, e “a gerente” explica quem ela é. Compare quem pratica a ação nas duas frases. A duração de uma pausa, sozinha, não resolve a questão."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em “Já chegou a encomenda, Nara?”, o vocativo está no fim. Em “O pedido, colegas, passou pela triagem”, está no meio. Nas duas posições, ele nomeia o interlocutor e não desempenha o papel de sujeito do verbo principal. Um vocativo também pode surgir num poema em que alguém se dirige ao mar, ao tempo ou à memória."
+          },
+          {
+            "type": "table",
+            "caption": "Três perguntas sobre o nome",
+            "headers": [
+              "Frase",
+              "Função mostrada pelo contexto"
+            ],
+            "rows": [
+              [
+                "“A professora Ana abriu a reunião.”",
+                "Ana especifica qual professora. O nome integra o grupo nominal."
+              ],
+              [
+                "“Ana, professora da escola, abriu a reunião.”",
+                "O trecho intercalado explica quem é Ana."
+              ],
+              [
+                "“Professora, Ana abriu a reunião.”",
+                "A professora é chamada. Ana é o sujeito de abriu."
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Como pontuar as duas bordas",
+            "id": "aula-secao-3"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em posição intercalada, um aposto explicativo ou vocativo tem duas bordas. Retire “a gerente” de “Jana, a gerente, recebeu a lista” e leia a estrutura restante. Depois retire “Jana” de “Jana, a gerente recebeu a lista”. As frases resultantes têm sujeitos diferentes. Um nome que especifica sem interrupção, como Amazonas em “o rio Amazonas”, cumpre outra função e dispensa as duas vírgulas."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Uma revisão para o leitor da redação",
+            "id": "aula-secao-4"
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Uma carta aberta começa assim: “Senhora secretária a coordenadora Marta trará o mapa”. Marque o chamamento e conserve uma identificação inequívoca da pessoa que trará o mapa. Há alguma razão para inserir outra vírgula depois de “Marta”?"
+          },
+          {
+            "type": "callout",
+            "tone": "success",
+            "title": "Resposta",
+            "text": "“Senhora secretária, a coordenadora Marta trará o mapa.” O vocativo inicial se separa da declaração. “A coordenadora Marta” é o sujeito inteiro de “trará”. Uma vírgula solta entre esse sujeito e o verbo quebraria a construção."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Da etiqueta ao recado",
+            "id": "aula-secao-5"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na exposição dos seis painéis, Joana é a tradutora. Para identificá-la num relatório, escreva “Joana, a tradutora, acompanhará o transporte”. Para falar diretamente com ela, escreva “Joana, você acompanhará o transporte?”. Ao trocar o gênero do texto, confira se o nome passou de pessoa descrita a destinatário."
+          },
+          {
+            "type": "source",
+            "text": "UNIFAL, PET Letras · Aposto x vocativo · Diferencia a expressão que identifica ou explica de outra que se dirige ao ouvinte.",
+            "url": "https://www.unifal-mg.edu.br/petletras/lingua-portuguesa-aposto-x-vocativo/"
+          },
+          {
+            "type": "source",
+            "text": "Ciberdúvidas · As vírgulas e os epítetos ou apostos · Analisa uma frase em que o aposto aparece entre o nome e o verbo e precisa ser delimitado.",
+            "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/as-virgulas-e-os-epitetos-ou-apostos/29432"
+          },
+          {
+            "type": "source",
+            "text": "CEJA e Fundação Cecierj · Língua Portuguesa · Explica os tipos de aposto e compara a pontuação do explicativo com a do especificativo.",
+            "url": "https://cejarj.cecierj.edu.br/ava_arquivos/material_impresso/fundamental/lingua_portuguesa/ceja_fundamental_lingua_portuguesa_fasciculo_8.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Câmara dos Deputados · Manual de redação · A seção de pontuação exemplifica o isolamento de termos intercalados, entre eles apostos e vocativos.",
+            "url": "https://bd.camara.leg.br/bd/bitstream/handle/bdcamara/5684/manual_redacao.pdf"
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Exercício · Quem receberá a ata?",
+            "activity": {
+              "kind": "exercise",
+              "id": "pratica-2",
+              "title": "Quem receberá a ata?"
+            },
+            "id": "aula-secao-6"
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Em “Rita, a secretária levará a ata”, a secretária levará a ata até Rita? Compare com “Rita, a secretária, levará a ata” e escreva o que é possível afirmar em cada versão.",
+            "activity": {
+              "kind": "exercise",
+              "id": "pratica-2",
+              "title": "Quem receberá a ata?"
+            }
+          },
+          {
+            "type": "callout",
+            "tone": "success",
+            "title": "Resposta",
+            "text": "Na primeira frase, Rita é a ouvinte e a secretária é quem levará a ata. O destino do documento não foi informado. Na segunda, “a secretária” renomeia Rita. É ela quem levará a ata, e a frase também deixa o destino em aberto.",
+            "activity": {
+              "kind": "exercise",
+              "id": "pratica-2",
+              "title": "Quem receberá a ata?"
+            }
+          }
+        ],
+        "tags": [
+          "aposto",
+          "vocativo",
+          "pontuação",
+          "interlocutor"
+        ],
+        "id": "9597af96-a63b-5195-a1e6-989eda72a4de",
+        "study": {
+          "examples": [],
+          "guided": null,
+          "concept": {
+            "title": "Aposto e vocativo: quem é nomeado e quem é chamado?",
+            "definition": "Um aposto identifica ou explica um termo pelo mesmo referente. O vocativo põe em cena a pessoa ou entidade a quem se dirige a fala.",
+            "outline": "Referente · Interlocutor · Revisão",
+            "sections": [
+              {
+                "title": "Referente",
+                "text": "Veja se as expressões podem designar a mesma pessoa ou coisa."
+              },
+              {
+                "title": "Interlocutor",
+                "text": "Separe quem recebe a fala de quem pratica a ação declarada."
+              },
+              {
+                "title": "Revisão",
+                "text": "Marque as duas bordas de uma intercalação no meio do período."
+              }
+            ]
+          },
+          "unit": {
+            "title": "Sintaxe e relações de sentido",
+            "opening": [],
+            "terms": [
+              [
+                "Referente",
+                "Pessoa, objeto ou ideia para que aponta uma expressão."
+              ],
+              [
+                "Conector",
+                "Palavra ou expressão que orienta a ligação entre ideias."
+              ],
+              [
+                "Escopo",
+                "Parte da frase atingida por uma negação ou limitação."
+              ],
+              [
+                "Regência",
+                "Relação de uma palavra com seu complemento, às vezes marcada por preposição."
+              ],
+              [
+                "Ambiguidade",
+                "Possibilidade de entender o mesmo trecho de mais de uma maneira."
+              ],
+              [
+                "Aposto",
+                "Um aposto identifica ou explica um termo pelo mesmo referente. O vocativo põe em cena a pessoa ou entidade a quem se dirige a fala."
+              ]
+            ],
+            "lessons": [
+              {
+                "sourceKey": "lingua-portuguesa--como-encontrar-o-verbo-e-o-sujeito-de-uma-oracao"
+              },
+              {
+                "sourceKey": "ampliacao--elipse-na-frase"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--como-descobrir-a-que-um-pronome-se-refere"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--quando-um-complemento-encontra-dois-caminhos"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--virgula-aposto-e-oracao-relativa"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--aposto-e-vocativo"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--regencia-e-pronomes-relativos-em-acao"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--o-conector-cria-uma-expectativa-verificavel"
+              },
+              {
+                "sourceKey": "ampliacao--concessao-oposicao-e-reescrita"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--o-alcance-de-so-e-da-negacao"
+              },
+              {
+                "sourceKey": "lingua-portuguesa--funcoes-do-se-e-concordancia-na-voz-passiva"
+              }
+            ]
+          },
+          "application": {
+            "sourceKey": "unesp-2013-1-fase-meio-de-ano-conhecimentos-gerais-versao-1-objetiva--18",
+            "title": "Localize o aposto e reconstrua a oração depois de sua retirada."
+          },
+          "assessment": [
+            {
+              "prompt": "“Ana, o parecer chegou.” Qual função exerce “Ana”?",
+              "choices": [
+                "Sujeito de “chegou”.",
+                "Vocativo que identifica a destinatária.",
+                "Aposto de “parecer”."
+              ],
+              "answer": "B",
+              "explanation": "O parecer chegou. Ana é a pessoa a quem se dirige o aviso."
+            },
+            {
+              "prompt": "Em que frase “minha irmã” renomeia a mesma pessoa já nomeada?",
+              "choices": [
+                "Joana, minha irmã, reservou a sala.",
+                "Minha irmã, Joana reservou a sala para você.",
+                "Reserve a sala para minha irmã, Joana."
+              ],
+              "answer": "A",
+              "explanation": "Na primeira frase, Joana e “minha irmã” designam a pessoa que reservou a sala."
+            },
+            {
+              "prompt": "Em uma reunião, o orador quer chamar o professor e dizer que Lia falará. Qual versão atende ao objetivo?",
+              "choices": [
+                "O professor Lia falará.",
+                "Lia, o professor falará.",
+                "Professor, Lia falará."
+              ],
+              "answer": "C",
+              "explanation": "“Professor” está destacado como chamamento e Lia é o sujeito de “falará”."
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,143 @@
+{
+  "exam": {
+    "sourceKey": "uem-2016-inverno-prova-3-sociologia",
+    "institutionSlug": "uem",
+    "year": 2016,
+    "phase": "Prova 3",
+    "booklet": "Inverno · Prova 3 - Sociologia · Gabarito 1",
+    "title": "Vestibular de Inverno 2016 · Prova 3 - Sociologia · Gabarito 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73679/uem-2016-uem-vestibular-de-inverno-sociologia-3-prova-prova.pdf",
+    "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73679/uem-2016-uem-vestibular-de-inverno-sociologia-3-prova-gabarito.pdf",
+    "questionCount": 1,
+    "metadata": {
+      "totalOriginal": 20,
+      "originalQuestionCount": 20,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito definitivo de Sociologia, espelho da UEM",
+      "sourceIndexUrl": "https://cvu.uem.br/provas-gabaritos.html",
+      "sourceSha256": "608cf94026d56dd3991e5e60b8f67c6d101d9a87131c8e44aaa2e30c5c77fad1",
+      "includedNumbers": [
+        2
+      ]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2016-inverno-prova-3-sociologia--2",
+      "examSourceKey": "uem-2016-inverno-prova-3-sociologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 2,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73679/uem-2016-uem-vestibular-de-inverno-sociologia-3-prova-prova.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "“Mas a vocação da sociologia é fornecer orientação em um mundo reconhecidamente em mudança. E essa vocação só pode ser realizada delineando-se as mudanças e suas consequências, assim como investigando as estratégias de vida adequadas para lidar com suas exigências. Creio que um mundo que exige uma reorientação contínua é o hábitat natural da pesquisa sociológica e dos serviços que a sociologia pode e deve oferecer”. (BAUMAN, Z. Para que serve a sociologia? Rio de Janeiro: Zahar, 2015, p. 59). Considerando o texto citado e conhecimentos sobre o surgimento e a institucionalização das Ciências Sociais, assinale o que for correto. Uma das tarefas da sociologia é mostrar como os problemas pessoais estão interligados a questões de ordem pública e coletiva. A sociologia se constitui num tipo de conhecimento relevante tanto para os cientistas e especialistas quanto para todos aqueles afetados pelos resultados de suas pesquisas, ou seja, o grande público. A sociologia é um conhecimento originário do mundo moderno e, como tal, se mostra superada pelas novas formas de interação e comunicação da pós-modernidade, não tendo mais lugar na sociedade contemporânea. O pensamento sociológico e as metodologias por ele empregadas não utilizam recursos matemáticos ou estatísticos na constituição de análises sobre a história e a estrutura social de grupos ou nações. A sociologia é uma ciência, portanto estabelece problemas, dúvidas e questionamentos sobre a realidade. Por isso, ela é também uma forma de consciência, na medida em que permite desenvolver uma nova perspectiva sobre o próprio mundo em que vivemos.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A reflexão sociológica relaciona experiências pessoais a condições coletivas (01) e pode ser relevante tanto para especialistas quanto para o público afetado pelas questões estudadas (02). Formular problemas e examinar as relações sociais altera a maneira como as pessoas podem compreender seu próprio mundo (16)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O 04 não se segue da origem moderna da disciplina: transformações posteriores não tornam a sociologia automaticamente superada. O 08 atribui à sociologia uma restrição de método incompatível com seu uso de explicações históricas, comparações e recursos quantitativos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 01 + 02 + 16 = 19."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito definitivo de Sociologia, espelho da UEM",
+        "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/73679/uem-2016-uem-vestibular-de-inverno-sociologia-3-prova-gabarito.pdf",
+        "sourcePage": 7
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "“Mas a vocação da sociologia é fornecer orientação em um mundo reconhecidamente em mudança. E essa vocação só pode ser realizada delineando-se as mudanças e suas consequências, assim como investigando as estratégias de vida adequadas para lidar com suas exigências. Creio que um mundo que exige uma reorientação contínua é o hábitat natural da pesquisa sociológica e dos serviços que a sociologia pode e deve oferecer”. (BAUMAN, Z. Para que serve a sociologia? Rio de Janeiro: Zahar, 2015, p. 59). Considerando o texto citado e conhecimentos sobre o surgimento e a institucionalização das Ciências Sociais, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Uma das tarefas da sociologia é mostrar como os problemas pessoais estão interligados a questões de ordem pública e coletiva."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A sociologia se constitui num tipo de conhecimento relevante tanto para os cientistas e especialistas quanto para todos aqueles afetados pelos resultados de suas pesquisas, ou seja, o grande público."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A sociologia é um conhecimento originário do mundo moderno e, como tal, se mostra superada pelas novas formas de interação e comunicação da pós-modernidade, não tendo mais lugar na sociedade contemporânea."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O pensamento sociológico e as metodologias por ele empregadas não utilizam recursos matemáticos ou estatísticos na constituição de análises sobre a história e a estrutura social de grupos ou nações."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A sociologia é uma ciência, portanto estabelece problemas, dúvidas e questionamentos sobre a realidade. Por isso, ela é também uma forma de consciência, na medida em que permite desenvolver uma nova perspectiva sobre o próprio mundo em que vivemos."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "19 (01 + 02 + 16)."
+    }
+  ]
+}

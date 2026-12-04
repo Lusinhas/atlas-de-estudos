@@ -1,0 +1,356 @@
+{
+  "exam": {
+    "sourceKey": "uel-2027-segunda-fase-biologia",
+    "institutionSlug": "uel",
+    "year": 2027,
+    "phase": "2ª fase",
+    "booklet": "Biologia",
+    "title": "UEL · 2027 · 2ª fase · Biologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ2ZDRmMjRiZWI0ZTVlMzk3NGNkZmQ3MDhjNGZhZmViM2YyYjA0MWU1NTNkNjA2MzM5M2YwOWE2MGI3MzRiM2NlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ2ZDRmMjRiZWI0ZTVlMzk3NGNkZmQ3MDhjNGZhZmViM2YyYjA0MWU1NTNkNjA2MzM5M2YwOWE2MGI3MzRiM2NlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 3,
+    "metadata": {
+      "totalOriginal": 3,
+      "questionCount": 3,
+      "includedNumbers": [1, 2, 3],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+      "sourceSha256": "ca4813943fbbc864d8f5c7c97a539154fdbd5b50e7f03b0ec36cd07645d7d65a",
+      "nativeCoverage": "Bloco disciplinar completo, com 3 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2027-segunda-fase-biologia--1",
+      "examSourceKey": "uel-2027-segunda-fase-biologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na página 1, a imagem mostra um embrião humano e quatro estruturas numeradas."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique as estruturas 1 a 4 e explique as funções de 1 e 2."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dê dois exemplos de agentes infecciosos que podem ser transmitidos ao feto pela via transplacentária."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Anexos embrionários e trocas materno-fetais Na página 1, a imagem mostra um embrião humano e quatro estruturas numeradas. Identifique as estruturas 1 a 4 e explique as funções de 1 e 2. Dê dois exemplos de agentes infecciosos que podem ser transmitidos ao feto pela via transplacentária.",
+      "answer": "1 é o cório, que forma a porção fetal da placenta; 2 é o âmnio, que circunda o embrião com líquido e ajuda a protegê-lo de choques; 3 é o cordão umbilical; 4, a placenta. O vírus da rubéola e o protozoário Toxoplasma gondii são exemplos. A placenta permite trocas sem mistura direta habitual entre as duas circulações, mas não constitui barreira absoluta a infecções.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ2ZDRmMjRiZWI0ZTVlMzk3NGNkZmQ3MDhjNGZhZmViM2YyYjA0MWU1NTNkNjA2MzM5M2YwOWE2MGI3MzRiM2NlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Anexos embrionários e trocas materno-fetais",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2027,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ2ZDRmMjRiZWI0ZTVlMzk3NGNkZmQ3MDhjNGZhZmViM2YyYjA0MWU1NTNkNjA2MzM5M2YwOWE2MGI3MzRiM2NlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Anexos embrionários e trocas materno-fetais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "1 é o cório, que forma a porção fetal da placenta; 2 é o âmnio, que circunda o embrião com líquido e ajuda a protegê-lo de choques; 3 é o cordão umbilical; 4, a placenta."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O vírus da rubéola e o protozoário Toxoplasma gondii são exemplos. A placenta permite trocas sem mistura direta habitual entre as duas circulações, mas não constitui barreira absoluta a infecções."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ2ZDRmMjRiZWI0ZTVlMzk3NGNkZmQ3MDhjNGZhZmViM2YyYjA0MWU1NTNkNjA2MzM5M2YwOWE2MGI3MzRiM2NlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2027-segunda-fase-biologia--2",
+      "examSourceKey": "uel-2027-segunda-fase-biologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A canção citada na questão descreve o desenvolvimento de uma borboleta."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Informe filo e classe e indique duas características morfológicas dessa classe."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique o desenvolvimento holometábolo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Metamorfose completa da borboleta A canção citada na questão descreve o desenvolvimento de uma borboleta. Informe filo e classe e indique duas características morfológicas dessa classe. Explique o desenvolvimento holometábolo.",
+      "answer": "A borboleta é artrópode, classe Insecta. O corpo adulto divide-se em cabeça, tórax e abdome, com três pares de pernas articuladas inseridas no tórax; há também um par de antenas. Do ovo sai a larva, a lagarta, que cresce e sofre mudas. Na pupa ocorre ampla reorganização de tecidos. Dela emerge o adulto, ou imago, com forma e funções diferentes das da larva. A fase de pupa distingue essa metamorfose completa.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ2ZDRmMjRiZWI0ZTVlMzk3NGNkZmQ3MDhjNGZhZmViM2YyYjA0MWU1NTNkNjA2MzM5M2YwOWE2MGI3MzRiM2NlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Metamorfose completa da borboleta",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2027,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ2ZDRmMjRiZWI0ZTVlMzk3NGNkZmQ3MDhjNGZhZmViM2YyYjA0MWU1NTNkNjA2MzM5M2YwOWE2MGI3MzRiM2NlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Metamorfose completa da borboleta",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A borboleta é artrópode, classe Insecta. O corpo adulto divide-se em cabeça, tórax e abdome, com três pares de pernas articuladas inseridas no tórax; há também um par de antenas."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Do ovo sai a larva, a lagarta, que cresce e sofre mudas. Na pupa ocorre ampla reorganização de tecidos. Dela emerge o adulto, ou imago, com forma e funções diferentes das da larva. A fase de pupa distingue essa metamorfose completa."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ2ZDRmMjRiZWI0ZTVlMzk3NGNkZmQ3MDhjNGZhZmViM2YyYjA0MWU1NTNkNjA2MzM5M2YwOWE2MGI3MzRiM2NlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2027-segunda-fase-biologia--3",
+      "examSourceKey": "uel-2027-segunda-fase-biologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observe o esquema e as três curvas da página 3 sobre a glicemia após uma refeição com carboidratos. O texto apresenta os agonistas do receptor de GLP-1 como moduladores da resposta glicêmica."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique as funções endócrina e exócrina do pâncreas."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Relacione A e B aos grupos com diabetes tipo 2 descritos. Em C, explique a resposta de insulina e glucagon após a refeição."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Glicemia e as duas funções do pâncreas Observe o esquema e as três curvas da página 3 sobre a glicemia após uma refeição com carboidratos. O texto apresenta os agonistas do receptor de GLP-1 como moduladores da resposta glicêmica. Explique as funções endócrina e exócrina do pâncreas. Relacione A e B aos grupos com diabetes tipo 2 descritos. Em C, explique a resposta de insulina e glucagon após a refeição.",
+      "answer": "As ilhotas liberam hormônios, como insulina e glucagon, no sangue. A porção exócrina libera no duodeno secreção com enzimas digestivas e bicarbonato, que atuam na digestão e na neutralização da acidez. A é a curva de indivíduos com diabetes tipo 2 sem o tratamento indicado; B é a do grupo tratado. Em C, dos saudáveis, a glicose após a refeição estimula aumento da insulina e inibição relativa do glucagon, favorecendo armazenamento e retorno da glicemia em direção ao nível inicial.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ2ZDRmMjRiZWI0ZTVlMzk3NGNkZmQ3MDhjNGZhZmViM2YyYjA0MWU1NTNkNjA2MzM5M2YwOWE2MGI3MzRiM2NlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Glicemia e as duas funções do pâncreas",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2027,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ2ZDRmMjRiZWI0ZTVlMzk3NGNkZmQ3MDhjNGZhZmViM2YyYjA0MWU1NTNkNjA2MzM5M2YwOWE2MGI3MzRiM2NlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Glicemia e as duas funções do pâncreas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As ilhotas liberam hormônios, como insulina e glucagon, no sangue. A porção exócrina libera no duodeno secreção com enzimas digestivas e bicarbonato, que atuam na digestão e na neutralização da acidez."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A é a curva de indivíduos com diabetes tipo 2 sem o tratamento indicado; B é a do grupo tratado. Em C, dos saudáveis, a glicose após a refeição estimula aumento da insulina e inibição relativa do glucagon, favorecendo armazenamento e retorno da glicemia em direção ao nível inicial."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ2ZDRmMjRiZWI0ZTVlMzk3NGNkZmQ3MDhjNGZhZmViM2YyYjA0MWU1NTNkNjA2MzM5M2YwOWE2MGI3MzRiM2NlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "sourcePage": 3
+      }
+    }
+  ]
+}

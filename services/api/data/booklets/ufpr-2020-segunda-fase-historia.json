@@ -1,0 +1,805 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2020-segunda-fase-historia",
+    "institutionSlug": "ufpr",
+    "year": 2020,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "kind": "vestibular",
+    "title": "UFPR · 2020 · 2ª fase · História",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/historia.pdf",
+    "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=8",
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+      "totalOriginal": 7,
+      "originalQuestionCount": 7,
+      "pageCount": 6,
+      "sourceSha256": "cd8a2a23ca71be07ee8ea9ea660eeca62c8a2a7d3558a5f94bdb927a54a00877",
+      "questionCount": 7,
+      "includedNumbers": [1, 2, 3, 4, 5, 6, 7]
+    },
+    "questionCount": 7
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-historia--1",
+      "examSourceKey": "ufpr-2020-segunda-fase-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Apresente um legado político e um cultural de Alexandre, o Grande, para a Antiguidade."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "História · material da questão 1, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/historia.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "Efeitos da expansão macedônica Apresente um legado político e um cultural de Alexandre, o Grande, para a Antiguidade.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/historia.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=8",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Efeitos da expansão macedônica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Politicamente, as conquistas macedônicas submeteram vastos territórios que, depois da morte de Alexandre, deram origem a monarquias helenísticas. Culturalmente, a circulação de populações e a fundação de cidades ampliaram o uso do grego e aproximaram tradições gregas e orientais. A cultura helenística nasceu desses contatos, e não apenas da exportação de um modelo único."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=8",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-historia--2",
+      "examSourceKey": "ufpr-2020-segunda-fase-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto examina a imagem que os renascentistas construíram do período anterior."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quais três aspectos da organização medieval foram alvo de crítica renascentista?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Apresente três características econômicas medievais."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "História · material da questão 2, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/historia.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "A construção da imagem da Idade Média O texto examina a imagem que os renascentistas construíram do período anterior. Quais três aspectos da organização medieval foram alvo de crítica renascentista? Apresente três características econômicas medievais.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/historia.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=8",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A construção da imagem da Idade Média",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os renascentistas criticaram a fragmentação da autoridade política, associaram a economia senhorial a um entrave à vida mercantil e contestaram o predomínio das autoridades religiosas na produção de conhecimento. Essa leitura fazia parte de um projeto de valorização da Antiguidade e simplificava uma época internamente diversa."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em grande parte do Ocidente medieval predominavam a produção agrária, a organização das terras em senhorios e obrigações de trabalho ou renda impostas aos camponeses. A partir da Baixa Idade Média, cidades, feiras e rotas comerciais também ganharam importância."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=8",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-historia--3",
+      "examSourceKey": "ufpr-2020-segunda-fase-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o debate iluminista a que pertence Voltaire."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indique três traços dessa corrente."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Compare as revoluções inglesa e francesa, apresentando duas semelhanças e duas diferenças."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "História · material da questão 3, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/historia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "Iluminismo e revoluções Considere o debate iluminista a que pertence Voltaire. Indique três traços dessa corrente. Compare as revoluções inglesa e francesa, apresentando duas semelhanças e duas diferenças.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/historia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=8",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Iluminismo e revoluções",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O Iluminismo valorizou o uso público da razão, criticou a intolerância religiosa e pôs em questão a autoridade absoluta do monarca. Os pensadores iluministas divergiam sobre as formas de governo que deveriam substituir ou limitar o absolutismo."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Nos dois casos, houve contestação ao poder régio e ampliação do debate sobre representação. Na Inglaterra do século XVII a disputa se concentrou entre Coroa e Parlamento e terminou com uma monarquia parlamentar. Na França iniciada em 1789, a luta contra privilégios de ordens foi central e uma das etapas levou à proclamação da república."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=8",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-historia--4",
+      "examSourceKey": "ufpr-2020-segunda-fase-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere os movimentos feministas ocidentais entre 1920 e 1980."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Apresente três conquistas políticas ou relativas aos costumes."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indique duas questões denunciadas então que persistem, inclusive no Brasil."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "História · material da questão 4, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/historia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "Direitos das mulheres no século XX Considere os movimentos feministas ocidentais entre 1920 e 1980. Apresente três conquistas políticas ou relativas aos costumes. Indique duas questões denunciadas então que persistem, inclusive no Brasil.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/historia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=8",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Direitos das mulheres no século XX",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A ampliação do sufrágio feminino em vários países, reformas que aumentaram a autonomia civil das mulheres casadas e o reconhecimento de direitos reprodutivos em parte do Ocidente exemplificam mudanças desse período. As conquistas ocorreram em datas e condições diferentes de país para país."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A desigualdade salarial e a violência contra mulheres continuam a afetar a vida econômica e pessoal. Ambas mostram por que a igualdade formal de direitos não eliminou as desigualdades nas práticas sociais."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=8",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-historia--5",
+      "examSourceKey": "ufpr-2020-segunda-fase-historia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione política interna e externa no primeiro governo Vargas."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Cite três medidas trabalhistas do período."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Enumere três características da instalação do Estado Novo."
+                }
+              ]
+            },
+            {
+              "label": "c",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique como o Brasil passou a integrar o campo dos Aliados na Segunda Guerra Mundial."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "História · material da questão 5, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/historia.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        }
+      ],
+      "searchText": "Trabalho, autoritarismo e política externa de Vargas Relacione política interna e externa no primeiro governo Vargas. Cite três medidas trabalhistas do período. Enumere três características da instalação do Estado Novo. Explique como o Brasil passou a integrar o campo dos Aliados na Segunda Guerra Mundial.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/historia.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=8",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Trabalho, autoritarismo e política externa de Vargas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A regulamentação da jornada de oito horas, a instituição do salário mínimo e a consolidação de direitos na CLT ampliaram a intervenção estatal nas relações de trabalho. Esses benefícios não alcançaram uniformemente todos os trabalhadores."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O golpe de 1937 fechou o Congresso, impôs uma nova Constituição e concentrou poderes no Executivo, com restrições partidárias e censura."
+              }
+            ]
+          },
+          {
+            "label": "c",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Após negociar vantagens econômicas com potências rivais, o governo aprofundou a cooperação com os EUA. Os acordos estratégicos e industriais e a indignação com o afundamento de navios brasileiros contribuíram para a declaração de guerra à Alemanha e à Itália em 1942."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=8",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 8
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-historia--6",
+      "examSourceKey": "ufpr-2020-segunda-fase-historia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise as políticas econômicas brasileiras a partir do início dos anos 1990."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Relacione abertura comercial, globalização e desemprego."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Apresente uma crítica ao argumento de ineficiência das empresas públicas e situe as privatizações no contexto do período."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "História · material da questão 6, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/historia.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        }
+      ],
+      "searchText": "Abertura econômica e privatização Analise as políticas econômicas brasileiras a partir do início dos anos 1990. Relacione abertura comercial, globalização e desemprego. Apresente uma crítica ao argumento de ineficiência das empresas públicas e situe as privatizações no contexto do período.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/historia.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=8",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Abertura econômica e privatização",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A redução de barreiras às importações expôs setores industriais à competição internacional. Fechamentos de fábricas, reorganização produtiva e automação eliminaram postos de trabalho, com efeitos distintos entre setores."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A rentabilidade imediata não esgota as funções de uma empresa que presta serviço universal ou garante infraestrutura. Em meio à liberalização, ao ajuste fiscal e ao Programa Nacional de Desestatização, empresas de setores como siderurgia, mineração e telecomunicações passaram ao controle privado."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=8",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 10
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-historia--7",
+      "examSourceKey": "ufpr-2020-segunda-fase-historia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Engels descreve a situação dos trabalhadores ingleses no século XIX."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique o contexto e dois de seus traços."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quais classes sociais entram em conflito no diagnóstico do autor?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "História · material da questão 7, página 6 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/historia.pdf#page=6",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 6
+        }
+      ],
+      "searchText": "Industrialização e classes na Inglaterra Engels descreve a situação dos trabalhadores ingleses no século XIX. Identifique o contexto e dois de seus traços. Quais classes sociais entram em conflito no diagnóstico do autor?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/historia.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=8",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Industrialização e classes na Inglaterra",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Trata-se da industrialização capitalista inglesa. A produção se concentrou no sistema fabril e um grande contingente migrou para cidades que cresceram rapidamente, frequentemente sem moradia ou saneamento adequados."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A oposição é entre a burguesia, proprietária do capital e das fábricas, e o proletariado, que depende do salário obtido com a venda da força de trabalho."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=8",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 12
+      }
+    }
+  ]
+}

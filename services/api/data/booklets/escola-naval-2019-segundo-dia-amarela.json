@@ -1,0 +1,313 @@
+{
+  "exam": {
+    "slug": "escola-naval-2019-segundo-dia-amarela",
+    "sourceKey": "escola-naval-2019-segundo-dia-amarela",
+    "institutionSlug": "escola-naval",
+    "year": 2019,
+    "edition": "2019",
+    "phase": "2º dia",
+    "booklet": "Física e Português · Amarela",
+    "title": "Escola Naval 2019 · 2º dia · Física e Português · Amarela",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.marinha.mil.br/sspm/sites/www.marinha.mil.br.sspm/files/provas/PROVA%20AMARELA%20-2%C2%BADIA.pdf",
+    "answerUrl": "https://www.marinha.mil.br/sspm/sites/www.marinha.mil.br.sspm/files/arquivo/gabaritos/GAB%20RECURSOS.pdf",
+    "sourceIndexUrl": "https://www.marinha.mil.br/sspm/node/95",
+    "yearType": "concurso",
+    "questionCount": 2,
+    "metadata": {
+      "sourceIndexUrl": "https://www.marinha.mil.br/sspm/node/95",
+      "yearType": "concurso",
+      "includedNumbers": [10, 18]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "escola-naval-2019-segundo-dia-amarela--10",
+      "examSourceKey": "escola-naval-2019-segundo-dia-amarela",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise a figura abaixo."
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/55fe2f628da5f6ca418f117e.webp",
+            "alt": "Blocos A e B presos a uma corda que passa por polia fixa e atravessa o orifício O do lado de B."
+          }
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura acima mostra dois blocos A e B de massas m e 3m, respectivamente, ligados por uma corda inextensível e de massa desprezível passando por uma polia ideal sem atrito e através de um orifício O. No movimento da corda, considere que o orifício atua com uma força de atrito constante, F. Sabendo-se que a aceleração do sistema é g/3, onde g é a aceleração da gravidade, qual o módulo da força de atrito F ?"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\dfrac{mg}{3}\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\dfrac{2mg}{3}\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\dfrac{mg}{2}\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(mg\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2mg\\)"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.marinha.mil.br/sspm/sites/www.marinha.mil.br.sspm/files/provas/PROVA%20AMARELA%20-2%C2%BADIA.pdf",
+      "page": 5,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "A força de atrito reduz a aceleração dos dois blocos",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O bloco B, mais pesado, desce, enquanto A sobe. Adote esses sentidos como positivos para os respectivos blocos. A corda é inextensível, então os dois têm a mesma aceleração em módulo."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Considere os blocos e a corda como um sistema. Na direção do movimento, o peso de B impulsiona o conjunto, enquanto o peso de A e o atrito no orifício resistem. A massa total é \\(4m\\)."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "3mg-mg-F=(3m+m)\\frac g3."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença entre os pesos é \\(2mg\\), e a força resultante necessária é \\(4mg/3\\). Portanto, \\(F=2mg-4mg/3=2mg/3\\), alternativa B."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESCOLA-NAVAL · gabarito definitivo",
+        "sourceUrl": "https://www.marinha.mil.br/sspm/sites/www.marinha.mil.br.sspm/files/arquivo/gabaritos/GAB%20RECURSOS.pdf",
+        "sourcePage": 2
+      },
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 5,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "B",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "Analise a figura abaixo.  A figura acima mostra dois blocos A e B de massas m e 3m, respectivamente, ligados por uma corda inextensível e de massa desprezível passando por uma polia ideal sem atrito e através de um orifício O. No movimento da corda, considere que o orifício atua com uma força de atrito constante, F. Sabendo-se que a aceleração do sistema é g/3, onde g é a aceleração da gravidade, qual o módulo da força de atrito F ?"
+    },
+    {
+      "sourceKey": "escola-naval-2019-segundo-dia-amarela--18",
+      "examSourceKey": "escola-naval-2019-segundo-dia-amarela",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise a figura abaixo."
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/6a82701eb8ce606c0a48c5c3.webp",
+            "alt": "Trajetória circular de raio r tangente ao eixo vertical na origem, com o ponto P indicado."
+          }
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura acima ilustra o movimento de uma partícula P que se move no plano xy, com velocidade escalar constante sobre uma circunferência de raio r = 5m. Sabendo-se que a partícula completa uma revolução a cada 20 s e que em t = 0 ela passa pela origem do sistema de coordenadas xy, o módulo do vetor velocidade média da partícula, em m/s, entre os instantes 2,5s e 7,5s é igual a:"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\dfrac1{10}\\sqrt2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\dfrac15\\sqrt2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\dfrac25\\sqrt2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\dfrac35\\sqrt2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\sqrt2\\)"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "sourceUrl": "https://www.marinha.mil.br/sspm/sites/www.marinha.mil.br.sspm/files/provas/PROVA%20AMARELA%20-2%C2%BADIA.pdf",
+      "page": 8,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Use a corda do arco para calcular a velocidade média",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O intervalo observado dura \\(7{,}5-2{,}5=5\\,\\mathrm s\\), um quarto do período de 20 s. Os raios que ligam o centro às duas posições fazem, assim, um ângulo de 90°."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O módulo do deslocamento é o comprimento da corda que liga as duas posições. No triângulo retângulo formado com os raios de 5 m, essa corda é a hipotenusa."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "|\\Delta\\vec r|=\\sqrt{5^2+5^2}=5\\sqrt2\\,\\mathrm m."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para a velocidade vetorial média, divida o deslocamento pelo intervalo de tempo."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "|\\vec v_{\\text{média}}|=\\frac{5\\sqrt2\\,\\mathrm m}{5\\,\\mathrm s}=\\sqrt2\\,\\mathrm{m/s}."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O uso do comprimento do arco daria a rapidez média ao longo da trajetória. A alternativa pedida é E."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESCOLA-NAVAL · gabarito definitivo",
+        "sourceUrl": "https://www.marinha.mil.br/sspm/sites/www.marinha.mil.br.sspm/files/arquivo/gabaritos/GAB%20RECURSOS.pdf",
+        "sourcePage": 2
+      },
+      "metadata": {
+        "originalNumber": 18,
+        "sourcePage": 8,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "E",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "Analise a figura abaixo.  A figura acima ilustra o movimento de uma partícula P que se move no plano xy, com velocidade escalar constante sobre uma circunferência de raio r = 5m. Sabendo-se que a partícula completa uma revolução a cada 20 s e que em t = 0 ela passa pela origem do sistema de coordenadas xy, o módulo do vetor velocidade média da partícula, em m/s, entre os instantes 2,5s e 7,5s é igual a:"
+    }
+  ]
+}

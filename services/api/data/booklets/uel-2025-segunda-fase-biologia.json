@@ -1,0 +1,361 @@
+{
+  "exam": {
+    "sourceKey": "uel-2025-segunda-fase-biologia",
+    "institutionSlug": "uel",
+    "year": 2025,
+    "phase": "2ª fase",
+    "booklet": "Biologia",
+    "title": "UEL · 2025 · 2ª fase · Biologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 3,
+    "metadata": {
+      "totalOriginal": 3,
+      "questionCount": 3,
+      "includedNumbers": [1, 2, 3],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+      "sourceSha256": "b1994b3c71b05c20690c05fa6d1e7e4c3fca80aa1cee3204d3bed79371fed16f",
+      "nativeCoverage": "Bloco disciplinar completo, com 3 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2025-segunda-fase-biologia--1",
+      "examSourceKey": "uel-2025-segunda-fase-biologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a sequência de clivagens do zigoto e o esquema de blastocisto publicado na página 1."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em que período inicial se encontram células totipotentes? Descreva a segmentação e suas principais mudanças."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique A, B e C e explique que potencial é atribuído à massa celular interna, distinguindo-o da totipotência inicial."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Potência celular no início do desenvolvimento Considere a sequência de clivagens do zigoto e o esquema de blastocisto publicado na página 1. Em que período inicial se encontram células totipotentes? Descreva a segmentação e suas principais mudanças. Identifique A, B e C e explique que potencial é atribuído à massa celular interna, distinguindo-o da totipotência inicial.",
+      "answer": "O zigoto e blastômeros muito iniciais têm potencial para gerar tanto o embrião quanto tecidos extraembrionários. Mitoses sucessivas subdividem o volume original, originando blastômeros, mórula e depois a cavidade do blastocisto; ao se diferenciarem as linhagens, o potencial se restringe. A é o trofoblasto, B o embrioblasto e C a blastocele. A expectativa da Cops assinala B ao perguntar por células totipotentes. Em terminologia biológica rigorosa, as células-tronco embrionárias da massa interna são pluripotentes: formam os tecidos do corpo, mas não originam sozinhas todo o organismo e seus anexos.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Potência celular no início do desenvolvimento",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2025,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Potência celular no início do desenvolvimento",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O zigoto e blastômeros muito iniciais têm potencial para gerar tanto o embrião quanto tecidos extraembrionários. Mitoses sucessivas subdividem o volume original, originando blastômeros, mórula e depois a cavidade do blastocisto; ao se diferenciarem as linhagens, o potencial se restringe."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A é o trofoblasto, B o embrioblasto e C a blastocele. A expectativa da Cops assinala B ao perguntar por células totipotentes. Em terminologia biológica rigorosa, as células-tronco embrionárias da massa interna são pluripotentes: formam os tecidos do corpo, mas não originam sozinhas todo o organismo e seus anexos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2025-segunda-fase-biologia--2",
+      "examSourceKey": "uel-2025-segunda-fase-biologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Mexilhões filtram partículas e nutrientes da água, mas também podem reter metais. O gráfico da página 2 compara um rio com e sem esses organismos."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Complete e defina o processo de retenção de metais no organismo e explique possíveis consequências ecológicas."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que impacto o aumento de nutrientes sugere após dez dias sem mexilhões? Indique consequências."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Mexilhões, metais e nutrientes Mexilhões filtram partículas e nutrientes da água, mas também podem reter metais. O gráfico da página 2 compara um rio com e sem esses organismos. Complete e defina o processo de retenção de metais no organismo e explique possíveis consequências ecológicas. Que impacto o aumento de nutrientes sugere após dez dias sem mexilhões? Indique consequências.",
+      "answer": "Bioacumulação é o acúmulo de uma substância num organismo quando a entrada supera a eliminação. Isso pode prejudicar o mexilhão e expor seus predadores. Quando a concentração aumenta de um nível trófico para o seguinte, o termo específico é biomagnificação. O enriquecimento em nutrientes favorece eutrofização. Pode haver proliferação de algas e grande demanda de oxigênio na decomposição, com hipóxia e mortalidade de animais aquáticos.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Mexilhões, metais e nutrientes",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2025,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Mexilhões, metais e nutrientes",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Bioacumulação é o acúmulo de uma substância num organismo quando a entrada supera a eliminação. Isso pode prejudicar o mexilhão e expor seus predadores. Quando a concentração aumenta de um nível trófico para o seguinte, o termo específico é biomagnificação."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O enriquecimento em nutrientes favorece eutrofização. Pode haver proliferação de algas e grande demanda de oxigênio na decomposição, com hipóxia e mortalidade de animais aquáticos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2025-segunda-fase-biologia--3",
+      "examSourceKey": "uel-2025-segunda-fase-biologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o ciclo típico dos anuros com girino aquático e metamorfose."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Descreva as principais etapas e os ambientes em que ocorrem."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que formas de respiração participam do ciclo?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Desenvolvimento e respiração dos anuros Considere o ciclo típico dos anuros com girino aquático e metamorfose. Descreva as principais etapas e os ambientes em que ocorrem. Que formas de respiração participam do ciclo?",
+      "answer": "No ciclo típico, os ovos se desenvolvem na água; eclodem girinos com cauda e brânquias. Na metamorfose surgem membros, a cauda é reabsorvida e os pulmões se desenvolvem. O adulto pode explorar o ambiente terrestre, geralmente úmido, retornando à água para reprodução em muitas espécies. Predomina a respiração branquial na larva; no adulto, pulmonar e cutânea. A pele fina, úmida e vascularizada permite difusão de gases. A mucosa bucofaríngea também pode contribuir.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Desenvolvimento e respiração dos anuros",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2025,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Desenvolvimento e respiração dos anuros",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No ciclo típico, os ovos se desenvolvem na água; eclodem girinos com cauda e brânquias. Na metamorfose surgem membros, a cauda é reabsorvida e os pulmões se desenvolvem. O adulto pode explorar o ambiente terrestre, geralmente úmido, retornando à água para reprodução em muitas espécies."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Predomina a respiração branquial na larva; no adulto, pulmonar e cutânea. A pele fina, úmida e vascularizada permite difusão de gases. A mucosa bucofaríngea também pode contribuir."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "sourcePage": 3
+      }
+    }
+  ]
+}

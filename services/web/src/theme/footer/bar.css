@@ -1,0 +1,35 @@
+.footer {
+  margin-block-start: clamp(2.5rem, 5vw, 4rem);
+  border-top: 2px solid #7eacfa;
+  background: #203977;
+  color: white;
+}
+.footerBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem clamp(0.85rem, 2.8vw, 2.5rem);
+  padding-block: 1.1rem;
+}
+.footer a:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+@media (max-width: 800px) {
+  .footerBar > .brand {
+    align-self: flex-start;
+  }
+  .footerBar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.7rem;
+  }
+}
+
+main:has(.lessonPage) + .footer {
+  margin-block-start: 0;
+}
+
+main:has(> .routeView > .page) + .footer {
+  margin-block-start: clamp(0.25rem, 0.9vw, 0.875rem);
+}

@@ -1,0 +1,100 @@
+.resizingForm {
+  position: relative;
+  min-width: 0;
+}
+
+.resizingForm[data-resizing] {
+  overflow: clip;
+  overflow-clip-margin: 5px;
+}
+
+.attemptNotice:empty {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.gradeReport {
+  --grade-ink: #304c80;
+  --grade-line: #b3c3dc;
+  --grade-fill: #f0f5fc;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.85rem clamp(0.7rem, 2vw, 1rem);
+  border: 1px solid var(--grade-line);
+  border-radius: 11px;
+  background: var(--grade-fill);
+  color: var(--grade-ink);
+  box-shadow: 0 2px 0 var(--grade-line);
+}
+
+.gradeReport[data-outcome="correct"] {
+  --grade-ink: var(--right-ink);
+  --grade-line: var(--right-line);
+  --grade-fill: var(--right-fill);
+}
+
+.gradeReport[data-outcome="incorrect"] {
+  --grade-ink: var(--wrong-ink);
+  --grade-line: var(--wrong-line);
+  --grade-fill: var(--wrong-fill);
+}
+
+.gradeSymbol {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2rem;
+  min-height: 2rem;
+  border-radius: 8px;
+  background: var(--grade-ink);
+  color: white;
+}
+
+.gradeCopy strong {
+  font: 730 1.02rem / 1.35 var(--text);
+}
+
+.gradeCopy p {
+  margin: 0.15rem 0 0;
+  font-size: 0.86rem;
+  line-height: 1.4;
+}
+
+.gradeKey {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  color: #354e72;
+  font: 620 0.8rem / 1.3 var(--text);
+}
+
+@container attempt (max-width: 25rem) {
+  .gradeReport {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .gradeKey {
+    grid-column: 2;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gradeReport[data-reveal] {
+    animation: revealGrade 320ms cubic-bezier(0.2, 0.74, 0.25, 1) both;
+  }
+
+  @keyframes revealGrade {
+    from {
+      opacity: 0;
+      transform: translateY(5px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

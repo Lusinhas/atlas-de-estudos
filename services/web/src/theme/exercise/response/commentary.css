@@ -1,0 +1,60 @@
+.solutionBody {
+  display: grid;
+  min-width: 0;
+  gap: clamp(0.95rem, 1.5vw, 1.12rem);
+  padding: 1.05rem var(--answer-inset) 1.15rem;
+  color: #243750;
+  font: 430 clamp(1rem, 1.15vw, 1.08rem) / 1.65 var(--text);
+  overflow-wrap: anywhere;
+}
+.solutionReading {
+  display: grid;
+  align-items: start;
+  min-width: 0;
+  gap: 0.68rem;
+  max-inline-size: 100%;
+}
+.solutionReading :is(.material, .solutionPart) {
+  min-width: 0;
+  font: inherit;
+}
+.solutionReading .material :is(p, li) {
+  line-height: inherit;
+}
+.solutionReading .material > * + * {
+  margin-top: 0.72em;
+}
+.solutionReading h3 {
+  margin: 0;
+  color: #233e66;
+  font: 720 clamp(1.15rem, 1.7vw, 1.31rem) / 1.35 var(--text);
+  letter-spacing: -0.023em;
+}
+.solutionReading .solutionPart {
+  display: grid;
+  grid-template-columns: 1.45rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.55rem;
+}
+.solutionLetter {
+  color: #284d90;
+  font: 710 1rem / 1.45 var(--text);
+}
+.solutionContent {
+  min-width: 0;
+}
+.solutionPart + .solutionPart {
+  border-top: 1px solid #e0e6ee;
+  padding-top: 0.7rem;
+}
+.solutionContent > h4 {
+  margin: 0 0 0.28em;
+  color: #304b6e;
+  font: 680 1.01em / 1.4 var(--text);
+}
+.solutionWhy {
+  margin: 0;
+  padding-inline-start: 0.8rem;
+  border-inline-start: 2px solid #afc3dd;
+  line-height: inherit;
+}

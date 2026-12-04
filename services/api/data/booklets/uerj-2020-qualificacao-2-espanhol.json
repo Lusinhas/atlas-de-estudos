@@ -1,0 +1,694 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2020-qualificacao-2-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2020,
+    "phase": "1ª fase",
+    "booklet": "2º Exame de Qualificação · Espanhol",
+    "title": "UERJ · 2020 · 2º Exame de Qualificação · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/Gabarito_2EQ_2020.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "language": "espanhol",
+      "qualificationExam": 2,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "questionCount": 5,
+      "includedNumbers": [23, 24, 25, 26, 27],
+      "sectionSize": 5,
+      "languageRange": [23, 27],
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=8539",
+      "relatedExamSourceKey": "uerj-2020-qualificacao-2-ingles",
+      "alternativeTo": "ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2020-qualificacao-2-espanhol-23",
+      "examSourceKey": "uerj-2020-qualificacao-2-espanhol",
+      "number": 23,
+      "code": "23",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué imagen del artículo podría integrarse en el repertorio de metáforas alentadoras mencionado en el texto portugués?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Espanhol · leitura de apoio no caderno, página 14.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 23 e materiais de apoio no caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "¿Qué imagen del artículo podría integrarse en el repertorio de metáforas alentadoras mencionado en el texto portugués?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Verse entre espada y pared"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Luchar por no hundirse"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Subir los peldaños hacia el éxito"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Tropezar con una pared infranqueable"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2020,
+        "institution": "UERJ",
+        "qualificationExam": 2,
+        "originalNumber": 23,
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=8539",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/Gabarito_2EQ_2020.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/36.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/36.pdf",
+          "sourcePage": 26,
+          "percentCorrect": 40.02,
+          "sourceSha256": "8c7a63ed5ed7eaa1054c8f3d25099fc203db34097b6eed01717b8ece53575b3f"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Entre as quatro imagens, subir os degraus representa avanço em direção a um resultado desejado. As demais reforçam dificuldades ou bloqueios."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/Gabarito_2EQ_2020.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-qualificacao-2-espanhol-24",
+      "examSourceKey": "uerj-2020-qualificacao-2-espanhol",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué función tiene la pregunta formulada en el tercer párrafo del artículo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Espanhol · leitura de apoio no caderno, página 14.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 24 e materiais de apoio no caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "¿Qué función tiene la pregunta formulada en el tercer párrafo del artículo?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Pedir un dato"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Debatir una idea"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Resolver una incertidumbre puntual"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Rechazar una tesis"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2020,
+        "institution": "UERJ",
+        "qualificationExam": 2,
+        "originalNumber": 24,
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=8539",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/Gabarito_2EQ_2020.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/36.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/36.pdf",
+          "sourcePage": 26,
+          "percentCorrect": 68.07,
+          "sourceSha256": "8c7a63ed5ed7eaa1054c8f3d25099fc203db34097b6eed01717b8ece53575b3f"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A interrogação introduz uma reflexão sobre os efeitos das imagens escolhidas para representar a vida. Não se espera do leitor uma informação numérica ou factual."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/Gabarito_2EQ_2020.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-qualificacao-2-espanhol-25",
+      "examSourceKey": "uerj-2020-qualificacao-2-espanhol",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Varios sabios aparecen nombrados entre paréntesis después de una afirmación general. ¿Qué recurso es este?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Espanhol · leitura de apoio no caderno, página 14.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 25 e materiais de apoio no caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Varios sabios aparecen nombrados entre paréntesis después de una afirmación general. ¿Qué recurso es este?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Gradación"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Comparación"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ejemplificación"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Particularización"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2020,
+        "institution": "UERJ",
+        "qualificationExam": 2,
+        "originalNumber": 25,
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=8539",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/Gabarito_2EQ_2020.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/36.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/36.pdf",
+          "sourcePage": 27,
+          "percentCorrect": 70.76,
+          "sourceSha256": "8c7a63ed5ed7eaa1054c8f3d25099fc203db34097b6eed01717b8ece53575b3f"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os nomes ilustram a categoria mais ampla de sábios mencionada pelo autor. Cada um funciona como exemplo da afirmação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/Gabarito_2EQ_2020.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-qualificacao-2-espanhol-26",
+      "examSourceKey": "uerj-2020-qualificacao-2-espanhol",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué noción expresa “a menudo” al describir el uso de metáforas negativas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Espanhol · leitura de apoio no caderno, página 14.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 26 e materiais de apoio no caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "¿Qué noción expresa “a menudo” al describir el uso de metáforas negativas?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Tiempo"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Modo"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Causa"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Lugar"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2020,
+        "institution": "UERJ",
+        "qualificationExam": 2,
+        "originalNumber": 26,
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=8539",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/Gabarito_2EQ_2020.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/36.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/36.pdf",
+          "sourcePage": 27,
+          "percentCorrect": 36.33,
+          "sourceSha256": "8c7a63ed5ed7eaa1054c8f3d25099fc203db34097b6eed01717b8ece53575b3f"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A locução equivale a “frequentemente”. Indica a frequência temporal de uma ação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/Gabarito_2EQ_2020.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-qualificacao-2-espanhol-27",
+      "examSourceKey": "uerj-2020-qualificacao-2-espanhol",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué efecto tiene la imagen de cargar sobre los hombros todo el peso del mundo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Espanhol · leitura de apoio no caderno, página 14.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 27 e materiais de apoio no caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "¿Qué efecto tiene la imagen de cargar sobre los hombros todo el peso del mundo?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/2EQ_2020-p.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Paradoja"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Eufemismo"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Metonimia"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Hipérbole"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2020,
+        "institution": "UERJ",
+        "qualificationExam": 2,
+        "originalNumber": 27,
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=8539",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/Gabarito_2EQ_2020.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/36.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/36.pdf",
+          "sourcePage": 28,
+          "percentCorrect": 63.29,
+          "sourceSha256": "8c7a63ed5ed7eaa1054c8f3d25099fc203db34097b6eed01717b8ece53575b3f"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A dimensão do peso é deliberadamente exagerada para intensificar o sentimento de sobrecarga."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/09/Gabarito_2EQ_2020.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,5296 @@
+{
+  "exam": {
+    "sourceKey": "espcex-2013-1o-dia-modelo-a",
+    "institutionSlug": "espcex",
+    "year": 2013,
+    "phase": "1º dia",
+    "booklet": "Português, Redação, Física e Química · Modelo A",
+    "title": "EsPCEx 2013/2014 · Português, Redação, Física e Química · Modelo A",
+    "kind": "vestibular",
+    "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+    "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+    "archiveMember": "2013/Mod_A_normal.pdf",
+    "answerArchiveMembers": [
+      "2013/gabarito_Primeiro_Dia.pdf",
+      "2013/gabarito_Segundo_Dia.pdf"
+    ],
+    "admissionYear": 2014,
+    "container": "rar",
+    "questionCount": 41,
+    "metadata": {
+      "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+      "originalQuestionCount": 44,
+      "sourceMember": "2013/Mod_A_normal.pdf",
+      "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+      "model": "A",
+      "examDate": "2013-09-14",
+      "includedNumbers": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22,
+        23, 24, 25, 26, 27, 28, 29, 30, 32, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44
+      ],
+      "pendingNumbers": [31, 33, 34],
+      "coverage": "Cobertura parcial. 41 questões individualizadas de 44. Pendentes: 31, 33, 34.",
+      "totalOriginal": 44
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--1",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em qual par os elementos iniciais expressam uma ideia de conjunto ou simultaneidade?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Prefixos de companhia Em qual par os elementos iniciais expressam uma ideia de conjunto ou simultaneidade?",
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 1,
+        "sourcePage": 2,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "A",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e91044f10acfcd5f8e89da8cc0a1e37747f54d87943b6952a34b0192fc08f60e",
+            "skill": "Prefixos de companhia"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Compartilhar e sincronizar."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Hemiciclo e endocarpo."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Infeliz e encéfalo."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Transparente e adjunto."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Benevolente e diáfano."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com- e sin- remontam a elementos que indicam companhia ou reunião: partilhar em conjunto e tornar simultâneo. Os demais pares combinam ideias distintas, como metade e interior em B."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Prefixos de companhia",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--2",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na construção em que se forjam nos meios de comunicação modelos de comportamento, inspirados por modismos e celebridades, qual é o sujeito de forjar?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Localizar o sujeito paciente Na construção em que se forjam nos meios de comunicação modelos de comportamento, inspirados por modismos e celebridades, qual é o sujeito de forjar?",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 2,
+        "sourcePage": 2,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "B",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f866c2e5f0df20c1d7a08b2674a36615d314281b8be8ac487a312cea1a6e8a2e",
+            "skill": "Localizar o sujeito paciente"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Os meios de comunicação."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Os modelos de comportamento."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Os modismos."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As celebridades."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As pessoas que observam."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A paráfrase passiva é “modelos de comportamento são forjados nos meios de comunicação”. O núcleo modelos é o sujeito paciente que justifica a flexão plural de forjam."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Localizar o sujeito paciente",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--3",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em “tempestade terrível”, o termo terrível determina um nome. Qual termo destacado nas opções tem a mesma função sintática?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Adjunto adnominal e agente relacionado a um nome Em “tempestade terrível”, o termo terrível determina um nome. Qual termo destacado nas opções tem a mesma função sintática?",
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 3,
+        "sourcePage": 2,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "E",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6fa3ff0581ac80e6c4841f151e172764f5e9c729c976ce306bbf38ecece502e0",
+            "skill": "Adjunto adnominal e agente relacionado a um nome"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Arrasado, no resultado de deixá-lo arrasado."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma tacada, em bastou uma tacada mais forte."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "De esperanças, em enchê-lo de esperanças."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A composição, em bastou a composição de um trecho."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Do chefe, na expressão um elogio do chefe que reanimou alguém."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Do chefe distingue o elogio pela pessoa que o fez: é adjunto adnominal do substantivo. Arrasado é predicativo do objeto; uma tacada e a composição são sujeitos nos exemplos indicados."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Adjunto adnominal e agente relacionado a um nome",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--4",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual termo entre os indicados pode ser substituído pelo pronome lhe mantendo a relação de regência?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Lhe como complemento indireto Qual termo entre os indicados pode ser substituído pelo pronome lhe mantendo a relação de regência?",
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 4,
+        "sourcePage": 2,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "A",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ec74219aafa0008dadec44779485782814b066bc42961ffd918b8e8997ef7461",
+            "skill": "Lhe como complemento indireto"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O complemento pessoal de bater em alguém."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O perfume que uma pessoa aspirou pelo olfato."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O fiscal visto por um auxiliar."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O atendente chamado por alguém."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O homem informado sobre o horário das visitas na construção informar o homem sobre algo."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No sentido empregado, bater em alguém admite a paráfrase bater-lhe. As demais expressões destacadas são objetos diretos nas regências apresentadas, cabendo o ou a, não lhe."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Lhe como complemento indireto",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--5",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Classifique na ordem os processos tradicionalmente atribuídos às formas alistar, combate (substantivo), realizar, embora e ribombar."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Processos de formação Classifique na ordem os processos tradicionalmente atribuídos às formas alistar, combate (substantivo), realizar, embora e ribombar.",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 5,
+        "sourcePage": 2,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "B",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "86d74cebe848f51220a76ccc3feb222f010eabfcc878233a51d4dfdad78a434a",
+            "skill": "Processos de formação"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Prefixação; sufixação; prefixação; aglutinação; onomatopeia."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Parassíntese; derivação regressiva; sufixação; aglutinação; onomatopeia."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Parassíntese; prefixação; prefixação; sufixação; derivação imprópria."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Regressiva; imprópria; sufixação; justaposição; onomatopeia."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Parassíntese; aglutinação; regressiva; justaposição; onomatopeia."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Alistar se associa à base lista com afixos; combate é o nome de ação correlato de combater, e realizar contém o sufixo -izar. Embora resulta historicamente de em boa hora; ribombar apresenta motivação imitativa de som."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Processos de formação",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--6",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual frase emprega bastante(s) de acordo com a norma-padrão?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quando bastante varia Qual frase emprega bastante(s) de acordo com a norma-padrão?",
+      "answer": "C",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "C",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6688fa53d09b57d35304d22e35f48745d83e166722efc8ccf014025d7505d5ca",
+            "skill": "Quando bastante varia"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Os rapazes eram bastantes fortes."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Há provas bastante para a condenação."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Havia alunos bastantes para duas salas."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Temos bastante motivos."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Os professores estavam bastantes confiantes."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em alunos bastantes, a palavra equivale a suficientes e concorda com alunos. Modificando adjetivos como fortes ou confiantes, seria advérbio invariável: bastante fortes."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Quando bastante varia",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--7",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em que alternativa um complemento verbal aparece primeiro como expressão nominal e depois é retomado por pronome com a mesma função?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Objeto retomado por pronome Em que alternativa um complemento verbal aparece primeiro como expressão nominal e depois é retomado por pronome com a mesma função?",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 7,
+        "sourcePage": 3,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "B",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "4b355943a08af9f330f1403645b13f744a887e2d0c65f0c750451211022a1862",
+            "skill": "Objeto retomado por pronome"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Assistimos à missa e à festa."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As moedas, ele as guardava no bolso."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Assim prejudicas a ti e a ela."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Atentou contra a própria vida e a dos passageiros."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Sobram-lhe técnica e habilidade, assim como aos adversários."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As moedas e o pronome as referem-se ao mesmo objeto do verbo. A retomada do complemento anteposto é o objeto direto pleonástico."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Objeto retomado por pronome",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--8",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que navegador comanda a viagem central narrada na epopeia Os Lusíadas, de Luís de Camões?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A viagem de Os Lusíadas Que navegador comanda a viagem central narrada na epopeia Os Lusíadas, de Luís de Camões?",
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 8,
+        "sourcePage": 3,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "D",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6949c95d04838ae0c8fda19f4de83d4e616d8031a4a1bbc2dc2d7c13030d57ff",
+            "skill": "A viagem de Os Lusíadas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Diogo Álvares Correia."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Fernão de Magalhães."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Adamastor."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Vasco da Gama."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Cristóvão Colombo."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Vasco da Gama lidera a expedição que alcança a Índia. A obra também celebra coletivamente os portugueses; entre os nomes apresentados, a pergunta aponta para o comandante da viagem."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "A viagem de Os Lusíadas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--9",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Publicadas em folhetim em 1880 e em livro em 1881, as Memórias póstumas de Brás Cubas são obra de que autor e que lugar ocupam na periodização escolar?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Autoria e periodização de Brás Cubas Publicadas em folhetim em 1880 e em livro em 1881, as Memórias póstumas de Brás Cubas são obra de que autor e que lugar ocupam na periodização escolar?",
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 9,
+        "sourcePage": 3,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "D",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "d428edb7d26d3df0a02af6b2df7e6bac2e379e97d476c8a6c730f1d3a333c212",
+            "skill": "Autoria e periodização de Brás Cubas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Machado de Assis, exemplo maior de Naturalismo."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Guimarães Rosa, marco da primeira fase modernista."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Aluísio Azevedo, início do Naturalismo."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Machado de Assis, marco convencional do Realismo no Brasil."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Aluísio Azevedo, passagem do Romantismo ao Realismo."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O narrador que se apresenta como defunto autor é criação de Machado. O livro de 1881 é o marco didático mais usado para o começo do Realismo brasileiro."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Autoria e periodização de Brás Cubas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--10",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Num poema árcade, o pastor imagina que roupas de lã simples serão suficientes e que o trabalho amoroso lhes dará valor. Qual traço da tradição árcade se evidencia?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A moderação na poesia árcade Num poema árcade, o pastor imagina que roupas de lã simples serão suficientes e que o trabalho amoroso lhes dará valor. Qual traço da tradição árcade se evidencia?",
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 10,
+        "sourcePage": 3,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "A",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6b8920598ec4d01de26514f3a571b39e78a38cee3a4b72100b895a99aed865bb",
+            "skill": "A moderação na poesia árcade"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Aurea mediocritas."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Cultismo."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ideias iluministas, genericamente."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Conflito espiritual barroco."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Carpe diem."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Aurea mediocritas é a valorização do meio-termo e da vida simples, suficiente, afastada da ostentação. O fragmento se concentra nessa moderação material."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "A moderação na poesia árcade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--11",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na frase “Não sei, sequer, se me viste”, como se classifica se?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A conjunção que introduz uma pergunta indireta Na frase “Não sei, sequer, se me viste”, como se classifica se?",
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 11,
+        "sourcePage": 4,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "E",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1dcee4802b9742ca57570921f145d1bb58c781775fb92dc4c71657d8d05fcf8f",
+            "skill": "A conjunção que introduz uma pergunta indireta"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Conjunção subordinativa condicional."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Conjunção de oração substantiva subjetiva."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Conjunção temporal."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Conjunção coordenativa explicativa."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Conjunção subordinativa integrante."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se introduz o conteúdo daquilo que o sujeito não sabe, uma pergunta indireta. A oração é objeto direto de sei; não se está impondo uma condição à ação."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "A conjunção que introduz uma pergunta indireta",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--12",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual dos casos contém, na análise solicitada pela prova, um vocábulo que remete à imitação de um som?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Motivação sonora de um vocábulo Qual dos casos contém, na análise solicitada pela prova, um vocábulo que remete à imitação de um som?",
+      "answer": "C",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 12,
+        "sourcePage": 4,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "C",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "4ab2c2412dad31dfad6a90475a51771705ef78315cabf73af1a2934b90832a20",
+            "skill": "Motivação sonora de um vocábulo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ramos que brandiam ao vento."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A interjeição Hum num comentário sobre sabor."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O verbo bramir ao descrever o som de uma fera."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma imprecação seguida de voltar a si."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O verbo urgir ao referir-se à passagem do tempo."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Bramir designa a emissão de um bramido e é a forma onomatopaica assinalada no gabarito. A pergunta distingue a formação lexical evocadora do ruído da interjeição que expressa uma reação do falante."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Motivação sonora de um vocábulo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--13",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em qual opção há complemento nominal?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Complemento de um adjetivo Em qual opção há complemento nominal?",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 13,
+        "sourcePage": 4,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "B",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "7cc8c3beaa1965a85186791c4190de26814b6d286abe911ae1094e015d90bace",
+            "skill": "Complemento de um adjetivo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O povo necessita de alimentos."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Caminhar a pé lhe era saudável."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O cigarro prejudica o organismo."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O castelo estava cercado de inimigos."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As terras foram desapropriadas pelo governo."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O pronome lhe equivale a “para ele” e completa o sentido do adjetivo saudável. Em A, de alimentos completa um verbo; em E, pelo governo indica o agente da passiva."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Complemento de um adjetivo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--14",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Complete a referência a um escritor: “Este é o autor ___ obra tenho simpatia e ___ gosto muito.”"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Regência com cujo e quem Complete a referência a um escritor: “Este é o autor ___ obra tenho simpatia e ___ gosto muito.”",
+      "answer": "C",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 14,
+        "sourcePage": 4,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "C",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "7d96cb3fe59e9f784e71b653343d2ef12891d44dcb3389c0adf6c3a524cfe5ee",
+            "skill": "Regência com cujo e quem"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "cuja / que"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "de cuja / de que"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "por cuja / de quem"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "cuja a / que"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "por cuja a / de quem"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tem-se simpatia por algo; por isso a preposição vem antes de cuja. Gosta-se de alguém, exigindo de quem. Cujo, que já liga possuidor e possuído, não admite artigo depois."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Regência com cujo e quem",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--15",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na construção “A designação gótico, na literatura, associa-se…”, qual análise explica as vírgulas ao redor do segmento na literatura?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Vírgulas em um segmento intercalado Na construção “A designação gótico, na literatura, associa-se…”, qual análise explica as vírgulas ao redor do segmento na literatura?",
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 15,
+        "sourcePage": 4,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "A",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "81ab7da365954552e5611d47cb4e7756afa57a50e694ceb5484ee96e9ac1fc5b",
+            "skill": "Vírgulas em um segmento intercalado"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Adjunto adverbial deslocado ou intercalado."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Aposto de gótico."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Vocativo."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Apenas adjunto de assunto, sem levar em conta sua posição."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Complemento verbal pleonástico."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O segmento situa a afirmação no âmbito dos estudos literários e aparece intercalado entre sujeito e predicado. As duas vírgulas assinalam essa intercalação, sem chamar o leitor ou renomear gótico."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Vírgulas em um segmento intercalado",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--16",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual afirmação corresponde às cantigas galego-portuguesas na classificação tradicional?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Voz lírica no Trovadorismo Qual afirmação corresponde às cantigas galego-portuguesas na classificação tradicional?",
+      "answer": "C",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 16,
+        "sourcePage": 4,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "C",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b886d2be6793181f191b52c4f6ddcdfa0878efed3b688deb31b124d92b6abb51",
+            "skill": "Voz lírica no Trovadorismo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Todos os poemas eram destinados à encenação teatral."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Escárnio e maldizer se definem principalmente por temática amorosa."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Nas cantigas de amigo a voz lírica se apresenta como feminina."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As cantigas de amigo se caracterizam pela estrutura sempre complexa."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As cantigas de amor têm origem inequivocamente popular."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O eu lírico feminino é uma convenção das cantigas de amigo, embora os autores medievais fossem em geral homens. Nas cantigas de escárnio e maldizer predomina a sátira."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Voz lírica no Trovadorismo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--17",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em qual alternativa o verbo haver tem concordância adequada?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Haver pessoal e impessoal Em qual alternativa o verbo haver tem concordância adequada?",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 17,
+        "sourcePage": 4,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "B",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "0185872a0a3f12bf4db2b2b6bdd2ef24ad3fee5e02bf77fedd7771a0276dda84",
+            "skill": "Haver pessoal e impessoal"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Todas as gotas havia evaporado."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Elas se haverão comigo se derem essa ordem."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Não houveram mudanças no regulamento."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Amanhã vão haver aulas."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Houveram casos no hospital."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Haver-se com alguém tem sujeito e se flexiona: elas se haverão. Com sentido de existir, haver é impessoal e fica no singular, inclusive ao transmitir a impessoalidade ao auxiliar. No primeiro caso, como auxiliar de evaporar, seria haviam."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Haver pessoal e impessoal",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--18",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual grupo reúne apenas palavras tratadas como primitivas na análise sincrônica escolar?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Primitivos e derivados Qual grupo reúne apenas palavras tratadas como primitivas na análise sincrônica escolar?",
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 18,
+        "sourcePage": 5,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "D",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f699e74c008f8aa1e728f9aa81828c81aaf2154c43b1e06e88e90c4620bd51c6",
+            "skill": "Primitivos e derivados"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Época, engarrafamento, peito, suor."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Sala, quadro, prato, brasileiro."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Quarto, chuvoso, dia, hora."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Casa, pedra, flor, feliz."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Temporada, narcotráfico, televisão, passatempo."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Primitiva é a palavra cuja formação não se explica, no português analisado, por derivação ou composição de outra palavra do idioma. Engarrafamento, brasileiro, chuvoso e passatempo fornecem contraexemplos nos outros conjuntos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Primitivos e derivados",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--19",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 19,
+      "code": "19",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que conjunto descreve um ideal típico da poesia parnasiana?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O ideal estético parnasiano Que conjunto descreve um ideal típico da poesia parnasiana?",
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 19,
+        "sourcePage": 5,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "E",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "03f4491dee4672b7d42435264c9be6c49a54a7eb7310da7653eaa6ec835ab6b1",
+            "skill": "O ideal estético parnasiano"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Sugestão subjetiva, sinestesia e irracionalismo."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ideal pastoril de vida simples e equilíbrio na natureza."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Conflito espiritual e linguagem barroca a serviço da morbidez."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Subjetivismo, egocentrismo e sentimentalismo."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Busca de universalidade, contenção sentimental, linguagem objetiva e apuro formal."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A poética parnasiana privilegia rigor da composição, trabalho de forma e ideal de objetividade. As outras alternativas remetem sobretudo ao Simbolismo, Arcadismo, Barroco e Romantismo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "O ideal estético parnasiano",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--20",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 20,
+      "code": "20",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nos versos iniciais de Os Lusíadas, a referência às armas pode representar os feitos ou as pessoas envolvidos na empresa celebrada. Que figura de linguagem se identifica?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Figura no início de Os Lusíadas Nos versos iniciais de Os Lusíadas, a referência às armas pode representar os feitos ou as pessoas envolvidos na empresa celebrada. Que figura de linguagem se identifica?",
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 20,
+        "sourcePage": 5,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "A",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "13d77a3fd4f9a06ddc180c8405793fa7be5ac2e60670d818936485a5e3f08cd7",
+            "skill": "Figura no início de Os Lusíadas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Metonímia."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Eufemismo."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ironia."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Anacoluto."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Polissíndeto."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A relação de contiguidade entre instrumento e atividade ou agentes caracteriza metonímia. Não é necessário haver semelhança figurada entre duas realidades."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Figura no início de Os Lusíadas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--21",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 21,
+      "code": "21",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Numa rede ideal de 127 V, três tomadas em paralelo compartilham disjuntor de 25 A. Há micro-ondas de 2000 W, lava-louças de 1500 W, geladeira de 250 W, cafeteira de 600 W e liquidificador de 200 W. Qual trio excede nominalmente o limite, desprezando transientes?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Somar potências antes de comparar correntes Numa rede ideal de 127 V, três tomadas em paralelo compartilham disjuntor de 25 A. Há micro-ondas de 2000 W, lava-louças de 1500 W, geladeira de 250 W, cafeteira de 600 W e liquidificador de 200 W. Qual trio excede nominalmente o limite, desprezando transientes?",
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 6,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 21,
+        "sourcePage": 6,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "A",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "0c5e103030bdc948baf2a4791458b72ac029f9eb087ce3204341c010974b7e86",
+            "skill": "Somar potências antes de comparar correntes"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Micro-ondas, lava-louças e geladeira."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Geladeira, lava-louças e liquidificador."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Geladeira, micro-ondas e liquidificador."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Geladeira, cafeteira e liquidificador."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Micro-ondas, cafeteira e liquidificador."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O limite de potência simultânea é 127×25=3175 W. O primeiro trio soma 3750 W, equivalente a cerca de 29,5 A. Os outros trios ficam abaixo de 3175 W."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Somar potências antes de comparar correntes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--22",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 22,
+      "code": "22",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quatro moradores consomem cada um 80 L de água quente por dia. O sistema eleva a água de 20 °C a 60 °C. Cada m² recebe 2,016×10⁸ J solares em um mês de 30 dias, com aproveitamento de 50%. Sendo ρ=1 kg/L e c=4,2 J/(g·°C), qual é a área de placas necessária?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dimensionar a área de um coletor solar Quatro moradores consomem cada um 80 L de água quente por dia. O sistema eleva a água de 20 °C a 60 °C. Cada m² recebe 2,016×10⁸ J solares em um mês de 30 dias, com aproveitamento de 50%. Sendo ρ=1 kg/L e c=4,2 J/(g·°C), qual é a área de placas necessária?",
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 6,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 22,
+        "sourcePage": 6,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "E",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "63375cf89d3ff51c70da836c7ce5a97fac14b08a341cb26c29285b9acff945b0",
+            "skill": "Dimensionar a área de um coletor solar"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2 m²"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4 m²"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "6 m²"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "14 m²"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "16 m²"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A energia diária útil deve ser 320.000×4,2×40=53.760.000 J. Em 30 dias a necessidade é 1,6128×10⁹ J. Cada metro quadrado entrega 1,008×10⁸ J úteis no mês."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dividindo as duas quantidades resulta uma área de 16 m²."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Dimensionar a área de um coletor solar",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--23",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 23,
+      "code": "23",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Duas pilhas ideais em série alimentam três lâmpadas ôhmicas idênticas. Com a chave aberta só L₁ e L₂ estão em série. Fechar a chave põe L₃ em paralelo com L₂, mantendo L₁ em série com o conjunto. Qual mudança ocorre?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fechar um ramo em paralelo Duas pilhas ideais em série alimentam três lâmpadas ôhmicas idênticas. Com a chave aberta só L₁ e L₂ estão em série. Fechar a chave põe L₃ em paralelo com L₂, mantendo L₁ em série com o conjunto. Qual mudança ocorre?",
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 7,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 23,
+        "sourcePage": 7,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "A",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "08f4d10dcf91feb626cba03465d4124bdfd4f0619756fa986b99f80017d1440e",
+            "skill": "Fechar um ramo em paralelo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A corrente cresce em duas das lâmpadas."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A de L₁ diminui e a de L₃ cresce."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A de L₃ diminui e a de L₂ não muda."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A de L₁ diminui e a de L₂ cresce."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A de L₁ não muda e a de L₂ diminui."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A resistência total passa de 2R para R+R/2=1,5R. Por isso aumenta a corrente total através de L₁. L₃, antes desligada, também passa a receber corrente. L₂ recebe apenas metade da nova corrente total e sua corrente diminui."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Fechar um ramo em paralelo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 7
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--24",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um cubo homogêneo de aresta 40 cm flutua com a face inferior horizontal a 32 cm abaixo da superfície. Se a água tem densidade 1 g/cm³, determine a densidade do cubo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fração submersa de um cubo Um cubo homogêneo de aresta 40 cm flutua com a face inferior horizontal a 32 cm abaixo da superfície. Se a água tem densidade 1 g/cm³, determine a densidade do cubo.",
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 7,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 24,
+        "sourcePage": 7,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "E",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ed3029bb9efa1221ad09a378b74f70b7591fc523568ca02dc74b69132219c619",
+            "skill": "Fração submersa de um cubo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,20 g/cm³"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,40 g/cm³"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,60 g/cm³"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,70 g/cm³"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,80 g/cm³"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O equilíbrio do empuxo e do peso dá ρcubo/ρágua=Vsub/V. Como a seção horizontal do cubo é constante, essa fração é 32/40=0,80."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Fração submersa de um cubo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 7
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--25",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um portão retangular homogêneo de peso 800 N tem largura 1,60 m e altura 1,80 m. Suas duas dobradiças ficam na mesma vertical, separadas por 1,60 m. Cada uma sustenta verticalmente metade do peso. Quais os módulos das componentes horizontais nas duas dobradiças?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Forças horizontais nas dobradiças Um portão retangular homogêneo de peso 800 N tem largura 1,60 m e altura 1,80 m. Suas duas dobradiças ficam na mesma vertical, separadas por 1,60 m. Cada uma sustenta verticalmente metade do peso. Quais os módulos das componentes horizontais nas duas dobradiças?",
+      "answer": "C",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 7,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 25,
+        "sourcePage": 7,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "C",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "91ef73eab510780fa09824f6e81d578ad9171cf7d60cc5290122baa59e3a5c97",
+            "skill": "Forças horizontais nas dobradiças"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "130 N e 135 N."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "135 N e 135 N."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "400 N e 400 N."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "450 N e 450 N."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "600 N e 650 N."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Não há força horizontal externa além das reações nas dobradiças, logo elas são opostas e têm o mesmo módulo H. O binário deve equilibrar o torque do peso, aplicado a 0,80 m da linha das dobradiças."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Assim H×1,60=800×0,80, de onde H=400 N."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Forças horizontais nas dobradiças",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 7
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--26",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma barra horizontal de peso desprezível gira em torno de O, com OB=3·OA. Em A um fio alinhado com duas cargas, inclinando-se 30° em relação à vertical, transmite a atração entre +Q e −q a distância d. Em B, outro fio aponta para baixo a 60° da vertical. Qual a tração no fio de B para equilibrar a barra? k₀ é a constante elétrica."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Equilíbrio entre uma força elétrica e uma tração Uma barra horizontal de peso desprezível gira em torno de O, com OB=3·OA. Em A um fio alinhado com duas cargas, inclinando-se 30° em relação à vertical, transmite a atração entre +Q e −q a distância d. Em B, outro fio aponta para baixo a 60° da vertical. Qual a tração no fio de B para equilibrar a barra? k₀ é a constante elétrica.",
+      "answer": "C",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 8,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 26,
+        "sourcePage": 8,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "C",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6287a3c5410b4ba1998a9f583e458a0a5164d67d3600df0af4f112c347cf96ea",
+            "skill": "Equilíbrio entre uma força elétrica e uma tração"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "k₀Qq/(2d²)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "k₀Qq/(4d²)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3 k₀Qq/(3d²)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3 k₀Qq/(9d²)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "k₀Qq/d²"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A tração esquerda vale F=k₀Qq/d². Apenas as componentes verticais produzem momento sobre O. Assim F cos 30°·OA=T cos 60°·3OA."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com cos 30°=√3/2 e cos 60°=1/2, resulta T=F√3/3."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Equilíbrio entre uma força elétrica e uma tração",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 8
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--27",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma pessoa de massa 70 kg sustenta uma pilha de telhas por uma corda e polia fixa ideais. Na mão da pessoa, a corda aponta para cima e faz ângulo θ com a horizontal, com cos θ=0,8 e sen θ=0,6. Cada telha tem 2 kg, o atrito estático sola–piso tem coeficiente 1 e g=10 m/s². Quantas telhas podem ser mantidas paradas sem deslizamento?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Força de atrito e polia fixa Uma pessoa de massa 70 kg sustenta uma pilha de telhas por uma corda e polia fixa ideais. Na mão da pessoa, a corda aponta para cima e faz ângulo θ com a horizontal, com cos θ=0,8 e sen θ=0,6. Cada telha tem 2 kg, o atrito estático sola–piso tem coeficiente 1 e g=10 m/s². Quantas telhas podem ser mantidas paradas sem deslizamento?",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 8,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 27,
+        "sourcePage": 8,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "B",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "25b86f6feec8a0854b0195ca474d27caefc9659559b66c7145fc2f7a370246c4",
+            "skill": "Força de atrito e polia fixa"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "30"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "25"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "20"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "16"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "10"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para n telhas a tração é 20n N. A normal sobre a pessoa vale 700−0,6T e o atrito necessário é 0,8T. No limite, 0,8T=700−0,6T, ou T=500 N."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O máximo é 500/20=25 telhas dentro do modelo idealizado da prova."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Força de atrito e polia fixa",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 8
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--28",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 28,
+      "code": "28",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma espira de raio π/4 m e dois fios infinitos coplanares conduzem 1 A. O centro da espira está a 2 m do fio B e a 4 m do fio A, ambos à sua esquerda. Em A a corrente é para baixo; em B, para cima. A corrente da espira é anti-horária. Use μ₀=4π×10⁻⁷ T·m/A. Qual o módulo do campo resultante no centro?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Superposição de campos no centro de uma espira Uma espira de raio π/4 m e dois fios infinitos coplanares conduzem 1 A. O centro da espira está a 2 m do fio B e a 4 m do fio A, ambos à sua esquerda. Em A a corrente é para baixo; em B, para cima. A corrente da espira é anti-horária. Use μ₀=4π×10⁻⁷ T·m/A. Qual o módulo do campo resultante no centro?",
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 8,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 28,
+        "sourcePage": 8,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "D",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "760e25dd9bf99329a2307a475a2ad5db2569bf7cb31fad05310e0247fdce35fb",
+            "skill": "Superposição de campos no centro de uma espira"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3,0×10⁻⁷ T"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4,5×10⁻⁷ T"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "6,5×10⁻⁷ T"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "7,5×10⁻⁷ T"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "8,0×10⁻⁷ T"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A espira produz μ₀i/(2R)=8×10⁻⁷ T para fora do plano. As contribuições dos fios valem μ₀i/(2πr): A produz 0,5×10⁻⁷ para fora e B produz 1×10⁻⁷ para dentro."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma algébrica é (8+0,5−1)×10⁻⁷ T, ou 7,5×10⁻⁷ T."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Superposição de campos no centro de uma espira",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 8
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--29",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 29,
+      "code": "29",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma pequena esfera sai horizontalmente da borda de uma mesa a 5 m/s. Ela cai no chão a 5 m do ponto situado diretamente sob a borda. Sem resistência do ar e com g=10 m/s², qual a rapidez no instante de chegada ao solo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Velocidade ao cair da borda de uma mesa Uma pequena esfera sai horizontalmente da borda de uma mesa a 5 m/s. Ela cai no chão a 5 m do ponto situado diretamente sob a borda. Sem resistência do ar e com g=10 m/s², qual a rapidez no instante de chegada ao solo?",
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 9,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 29,
+        "sourcePage": 9,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "E",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e4b49b2f7932990b77ab4169023e71559aee4c52c1d004aaa2da9c0318786d8d",
+            "skill": "Velocidade ao cair da borda de uma mesa"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4 m/s"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5 m/s"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5√2 m/s"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "6√2 m/s"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5√5 m/s"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O movimento horizontal dura 5/5=1 s. A componente vertical final é 10 m/s para baixo e a horizontal continua 5 m/s. A rapidez é √(10²+5²)=5√5 m/s."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Velocidade ao cair da borda de uma mesa",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 9
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--30",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 30,
+      "code": "30",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma fonte de luz está a 1,33 m de profundidade em água de índice 1,33. Um observador no ar, índice 1, vê a fonte perto da direção normal à superfície. Qual a profundidade aparente?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Profundidade aparente Uma fonte de luz está a 1,33 m de profundidade em água de índice 1,33. Um observador no ar, índice 1, vê a fonte perto da direção normal à superfície. Qual a profundidade aparente?",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 9,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 30,
+        "sourcePage": 9,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "B",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "cf2c70e10d243db11b82ded87e78c3331ed282b34466bd40f39a3b29f00ed54c",
+            "skill": "Profundidade aparente"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,80 m"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,00 m"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,10 m"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,20 m"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,33 m"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para raios próximos à normal, a lei de Snell e a geometria dos triângulos dão haparente/hreal=nar/nágua. Logo haparente=1,33×1/1,33=1 m."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Profundidade aparente",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 9
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--32",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 32,
+      "code": "32",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A peneira de um equipamento industrial oscila segundo x=8cos(8πt), com x em centímetros e t em segundos. Quantos ciclos por segundo realiza?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Reconhecer frequência angular e frequência A peneira de um equipamento industrial oscila segundo x=8cos(8πt), com x em centímetros e t em segundos. Quantos ciclos por segundo realiza?",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 10,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 32,
+        "sourcePage": 10,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "B",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e35c954373423817ea7d996bbcc9f7564468a16363fe5f2a83daa04015071b84",
+            "skill": "Reconhecer frequência angular e frequência"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "8"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "16"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "32"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O coeficiente do tempo é a frequência angular, 8π rad/s. A frequência em ciclos por segundo é ω/(2π)=4 Hz."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Reconhecer frequência angular e frequência",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 10
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--35",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 35,
+      "code": "35",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um exercício de solução ideal, 1,0 mL de HCl aquoso 0,10 mol/L é diluído com 9,0 mL de água, com dissociação completa e volumes aditivos. Qual o pH final?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "pH depois de uma diluição Em um exercício de solução ideal, 1,0 mL de HCl aquoso 0,10 mol/L é diluído com 9,0 mL de água, com dissociação completa e volumes aditivos. Qual o pH final?",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 11,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 35,
+        "sourcePage": 11,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "B",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "4dc45476334022bada476037465f654c591792b224adc63b7f3ed6668396d716",
+            "skill": "pH depois de uma diluição"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,0"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,0"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3,0"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4,0"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5,0"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O volume se multiplica por 10 e a quantidade de ácido permanece a mesma. A concentração de H⁺ fica 0,010 mol/L. Logo pH=−log₁₀(10⁻²)=2."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "pH depois de uma diluição",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 11
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--36",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 36,
+      "code": "36",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o esquema teórico em que sódio metálico e água dão hidróxido de sódio e hidrogênio. Julgue: I. O sódio atua como redutor. II. A soma dos menores coeficientes inteiros da equação é 7. III. Ambos os produtos são substâncias simples. IV. A transformação é um deslocamento. Quais são verdadeiras?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Reconhecer oxidação e deslocamento Considere o esquema teórico em que sódio metálico e água dão hidróxido de sódio e hidrogênio. Julgue: I. O sódio atua como redutor. II. A soma dos menores coeficientes inteiros da equação é 7. III. Ambos os produtos são substâncias simples. IV. A transformação é um deslocamento. Quais são verdadeiras?",
+      "answer": "C",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 11,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 36,
+        "sourcePage": 11,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "C",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ed5a77ab32ad4d48ae23aa9b26520031130d6c2ffc7429f9e7aab6e53cddbb4e",
+            "skill": "Reconhecer oxidação e deslocamento"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Todas."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I, II e III."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I, II e IV."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I, III e IV."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II, III e IV."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O Na passa de número de oxidação 0 a +1 e, por ceder elétrons, é redutor. As proporções estequiométricas mínimas, na ordem Na, H₂O, NaOH, H₂, são 2,2,2,1, com soma 7."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O metal desloca hidrogênio da água, mas NaOH é um composto de três elementos. A terceira proposição é falsa."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Reconhecer oxidação e deslocamento",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 11
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--37",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 37,
+      "code": "37",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na combustão completa de 174,0 g de butano C₄H₁₀, que volume teórico de CO₂ é produzido a 25 °C e 1 atm? Use C=12, H=1 e volume molar de 24,5 L/mol."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volume de dióxido de carbono Na combustão completa de 174,0 g de butano C₄H₁₀, que volume teórico de CO₂ é produzido a 25 °C e 1 atm? Use C=12, H=1 e volume molar de 24,5 L/mol.",
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 11,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 37,
+        "sourcePage": 11,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "D",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "99ca6aae615e0184b33abd9a66c76b3089087a54d4b07e8cc3f36c0d6f530cc9",
+            "skill": "Volume de dióxido de carbono"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1000,4 L"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "198,3 L"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "345,6 L"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "294,0 L"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "701,1 L"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada mol de butano tem 58 g e contém quatro mols de átomos de carbono. A amostra corresponde a 3 mol de butano, dando 12 mol de CO₂ se todo carbono for oxidado. O volume é 12×24,5=294 L."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Volume de dióxido de carbono",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 11
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--38",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 38,
+      "code": "38",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma amostra inicialmente com 100,0 g de bismuto-214 tem meia-vida de 20 minutos. Quanto desse isótopo permanece após uma hora?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Decaimento do bismuto-214 Uma amostra inicialmente com 100,0 g de bismuto-214 tem meia-vida de 20 minutos. Quanto desse isótopo permanece após uma hora?",
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 11,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 38,
+        "sourcePage": 11,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "B",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "24d3334e5844cab7de46c951d6e5b26fba996faab851967c465c8aa089b2eb01",
+            "skill": "Decaimento do bismuto-214"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5,0 g"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "12,5 g"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "33,2 g"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "45,0 g"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "80,5 g"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma hora contém três meias-vidas de 20 min. A massa do isótopo cai na sequência 100→50→25→12,5 g."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Decaimento do bismuto-214",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 11
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--39",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 39,
+      "code": "39",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na idealização de uma questão de galvanoplastia, Cr³⁺ recebe elétrons para se depositar como Cr metálico. Uma corrente de 2 A flui por 96,5 minutos, com eficiência de corrente de 100%. Use F=96.500 C/mol e MCr=52 g/mol. Qual massa se deposita?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Deposição de cromo Na idealização de uma questão de galvanoplastia, Cr³⁺ recebe elétrons para se depositar como Cr metálico. Uma corrente de 2 A flui por 96,5 minutos, com eficiência de corrente de 100%. Use F=96.500 C/mol e MCr=52 g/mol. Qual massa se deposita?",
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 12,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 39,
+        "sourcePage": 12,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "D",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6c54fefc68dc966b017cffb6264f0cbfcec7a8011a9d642d4a4324b5b70bc599",
+            "skill": "Deposição de cromo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,19 g"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,45 g"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,00 g"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,08 g"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5,40 g"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A carga é 2×96,5×60=11.580 C, ou 0,120 mol de elétrons. Como cada Cr³⁺ requer três elétrons, formam-se 0,0400 mol de Cr. Isso equivale a 2,08 g."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Deposição de cromo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 12
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--40",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 40,
+      "code": "40",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto do caderno descreve estanho branco que, no frio, se transforma em material cinzento friável de outra estrutura, ainda constituído por estanho. O enunciado associa também a transformação ao oxigênio do ar. Entre as opções propostas para identificar esse material, qual foi a resposta oficial?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Estanho cinzento ou óxido? O texto do caderno descreve estanho branco que, no frio, se transforma em material cinzento friável de outra estrutura, ainda constituído por estanho. O enunciado associa também a transformação ao oxigênio do ar. Entre as opções propostas para identificar esse material, qual foi a resposta oficial?",
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 12,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 40,
+        "sourcePage": 12,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "E",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "keyDisputed": true,
+        "editorialAnswer": "A transformação alotrópica produz α-Sn; não corresponde integralmente às alternativas.",
+        "editorialReference": "https://calce.umd.edu/tin-pests",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "78b7d94ddbc5f9251953ac848bf2d6258f0a8f0c2b8b1a4a0182e52c3314fe7f",
+            "skill": "Estanho cinzento ou óxido?"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Cloreto de estanho, SnCl₂."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Estanho metálico, Sn⁰."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Óxido de estanho(VI), Sn₂O₃."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Peróxido de estanho, Sn₃O₂."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Óxido de estanho(II), SnO."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A coluna oficial indica E, consistente com uma hipótese de oxidação de Sn a SnO. Entretanto, a desagregação do estanho branco no frio descrita no texto é a transformação alotrópica de β-Sn em α-Sn: a substância cinzenta continua sendo Sn, sem incorporação necessária de oxigênio."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nenhuma opção nomeia exatamente o alótropo cinzento; B preserva o elemento e seu estado de oxidação, mas chama o produto de metálico. Portanto a observação de mudança estrutural não basta para justificar o produto SnO apontado pela banca."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Estanho cinzento ou óxido?",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 12
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--41",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 41,
+      "code": "41",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ainda sobre o trecho do estanho branco que se desfaz no frio, julgue: I. O processo descrito seria exclusivamente físico. II. Haveria oxidação do estanho. III. Haveria síntese. IV. A transformação química descrita entre estanho e oxigênio não envolveria transferência de elétrons. Que par a banca assinalou?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Distinguir alotropia de oxidação Ainda sobre o trecho do estanho branco que se desfaz no frio, julgue: I. O processo descrito seria exclusivamente físico. II. Haveria oxidação do estanho. III. Haveria síntese. IV. A transformação química descrita entre estanho e oxigênio não envolveria transferência de elétrons. Que par a banca assinalou?",
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 12,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 41,
+        "sourcePage": 12,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "A",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "keyDisputed": true,
+        "editorialAnswer": "A transformação alotrópica produz α-Sn; não corresponde integralmente às alternativas.",
+        "editorialReference": "https://calce.umd.edu/tin-pests",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "d8044b369c5ded21bc34602ee3207bf2701ce3c3417b1a15b408d63eb36c0b1c",
+            "skill": "Distinguir alotropia de oxidação"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III e IV."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e IV."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para a hipótese de formação de SnO adotada pela banca em 40, a transformação seria uma síntese com oxidação de Sn(0) a Sn(II), o que leva a II e III."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Essa hipótese deve ser distinguida da mudança alotrópica β-Sn→α-Sn que provoca a chamada peste do estanho no frio. Nessa mudança, o elemento não muda seu número de oxidação e não ocorre síntese de óxido. Nenhuma combinação oferecida corresponde integralmente a essa interpretação da passagem."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Distinguir alotropia de oxidação",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 12
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--42",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 42,
+      "code": "42",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma película escura em prata corresponde a sulfeto de prata. No esquema escolar, a primeira equação descreve a formação dessa película na presença de H₂S e oxigênio. A segunda deve conservar os átomos quando o alumínio reduz a prata do sulfeto. Que alternativa contém o par pretendido?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Formação da pátina da prata Uma película escura em prata corresponde a sulfeto de prata. No esquema escolar, a primeira equação descreve a formação dessa película na presença de H₂S e oxigênio. A segunda deve conservar os átomos quando o alumínio reduz a prata do sulfeto. Que alternativa contém o par pretendido?",
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 13,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 42,
+        "sourcePage": 13,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "A",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a281aeef70af7bcf955e6d077bc42ec32e66fee45a62ae565f27d7f4a7316902",
+            "skill": "Formação da pátina da prata"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4Ag+2H₂S+O₂→2Ag₂S+2H₂O; 3Ag₂S+2Al→6Ag+Al₂S₃."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Formação de Ag₂O seguida de redução do óxido a Ag e Al₂O₃."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Formação de Ag₂S com apenas um H₂S para quatro Ag e etapa que volta a produzir sulfeto de prata."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Formação de sulfato Ag₂SO₄ seguida de uma equação com Al₃S₂."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Formação de sulfito Ag₂SO₃ seguida de produção de AgO e Al₂S₃."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na primeira equação de A, o número de átomos é Ag 4, S 2, H 4 e O 2 em ambos os membros. Na segunda, contam-se Ag 6, S 3 e Al 2. A prata ligada ao sulfeto recupera o estado metálico."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Formação da pátina da prata",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 13
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--43",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 43,
+      "code": "43",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para a célula idealizada Sn²⁺/Sn e Li⁺/Li, os potenciais padrão de redução são −0,14 V e −3,04 V. Julgue: I. Sn cederia elétrons a Li. II. O catodo seria o eletrodo de Sn. III. A equação global seria 2Li+Sn²⁺→Sn+2Li⁺. IV. Sn seria oxidado. V. A tensão padrão teórica seria 2,90 V. Quais valem pelos dados fornecidos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Potencial teórico de uma célula Para a célula idealizada Sn²⁺/Sn e Li⁺/Li, os potenciais padrão de redução são −0,14 V e −3,04 V. Julgue: I. Sn cederia elétrons a Li. II. O catodo seria o eletrodo de Sn. III. A equação global seria 2Li+Sn²⁺→Sn+2Li⁺. IV. Sn seria oxidado. V. A tensão padrão teórica seria 2,90 V. Quais valem pelos dados fornecidos?",
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 13,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 43,
+        "sourcePage": 13,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "E",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "d159467efe63aaa33aa0ba70d03b85e5b35f739a0b6a9c3a8b42278c3a0371cb",
+            "skill": "Potencial teórico de uma célula"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I, II e IV."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I, III e V."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I, IV e V."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II, III e IV."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II, III e V."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No modelo baseado nos potenciais, Li se oxida e Sn²⁺ se reduz no catodo. Somando as duas semirreações com os elétrons cancelados, chega-se à equação de III. A tensão padrão é −0,14−(−3,04)=+2,90 V."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Potencial teórico de uma célula",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 13
+      }
+    },
+    {
+      "sourceKey": "espcex-2013-1o-dia-modelo-a--44",
+      "examSourceKey": "espcex-2013-1o-dia-modelo-a",
+      "number": 44,
+      "code": "44",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A estrutura da para-benzoquinona apresenta anel de seis carbonos, duas carbonilas opostas nas posições 1 e 4 e ligações duplas C=C nas posições 2 e 5. Julgue: I. Pode ser nomeada ciclo-hexa-2,5-dien-1,4-diona. II. Sua fórmula é C₆H₄O₂. III. Ela é um fenol. Quais afirmações estão corretas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Identificar uma quinona A estrutura da para-benzoquinona apresenta anel de seis carbonos, duas carbonilas opostas nas posições 1 e 4 e ligações duplas C=C nas posições 2 e 5. Julgue: I. Pode ser nomeada ciclo-hexa-2,5-dien-1,4-diona. II. Sua fórmula é C₆H₄O₂. III. Ela é um fenol. Quais afirmações estão corretas?",
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+      "page": 14,
+      "metadata": {
+        "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+        "sourceMember": "2013/Mod_A_normal.pdf",
+        "answerMember": "2013/gabarito_Primeiro_Dia.pdf",
+        "originalNumber": 44,
+        "sourcePage": 14,
+        "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "originalAnswer": "D",
+        "model": "A",
+        "edition": 2013,
+        "wording": "Redação própria preservando dados e posições das alternativas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "d3883076c8e96dc90145de0c0e000c42570c1316586298501c0e68aff6d64654",
+            "skill": "Identificar uma quinona"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As duas carbonilas fornecem o sufixo diona, e as duas duplas entre carbonos justificam dien. Os quatro carbonos fora das carbonilas têm um H cada, resultando C₆H₄O₂."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Não existe hidroxila ligada diretamente a carbono aromático, característica do fenol. Portanto III é falsa."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "title": "Identificar uma quinona",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "EsPCEx",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2013.rar",
+        "sourcePage": 14
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+button:not(:disabled) {
+  cursor: pointer;
+  box-shadow: 0 2px 0 #a5bad6;
+}
+:is(button, summary, a):focus-visible {
+  outline: 2px solid #375dab;
+  outline-offset: 3px;
+}
+button:not(:disabled):active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 0 #8ca8ca;
+}
+.foldBody {
+  display: flow-root;
+  min-height: 0;
+}
+.downloads li[data-leaving] {
+  overflow: clip;
+  pointer-events: none;
+}
+@media (hover: hover) {
+  button:not(:disabled):hover {
+    background-color: #dae7fa;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  button,
+  summary,
+  a {
+    transition:
+      box-shadow 140ms ease,
+      outline-offset 130ms ease,
+      background-color 160ms ease,
+      transform 120ms ease;
+  }
+  [role="status"] > span:not(:empty) {
+    display: inline-block;
+    animation: offline-feedback 190ms ease-out both;
+  }
+  @keyframes offline-feedback {
+    from {
+      opacity: 0;
+      transform: translateY(3px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

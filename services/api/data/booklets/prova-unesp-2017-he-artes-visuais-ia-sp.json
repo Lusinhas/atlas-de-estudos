@@ -1,0 +1,343 @@
+{
+  "exam": {
+    "sourceKey": "prova-unesp-2017-he-artes-visuais-ia-sp",
+    "institutionSlug": "unesp",
+    "year": 2017,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Visuais · IA/São Paulo",
+    "kind": "vestibular",
+    "title": "Unesp · 2017 · Habilidades específicas · Artes Visuais · IA/São Paulo",
+    "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-visuais-2017.pdf",
+    "answerUrl": null,
+    "questionCount": 4,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "unesp-2017-he-artes-visuais-ia-sp",
+      "label": "Habilidades específicas · Artes Visuais · IA/São Paulo",
+      "wholeOnly": false,
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "applicationDate": "2016-12-13",
+      "course": "Bacharelado e Licenciatura em Artes Visuais",
+      "campus": "Instituto de Artes, São Paulo",
+      "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "sourceIndexUrl": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "officialDocument": "Caderno 011 de Artes Visuais",
+      "sourceSha256": "9e9b08b6d9b2205acedd7f2209dd5ae2719f3919950537a091078e5114e7adcd",
+      "pageCount": 5,
+      "coverage": "Todas as questões deste caderno; obras, imagens, excertos e matrizes visuais identificados por página no PDF.",
+      "answerProvenance": "Resoluções e exemplos de trabalho elaborados pelo Atlas, sem simular espelho de correção da banca."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unesp-2017-he-artes-visuais-ia-sp--1",
+      "examSourceKey": "prova-unesp-2017-he-artes-visuais-ia-sp",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique qual das imagens A–E corresponde a cada um dos cinco artistas da coluna da direita."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Consulte as reproduções na página 2 do PDF. Ordem dos autores: Ismael Nery, Anita Malfatti, Laetitia Renault, Iberê Camargo, Tarsila do Amaral."
+        }
+      ],
+      "choices": [],
+      "answer": "C, E, A, B, D.",
+      "page": 2,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-visuais-2017.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2016-12-13",
+        "edition": 2017,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "01",
+        "sourcePage": 2,
+        "printedPage": 3,
+        "topic": "Autorretratos brasileiros",
+        "openResponse": false,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Associação ou identificação editorial baseada na página de prova; sem chave oficial publicada.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Autorretratos brasileiros Identifique qual das imagens A–E corresponde a cada um dos cinco artistas da coluna da direita.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O corpo repartido em planos de C corresponde a Ismael Nery. O rosto frontal com cabelo curto e a mancha amarela em E é de Anita Malfatti. A é o autorretrato de Laetitia Renault no ateliê, com outras imagens na parede."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A cabeça construída por riscos densos em B remete à pintura de Iberê Camargo. D se identifica pelos brincos longos, contorno isolado e fundo claro do autorretrato de Tarsila."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Autorretratos brasileiros",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2017-he-artes-visuais-ia-sp--2",
+      "examSourceKey": "prova-unesp-2017-he-artes-visuais-ia-sp",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Descreva e comente um autorretrato em pintura que você tenha visto e apreciado. A banca exclui as obras reproduzidas nesta prova."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": "Resposta aberta. Exemplo: Autorretrato com orelha enfaixada, de Vincent van Gogh.",
+      "page": 3,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-visuais-2017.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2016-12-13",
+        "edition": 2017,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "02",
+        "sourcePage": 3,
+        "printedPage": 4,
+        "topic": "Comentar um autorretrato",
+        "openResponse": true,
+        "sourceMaterialRequired": false,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Comentar um autorretrato Descreva e comente um autorretrato em pintura que você tenha visto e apreciado. A banca exclui as obras reproduzidas nesta prova.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O gorro e o casaco criam uma massa escura em torno da faixa clara que recobre parte do rosto. Ao fundo, uma gravura japonesa e um cavalete situam o pintor junto aos objetos de seu trabalho. O que me chama a atenção é o contraste entre a marca visível do ferimento e a postura contida: a expressão se constrói por cor, enquadramento e cenário, além dos traços do rosto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Comentar um autorretrato",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2017-he-artes-visuais-ia-sp--3",
+      "examSourceKey": "prova-unesp-2017-he-artes-visuais-ia-sp",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe um autorretrato sem alegorias, com material preto e branco."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": "Produção gráfica aberta em preto e branco.",
+      "page": 4,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-visuais-2017.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2016-12-13",
+        "edition": 2017,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "03",
+        "sourcePage": 4,
+        "printedPage": 5,
+        "topic": "Autorretrato sem alegoria",
+        "openResponse": true,
+        "sourceMaterialRequired": false,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Autorretrato sem alegoria Desenhe um autorretrato sem alegorias, com material preto e branco.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Observe no espelho a inclinação da cabeça, a altura relativa dos olhos e as assimetrias da boca. Registre primeiro o eixo central e as sombras mais amplas, comparando a forma clara da testa com a sombra da órbita."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para sustentar a ausência de alegoria, concentre as escolhas em pose, luz e fisionomia observadas. Não é necessário acrescentar um objeto que represente uma virtude ou uma profissão."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Autorretrato sem alegoria",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2017-he-artes-visuais-ia-sp--4",
+      "examSourceKey": "prova-unesp-2017-he-artes-visuais-ia-sp",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Faça um autorretrato com alegorias e com material colorido."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": "Produção gráfica aberta em cores.",
+      "page": 5,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-visuais-2017.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2016-12-13",
+        "edition": 2017,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "04",
+        "sourcePage": 5,
+        "printedPage": 6,
+        "topic": "Autorretrato alegórico",
+        "openResponse": true,
+        "sourceMaterialRequired": false,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Autorretrato alegórico Faça um autorretrato com alegorias e com material colorido.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um exemplo pode conservar o perfil da pessoa e transformar seu cabelo numa rede de caminhos que mudam de cor ao encontrar portas. Os caminhos podem representar escolhas e as portas, acontecimentos que alteram a direção do percurso."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Repita uma cor do rosto nas portas para integrar a alegoria ao autorretrato; evite que os símbolos formem uma ilustração solta ao lado de um rosto genérico."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Autorretrato alegórico",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

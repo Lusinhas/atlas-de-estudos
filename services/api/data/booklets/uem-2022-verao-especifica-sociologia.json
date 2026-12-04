@@ -1,0 +1,1715 @@
+{
+  "exam": {
+    "sourceKey": "uem-2022-verao-especifica-sociologia",
+    "institutionSlug": "uem",
+    "year": 2022,
+    "phase": "Prova única",
+    "booklet": "Verão · Conhecimentos específicos · Sociologia",
+    "title": "UEM · 2022 · Conhecimentos específicos · Sociologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "totalOriginal": 50,
+      "includedNumbers": [41, 42, 43, 44, 45, 46, 47, 48, 49, 50],
+      "questionCount": 10,
+      "nativeCoverage": "Bloco integral de uma disciplina de conhecimentos específicos, com 10 números próprios e posições conforme o curso. Não constitui prova de 50 questões sozinho.",
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito definitivo da CVU",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+      "sourceSha256": "e0a7e6be2b6fe70221d5377bb8ef0bc96a3e2e25f677a04755fb88136a797b2d",
+      "coverage": "Bloco integral de uma disciplina de conhecimentos específicos, com 10 números próprios e posições conforme o curso. Não constitui prova de 50 questões sozinho.",
+      "courseManual": "https://www.vestibular.uem.br/manuais/manual_candidato_30.pdf#page=24",
+      "sectionSize": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--41",
+      "examSourceKey": "uem-2022-verao-especifica-sociologia",
+      "number": 41,
+      "code": "41",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare as formas de solidariedade e sua relação com a especialização. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Durkheim distingue solidariedade mecânica e orgânica ao examinar o trabalho social."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A solidariedade mecânica decorreria da especialização industrial avançada."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A diferenciação das funções torna as pessoas mutuamente dependentes."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Na solidariedade orgânica, as pessoas atendem a necessidades recorrendo à produção alheia."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A consciência coletiva exerce coerção especialmente intensa onde predomina a solidariedade mecânica."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Divisão social do trabalho em Durkheim Compare as formas de solidariedade e sua relação com a especialização. Durkheim distingue solidariedade mecânica e orgânica ao examinar o trabalho social. A solidariedade mecânica decorreria da especialização industrial avançada. A diferenciação das funções torna as pessoas mutuamente dependentes. Na solidariedade orgânica, as pessoas atendem a necessidades recorrendo à produção alheia. A consciência coletiva exerce coerção especialmente intensa onde predomina a solidariedade mecânica.",
+      "answer": "29 (01 + 04 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 42,
+      "metadata": {
+        "originalNumber": 41,
+        "originalFormat": "Somatória",
+        "sourcePage": 42,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "04", "08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Divisão social do trabalho em Durkheim",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A distinção descreve modos diferentes de integração entre os membros da sociedade."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Ela se apoia na semelhança das atividades e crenças; a diferenciação intensa caracteriza a orgânica."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Quem exerce só parte das funções sociais precisa dos bens e serviços produzidos por outros."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A complementaridade das funções conecta trabalhadores e instituições."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Normas e crenças compartilhadas alcançam amplas dimensões da conduta individual."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--42",
+      "examSourceKey": "uem-2022-verao-especifica-sociologia",
+      "number": 42,
+      "code": "42",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Distinga os mecanismos que produzem exclusão. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A segregação reforça desvantagens ao impor fronteiras sociais ou espaciais."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Estereótipos depreciativos podem fundamentar preconceitos contra indivíduos ou grupos."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O racismo reúne classificações ideológicas, preconceitos e práticas de discriminação e exclusão."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As doutrinas apresentadas no passado como racismo científico teriam sido pouco influentes no Brasil."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O etnocentrismo pode favorecer preconceito, discriminação e segregação."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Preconceito, discriminação e segregação Distinga os mecanismos que produzem exclusão. A segregação reforça desvantagens ao impor fronteiras sociais ou espaciais. Estereótipos depreciativos podem fundamentar preconceitos contra indivíduos ou grupos. O racismo reúne classificações ideológicas, preconceitos e práticas de discriminação e exclusão. As doutrinas apresentadas no passado como racismo científico teriam sido pouco influentes no Brasil. O etnocentrismo pode favorecer preconceito, discriminação e segregação.",
+      "answer": "23 (01 + 02 + 04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 42,
+      "metadata": {
+        "originalNumber": 42,
+        "originalFormat": "Somatória",
+        "sourcePage": 42,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "04", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Preconceito, discriminação e segregação",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Separar grupos em bairros, escolas ou posições pode restringir o acesso a recursos."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O julgamento é aplicado a pessoas antes de considerar sua experiência singular."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A hierarquização racial pode organizar tanto condutas individuais como instituições."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Teorias racialistas e ideais de branqueamento influenciaram intelectuais e políticas brasileiras."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Ao tornar sua própria cultura padrão universal, um grupo pode inferiorizar outros modos de vida."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--43",
+      "examSourceKey": "uem-2022-verao-especifica-sociologia",
+      "number": 43,
+      "code": "43",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o tipo de explicação formulado por Max Weber. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A valorização religiosa do trabalho e da vida sóbria favoreceu poupança e investimento."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A vocação para o trabalho derivaria do regime de servidão por determinação exclusiva da economia."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Disciplina religiosa e comportamento econômico podem ter afinidade na contenção de impulsos."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A sociologia compreensiva investiga motivos e sentidos atribuídos pelos agentes às suas ações."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A explicação do capitalismo ocidental poderia ser generalizada sem mudanças a toda formação econômica."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ética religiosa e conduta econômica Considere o tipo de explicação formulado por Max Weber. A valorização religiosa do trabalho e da vida sóbria favoreceu poupança e investimento. A vocação para o trabalho derivaria do regime de servidão por determinação exclusiva da economia. Disciplina religiosa e comportamento econômico podem ter afinidade na contenção de impulsos. A sociologia compreensiva investiga motivos e sentidos atribuídos pelos agentes às suas ações. A explicação do capitalismo ocidental poderia ser generalizada sem mudanças a toda formação econômica.",
+      "answer": "13 (01 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 42,
+      "metadata": {
+        "originalNumber": 43,
+        "originalFormat": "Somatória",
+        "sourcePage": 42,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "04", "08"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "composição artística com critérios",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ética religiosa e conduta econômica",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Na interpretação weberiana, a ascese limitava o consumo e a conduta metódica podia ser lida como sinal de eleição."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Weber investiga sentidos religiosos e suas relações históricas com a conduta econômica."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O autocontrole e a regularidade podiam organizar tanto a vida devocional quanto o trabalho."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Essa abordagem ajuda a relacionar crenças a escolhas sem reduzir uma esfera à outra."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. As conexões de sentido e as condições históricas devem ser reconstruídas em cada caso."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--44",
+      "examSourceKey": "uem-2022-verao-especifica-sociologia",
+      "number": 44,
+      "code": "44",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine como cada perspectiva avalia costumes de diferentes sociedades. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O etnocentrismo afirmaria por definição a igualdade entre todas as culturas."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O relativismo procura compreender uma prática à luz dos critérios da cultura de que participa."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O reconhecimento da diversidade integra a perspectiva relativista."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O relativismo implicaria que nenhuma cultura abriga preconceitos ou discriminação."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O etnocentrismo provaria que preconceito e discriminação não guardam relação."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Etnocentrismo e relativismo cultural Examine como cada perspectiva avalia costumes de diferentes sociedades. O etnocentrismo afirmaria por definição a igualdade entre todas as culturas. O relativismo procura compreender uma prática à luz dos critérios da cultura de que participa. O reconhecimento da diversidade integra a perspectiva relativista. O relativismo implicaria que nenhuma cultura abriga preconceitos ou discriminação. O etnocentrismo provaria que preconceito e discriminação não guardam relação.",
+      "answer": "06 (02 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 42,
+      "metadata": {
+        "originalNumber": 44,
+        "originalFormat": "Somatória",
+        "sourcePage": 42,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["02", "04"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Etnocentrismo e relativismo cultural",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Usa os padrões da própria cultura como referência para julgar as demais."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O procedimento evita impor de saída uma escala de valor externa."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Diferenças tornam-se objeto de compreensão contextual em vez de simples sinal de inferioridade."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Interpretar práticas em contexto não elimina conflitos, desigualdades ou exclusões."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Ele pode sustentar juízos depreciativos que fundamentam tratamentos desiguais."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--45",
+      "examSourceKey": "uem-2022-verao-especifica-sociologia",
+      "number": 45,
+      "code": "45",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Avalie as teses da abordagem crítica sobre produção, meios e circulação cultural. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Empresas vinculadas aos grupos economicamente dominantes participam da produção da cultura de massa."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os meios de massa podem difundir valores das classes dominantes para públicos amplos."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Cultura de massa e comunicação de massa designam coisas distintas."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Cinema, rádio, televisão e imprensa são suportes de circulação da cultura de massa."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A cultura de massa seria produzida fora da indústria cultural."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Indústria cultural e meios de massa Avalie as teses da abordagem crítica sobre produção, meios e circulação cultural. Empresas vinculadas aos grupos economicamente dominantes participam da produção da cultura de massa. Os meios de massa podem difundir valores das classes dominantes para públicos amplos. Cultura de massa e comunicação de massa designam coisas distintas. Cinema, rádio, televisão e imprensa são suportes de circulação da cultura de massa. A cultura de massa seria produzida fora da indústria cultural.",
+      "answer": "15 (01 + 02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 43,
+      "metadata": {
+        "originalNumber": 45,
+        "originalFormat": "Somatória",
+        "sourcePage": 43,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "04", "08"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Indústria cultural e meios de massa",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Capital, infraestrutura e controle da distribuição condicionam quais produtos chegam a grandes públicos."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A concentração dos canais amplia a circulação desses valores, sem garantir adesão automática do público."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Uma expressão trata dos produtos e práticas culturais; a outra, das formas de transmissão a grandes públicos."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Esses meios possibilitam reprodução e distribuição em escala ampla."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Na abordagem crítica, sua produção padronizada e mercantil faz parte da própria indústria cultural."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--46",
+      "examSourceKey": "uem-2022-verao-especifica-sociologia",
+      "number": 46,
+      "code": "46",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Julgue os marcos do modelo de ondas adotado pela questão, considerando as exclusões eleitorais em cada período. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A extensão do sufrágio à maioria dos homens brancos adultos nos EUA do século XIX é um marco da primeira onda."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A expansão do fascismo, do nazismo e de regimes militaristas nas décadas de 1920 a 1940 marcou uma reversão da primeira onda."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A derrota do Eixo e a descolonização contribuíram para uma segunda onda a partir da década de 1940."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A terceira onda começou nos anos 1970 e alcançou países latino-americanos em saída de ditaduras."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Argentina, Colômbia, Chile e Uruguai são incluídos na primeira onda segundo a ampliação da participação eleitoral masculina."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ondas históricas de democratização Julgue os marcos do modelo de ondas adotado pela questão, considerando as exclusões eleitorais em cada período. A extensão do sufrágio à maioria dos homens brancos adultos nos EUA do século XIX é um marco da primeira onda. A expansão do fascismo, do nazismo e de regimes militaristas nas décadas de 1920 a 1940 marcou uma reversão da primeira onda. A derrota do Eixo e a descolonização contribuíram para uma segunda onda a partir da década de 1940. A terceira onda começou nos anos 1970 e alcançou países latino-americanos em saída de ditaduras. Argentina, Colômbia, Chile e Uruguai são incluídos na primeira onda segundo a ampliação da participação eleitoral masculina.",
+      "answer": "31 (01 + 02 + 04 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 43,
+      "metadata": {
+        "originalNumber": 46,
+        "originalFormat": "Somatória",
+        "sourcePage": 43,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "04", "08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ondas históricas de democratização",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O critério histórico registra a ampliação entre homens brancos; mulheres e numerosos outros grupos continuavam excluídos."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A concentração autoritária de poder reverteu experiências de competição política."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Reconstruções institucionais e processos de independência criaram novas experiências eleitorais."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O ciclo inclui transições com calendários nacionais diferentes e se prolonga para além daquela década."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A classificação adota um critério histórico de inclusão parcial; não significa sufrágio universal pleno."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--47",
+      "examSourceKey": "uem-2022-verao-especifica-sociologia",
+      "number": 47,
+      "code": "47",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare os novos movimentos com partidos, grupos de pressão e ações momentâneas. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Eles surgiriam sempre no mesmo contexto e apenas do conflito entre classes econômicas."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Mobilizam grupos distintos em torno de demandas diversificadas."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Podem organizar-se fora das instituições partidárias de representação."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Sua função se limitaria a defender interesses privados perante as elites do Executivo e do Legislativo."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Seriam necessariamente espontâneos e teriam duração curta."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Novos movimentos sociais Compare os novos movimentos com partidos, grupos de pressão e ações momentâneas. Eles surgiriam sempre no mesmo contexto e apenas do conflito entre classes econômicas. Mobilizam grupos distintos em torno de demandas diversificadas. Podem organizar-se fora das instituições partidárias de representação. Sua função se limitaria a defender interesses privados perante as elites do Executivo e do Legislativo. Seriam necessariamente espontâneos e teriam duração curta.",
+      "answer": "06 (02 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 43,
+      "metadata": {
+        "originalNumber": 47,
+        "originalFormat": "Somatória",
+        "sourcePage": 43,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["02", "04"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Novos movimentos sociais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Suas pautas abrangem também identidades, ambiente, gênero e direitos."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As bases sociais e os problemas públicos não se reduzem à posição ocupada na produção."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Associações, coletivos e redes permitem formas próprias de mobilização."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Tal descrição aproxima-se de um grupo de pressão e não abrange a ação coletiva pública desses movimentos."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Há movimentos com organização prévia, longa trajetória e ação continuada."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--48",
+      "examSourceKey": "uem-2022-verao-especifica-sociologia",
+      "number": 48,
+      "code": "48",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Avalie a leitura da desigualdade brasileira no recorte histórico adotado pela banca. Rankings e picos dependem da série, da renda medida e dos países comparados. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "No começo do século XXI, o Brasil aparece na pior posição no recorte latino-americano usado pela questão."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O ano de 1976, durante a ditadura, é apontado como pico de desigualdade nessa série."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Desde a década de 1990 observa-se uma redução lenta em parte da série analisada."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Nas décadas de 1950 e 1960 teria havido uma redução acentuada da desigualdade."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O índice só poderia usar salário formal individual e por isso superestimaria necessariamente a desigualdade."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Séries históricas do índice de Gini Avalie a leitura da desigualdade brasileira no recorte histórico adotado pela banca. Rankings e picos dependem da série, da renda medida e dos países comparados. No começo do século XXI, o Brasil aparece na pior posição no recorte latino-americano usado pela questão. O ano de 1976, durante a ditadura, é apontado como pico de desigualdade nessa série. Desde a década de 1990 observa-se uma redução lenta em parte da série analisada. Nas décadas de 1950 e 1960 teria havido uma redução acentuada da desigualdade. O índice só poderia usar salário formal individual e por isso superestimaria necessariamente a desigualdade.",
+      "answer": "07 (01 + 02 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 43,
+      "metadata": {
+        "originalNumber": 48,
+        "originalFormat": "Somatória",
+        "sourcePage": 43,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "04"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Séries históricas do índice de Gini",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A comparação indica concentração elevada de renda. O posto não deve ser transportado para outro ano ou base de dados."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A proposição descreve um ponto da série histórica considerada pela banca; o coeficiente não contém, por definição, uma data de máximo."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Queda do Gini indica distribuição relativamente menos concentrada, mesmo quando a desigualdade continua elevada."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Essa leitura não corresponde à concentração destacada para o período na questão."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O Gini pode ser calculado sobre várias distribuições; o efeito de uma omissão depende da informação excluída."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--49",
+      "examSourceKey": "uem-2022-verao-especifica-sociologia",
+      "number": 49,
+      "code": "49",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione cada autor ao modo como investiga as formas de vida coletiva. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Elias rejeita separar indivíduo e sociedade como realidades independentes."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Durkheim, Marx e Weber oferecem três matrizes clássicas para tratar essa relação."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Durkheim destaca como a sociedade condiciona as condutas individuais."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Weber parte das ações dotadas de sentido pelos indivíduos para compreender relações e instituições."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Marx dispensaria condições históricas e materiais ao estudar o indivíduo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Indivíduo e sociedade nos clássicos Relacione cada autor ao modo como investiga as formas de vida coletiva. Elias rejeita separar indivíduo e sociedade como realidades independentes. Durkheim, Marx e Weber oferecem três matrizes clássicas para tratar essa relação. Durkheim destaca como a sociedade condiciona as condutas individuais. Weber parte das ações dotadas de sentido pelos indivíduos para compreender relações e instituições. Marx dispensaria condições históricas e materiais ao estudar o indivíduo.",
+      "answer": "15 (01 + 02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 43,
+      "metadata": {
+        "originalNumber": 49,
+        "originalFormat": "Somatória",
+        "sourcePage": 43,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "04", "08"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Indivíduo e sociedade nos clássicos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As relações de interdependência formam configurações nas quais se constituem os indivíduos."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Cada uma privilegia problemas e conceitos distintos, como fatos sociais, relações de produção e ação social."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os fatos sociais são exteriores aos indivíduos e exercem coerção."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As orientações recíprocas ajudam a explicar como padrões coletivos se formam."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Relações de trabalho e de produção historicamente determinadas são centrais em sua análise."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--50",
+      "examSourceKey": "uem-2022-verao-especifica-sociologia",
+      "number": 50,
+      "code": "50",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine o critério de ação social e o papel analítico dos tipos ideais. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Uma ação é social quando seu sentido se orienta pela conduta de outras pessoas."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Weber construiu uma tipologia para analisar orientações da ação."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As ações empíricas corresponderiam integralmente aos tipos puros."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A ação tradicional caracterizar-se-ia pelo cálculo de meios eficientes para um fim."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A ação afetiva é orientada por emoções ou estados de ânimo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tipos de ação social em Weber Examine o critério de ação social e o papel analítico dos tipos ideais. Uma ação é social quando seu sentido se orienta pela conduta de outras pessoas. Weber construiu uma tipologia para analisar orientações da ação. As ações empíricas corresponderiam integralmente aos tipos puros. A ação tradicional caracterizar-se-ia pelo cálculo de meios eficientes para um fim. A ação afetiva é orientada por emoções ou estados de ânimo.",
+      "answer": "19 (01 + 02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 43,
+      "metadata": {
+        "originalNumber": 50,
+        "originalFormat": "Somatória",
+        "sourcePage": 43,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tipos de ação social em Weber",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Ela pode considerar atos passados, presentes ou esperados, sem exigir contato físico."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Distinguem-se ação tradicional, afetiva e racional com relação a valores ou fins."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. São instrumentos de análise; em situações concretas motivações diferentes podem coexistir."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Esse cálculo caracteriza a ação racional com relação a fins; a tradicional se guia pelo hábito."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O impulso emocional a diferencia do costume e do cálculo deliberado."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

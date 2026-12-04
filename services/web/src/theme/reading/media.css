@@ -1,0 +1,21 @@
+.tableScroll,
+.equation,
+.katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.tableScroll table {
+  border-collapse: collapse;
+  font-size: 0.94em;
+}
+.tableScroll :is(th, td) {
+  padding: 0.6rem 0.85rem;
+  border: 1px solid #afbeda;
+  text-align: left;
+}
+.tableScroll th {
+  background: #e0ecff;
+}
+.equation {
+  padding: 0.6rem;
+}

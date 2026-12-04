@@ -1,0 +1,79 @@
+.lessonSolution .reasoningBody {
+  padding: 0.28rem 0.08rem 0;
+  border: 0;
+  background: transparent;
+  color: #2b3e57;
+  font: 440 1em / 1.65 var(--book-face);
+}
+.lessonPage .lessonAnnotation.success:has(> strong) {
+  display: block;
+}
+.lessonPage .lessonAnnotation.success > strong {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.38rem;
+  color: #265d50;
+  font-size: 0.93em;
+  font-weight: 720;
+}
+.lessonPage .lessonAnnotation.success > strong svg {
+  margin: 0;
+  color: currentColor;
+}
+.lessonPage .lessonAnnotation.success p {
+  font-weight: 475;
+  line-height: 1.62;
+}
+.lessonPage .lessonAnnotation.success > strong + p {
+  margin-inline-start: calc(17px + 0.4rem);
+}
+
+.lessonPage :is(.reasoningBody, .lessonChapter.example) .material > ol {
+  margin-block: 0;
+  padding-inline-start: 1.65em;
+  list-style: decimal outside;
+}
+.lessonPage :is(.reasoningBody, .lessonChapter.example) .material > ol > li {
+  margin-block: 0;
+  padding-inline-start: 0.32em;
+}
+.lessonPage :is(.reasoningBody, .lessonChapter.example) .material > ol > li::marker {
+  color: #3e648a;
+  font-weight: 680;
+  font-variant-numeric: tabular-nums;
+}
+.lessonPage .lessonSolution .reasoningBody .material > ol > li + li {
+  margin-block-start: 0.72em;
+}
+
+.lessonPage :is(.reasoningBody, .lessonChapter.example) .lessonAnnotation.success {
+  --accent: #286455;
+  grid-template-columns: 1.3em minmax(0, 1fr);
+  gap: 0.65em;
+  padding: 0.85em 1em;
+  border: 1px solid #bfd6d1;
+  border-radius: 11px;
+  background: #f2f8f7;
+  color: #244c46;
+}
+
+:is(.lessonAnnotation.success, .studyResult) .answerClasses {
+  display: grid;
+  margin: 0.45rem 0;
+  gap: 0.3rem;
+}
+.answerClasses > div {
+  display: grid;
+  grid-template-columns: 1.7rem minmax(0, 1fr);
+  gap: 0.45rem;
+  align-items: baseline;
+}
+.answerClasses dt {
+  color: #235e50;
+  text-align: center;
+  font-weight: 690;
+}
+.answerClasses dd {
+  margin: 0;
+}

@@ -1,0 +1,854 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2015-exame-discursivo-frances",
+    "institutionSlug": "uerj",
+    "year": 2015,
+    "phase": "2ª fase",
+    "booklet": "Francês",
+    "title": "UERJ 2015 · Exame Discursivo · Francês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Questões 01–10 da prova específica de Francês (integral).",
+      "sectionPages": [9, 15],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2015-discursivo-frances-01",
+      "examSourceKey": "uerj-2015-exame-discursivo-frances",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual diferença há entre o il que acompanha convenir e o il da segunda ocorrência?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto biográfico sobre Alain Robbe-Grillet. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 1 e trechos destacados, página 10.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "Dois empregos de il Qual diferença há entre o il que acompanha convenir e o il da segunda ocorrência?",
+      "answer": "No primeiro caso é o sujeito gramatical de uma construção impessoal. No segundo, o pronome retoma Alain Robbe-Grillet.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 10,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Dois empregos de il",
+        "originalNumber": 1,
+        "edition": 2015,
+        "sourcePage": 10,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Dois empregos de il",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Só na segunda frase se pode substituir o pronome pelo nome do escritor mantendo o mesmo papel referencial."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-frances-02",
+      "examSourceKey": "uerj-2015-exame-discursivo-frances",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O que Robbe-Grillet pretendia fazer profissionalmente? Como os editores reagiram ao primeiro livro e qual justificativa surgiu?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto biográfico sobre Alain Robbe-Grillet. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 10.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "A estreia de um escritor O que Robbe-Grillet pretendia fazer profissionalmente? Como os editores reagiram ao primeiro livro e qual justificativa surgiu?",
+      "answer": "Queria dedicar-se a escrever livros. Editores parisienses recusaram o primeiro; na avaliação atribuída a Gallimard, faltava público para aquela escrita.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 10,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A estreia de um escritor",
+        "originalNumber": 2,
+        "edition": 2015,
+        "sourcePage": 10,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A estreia de um escritor",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Distinga a decisão do autor sobre sua carreira da previsão comercial feita pelos editores."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-frances-03",
+      "examSourceKey": "uerj-2015-exame-discursivo-frances",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que palavras ou expressões do texto, em francês, identificam o gênero, a função editorial, a editora e o objetivo de aproximar-se dos leitores?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto biográfico sobre Alain Robbe-Grillet. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 11.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=11",
+          "page": 11
+        }
+      ],
+      "searchText": "Uma trajetória literária Que palavras ou expressões do texto, em francês, identificam o gênero, a função editorial, a editora e o objetivo de aproximar-se dos leitores?",
+      "answer": "“Récit”, “conseiller littéraire”, “éditions de Minuit” e, para o objetivo, “mieux comprendre son texte” ou “constituer un véritable public”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 11,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma trajetória literária",
+        "originalNumber": 3,
+        "edition": 2015,
+        "sourcePage": 11,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma trajetória literária",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Relacione cada expressão ao tipo de informação pedido; nome de instituição e cargo não são intercambiáveis."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-frances-04",
+      "examSourceKey": "uerj-2015-exame-discursivo-frances",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que projeto o boato atribui ao escritor? Dê um efeito favorável e um desfavorável dessa fama."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto biográfico sobre Alain Robbe-Grillet. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 11.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=11",
+          "page": 11
+        }
+      ],
+      "searchText": "Uma reputação de dupla face Que projeto o boato atribui ao escritor? Dê um efeito favorável e um desfavorável dessa fama.",
+      "answer": "Eliminar a presença humana de seus textos. O boato torna conhecido o nome Robbe-Grillet, mas pode afastar leitores potenciais.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 11,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma reputação de dupla face",
+        "originalNumber": 4,
+        "edition": 2015,
+        "sourcePage": 11,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma reputação de dupla face",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A notoriedade beneficia a circulação do nome, enquanto o conteúdo do rótulo deforma a expectativa sobre os livros."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-frances-05",
+      "examSourceKey": "uerj-2015-exame-discursivo-frances",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual tensão aparece na explicação do narrador para a escolha da profissão e qual relação o conector introduz?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Alain Robbe-Grillet, Le miroir qui revient, 1984. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 5 e trechos destacados, página 13.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=13",
+          "page": 13
+        }
+      ],
+      "searchText": "A profissão escolhida Qual tensão aparece na explicação do narrador para a escolha da profissão e qual relação o conector introduz?",
+      "answer": "Ele acredita ter escolhido por conta própria, mas admite possível influência paterna. A relação é de oposição ou ressalva.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 13,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A profissão escolhida",
+        "originalNumber": 5,
+        "edition": 2015,
+        "sourcePage": 13,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [12],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A profissão escolhida",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O segundo segmento limita a certeza sugerida pela primeira afirmação e introduz outra hipótese para a escolha."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-frances-06",
+      "examSourceKey": "uerj-2015-exame-discursivo-frances",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O que significa récidiver nesse contexto e por que o narrador usa esse verbo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Alain Robbe-Grillet, Le miroir qui revient, 1984. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 13.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=13",
+          "page": 13
+        }
+      ],
+      "searchText": "O escritor reincide O que significa récidiver nesse contexto e por que o narrador usa esse verbo?",
+      "answer": "Voltar a cometer o mesmo suposto erro. Ele já havia interrompido uma carreira para escrever e repete a decisão em outro emprego.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 13,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O escritor reincide",
+        "originalNumber": 6,
+        "edition": 2015,
+        "sourcePage": 13,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [12],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O escritor reincide",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O termo normalmente desfavorável é reaproveitado para representar a repetição deliberada de uma escolha profissional."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-frances-07",
+      "examSourceKey": "uerj-2015-exame-discursivo-frances",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O que exprime a expressão concessiva destacada e de que modo apresenta positivamente os pais?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Alain Robbe-Grillet, Le miroir qui revient, 1984. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 14.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=14",
+          "page": 14
+        }
+      ],
+      "searchText": "Uma crítica que não foi feita O que exprime a expressão concessiva destacada e de que modo apresenta positivamente os pais?",
+      "answer": "Equivale a “ainda que em voz baixa” ou de forma atenuada. Embora pudessem censurar a decisão do filho, os pais não o fizeram nem discretamente.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 14,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma crítica que não foi feita",
+        "originalNumber": 7,
+        "edition": 2015,
+        "sourcePage": 14,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [12],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma crítica que não foi feita",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A concessão amplia o alcance da negativa: não houve sequer a reprovação mínima que seria esperada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-frances-08",
+      "examSourceKey": "uerj-2015-exame-discursivo-frances",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais três problemas vê o pai na profissão de escritor e como a posição da mãe difere?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Alain Robbe-Grillet, Le miroir qui revient, 1984. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 14.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=14",
+          "page": 14
+        }
+      ],
+      "searchText": "Pai e mãe diante da literatura Quais três problemas vê o pai na profissão de escritor e como a posição da mãe difere?",
+      "answer": "Ela não garante êxito social, reconhecimento nem sustento. A mãe, mais próxima da literatura, não adota a mesma desconfiança.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 14,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Pai e mãe diante da literatura",
+        "originalNumber": 8,
+        "edition": 2015,
+        "sourcePage": 14,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [12],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Pai e mãe diante da literatura",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma preocupação de ordem prática domina o julgamento paterno; a relação pessoal com a arte altera o ponto de vista materno."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-frances-09",
+      "examSourceKey": "uerj-2015-exame-discursivo-frances",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Segundo a própria mãe, de quem o filho teria herdado inteligência e genialidade?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Alain Robbe-Grillet, Le miroir qui revient, 1984. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 15.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=15",
+          "page": 15
+        }
+      ],
+      "searchText": "A herança dos talentos Segundo a própria mãe, de quem o filho teria herdado inteligência e genialidade?",
+      "answer": "Inteligência da mãe e genialidade do pai.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 15,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A herança dos talentos",
+        "originalNumber": 9,
+        "edition": 2015,
+        "sourcePage": 15,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [12],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A herança dos talentos",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A atribuição é uma fala familiar reproduzida pelo narrador; o item pede respeitar essa perspectiva, não defender uma teoria de herança intelectual."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-frances-10",
+      "examSourceKey": "uerj-2015-exame-discursivo-frances",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Distinga os usos de savoir no trecho sobre a mãe."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Alain Robbe-Grillet, Le miroir qui revient, 1984. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 15.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=15",
+          "page": 15
+        }
+      ],
+      "searchText": "Dois sentidos de saber Distinga os usos de savoir no trecho sobre a mãe.",
+      "answer": "O primeiro é um saber prático, adquirido na experiência. O segundo sugere um dom intuitivo, não redutível a uma explicação racional.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 15,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Dois sentidos de saber",
+        "originalNumber": 10,
+        "edition": 2015,
+        "sourcePage": 15,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [12],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Dois sentidos de saber",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As aspas e a caracterização da pessoa ajudam a perceber a passagem do conhecimento cotidiano para uma capacidade quase especial."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

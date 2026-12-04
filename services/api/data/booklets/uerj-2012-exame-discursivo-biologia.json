@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2012-exame-discursivo-biologia",
+    "institutionSlug": "uerj",
+    "year": 2012,
+    "phase": "2ª fase",
+    "booklet": "Biologia",
+    "kind": "vestibular",
+    "title": "UERJ 2012 · Exame Discursivo · Biologia",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Caderno integral de Biologia, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2012-discursivo-biologia-01",
+      "examSourceKey": "uerj-2012-exame-discursivo-biologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O que acontece ao consumo de citrato no ciclo de Krebs se a cadeia de transporte de elétrons deixa de funcionar? Explique pela disponibilidade das coenzimas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Experimento didático da UERJ sobre bloqueio da cadeia respiratória mitocondrial. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Transporte de elétrons e ciclo de Krebs O que acontece ao consumo de citrato no ciclo de Krebs se a cadeia de transporte de elétrons deixa de funcionar? Explique pela disponibilidade das coenzimas.",
+      "answer": "Diminui. As formas reduzidas de coenzimas, como NADH, deixam de ser reoxidadas eficientemente. Faltam aceptores oxidados para as desidrogenases do ciclo.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Transporte de elétrons e ciclo de Krebs",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2012,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Transporte de elétrons e ciclo de Krebs",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os processos se acoplam pela transferência de elétrons: sem regeneração de NAD⁺, cai o fluxo das oxidações que sustentam o ciclo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-biologia-02",
+      "examSourceKey": "uerj-2012-exame-discursivo-biologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual é a natureza do genoma do influenza B e como se relaciona com o RNA mensageiro, em termos gerais?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Contexto histórico de influenza B e pergunta conceitual sobre material genético. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "DNA ou RNA no influenza B? Qual é a natureza do genoma do influenza B e como se relaciona com o RNA mensageiro, em termos gerais?",
+      "answer": "O genoma é RNA de fita simples de sentido negativo. A informação precisa ser transcrita em RNA de sentido complementar, que pode ser lido pelos ribossomos como mensageiro; uma cópia complementar também serve de molde para novos RNAs genômicos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "DNA ou RNA no influenza B?",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2012,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "DNA ou RNA no influenza B?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma fita de sentido negativo não é lida diretamente como RNAm. A relação de complementaridade distingue a produção de mensagens da tradução em proteínas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-biologia-03",
+      "examSourceKey": "uerj-2012-exame-discursivo-biologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em que pontos a planta tem condições de crescer com acúmulo de reservas? Justifique."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Curva de produção e consumo de O₂ com pontos marcados no caderno. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Balanço de carbono na planta Em que pontos a planta tem condições de crescer com acúmulo de reservas? Justifique.",
+      "answer": "D e E. A produção de oxigênio associada à fotossíntese supera a demanda da respiração, indicando saldo de matéria orgânica disponível para crescimento.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Balanço de carbono na planta",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2012,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Balanço de carbono na planta",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No ponto de compensação não há saldo líquido. Para acumular reservas deve-se ultrapassar esse limiar nas condições do gráfico."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-biologia-04",
+      "examSourceKey": "uerj-2012-exame-discursivo-biologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que vantagem climática potencial a origem do etanol confere e que duas desvantagens podem acompanhar sua produção?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Questão da UERJ sobre substituição de combustível fóssil por biocombustível. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Etanol e ciclo do carbono Que vantagem climática potencial a origem do etanol confere e que duas desvantagens podem acompanhar sua produção?",
+      "answer": "A cultura vegetal pode reincorporar parte do CO₂ emitido na combustão durante seu crescimento. A expansão agrícola pode reduzir biodiversidade e competir por terra e água usadas na produção de alimentos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Etanol e ciclo do carbono",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2012,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Etanol e ciclo do carbono",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A compensação depende do ciclo produtivo e do uso anterior do solo. Ser renovável não garante saldo nulo de emissões."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-biologia-05",
+      "examSourceKey": "uerj-2012-exame-discursivo-biologia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual é a sequência do trecho de RNAm após a transcrição e a retirada do íntron marcado? Quantos aminoácidos correspondem ao trecho mostrado?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Esquema didático de um curto trecho de DNA eucariótico com o íntron assinalado na fita molde. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Do DNA ao RNAm processado Qual é a sequência do trecho de RNAm após a transcrição e a retirada do íntron marcado? Quantos aminoácidos correspondem ao trecho mostrado?",
+      "answer": "AUG–GAA–AAA–UAC; quatro aminoácidos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Do DNA ao RNAm processado",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2012,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Do DNA ao RNAm processado",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Use o pareamento complementar com a fita molde e substitua T por U na molécula de RNA. Depois do processamento, as doze bases restantes formam quatro códons, nenhum dos quais é de parada."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-biologia-06",
+      "examSourceKey": "uerj-2012-exame-discursivo-biologia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que divisão transforma o espermatócito primário em secundários? Qual célula resulta da espermiogênese?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pergunta sobre espermatócitos e espermiogênese. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Da célula germinativa ao gameta Que divisão transforma o espermatócito primário em secundários? Qual célula resulta da espermiogênese?",
+      "answer": "Primeira divisão da meiose; espermatozoide.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Da célula germinativa ao gameta",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2012,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Da célula germinativa ao gameta",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A redução da ploidia ocorre na separação dos homólogos. A espermiogênese é diferenciação da espermátide, não outra divisão redutora."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-biologia-07",
+      "examSourceKey": "uerj-2012-exame-discursivo-biologia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em qual estrutura do blastocisto estão as células que originam o embrião? Que vantagem há em conservar células-tronco nos tecidos adultos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Esquema e descrição de células-tronco adultas e embrionárias. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "As células-tronco no blastocisto Em qual estrutura do blastocisto estão as células que originam o embrião? Que vantagem há em conservar células-tronco nos tecidos adultos?",
+      "answer": "Na massa celular interna ou embrioblasto. Nos tecidos adultos, células-tronco podem proliferar e produzir células capazes de substituir parte das perdas após lesão.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "As células-tronco no blastocisto",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2012,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "As células-tronco no blastocisto",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Distinguir o embrioblasto do revestimento externo esclarece a primeira resposta. Depois do nascimento, a reposição depende da capacidade específica de cada tecido."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-biologia-08",
+      "examSourceKey": "uerj-2012-exame-discursivo-biologia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em qual fibra a condução é mais rápida e o que explica essa diferença?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comparação entre fibras mielinizadas e não mielinizadas no exercício. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A velocidade do impulso nervoso Em qual fibra a condução é mais rápida e o que explica essa diferença?",
+      "answer": "Na mielinizada. A bainha de mielina isola os segmentos e a regeneração dos potenciais nos nós permite condução saltatória.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "A velocidade do impulso nervoso",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2012,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A velocidade do impulso nervoso",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O impulso não precisa ser regenerado sucessivamente em todos os pequenos segmentos da membrana entre os nós."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-biologia-09",
+      "examSourceKey": "uerj-2012-exame-discursivo-biologia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que célula é indicada, que propriedade permite regenerar a planta e onde ela pode ser encontrada?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Questão sobre a origem celular de uma planta clonada. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Totipotência das plantas Que célula é indicada, que propriedade permite regenerar a planta e onde ela pode ser encontrada?",
+      "answer": "Uma célula meristemática, indiferenciada e com potencial de formar os diferentes tecidos. Pode ser encontrada no ápice de raízes ou caules, ou no câmbio.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Totipotência das plantas",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2012,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Totipotência das plantas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A resposta identifica uma região de crescimento vegetal e a capacidade de diferenciação, sem confundir clonagem com reprodução sexual."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-biologia-10",
+      "examSourceKey": "uerj-2012-exame-discursivo-biologia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que propriedades explicam a chegada dessas células à parede do vaso e a incorporação de partículas que contêm colesterol?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Esquema de macrófagos e lipoproteínas no material de apoio. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Uma célula na placa aterosclerótica Que propriedades explicam a chegada dessas células à parede do vaso e a incorporação de partículas que contêm colesterol?",
+      "answer": "A migração através da parede vascular, ligada à diapedese dos monócitos que originam macrófagos, e a captação das partículas por processos endocíticos, descritos no padrão como fagocitose.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Biologia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Uma célula na placa aterosclerótica",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2012,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma célula na placa aterosclerótica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As etapas são diferentes: primeiro há recrutamento celular para o local; depois, incorporação de lipoproteínas, especialmente modificadas, com acúmulo de lipídios na célula."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Biologia.pdf"
+      }
+    }
+  ]
+}

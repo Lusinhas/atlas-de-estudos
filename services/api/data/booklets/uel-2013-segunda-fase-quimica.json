@@ -1,0 +1,467 @@
+{
+  "exam": {
+    "sourceKey": "uel-2013-segunda-fase-quimica",
+    "institutionSlug": "uel",
+    "year": 2013,
+    "phase": "2ª fase",
+    "booklet": "Química",
+    "title": "UEL · 2013 · 2ª fase · Química",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ1MjUxNTdkMTBmMzM1NmZlMzgzOGNlMDM4MTNlOTU5ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ1MjUxNTdkMTBmMzM1NmZlMzgzOGNlMDM4MTNlOTU5ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+      "sourceSha256": "b740bd82bbd95348ce9570e7f29c8b2aa1f590a8b6888d8e892eab42ab3b2b86",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2013-segunda-fase-quimica--1",
+      "examSourceKey": "uel-2013-segunda-fase-quimica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a estrutura do ácido propanoico e os derivados obtidos por substituir dois hidrogênios ligados aos carbonos da cadeia por cloro."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Escreva a fórmula estrutural do ácido e as dos isômeros de posição diclorados."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique a estrutura que admite atividade óptica e o carbono assimétrico."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Isômeros do ácido dicloropropanoico Considere a estrutura do ácido propanoico e os derivados obtidos por substituir dois hidrogênios ligados aos carbonos da cadeia por cloro. Escreva a fórmula estrutural do ácido e as dos isômeros de posição diclorados. Identifique a estrutura que admite atividade óptica e o carbono assimétrico.",
+      "answer": "O ácido é HOOC–CH₂–CH₃. Numerando a partir da carboxila, há 2,2-dicloro (HOOC–CCl₂–CH₃), 2,3-dicloro (HOOC–CHCl–CH₂Cl) e 3,3-dicloro (HOOC–CH₂–CHCl₂). O carbono 2 do ácido 2,3-dicloropropanoico é quiral: seus quatro ligantes são H, Cl, COOH e CH₂Cl. Um enantiômero isolado pode desviar a luz polarizada.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ1MjUxNTdkMTBmMzM1NmZlMzgzOGNlMDM4MTNlOTU5ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Isômeros do ácido dicloropropanoico",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ1MjUxNTdkMTBmMzM1NmZlMzgzOGNlMDM4MTNlOTU5ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Isômeros do ácido dicloropropanoico",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O ácido é HOOC–CH₂–CH₃. Numerando a partir da carboxila, há 2,2-dicloro (HOOC–CCl₂–CH₃), 2,3-dicloro (HOOC–CHCl–CH₂Cl) e 3,3-dicloro (HOOC–CH₂–CHCl₂)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O carbono 2 do ácido 2,3-dicloropropanoico é quiral: seus quatro ligantes são H, Cl, COOH e CH₂Cl. Um enantiômero isolado pode desviar a luz polarizada."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ1MjUxNTdkMTBmMzM1NmZlMzgzOGNlMDM4MTNlOTU5ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-quimica--2",
+      "examSourceKey": "uel-2013-segunda-fase-quimica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na equação entre ácido salicílico (138 g/mol) e anidrido acético (102 g/mol), a proporção é 1:1 e forma-se um mol de ácido acetilsalicílico (180 g/mol) por mol de ácido salicílico consumido."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual reagente limita a reação entre 6,90 g do ácido e 10,20 g do anidrido? Mostre o cálculo."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule o rendimento se forem obtidos 5,00 g do produto."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Rendimento de uma transformação Na equação entre ácido salicílico (138 g/mol) e anidrido acético (102 g/mol), a proporção é 1:1 e forma-se um mol de ácido acetilsalicílico (180 g/mol) por mol de ácido salicílico consumido. Qual reagente limita a reação entre 6,90 g do ácido e 10,20 g do anidrido? Mostre o cálculo. Calcule o rendimento se forem obtidos 5,00 g do produto.",
+      "answer": "As quantidades são 6,90/138 = 0,0500 mol e 10,20/102 = 0,100 mol. Como os coeficientes são iguais, o ácido salicílico se esgota primeiro. O rendimento teórico é 0,0500 × 180 = 9,00 g. O rendimento percentual é 100 × 5,00/9,00 ≈ 55,6%.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ1MjUxNTdkMTBmMzM1NmZlMzgzOGNlMDM4MTNlOTU5ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Rendimento de uma transformação",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ1MjUxNTdkMTBmMzM1NmZlMzgzOGNlMDM4MTNlOTU5ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Rendimento de uma transformação",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As quantidades são 6,90/138 = 0,0500 mol e 10,20/102 = 0,100 mol. Como os coeficientes são iguais, o ácido salicílico se esgota primeiro."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O rendimento teórico é 0,0500 × 180 = 9,00 g. O rendimento percentual é 100 × 5,00/9,00 ≈ 55,6%."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ1MjUxNTdkMTBmMzM1NmZlMzgzOGNlMDM4MTNlOTU5ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-quimica--3",
+      "examSourceKey": "uel-2013-segunda-fase-quimica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere combustão completa com formação de CO₂(g) e H₂O(v). Entalpias de formação em kJ/mol: metanol(l), −238,6; etanol(l), −277,7; CO₂(g), −393,5; H₂O(v), −241,8."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Compare a energia liberada por grama dos dois álcoois."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Um carro consome 5 L de etanol, densidade 0,80 g/mL, por volta. Calcule a energia liberada por volta."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Comparação energética entre álcoois Considere combustão completa com formação de CO₂(g) e H₂O(v). Entalpias de formação em kJ/mol: metanol(l), −238,6; etanol(l), −277,7; CO₂(g), −393,5; H₂O(v), −241,8. Compare a energia liberada por grama dos dois álcoois. Um carro consome 5 L de etanol, densidade 0,80 g/mL, por volta. Calcule a energia liberada por volta.",
+      "answer": "Para o metanol formam-se um CO₂ e duas águas: ΔH = −393,5 − 483,6 + 238,6 = −638,5 kJ/mol, ou 20,0 kJ/g em módulo. Para o etanol, dois CO₂ e três águas dão −1.234,7 kJ/mol, ou 26,8 kJ/g. O etanol libera mais energia por grama. Os 5.000 mL correspondem a 4.000 g. A energia química liberada é aproximadamente 4.000 × 1.234,7/46 = 1,07 × 10⁵ kJ por volta; isso não significa conversão integral em trabalho útil.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ1MjUxNTdkMTBmMzM1NmZlMzgzOGNlMDM4MTNlOTU5ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Comparação energética entre álcoois",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ1MjUxNTdkMTBmMzM1NmZlMzgzOGNlMDM4MTNlOTU5ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "comparação ou inferência",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Comparação energética entre álcoois",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Para o metanol formam-se um CO₂ e duas águas: ΔH = −393,5 − 483,6 + 238,6 = −638,5 kJ/mol, ou 20,0 kJ/g em módulo. Para o etanol, dois CO₂ e três águas dão −1.234,7 kJ/mol, ou 26,8 kJ/g. O etanol libera mais energia por grama."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os 5.000 mL correspondem a 4.000 g. A energia química liberada é aproximadamente 4.000 × 1.234,7/46 = 1,07 × 10⁵ kJ por volta; isso não significa conversão integral em trabalho útil."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ1MjUxNTdkMTBmMzM1NmZlMzgzOGNlMDM4MTNlOTU5ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-quimica--4",
+      "examSourceKey": "uel-2013-segunda-fase-quimica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A prata escurecida contém Ag₂S. A prova contrasta a transformação desse sulfeto em sulfato e o contato da prata com alumínio em meio condutor. Dados de redução: Al³⁺/Al = −1,67 V e Ag⁺/Ag = +0,80 V."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Balanceie a transformação de Ag₂S em Ag₂SO₄ por H₂O₂."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Use os potenciais apresentados para discutir a possibilidade de recuperar prata metálica por meio do alumínio."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Oxidação e redução de compostos da prata A prata escurecida contém Ag₂S. A prova contrasta a transformação desse sulfeto em sulfato e o contato da prata com alumínio em meio condutor. Dados de redução: Al³⁺/Al = −1,67 V e Ag⁺/Ag = +0,80 V. Balanceie a transformação de Ag₂S em Ag₂SO₄ por H₂O₂. Use os potenciais apresentados para discutir a possibilidade de recuperar prata metálica por meio do alumínio.",
+      "answer": "O enxofre passa de −2 para +6, cedendo oito elétrons. A equação formal é Ag₂S + 4 H₂O₂ → Ag₂SO₄ + 4 H₂O; átomos e transferência eletrônica estão balanceados. No modelo do exercício, o alumínio fornece elétrons e a prata é reduzida. E° = 0,80 − (−1,67) = +2,47 V para o par indicado, favorecendo o sentido espontâneo e explicando a recuperação do brilho metálico.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ1MjUxNTdkMTBmMzM1NmZlMzgzOGNlMDM4MTNlOTU5ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Oxidação e redução de compostos da prata",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ1MjUxNTdkMTBmMzM1NmZlMzgzOGNlMDM4MTNlOTU5ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "comparação ou inferência",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Oxidação e redução de compostos da prata",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O enxofre passa de −2 para +6, cedendo oito elétrons. A equação formal é Ag₂S + 4 H₂O₂ → Ag₂SO₄ + 4 H₂O; átomos e transferência eletrônica estão balanceados."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No modelo do exercício, o alumínio fornece elétrons e a prata é reduzida. E° = 0,80 − (−1,67) = +2,47 V para o par indicado, favorecendo o sentido espontâneo e explicando a recuperação do brilho metálico."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQ1MjUxNTdkMTBmMzM1NmZlMzgzOGNlMDM4MTNlOTU5ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

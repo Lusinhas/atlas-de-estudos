@@ -1,0 +1,260 @@
+{
+  "exam": {
+    "sourceKey": "uem-2010-verao-prova-3-sociologia",
+    "institutionSlug": "uem",
+    "year": 2010,
+    "phase": "Prova 3",
+    "booklet": "Verão · Prova 3 - Sociologia · Gabarito 1",
+    "title": "Vestibular de Verão 2010 · Prova 3 - Sociologia · Gabarito 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/anteriores/2010-V/uemV2010p3g1Sociologia.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/anteriores/2010-V/gabaritop3.html",
+    "questionCount": 2,
+    "metadata": {
+      "totalOriginal": 20,
+      "originalQuestionCount": 20,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito Definitivo Histórico",
+      "sourceIndexUrl": "https://cvu.uem.br/provas-gabaritos.html",
+      "sourceSha256": "ce86d4b7d70232232ed687f7322cea5eabf3c24a44616cd72b6ab860696c21e4",
+      "includedNumbers": [
+        9,
+        16
+      ]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2010-verao-prova-3-sociologia--9",
+      "examSourceKey": "uem-2010-verao-prova-3-sociologia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2010-V/uemV2010p3g1Sociologia.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Considerando o fenômeno religioso, assinale o que for correto. Em todas as culturas, podemos encontrar “sinais” do sagrado e a definição de locais para sua celebração: templos, igrejas, sinagogas, terreiros, mesquitas etc. Os rituais religiosos são atos que não passam por processos de transformação, na medida em que se dirigem a um mundo distanciado da vida prática. Para os sociólogos, é possível compreender algumas das principais características de determinadas sociedades, por meio da análise do fenômeno religioso. O avanço dos processos de modernização e industrialização das sociedades conduz, segundo alguns analistas, à secularização, que indica perda de influência da religião sobre diversas esferas da vida social. Há diferenças nas abordagens sociológicas do fenômeno religioso. Alguns teóricos o concebem como elemento que fortalece os laços de coesão social, e outros o tratam como um mecanismo que gera acomodação e submissão.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na leitura da prova, as sociedades identificam sinais e espaços do sagrado (01). Seu estudo permite investigar a vida coletiva (04). A secularização designa, em certas abordagens, a perda de influência religiosa sobre algumas esferas (08), e teorias diferentes enfatizam tanto coesão quanto acomodação e submissão (16)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O 02 apresenta rituais como imutáveis e desligados das práticas sociais. Mudanças históricas também transformam seus sentidos, seus participantes e suas formas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 01 + 04 + 08 + 16 = 29."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Definitivo Histórico",
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2010-V/gabaritop3.html",
+        "sourcePage": 1
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Considerando o fenômeno religioso, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em todas as culturas, podemos encontrar “sinais” do sagrado e a definição de locais para sua celebração: templos, igrejas, sinagogas, terreiros, mesquitas etc."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os rituais religiosos são atos que não passam por processos de transformação, na medida em que se dirigem a um mundo distanciado da vida prática."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para os sociólogos, é possível compreender algumas das principais características de determinadas sociedades, por meio da análise do fenômeno religioso."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O avanço dos processos de modernização e industrialização das sociedades conduz, segundo alguns analistas, à secularização, que indica perda de influência da religião sobre diversas esferas da vida social."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Há diferenças nas abordagens sociológicas do fenômeno religioso. Alguns teóricos o concebem como elemento que fortalece os laços de coesão social, e outros o tratam como um mecanismo que gera acomodação e submissão."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "29 (01 + 04 + 08 + 16)."
+    },
+    {
+      "sourceKey": "uem-2010-verao-prova-3-sociologia--16",
+      "examSourceKey": "uem-2010-verao-prova-3-sociologia",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 8,
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2010-V/uemV2010p3g1Sociologia.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "“Segundo o Instituto Socioambiental (ISA), os Nambikquara são famosos na história da etnologia brasileira por terem sido contatados ‘oficialmente’ pelo Marechal Rondon e por terem sido estudados por Claude Lévi-Strauss. Atualmente, vivem em pequenas aldeias, nas altas cabeceiras dos rios Juruena, Guaporé e (antigamente) do Madeira. E, no último censo realizado pela Fundação Nacional do Índio (Funai), em 2002, os Nambikquara somavam cerca de 1.331 indivíduos. Ainda conforme o ISA, no passado ocuparam uma extensa região e se caracterizaram pela mobilidade espacial, mas atualmente habitam tanto o Cerrado, quanto a Floresta Amazônica e as áreas de transição entre esses dois ecossistemas. Dotados de uma cultura material aparentemente simples e de uma cosmologia e um universo cultural extremamente complexos, a cultura dos Nambikquara resiste, ao mesmo tempo em que se abre ao mundo.” PANCETTI, Alessandra; ASSAD, Leonor. Os desafios de (d)escrever povos. Revista Eletrônica Comciência, n.° 114, dezembro de 2009. Disponível em: <www.comciencia.br/comciencia/handler.php?section =8&edicao=52&id=657>. Acesso em: 28 set. 2010. Considerando o texto acima e o tema diversidade étnica, assinale o que for correto. Quanto mais desenvolvida a cultura material de um povo, mais complexa é sua organização simbólica. A defesa do isolamento territorial e político é hoje uma das principais estratégias de preservação da cultura Nambikquara. No Brasil, a efetivação dos direitos indígenas se deu por meio de processos pacíficos de demarcação de suas terras e de preservação de suas atividades produtivas. No século XX, foram completamente sanados os altos índices de mortalidade indígena decorrentes de doenças epidêmicas, em razão do contato com pesquisadores, missionários e viajantes. Nas últimas décadas, o critério da autoidentificação étnica vem sendo o mais aceito pelos estudiosos da temática indígena, isto é, um grupo de pessoas pode ser considerado indígena se assim se denominar ou for denominado pela população que o cerca.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O caso dos Nambikquara exige distinguir organização simbólica de quantidade de bens materiais. A grade seleciona 16, que trata dos critérios de identificação étnica. A autoidentificação do povo tem papel central; uma classificação feita de fora não substitui a voz dos integrantes do grupo."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O 01 hierarquiza povos pela cultura material. O 02 transforma o isolamento em estratégia geral de preservação. Os itens 04 e 08 apagam conflitos pela terra e os impactos persistentes do contato e de doenças, respectivamente."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 16 = 16."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Definitivo Histórico",
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2010-V/gabaritop3.html",
+        "sourcePage": 1
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "“Segundo o Instituto Socioambiental (ISA), os Nambikquara são famosos na história da etnologia brasileira por terem sido contatados ‘oficialmente’ pelo Marechal Rondon e por terem sido estudados por Claude Lévi-Strauss. Atualmente, vivem em pequenas aldeias, nas altas cabeceiras dos rios Juruena, Guaporé e (antigamente) do Madeira. E, no último censo realizado pela Fundação Nacional do Índio (Funai), em 2002, os Nambikquara somavam cerca de 1.331 indivíduos. Ainda conforme o ISA, no passado ocuparam uma extensa região e se caracterizaram pela mobilidade espacial, mas atualmente habitam tanto o Cerrado, quanto a Floresta Amazônica e as áreas de transição entre esses dois ecossistemas. Dotados de uma cultura material aparentemente simples e de uma cosmologia e um universo cultural extremamente complexos, a cultura dos Nambikquara resiste, ao mesmo tempo em que se abre ao mundo.” PANCETTI, Alessandra; ASSAD, Leonor. Os desafios de (d)escrever povos. Revista Eletrônica Comciência, n.° 114, dezembro de 2009. Disponível em: <www.comciencia.br/comciencia/handler.php?section =8&edicao=52&id=657>. Acesso em: 28 set. 2010. Considerando o texto acima e o tema diversidade étnica, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quanto mais desenvolvida a cultura material de um povo, mais complexa é sua organização simbólica."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A defesa do isolamento territorial e político é hoje uma das principais estratégias de preservação da cultura Nambikquara."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "No Brasil, a efetivação dos direitos indígenas se deu por meio de processos pacíficos de demarcação de suas terras e de preservação de suas atividades produtivas."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "No século XX, foram completamente sanados os altos índices de mortalidade indígena decorrentes de doenças epidêmicas, em razão do contato com pesquisadores, missionários e viajantes."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Nas últimas décadas, o critério da autoidentificação étnica vem sendo o mais aceito pelos estudiosos da temática indígena, isto é, um grupo de pessoas pode ser considerado indígena se assim se denominar ou for denominado pela população que o cerca."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "16 (16)."
+    }
+  ]
+}

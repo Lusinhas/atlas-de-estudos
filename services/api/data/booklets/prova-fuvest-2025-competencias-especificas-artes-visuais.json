@@ -1,0 +1,166 @@
+{
+  "exam": {
+    "sourceKey": "prova-fuvest-2025-competencias-especificas-artes-visuais",
+    "institutionSlug": "fuvest",
+    "year": 2025,
+    "phase": "Competências específicas",
+    "booklet": "Artes Visuais",
+    "kind": "vestibular",
+    "title": "Fuvest · 2025 · Competências específicas · Artes Visuais",
+    "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2025_prova_artes-visuais.pdf",
+    "answerUrl": null,
+    "questionCount": 2,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2025-competencias-especificas-artes-visuais",
+      "label": "Competências específicas · Artes Visuais",
+      "aliases": [],
+      "wholeOnly": false,
+      "sourceLabel": "Fuvest · caderno aplicado",
+      "pageCount": 10,
+      "totalOriginal": 2,
+      "sourceIndexUrl": "https://www.fuvest.br/acervo-vestibular-2025/",
+      "coverage": "Todas as propostas do caderno oficial, com indicação da etapa original.",
+      "wording": "Comandos em redação do Atlas e encaminhamentos práticos autorais."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-fuvest-2025-competencias-especificas-artes-visuais--1",
+      "examSourceKey": "prova-fuvest-2025-competencias-especificas-artes-visuais",
+      "number": 1,
+      "code": "Prática",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir da comparação proposta por Georges Bataille entre a experiência visual na caverna de Lascaux e a luminosidade associada à arte grega, explore o contraste entre dia e noite em dois desenhos de tema livre. O material de referência está nas páginas 2 e 3."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use uma folha A3 para cada desenho e uma terceira para registrar esboços e decisões. Entregue as três folhas sem identificação."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Duas leituras do mesmo espaço A partir da comparação proposta por Georges Bataille entre a experiência visual na caverna de Lascaux e a luminosidade associada à arte grega, explore o contraste entre dia e noite em dois desenhos de tema livre. O material de referência está nas páginas 2 e 3. Use uma folha A3 para cada desenho e uma terceira para registrar esboços e decisões. Entregue as três folhas sem identificação.",
+      "answer": null,
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2025_prova_artes-visuais.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fuvest.br/acervo-vestibular-2025/",
+        "originalLabel": "Prática",
+        "answerProvenance": "Uma realização possível, elaborada pelo Atlas para esta tarefa aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Duas leituras do mesmo espaço",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma possibilidade é representar um cais visto do mesmo ponto. Na versão diurna, o contorno de um barco se separa do píer e aparece uma pessoa na ponta da prancha. À noite, interrompo o contorno e deixo só um reflexo curto tocar a água. Quem olha precisa reconstruir a distância até o barco."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na folha de estudos, faria três miniaturas variando a posição desse reflexo. Escolheria a que ainda permite reconhecer o cais pelos mastros, mas torna incerta a passagem entre terra e barco. Assim, o contraste muda o que o observador consegue descobrir, além de mudar a tonalidade."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-fuvest-2025-competencias-especificas-artes-visuais--2",
+      "examSourceKey": "prova-fuvest-2025-competencias-especificas-artes-visuais",
+      "number": 2,
+      "code": "Escrita",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em até 60 linhas, desenvolva uma interpretação do dia e/ou da noite na arte. Relacione os aspectos visuais ou simbólicos que identificar a obras ou manifestações artísticas de sua escolha, de qualquer período."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O que a luz permite ver Em até 60 linhas, desenvolva uma interpretação do dia e/ou da noite na arte. Relacione os aspectos visuais ou simbólicos que identificar a obras ou manifestações artísticas de sua escolha, de qualquer período.",
+      "answer": null,
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2025_prova_artes-visuais.pdf",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fuvest.br/acervo-vestibular-2025/",
+        "originalLabel": "Escrita",
+        "answerProvenance": "Uma realização possível, elaborada pelo Atlas para esta tarefa aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O que a luz permite ver",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma resposta possível começa diante do vidro de [i]Nighthawks[/i], de Edward Hopper. A noite deixa quase toda a rua vazia e escura, mas a lanchonete iluminada permite distinguir até a postura das pessoas junto ao balcão. O vidro aproxima a cena do olhar e, ao mesmo tempo, mantém o observador na calçada."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em [i]Impressão, nascer do sol[/i], de Claude Monet, já é manhã, mas a névoa reduz a nitidez do porto. O disco alaranjado e o reflexo na água ajudam a situar os barcos escuros. A comparação inverte uma expectativa: nessa noite enxergo o interior com precisão, enquanto nesse amanhecer preciso completar formas pouco definidas. A iluminação organiza a relação de quem olha com cada espaço."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,691 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2026-qualificacao-1-ingles",
+    "institutionSlug": "uerj",
+    "year": 2026,
+    "phase": "1ª fase",
+    "booklet": "1º Exame de Qualificação · Inglês",
+    "title": "UERJ · 2026 · 1º Exame de Qualificação · Inglês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/261/gabarito_261.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "questionCount": 5,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?p=15701",
+      "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/53.pdf",
+      "qualificationExam": 1,
+      "language": "ingles",
+      "languageRange": [23, 27],
+      "includedNumbers": [23, 24, 25, 26, 27],
+      "sectionSize": 5,
+      "nativeCoverage": "Questões presentes: 23, 24, 25, 26, 27.",
+      "relatedExamSourceKey": "treino-ext--uerj-2026-1-fase",
+      "alternativeTo": "espanhol"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2026-qualificacao-1-ingles-23",
+      "examSourceKey": "uerj-2026-qualificacao-1-ingles",
+      "number": 23,
+      "code": "23",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Which idea best captures the warning in the title of the article on forgetting the past?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 17.",
+          "url": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 23. Caderno da UERJ, página 18.",
+          "url": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Amnesia has existed in different eras."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Governments sometimes suppress evidence."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Historical studies rely in part on facts and data."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Communities ignoring earlier injustices can miss the lessons needed for their future."
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf",
+      "page": 18,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Which idea best captures the warning in the title of the article on forgetting the past?",
+      "metadata": {
+        "topic": "en",
+        "originalNumber": 23,
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?p=15701",
+        "sourcePage": 18,
+        "sourceSupportPages": [17, 18],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/261/gabarito_261.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/53.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/53.pdf",
+          "sourcePage": 34,
+          "percentCorrect": 58.49,
+          "sourceSha256": "696d975423bfac54fedbff87b7b063dc71067ef1a604d4c2d87b22cdc31d6b0b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Só a última formulação liga diretamente a perda da memória ao risco futuro destacado no título."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/261/gabarito_261.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-qualificacao-1-ingles-24",
+      "examSourceKey": "uerj-2026-qualificacao-1-ingles",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A paragraph describes a troubling trend. It then calls on communities to engage with their histories. What does that recommendation do?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 17.",
+          "url": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 24. Caderno da UERJ, página 18.",
+          "url": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Compare cases."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Set a condition."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Propose a solution."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Explain a cause."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf",
+      "page": 18,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "A paragraph describes a troubling trend. It then calls on communities to engage with their histories. What does that recommendation do?",
+      "metadata": {
+        "topic": "en",
+        "originalNumber": 24,
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?p=15701",
+        "sourcePage": 18,
+        "sourceSupportPages": [17, 18],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/261/gabarito_261.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/53.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/53.pdf",
+          "sourcePage": 35,
+          "percentCorrect": 77.5,
+          "sourceSha256": "696d975423bfac54fedbff87b7b063dc71067ef1a604d4c2d87b22cdc31d6b0b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A recomendação aponta uma resposta possível ao problema previamente apresentado, não sua causa."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/261/gabarito_261.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-qualificacao-1-ingles-25",
+      "examSourceKey": "uerj-2026-qualificacao-1-ingles",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "What attitude does the speaker’s reluctant admission that history has a role suggest?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 17.",
+          "url": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 25. Caderno da UERJ, página 18.",
+          "url": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "minimize its importance"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "disregard its tendency"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "highlight its narratives"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "analyse its changes"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf",
+      "page": 18,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "What attitude does the speaker’s reluctant admission that history has a role suggest?",
+      "metadata": {
+        "topic": "en",
+        "originalNumber": 25,
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?p=15701",
+        "sourcePage": 18,
+        "sourceSupportPages": [17, 18],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/261/gabarito_261.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/53.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/53.pdf",
+          "sourcePage": 35,
+          "percentCorrect": 77.94,
+          "sourceSha256": "696d975423bfac54fedbff87b7b063dc71067ef1a604d4c2d87b22cdc31d6b0b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A concessão relutante sugere que pessoas comuns podem atribuir pouca importância à história. O tom é mais informativo que o simples sentido literal de aceitar."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/261/gabarito_261.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-qualificacao-1-ingles-26",
+      "examSourceKey": "uerj-2026-qualificacao-1-ingles",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "What meanings do emphatic do and the phrase more likely convey in the passage about learning other communities’ histories?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 17.",
+          "url": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 26. Caderno da UERJ, página 18.",
+          "url": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Comparison and summary."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Summary and comparison."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Probability and emphasis."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Emphasis and probability."
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf",
+      "page": 18,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "What meanings do emphatic do and the phrase more likely convey in the passage about learning other communities’ histories?",
+      "metadata": {
+        "topic": "en",
+        "originalNumber": 26,
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?p=15701",
+        "sourcePage": 18,
+        "sourceSupportPages": [17, 18],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/261/gabarito_261.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/53.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/53.pdf",
+          "sourcePage": 36,
+          "percentCorrect": 68.23,
+          "sourceSha256": "696d975423bfac54fedbff87b7b063dc71067ef1a604d4c2d87b22cdc31d6b0b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Do reforça o verbo seguinte. More likely sinaliza maior probabilidade de uma consequência."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/261/gabarito_261.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-qualificacao-1-ingles-27",
+      "examSourceKey": "uerj-2026-qualificacao-1-ingles",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Which action does the author regard as essential to preserving the past?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 17.",
+          "url": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 27. Caderno da UERJ, página 18.",
+          "url": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Propose policies."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Value memories."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Slow advances."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Strengthen citizenship."
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/261/prova_261.pdf",
+      "page": 18,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Which action does the author regard as essential to preserving the past?",
+      "metadata": {
+        "topic": "en",
+        "originalNumber": 27,
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?p=15701",
+        "sourcePage": 18,
+        "sourceSupportPages": [17, 18],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/261/gabarito_261.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/53.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/53.pdf",
+          "sourcePage": 37,
+          "percentCorrect": 78.4,
+          "sourceSha256": "696d975423bfac54fedbff87b7b063dc71067ef1a604d4c2d87b22cdc31d6b0b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Valorizar as recordações, transmiti-las e examiná-las combate a amnésia cultural, tema central do texto."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/261/gabarito_261.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

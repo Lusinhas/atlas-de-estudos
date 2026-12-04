@@ -1,0 +1,681 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2027-qualificacao-2-frances",
+    "institutionSlug": "uerj",
+    "year": 2027,
+    "phase": "1ª fase",
+    "booklet": "2º Exame de Qualificação · Francês",
+    "title": "UERJ · 2027 · 2º Exame de Qualificação · Francês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/prova.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "questionCount": 5,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17124",
+      "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/58.pdf",
+      "qualificationExam": 2,
+      "language": "frances",
+      "languageRange": [23, 27],
+      "includedNumbers": [23, 24, 25, 26, 27],
+      "sectionSize": 5,
+      "nativeCoverage": "Questões presentes: 23, 24, 25, 26, 27.",
+      "relatedExamSourceKey": "uerj-2027-qualificacao-2-ingles",
+      "alternativeTo": "ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2027-qualificacao-2-frances-23",
+      "examSourceKey": "uerj-2027-qualificacao-2-frances",
+      "number": 23,
+      "code": "23",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Pour le sociologue Louis Quéré, comment peut-on interpréter les émotions dans leur relation au monde ?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 16.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 23. Caderno da UERJ, página 17.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "réponse à l’environnement"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "conditionnement corporel"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "abstractions d’habitudes"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "réactions motrices"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/prova.pdf",
+      "page": 17,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Pour le sociologue Louis Quéré, comment peut-on interpréter les émotions dans leur relation au monde ?",
+      "metadata": {
+        "topic": "fr",
+        "originalNumber": 23,
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17124",
+        "sourcePage": 17,
+        "sourceSupportPages": [16, 17],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/58.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As emoções se organizam em relação a situações e ao ambiente. O autor não as reduz a uma resposta muscular isolada."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-qualificacao-2-frances-24",
+      "examSourceKey": "uerj-2027-qualificacao-2-frances",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dans une subdivision réunissant des chercheurs, quelle proposition relative peut remplacer le participe présent ?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 16.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 24. Caderno da UERJ, página 17.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "quoique réunit"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "quand réunit"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "que réunit"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "qui réunit"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/prova.pdf",
+      "page": 17,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Dans une subdivision réunissant des chercheurs, quelle proposition relative peut remplacer le participe présent ?",
+      "metadata": {
+        "topic": "fr",
+        "originalNumber": 24,
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17124",
+        "sourcePage": 17,
+        "sourceSupportPages": [16, 17],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/58.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O antecedente é a subdivisão que reúne pesquisadores. Qui funciona como sujeito do verbo réunit."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-qualificacao-2-frances-25",
+      "examSourceKey": "uerj-2027-qualificacao-2-frances",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quel rapport le mot malgré établit-il lorsqu’une affirmation reste valable en dépit d’une circonstance ?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 16.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 25. Caderno da UERJ, página 17.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "finalité"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "explication"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "concession"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "conséquence"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/prova.pdf",
+      "page": 17,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Quel rapport le mot malgré établit-il lorsqu’une affirmation reste valable en dépit d’une circonstance ?",
+      "metadata": {
+        "topic": "fr",
+        "originalNumber": 25,
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17124",
+        "sourcePage": 17,
+        "sourceSupportPages": [16, 17],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/58.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O fato introduzido é reconhecido, mas não impede a afirmação principal. É uma concessão."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-qualificacao-2-frances-26",
+      "examSourceKey": "uerj-2027-qualificacao-2-frances",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quel emploi de chez présente, comme dans le passage étudié, une conception propre à un auteur plutôt qu’un lieu ?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 16.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 26. Caderno da UERJ, página 17.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Les chercheurs étudient chez eux."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Cette idée revient chez Quéré."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le débat a lieu chez nous."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Les patients vont chez le médecin."
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/prova.pdf",
+      "page": 17,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Quel emploi de chez présente, comme dans le passage étudié, une conception propre à un auteur plutôt qu’un lieu ?",
+      "metadata": {
+        "topic": "fr",
+        "originalNumber": 26,
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17124",
+        "sourcePage": 17,
+        "sourceSupportPages": [16, 17],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/58.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Chez Quéré situa a ideia no pensamento ou na obra do autor. Nos outros casos o sentido é espacial."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-qualificacao-2-frances-27",
+      "examSourceKey": "uerj-2027-qualificacao-2-frances",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Selon l’article, quelle combinaison contribue à former des habitudes émotionnelles ?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 16.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 27. Caderno da UERJ, página 17.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "capacité et perception"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "perception et affectivité"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "affectivité et conditionnement"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "conditionnement et capacité"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/prova.pdf",
+      "page": 17,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Selon l’article, quelle combinaison contribue à former des habitudes émotionnelles ?",
+      "metadata": {
+        "topic": "fr",
+        "originalNumber": 27,
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17124",
+        "sourcePage": 17,
+        "sourceSupportPages": [16, 17],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/58.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A maneira de perceber uma situação e a dimensão afetiva dessa experiência se articulam na formação dos hábitos emocionais."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

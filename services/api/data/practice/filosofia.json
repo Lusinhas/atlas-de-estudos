@@ -1,0 +1,2412 @@
+{
+  "entries": {
+    "filosofia-01a73fe1f37194ee": {
+      "sourceKey": "unesp-2026-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--56",
+      "focus": "Pense no risco enfrentado por quem cumpre uma promessa sozinho.",
+      "support": "Duas comunidades fazem promessas de convivência. Em A, não há autoridade comum para garantir os acordos. Em B, os participantes instituem um poder comum para fazê-los valer. A situação retoma um problema de Hobbes.",
+      "prompt": "Segundo esse raciocínio, por que boas intenções individuais podem ser insuficientes em A?",
+      "method": "Pense no risco enfrentado por quem cumpre uma promessa sozinho.",
+      "steps": [
+        "Cada participante pode temer que outros descumpram o acordo.",
+        "Sem garantia comum, a insegurança não desaparece apenas porque alguns desejam cooperar."
+      ],
+      "answer": "Falta uma garantia coletiva de cumprimento dos acordos.",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 56
+    },
+    "filosofia-02dbf07ec513eed8": {
+      "sourceKey": "unesp-2024-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--12",
+      "focus": "Localize a nova fonte de informação.",
+      "support": "Dois relatos oferecem explicações igualmente plausíveis para um som ouvido atrás de uma porta. Uma pessoa suspende a escolha. Outra abre a porta para observar de onde vem o som.",
+      "prompt": "O que a segunda pessoa acrescenta à investigação quando abre a porta?",
+      "method": "Localize a nova fonte de informação.",
+      "steps": [
+        "Até então havia apenas relatos rivais.",
+        "A observação direta pode revelar qual objeto produz o som, conforme a valorização empirista da experiência."
+      ],
+      "answer": "Ela busca evidência sensível para distinguir as explicações.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 12
+    },
+    "filosofia-06efbe4bbaad0e9d": {
+      "sourceKey": "uel-2023-segunda-fase-filosofia--1",
+      "focus": "Epicuro e os estoicos diante de uma perda",
+      "support": "Uma música perde um concurso e deixa de tocar por acreditar que a aprovação do júri era indispensável para uma vida boa. Seus amigos continuam disponíveis e sua capacidade de ensaiar permanece.",
+      "prompt": "Que exercício Epicteto e que pergunta Epicuro poderiam propor diante dessa perda?",
+      "method": "Separe dor, desejo, julgamento e aquilo que depende do agente.",
+      "steps": [
+        "Para Epicteto, o veredito dos jurados escapa ao controle da música, mas o juízo sobre o fracasso e a ação seguinte admitem exame.",
+        "Em Epicuro, cabe perguntar se o prêmio é um desejo necessário à tranquilidade ou se a amizade e uma prática sem competição podem sustentar uma vida prazerosa."
+      ],
+      "answer": "O primeiro desloca o foco para o julgamento e a ação próprios. O segundo examina que desejos geram perturbações desnecessárias.",
+      "board": "UEL",
+      "year": 2023,
+      "number": 1
+    },
+    "filosofia-0b20ac74bd2df3c8": {
+      "sourceKey": "unesp-2020-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--59",
+      "focus": "Traduza «necessária» como «sem ela, o resultado seria impossível».",
+      "support": "Um anúncio de um curso promete que todos os alunos dobrarão a velocidade de leitura. Para sustentar a promessa, mostra o caso de uma pessoa que conseguiu esse resultado. Uma condição necessária é algo sem o qual o resultado não poderia acontecer.",
+      "prompt": "O caso apresentado demonstra que fazer o curso é condição necessária para dobrar a velocidade?",
+      "method": "Traduza «necessária» como «sem ela, o resultado seria impossível».",
+      "steps": [
+        "O anúncio mostra só uma pessoa que fez o curso e obteve o resultado.",
+        "Para provar necessidade, seria preciso excluir que alguém conseguisse o mesmo por outro caminho."
+      ],
+      "answer": "O caso não estabelece que o curso seja necessário.",
+      "board": "Unesp",
+      "year": 2020,
+      "number": 59
+    },
+    "filosofia-0cad1b1ab2d70170": {
+      "sourceKey": "unesp-2025-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--56",
+      "focus": "Comparar ferramenta nova e mudança de critérios",
+      "support": "Um programa de inteligência artificial reduz de um dia a um minuto a classificação de imagens. Os pesquisadores ainda usam as mesmas categorias e o mesmo teste de acerto.",
+      "prompt": "O programa e um especialista dão respostas idênticas nesse conjunto. Que avaliação separaria repetir rótulos de interpretar uma situação nova?",
+      "method": "Mantenha fixo o problema resolvido e examine o que mudou nas regras de validação.",
+      "steps": [
+        "A coincidência no conjunto treinado é compatível com aprendizado por repetição e com reconhecimento de relações relevantes.",
+        "Casos inéditos que alteram a aparência mas preservam a relação testada ajudam a distinguir essas explicações."
+      ],
+      "answer": "Compare as respostas em casos novos e peça justificativas. Acertos anteriores não resolvem, sozinhos, a questão da compreensão.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 56
+    },
+    "filosofia-0e096091a496ab6b": {
+      "sourceKey": "uel-2020-primeira-fase-tipo-1--44",
+      "focus": "Aplicar a falsificabilidade de Popper",
+      "support": "Um laboratório afirma que um sensor dispara sempre ao atingir 20 °C. Seu concorrente afirma que ele dispara quando o ambiente está “adequado”, chamando de adequado qualquer ambiente em que o alarme já tenha disparado.",
+      "prompt": "Que protocolo pode pôr a primeira hipótese em risco e por que o mesmo teste não basta para a segunda?",
+      "method": "Especifique qual observação contaria contra a hipótese antes do teste.",
+      "steps": [
+        "Um termômetro independente permite registrar a temperatura mesmo quando o alarme não toca.",
+        "Na segunda formulação, a adequação é definida pelo próprio toque; qualquer resultado pode ser acomodado."
+      ],
+      "answer": "Observe, em ensaio controlado, se há silêncio ao atingir 20 °C. A hipótese rival precisa definir adequação independentemente do alarme.",
+      "board": "UEL",
+      "year": 2020,
+      "number": 44
+    },
+    "filosofia-11d71425f741f8d1": {
+      "sourceKey": "ufpr-2019-segunda-fase-filosofia--4",
+      "focus": "Obediência a uma regra e uso público da razão",
+      "support": "Na situação discutida por Kant sobre os impostos, imagine que uma funcionária arrecade uma taxa prevista em lei e publique, como cidadã, um texto propondo sua reforma.",
+      "prompt": "Se a publicação fosse permitida apenas com autorização pessoal do chefe, que aspecto da autonomia estaria ameaçado?",
+      "method": "Distinga agir no exercício de uma função e dirigir argumentos ao público.",
+      "steps": [
+        "A possibilidade efetiva de crítica passaria a depender de quem pode ser objeto da crítica.",
+        "Mesmo sem veto naquele dia, o poder de bloquear argumentos muda os incentivos e restringe o uso público da razão."
+      ],
+      "answer": "A dependência de licença pessoal torna a crítica vulnerável à dominação e à autocensura.",
+      "board": "UFPR",
+      "year": 2019,
+      "number": 4
+    },
+    "filosofia-137de1bddd63b5b2": {
+      "sourceKey": "unesp-2019-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--12",
+      "focus": "Use o modelo aceito para formular um problema delimitado.",
+      "support": "Um novo modelo coloca a Terra em movimento ao redor do Sol. Em uma discussão inspirada em Kuhn, os estudantes comparam corrigir um número dentro do modelo anterior e reorganizar o modo como os movimentos planetários são explicados.",
+      "prompt": "O que os pesquisadores fariam ao praticar ciência normal dentro do novo quadro?",
+      "method": "Use o modelo aceito para formular um problema delimitado.",
+      "steps": [
+        "Ele fornece hipóteses e métodos compartilhados de investigação.",
+        "Calcular trajetórias e confrontar previsões com observações é trabalhar dentro dessas referências."
+      ],
+      "answer": "Resolver problemas astronômicos utilizando o quadro já aceito.",
+      "board": "Unesp",
+      "year": 2019,
+      "number": 12
+    },
+    "filosofia-187fbe3fcd96f954": {
+      "sourceKey": "prova-unicamp-2024-1a-fase-caderno-q-y--52",
+      "focus": "Avaliar prazeres e o custo de persegui-los",
+      "support": "Um amigo convida outra pessoa para um banquete caro. A refeição lhe daria prazer, mas assumir a dívida exigiria meses de preocupação. Um jantar simples com amigos também é possível.",
+      "prompt": "Por que uma escolha epicurista pode preferir o jantar simples sem condenar o prazer?",
+      "method": "Compare a satisfação imediata com seus efeitos sobre a tranquilidade.",
+      "steps": [
+        "A reflexão epicurista considera consequências e a possibilidade de evitar sofrimento duradouro.",
+        "A refeição simples preserva amizade e saciedade sem a ansiedade da dívida."
+      ],
+      "answer": "Recusar o banquete pode servir a uma vida mais prazerosa e tranquila no conjunto.",
+      "board": "Unicamp",
+      "year": 2024,
+      "number": 52
+    },
+    "filosofia-1cdeb546bb595f75": {
+      "sourceKey": "unesp-2026-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--57",
+      "focus": "Procure que escolhas ele conseguia fazer sem coerção.",
+      "support": "Uma pessoa assina um contrato por receio de perder sua única fonte de renda. Outra assina após examinar condições, razões e alternativas viáveis. As assinaturas têm a mesma aparência no papel.",
+      "prompt": "Que dado ajudaria a investigar se o primeiro trabalhador pôde decidir segundo juízo próprio?",
+      "method": "Procure que escolhas ele conseguia fazer sem coerção.",
+      "steps": [
+        "O contrato informa sua assinatura, mas não informa as consequências de recusar.",
+        "Conhecer pressões e alternativas torna a análise de autonomia mais precisa."
+      ],
+      "answer": "As alternativas efetivamente disponíveis e as consequências de recusar.",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 57
+    },
+    "filosofia-1e9a94aeeeb17219": {
+      "sourceKey": "uerj-2019-qualificacao-2-16",
+      "focus": "Busque no par de definições um critério que possa ser aplicado ao caso.",
+      "support": "Um ambulatório define “saudável” como “quem não está doente” e “doente” como “quem não está saudável”. Duas equipes recebem o mesmo prontuário e discordam.",
+      "prompt": "Por que acrescentar a segunda frase não ajuda as equipes a resolver o desacordo?",
+      "method": "Busque no par de definições um critério que possa ser aplicado ao caso.",
+      "steps": [
+        "Cada palavra é explicada apenas por meio da outra. Nenhuma das frases indica o que observar no prontuário.",
+        "As equipes precisam explicitar indicadores e os limites de seu uso, que depois poderão ser criticados."
+      ],
+      "answer": "Há circularidade. Trocar um termo por seu oposto não fornece uma condição independente de classificação.",
+      "board": "UERJ",
+      "year": 2019,
+      "number": 16
+    },
+    "filosofia-1eaa6a976964185e": {
+      "sourceKey": "unesp-2024-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--12",
+      "focus": "Observe o próprio ato de duvidar.",
+      "support": "Descartes decide examinar crenças que podem ser postas em dúvida. Imagine o instante em que ele pensa «talvez tudo o que percebo seja engano».",
+      "prompt": "Que atividade continua ocorrendo mesmo quando o pensador suspeita de engano?",
+      "method": "Observe o próprio ato de duvidar.",
+      "steps": [
+        "Dizer a si mesmo que pode estar enganado já exige pensar.",
+        "A tentativa de negar todo pensamento é ela mesma um pensamento."
+      ],
+      "answer": "O ato de pensar está ocorrendo.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 12
+    },
+    "filosofia-212d920e583d8fcc": {
+      "sourceKey": "uel-2023-segunda-fase-filosofia--1",
+      "focus": "Epicuro e os estoicos diante de uma perda",
+      "support": "Uma música perde um concurso e deixa de tocar por acreditar que a aprovação do júri era indispensável para uma vida boa. Seus amigos continuam disponíveis e sua capacidade de ensaiar permanece.",
+      "prompt": "Se a música disser “não controlo o resultado, então não devo ensaiar”, que distinção perdeu?",
+      "method": "Separe dor, desejo, julgamento e aquilo que depende do agente.",
+      "steps": [
+        "O resultado depende também de critérios do júri e das demais concorrentes.",
+        "Ensaiar, buscar orientação e cuidar do instrumento são possibilidades de ação que permanecem ao seu alcance."
+      ],
+      "answer": "Distinguir controle de resultado não equivale a recomendar passividade.",
+      "board": "UEL",
+      "year": 2023,
+      "number": 1
+    },
+    "filosofia-230727f8d99b86e5": {
+      "sourceKey": "ufpr-2024-primeira-fase-ingles--79",
+      "focus": "Reconhecimento e distribuição",
+      "support": "Um conselho, inspirado no debate sobre redistribuição e reconhecimento, pode financiar transporte para estudantes ou revisar um procedimento que desqualifica relatos em língua indígena.",
+      "prompt": "Se o auxílio de transporte for universal, mas os relatos continuarem descartados, qual desigualdade persiste?",
+      "method": "Identifique o obstáculo que cada política modifica.",
+      "steps": [
+        "O auxílio reduz um custo material de participação.",
+        "A desqualificação da língua afeta quem é reconhecido como alguém capaz de testemunhar e produzir conhecimento."
+      ],
+      "answer": "Persiste uma desigualdade de reconhecimento e credibilidade, que não é corrigida apenas por renda ou transporte.",
+      "board": "UFPR",
+      "year": 2024,
+      "number": 79
+    },
+    "filosofia-25742809aa7e52aa": {
+      "sourceKey": "unesp-2025-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--55",
+      "focus": "Identifique exatamente a afirmação atingida pelo contraexemplo.",
+      "support": "Mênon oferece como definição didática de virtude “cumprir bem as próprias tarefas”. Um interlocutor imagina alguém muito hábil em enganar credores.",
+      "prompt": "O exemplo contradiz a existência de pessoas virtuosas ou testa o critério proposto? Que ajuste seria necessário?",
+      "method": "Identifique exatamente a afirmação atingida pelo contraexemplo.",
+      "steps": [
+        "O enganador satisfaz a condição de habilidade sem ser, por isso, virtuoso. Basta esse caso para mostrar que o critério é largo demais.",
+        "A definição precisaria distinguir a competência para um fim da qualidade moral desse fim."
+      ],
+      "answer": "O exemplo derruba a suficiência da habilidade, sem negar que haja pessoas virtuosas.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 55
+    },
+    "filosofia-260fddfbbbd9b42f": {
+      "sourceKey": "prova-unicamp-2025-1a-fase-caderno-q-z--22",
+      "focus": "Separe a regularidade observada do mecanismo que se pretende explicar.",
+      "support": "Na caverna descrita por Platão, um prisioneiro reconhece todas as sombras que passam pela parede, mas nunca viu os objetos que as produzem.",
+      "prompt": "A precisão ao reconhecer sombras é suficiente para explicar sua origem? Proponha uma observação que distinguia as duas habilidades.",
+      "method": "Separe a regularidade observada do mecanismo que se pretende explicar.",
+      "steps": [
+        "O prisioneiro pode acertar a sequência das imagens por familiaridade, sem identificar a ligação entre objeto, luz e projeção.",
+        "Se o objeto for movido em relação à luz, prever como a sombra mudará exige uma relação explicativa adicional."
+      ],
+      "answer": "A precisão anterior não basta. Uma alteração controlada da posição da luz ou do objeto testa a explicação da projeção.",
+      "board": "Unicamp",
+      "year": 2025,
+      "number": 22
+    },
+    "filosofia-2e78ea6cdd7364e8": {
+      "sourceKey": "unesp-2026-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--58",
+      "focus": "Situação e projeto na leitura de Beauvoir",
+      "support": "Uma trabalhadora mais velha deseja participar de um curso noturno. Há vaga e matrícula gratuita, mas o último ônibus sai antes do fim da aula. A adaptação parte da crítica de Beauvoir ao modo como a sociedade trata a velhice.",
+      "prompt": "Depois de criar uma linha de ônibus tardia, pode-se prever que todas as trabalhadoras se matricularão?",
+      "method": "Separe a possibilidade abstrata das condições de realizá-la.",
+      "steps": [
+        "A nova linha remove um impedimento material específico.",
+        "Disponibilidade de transporte não torna idênticos os projetos, as condições de saúde ou as responsabilidades das pessoas."
+      ],
+      "answer": "A política amplia opções. Não determina uma resposta uniforme nem elimina todos os obstáculos.",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 58
+    },
+    "filosofia-2ea17908ec13cdb9": {
+      "sourceKey": "unesp-2015-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--11",
+      "focus": "Pergunte o que acontecerá com os direitos de quem perdeu.",
+      "support": "Uma maioria decide impedir que uma pequena associação defenda publicamente sua posição. A proposta recebeu mais votos, mas retiraria de parte da população a oportunidade de contestar decisões posteriores.",
+      "prompt": "Por que contar os votos é insuficiente para avaliar o caráter democrático da proposta?",
+      "method": "Pergunte o que acontecerá com os direitos de quem perdeu.",
+      "steps": [
+        "A maioria venceu uma votação.",
+        "Impedir a manifestação da minoria restringe pluralismo e participação futuros."
+      ],
+      "answer": "A decisão precisa ser avaliada também pela proteção do direito de oposição.",
+      "board": "Unesp",
+      "year": 2015,
+      "number": 11
+    },
+    "filosofia-2ef5c82738ab7b01": {
+      "sourceKey": "unesp-2017-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--12",
+      "focus": "Máxima e universalização em Kant",
+      "support": "Uma pessoa pede um livro emprestado prometendo devolvê-lo amanhã, embora já tenha decidido vendê-lo. Ela argumenta que o dinheiro financiará uma finalidade socialmente valiosa.",
+      "prompt": "Como ficaria a máxima se fosse convertida em regra geral, e o que ocorreria com o meio escolhido?",
+      "method": "Avalie a regra que a pessoa se autoriza a seguir.",
+      "steps": [
+        "A máxima admite prometer falsamente sempre que o resultado pareça bom ao agente.",
+        "Se a regra fosse universal, a promessa deixaria de ser base confiável do empréstimo que a própria regra pretende obter."
+      ],
+      "answer": "A máxima mina a prática da qual depende. O fim desejável não basta para justificá-la no teste kantiano.",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 12
+    },
+    "filosofia-30154dad605fa0a6": {
+      "sourceKey": "unesp-2022-1-fase-vestibular-regular-conhecimentos-gerais-areas-de-exatas-e-humanidades-objetiva--56",
+      "focus": "Observe se a pergunta pede exemplares ou aquilo que os fundamenta.",
+      "support": "Um estudante aponta três canções diferentes e diz que todas são belas. Em um diálogo inspirado na República de Platão, a colega pergunta pelo que é o belo em si. As canções mudam; a pergunta busca algo comum aos exemplos.",
+      "prompt": "Listar mais canções responderia diretamente à pergunta da colega?",
+      "method": "Observe se a pergunta pede exemplares ou aquilo que os fundamenta.",
+      "steps": [
+        "A lista acrescentaria novos casos considerados belos.",
+        "A pergunta platônica pede compreender o belo em si, para além de uma coleção de aparências sensíveis."
+      ],
+      "answer": "A lista ilustra a questão, mas não explica o belo em si.",
+      "board": "Unesp",
+      "year": 2022,
+      "number": 56
+    },
+    "filosofia-309948cd5e34185c": {
+      "sourceKey": "uel-2020-primeira-fase-tipo-1--44",
+      "focus": "Aplicar a falsificabilidade de Popper",
+      "support": "Um laboratório afirma que um sensor dispara sempre ao atingir 20 °C. Seu concorrente afirma que ele dispara quando o ambiente está “adequado”, chamando de adequado qualquer ambiente em que o alarme já tenha disparado.",
+      "prompt": "Depois de dez testes favoráveis, o laboratório chama sua lei de definitivamente verdadeira. Como reescrever o relatório?",
+      "method": "Especifique qual observação contaria contra a hipótese antes do teste.",
+      "steps": [
+        "Os dez ensaios documentam desempenho em condições determinadas. Não cobrem todas as condições futuras.",
+        "Para Popper, sobreviver a testes exigentes aumenta a corroboração provisória, sem provar uma proposição universal."
+      ],
+      "answer": "Relate os dez testes e seus limites. Mantenha explícito qual resultado futuro contrariaria a hipótese.",
+      "board": "UEL",
+      "year": 2020,
+      "number": 44
+    },
+    "filosofia-30fec6ebd0223250": {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--67",
+      "focus": "Poder arbitrário e direito de contestar",
+      "support": "Em uma adaptação do problema da acusação pública em Maquiavel, duas cidades permitem denunciar abusos. Em Alba, o governante escolhe quais denúncias serão ouvidas. Em Bruna, uma instância independente deve registrar a queixa e fundamentar a decisão.",
+      "prompt": "Uma denúncia impopular é rejeitada nas duas cidades. Que diferença continua relevante para avaliar as instituições?",
+      "method": "Compare quem pode exigir razões nas duas regras.",
+      "steps": [
+        "Em Alba, o governante pode impedir que a queixa entre no debate; em Bruna, a instância tem de tratá-la segundo uma regra pública.",
+        "O resultado idêntico não informa por si só se os atingidos puderam contestar o poder."
+      ],
+      "answer": "Importam o acesso ao procedimento, a independência do julgador e a obrigação de justificar a rejeição.",
+      "board": "UFPR",
+      "year": 2023,
+      "number": 67
+    },
+    "filosofia-33b19049ad79a2b0": {
+      "sourceKey": "uel-2024-1a-fase-tipo1--16",
+      "focus": "Distinguir manipulação de símbolos e compreensão",
+      "support": "Num experimento de pensamento, uma pessoa que não conhece chinês usa um livro de regras para devolver símbolos corretos. Fora da sala, uma interlocutora lê as respostas como chinesas.",
+      "prompt": "Alguém objeta que a pessoa não entende, mas o sistema inteiro pode entender. O teste original refutou essa objeção?",
+      "method": "Separe a correção da saída da atribuição de entendimento.",
+      "steps": [
+        "A descrição especifica o que a pessoa faz. A objeção muda a unidade de análise para pessoa, regras e memória em conjunto.",
+        "Negar a compreensão de uma parte não estabelece automaticamente a mesma conclusão sobre o sistema."
+      ],
+      "answer": "A objeção continua aberta. É preciso explicitar um critério de compreensão aplicável ao conjunto.",
+      "board": "UEL",
+      "year": 2024,
+      "number": 16
+    },
+    "filosofia-340b652e3ae493b8": {
+      "sourceKey": "unesp-2021-2-fase-vestibular-regular-conhecimentos-especificos-objetiva--39",
+      "focus": "Mantenha as condições da hipótese e troque o resultado previsto.",
+      "support": "Um observador registra que certo metal dilatou nas últimas vinte vezes em que foi aquecido nas mesmas condições. Ele propõe que isso acontecerá em toda repetição futura dessas condições.",
+      "prompt": "Que observação contrariaria a hipótese universal formulada pelo observador?",
+      "method": "Mantenha as condições da hipótese e troque o resultado previsto.",
+      "steps": [
+        "O enunciado afirma que haverá dilatação em cada repetição nessas condições.",
+        "Um ensaio confiável sob as mesmas condições sem dilatação entraria em conflito com a hipótese."
+      ],
+      "answer": "Um caso bem verificado de ausência de dilatação nas condições previstas.",
+      "board": "Unesp",
+      "year": 2021,
+      "number": 39
+    },
+    "filosofia-34dfd7b3a2f23dd8": {
+      "sourceKey": "uel-2022-fase-unica-tipo-1-ingles--12",
+      "focus": "Pluralidade e responsabilidade política",
+      "support": "Numa assembleia, quatro associações elaboram um plano com propostas divergentes. Um dirigente anuncia que o texto representa uma vontade anterior e única e quer abolir futuras deliberações.",
+      "prompt": "O acordo final demonstra que as diferenças eram dispensáveis? Responda a partir da pluralidade em Arendt.",
+      "method": "Considere quem inicia a ação e quem pode responder por ela.",
+      "steps": [
+        "Os participantes chegaram ao texto pela troca de argumentos e pela possibilidade de iniciar propostas.",
+        "Suprimir futuras deliberações converte um resultado contingente em ordem imune à participação."
+      ],
+      "answer": "O acordo é produto da ação em comum. Não elimina a pluralidade que tornou essa ação possível.",
+      "board": "UEL",
+      "year": 2022,
+      "number": 12
+    },
+    "filosofia-352c6621f77b19d0": {
+      "sourceKey": "uem-2016-verao-prova-3-filosofia--9",
+      "focus": "Escolha e incerteza",
+      "support": "Um estudante lê Kierkegaard e hesita entre duas carreiras. Uma paga mais e lhe desagrada; a outra corresponde a seu projeto, mas não oferece garantia de emprego. Um amigo recomenda esperar até eliminar toda incerteza.",
+      "prompt": "Por que a recomendação do amigo pode inviabilizar a escolha em vez de resolvê-la?",
+      "method": "Avalie o sentido de escolher sem supor garantia sobre o resultado.",
+      "steps": [
+        "Uma escolha entre projetos envolve um futuro ainda não realizado.",
+        "Saber mais pode reduzir riscos, mas transformar certeza integral em requisito impede o próprio ato de decidir."
+      ],
+      "answer": "A ausência de garantia não elimina a liberdade. É na decisão situada que o estudante assume uma possibilidade.",
+      "board": "UEM",
+      "year": 2016,
+      "number": 9
+    },
+    "filosofia-3692ffd46ec8ff5c": {
+      "sourceKey": "ufpr-2019-segunda-fase-filosofia--1",
+      "focus": "Aplique o mesmo critério aos dois casos antes de escolher uma autoridade.",
+      "support": "Sócrates é apresentado como alguém que interroga as convicções da cidade. Em uma adaptação, um conselheiro propõe a regra “é justo tudo o que uma autoridade manda”. Duas autoridades emitem ordens incompatíveis para o mesmo caso.",
+      "prompt": "Como usar as duas ordens para exigir uma definição mais precisa de justiça?",
+      "method": "Aplique o mesmo critério aos dois casos antes de escolher uma autoridade.",
+      "steps": [
+        "Pelo critério apresentado, tanto cumprir como descumprir uma das ordens seria justo quando se obedece à autoridade oposta.",
+        "É necessário explicar qual razão ou competência confere legitimidade à decisão, em vez de apenas repetir que alguém mandou."
+      ],
+      "answer": "As ordens expõem a insuficiência do critério. A pergunta passa a ser o que torna justa a autoridade para esse caso.",
+      "board": "UFPR",
+      "year": 2019,
+      "number": 1
+    },
+    "filosofia-36a36e56d6d40da2": {
+      "sourceKey": "treino-ext--uel-2023-1-fase--38",
+      "focus": "Investigar o papel da razão no pensamento de Agostinho",
+      "support": "Em um debate sobre Agostinho, uma estudante crê antes de conhecer uma argumentação filosófica. Mais tarde, passa a compreender melhor o conteúdo da crença com a ajuda dessa argumentação.",
+      "prompt": "Que pergunta seria histórica e que pergunta examinaria a validade do argumento usado pela estudante?",
+      "method": "Distinga procurar razões para a fé de tornar a prova condição histórica de toda crença.",
+      "steps": [
+        "Investigar quando ela ouviu o argumento ou quem o transmitiu é buscar um acontecimento.",
+        "Verificar se a conclusão decorre de suas premissas é avaliar a estrutura de uma justificativa."
+      ],
+      "answer": "“Quando conheceu o argumento?” é histórica. “A conclusão se segue das premissas?” é filosófico-argumentativa.",
+      "board": "UEL",
+      "year": 2023,
+      "number": 38
+    },
+    "filosofia-3aa635ac407b70d9": {
+      "sourceKey": "unesp-2017-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--12",
+      "focus": "Compare a ação externa com o motivo dado.",
+      "support": "Uma tesoureira descobre que recebeu um valor a mais por engano. Ela pode devolver o dinheiro por medo de fiscalização, para aumentar o bem-estar do grupo ou porque considera que todos devem agir honestamente mesmo quando ninguém observa.",
+      "prompt": "O resultado visível da devolução permite identificar sozinho o motivo kantiano?",
+      "method": "Compare a ação externa com o motivo dado.",
+      "steps": [
+        "Os três motivos poderiam levar à mesma devolução.",
+        "Para distinguir o valor moral atribuído por Kant, é preciso investigar a regra pela qual a pessoa decidiu."
+      ],
+      "answer": "O resultado visível não revela sozinho se houve ação por dever.",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 12
+    },
+    "filosofia-3f07baacad1355c3": {
+      "sourceKey": "unesp-2026-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--58",
+      "focus": "Situação e projeto na leitura de Beauvoir",
+      "support": "Uma trabalhadora mais velha deseja participar de um curso noturno. Há vaga e matrícula gratuita, mas o último ônibus sai antes do fim da aula. A adaptação parte da crítica de Beauvoir ao modo como a sociedade trata a velhice.",
+      "prompt": "Que diferença existe entre dizer “ela escolheu não ir” e descrever as condições de sua escolha?",
+      "method": "Separe a possibilidade abstrata das condições de realizá-la.",
+      "steps": [
+        "A primeira frase registra apenas o desfecho.",
+        "A segunda considera horário, transporte e alternativas disponíveis. A situação impõe limites sem transformar a pessoa em alguém sem projetos."
+      ],
+      "answer": "A matrícula formal não garante uma escolha praticável. A análise precisa reunir projeto pessoal e condições materiais.",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 58
+    },
+    "filosofia-3f5724d6ea83c901": {
+      "sourceKey": "famerp-2013-1-fase-unicamp-comvest-conhecimentos-gerais-q-e-z-objetiva--1",
+      "focus": "Separe a capacidade de responder da capacidade de dar razões.",
+      "support": "Na assembleia de uma cidade, uma pessoa se apresenta como sábia porque responde depressa. Ao ser interrogada sobre justiça, não consegue justificar sua primeira resposta.",
+      "prompt": "Formule uma pergunta que teste sua alegação de sabedoria sem recorrer à rapidez com que ela fala.",
+      "method": "Separe a capacidade de responder da capacidade de dar razões.",
+      "steps": [
+        "A rapidez descreve a execução de uma tarefa. Não mostra que o critério empregado resiste a uma objeção.",
+        "Pedir um caso difícil obriga o interlocutor a explicar quando a sua regra deixaria de valer."
+      ],
+      "answer": "Uma pergunta possível é “Que situação faria você rever sua definição de justiça, e por quê?”.",
+      "board": "FAMERP",
+      "year": 2013,
+      "number": 1
+    },
+    "filosofia-40f04aa09edc9736": {
+      "sourceKey": "unesp-2025-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--59",
+      "focus": "Leia a relação geral e aplique-a aos objetos descritos.",
+      "support": "As regras do exercício dizem que todo quadrado tem quatro lados e que todas as figuras do cartão A são quadradas. No cartão B há uma figura sobre a qual sabemos apenas que tem quatro lados.",
+      "prompt": "Qual conclusão se segue necessariamente para o cartão A?",
+      "method": "Leia a relação geral e aplique-a aos objetos descritos.",
+      "steps": [
+        "Todas as figuras de A estão no grupo dos quadrados.",
+        "Todo membro desse grupo tem quatro lados."
+      ],
+      "answer": "Todas as figuras de A têm quatro lados.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 59
+    },
+    "filosofia-434255832e0122ea": {
+      "sourceKey": "unesp-2025-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--56",
+      "focus": "Comparar ferramenta nova e mudança de critérios",
+      "support": "Um programa de inteligência artificial reduz de um dia a um minuto a classificação de imagens. Os pesquisadores ainda usam as mesmas categorias e o mesmo teste de acerto.",
+      "prompt": "O ganho de velocidade basta para afirmar, em termos de Kuhn, que ocorreu uma revolução científica?",
+      "method": "Mantenha fixo o problema resolvido e examine o que mudou nas regras de validação.",
+      "steps": [
+        "A técnica acelerou uma atividade já definida. O problema, as categorias aceitas e o padrão de acerto permaneceram os mesmos.",
+        "Uma revolução envolveria mudanças no quadro que define as questões admissíveis ou as boas soluções."
+      ],
+      "answer": "A descrição sustenta inovação técnica dentro do paradigma. A velocidade sozinha não demonstra uma revolução.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 56
+    },
+    "filosofia-453961b276af7c93": {
+      "sourceKey": "unesp-2015-1-fase-meio-de-ano-conhecimentos-gerais-versao-1-objetiva--58",
+      "focus": "Distinguir uso e juízo estético",
+      "support": "Dois jurados examinam uma cadeira exposta. Um testa se ela suporta peso. Outra compara sua forma a uma escultura e observa a sensação de desequilíbrio criada pelas pernas.",
+      "prompt": "Se a cadeira falhar no teste de carga, qual juízo estará refutado? Qual precisará de outro argumento?",
+      "method": "Pergunte que propriedade é avaliada e para qual finalidade.",
+      "steps": [
+        "O teste incide sobre a utilidade como assento.",
+        "A apreciação da aparência e da tensão formal não afirmava que alguém pudesse sentar-se nela."
+      ],
+      "answer": "A falha corrige o juízo de utilidade. Não invalida por si só o juízo estético.",
+      "board": "Unesp",
+      "year": 2015,
+      "number": 58
+    },
+    "filosofia-45d1b03beeebd00e": {
+      "sourceKey": "unesp-2012-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--55",
+      "focus": "Preconceito linguístico e injustiça epistêmica",
+      "support": "A questão sobre preconceito linguístico inspira uma audiência pública. Dois moradores relatam o mesmo defeito num viaduto e mostram fotos datadas. O relator considera confiável apenas quem empregou a variedade linguística que ele considera prestigiosa. O formulário também não permite descrever um tipo de alagamento recorrente no bairro.",
+      "prompt": "A lacuna do formulário tem exatamente o mesmo mecanismo que o descrédito do depoente?",
+      "method": "Identifique o que pesa no julgamento do depoimento e quem participa da interpretação.",
+      "steps": [
+        "O descrédito atinge quem fala e a confiança em seu relato.",
+        "A lacuna atinge as categorias disponíveis para registrar uma experiência."
+      ],
+      "answer": "São mecanismos distintos: julgamento de credibilidade e limitação dos recursos de interpretação.",
+      "board": "Unesp",
+      "year": 2012,
+      "number": 55
+    },
+    "filosofia-46745f294b0caa2b": {
+      "sourceKey": "prova-unicamp-2025-1a-fase-caderno-q-z--23",
+      "focus": "Oportunidades reais e capacidade de participar",
+      "support": "Wollstonecraft contesta a exclusão política e educacional das mulheres. Numa situação didática, uma escola abre um concurso a todos, mas oferece a preparação apenas aos alunos de um internato historicamente masculino.",
+      "prompt": "Uma candidata não fala na assembleia porque depende de recomendação do único professor que rejeita sua proposta. O silêncio prova consentimento?",
+      "method": "Verifique quem consegue de fato usar a oportunidade anunciada.",
+      "steps": [
+        "A estudante dispõe formalmente de voz, mas o custo de contrariar o professor pode comprometer sua oportunidade acadêmica.",
+        "Uma explicação do silêncio precisa distinguir concordância, medo de retaliação e ausência de tempo ou informação."
+      ],
+      "answer": "Não. Uma condição de dependência pode restringir a manifestação mesmo sem proibição explícita.",
+      "board": "Unicamp",
+      "year": 2025,
+      "number": 23
+    },
+    "filosofia-48627a15b9a1ddeb": {
+      "sourceKey": "unesp-2024-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--10",
+      "focus": "Separe relato de acontecimento e juízo de valor.",
+      "support": "Um texto político distingue descrever como governantes agem e defender como deveriam agir. Uma aluna registra que um governo censurou críticas e depois escreve que a censura foi injusta.",
+      "prompt": "Qual frase exigiria evidência histórica direta para ser estabelecida?",
+      "method": "Separe relato de acontecimento e juízo de valor.",
+      "steps": [
+        "A primeira frase informa uma ação atribuída ao governo.",
+        "A segunda avalia essa ação segundo um critério de justiça."
+      ],
+      "answer": "A afirmação de que houve censura pede documentos ou testemunhos sobre o acontecimento.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 10
+    },
+    "filosofia-502f68654c4e863f": {
+      "sourceKey": "treino-ext--uel-2023-1-fase--38",
+      "focus": "Investigar o papel da razão no pensamento de Agostinho",
+      "support": "Em um debate sobre Agostinho, uma estudante crê antes de conhecer uma argumentação filosófica. Mais tarde, passa a compreender melhor o conteúdo da crença com a ajuda dessa argumentação.",
+      "prompt": "A ordem desses acontecimentos prova que a estudante não pôde usar a razão em nenhum momento?",
+      "method": "Distinga procurar razões para a fé de tornar a prova condição histórica de toda crença.",
+      "steps": [
+        "A questão separa o momento em que se passa a crer do trabalho posterior de compreensão.",
+        "Uma crença anterior pode motivar perguntas e ser interpretada com argumentos; a anterioridade não implica incompatibilidade."
+      ],
+      "answer": "Não. A sequência é compatível com a colaboração entre fé e razão proposta por Agostinho.",
+      "board": "UEL",
+      "year": 2023,
+      "number": 38
+    },
+    "filosofia-5283bb50c414c2fd": {
+      "sourceKey": "uel-2025-fase-unica-espanhol--28",
+      "focus": "Distinguir ciência normal de mudança de paradigma",
+      "support": "Um observatório prevê a posição de um astro. Uma discrepância leva uma equipe a recalibrar o relógio e outra a propor uma nova maneira de definir a trajetória.",
+      "prompt": "Qual resposta é compatível com a ciência normal de Kuhn e qual poderia anunciar uma ruptura?",
+      "method": "Identifique se o pesquisador muda a medida, o instrumento ou o quadro que torna o problema inteligível.",
+      "steps": [
+        "Recalibrar o relógio preserva o modelo aceito e trata o desvio como problema resolvível dentro dele.",
+        "Uma nova definição de trajetória pode alterar os conceitos e critérios através dos quais a comunidade avalia os resultados."
+      ],
+      "answer": "A recalibração exemplifica ciência normal. A redefinição só será ruptura se efetivamente substituir o quadro compartilhado.",
+      "board": "UEL",
+      "year": 2025,
+      "number": 28
+    },
+    "filosofia-53bdb8e0e0a7248c": {
+      "sourceKey": "unesp-2025-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--10",
+      "focus": "Diferenciar fundamento religioso, eficácia e legitimidade",
+      "support": "Em uma disputa de sucessão, um candidato reivindica direito divino e outro apresenta alianças e recursos que lhe permitiriam governar. Nenhum discute como os governados poderiam contestar abusos.",
+      "prompt": "Que tipo de evidência poderia fortalecer o segundo argumento sem responder à objeção republicana?",
+      "method": "Separe os tipos de justificação de um governo.",
+      "steps": [
+        "Apoios estáveis e capacidade administrativa indicariam possibilidade prática de conservar o poder.",
+        "Esses recursos não demonstram que o exercício do poder esteja sujeito a controle pelos cidadãos."
+      ],
+      "answer": "A eficácia do governo e sua sujeição a limites públicos pedem evidências diferentes.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 10
+    },
+    "filosofia-542edb2425bf3dc7": {
+      "sourceKey": "prova-fuvest-2024-1a-fase-caderno-v--23",
+      "focus": "Considere a possibilidade de uma terceira situação entre as alternativas apresentadas.",
+      "support": "A partir da discussão dos opostos no Fédon, uma estudante formula “se algo esfria, sua temperatura diminui”. Ela acrescenta que tudo o que não esfria necessariamente aquece.",
+      "prompt": "Um copo mantido à mesma temperatura testa qual das duas afirmações?",
+      "method": "Considere a possibilidade de uma terceira situação entre as alternativas apresentadas.",
+      "steps": [
+        "O copo não esfria, mas tampouco aquece. Ele satisfaz a condição da segunda frase e contraria seu resultado.",
+        "Na primeira frase, não se afirma que o copo esteja esfriando. Por isso, a temperatura estável não a contradiz."
+      ],
+      "answer": "O caso refuta a segunda afirmação, que trata aquecer e esfriar como se esgotassem todas as possibilidades.",
+      "board": "Fuvest",
+      "year": 2024,
+      "number": 23
+    },
+    "filosofia-54875010b118d740": {
+      "sourceKey": "unesp-2017-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--10",
+      "focus": "Leia exatamente as condições e o prazo.",
+      "support": "Uma pesquisadora prevê que, sob certas condições, uma semente germinará em cinco dias. Um grupo defende a afirmação por respeito a um livro de autoridade. Outro prepara condições controladas e registra os resultados.",
+      "prompt": "Se todos os ensaios até hoje deram certo, qual resultado futuro exigiria reexaminar a previsão?",
+      "method": "Leia exatamente as condições e o prazo.",
+      "steps": [
+        "Um ensaio fora das condições previstas não testa a mesma afirmação.",
+        "Um ensaio confiável nas condições estabelecidas sem germinação no prazo contrariaria a previsão."
+      ],
+      "answer": "Ausência de germinação no prazo sob as condições previstas.",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 10
+    },
+    "filosofia-54905e230e9f860b": {
+      "sourceKey": "unesp-2017-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--12",
+      "focus": "Observe o critério usado para decidir.",
+      "support": "Uma tesoureira descobre que recebeu um valor a mais por engano. Ela pode devolver o dinheiro por medo de fiscalização, para aumentar o bem-estar do grupo ou porque considera que todos devem agir honestamente mesmo quando ninguém observa.",
+      "prompt": "Qual motivo expressa mais diretamente a ideia kantiana de agir por dever?",
+      "method": "Observe o critério usado para decidir.",
+      "steps": [
+        "O medo depende de uma consequência pessoal e o cálculo de benefícios depende dos efeitos.",
+        "A terceira justificativa pergunta se a regra da conduta pode valer para todos."
+      ],
+      "answer": "Devolver por reconhecer o dever de agir honestamente.",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 12
+    },
+    "filosofia-57190487654c533b": {
+      "sourceKey": "unesp-2018-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--12",
+      "focus": "Confrontar dever e estratégia política",
+      "support": "Um governante obtém obediência prometendo uma consulta que sabe que nunca realizará. A medida lhe dá estabilidade por um mês.",
+      "prompt": "Se o governante cumprir a consulta apenas por medo de perder apoio, como distinguir conformidade ao dever e motivação pelo dever?",
+      "method": "Pergunte separadamente se o meio funciona e se respeita quem é afetado.",
+      "steps": [
+        "O mesmo ato exterior pode ter razões diferentes.",
+        "A pergunta sobre o dever investiga a máxima da ação. O cálculo de conveniência pergunta quais efeitos o governante pretende obter."
+      ],
+      "answer": "Cumprir a promessa mostra conformidade pública. Para atribuir valor moral kantiano é preciso examinar o motivo.",
+      "board": "Unesp",
+      "year": 2018,
+      "number": 12
+    },
+    "filosofia-58311fd3c640b152": {
+      "sourceKey": "unesp-2018-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--9",
+      "focus": "Distinguir analogia, observação e necessidade",
+      "support": "Um personagem dos Diálogos de Hume compara o universo a uma obra planejada. Num debate atual, uma pessoa compara duas peças mecânicas: ambas são simétricas, mas só uma traz marcas verificáveis de fabricação.",
+      "prompt": "Uma nova peça sem simetria traz a assinatura da oficina. O que isso muda numa regra que exige simetria em toda obra dessa oficina?",
+      "method": "Pergunte o que cada semelhança efetivamente sustenta.",
+      "steps": [
+        "A nova peça vem da oficina e não satisfaz a condição que seria obrigatória.",
+        "Isso derruba a regra universal, mas não impede que a oficina tenha produzido outras peças simétricas."
+      ],
+      "answer": "A simetria deixou de poder ser tratada como condição necessária para atribuir uma peça à oficina.",
+      "board": "Unesp",
+      "year": 2018,
+      "number": 9
+    },
+    "filosofia-5a4f1d44eaa1926f": {
+      "sourceKey": "unesp-2027-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--59",
+      "focus": "Reconhecer o que conta como experiência estética",
+      "support": "Uma curadora põe no museu um espelho trincado, com um texto pedindo que o visitante procure seu rosto entre as rachaduras. Uma loja possui outro espelho igual à espera de conserto.",
+      "prompt": "Dizer que os dois espelhos têm o mesmo defeito físico resolve se produzem a mesma experiência estética?",
+      "method": "Compare a função habitual do objeto com a operação feita pelo artista.",
+      "steps": [
+        "O diagnóstico material é o mesmo: a superfície está trincada.",
+        "O enquadramento, a proposta de olhar e o lugar de circulação dão à trinca uma função expressiva na instalação."
+      ],
+      "answer": "A igualdade física pode coexistir com usos e sentidos diferentes. É necessário analisar a proposta e sua recepção.",
+      "board": "Unesp",
+      "year": 2027,
+      "number": 59
+    },
+    "filosofia-5e66e7f25d374998": {
+      "sourceKey": "uel-2025-fase-unica-espanhol--28",
+      "focus": "Distinguir ciência normal de mudança de paradigma",
+      "support": "Um observatório prevê a posição de um astro. Uma discrepância leva uma equipe a recalibrar o relógio e outra a propor uma nova maneira de definir a trajetória.",
+      "prompt": "Se o relógio realmente estiver atrasado e a previsão corrigida coincidir com a medida, que conclusão seria precipitada?",
+      "method": "Identifique se o pesquisador muda a medida, o instrumento ou o quadro que torna o problema inteligível.",
+      "steps": [
+        "A discrepância inicial tem agora uma explicação interna ao quadro anterior.",
+        "Isso enfraquece o motivo local para substituí-lo, mas uma coincidência não garante que o quadro resolva qualquer outro problema."
+      ],
+      "answer": "É precipitado declarar tanto uma revolução consumada quanto a validade final do paradigma.",
+      "board": "UEL",
+      "year": 2025,
+      "number": 28
+    },
+    "filosofia-5e773501736e3cf0": {
+      "sourceKey": "uem-2018-verao-prova-3-filosofia--1",
+      "focus": "Comparar o modelo inteligível e a forma do objeto",
+      "support": "Um escultor faz três estátuas do mesmo personagem, uma em barro, outra em bronze e outra em madeira. Uma visitante diz que o personagem é a quarta estátua guardada em outro cômodo.",
+      "prompt": "Por que a quarta estátua não resolve a pergunta platônica sobre o que as três têm em comum?",
+      "method": "Separe a semelhança percebida da explicação filosófica do que as coisas são.",
+      "steps": [
+        "Outra estátua seria mais um indivíduo e também poderia ser comparada às demais.",
+        "A pergunta pelo inteligível procura o princípio em virtude do qual reconhecemos uma característica comum, e não outro exemplar sensível."
+      ],
+      "answer": "Acrescentar um exemplar amplia a coleção. Não explica por que os exemplares são reconhecidos sob um mesmo conceito.",
+      "board": "UEM",
+      "year": 2018,
+      "number": 1
+    },
+    "filosofia-64c48d84eed51277": {
+      "sourceKey": "unesp-2020-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--11",
+      "focus": "Interpretar arte conceitual e documentação",
+      "support": "Uma exposição apresenta uma caixa de supermercado intacta ao lado de uma ficha que registra sua coleta, data e percurso. A visitante fotografa apenas a etiqueta do preço.",
+      "prompt": "Que evidência permitiria distinguir uma obra sobre circulação de mercadorias de um objeto deixado por engano?",
+      "method": "Examine o que precisa permanecer para que a proposta seja identificável.",
+      "steps": [
+        "A marca e o preço identificam o produto, mas não mostram a ação responsável por sua presença no museu.",
+        "O registro de coleta, o projeto de exposição e as relações propostas com outros objetos são evidências pertinentes."
+      ],
+      "answer": "A investigação precisa documentar a seleção e o contexto de exibição, além da aparência da caixa.",
+      "board": "Unesp",
+      "year": 2020,
+      "number": 11
+    },
+    "filosofia-651e6b8d32af8622": {
+      "sourceKey": "unesp-2025-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--11",
+      "focus": "Acompanhe o caminho das cópias.",
+      "support": "Uma fotografia de uma pintura única passa a circular em livros e telas. Muitos leitores veem a reprodução sem ir ao lugar em que se encontra a pintura original.",
+      "prompt": "Qual consequência para o público pode decorrer da reprodução em livros?",
+      "method": "Acompanhe o caminho das cópias.",
+      "steps": [
+        "Muitas pessoas podem ver a imagem longe do local da pintura.",
+        "Ver a reprodução torna-se possível sem a visita ao exemplar único."
+      ],
+      "answer": "A reprodução amplia o acesso à imagem.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 11
+    },
+    "filosofia-65fd8ac9b4e84d94": {
+      "sourceKey": "famerp-2014-1-fase-unicamp-comvest-conhecimentos-gerais-q-e-x-objetiva--9",
+      "focus": "Distinga a idade do material da autoria do texto.",
+      "support": "Uma pesquisadora duvida da autenticidade de uma carta e afirma “se é falsa, a tinta não pertence ao período”. A análise indica tinta compatível com a época. Mais tarde se descobre que um falsificador usou material antigo.",
+      "prompt": "Qual hipótese foi refutada e por que a datação da tinta não basta para autenticar a carta?",
+      "method": "Distinga a idade do material da autoria do texto.",
+      "steps": [
+        "O uso de tinta antiga pelo falsificador fornece uma carta falsa com material contemporâneo. A premissa universal sobre cartas falsas é que falha.",
+        "A datação continua útil, mas só afasta determinadas falsificações. Procedência e escrita exigem outras verificações."
+      ],
+      "answer": "Compatibilidade temporal não basta para autenticar uma carta. O contraexemplo corrige a premissa sobre as falsificações.",
+      "board": "FAMERP",
+      "year": 2014,
+      "number": 9
+    },
+    "filosofia-677256515e106e49": {
+      "sourceKey": "unesp-2026-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--9",
+      "focus": "Procure uma situação que cumpra a condição inicial sem produzir o resultado prometido.",
+      "support": "Em um diálogo inspirado no exame socrático, uma estudante afirma “quem reconhece a própria ignorância já conhece a resposta correta”. O colega admite ignorar a duração de um eclipse, sem saber calculá-la.",
+      "prompt": "Que parte da regra o caso obriga a abandonar e qual atitude intelectual ele ainda preserva?",
+      "method": "Procure uma situação que cumpra a condição inicial sem produzir o resultado prometido.",
+      "steps": [
+        "O colega reconhece a ignorância e continua sem conhecer a duração. Logo, a admissão não é condição suficiente para acertar.",
+        "Ela pode, no entanto, orientar a busca por observações e cálculos adequados."
+      ],
+      "answer": "Reconhecer um limite abre uma investigação. Não substitui a investigação nem garante o resultado.",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 9
+    },
+    "filosofia-688b2c5be4fbc1f2": {
+      "sourceKey": "unesp-2015-1-fase-meio-de-ano-conhecimentos-gerais-versao-1-objetiva--58",
+      "focus": "Distinguir uso e juízo estético",
+      "support": "Dois jurados examinam uma cadeira exposta. Um testa se ela suporta peso. Outra compara sua forma a uma escultura e observa a sensação de desequilíbrio criada pelas pernas.",
+      "prompt": "A jurada diz gostar da cadeira apenas porque poderá vendê-la por um preço maior. Que distinção kantiana isso ajuda a fazer?",
+      "method": "Pergunte que propriedade é avaliada e para qual finalidade.",
+      "steps": [
+        "A expectativa de revenda é um interesse na existência e na posse do objeto.",
+        "A apreciação estética desinteressada, no sentido discutido por Kant, não depende desse ganho."
+      ],
+      "answer": "O ganho esperado explica uma preferência comercial e não basta para justificar um juízo de gosto.",
+      "board": "Unesp",
+      "year": 2015,
+      "number": 58
+    },
+    "filosofia-6c8e088fab2c3dbd": {
+      "sourceKey": "unesp-2021-1-fase-vestibular-regular-conhecimentos-gerais-areas-de-exatas-e-humanidades-objetiva--57",
+      "focus": "Procure uma diferença entre persuadir e justificar.",
+      "support": "Numa assembleia, um orador convence o público de que certa política é justa. Quando um ouvinte pergunta o que torna a política justa, ele responde apenas que seu discurso recebeu muitos aplausos.",
+      "prompt": "Que pergunta socrática ajudaria a testar essa resposta?",
+      "method": "Procure uma diferença entre persuadir e justificar.",
+      "steps": [
+        "Os aplausos mostram adesão do público.",
+        "Uma política injusta também pode ser aplaudida, por isso a adesão não define a justiça."
+      ],
+      "answer": "Uma política poderia receber aplausos e ainda ser injusta?",
+      "board": "Unesp",
+      "year": 2021,
+      "number": 57
+    },
+    "filosofia-6ea1ca141da25ded": {
+      "sourceKey": "unesp-2017-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--11",
+      "focus": "Identifique se a pergunta pede observação ou um critério de vida.",
+      "support": "Uma equipe mede como voluntários reagem a recompensas. Em outro estudo, filósofos discutem que vida vale a pena levar e se os desejos devem comandar nossas decisões.",
+      "prompt": "Qual investigação responderia melhor à pergunta «como as pessoas reagiram ao prêmio»?",
+      "method": "Identifique se a pergunta pede observação ou um critério de vida.",
+      "steps": [
+        "A reação ao prêmio é um acontecimento que se pode registrar e comparar.",
+        "A investigação sobre a vida boa avalia fins e valores."
+      ],
+      "answer": "O estudo empírico com voluntários.",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 11
+    },
+    "filosofia-75eea7fc43037fb7": {
+      "sourceKey": "unesp-2026-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--12",
+      "focus": "Distinguir sensação e reflexão em Locke",
+      "support": "Uma criança sente pela primeira vez o amargor de uma fruta, lembra o sabor no dia seguinte e percebe que está comparando essa lembrança com o sabor de outra fruta.",
+      "prompt": "Se as duas frutas tiverem a mesma aparência, isso torna seu sabor uma conclusão necessária?",
+      "method": "Classifique cada ideia pela experiência que fornece seu conteúdo.",
+      "steps": [
+        "A aparência fornece uma experiência visual. A associação com o sabor depende de experiências anteriores.",
+        "Duas frutas visualmente semelhantes com sabores diferentes bastariam para mostrar que a passagem não é necessária."
+      ],
+      "answer": "A expectativa é empírica e revisável. Ver uma cor não implica logicamente sentir um sabor determinado.",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 12
+    },
+    "filosofia-75fe683fa93bd7ec": {
+      "sourceKey": "unesp-2012-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--55",
+      "focus": "Preconceito linguístico e injustiça epistêmica",
+      "support": "A questão sobre preconceito linguístico inspira uma audiência pública. Dois moradores relatam o mesmo defeito num viaduto e mostram fotos datadas. O relator considera confiável apenas quem empregou a variedade linguística que ele considera prestigiosa. O formulário também não permite descrever um tipo de alagamento recorrente no bairro.",
+      "prompt": "Como testar se a ausência de categoria está escondendo casos de alagamento?",
+      "method": "Identifique o que pesa no julgamento do depoimento e quem participa da interpretação.",
+      "steps": [
+        "Os dados existentes aceitam apenas ocorrências já classificáveis.",
+        "Acrescente descrição aberta e confronte respostas com vistorias."
+      ],
+      "answer": "Uma nova coleta pode revelar experiências anteriormente excluídas da classificação.",
+      "board": "Unesp",
+      "year": 2012,
+      "number": 55
+    },
+    "filosofia-79ff8aa48ab0bfa3": {
+      "sourceKey": "unesp-2025-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--11",
+      "focus": "Autoria e circulação de imagens",
+      "support": "Um museu possui um retrato e autoriza cópias digitais em alta resolução. Um cartaz político recorta o rosto e retira os sinais de luto que ocupavam o restante da tela.",
+      "prompt": "As cópias idênticas e o cartaz alterado transformam a experiência do público da mesma maneira?",
+      "method": "Separe o exemplar, a técnica da cópia e a história de circulação.",
+      "steps": [
+        "A cópia integral amplia o acesso a uma imagem antes ligada à presença no museu.",
+        "O recorte muda também a composição e pode inverter a leitura política da expressão facial."
+      ],
+      "answer": "Reprodutibilidade e alteração de sentido são processos distintos. O cartaz realiza os dois.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 11
+    },
+    "filosofia-7b9ae6624bd77900": {
+      "sourceKey": "uel-2025-segunda-fase-filosofia--1",
+      "focus": "Reconhecer o alcance da dúvida cartesiana",
+      "support": "Em uma situação imaginária inspirada nas Meditações, alguém considera que um simulador produz todas as cores e os sons que percebe. Até a lembrança de ter entrado na sala pode fazer parte da simulação.",
+      "prompt": "Do fato de pensar, a pessoa conclui que conhece o funcionamento do simulador. Em qual passo surge a lacuna?",
+      "method": "Identifique o que a própria tentativa de duvidar já pressupõe.",
+      "steps": [
+        "O ato de pensar é acessível mesmo que as imagens sejam enganosas.",
+        "A arquitetura do aparelho é outra proposição, compatível com diversos mecanismos ou até com a inexistência de um simulador."
+      ],
+      "answer": "A certeza do ato presente não determina sua causa externa.",
+      "board": "UEL",
+      "year": 2025,
+      "number": 1
+    },
+    "filosofia-7e776e0c9b32d669": {
+      "sourceKey": "unesp-2021-1-fase-vestibular-regular-conhecimentos-gerais-areas-de-exatas-e-humanidades-objetiva--57",
+      "focus": "Teste separadamente as duas direções da relação.",
+      "support": "Num debate, uma oradora convence a plateia com um relato inventado. Um adversário apresenta dados corretos e perde a votação. Um observador chama o voto de prova da verdade.",
+      "prompt": "Qual relação entre persuasão e verdade esse resultado permite rejeitar?",
+      "method": "Teste separadamente as duas direções da relação.",
+      "steps": [
+        "A vitória do relato inventado mostra que convencer não é suficiente para demonstrar que algo é verdadeiro.",
+        "A derrota dos dados corretos mostra que convencer também não é necessário para que uma afirmação seja verdadeira."
+      ],
+      "answer": "Persuasão e verdade podem ocorrer separadamente. A votação mede adesão e não resolve a questão da verdade.",
+      "board": "Unesp",
+      "year": 2021,
+      "number": 57
+    },
+    "filosofia-810e718458a194f1": {
+      "sourceKey": "unesp-2017-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--12",
+      "focus": "Máxima e universalização em Kant",
+      "support": "Uma pessoa pede um livro emprestado prometendo devolvê-lo amanhã, embora já tenha decidido vendê-lo. Ela argumenta que o dinheiro financiará uma finalidade socialmente valiosa.",
+      "prompt": "O dono do livro teria concordado em doá-lo se conhecesse o plano. Por que a possibilidade de concordar não é igual a consentir?",
+      "method": "Avalie a regra que a pessoa se autoriza a seguir.",
+      "steps": [
+        "A pessoa foi induzida a decidir com base em informação falsa. Não pôde escolher o destino do livro segundo seus próprios fins.",
+        "Perguntar antes da venda preservaria sua condição de participante da decisão."
+      ],
+      "answer": "Consentimento hipotético não substitui consentimento informado. A mentira tratou o outro como mero meio.",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 12
+    },
+    "filosofia-8320cdecff7b58b2": {
+      "sourceKey": "unesp-2026-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--12",
+      "focus": "Distinguir sensação e reflexão em Locke",
+      "support": "Uma criança sente pela primeira vez o amargor de uma fruta, lembra o sabor no dia seguinte e percebe que está comparando essa lembrança com o sabor de outra fruta.",
+      "prompt": "Para Locke, a origem das ideias de amargor e de comparar é a mesma? Localize a experiência relevante em cada caso.",
+      "method": "Classifique cada ideia pela experiência que fornece seu conteúdo.",
+      "steps": [
+        "O amargor chega pela experiência sensível da fruta.",
+        "A criança percebe também uma operação de sua própria mente ao comparar. Locke chama essa segunda fonte de reflexão."
+      ],
+      "answer": "O amargor provém da sensação. A ideia da operação de comparar provém da reflexão.",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 12
+    },
+    "filosofia-84501737c2c4cfd9": {
+      "sourceKey": "unesp-2012-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--55",
+      "focus": "Preconceito linguístico e injustiça epistêmica",
+      "support": "A questão sobre preconceito linguístico inspira uma audiência pública. Dois moradores relatam o mesmo defeito num viaduto e mostram fotos datadas. O relator considera confiável apenas quem empregou a variedade linguística que ele considera prestigiosa. O formulário também não permite descrever um tipo de alagamento recorrente no bairro.",
+      "prompt": "O que comparar para verificar se a fala do primeiro morador oferece boa evidência?",
+      "method": "Identifique o que pesa no julgamento do depoimento e quem participa da interpretação.",
+      "steps": [
+        "Há fotos datadas e uma descrição verificável do local.",
+        "O conteúdo pode ser confrontado com inspeções e registros independentemente da variedade linguística."
+      ],
+      "answer": "Verifique a correspondência entre relato, lugar, data e condições observadas.",
+      "board": "Unesp",
+      "year": 2012,
+      "number": 55
+    },
+    "filosofia-8c40c348b222a129": {
+      "sourceKey": "uem-2024-verao-matematica--22",
+      "focus": "Comparar utilidade agregada, dever e distribuição",
+      "support": "Uma política A produz, em unidades didáticas de benefício, 4 para o grupo em pior situação e 20 para o outro. A política B produz 8 e 12. As opções respeitam as mesmas liberdades básicas e oferecem igual acesso aos cargos.",
+      "prompt": "Suponha agora que B só funcione se parte dos cidadãos perder o direito de voto. A melhora de 4 para 8 decide a escolha para Rawls?",
+      "method": "Aplique cada critério aos mesmos resultados antes de escolher.",
+      "steps": [
+        "As liberdades básicas têm prioridade sobre a comparação das vantagens econômicas.",
+        "Retirar direitos políticos de um grupo rompe uma premissa do exercício anterior."
+      ],
+      "answer": "Não. Um ganho distributivo não compensa, no esquema de Rawls, a supressão de uma liberdade básica igual.",
+      "board": "UEM",
+      "year": 2024,
+      "number": 22
+    },
+    "filosofia-90dfac96e78070f0": {
+      "sourceKey": "ufpr-2024-primeira-fase-ingles--79",
+      "focus": "Reconhecimento e distribuição",
+      "support": "Um conselho, inspirado no debate sobre redistribuição e reconhecimento, pode financiar transporte para estudantes ou revisar um procedimento que desqualifica relatos em língua indígena.",
+      "prompt": "O conselho ouve os relatos, mas só admite categorias que não permitem descrever expulsões de uso coletivo da terra. O problema agora se limita à credibilidade individual?",
+      "method": "Identifique o obstáculo que cada política modifica.",
+      "steps": [
+        "Os depoentes chegam a ser ouvidos. Contudo, a experiência não cabe nas categorias aceitas para registrar danos.",
+        "Corrigir apenas o tratamento pessoal deixa ausente um recurso coletivo de interpretação."
+      ],
+      "answer": "É preciso revisar também a linguagem e as categorias do procedimento, possibilitando nomear a experiência comum.",
+      "board": "UFPR",
+      "year": 2024,
+      "number": 79
+    },
+    "filosofia-92d234b9e05ba436": {
+      "sourceKey": "unesp-2025-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--11",
+      "focus": "Autoria e circulação de imagens",
+      "support": "Um museu possui um retrato e autoriza cópias digitais em alta resolução. Um cartaz político recorta o rosto e retira os sinais de luto que ocupavam o restante da tela.",
+      "prompt": "A cópia tem mais detalhe que o olhar do visitante atrás de um vidro. Isso basta para restituir a aura de que fala Benjamin?",
+      "method": "Separe o exemplar, a técnica da cópia e a história de circulação.",
+      "steps": [
+        "A resolução permite examinar pormenores do traço.",
+        "A experiência singular de um objeto em sua história e no lugar em que se encontra não se reduz à quantidade de detalhe visível."
+      ],
+      "answer": "Mais informação visual não recria automaticamente o aqui e agora do exemplar.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 11
+    },
+    "filosofia-930959514bb2b9f8": {
+      "sourceKey": "unesp-2024-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--58",
+      "focus": "Questionar resultados de um sistema de linguagem",
+      "support": "Um assistente digital aplica corretamente uma regra gramatical em vinte frases conhecidas. A professora inclui uma frase com palavra inventada, mas com as mesmas relações sintáticas.",
+      "prompt": "Por que a frase inventada oferece evidência diferente de uma vigésima primeira frase decorada?",
+      "method": "Construa um teste no qual mera repetição e aplicação de uma regra possam divergir.",
+      "steps": [
+        "Ela mantém a relação que a regra descreve e retira a possibilidade de reproduzir exatamente um exemplo conhecido.",
+        "Um erro restrito a esse caso é compatível com memorização. Um acerto favorece generalização, sem provar entendimento semântico pleno."
+      ],
+      "answer": "O caso novo separa melhor duas hipóteses de desempenho, ainda que não decida se há compreensão.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 58
+    },
+    "filosofia-9393ca0c4e821b24": {
+      "sourceKey": "unesp-2018-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--12",
+      "focus": "Confrontar dever e estratégia política",
+      "support": "Um governante obtém obediência prometendo uma consulta que sabe que nunca realizará. A medida lhe dá estabilidade por um mês.",
+      "prompt": "O resultado de um mês decide tanto a avaliação de Maquiavel como a de Kant?",
+      "method": "Pergunte separadamente se o meio funciona e se respeita quem é afetado.",
+      "steps": [
+        "A duração do apoio e o risco de perder confiança são pertinentes a uma análise estratégica.",
+        "Para Kant, a promessa enganosa impede a decisão informada dos cidadãos e não se justifica apenas por resultados."
+      ],
+      "answer": "A estabilidade inicial é uma peça da avaliação estratégica. Ela não torna a mentira universalizável nem prova a estabilidade futura.",
+      "board": "Unesp",
+      "year": 2018,
+      "number": 12
+    },
+    "filosofia-9473d631f65aa5b7": {
+      "sourceKey": "ufpr-2019-segunda-fase-filosofia--4",
+      "focus": "Obediência a uma regra e uso público da razão",
+      "support": "Na situação discutida por Kant sobre os impostos, imagine que uma funcionária arrecade uma taxa prevista em lei e publique, como cidadã, um texto propondo sua reforma.",
+      "prompt": "Há contradição necessária entre arrecadar a taxa e criticá-la publicamente?",
+      "method": "Distinga agir no exercício de uma função e dirigir argumentos ao público.",
+      "steps": [
+        "Cumprir um procedimento no exercício do cargo é uma ação institucional.",
+        "Ao dirigir argumentos ao público, a funcionária discute se a regra deveria ser alterada. Isso não equivale a sabotá-la no atendimento."
+      ],
+      "answer": "Não. A distinção entre as duas funções permite criticar publicamente uma regra ainda vigente.",
+      "board": "UFPR",
+      "year": 2019,
+      "number": 4
+    },
+    "filosofia-96166a713de1414c": {
+      "sourceKey": "unesp-2025-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--59",
+      "focus": "Teste a relação no sentido inverso.",
+      "support": "As regras do exercício dizem que todo quadrado tem quatro lados e que todas as figuras do cartão A são quadradas. No cartão B há uma figura sobre a qual sabemos apenas que tem quatro lados.",
+      "prompt": "Ter quatro lados basta para concluir que a figura de B é quadrada?",
+      "method": "Teste a relação no sentido inverso.",
+      "steps": [
+        "Todo quadrado tem quatro lados, portanto os quatro lados são necessários.",
+        "Um retângulo com lados adjacentes diferentes também tem quatro, sem ser quadrado."
+      ],
+      "answer": "Ter quatro lados é necessário, mas não suficiente para ser quadrado.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 59
+    },
+    "filosofia-9a376a02c4d0c73e": {
+      "sourceKey": "unesp-2020-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--12",
+      "focus": "Observe a justificativa apresentada em cada caso.",
+      "support": "Num debate medieval, uma pessoa afirma aceitar uma ideia por revelação religiosa. Outra tenta defendê-la com premissas e uma conclusão que o interlocutor pode examinar.",
+      "prompt": "Qual defesa poderia ser discutida mesmo por alguém que não reconheça a mesma autoridade religiosa?",
+      "method": "Observe a justificativa apresentada em cada caso.",
+      "steps": [
+        "A primeira exige aceitar a autoridade da revelação.",
+        "A segunda oferece premissas e uma passagem lógica para a conclusão que podem ser examinadas."
+      ],
+      "answer": "A argumentação baseada em razões examináveis.",
+      "board": "Unesp",
+      "year": 2020,
+      "number": 12
+    },
+    "filosofia-9ddbdc315b9917f0": {
+      "sourceKey": "unesp-2024-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--12",
+      "focus": "Investigar quando as aparências discordam",
+      "support": "Dois navegadores descrevem a mesma torre: de longe, ela parece redonda; de perto, alguns ângulos ficam visíveis. As duas observações foram feitas sob neblina. Eles discutem o que podem afirmar por enquanto.",
+      "prompt": "Como um pirrônico pode relatar as duas observações sem se contradizer?",
+      "method": "Compare as condições de observação antes de decidir entre as duas explicações.",
+      "steps": [
+        "Cada relato pode ser formulado como aparência em determinada condição: à distância ou de perto.",
+        "A contradição começaria se ele afirmasse, sem qualificação, que a torre é redonda e que não é redonda no mesmo sentido."
+      ],
+      "answer": "Pode registrar as aparências e suspender o juízo sobre o formato real da torre.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 12
+    },
+    "filosofia-9e94658d3b1dcce1": {
+      "sourceKey": "unesp-2020-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--11",
+      "focus": "Interpretar arte conceitual e documentação",
+      "support": "Uma exposição apresenta uma caixa de supermercado intacta ao lado de uma ficha que registra sua coleta, data e percurso. A visitante fotografa apenas a etiqueta do preço.",
+      "prompt": "Uma réplica conserva a marca, porém substitui a ficha de percurso por uma ficha inventada. Que elemento deixa de ser documental?",
+      "method": "Examine o que precisa permanecer para que a proposta seja identificável.",
+      "steps": [
+        "A marca ainda permite reconhecer o tipo de mercadoria.",
+        "A ficha inventada perde a relação de testemunho com a trajetória original. Sua função poderia passar a ser ficcional."
+      ],
+      "answer": "A réplica visual não garante a continuidade da proveniência documentada.",
+      "board": "Unesp",
+      "year": 2020,
+      "number": 11
+    },
+    "filosofia-9fa7f86b3352757a": {
+      "sourceKey": "prova-unicamp-2025-2a-fase-2o-dia-humanas-e-artes--8",
+      "focus": "Autoridade, testemunho e credibilidade",
+      "support": "A crítica de Christine de Pizan a juízos reiterados sobre as mulheres inspira este caso. Uma compiladora encontra cinco manuais que dizem que mulheres não entendem astronomia. Quatro copiam o primeiro sem observações novas. Um caderno registra medições corretas feitas por uma astrônoma, mas o editor descarta o registro por ter sido escrito por uma mulher.",
+      "prompt": "Que procedimento testaria a competência técnica sem reproduzir o veto à autoria?",
+      "method": "Compare a independência das fontes e os critérios usados para dar crédito a cada voz.",
+      "steps": [
+        "Examine métodos e resultados com o mesmo critério aplicado aos demais registros.",
+        "A avaliação pode comparar previsões e observações sem tomar o gênero por indício de erro."
+      ],
+      "answer": "Submeta as medições a critérios técnicos comuns e explicite o resultado.",
+      "board": "Unicamp",
+      "year": 2025,
+      "number": 8
+    },
+    "filosofia-a2f03fa01bc5f196": {
+      "sourceKey": "unesp-2012-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--55",
+      "focus": "Preconceito linguístico e injustiça epistêmica",
+      "support": "A questão sobre preconceito linguístico inspira uma audiência pública. Dois moradores relatam o mesmo defeito num viaduto e mostram fotos datadas. O relator considera confiável apenas quem empregou a variedade linguística que ele considera prestigiosa. O formulário também não permite descrever um tipo de alagamento recorrente no bairro.",
+      "prompt": "Em que sentido o julgamento do relator produz injustiça testemunhal?",
+      "method": "Identifique o que pesa no julgamento do depoimento e quem participa da interpretação.",
+      "steps": [
+        "Os dois apresentam evidências equivalentes.",
+        "A credibilidade se distribui conforme um estereótipo sobre a forma de falar."
+      ],
+      "answer": "O relator penaliza um depoente por preconceito linguístico.",
+      "board": "Unesp",
+      "year": 2012,
+      "number": 55
+    },
+    "filosofia-ab75020ecf12329b": {
+      "sourceKey": "prova-unicamp-2025-2a-fase-2o-dia-humanas-e-artes--8",
+      "focus": "Autoridade, testemunho e credibilidade",
+      "support": "A crítica de Christine de Pizan a juízos reiterados sobre as mulheres inspira este caso. Uma compiladora encontra cinco manuais que dizem que mulheres não entendem astronomia. Quatro copiam o primeiro sem observações novas. Um caderno registra medições corretas feitas por uma astrônoma, mas o editor descarta o registro por ter sido escrito por uma mulher.",
+      "prompt": "Uma nova edição inclui o caderno, mas continua tratando cada cópia como observação independente. Qual erro persiste?",
+      "method": "Compare a independência das fontes e os critérios usados para dar crédito a cada voz.",
+      "steps": [
+        "O novo material amplia as fontes acessíveis.",
+        "A dependência documental dos quatro manuais não mudou."
+      ],
+      "answer": "Permanece a contagem indevida de repetições como confirmações independentes.",
+      "board": "Unicamp",
+      "year": 2025,
+      "number": 8
+    },
+    "filosofia-ad0d6d14bc0ed6fd": {
+      "sourceKey": "unesp-2018-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--9",
+      "focus": "Distinguir analogia, observação e necessidade",
+      "support": "Um personagem dos Diálogos de Hume compara o universo a uma obra planejada. Num debate atual, uma pessoa compara duas peças mecânicas: ambas são simétricas, mas só uma traz marcas verificáveis de fabricação.",
+      "prompt": "O fato das duas peças serem simétricas basta para concluir que foram fabricadas pela mesma pessoa?",
+      "method": "Pergunte o que cada semelhança efetivamente sustenta.",
+      "steps": [
+        "A simetria é comum às duas peças. Não identifica uma oficina nem exclui outros processos capazes de produzir o padrão.",
+        "Uma marca independente de ferramenta pode discriminar entre as origens propostas."
+      ],
+      "answer": "A semelhança sugere uma hipótese. Não demonstra identidade de autor ou necessidade da mesma causa.",
+      "board": "Unesp",
+      "year": 2018,
+      "number": 9
+    },
+    "filosofia-af8b1dc209c75e51": {
+      "sourceKey": "ufpr-2019-segunda-fase-filosofia--5",
+      "focus": "Disciplina e liberdade situada",
+      "support": "Numa oficina, os aprendizes sabem que o supervisor pode ler seus registros, mas não sabem quando o faz. Mesmo nos dias sem visita, passam a cronometrar uns aos outros.",
+      "prompt": "A ausência do supervisor prova que o controle desapareceu?",
+      "method": "Examine como uma instituição modifica a conduta antes de aplicar punições.",
+      "steps": [
+        "O registro e a possibilidade de inspeção permanecem em vigor.",
+        "A vigilância pode ser incorporada à rotina dos próprios aprendizes. É assim que se disciplina uma conduta sem ordem contínua."
+      ],
+      "answer": "Não. A autocorreção e a cobrança entre colegas são indícios de que o dispositivo disciplinar ainda atua.",
+      "board": "UFPR",
+      "year": 2019,
+      "number": 5
+    },
+    "filosofia-b10ca152a3d66570": {
+      "sourceKey": "unesp-2025-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--55",
+      "focus": "Compare o caso com a palavra «sempre».",
+      "support": "Num diálogo inspirado no encontro entre Sócrates e Mênon, alguém afirma que coragem é avançar sempre. Sócrates lembra um piloto que volta ao porto para salvar a tripulação durante uma tempestade.",
+      "prompt": "Qual parte da primeira definição o caso do piloto obriga a rever?",
+      "method": "Compare o caso com a palavra «sempre».",
+      "steps": [
+        "A definição exclui qualquer recuo do conjunto das ações corajosas.",
+        "O piloto pode agir com coragem justamente ao reconhecer o perigo e voltar."
+      ],
+      "answer": "É preciso rever a exigência de que a coragem implique avançar sempre.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 55
+    },
+    "filosofia-b3f8fc9c157c8e5e": {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--67",
+      "focus": "Poder arbitrário e direito de contestar",
+      "support": "Em uma adaptação do problema da acusação pública em Maquiavel, duas cidades permitem denunciar abusos. Em Alba, o governante escolhe quais denúncias serão ouvidas. Em Bruna, uma instância independente deve registrar a queixa e fundamentar a decisão.",
+      "prompt": "Os habitantes das duas cidades passaram um ano sem sofrer punições injustas. Isso as torna igualmente livres no sentido republicano?",
+      "method": "Compare quem pode exigir razões nas duas regras.",
+      "steps": [
+        "A ausência de interferência efetiva nesse ano não elimina a capacidade discricionária de decidir amanhã.",
+        "Em Bruna, procedimentos de controle limitam a dependência dos cidadãos da boa vontade de quem governa."
+      ],
+      "answer": "Bruna oferece maior proteção contra a dominação, mesmo com o mesmo histórico recente de punições.",
+      "board": "UFPR",
+      "year": 2023,
+      "number": 67
+    },
+    "filosofia-b5ce8589577ee9fa": {
+      "sourceKey": "unesp-2025-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--59",
+      "focus": "Conserve a forma da dedução e varie a verdade da premissa.",
+      "support": "Dois estudantes discutem a regra “Todo argumento válido preserva a verdade se as premissas forem verdadeiras”. Um deles a entende como garantia de que qualquer premissa de um argumento válido é verdadeira.",
+      "prompt": "Construa uma inferência com forma válida e primeira premissa falsa para testar essa leitura.",
+      "method": "Conserve a forma da dedução e varie a verdade da premissa.",
+      "steps": [
+        "O esquema “todo A é B; x é A; logo, x é B” impede premissas verdadeiras e conclusão falsa simultaneamente.",
+        "Por exemplo, “todo metal é líquido; o ferro é metal; logo, o ferro é líquido” conserva a forma, embora a primeira premissa seja falsa nas condições usuais."
+      ],
+      "answer": "A validade vincula premissas e conclusão. Não certifica a verdade das premissas tomadas isoladamente.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 59
+    },
+    "filosofia-b8a67ea9f3c2d88e": {
+      "sourceKey": "prova-unicamp-2025-1a-fase-caderno-q-z--23",
+      "focus": "Oportunidades reais e capacidade de participar",
+      "support": "Wollstonecraft contesta a exclusão política e educacional das mulheres. Numa situação didática, uma escola abre um concurso a todos, mas oferece a preparação apenas aos alunos de um internato historicamente masculino.",
+      "prompt": "Que mudança atenderia melhor à igualdade equitativa de oportunidades de Rawls: renomear a prova ou abrir a preparação em condições semelhantes?",
+      "method": "Verifique quem consegue de fato usar a oportunidade anunciada.",
+      "steps": [
+        "O nome e a inscrição formal não corrigem a distribuição desigual dos meios de competir.",
+        "Oferecer preparação acessível enfrenta uma barreira anterior ao resultado, preservando o direito de concorrer."
+      ],
+      "answer": "Abrir a preparação. A igualdade de oportunidades exige examinar as condições de acesso, além da regra de inscrição.",
+      "board": "Unicamp",
+      "year": 2025,
+      "number": 23
+    },
+    "filosofia-b95102ae1556ed36": {
+      "sourceKey": "prova-unicamp-2025-2a-fase-2o-dia-humanas-e-artes--8",
+      "focus": "Autoridade, testemunho e credibilidade",
+      "support": "A crítica de Christine de Pizan a juízos reiterados sobre as mulheres inspira este caso. Uma compiladora encontra cinco manuais que dizem que mulheres não entendem astronomia. Quatro copiam o primeiro sem observações novas. Um caderno registra medições corretas feitas por uma astrônoma, mas o editor descarta o registro por ter sido escrito por uma mulher.",
+      "prompt": "O caderno de uma astrônoma basta para contestar qual versão da tese dos manuais?",
+      "method": "Compare a independência das fontes e os critérios usados para dar crédito a cada voz.",
+      "steps": [
+        "Uma afirmação universal exclui qualquer mulher capaz de observar os astros com competência.",
+        "Um caso bem demonstrado é incompatível com essa exclusão universal."
+      ],
+      "answer": "O registro pode refutar a tese de incapacidade de todas as mulheres.",
+      "board": "Unicamp",
+      "year": 2025,
+      "number": 8
+    },
+    "filosofia-b955011fae57fd72": {
+      "sourceKey": "unesp-2027-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--55",
+      "focus": "Separar autenticidade da imagem e interpretação do conteúdo",
+      "support": "Uma turma recebe duas versões de um vídeo de um gato. Uma foi filmada e outra foi sintetizada. Os alunos descrevem os movimentos, mas não sabem qual arquivo é qual.",
+      "prompt": "O gerador produz uma descrição correta da cena. Que desempenho adicional testaria a generalização sem decidir definitivamente a consciência?",
+      "method": "Teste qual conclusão depende da origem da imagem.",
+      "steps": [
+        "Descrever esta cena pode ser resultado de associações aprendidas.",
+        "Uma cena inédita com movimento invertido e perguntas sobre o que mudou exigem respostas discriminantes, mas continuam sendo testes de comportamento."
+      ],
+      "answer": "Teste a generalização com variações controladas. Mesmo o sucesso não encerra a questão filosófica da experiência consciente.",
+      "board": "Unesp",
+      "year": 2027,
+      "number": 55
+    },
+    "filosofia-beee18303beedc39": {
+      "sourceKey": "uem-2018-verao-prova-3-filosofia--1",
+      "focus": "Comparar o modelo inteligível e a forma do objeto",
+      "support": "Um escultor faz três estátuas do mesmo personagem, uma em barro, outra em bronze e outra em madeira. Uma visitante diz que o personagem é a quarta estátua guardada em outro cômodo.",
+      "prompt": "Para investigar como a forma existe na estátua de bronze, que diferença aristotélica há entre fundir o bronze e apenas trocar a iluminação?",
+      "method": "Separe a semelhança percebida da explicação filosófica do que as coisas são.",
+      "steps": [
+        "A iluminação altera o modo como a estátua aparece. Fundir o bronze destrói a configuração que a constituía como aquela estátua.",
+        "A distinção entre matéria e forma permite que o bronze continue existindo sem conservar a organização anterior."
+      ],
+      "answer": "O bronze permanece materialmente após a fusão, mas perde a forma da estátua; mudar a luz não produz a mesma alteração.",
+      "board": "UEM",
+      "year": 2018,
+      "number": 1
+    },
+    "filosofia-c3a15f5081fe4eb0": {
+      "sourceKey": "unesp-2025-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--55",
+      "focus": "Observe o que mudou na justificativa da resposta.",
+      "support": "Num diálogo inspirado no encontro entre Sócrates e Mênon, alguém afirma que coragem é avançar sempre. Sócrates lembra um piloto que volta ao porto para salvar a tripulação durante uma tempestade.\n\nDepois de ouvir o caso do piloto, o interlocutor admite: «Não sei definir coragem».",
+      "prompt": "Que progresso essa admissão representa no diálogo?",
+      "method": "Observe o que mudou na justificativa da resposta.",
+      "steps": [
+        "Antes, ele tomava uma regra geral como suficiente.",
+        "O caso revelou uma dificuldade concreta que a regra não resolve."
+      ],
+      "answer": "Ele reconheceu o limite de sua definição e ganhou uma pergunta mais precisa.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 55
+    },
+    "filosofia-c42d01acf7ca8cea": {
+      "sourceKey": "unesp-2024-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--10",
+      "focus": "Separe o alcance da amostra do tipo de julgamento proposto.",
+      "support": "Um secretário lê a análise de Maquiavel sobre o comportamento dos governantes. Nota que três deles conservaram cargos depois de descumprir compromissos e conclui que descumprir compromissos é sempre justo.",
+      "prompt": "Que duas passagens indevidas aparecem na conclusão?",
+      "method": "Separe o alcance da amostra do tipo de julgamento proposto.",
+      "steps": [
+        "Três resultados não estabelecem uma regra universal sobre a conservação de cargos.",
+        "Mesmo que uma medida seja eficaz, ainda falta um critério para julgá-la justa. O cargo preservado mede êxito político."
+      ],
+      "answer": "Há uma generalização e uma passagem sem justificativa da eficácia para o valor moral.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 10
+    },
+    "filosofia-c60e044435b1a1dd": {
+      "sourceKey": "unesp-2024-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--12",
+      "focus": "Compare as razões disponíveis para as duas explicações.",
+      "support": "Dois relatos oferecem explicações igualmente plausíveis para um som ouvido atrás de uma porta. Uma pessoa suspende a escolha. Outra abre a porta para observar de onde vem o som.",
+      "prompt": "Como a primeira atitude exemplifica a suspensão do juízo?",
+      "method": "Compare as razões disponíveis para as duas explicações.",
+      "steps": [
+        "Nenhum relato tem apoio decisivo no momento.",
+        "Adiar o juízo mantém as duas possibilidades sob exame."
+      ],
+      "answer": "A pessoa não afirma qual relato é verdadeiro enquanto as razões empatam.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 12
+    },
+    "filosofia-c8501ad7831dbf87": {
+      "sourceKey": "unesp-2027-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--59",
+      "focus": "Reconhecer o que conta como experiência estética",
+      "support": "Uma curadora põe no museu um espelho trincado, com um texto pedindo que o visitante procure seu rosto entre as rachaduras. Uma loja possui outro espelho igual à espera de conserto.",
+      "prompt": "Se uma fotografia da instalação circular sem a parede e sem a legenda, que parte da proposta pode se perder?",
+      "method": "Compare a função habitual do objeto com a operação feita pelo artista.",
+      "steps": [
+        "A fotografia conserva a aparência do espelho.",
+        "Pode desaparecer o convite ao visitante para colocar o próprio rosto na imagem, que depende de posição e participação."
+      ],
+      "answer": "A reprodução transmite o desenho das rachaduras, mas pode ocultar a dimensão participativa da obra.",
+      "board": "Unesp",
+      "year": 2027,
+      "number": 59
+    },
+    "filosofia-c9018f1b65d8b247": {
+      "sourceKey": "unesp-2027-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--55",
+      "focus": "Separar autenticidade da imagem e interpretação do conteúdo",
+      "support": "Uma turma recebe duas versões de um vídeo de um gato. Uma foi filmada e outra foi sintetizada. Os alunos descrevem os movimentos, mas não sabem qual arquivo é qual.",
+      "prompt": "Que pergunta pode ser respondida pela comparação dos movimentos e qual depende de comprovar a proveniência?",
+      "method": "Teste qual conclusão depende da origem da imagem.",
+      "steps": [
+        "A direção da queda e a posição das patas podem ser descritas em ambos os vídeos.",
+        "A afirmação de que um animal real sofreu uma queda naquele lugar depende de identificar o registro como filmagem e de verificar seu contexto."
+      ],
+      "answer": "A aparência sustenta a descrição do que se vê, mas não basta para certificar a ocorrência do episódio.",
+      "board": "Unesp",
+      "year": 2027,
+      "number": 55
+    },
+    "filosofia-c9ee56e3170288a3": {
+      "sourceKey": "prova-unicamp-2025-2a-fase-2o-dia-humanas-e-artes--8",
+      "focus": "Autoridade, testemunho e credibilidade",
+      "support": "A crítica de Christine de Pizan a juízos reiterados sobre as mulheres inspira este caso. Uma compiladora encontra cinco manuais que dizem que mulheres não entendem astronomia. Quatro copiam o primeiro sem observações novas. Um caderno registra medições corretas feitas por uma astrônoma, mas o editor descarta o registro por ter sido escrito por uma mulher.",
+      "prompt": "Qual elemento caracteriza um déficit injusto de credibilidade na decisão editorial?",
+      "method": "Compare a independência das fontes e os critérios usados para dar crédito a cada voz.",
+      "steps": [
+        "O editor conhece o registro, mas nem verifica suas medições.",
+        "Ele descarta a evidência com base na identidade de quem a produziu."
+      ],
+      "answer": "A autora recebe menos crédito devido a um preconceito de gênero.",
+      "board": "Unicamp",
+      "year": 2025,
+      "number": 8
+    },
+    "filosofia-caf13edb398881a3": {
+      "sourceKey": "uel-2025-segunda-fase-filosofia--1",
+      "focus": "Reconhecer o alcance da dúvida cartesiana",
+      "support": "Em uma situação imaginária inspirada nas Meditações, alguém considera que um simulador produz todas as cores e os sons que percebe. Até a lembrança de ter entrado na sala pode fazer parte da simulação.",
+      "prompt": "Se até a lembrança for fabricada, que afirmação sobre o instante presente sobrevive à hipótese?",
+      "method": "Identifique o que a própria tentativa de duvidar já pressupõe.",
+      "steps": [
+        "A existência de uma sala e a origem das lembranças podem continuar em dúvida.",
+        "Para estar enganado agora, é preciso que o ato presente de pensar ou duvidar ocorra."
+      ],
+      "answer": "Há pensamento enquanto se duvida. Isso ainda não demonstra a existência da sala nem a confiabilidade da memória.",
+      "board": "UEL",
+      "year": 2025,
+      "number": 1
+    },
+    "filosofia-cd47fd1ab001bd9f": {
+      "sourceKey": "unesp-2012-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--55",
+      "focus": "Preconceito linguístico e injustiça epistêmica",
+      "support": "A questão sobre preconceito linguístico inspira uma audiência pública. Dois moradores relatam o mesmo defeito num viaduto e mostram fotos datadas. O relator considera confiável apenas quem empregou a variedade linguística que ele considera prestigiosa. O formulário também não permite descrever um tipo de alagamento recorrente no bairro.",
+      "prompt": "O novo formulário inclui a categoria sugerida, mas o relator continua rejeitando falas por sotaque. Qual problema foi enfrentado?",
+      "method": "Identifique o que pesa no julgamento do depoimento e quem participa da interpretação.",
+      "steps": [
+        "A categoria permite expressar melhor parte das ocorrências.",
+        "O critério preconceituoso de atribuição de credibilidade não mudou."
+      ],
+      "answer": "A barreira de descrição diminuiu, mas a injustiça testemunhal permanece.",
+      "board": "Unesp",
+      "year": 2012,
+      "number": 55
+    },
+    "filosofia-cf44456f0a00c6db": {
+      "sourceKey": "unesp-2024-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--12",
+      "focus": "Investigar quando as aparências discordam",
+      "support": "Dois navegadores descrevem a mesma torre: de longe, ela parece redonda; de perto, alguns ângulos ficam visíveis. As duas observações foram feitas sob neblina. Eles discutem o que podem afirmar por enquanto.",
+      "prompt": "Uma terceira observação repetirá a primeira exatamente da mesma distância. Por que isso pode não resolver o desacordo?",
+      "method": "Compare as condições de observação antes de decidir entre as duas explicações.",
+      "steps": [
+        "Repetir o ponto de vista pode confirmar que a aparência se repete, mas conserva o fator que separava as descrições.",
+        "Uma medição que permita comparar as faces forneceria informação que as duas hipóteses não preveem do mesmo modo."
+      ],
+      "answer": "A replicação verifica a aparência distante. Para decidir entre os formatos, é preciso uma observação discriminante.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 12
+    },
+    "filosofia-d0a0672709af24a3": {
+      "sourceKey": "unesp-2027-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--57",
+      "focus": "Investigar a relação entre satisfação e consumo",
+      "support": "Um anúncio promete eliminar a insegurança de quem compra o modelo mais novo de um produto. Um mês depois, a mesma empresa apresenta uma nova versão como condição para ser admirado.",
+      "prompt": "Como o caso põe à prova a promessa de tranquilidade sem exigir que todo consumo seja condenado?",
+      "method": "Separe alívio duradouro da renovação contínua de um desejo.",
+      "steps": [
+        "A substituição pode atender uma necessidade concreta, mas a admiração prometida depende de uma comparação que muda a cada lançamento.",
+        "A repetição do incômodo após a compra sugere que satisfazer esse desejo específico não remove sua causa."
+      ],
+      "answer": "Teste se a utilidade permanece quando o reconhecimento público deixa de acompanhar a compra.",
+      "board": "Unesp",
+      "year": 2027,
+      "number": 57
+    },
+    "filosofia-d8e494304414a008": {
+      "sourceKey": "prova-unicamp-2025-2a-fase-2o-dia-humanas-e-artes--8",
+      "focus": "Autoridade, testemunho e credibilidade",
+      "support": "A crítica de Christine de Pizan a juízos reiterados sobre as mulheres inspira este caso. Uma compiladora encontra cinco manuais que dizem que mulheres não entendem astronomia. Quatro copiam o primeiro sem observações novas. Um caderno registra medições corretas feitas por uma astrônoma, mas o editor descarta o registro por ter sido escrito por uma mulher.",
+      "prompt": "Quantos testemunhos independentes oferecem os cinco manuais para sustentar sua afirmação?",
+      "method": "Compare a independência das fontes e os critérios usados para dar crédito a cada voz.",
+      "steps": [
+        "Quatro manuais dependem diretamente do primeiro.",
+        "O número de cópias não acrescenta quatro observações independentes."
+      ],
+      "answer": "Há uma única origem identificada para a alegação.",
+      "board": "Unicamp",
+      "year": 2025,
+      "number": 8
+    },
+    "filosofia-df9c0c5d96f9e2fd": {
+      "sourceKey": "uem-2024-verao-matematica--22",
+      "focus": "Comparar utilidade agregada, dever e distribuição",
+      "support": "Uma política A produz, em unidades didáticas de benefício, 4 para o grupo em pior situação e 20 para o outro. A política B produz 8 e 12. As opções respeitam as mesmas liberdades básicas e oferecem igual acesso aos cargos.",
+      "prompt": "Por que um cálculo utilitarista de soma e o princípio da diferença de Rawls podem ordenar essas opções de modos opostos?",
+      "method": "Aplique cada critério aos mesmos resultados antes de escolher.",
+      "steps": [
+        "Os totais são 24 em A e 20 em B. Sob a hipótese de unidades comparáveis, maximizar a soma favorece A.",
+        "O pior resultado é 4 em A e 8 em B. Satisfeitas as condições anteriores de Rawls, o benefício dos menos favorecidos favorece B."
+      ],
+      "answer": "O critério agregado escolhe A. O princípio da diferença escolhe B.",
+      "board": "UEM",
+      "year": 2024,
+      "number": 22
+    },
+    "filosofia-e2d52443f281c822": {
+      "sourceKey": "unesp-2024-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--58",
+      "focus": "Questionar resultados de um sistema de linguagem",
+      "support": "Um assistente digital aplica corretamente uma regra gramatical em vinte frases conhecidas. A professora inclui uma frase com palavra inventada, mas com as mesmas relações sintáticas.",
+      "prompt": "Se duas máquinas empatam no teste gramatical, o empate prova que usam o mesmo processo?",
+      "method": "Construa um teste no qual mera repetição e aplicação de uma regra possam divergir.",
+      "steps": [
+        "O mesmo resultado é compatível com algoritmos ou estratégias diferentes.",
+        "Outras tarefas, como justificar correções em casos não vistos, podem produzir resultados divergentes."
+      ],
+      "answer": "Não. Há subdeterminação do mecanismo pelos resultados observados nesse teste.",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 58
+    },
+    "filosofia-e3de4d99d6304fff": {
+      "sourceKey": "uel-2024-1a-fase-tipo1--16",
+      "focus": "Distinguir manipulação de símbolos e compreensão",
+      "support": "Num experimento de pensamento, uma pessoa que não conhece chinês usa um livro de regras para devolver símbolos corretos. Fora da sala, uma interlocutora lê as respostas como chinesas.",
+      "prompt": "Um diálogo sem erros basta para provar que a pessoa dentro da sala sabe chinês?",
+      "method": "Separe a correção da saída da atribuição de entendimento.",
+      "steps": [
+        "A pessoa pode associar sinais pela forma, seguindo regras, sem conhecer o que designam.",
+        "O resultado observado é compatível tanto com entendimento quanto com execução puramente formal."
+      ],
+      "answer": "O desempenho, isoladamente, não decide se a pessoa compreende o significado.",
+      "board": "UEL",
+      "year": 2024,
+      "number": 16
+    },
+    "filosofia-e536923e28473db6": {
+      "sourceKey": "unesp-2025-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--56",
+      "focus": "Observe o que orienta a escolha e a interpretação dos dados.",
+      "support": "Uma comunidade científica usa por anos o mesmo conjunto de modelos e métodos para resolver problemas. Depois de dificuldades persistentes, passa a empregar outro quadro de investigação que muda até as perguntas consideradas relevantes.",
+      "prompt": "Por que a troca de quadro não equivale apenas a acrescentar mais um dado?",
+      "method": "Observe o que orienta a escolha e a interpretação dos dados.",
+      "steps": [
+        "Um dado novo pode ser incorporado sem mudar as perguntas centrais.",
+        "No caso descrito, mudam os métodos e até os problemas que contam como relevantes."
+      ],
+      "answer": "A mudança altera as referências da investigação e pode constituir uma revolução científica.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 56
+    },
+    "filosofia-e55f0111ad148fe7": {
+      "sourceKey": "prova-unicamp-2024-1a-fase-caderno-q-y--52",
+      "focus": "Avaliar prazeres e o custo de persegui-los",
+      "support": "Um amigo convida outra pessoa para um banquete caro. A refeição lhe daria prazer, mas assumir a dívida exigiria meses de preocupação. Um jantar simples com amigos também é possível.",
+      "prompt": "Se o banquete passar a ser gratuito, qual parte do argumento se enfraquece e qual pergunta continua pertinente?",
+      "method": "Compare a satisfação imediata com seus efeitos sobre a tranquilidade.",
+      "steps": [
+        "A futura preocupação com o pagamento deixa de pesar na comparação.",
+        "Ainda é preciso avaliar se o desejo de ostentação cria dependência de aprovação ou se a experiência é compatível com a tranquilidade."
+      ],
+      "answer": "A mudança remove a objeção financeira e não transforma todo luxo em desejo necessário.",
+      "board": "Unicamp",
+      "year": 2024,
+      "number": 52
+    },
+    "filosofia-e611b5011764ef69": {
+      "sourceKey": "ufpr-2018-segunda-fase-filosofia--1",
+      "focus": "Reconstrua a dependência entre os depoimentos.",
+      "support": "Na defesa de Sócrates, distinguem-se narrativas antigas e acusações formalizadas. Numa aula, vinte pessoas repetem uma história sobre ele e todas dizem que a ouviram do mesmo narrador.",
+      "prompt": "Quantos testemunhos independentes esse conjunto oferece? O que seria preciso investigar antes de julgar a acusação?",
+      "method": "Reconstrua a dependência entre os depoimentos.",
+      "steps": [
+        "A repetição mostra a difusão da história. As vinte falas remontam à mesma origem e não são vinte observações independentes do fato.",
+        "É preciso verificar o que o primeiro narrador observou, como se formou sua versão e se existem fontes independentes."
+      ],
+      "answer": "Há uma única linha de transmissão conhecida. O número de repetições não multiplica sua força como prova.",
+      "board": "UFPR",
+      "year": 2018,
+      "number": 1
+    },
+    "filosofia-e7dd97bd834f8f45": {
+      "sourceKey": "unesp-2025-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--10",
+      "focus": "Diferenciar fundamento religioso, eficácia e legitimidade",
+      "support": "Em uma disputa de sucessão, um candidato reivindica direito divino e outro apresenta alianças e recursos que lhe permitiriam governar. Nenhum discute como os governados poderiam contestar abusos.",
+      "prompt": "Um cronista afirma que a vitória do segundo candidato prova a falsidade de qualquer doutrina da soberania. Qual salto existe aqui?",
+      "method": "Separe os tipos de justificação de um governo.",
+      "steps": [
+        "Vencer uma sucessão é um acontecimento histórico e pode demonstrar vantagem circunstancial.",
+        "Uma doutrina normativa sobre a origem do poder não é refutada apenas por um resultado político."
+      ],
+      "answer": "Para criticá-la, é preciso confrontar suas premissas e seus critérios próprios de legitimidade.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 10
+    },
+    "filosofia-ed90be6cd256ab35": {
+      "sourceKey": "unesp-2025-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--56",
+      "focus": "Procure quando a comunidade trabalha sob referências compartilhadas.",
+      "support": "Uma comunidade científica usa por anos o mesmo conjunto de modelos e métodos para resolver problemas. Depois de dificuldades persistentes, passa a empregar outro quadro de investigação que muda até as perguntas consideradas relevantes.",
+      "prompt": "Em qual etapa há ciência normal no sentido de Thomas Kuhn?",
+      "method": "Procure quando a comunidade trabalha sob referências compartilhadas.",
+      "steps": [
+        "Na primeira etapa, o quadro de investigação é aceito e orienta as tarefas.",
+        "Os cientistas resolvem problemas dentro desse quadro."
+      ],
+      "answer": "A primeira etapa exemplifica ciência normal.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 56
+    },
+    "filosofia-ef27c527e1f335ff": {
+      "sourceKey": "unesp-2027-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--57",
+      "focus": "Investigar a relação entre satisfação e consumo",
+      "support": "Um anúncio promete eliminar a insegurança de quem compra o modelo mais novo de um produto. Um mês depois, a mesma empresa apresenta uma nova versão como condição para ser admirado.",
+      "prompt": "Qual alteração na situação permitiria distinguir demanda por utilidade de demanda por prestígio?",
+      "method": "Separe alívio duradouro da renovação contínua de um desejo.",
+      "steps": [
+        "Mantenha as funções do produto e altere apenas a visibilidade pública da marca.",
+        "Se a preferência mudar com a marca invisível, o reconhecimento alheio participava da motivação."
+      ],
+      "answer": "Compare escolhas com as mesmas funções e condições de uso, variando a exibição da marca.",
+      "board": "Unesp",
+      "year": 2027,
+      "number": 57
+    },
+    "filosofia-ef47fe8e64452792": {
+      "sourceKey": "ufpr-2019-segunda-fase-filosofia--5",
+      "focus": "Disciplina e liberdade situada",
+      "support": "Numa oficina, os aprendizes sabem que o supervisor pode ler seus registros, mas não sabem quando o faz. Mesmo nos dias sem visita, passam a cronometrar uns aos outros.",
+      "prompt": "O relatório considera o aprendiz mais rápido também o mais competente. Que evidência mudaria esse julgamento?",
+      "method": "Examine como uma instituição modifica a conduta antes de aplicar punições.",
+      "steps": [
+        "O tempo de execução mede apenas uma dimensão da atividade.",
+        "Um trabalhador mais lento que entrega peças duráveis e identifica falhas pode superar o mais rápido em qualidade ou segurança."
+      ],
+      "answer": "É preciso justificar o padrão de competência e confrontá-lo com resultados que o cronômetro não registra.",
+      "board": "UFPR",
+      "year": 2019,
+      "number": 5
+    },
+    "filosofia-f1bb0564ba37b7f2": {
+      "sourceKey": "unesp-2021-1-fase-vestibular-regular-conhecimentos-gerais-areas-de-exatas-e-humanidades-objetiva--57",
+      "focus": "Examine o tipo de razão que ele ofereceu.",
+      "support": "Numa assembleia, um orador convence o público de que certa política é justa. Quando um ouvinte pergunta o que torna a política justa, ele responde apenas que seu discurso recebeu muitos aplausos.",
+      "prompt": "O orador já demonstrou conhecer o que é justiça?",
+      "method": "Examine o tipo de razão que ele ofereceu.",
+      "steps": [
+        "A resposta descreve o sucesso de sua fala.",
+        "Ela não apresenta uma característica que permita reconhecer ou justificar o justo."
+      ],
+      "answer": "Ele demonstrou capacidade de convencer, mas ainda deve justificar o juízo sobre justiça.",
+      "board": "Unesp",
+      "year": 2021,
+      "number": 57
+    },
+    "filosofia-f72b440417580684": {
+      "sourceKey": "unesp-2017-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--11",
+      "focus": "Separe um prazer observado de um juízo sobre a vida inteira.",
+      "support": "Uma equipe mede como voluntários reagem a recompensas. Em outro estudo, filósofos discutem que vida vale a pena levar e se os desejos devem comandar nossas decisões.",
+      "prompt": "O fato de uma recompensa agradar permite concluir que buscá-la sempre conduz à felicidade?",
+      "method": "Separe um prazer observado de um juízo sobre a vida inteira.",
+      "steps": [
+        "A medida informa a reação em uma situação particular.",
+        "Para julgar se vale a pena repetir a escolha, é preciso também avaliar seus efeitos duradouros sobre a tranquilidade e a vida da pessoa."
+      ],
+      "answer": "Uma reação agradável isolada não estabelece o que é uma vida feliz.",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 11
+    },
+    "filosofia-f9c755fdfe519fac": {
+      "sourceKey": "uel-2022-fase-unica-tipo-1-ingles--12",
+      "focus": "Pluralidade e responsabilidade política",
+      "support": "Numa assembleia, quatro associações elaboram um plano com propostas divergentes. Um dirigente anuncia que o texto representa uma vontade anterior e única e quer abolir futuras deliberações.",
+      "prompt": "Uma assembleia aceita a proposta sem divergência porque só os apoiadores receberam convite. Como isso altera a interpretação da unanimidade?",
+      "method": "Considere quem inicia a ação e quem pode responder por ela.",
+      "steps": [
+        "A composição do público foi selecionada antes do voto.",
+        "Uma contagem unânime entre convidados não mostra que os demais puderam aparecer e agir no espaço público."
+      ],
+      "answer": "O resultado revela consenso entre participantes selecionados e não legitima, sozinho, o encerramento do debate.",
+      "board": "UEL",
+      "year": 2022,
+      "number": 12
+    },
+    "filosofia-fd13c3f0071ab812": {
+      "sourceKey": "unesp-2017-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--11",
+      "focus": "Distinga uma resposta sobre preferências de uma razão para adotar uma finalidade.",
+      "support": "Um levantamento registra que a maioria dos entrevistados associa felicidade a prestígio. Uma escola decide tornar a busca por prestígio a finalidade de sua formação.",
+      "prompt": "Que premissa seria necessária para passar do levantamento à decisão da escola?",
+      "method": "Distinga uma resposta sobre preferências de uma razão para adotar uma finalidade.",
+      "steps": [
+        "O levantamento descreve o que os participantes valorizam. Não avalia se essa preferência constitui um bom critério educacional.",
+        "A conclusão exigiria defender que a finalidade da escola deve seguir a preferência majoritária, ou apresentar outra justificativa normativa."
+      ],
+      "answer": "Falta uma premissa sobre o que a escola deve promover. A maioria numérica, sozinha, não a fornece.",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 11
+    },
+    "filosofia--acreditar-acertar-e-ter-razoes-para-saber-bfa878740c4da1": {
+      "sourceKey": "unesp-2026-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--12",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 12,
+      "focus": "A cor sob iluminação alterada",
+      "support": "Uma aluna examina duas amostras sob lâmpada vermelha e crê que ambas são vermelhas. À luz do dia, só uma delas continua parecendo vermelha.",
+      "prompt": "Tendo acertado a cor de uma amostra, a aluna já mostrou que a primeira observação distinguia as duas cores?",
+      "method": "Compare a capacidade discriminatória da observação com o resultado isolado.",
+      "steps": [
+        "A primeira condição produziu a mesma aparência para as duas amostras.",
+        "O acerto de um dos resultados não demonstra que a cor foi identificada por uma diferença observável naquela condição."
+      ],
+      "answer": "Não. O acerto pode ter sido fortuito em relação à cor real; a segunda observação acrescenta uma condição de contraste."
+    },
+    "filosofia--acreditar-acertar-e-ter-razoes-para-saber-38931bea14709a": {
+      "sourceKey": "unesp-2013-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--12",
+      "board": "Unesp",
+      "year": 2013,
+      "number": 12,
+      "focus": "Sombras e acerto incidental",
+      "support": "Em uma exposição inspirada na caverna de Platão, um visitante identifica “um pássaro” ao ver uma sombra. A sombra vem de um recorte de papel, mas por acaso há um pássaro vivo atrás do biombo.",
+      "prompt": "Sua justificativa estabelece que havia um pássaro vivo atrás do biombo?",
+      "method": "Separe o fato que torna a frase verdadeira da causa da percepção.",
+      "steps": [
+        "O pássaro vivo está presente, de modo que a afirmação coincide com o fato.",
+        "A sombra que motivou a crença veio do papel e não da ave."
+      ],
+      "answer": "A conclusão é verdadeira por coincidência. O indício usado não identificava o pássaro vivo."
+    },
+    "filosofia--acreditar-acertar-e-ter-razoes-para-saber-7c4c54929aa8d4": {
+      "sourceKey": "uel-2025-segunda-fase-filosofia--3",
+      "board": "UEL",
+      "year": 2025,
+      "number": 3,
+      "focus": "Habilidade e imitação",
+      "support": "Uma pessoa escolhe um guia para consertar uma cadeira porque ele retrata perfeitamente uma oficina em sua pintura. O guia também é marceneiro, mas a pessoa não sabia disso.",
+      "prompt": "Em que ponto há um acerto cuja razão é insuficiente?",
+      "method": "Diferencie representar um ofício e saber executá-lo.",
+      "steps": [
+        "A pintura mostra habilidade representativa.",
+        "A competência em marcenaria existe no caso, mas não se segue do realismo da pintura."
+      ],
+      "answer": "A escolha alcançou uma pessoa competente por um critério que também poderia selecionar um ótimo pintor sem experiência no conserto."
+    },
+    "filosofia--acreditar-acertar-e-ter-razoes-para-saber-59173bdbca2408": {
+      "sourceKey": "famerp-2014-1-fase-unicamp-comvest-conhecimentos-gerais-q-e-x-objetiva--9",
+      "board": "FAMERP",
+      "year": 2014,
+      "number": 9,
+      "focus": "Duvidar e descobrir um erro concreto",
+      "support": "Uma restauradora duvida da data de uma carta. Outra encontra o mesmo selo numa emissão documentada dez anos depois da data escrita.",
+      "prompt": "As duas possuem a mesma razão para revisar a data?",
+      "method": "Distinga disposição para investigar e indício de incompatibilidade.",
+      "steps": [
+        "A primeira manifesta dúvida, sem apresentar evidência adicional.",
+        "A segunda identifica uma possível incompatibilidade entre datas e precisa confirmar que o selo é original da carta."
+      ],
+      "answer": "O selo fornece uma razão concreta de revisão que a simples dúvida não fornecia."
+    },
+    "filosofia--acreditar-acertar-e-ter-razoes-para-saber-88246a3aa31a94": {
+      "sourceKey": "prova-unicamp-2025-1a-fase-caderno-q-z--22",
+      "board": "Unicamp",
+      "year": 2025,
+      "number": 22,
+      "focus": "Reconhecer um padrão sem conhecer sua causa",
+      "support": "Um observador prevê corretamente a sombra que surgirá na parede porque memorizou a sequência das últimas apresentações. Hoje a sequência foi sorteada e coincidiu com a anterior.",
+      "prompt": "O acerto de hoje comprova conhecimento da regra que comandou a nova apresentação?",
+      "method": "Examine se a regra memorizada ainda explica a ordem atual.",
+      "steps": [
+        "Nas sessões anteriores, a repetição podia sustentar uma expectativa.",
+        "Hoje a ordem foi produzida por sorteio, sem ligação com a memória do observador."
+      ],
+      "answer": "O acerto não demonstra conhecimento do novo mecanismo. Sua previsão coincide casualmente com o sorteio."
+    },
+    "filosofia--acreditar-acertar-e-ter-razoes-para-saber-c37375ec381038": {
+      "sourceKey": "unesp-2024-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--12",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 12,
+      "focus": "Aparências discordantes",
+      "support": "Duas pessoas observam uma torre de longe sob neblina. Uma afirma que ela é circular e a outra que tem seis lados. Uma planta confirmada mostra seis lados.",
+      "prompt": "Saber agora qual frase era verdadeira resolve, sozinho, se a observadora de longe tinha boa justificação?",
+      "method": "Avalie a evidência disponível a cada pessoa no momento da afirmação.",
+      "steps": [
+        "A planta confirma o formato real e estabelece qual descrição acertou.",
+        "A planta só veio depois; é preciso avaliar o que já podia ser visto sob neblina."
+      ],
+      "answer": "A verdade do palpite e a qualidade da razão original são questões separadas."
+    },
+    "filosofia--acreditar-acertar-e-ter-razoes-para-saber-30865269e8bab9": {
+      "sourceKey": "uel-2025-segunda-fase-filosofia--1",
+      "board": "UEL",
+      "year": 2025,
+      "number": 1,
+      "focus": "Dúvida e ocorrência de um pensamento",
+      "support": "Num experimento mental, Rui admite que todas as imagens diante dele podem ser uma simulação. Ele conclui que o ato de duvidar está ocorrendo.",
+      "prompt": "A hipótese da simulação enfraquece essa conclusão da mesma forma que enfraquece a identificação da paisagem?",
+      "method": "Separe o conteúdo representado e a ocorrência presente da atividade mental.",
+      "steps": [
+        "A paisagem representada pode não existir como parece.",
+        "A própria dúvida exemplifica uma atividade mental em curso, mesmo no cenário simulado."
+      ],
+      "answer": "A hipótese atinge a crença sobre a paisagem de maneira diferente da constatação de que Rui está duvidando."
+    },
+    "filosofia--acreditar-acertar-e-ter-razoes-para-saber-a5327551d201f0": {
+      "sourceKey": "unesp-2025-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--9",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 9,
+      "focus": "Hábito e razão",
+      "support": "Uma candidata sabe o nome correto de uma cidade, mas justifica sua resposta apenas dizendo que sempre assinala a alternativa C e hoje a cidade correta está em C.",
+      "prompt": "Que alteração no teste mostraria a fragilidade dessa razão sem alterar o fato geográfico?",
+      "method": "Mantenha o conteúdo das opções e mude sua ordem.",
+      "steps": [
+        "O nome da cidade continuará correto em outra letra.",
+        "O hábito de marcar C pode produzir resposta diferente e errada."
+      ],
+      "answer": "Reordenar as alternativas mostra que a regra usada acompanha a letra, não o conteúdo que deveria justificar a resposta."
+    },
+    "filosofia--acreditar-acertar-e-ter-razoes-para-saber-c563b070e56bc6": {
+      "sourceKey": "uel-2020-primeira-fase-tipo-1--44",
+      "board": "UEL",
+      "year": 2020,
+      "number": 44,
+      "focus": "Previsão arriscada e explicação posterior",
+      "support": "Duas equipes acertam a temperatura final de uma experiência. Uma registrou antes o mecanismo e a previsão; a outra disse que a sua teoria aceitava qualquer temperatura que surgisse.",
+      "prompt": "O mesmo resultado correto fornece igual apoio às duas explicações?",
+      "method": "Pergunte que resultado poderia contrariar cada proposta.",
+      "steps": [
+        "A previsão prévia excluía temperaturas incompatíveis com o mecanismo.",
+        "Uma teoria que aceita qualquer resultado não ganha o mesmo apoio discriminante com um acerto declarado depois."
+      ],
+      "answer": "O desempenho final pode coincidir, mas a primeira explicação se expôs a um teste que a segunda evitou."
+    },
+    "filosofia--acreditar-acertar-e-ter-razoes-para-saber-f885b99250c50c": {
+      "sourceKey": "unesp-2027-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--55",
+      "board": "Unesp",
+      "year": 2027,
+      "number": 55,
+      "focus": "Vídeo fabricado e fato real",
+      "support": "Um vídeo sintético mostra um gato entrando numa sala. Sem saber que foi gerado, uma pessoa acredita que um gato entrou. Um registro independente confirma que um gato de fato entrou naquele horário.",
+      "prompt": "Qual fonte muda a situação epistêmica da pessoa quando ela a consulta depois?",
+      "method": "Diferencie a origem do vídeo da verdade do acontecimento.",
+      "steps": [
+        "O vídeo fabricado não resultou da entrada do gato, embora a imite.",
+        "O registro independente pode vincular a crença ao acontecimento real."
+      ],
+      "answer": "O registro independente fornece uma nova justificação. A coincidência com o vídeo não torna a imagem sintética um registro do evento."
+    },
+    "filosofia--testemunho-independencia-e-revisao-das-crencas-26cf89c2cd98f2": {
+      "sourceKey": "prova-unicamp-2025-2a-fase-2o-dia-humanas-e-artes--8",
+      "board": "Unicamp",
+      "year": 2025,
+      "number": 8,
+      "focus": "Autoridade repetida e independência",
+      "support": "Uma compiladora encontra seis manuais que desqualificam as medições de mulheres. Cinco reproduzem o sexto, e nenhum apresenta uma medição.",
+      "prompt": "Quantas observações independentes sustentam a tese nos seis manuais, segundo os dados?",
+      "method": "Conte observações apresentadas, distinguindo-as de origens textuais.",
+      "steps": [
+        "As cinco cópias dependem de um manual anterior.",
+        "Mesmo o manual anterior não traz observação identificada."
+      ],
+      "answer": "Há uma origem textual identificada e nenhuma observação independente apresentada em apoio à tese."
+    },
+    "filosofia--testemunho-independencia-e-revisao-das-crencas-69df85b40adcab": {
+      "sourceKey": "ufpr-2018-segunda-fase-filosofia--1",
+      "board": "UFPR",
+      "year": 2018,
+      "number": 1,
+      "focus": "Origem de uma acusação",
+      "support": "Doze pessoas repetem que um professor vendeu respostas. Onze citam a mesma mensagem de outra turma. A décima segunda diz ter visto uma troca de envelope.",
+      "prompt": "Como investigar o depoimento potencialmente independente sem confundir o envelope com prova de seu conteúdo?",
+      "method": "Trace cada cadeia e especifique o que foi observado diretamente.",
+      "steps": [
+        "Onze relatos documentam a circulação de uma mensagem.",
+        "A observação do envelope pode ser independente, mas não identifica o que havia dentro."
+      ],
+      "answer": "Verifique origem e horário da mensagem e procure evidência autônoma sobre o conteúdo ou finalidade da entrega."
+    },
+    "filosofia--testemunho-independencia-e-revisao-das-crencas-7a56814a3c8ba3": {
+      "sourceKey": "unesp-2012-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--9",
+      "board": "Unesp",
+      "year": 2012,
+      "number": 9,
+      "focus": "Condições de observação",
+      "support": "Uma equipe diz ter visto um relevo lunar num telescópio. Outra, usando lente embaçada, informa não ter visto a elevação.",
+      "prompt": "Os dois registros estabelecem uma contradição direta sobre a superfície?",
+      "method": "Considere o que cada instrumento permitia detectar.",
+      "steps": [
+        "O primeiro grupo afirma detectar o relevo.",
+        "O segundo relata uma não detecção em condições piores, que pode ocorrer mesmo quando o relevo existe."
+      ],
+      "answer": "A ausência percebida pela segunda equipe não equivale, por si, à demonstração de ausência do relevo."
+    },
+    "filosofia--testemunho-independencia-e-revisao-das-crencas-398dbc216a0a8a": {
+      "sourceKey": "unesp-2027-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--55",
+      "board": "Unesp",
+      "year": 2027,
+      "number": 55,
+      "focus": "Relato de uma imagem sintética",
+      "support": "Dois sites publicam a mesma imagem de um animal numa enchente. O criador confirma que a gerou por computador. Não há outra imagem do local.",
+      "prompt": "Essa confirmação demonstra que nenhum animal esteve no local?",
+      "method": "Determine se o novo dado ataca a conclusão ou o caminho de justificação.",
+      "steps": [
+        "A informação sobre a origem retira da imagem o valor de registro do evento.",
+        "O acontecimento poderia ter ocorrido independentemente da imagem fabricada."
+      ],
+      "answer": "A evidência disponível para o relato foi enfraquecida. Não ficou demonstrada a inexistência do animal no local."
+    },
+    "filosofia--testemunho-independencia-e-revisao-das-crencas-73bf3c8e11667c": {
+      "sourceKey": "unesp-2024-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--58",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 58,
+      "focus": "Resposta de um programa e fonte primária",
+      "support": "Um assistente de linguagem e três resumos informam a mesma data para um acordo. Ao abrir as referências, uma aluna descobre que todos se apoiam numa postagem anônima.",
+      "prompt": "O que a aluna deveria comparar para avaliar a data, além da concordância verbal?",
+      "method": "Reconstitua a origem da informação compartilhada.",
+      "steps": [
+        "Os quatro resultados não estabelecem quatro pesquisas autônomas.",
+        "Um exemplar do acordo com data e uma ata contemporânea de origem separada poderiam testar a informação."
+      ],
+      "answer": "Consulte fontes primárias identificáveis e verifique se não dependem da mesma postagem."
+    },
+    "filosofia--testemunho-independencia-e-revisao-das-crencas-8f435f9d696218": {
+      "sourceKey": "unesp-2025-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--56",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 56,
+      "focus": "Velocidade e confirmação",
+      "support": "Um novo sistema responde em segundos a perguntas sobre artigos científicos. Ele resume uma notícia, e dez pessoas compartilham a resposta sem abrir o artigo.",
+      "prompt": "O que a rapidez e o número de compartilhamentos mostram sobre a confirmação da conclusão?",
+      "method": "Separe desempenho de circulação e teste da alegação.",
+      "steps": [
+        "A rapidez mostra tempo de processamento, e os compartilhamentos mostram alcance.",
+        "Nenhum desses dados informa se o resumo corresponde ao estudo original."
+      ],
+      "answer": "É preciso confrontar a conclusão com o artigo e suas condições. A difusão amplia a circulação sem criar dez confirmações independentes."
+    },
+    "filosofia--testemunho-independencia-e-revisao-das-crencas-8c913c38088667": {
+      "sourceKey": "unesp-2024-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--12",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 12,
+      "focus": "Relatos condicionados pelo ponto de vista",
+      "support": "Uma pessoa vê o acesso norte de uma biblioteca fechado às 9h. Outra entra pela porta sul no mesmo horário e declara que a biblioteca está aberta.",
+      "prompt": "Que parte do aparente desacordo pode ser resolvida por esclarecimento dos relatos?",
+      "method": "Delimite objeto, localização e alcance das duas proposições.",
+      "steps": [
+        "A primeira observação trata de uma entrada determinada.",
+        "A segunda confirma acesso por outra entrada e não nega o fechamento da primeira."
+      ],
+      "answer": "As duas afirmações podem ser verdadeiras. Corrija a generalização de uma porta para todo o prédio."
+    },
+    "filosofia--testemunho-independencia-e-revisao-das-crencas-a9df64947925ea": {
+      "sourceKey": "uel-2020-primeira-fase-tipo-1--44",
+      "board": "UEL",
+      "year": 2020,
+      "number": 44,
+      "focus": "Um dado que permitiria revisar duas hipóteses",
+      "support": "Duas pesquisadoras ouvem de um operador que a máquina para toda vez que a luz vermelha acende. Ele só viu três turnos e nunca trabalhou à noite.",
+      "prompt": "Que observação independente teria mais força para contrariar a afirmação universal?",
+      "method": "Formule a condição e o resultado que a contradizem no mesmo caso.",
+      "steps": [
+        "O relato propõe que luz vermelha sempre acompanha parada.",
+        "Um registro noturno íntegro em que a luz vermelha acende e a máquina segue funcionando seria incompatível com a regra universal."
+      ],
+      "answer": "Um contraexemplo registrado de forma independente reduz o alcance do depoimento, ainda que os três casos originais fossem sinceros e corretos."
+    },
+    "filosofia--testemunho-independencia-e-revisao-das-crencas-fafca219581652": {
+      "sourceKey": "uem-2017-inverno-prova-3-sociologia--17",
+      "board": "UEM",
+      "year": 2017,
+      "number": 17,
+      "focus": "Meios digitais e alcance desigual",
+      "support": "Um portal, um mapa colaborativo e uma postagem marcam uma praça como interditada. A investigação revela que o mapa importa dados do portal, mas a postagem contém uma observação presencial com hora própria.",
+      "prompt": "Como muda a contagem de fontes quando se conhece essa dependência?",
+      "method": "Separe plataformas de origens observacionais.",
+      "steps": [
+        "O mapa é derivado do portal e não constitui confirmação nova.",
+        "A observação presencial pode ser examinada separadamente, inclusive pelo horário e pelo portão observado."
+      ],
+      "answer": "Há uma cadeia documental compartilhada e uma possível observação independente, não três confirmações independentes."
+    },
+    "filosofia--testemunho-independencia-e-revisao-das-crencas-4d51dd16a0a487": {
+      "sourceKey": "unesp-2026-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--12",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 12,
+      "focus": "Percepção própria e relato competente",
+      "support": "Uma leitora acha que um frasco contém líquido azul porque o vê através de vidro azul. Uma colega observa uma amostra fora do frasco sob luz branca e relata que o líquido é incolor.",
+      "prompt": "Que detalhe aumenta o peso do relato da colega sem supor que a visão direta seja sempre superior?",
+      "method": "Compare os filtros que intervêm em cada observação.",
+      "steps": [
+        "O vidro do frasco pode produzir a cor aparente.",
+        "A colega observou o próprio líquido fora daquele filtro em condição descrita e verificável."
+      ],
+      "answer": "O relato oferece uma razão específica para revisar a inferência sobre a cor do líquido; é possível repetir a comparação."
+    }
+  },
+  "lessons": {
+    "filosofia--que-tipo-de-resposta-uma-pergunta-pede": [
+      "filosofia-6ea1ca141da25ded",
+      "filosofia-3692ffd46ec8ff5c",
+      "filosofia-6c8e088fab2c3dbd",
+      "filosofia-25742809aa7e52aa",
+      "filosofia-48627a15b9a1ddeb",
+      "filosofia-f72b440417580684",
+      "filosofia-7e776e0c9b32d669",
+      "filosofia-c42d01acf7ca8cea",
+      "filosofia-fd13c3f0071ab812",
+      "filosofia-f1bb0564ba37b7f2"
+    ],
+    "filosofia--quando-uma-definicao-realmente-explica": [
+      "filosofia-1e9a94aeeeb17219",
+      "filosofia-25742809aa7e52aa",
+      "filosofia-542edb2425bf3dc7",
+      "filosofia-3692ffd46ec8ff5c",
+      "filosofia-5e773501736e3cf0",
+      "filosofia-b10ca152a3d66570",
+      "filosofia-c3a15f5081fe4eb0",
+      "filosofia-260fddfbbbd9b42f",
+      "filosofia-3f5724d6ea83c901",
+      "filosofia-5a4f1d44eaa1926f"
+    ],
+    "filosofia--socrates-o-interlocutor-e-a-pergunta-que-volta": [
+      "filosofia-3f5724d6ea83c901",
+      "filosofia-3692ffd46ec8ff5c",
+      "filosofia-677256515e106e49",
+      "filosofia-25742809aa7e52aa",
+      "filosofia-e611b5011764ef69",
+      "filosofia-b10ca152a3d66570",
+      "filosofia-c3a15f5081fe4eb0",
+      "filosofia-1e9a94aeeeb17219",
+      "filosofia-260fddfbbbd9b42f",
+      "filosofia-542edb2425bf3dc7"
+    ],
+    "filosofia--reconstruir-um-argumento-antes-de-critica-lo": [
+      "filosofia-6c8e088fab2c3dbd",
+      "filosofia-b5ce8589577ee9fa",
+      "filosofia-25742809aa7e52aa",
+      "filosofia-3692ffd46ec8ff5c",
+      "filosofia-677256515e106e49",
+      "filosofia-7e776e0c9b32d669",
+      "filosofia-b10ca152a3d66570",
+      "filosofia-f1bb0564ba37b7f2",
+      "filosofia-c3a15f5081fe4eb0",
+      "filosofia-1e9a94aeeeb17219"
+    ],
+    "filosofia--validade-verdade-e-contraexemplo": [
+      "filosofia-40f04aa09edc9736",
+      "filosofia-65fd8ac9b4e84d94",
+      "filosofia-677256515e106e49",
+      "filosofia-542edb2425bf3dc7",
+      "filosofia-7e776e0c9b32d669",
+      "filosofia-96166a713de1414c",
+      "filosofia-b5ce8589577ee9fa",
+      "filosofia-0e096091a496ab6b",
+      "filosofia-1e9a94aeeeb17219",
+      "filosofia-25742809aa7e52aa"
+    ],
+    "filosofia--condicao-necessaria-suficiente-ou-as-duas": [
+      "filosofia-7e776e0c9b32d669",
+      "filosofia-677256515e106e49",
+      "filosofia-65fd8ac9b4e84d94",
+      "filosofia-542edb2425bf3dc7",
+      "filosofia-40f04aa09edc9736",
+      "filosofia-96166a713de1414c",
+      "filosofia-b5ce8589577ee9fa",
+      "filosofia-0e096091a496ab6b",
+      "filosofia-1e9a94aeeeb17219",
+      "filosofia-25742809aa7e52aa"
+    ],
+    "sub--filosofia--condicao-necessaria-e-condicao-suficiente": [
+      "filosofia-677256515e106e49",
+      "filosofia-7e776e0c9b32d669",
+      "filosofia-65fd8ac9b4e84d94",
+      "filosofia-25742809aa7e52aa",
+      "filosofia-3692ffd46ec8ff5c",
+      "filosofia-1e9a94aeeeb17219",
+      "filosofia-542edb2425bf3dc7",
+      "filosofia-b5ce8589577ee9fa",
+      "filosofia-c42d01acf7ca8cea",
+      "filosofia-0b20ac74bd2df3c8"
+    ],
+    "unidade--filosofia--perguntar-e-argumentar": [
+      "filosofia-1e9a94aeeeb17219",
+      "filosofia-25742809aa7e52aa",
+      "filosofia-260fddfbbbd9b42f",
+      "filosofia-3692ffd46ec8ff5c",
+      "filosofia-3f5724d6ea83c901",
+      "filosofia-542edb2425bf3dc7",
+      "filosofia-65fd8ac9b4e84d94",
+      "filosofia-677256515e106e49",
+      "filosofia-7e776e0c9b32d669",
+      "filosofia-b5ce8589577ee9fa"
+    ],
+    "filosofia--acreditar-acertar-e-ter-razoes-para-saber": [
+      "filosofia--acreditar-acertar-e-ter-razoes-para-saber-bfa878740c4da1",
+      "filosofia--acreditar-acertar-e-ter-razoes-para-saber-38931bea14709a",
+      "filosofia--acreditar-acertar-e-ter-razoes-para-saber-7c4c54929aa8d4",
+      "filosofia--acreditar-acertar-e-ter-razoes-para-saber-59173bdbca2408",
+      "filosofia--acreditar-acertar-e-ter-razoes-para-saber-88246a3aa31a94",
+      "filosofia--acreditar-acertar-e-ter-razoes-para-saber-c37375ec381038",
+      "filosofia--acreditar-acertar-e-ter-razoes-para-saber-30865269e8bab9",
+      "filosofia--acreditar-acertar-e-ter-razoes-para-saber-a5327551d201f0",
+      "filosofia--acreditar-acertar-e-ter-razoes-para-saber-c563b070e56bc6",
+      "filosofia--acreditar-acertar-e-ter-razoes-para-saber-f885b99250c50c"
+    ],
+    "unidade--filosofia--conhecimento-em-disputa": [
+      "filosofia-02dbf07ec513eed8",
+      "filosofia-0b20ac74bd2df3c8",
+      "filosofia-0cad1b1ab2d70170",
+      "filosofia-0e096091a496ab6b",
+      "filosofia-137de1bddd63b5b2",
+      "filosofia-1e9a94aeeeb17219",
+      "filosofia-1eaa6a976964185e",
+      "filosofia-25742809aa7e52aa",
+      "filosofia-260fddfbbbd9b42f",
+      "filosofia-30154dad605fa0a6"
+    ],
+    "unidade--filosofia--etica-politica-e-estetica": [
+      "filosofia-01a73fe1f37194ee",
+      "filosofia-06efbe4bbaad0e9d",
+      "filosofia-11d71425f741f8d1",
+      "filosofia-187fbe3fcd96f954",
+      "filosofia-1cdeb546bb595f75",
+      "filosofia-230727f8d99b86e5",
+      "filosofia-2e78ea6cdd7364e8",
+      "filosofia-2ea17908ec13cdb9",
+      "filosofia-2ef5c82738ab7b01",
+      "filosofia-30fec6ebd0223250"
+    ],
+    "filosofia--platao-aristoteles-e-a-pergunta-pela-forma": [
+      "filosofia-5e773501736e3cf0",
+      "filosofia-260fddfbbbd9b42f",
+      "filosofia-75eea7fc43037fb7",
+      "filosofia-ad0d6d14bc0ed6fd",
+      "filosofia-453961b276af7c93",
+      "filosofia-beee18303beedc39",
+      "filosofia-8320cdecff7b58b2",
+      "filosofia-542edb2425bf3dc7",
+      "filosofia-5a4f1d44eaa1926f",
+      "filosofia-9ddbdc315b9917f0"
+    ],
+    "filosofia--ceticismo-pirronico-e-suspensao-do-juizo": [
+      "filosofia-02dbf07ec513eed8",
+      "filosofia-7b9ae6624bd77900",
+      "filosofia-58311fd3c640b152",
+      "filosofia-65fd8ac9b4e84d94",
+      "filosofia-8320cdecff7b58b2",
+      "filosofia-9ddbdc315b9917f0",
+      "filosofia-caf13edb398881a3",
+      "filosofia-ad0d6d14bc0ed6fd",
+      "filosofia-c60e044435b1a1dd",
+      "filosofia-cf44456f0a00c6db"
+    ],
+    "filosofia--fe-demonstracao-e-debate-medieval": [
+      "filosofia-36a36e56d6d40da2",
+      "filosofia-53bdb8e0e0a7248c",
+      "filosofia-5e773501736e3cf0",
+      "filosofia-caf13edb398881a3",
+      "filosofia-58311fd3c640b152",
+      "filosofia-502f68654c4e863f",
+      "filosofia-e7dd97bd834f8f45",
+      "filosofia-ad0d6d14bc0ed6fd",
+      "filosofia-54875010b118d740",
+      "filosofia-9a376a02c4d0c73e"
+    ],
+    "filosofia--o-que-sobra-apos-a-duvida-de-descartes": [
+      "filosofia-7b9ae6624bd77900",
+      "filosofia-9ddbdc315b9917f0",
+      "filosofia-8320cdecff7b58b2",
+      "filosofia-33b19049ad79a2b0",
+      "filosofia-36a36e56d6d40da2",
+      "filosofia-caf13edb398881a3",
+      "filosofia-cf44456f0a00c6db",
+      "filosofia-e3de4d99d6304fff",
+      "filosofia-502f68654c4e863f",
+      "filosofia-309948cd5e34185c"
+    ],
+    "filosofia--john-locke-e-a-origem-das-ideias": [
+      "filosofia-75eea7fc43037fb7",
+      "filosofia-02dbf07ec513eed8",
+      "filosofia-5e773501736e3cf0",
+      "filosofia-ad0d6d14bc0ed6fd",
+      "filosofia-7b9ae6624bd77900",
+      "filosofia-8320cdecff7b58b2",
+      "filosofia-9ddbdc315b9917f0",
+      "filosofia-beee18303beedc39",
+      "filosofia-c60e044435b1a1dd",
+      "filosofia-0e096091a496ab6b"
+    ],
+    "filosofia--hume-e-o-proximo-nascer-do-sol": [
+      "filosofia-58311fd3c640b152",
+      "filosofia-0e096091a496ab6b",
+      "filosofia-5283bb50c414c2fd",
+      "filosofia-e2d52443f281c822",
+      "filosofia-75eea7fc43037fb7",
+      "filosofia-ad0d6d14bc0ed6fd",
+      "filosofia-309948cd5e34185c",
+      "filosofia-5e66e7f25d374998",
+      "filosofia-8320cdecff7b58b2",
+      "filosofia-340b652e3ae493b8"
+    ],
+    "filosofia--hipoteses-que-correm-o-risco-de-falhar": [
+      "filosofia-0e096091a496ab6b",
+      "filosofia-5283bb50c414c2fd",
+      "filosofia-0cad1b1ab2d70170",
+      "filosofia-930959514bb2b9f8",
+      "filosofia-b955011fae57fd72",
+      "filosofia-309948cd5e34185c",
+      "filosofia-5e66e7f25d374998",
+      "filosofia-434255832e0122ea",
+      "filosofia-e2d52443f281c822",
+      "filosofia-c9018f1b65d8b247"
+    ],
+    "filosofia--kuhn-e-o-trabalho-que-antecede-uma-revolucao-cientifica": [
+      "filosofia-5283bb50c414c2fd",
+      "filosofia-0cad1b1ab2d70170",
+      "filosofia-0e096091a496ab6b",
+      "filosofia-930959514bb2b9f8",
+      "filosofia-5e66e7f25d374998",
+      "filosofia-434255832e0122ea",
+      "filosofia-309948cd5e34185c",
+      "filosofia-e536923e28473db6",
+      "filosofia-ed90be6cd256ab35",
+      "filosofia-33b19049ad79a2b0"
+    ],
+    "sub--filosofia--quando-duas-hipoteses-empatam-diante-da-mesma-evidencia": [
+      "filosofia-0e096091a496ab6b",
+      "filosofia-02dbf07ec513eed8",
+      "filosofia-58311fd3c640b152",
+      "filosofia-5283bb50c414c2fd",
+      "filosofia-b955011fae57fd72",
+      "filosofia-309948cd5e34185c",
+      "filosofia-9ddbdc315b9917f0",
+      "filosofia-ad0d6d14bc0ed6fd",
+      "filosofia-5e66e7f25d374998",
+      "filosofia-c9018f1b65d8b247"
+    ],
+    "ampliacao--quarto-chines-sintaxe-e-compreensao": [
+      "filosofia-33b19049ad79a2b0",
+      "filosofia-930959514bb2b9f8",
+      "filosofia-0cad1b1ab2d70170",
+      "filosofia-b955011fae57fd72",
+      "filosofia-75eea7fc43037fb7",
+      "filosofia-e3de4d99d6304fff",
+      "filosofia-e2d52443f281c822",
+      "filosofia-434255832e0122ea",
+      "filosofia-c9018f1b65d8b247",
+      "filosofia-8320cdecff7b58b2"
+    ],
+    "filosofia--a-decisao-que-parece-certa-por-tres-motivos": [
+      "filosofia-8c40c348b222a129",
+      "filosofia-2ef5c82738ab7b01",
+      "filosofia-187fbe3fcd96f954",
+      "filosofia-b8a67ea9f3c2d88e",
+      "filosofia-57190487654c533b",
+      "filosofia-df9c0c5d96f9e2fd",
+      "filosofia-3aa635ac407b70d9",
+      "filosofia-e55f0111ad148fe7",
+      "filosofia-9393ca0c4e821b24",
+      "filosofia-54905e230e9f860b"
+    ],
+    "filosofia--epicuro-e-os-estoicos-diante-da-felicidade-instavel": [
+      "filosofia-06efbe4bbaad0e9d",
+      "filosofia-187fbe3fcd96f954",
+      "filosofia-d0a0672709af24a3",
+      "filosofia-352c6621f77b19d0",
+      "filosofia-3f07baacad1355c3",
+      "filosofia-212d920e583d8fcc",
+      "filosofia-e55f0111ad148fe7",
+      "filosofia-ef27c527e1f335ff",
+      "filosofia-2ef5c82738ab7b01",
+      "filosofia-688b2c5be4fbc1f2"
+    ],
+    "filosofia--o-que-torna-um-governo-legitimo": [
+      "filosofia-30fec6ebd0223250",
+      "filosofia-53bdb8e0e0a7248c",
+      "filosofia-9393ca0c4e821b24",
+      "filosofia-34dfd7b3a2f23dd8",
+      "filosofia-8c40c348b222a129",
+      "filosofia-b3f8fc9c157c8e5e",
+      "filosofia-e7dd97bd834f8f45",
+      "filosofia-f9c755fdfe519fac",
+      "filosofia-df9c0c5d96f9e2fd",
+      "filosofia-11d71425f741f8d1"
+    ],
+    "filosofia--kant-e-a-coragem-de-argumentar-em-publico": [
+      "filosofia-11d71425f741f8d1",
+      "filosofia-2ef5c82738ab7b01",
+      "filosofia-30fec6ebd0223250",
+      "filosofia-34dfd7b3a2f23dd8",
+      "filosofia-3692ffd46ec8ff5c",
+      "filosofia-9473d631f65aa5b7",
+      "filosofia-810e718458a194f1",
+      "filosofia-b3f8fc9c157c8e5e",
+      "filosofia-f9c755fdfe519fac",
+      "filosofia-46745f294b0caa2b"
+    ],
+    "filosofia--liberdade-situada-e-disciplina-cotidiana": [
+      "filosofia-2e78ea6cdd7364e8",
+      "filosofia-af8b1dc209c75e51",
+      "filosofia-352c6621f77b19d0",
+      "filosofia-46745f294b0caa2b",
+      "filosofia-b3f8fc9c157c8e5e",
+      "filosofia-3f07baacad1355c3",
+      "filosofia-ef47fe8e64452792",
+      "filosofia-06efbe4bbaad0e9d",
+      "filosofia-11d71425f741f8d1",
+      "filosofia-187fbe3fcd96f954"
+    ],
+    "filosofia--um-objeto-comum-pode-virar-obra": [
+      "filosofia-64c48d84eed51277",
+      "filosofia-5a4f1d44eaa1926f",
+      "filosofia-453961b276af7c93",
+      "filosofia-79ff8aa48ab0bfa3",
+      "filosofia-b955011fae57fd72",
+      "filosofia-9e94658d3b1dcce1",
+      "filosofia-c8501ad7831dbf87",
+      "filosofia-688b2c5be4fbc1f2",
+      "filosofia-92d234b9e05ba436",
+      "filosofia-c9018f1b65d8b247"
+    ],
+    "filosofia--walter-benjamin-e-a-obra-que-chega-em-mil-copias": [
+      "filosofia-651e6b8d32af8622",
+      "filosofia-b955011fae57fd72",
+      "filosofia-64c48d84eed51277",
+      "filosofia-5a4f1d44eaa1926f",
+      "filosofia-453961b276af7c93",
+      "filosofia-79ff8aa48ab0bfa3",
+      "filosofia-c9018f1b65d8b247",
+      "filosofia-9e94658d3b1dcce1",
+      "filosofia-c8501ad7831dbf87",
+      "filosofia-688b2c5be4fbc1f2"
+    ],
+    "filosofia--distinguir-o-que-acontece-do-que-deve-acontecer": [
+      "filosofia-6ea1ca141da25ded",
+      "filosofia-48627a15b9a1ddeb",
+      "filosofia-57190487654c533b",
+      "filosofia-2ef5c82738ab7b01",
+      "filosofia-8c40c348b222a129",
+      "filosofia-f72b440417580684",
+      "filosofia-c42d01acf7ca8cea",
+      "filosofia-9393ca0c4e821b24",
+      "filosofia-810e718458a194f1",
+      "filosofia-df9c0c5d96f9e2fd"
+    ],
+    "sub--filosofia--quando-o-procedimento-colide-com-o-resultado": [
+      "filosofia-8c40c348b222a129",
+      "filosofia-2ef5c82738ab7b01",
+      "filosofia-30fec6ebd0223250",
+      "filosofia-57190487654c533b",
+      "filosofia-230727f8d99b86e5",
+      "filosofia-df9c0c5d96f9e2fd",
+      "filosofia-3aa635ac407b70d9",
+      "filosofia-b3f8fc9c157c8e5e",
+      "filosofia-9393ca0c4e821b24",
+      "filosofia-90dfac96e78070f0"
+    ],
+    "ampliacao--kant-como-testar-uma-maxima": [
+      "filosofia-2ef5c82738ab7b01",
+      "filosofia-57190487654c533b",
+      "filosofia-8c40c348b222a129",
+      "filosofia-9473d631f65aa5b7",
+      "filosofia-e55f0111ad148fe7",
+      "filosofia-810e718458a194f1",
+      "filosofia-9393ca0c4e821b24",
+      "filosofia-df9c0c5d96f9e2fd",
+      "filosofia-212d920e583d8fcc",
+      "filosofia-46745f294b0caa2b"
+    ],
+    "ampliacao--maquiavel-e-a-sustentacao-do-poder": [
+      "filosofia-57190487654c533b",
+      "filosofia-53bdb8e0e0a7248c",
+      "filosofia-30fec6ebd0223250",
+      "filosofia-c42d01acf7ca8cea",
+      "filosofia-11d71425f741f8d1",
+      "filosofia-9393ca0c4e821b24",
+      "filosofia-e7dd97bd834f8f45",
+      "filosofia-b3f8fc9c157c8e5e",
+      "filosofia-9473d631f65aa5b7",
+      "filosofia-34dfd7b3a2f23dd8"
+    ],
+    "ampliacao--rawls-liberdades-oportunidades-e-diferenca": [
+      "filosofia-8c40c348b222a129",
+      "filosofia-230727f8d99b86e5",
+      "filosofia-b8a67ea9f3c2d88e",
+      "filosofia-b3f8fc9c157c8e5e",
+      "filosofia-2e78ea6cdd7364e8",
+      "filosofia-df9c0c5d96f9e2fd",
+      "filosofia-90dfac96e78070f0",
+      "filosofia-3f07baacad1355c3",
+      "filosofia-2ef5c82738ab7b01",
+      "filosofia-ef47fe8e64452792"
+    ],
+    "ampliacao--pluralidade-arendt": [
+      "filosofia-34dfd7b3a2f23dd8",
+      "filosofia-30fec6ebd0223250",
+      "filosofia-11d71425f741f8d1",
+      "filosofia-46745f294b0caa2b",
+      "filosofia-230727f8d99b86e5",
+      "filosofia-f9c755fdfe519fac",
+      "filosofia-b3f8fc9c157c8e5e",
+      "filosofia-9473d631f65aa5b7",
+      "filosofia-b8a67ea9f3c2d88e",
+      "filosofia-90dfac96e78070f0"
+    ],
+    "ampliacao--beauvoir-situacao": [
+      "filosofia-2e78ea6cdd7364e8",
+      "filosofia-46745f294b0caa2b",
+      "filosofia-af8b1dc209c75e51",
+      "filosofia-352c6621f77b19d0",
+      "filosofia-230727f8d99b86e5",
+      "filosofia-3f07baacad1355c3",
+      "filosofia-b8a67ea9f3c2d88e",
+      "filosofia-ef47fe8e64452792",
+      "filosofia-90dfac96e78070f0",
+      "filosofia-06efbe4bbaad0e9d"
+    ],
+    "ampliacao--liberdade-republicana-nao-dominacao": [
+      "filosofia-30fec6ebd0223250",
+      "filosofia-11d71425f741f8d1",
+      "filosofia-57190487654c533b",
+      "filosofia-34dfd7b3a2f23dd8",
+      "filosofia-46745f294b0caa2b",
+      "filosofia-b3f8fc9c157c8e5e",
+      "filosofia-9473d631f65aa5b7",
+      "filosofia-9393ca0c4e821b24",
+      "filosofia-f9c755fdfe519fac",
+      "filosofia-b8a67ea9f3c2d88e"
+    ],
+    "ampliacao--injustica-epistemica-credibilidade-interpretacao": [
+      "filosofia-9fa7f86b3352757a",
+      "filosofia-45d1b03beeebd00e",
+      "filosofia-ab75020ecf12329b",
+      "filosofia-75fe683fa93bd7ec",
+      "filosofia-b95102ae1556ed36",
+      "filosofia-84501737c2c4cfd9",
+      "filosofia-c9ee56e3170288a3",
+      "filosofia-a2f03fa01bc5f196",
+      "filosofia-d8e494304414a008",
+      "filosofia-cd47fd1ab001bd9f"
+    ],
+    "filosofia--testemunho-independencia-e-revisao-das-crencas": [
+      "filosofia--testemunho-independencia-e-revisao-das-crencas-26cf89c2cd98f2",
+      "filosofia--testemunho-independencia-e-revisao-das-crencas-69df85b40adcab",
+      "filosofia--testemunho-independencia-e-revisao-das-crencas-7a56814a3c8ba3",
+      "filosofia--testemunho-independencia-e-revisao-das-crencas-398dbc216a0a8a",
+      "filosofia--testemunho-independencia-e-revisao-das-crencas-73bf3c8e11667c",
+      "filosofia--testemunho-independencia-e-revisao-das-crencas-8f435f9d696218",
+      "filosofia--testemunho-independencia-e-revisao-das-crencas-8c913c38088667",
+      "filosofia--testemunho-independencia-e-revisao-das-crencas-a9df64947925ea",
+      "filosofia--testemunho-independencia-e-revisao-das-crencas-fafca219581652",
+      "filosofia--testemunho-independencia-e-revisao-das-crencas-4d51dd16a0a487"
+    ]
+  }
+}

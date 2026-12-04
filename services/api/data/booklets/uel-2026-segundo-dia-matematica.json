@@ -1,0 +1,300 @@
+{
+  "exam": {
+    "sourceKey": "uel-2026-segundo-dia-matematica",
+    "institutionSlug": "uel",
+    "year": 2026,
+    "phase": "2º dia",
+    "booklet": "Matemática",
+    "title": "UEL 2026 · 2º dia · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "questionCount": 3,
+    "metadata": {
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+      "questionCount": 3,
+      "coverage": "Todas as questões e subitens do caderno específico publicado pela banca.",
+      "totalOriginal": 3
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2026-segundo-dia-matematica--1",
+      "examSourceKey": "uel-2026-segundo-dia-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Há cinco sabores distintos de brigadeiro e quatro sabores distintos de trufa. Cada caixa reúne três brigadeiros e três trufas, sem repetição de sabor."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Contando somente o conteúdo, quantos tipos de caixa podem ser montados?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para fotografar o conteúdo de uma dessas caixas, os seis doces são postos ao acaso em fila. Qual a chance de os três brigadeiros ficarem consecutivos?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Caixas de doces e ordenação Há cinco sabores distintos de brigadeiro e quatro sabores distintos de trufa. Cada caixa reúne três brigadeiros e três trufas, sem repetição de sabor. Contando somente o conteúdo, quantos tipos de caixa podem ser montados? Para fotografar o conteúdo de uma dessas caixas, os seis doces são postos ao acaso em fila. Qual a chance de os três brigadeiros ficarem consecutivos?",
+      "answer": "a) 40 caixas. b) 1/5 ou 20%.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 1,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Caixas de doces e ordenação",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Escolha três entre cinco brigadeiros e três entre quatro trufas. O produto C(5,3)·C(4,3) dá 10·4 = 40."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Conte os três brigadeiros como um bloco. Há 4! posições relativas para ele e as três trufas, e 3! ordens internas para os brigadeiros. Das 6! filas, a fração favorável é 4!·3!/6! = 1/5."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2026-segundo-dia-matematica--2",
+      "examSourceKey": "uel-2026-segundo-dia-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No plano cartesiano, a reta r de equação y = x corta a circunferência C dada por x² + y² = 1 no ponto P do primeiro quadrante. Seja s a tangente a C em P."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Esboce as duas retas, a circunferência e o ponto P nos mesmos eixos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine uma equação de s."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tangente ao círculo unitário No plano cartesiano, a reta r de equação y = x corta a circunferência C dada por x² + y² = 1 no ponto P do primeiro quadrante. Seja s a tangente a C em P. Esboce as duas retas, a circunferência e o ponto P nos mesmos eixos. Determine uma equação de s.",
+      "answer": "a) P = (√2/2, √2/2), com s perpendicular a r em P. b) x + y = √2.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 3,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tangente ao círculo unitário",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Marque a origem e o círculo de raio 1. Trace a diagonal que passa por (0, 0) e (1, 1); marque P onde ela encontra o arco no primeiro quadrante. A tangente descendente passa por P e pelos interceptos (√2, 0) e (0, √2)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em P, x = y > 0 e 2x² = 1. O raio OP tem inclinação 1; portanto a tangente tem inclinação −1. A soma das coordenadas de cada ponto de s é a mesma de P, igual a √2."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2026-segundo-dia-matematica--3",
+      "examSourceKey": "uel-2026-segundo-dia-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois mirantes estão sobre a mesma horizontal que a base de um penhasco, ambos do mesmo lado da base. Visto do mais distante, o topo de uma cachoeira de 500 m faz ângulo de elevação de 30°. Do mais próximo, o ângulo é 45°. Encontre a separação horizontal dos mirantes."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Distância entre mirantes Dois mirantes estão sobre a mesma horizontal que a base de um penhasco, ambos do mesmo lado da base. Visto do mais distante, o topo de uma cachoeira de 500 m faz ângulo de elevação de 30°. Do mais próximo, o ângulo é 45°. Encontre a separação horizontal dos mirantes.",
+      "answer": "500(√3 − 1) m, aproximadamente 366 m.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 5,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Distância entre mirantes",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A distância horizontal de cada mirante à base é a altura dividida pela tangente do respectivo ângulo. Os resultados são 500√3 m e 500 m. A diferença fornece a distância pedida."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 5
+      }
+    }
+  ]
+}

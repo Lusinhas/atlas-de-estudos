@@ -1,0 +1,296 @@
+{
+  "exam": {
+    "sourceKey": "uel-2020-segunda-fase-sociologia",
+    "institutionSlug": "uel",
+    "year": 2020,
+    "phase": "2ª fase",
+    "booklet": "Sociologia",
+    "title": "UEL · 2020 · 2ª fase · Sociologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMGExZGEyNDg1MTFlMzQ2MTE4MmY3NGFiMTljYTgxNzY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMGExZGEyNDg1MTFlMzQ2MTE4MmY3NGFiMTljYTgxNzY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/245/Fase/2/Atividade/6409",
+      "sourceSha256": "0c3864bee19eab2297c6e3c3384b04c23dbeb75e4b19498dfa63f676022c4fec",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2020-segunda-fase-sociologia--1",
+      "examSourceKey": "uel-2020-segunda-fase-sociologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Defina gênero sociologicamente, diferencie no contexto da notícia homicídio intencional de uma mulher e feminicídio e explique a importância da distinção."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Gênero e visibilidade do feminicídio Defina gênero sociologicamente, diferencie no contexto da notícia homicídio intencional de uma mulher e feminicídio e explique a importância da distinção.",
+      "answer": "Gênero diz respeito a diferenças, expectativas e relações de poder socialmente construídas. O homicídio doloso pode ter uma mulher como vítima por motivos diversos; feminicídio destaca a morte relacionada à condição de mulher, por exemplo na violência doméstica ou por discriminação de gênero. Distinguir os casos torna visível um padrão de violência e permite orientar registros, prevenção e proteção.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMGExZGEyNDg1MTFlMzQ2MTE4MmY3NGFiMTljYTgxNzY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 1,
+      "metadata": {
+        "topic": "Gênero e visibilidade do feminicídio",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2020,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/245/Fase/2/Atividade/6409",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMGExZGEyNDg1MTFlMzQ2MTE4MmY3NGFiMTljYTgxNzY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Gênero e visibilidade do feminicídio",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Gênero diz respeito a diferenças, expectativas e relações de poder socialmente construídas. O homicídio doloso pode ter uma mulher como vítima por motivos diversos; feminicídio destaca a morte relacionada à condição de mulher, por exemplo na violência doméstica ou por discriminação de gênero. Distinguir os casos torna visível um padrão de violência e permite orientar registros, prevenção e proteção."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMGExZGEyNDg1MTFlMzQ2MTE4MmY3NGFiMTljYTgxNzY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2020-segunda-fase-sociologia--2",
+      "examSourceKey": "uel-2020-segunda-fase-sociologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Defina socialização e explique suas dimensões primária e secundária relacionando-as à formação para a vida coletiva."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Etapas da socialização Defina socialização e explique suas dimensões primária e secundária relacionando-as à formação para a vida coletiva.",
+      "answer": "Socialização é aprender normas, linguagens, valores e papéis na relação com outros. A socialização primária ocorre no primeiro convívio, sobretudo com familiares ou cuidadores, e estabelece referências básicas. A secundária amplia e por vezes transforma essas aprendizagens em instituições como escola e trabalho e em grupos de pares. Em chave durkheimiana, a sociedade forma nos indivíduos disposições para participar de uma ordem coletiva.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMGExZGEyNDg1MTFlMzQ2MTE4MmY3NGFiMTljYTgxNzY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 2,
+      "metadata": {
+        "topic": "Etapas da socialização",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2020,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/245/Fase/2/Atividade/6409",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMGExZGEyNDg1MTFlMzQ2MTE4MmY3NGFiMTljYTgxNzY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Etapas da socialização",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Socialização é aprender normas, linguagens, valores e papéis na relação com outros. A socialização primária ocorre no primeiro convívio, sobretudo com familiares ou cuidadores, e estabelece referências básicas. A secundária amplia e por vezes transforma essas aprendizagens em instituições como escola e trabalho e em grupos de pares. Em chave durkheimiana, a sociedade forma nos indivíduos disposições para participar de uma ordem coletiva."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMGExZGEyNDg1MTFlMzQ2MTE4MmY3NGFiMTljYTgxNzY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2020-segunda-fase-sociologia--3",
+      "examSourceKey": "uel-2020-segunda-fase-sociologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione a fala de Davi Kopenawa à expansão industrial e aos conflitos socioambientais na Amazônia."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Direitos indígenas e exploração econômica Relacione a fala de Davi Kopenawa à expansão industrial e aos conflitos socioambientais na Amazônia.",
+      "answer": "A procura industrial por minério e madeira pode gerar renda a alguns e impor às comunidades perda de território, contaminação e ruptura de atividades que sustentam a vida coletiva. A floresta não é apenas um estoque de mercadorias: é condição material e cultural da existência de diferentes povos. Considerar seus direitos territoriais e sua participação nas decisões muda a própria avaliação de custos e benefícios do empreendimento.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMGExZGEyNDg1MTFlMzQ2MTE4MmY3NGFiMTljYTgxNzY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 3,
+      "metadata": {
+        "topic": "Direitos indígenas e exploração econômica",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2020,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/245/Fase/2/Atividade/6409",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMGExZGEyNDg1MTFlMzQ2MTE4MmY3NGFiMTljYTgxNzY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Direitos indígenas e exploração econômica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A procura industrial por minério e madeira pode gerar renda a alguns e impor às comunidades perda de território, contaminação e ruptura de atividades que sustentam a vida coletiva. A floresta não é apenas um estoque de mercadorias: é condição material e cultural da existência de diferentes povos. Considerar seus direitos territoriais e sua participação nas decisões muda a própria avaliação de custos e benefícios do empreendimento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMGExZGEyNDg1MTFlMzQ2MTE4MmY3NGFiMTljYTgxNzY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2020-segunda-fase-sociologia--4",
+      "examSourceKey": "uel-2020-segunda-fase-sociologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como o argumento do mérito justifica a desigualdade no capitalismo e por que oferece uma explicação parcial das trajetórias individuais?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ideologia do mérito Como o argumento do mérito justifica a desigualdade no capitalismo e por que oferece uma explicação parcial das trajetórias individuais?",
+      "answer": "Atribui as recompensas a talento, esforço e disciplina pessoais e, por consequência, pode transformar a desvantagem em suposta falta de empenho. Esse raciocínio omite condições iniciais como herança, acesso à educação, discriminação e redes de apoio. Reconhecer que o esforço conta não autoriza deduzir que todos competiram com as mesmas oportunidades.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMGExZGEyNDg1MTFlMzQ2MTE4MmY3NGFiMTljYTgxNzY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 4,
+      "metadata": {
+        "topic": "Ideologia do mérito",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2020,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/245/Fase/2/Atividade/6409",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMGExZGEyNDg1MTFlMzQ2MTE4MmY3NGFiMTljYTgxNzY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ideologia do mérito",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Atribui as recompensas a talento, esforço e disciplina pessoais e, por consequência, pode transformar a desvantagem em suposta falta de empenho. Esse raciocínio omite condições iniciais como herança, acesso à educação, discriminação e redes de apoio. Reconhecer que o esforço conta não autoriza deduzir que todos competiram com as mesmas oportunidades."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMGExZGEyNDg1MTFlMzQ2MTE4MmY3NGFiMTljYTgxNzY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

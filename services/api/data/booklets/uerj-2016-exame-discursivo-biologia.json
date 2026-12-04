@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2016-exame-discursivo-biologia",
+    "institutionSlug": "uerj",
+    "year": 2016,
+    "phase": "2ª fase",
+    "booklet": "Biologia",
+    "kind": "vestibular",
+    "title": "UERJ 2016 · Exame Discursivo · Biologia",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Caderno integral de Biologia, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2016-discursivo-biologia-01",
+      "examSourceKey": "uerj-2016-exame-discursivo-biologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Aponte uma consequência para as populações locais e dois fatores bióticos que podem favorecer a expansão da espécie introduzida."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O mexilhão introduzido na bacia amazônica compete com espécies residentes. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Invasão biológica Aponte uma consequência para as populações locais e dois fatores bióticos que podem favorecer a expansão da espécie introduzida.",
+      "answer": "Pode haver perda de espécies nativas. A falta de predadores e de parasitas que antes limitavam a população favorece seu crescimento.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Invasão biológica",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Invasão biológica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Competir por espaço ou alimento pode reduzir o sucesso reprodutivo das espécies locais. A falta de inimigos naturais diminui a mortalidade do invasor."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-biologia-02",
+      "examSourceKey": "uerj-2016-exame-discursivo-biologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nomeie o hormônio e sua glândula produtora. Por qual processo a exposição prolongada a concentrações elevadas pode levar à perda de massa muscular?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Curva diária do hormônio que se eleva próximo ao início do período de atividade. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Ritmo diário e metabolismo Nomeie o hormônio e sua glândula produtora. Por qual processo a exposição prolongada a concentrações elevadas pode levar à perda de massa muscular?",
+      "answer": "É o cortisol, produzido no córtex das suprarrenais. O catabolismo de proteínas musculares fornece aminoácidos para a gliconeogênese.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Ritmo diário e metabolismo",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ritmo diário e metabolismo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O fígado pode formar glicose a partir dos esqueletos de carbono desses aminoácidos. A perda líquida de proteína diminui a massa muscular."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-biologia-03",
+      "examSourceKey": "uerj-2016-exame-discursivo-biologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual enzima está deficiente, a qual secreção intestinal se associa e onde atua? Indique os produtos da reação."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Distúrbio com sintomas intestinais após o consumo de lactose. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Digestão da lactose Qual enzima está deficiente, a qual secreção intestinal se associa e onde atua? Indique os produtos da reação.",
+      "answer": "Lactase, associada ao suco entérico e localizada na borda em escova do intestino delgado. Os produtos são glicose e galactose.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Digestão da lactose",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Digestão da lactose",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A hidrólise do dissacarídeo libera dois monossacarídeos que podem ser absorvidos. Com deficiência da enzima, parte da lactose permanece no lúmen."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-biologia-04",
+      "examSourceKey": "uerj-2016-exame-discursivo-biologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual estrutura nervosa participa do controle ventilatório e que alteração sanguínea é detectada? Explique o desmaio representado."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gráficos de oxigênio e dióxido de carbono no mergulho, com e sem hiperventilação prévia. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Controle involuntário da respiração Qual estrutura nervosa participa do controle ventilatório e que alteração sanguínea é detectada? Explique o desmaio representado.",
+      "answer": "O bulbo recebe sinais relacionados ao aumento do CO₂ e à queda do pH. Depois da hiperventilação, o oxigênio pode cair a um nível que provoca perda de consciência antes da sensação de urgência para respirar.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Controle involuntário da respiração",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Controle involuntário da respiração",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A redução inicial de CO₂ adia o sinal ventilatório enquanto o consumo de oxigênio continua."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-biologia-05",
+      "examSourceKey": "uerj-2016-exame-discursivo-biologia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual curva corresponde à planta CAM? Relacione o horário de captação de carbono à vantagem hídrica e cite uma característica morfológica dessas plantas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Três curvas relacionam assimilação de CO₂ à temperatura. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Metabolismo CAM Qual curva corresponde à planta CAM? Relacione o horário de captação de carbono à vantagem hídrica e cite uma característica morfológica dessas plantas.",
+      "answer": "Curva C. A entrada de CO₂ ocorre principalmente à noite, em temperaturas mais baixas, com menor perda de água. Um exemplo é a presença de tecido que armazena água.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Metabolismo CAM",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Metabolismo CAM",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Separar a entrada de CO₂ do período de maior insolação permite manter os estômatos fechados durante o calor do dia."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-biologia-06",
+      "examSourceKey": "uerj-2016-exame-discursivo-biologia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual dos vertebrados descritos está mais adaptado à escassez de água? Explique e indique o excreta nitrogenado mais apropriado a ambiente seco e uma propriedade que justifique a resposta."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "X tem alças curtas, Y tem alças longas e Z não apresenta alça néfrica. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Néfrons e água Qual dos vertebrados descritos está mais adaptado à escassez de água? Explique e indique o excreta nitrogenado mais apropriado a ambiente seco e uma propriedade que justifique a resposta.",
+      "answer": "Y. A alça longa favorece a formação de um gradiente medular e a conservação de água. O ácido úrico é pouco solúvel e pode ser eliminado com pouca água.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Néfrons e água",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Néfrons e água",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O gradiente permite que mais água retorne à circulação no trajeto final da urina. Excretar ácido úrico pastoso reduz outra parcela das perdas hídricas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-biologia-07",
+      "examSourceKey": "uerj-2016-exame-discursivo-biologia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nomeie a sinalização e o tipo de mimetismo. Explique como cada fenômeno reduz a predação."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Três espécies de rãs venenosas apresentam padrões corporais vivos e parcialmente semelhantes. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Cores de advertência Nomeie a sinalização e o tipo de mimetismo. Explique como cada fenômeno reduz a predação.",
+      "answer": "Aposematismo e mimetismo mülleriano. A coloração anuncia risco ao predador, e espécies defendidas que compartilham o sinal reforçam seu reconhecimento.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Cores de advertência",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cores de advertência",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A experiência desfavorável do predador com uma espécie pode fazê-lo evitar outra com padrão semelhante."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-biologia-08",
+      "examSourceKey": "uerj-2016-exame-discursivo-biologia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nomeie a interação entre os genes. Dois cães chocolate tiveram um filhote dourado. Determine seus genótipos e a probabilidade de um novo filhote chocolate."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Cães ee são dourados, E_bb são chocolate e E_B_ são pretos. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Cor da pelagem Nomeie a interação entre os genes. Dois cães chocolate tiveram um filhote dourado. Determine seus genótipos e a probabilidade de um novo filhote chocolate.",
+      "answer": "Epistasia recessiva. Os dois são Eebb e a chance de chocolate é 3/4.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Cor da pelagem",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cor da pelagem",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Todos os descendentes recebem bb. Para gerar ee, ambos os pais precisam ter e. No cruzamento Ee × Ee, três quartos dos filhotes apresentam pelo menos um E."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-biologia-09",
+      "examSourceKey": "uerj-2016-exame-discursivo-biologia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique o tipo de movimento, seu estímulo e duas características da flor que atraem polinizadores à noite."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "A dama-da-noite abre as flores no período noturno. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Movimento floral Identifique o tipo de movimento, seu estímulo e duas características da flor que atraem polinizadores à noite.",
+      "answer": "Nastismo em resposta à diminuição da luminosidade. Cores claras e glândulas produtoras de perfume favorecem a atração.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Movimento floral",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Movimento floral",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A abertura não depende da direção da luz. A baixa luminosidade torna o cheiro e o contraste com o ambiente pistas importantes."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-biologia-10",
+      "examSourceKey": "uerj-2016-exame-discursivo-biologia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Defina a partenogênese e indique uma vantagem sob condições favoráveis. Aponte um efeito genético e uma consequência ecológica caso ela seja o único modo reprodutivo por muitas gerações."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Fêmeas de Daphnia podem produzir descendentes sem fecundação. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Partenogênese em crustáceos Defina a partenogênese e indique uma vantagem sob condições favoráveis. Aponte um efeito genético e uma consequência ecológica caso ela seja o único modo reprodutivo por muitas gerações.",
+      "answer": "Um óvulo não fecundado origina um indivíduo. A população pode crescer sem disponibilidade de machos. A menor diversidade genética reduz a chance de sobrevivência da população diante de mudanças ambientais.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Biologia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Partenogênese em crustáceos",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Partenogênese em crustáceos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A rápida multiplicação de combinações já adaptadas beneficia a população no ambiente estável. Uma mudança pode atingir de modo semelhante muitos descendentes."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Biologia.pdf"
+      }
+    }
+  ]
+}

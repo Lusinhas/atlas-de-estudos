@@ -1,0 +1,769 @@
+{
+  "exam": {
+    "sourceKey": "ime-2018-segunda-fase-matematica",
+    "institutionSlug": "ime",
+    "year": 2018,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "IME 2017/2018 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/CFG_Matematica_2017_2018.pdf",
+    "answerUrl": null,
+    "applicationYear": 2017,
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+      "originalQuestionCount": 10,
+      "questionCount": 10,
+      "coverage": "Caderno completo em formulação independente. Numeração, dados e objetivos matemáticos do original preservados.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ime-2018-segunda-fase-matematica--1",
+      "examSourceKey": "ime-2018-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Resolva 2(z−i)²⁰¹⁷=(√3+i)(iz−1)²⁰¹⁷ sob a restrição |z|=1/√3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Módulo e seleção de argumento Resolva 2(z−i)²⁰¹⁷=(√3+i)(iz−1)²⁰¹⁷ sob a restrição |z|=1/√3.",
+      "answer": "z=−1/√3.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/CFG_Matematica_2017_2018.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Módulo e seleção de argumento",
+        "institution": "IME",
+        "edition": "2017/2018",
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "51a2199a6642d5d5a7d26301ad16590d82b0341eea07471b6ae16bd964f25ccd",
+            "skill": "Módulo e seleção de argumento"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Comparar módulos dá |z−i|=|z+i|, logo z é real e restam dois candidatos. Para z=1/√3 o quociente (z−i)/(iz−1) tem argumento 5π/6; para z=−1/√3, π/6."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ambos têm módulo 1, e 2017≡1 módulo 12. Só o segundo, elevado a 2017, coincide com (√3+i)/2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Módulo e seleção de argumento",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2018-segunda-fase-matematica--2",
+      "examSourceKey": "ime-2018-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine todos os x reais tais que 2|x³|−6x²+3|x|+2<0."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cúbica em módulo Determine todos os x reais tais que 2|x³|−6x²+3|x|+2<0.",
+      "answer": "(1+√3)/2 < |x| < 2.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/CFG_Matematica_2017_2018.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Cúbica em módulo",
+        "institution": "IME",
+        "edition": "2017/2018",
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "df47b71a27188a0ef20c37378221183840dd61f02fb7477f562a0331b0c8c22b",
+            "skill": "Cúbica em módulo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ponham-se t=|x|≥0 e o lado esquerdo na forma (t−2)(2t²−2t−1). As raízes quadráticas são (1±√3)/2, das quais apenas a maior é positiva."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O produto é negativo no semieixo positivo exatamente entre as duas raízes positivas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Cúbica em módulo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2018-segunda-fase-matematica--3",
+      "examSourceKey": "ime-2018-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em [−π/6,π/6], resolva [3−cos x(4cos x+sen x)]/[10sen²x−8sen x cos x]=1/2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Redução de uma razão trigonométrica Em [−π/6,π/6], resolva [3−cos x(4cos x+sen x)]/[10sen²x−8sen x cos x]=1/2.",
+      "answer": "x=arctan(1/2).",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/CFG_Matematica_2017_2018.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Redução de uma razão trigonométrica",
+        "institution": "IME",
+        "edition": "2017/2018",
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "870ec4720afe24ca1b29d0c6eedfaaef91a6596d65ec87a96ece996d5093f0ea",
+            "skill": "Redução de uma razão trigonométrica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Multiplicando pelo denominador e usando sen²x+cos²x=1, obtém-se 1+sen²x=3sen x cos x. Nesse intervalo cos x≠0; dividir por cos²x dá 2t²−3t+1=0, t=tan x."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Entre t=1 e t=1/2, só o segundo está no intervalo das tangentes. Ele mantém o denominador diferente de zero."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Redução de uma razão trigonométrica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2018-segunda-fase-matematica--4",
+      "examSourceKey": "ime-2018-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Se a,b,c,d são positivos e diferentes de 1, a<b<c formam PA e logₐd, log_bd, log_cd formam PG. Além disso, b=b^(logₐb)−a. (a) Encontre a,b,c. (b) Determine as razões r da PA e q da PG."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "PA nas bases e PG nos logaritmos Se a,b,c,d são positivos e diferentes de 1, a<b<c formam PA e logₐd, log_bd, log_cd formam PG. Além disso, b=b^(logₐb)−a. (a) Encontre a,b,c. (b) Determine as razões r da PA e q da PG.",
+      "answer": "Escrevendo L=(ln 2)²/ln(3/4): (a) a=eᴸ, b=2eᴸ, c=3eᴸ. (b) r=eᴸ e q=ln2/ln(3/2).",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/CFG_Matematica_2017_2018.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "PA nas bases e PG nos logaritmos",
+        "institution": "IME",
+        "edition": "2017/2018",
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "02e5ab833911494f9f127c9ee1e69915be449df9f943c63b2cd0ea06a94464b8",
+            "skill": "PA nas bases e PG nos logaritmos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A condição da PG implica (ln b)²=ln a·ln c. Logo b^(logₐb)=c. Com b=c−a e a+c=2b, segue b=2a, c=3a."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para L=ln a, resolva (L+ln 2)²=L(L+ln 3); daí o valor indicado. A razão dos logaritmos é ln a/ln b=L/(L+ln 2)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "PA nas bases e PG nos logaritmos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2018-segunda-fase-matematica--5",
+      "examSourceKey": "ime-2018-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Num grupo de n crianças, tome A como o evento de haver meninos e meninas e B como o de haver no máximo uma menina. Sob o modelo de classificações independentes e equiprováveis, para que n são independentes A e B?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Independência de eventos Num grupo de n crianças, tome A como o evento de haver meninos e meninas e B como o de haver no máximo uma menina. Sob o modelo de classificações independentes e equiprováveis, para que n são independentes A e B?",
+      "answer": "n=3 para n≥2. Se n=1 for admitido, há ainda independência trivial.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/CFG_Matematica_2017_2018.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Independência de eventos",
+        "institution": "IME",
+        "edition": "2017/2018",
+        "originalNumber": 5,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "759c8183e1eb5c1976ea80dfd253c363f2f27848b01380521197ea5788141245",
+            "skill": "Independência de eventos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para n≥2, dentre 2ⁿ configurações, A contém 2ⁿ−2, B contém n+1, e a interseção contém n (exatamente uma menina)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A identidade de independência equivale a 2ⁿ⁻¹=n+1. Vale em n=3 e, de n=3 em diante, a potência cresce mais que o termo linear. Verifique n=2 separadamente. Em n=1 o evento A é impossível, portanto independente de B."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Independência de eventos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2018-segunda-fase-matematica--6",
+      "examSourceKey": "ime-2018-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para a matriz A de linhas (k,−3) e (4,2), quando existe matriz real simétrica P com AᵀP+PA=I, entrada p₁₁ positiva e determinante positivo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Equação matricial e positividade Para a matriz A de linhas (k,−3) e (4,2), quando existe matriz real simétrica P com AᵀP+PA=I, entrada p₁₁ positiva e determinante positivo?",
+      "answer": "k>−2.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/CFG_Matematica_2017_2018.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Equação matricial e positividade",
+        "institution": "IME",
+        "edition": "2017/2018",
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "13bd0fd0ba556ddd2cfce875ec89e8fa1be90031fc9acaa34ed34cbc00738582",
+            "skill": "Equação matricial e positividade"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As condições de sinal tornam P positiva definida. Multiplicando a equação por P⁻¹ e tomando o traço, obtemos 2(k+2)=tr(P⁻¹)>0."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Reciprocamente, para k>−2 escreva H=2(k+2)(k+6). Tome p₁₁=(k+16)/H, p₁₂=p₂₁=(3−2k)/H e p₂₂=(k²+2k+21)/(2H). A substituição verifica a equação. O primeiro elemento é positivo, e det P=[(k+2)²+49]/[8(k+2)²(k+6)] também."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Equação matricial e positividade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2018-segunda-fase-matematica--7",
+      "examSourceKey": "ime-2018-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Liste todos os trios de primos p,q,r que satisfazem 35p+11pq+qr=pqr."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Primos em um produto com três variáveis Liste todos os trios de primos p,q,r que satisfazem 35p+11pq+qr=pqr.",
+      "answer": "(19,5,19) e (17,7,17).",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/CFG_Matematica_2017_2018.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Primos em um produto com três variáveis",
+        "institution": "IME",
+        "edition": "2017/2018",
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "77a29e7a1370fc96f4ff62120a67b5910f178877aba33dd352de6853a49aa326",
+            "skill": "Primos em um produto com três variáveis"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Reduza a igualdade módulo p: p divide qr, logo p=q ou p=r. Com p=q, resulta (p−1)(r−11)=46. Os divisores positivos possíveis de 46 não produzem simultaneamente p e r primos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com p=r, segue q(p−12)=35. Os únicos divisores primos possíveis para q são 5 e 7 e ambos produzem os trios válidos acima."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Primos em um produto com três variáveis",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2018-segunda-fase-matematica--8",
+      "examSourceKey": "ime-2018-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Numa elipse de eixo maior 2a, uma corda de comprimento D passa pelo centro e outra de comprimento M, paralela à primeira, passa pelo foco. Demonstre D²=2aM."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cordas paralelas de uma elipse Numa elipse de eixo maior 2a, uma corda de comprimento D passa pelo centro e outra de comprimento M, paralela à primeira, passa pelo foco. Demonstre D²=2aM.",
+      "answer": "D²=2aM em toda direção.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/CFG_Matematica_2017_2018.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Cordas paralelas de uma elipse",
+        "institution": "IME",
+        "edition": "2017/2018",
+        "originalNumber": 8,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a891a583bf94593693df8cee4a138036364351b3090c00dede3f6525e8497ef1",
+            "skill": "Cordas paralelas de uma elipse"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Denote o semieixo menor por b e por θ o ângulo das cordas com o eixo maior. Substituir o raio central na equação da elipse fornece D²=4a²b²/(b²cos²θ+a²sen²θ)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Por foco e diretriz, as duas distâncias do foco aos extremos da corda focal valem (b²/a)/(1±e cos θ), com e²=1−b²/a². Somando, M=2ab²/(b²cos²θ+a²sen²θ). Compare as expressões."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Cordas paralelas de uma elipse",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2018-segunda-fase-matematica--9",
+      "examSourceKey": "ime-2018-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No triângulo ABC, BC=a, AC=b, AB=c e c>b. O incírculo toca BC em D; E é o ponto desse círculo oposto a D. A tangente em E encontra AB em P e AC em Q; AE encontra a reta BC em R. Calcule EQ e DR."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Segmentos sobre tangente paralela à base No triângulo ABC, BC=a, AC=b, AB=c e c>b. O incírculo toca BC em D; E é o ponto desse círculo oposto a D. A tangente em E encontra AB em P e AC em Q; AE encontra a reta BC em R. Calcule EQ e DR.",
+      "answer": "Com s=(a+b+c)/2, EQ=(s−a)(s−b)/s e DR=c−b.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/CFG_Matematica_2017_2018.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Segmentos sobre tangente paralela à base",
+        "institution": "IME",
+        "edition": "2017/2018",
+        "originalNumber": 9,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "21187ca8c3babe5a43130657fa4647f9650ab60f5b53170a6a0c2f2737b885c9",
+            "skill": "Segmentos sobre tangente paralela à base"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Coloque a base no eixo horizontal, com B=(0,0), C=(a,0) e A=(u,h). Temos u=(a²+c²−b²)/(2a), e D=(s−b,0). A ordenada de E é 2r=(a/s)h, pelas fórmulas da área. Escreva t=a/s."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela posição de Q na reta CA, x_Q=a+t(u−a), logo EQ=x_Q−(s−b)=(s−a)(s−b)/s. Na reta AR, E está à fração t da altura desde R, o que dá x_R=[s−b−tu]/(1−t)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como u−(s−b)=(c−b)(s−a)/a>0, vem DR=t[u−(s−b)]/(1−t)=c−b."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Segmentos sobre tangente paralela à base",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2018-segunda-fase-matematica--10",
+      "examSourceKey": "ime-2018-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Inscreva um octaedro nos centros das faces de um cubo, um novo cubo nos centros das faces do octaedro e repita o processo. Divida a soma dos volumes de todos os poliedros assim inscritos pelo volume do cubo de partida."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Série de volumes de poliedros inscritos Inscreva um octaedro nos centros das faces de um cubo, um novo cubo nos centros das faces do octaedro e repita o processo. Divida a soma dos volumes de todos os poliedros assim inscritos pelo volume do cubo de partida.",
+      "answer": "11/52.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/CFG_Matematica_2017_2018.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Série de volumes de poliedros inscritos",
+        "institution": "IME",
+        "edition": "2017/2018",
+        "originalNumber": 10,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "8b70576f2760b6b64d098068a793c51e20a9023eb55df741a290f5fa9fcee9ae",
+            "skill": "Série de volumes de poliedros inscritos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para um cubo de aresta s, o octaedro tem vértices nos eixos, à distância s/2 da origem. É formado por oito tetraedros trirretângulos desse cateto, logo seu volume é s³/6."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os centros das oito faces triangulares têm coordenadas (±s/6,±s/6,±s/6). O cubo seguinte tem aresta s/3 e fração volumétrica 1/27. Os pares de termos somam (1/6+1/27) vezes a série de razão 1/27."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Série de volumes de poliedros inscritos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

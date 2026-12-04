@@ -1,0 +1,542 @@
+{
+  "exam": {
+    "sourceKey": "prova-unesp-2015-he-arte-teatro-ia-sp-grupo-1",
+    "institutionSlug": "unesp",
+    "year": 2015,
+    "phase": "Habilidades específicas",
+    "booklet": "Arte-Teatro · IA/São Paulo · Grupo 1",
+    "kind": "vestibular",
+    "title": "Unesp · 2015 · Habilidades específicas · Arte-Teatro · IA/São Paulo · Grupo 1",
+    "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2015.pdf",
+    "answerUrl": null,
+    "questionCount": 6,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "unesp-2015-he-arte-teatro-ia-sp-grupo-1",
+      "label": "Habilidades específicas · Arte-Teatro · IA/São Paulo · Grupo 1",
+      "wholeOnly": false,
+      "totalOriginal": 6,
+      "questionCount": 6,
+      "applicationDate": "2014-12-08",
+      "course": "Licenciatura em Arte-Teatro",
+      "campus": "Instituto de Artes, São Paulo",
+      "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "sourceIndexUrl": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "officialDocument": "Caderno 005 · Grupo 1",
+      "sourceSha256": "cf91b098abce9b134e98d7910bb3c08f7fc825fe1fb2b66c263e5b6b2bfea45f",
+      "pageCount": 20,
+      "coverage": "Todos os seis comandos deste grupo estão presentes no PDF.",
+      "answerProvenance": "Resoluções e exemplos de trabalho elaborados pelo Atlas, sem simular espelho de correção da banca.",
+      "nativeCoverage": "Todos os seis comandos deste grupo estão presentes no PDF.",
+      "includedNumbers": [1, 2, 3, 4, 5, 6]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unesp-2015-he-arte-teatro-ia-sp-grupo-1--1",
+      "examSourceKey": "prova-unesp-2015-he-arte-teatro-ia-sp-grupo-1",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No ciclo de peças de Jorge Andrade, Marta simboliza a força das matriarcas. Em A moratória, que personagem permite reconhecer essa força? Justifique com sua atuação."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Jorge Andrade, A moratória. Consulte a página 2 do PDF para o material e a formulação da banca. As questões sobre o conjunto de uma obra pressupõem a sua leitura."
+        }
+      ],
+      "choices": [],
+      "answer": "Uma leitura aponta Helena, mãe de Lucília e Marcelo, como a matriarca que mantém a família unida durante a perda da fazenda.",
+      "page": 2,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2015.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2014-12-08",
+        "edition": 2015,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "01",
+        "sourcePage": 2,
+        "printedPage": 3,
+        "topic": "Quem sustenta a família?",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Quem sustenta a família? No ciclo de peças de Jorge Andrade, Marta simboliza a força das matriarcas. Em A moratória, que personagem permite reconhecer essa força? Justifique com sua atuação.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma leitura aponta Helena, mãe de Lucília e Marcelo, como a matriarca que mantém a família unida durante a perda da fazenda."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Helena acompanha o marido tanto na propriedade quanto na casa da cidade. Tenta proteger Joaquim do desespero sem poder devolver-lhe as terras. Essa força tem também uma continuação na geração seguinte: é o trabalho de costureira de Lucília que passa a sustentar a casa. A diferença entre essas duas formas de sustentação ajuda a justificar a escolha."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Quem sustenta a família?",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2015-he-arte-teatro-ia-sp-grupo-1--2",
+      "examSourceKey": "prova-unesp-2015-he-arte-teatro-ia-sp-grupo-1",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Interprete a duplicação de Abelardo em O rei da vela. O que representa cada um e em que sentido o segundo provoca a morte do primeiro?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Oswald de Andrade, O rei da vela. Consulte a página 3 do PDF para o material e a formulação da banca. As questões sobre o conjunto de uma obra pressupõem a sua leitura."
+        }
+      ],
+      "choices": [],
+      "answer": "O primeiro é o credor que ocupa o poder. O segundo, seu empregado e sucessor, mostra que o ocupante pode mudar sem que a exploração se interrompa.",
+      "page": 3,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2015.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2014-12-08",
+        "edition": 2015,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "02",
+        "sourcePage": 3,
+        "printedPage": 4,
+        "topic": "Por que dois Abelardos?",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Por que dois Abelardos? Interprete a duplicação de Abelardo em O rei da vela. O que representa cada um e em que sentido o segundo provoca a morte do primeiro?",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro é o credor que ocupa o poder. O segundo, seu empregado e sucessor, mostra que o ocupante pode mudar sem que a exploração se interrompa."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Abelardo I faz negócios com a dívida alheia e tenta unir seu dinheiro ao prestígio da família de Heloísa. Abelardo II aprende o mecanismo, trai o chefe e acaba em seu lugar, inclusive ao lado da noiva. No plano da ação, é Abelardo I quem tira a própria vida; dizer que II o mata faz sentido como interpretação da ruína que precipita, e não como descrição literal da cena."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Por que dois Abelardos?",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2015-he-arte-teatro-ia-sp-grupo-1--3",
+      "examSourceKey": "prova-unesp-2015-he-arte-teatro-ia-sp-grupo-1",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que motivo traz ao Rio de Janeiro a família mineira de A capital federal?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Artur Azevedo, A capital federal. Consulte a página 4 do PDF para o material e a formulação da banca. As questões sobre o conjunto de uma obra pressupõem a sua leitura."
+        }
+      ],
+      "choices": [],
+      "answer": "A família procura Gouveia, que se comprometera a casar com Quinota e deixara o compromisso em suspenso.",
+      "page": 4,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2015.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2014-12-08",
+        "edition": 2015,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "03",
+        "sourcePage": 4,
+        "printedPage": 5,
+        "topic": "Uma família mineira chega ao Rio",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Uma família mineira chega ao Rio Que motivo traz ao Rio de Janeiro a família mineira de A capital federal?",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A família procura Gouveia, que se comprometera a casar com Quinota e deixara o compromisso em suspenso."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O noivo voltou à capital. Ao ir atrás dele, Eusébio e os seus pretendem fazer valer a promessa. A procura põe a família em contato com hotéis, divertimentos e interesses que acabam desviando cada um de seu propósito inicial."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Uma família mineira chega ao Rio",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2015-he-arte-teatro-ia-sp-grupo-1--4",
+      "examSourceKey": "prova-unesp-2015-he-arte-teatro-ia-sp-grupo-1",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Reconstrua a trajetória de Segismundo desde o nascimento, destacando os acontecimentos que modificam sua posição diante do pai e do trono."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Pedro Calderón de la Barca, A vida é sonho. Consulte a página 5 do PDF para o material e a formulação da banca. As questões sobre o conjunto de uma obra pressupõem a sua leitura."
+        }
+      ],
+      "choices": [],
+      "answer": "O menino preso por temor a uma profecia chega ao poder depois de aprender a responder por suas escolhas.",
+      "page": 5,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2015.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2014-12-08",
+        "edition": 2015,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "04",
+        "sourcePage": 5,
+        "printedPage": 6,
+        "topic": "Segismundo e a previsão do pai",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Segismundo e a previsão do pai Reconstrua a trajetória de Segismundo desde o nascimento, destacando os acontecimentos que modificam sua posição diante do pai e do trono.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O menino preso por temor a uma profecia chega ao poder depois de aprender a responder por suas escolhas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Basílio teme que o filho se torne tirano. Isola-o numa torre e, anos depois, leva-o adormecido ao palácio para pô-lo à prova. A violência do primeiro despertar leva à nova prisão, onde lhe sugerem que o reinado foi um sonho."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Quando os revoltosos o libertam, Segismundo dispõe de poder outra vez. Modera seus atos, vence o pai e o poupa. O contraste entre os dois exercícios do poder dá sentido à peça."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Segismundo e a previsão do pai",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2015-he-arte-teatro-ia-sp-grupo-1--5",
+      "examSourceKey": "prova-unesp-2015-he-arte-teatro-ia-sp-grupo-1",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha um episódio de Terror e miséria do Terceiro Reich que exponha a dissolução dos vínculos familiares e apresente uma leitura crítica."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Bertolt Brecht, Terror e miséria do Terceiro Reich. Consulte a página 6 do PDF para o material e a formulação da banca. As questões sobre o conjunto de uma obra pressupõem a sua leitura."
+        }
+      ],
+      "choices": [],
+      "answer": "Em O espião, os pais passam a temer que o próprio filho os denuncie.",
+      "page": 6,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2015.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2014-12-08",
+        "edition": 2015,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "05",
+        "sourcePage": 6,
+        "printedPage": 7,
+        "topic": "A intimidade sob suspeita",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "A intimidade sob suspeita Escolha um episódio de Terror e miséria do Terceiro Reich que exponha a dissolução dos vínculos familiares e apresente uma leitura crítica.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em O espião, os pais passam a temer que o próprio filho os denuncie."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A saída do menino depois de ouvir uma conversa muda a atitude dos adultos. Eles reexaminam o que disseram como se já prestassem depoimento. A cena dispensa uma denúncia efetiva para mostrar a fratura: os pais já não se sentem livres para falar em casa nem para confiar no filho."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "A intimidade sob suspeita",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2015-he-arte-teatro-ia-sp-grupo-1--6",
+      "examSourceKey": "prova-unesp-2015-he-arte-teatro-ia-sp-grupo-1",
+      "number": 6,
+      "code": "06",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No vídeo apresentado, músicos tocam o tema de Zorba, o grego; um homem dança na praça, passantes se juntam e outros acompanham com palmas. Com apoio na discussão de Carminda Mendes André, argumente se a ação pode ser considerada intervenção urbana."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Carminda Mendes André, Teatro pós-dramático na escola, discussão sobre teatro e educação. Consulte a página 7 do PDF para o material e a formulação da banca. As questões sobre o conjunto de uma obra pressupõem a sua leitura."
+        }
+      ],
+      "choices": [],
+      "answer": "É defensável considerá-la intervenção porque modifica o modo de ocupar a praça e a relação habitual entre quem passa, quem atua e quem assiste.",
+      "page": 7,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2015.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2014-12-08",
+        "edition": 2015,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "06",
+        "sourcePage": 7,
+        "printedPage": 8,
+        "topic": "Dançar na praça",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "composição artística com critérios",
+            "comparação ou inferência"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Dançar na praça No vídeo apresentado, músicos tocam o tema de Zorba, o grego; um homem dança na praça, passantes se juntam e outros acompanham com palmas. Com apoio na discussão de Carminda Mendes André, argumente se a ação pode ser considerada intervenção urbana.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "É defensável considerá-la intervenção porque modifica o modo de ocupar a praça e a relação habitual entre quem passa, quem atua e quem assiste."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A coreografia oferece aos desconhecidos uma regra que podem adotar imediatamente. Quando o coro cresce, o espaço de passagem vira lugar de encontro; bater palmas e entrar na roda são formas diferentes de participar. A análise depende dessa alteração perceptível do cotidiano: simplesmente instalar um palco numa praça não produziria, por si só, o mesmo efeito."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Dançar na praça",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

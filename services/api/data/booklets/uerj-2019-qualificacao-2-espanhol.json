@@ -1,0 +1,692 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2019-qualificacao-2-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2019,
+    "phase": "1ª fase",
+    "booklet": "2º Exame de Qualificação · Espanhol",
+    "title": "UERJ · 2019 · 2º Exame de Qualificação · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_gabarito.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "language": "espanhol",
+      "qualificationExam": 2,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "questionCount": 5,
+      "includedNumbers": [24, 25, 26, 27, 28],
+      "sectionSize": 5,
+      "languageRange": [24, 28],
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6700",
+      "relatedExamSourceKey": "uerj-2019-qualificacao-2-ingles",
+      "alternativeTo": "ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2019-qualificacao-2-espanhol-24",
+      "examSourceKey": "uerj-2019-qualificacao-2-espanhol",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué verso de Gracias a la vida se relaciona mejor con una clase sobre el tiempo vivido?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Espanhol · leitura de apoio no caderno, página 14.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 24 e materiais de apoio no caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "¿Qué verso de Gracias a la vida se relaciona mejor con una clase sobre el tiempo vivido?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "El agradecimiento por todo lo recibido a lo largo de la vida"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La descripción del cielo estrellado"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La enumeración de playas y montañas"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La mención de la casa del ser amado"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2019,
+        "institution": "UERJ",
+        "qualificationExam": 2,
+        "originalNumber": 24,
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6700",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_gabarito.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/33.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/33.pdf",
+          "sourcePage": 24,
+          "percentCorrect": 54.45,
+          "sourceSha256": "ff81b50d38a6d5b3c5a2fc3bf0ebb5fb0de9e4657b7bfb212725f48ad3f5277e"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A formulação de agradecimento considera a soma das experiências até o presente. As outras passagens destacam lugares ou objetos mais do que a duração."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_gabarito.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-qualificacao-2-espanhol-25",
+      "examSourceKey": "uerj-2019-qualificacao-2-espanhol",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué figura se emplea cuando los ojos reciben el nombre de dos astros luminosos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Espanhol · leitura de apoio no caderno, página 14.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 25 e materiais de apoio no caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "¿Qué figura se emplea cuando los ojos reciben el nombre de dos astros luminosos?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Personificación"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Eufemismo"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Metáfora"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ironía"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2019,
+        "institution": "UERJ",
+        "qualificationExam": 2,
+        "originalNumber": 25,
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6700",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_gabarito.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/33.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/33.pdf",
+          "sourcePage": 24,
+          "percentCorrect": 45.67,
+          "sourceSha256": "ff81b50d38a6d5b3c5a2fc3bf0ebb5fb0de9e4657b7bfb212725f48ad3f5277e"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os astros representam os olhos por uma associação de luz e visão. Um termo é usado figuradamente no lugar do outro."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_gabarito.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-qualificacao-2-espanhol-26",
+      "examSourceKey": "uerj-2019-qualificacao-2-espanhol",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿En qué imagen de la canción hay un contraste comparable al de lo negro y lo blanco?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Espanhol · leitura de apoio no caderno, página 14.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 26 e materiais de apoio no caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "¿En qué imagen de la canción hay un contraste comparable al de lo negro y lo blanco?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Reconocer a la persona amada entre la gente"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La luz que guía el camino"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "El fruto del pensamiento humano"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Recibir la risa y también el llanto"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2019,
+        "institution": "UERJ",
+        "qualificationExam": 2,
+        "originalNumber": 26,
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6700",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_gabarito.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/33.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/33.pdf",
+          "sourcePage": 25,
+          "sourceSha256": "ff81b50d38a6d5b3c5a2fc3bf0ebb5fb0de9e4657b7bfb212725f48ad3f5277e"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Rir e chorar expressam polos afetivos opostos, assim como negro e branco formam um par contrastante."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_gabarito.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-qualificacao-2-espanhol-27",
+      "examSourceKey": "uerj-2019-qualificacao-2-espanhol",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "En el verso que empieza con la forma “dio”, ¿cómo se presenta la acción de dar?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Espanhol · leitura de apoio no caderno, página 14.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 27 e materiais de apoio no caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "En el verso que empieza con la forma “dio”, ¿cómo se presenta la acción de dar?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "En curso"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ya terminada"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Siempre repetida"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Recién iniciada"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2019,
+        "institution": "UERJ",
+        "qualificationExam": 2,
+        "originalNumber": 27,
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6700",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_gabarito.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/33.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/33.pdf",
+          "sourcePage": 25,
+          "sourceSha256": "ff81b50d38a6d5b3c5a2fc3bf0ebb5fb0de9e4657b7bfb212725f48ad3f5277e"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "“Dio” é pretérito perfeito simples. O acontecimento é apresentado como concluído."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_gabarito.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2019-qualificacao-2-espanhol-28",
+      "examSourceKey": "uerj-2019-qualificacao-2-espanhol",
+      "number": 28,
+      "code": "28",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué idea indica que la voz poética comparte lo vivido por otras personas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Espanhol · leitura de apoio no caderno, página 14.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 28 e materiais de apoio no caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "¿Qué idea indica que la voz poética comparte lo vivido por otras personas?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_prova.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Pensar y declarar con palabras"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Recorrer ciudades y charcos"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Juntar los materiales de la canción"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Reconocer la voz de todos en su propio canto"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2019,
+        "institution": "UERJ",
+        "qualificationExam": 2,
+        "originalNumber": 28,
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=6700",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_gabarito.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/33.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/33.pdf",
+          "sourcePage": 26,
+          "percentCorrect": 39.35,
+          "sourceSha256": "ff81b50d38a6d5b3c5a2fc3bf0ebb5fb0de9e4657b7bfb212725f48ad3f5277e"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao aproximar a própria canção da canção coletiva, o texto liga experiência individual e experiência alheia."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/02/2019_2eq_gabarito.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

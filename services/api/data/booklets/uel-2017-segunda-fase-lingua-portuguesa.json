@@ -1,0 +1,380 @@
+{
+  "exam": {
+    "sourceKey": "uel-2017-segunda-fase-lingua-portuguesa",
+    "institutionSlug": "uel",
+    "year": 2017,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UEL · 2017 · 2ª fase · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMzI2ZWQ4YjNkMGRiZjliMWU0MTk3NWM3MGJlYzE1NWU4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMzI2ZWQ4YjNkMGRiZjliMWU0MTk3NWM3MGJlYzE1NWU4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+      "sourceSha256": "5d15a1816b7f61ff6755cc1f074158ba20c9dc0626338fc016cc11c0ce150689",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2017-segunda-fase-lingua-portuguesa--1",
+      "examSourceKey": "uel-2017-segunda-fase-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia na página 1 o poema de Alguma poesia sobre os romeiros."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Distinga o olhar do eu lírico e os pedidos feitos nas várias preces."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Há diálogo na segunda estrofe? Justifique com marcas linguísticas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "As vozes dos romeiros em Drummond Leia na página 1 o poema de Alguma poesia sobre os romeiros. Distinga o olhar do eu lírico e os pedidos feitos nas várias preces. Há diálogo na segunda estrofe? Justifique com marcas linguísticas.",
+      "answer": "O eu lírico descreve a cena com distanciamento irônico. Um romeiro pede amor; outro, dinheiro; outro, coragem para vingar o ciúme; e outro espera escapar da prisão. A variedade, por vezes contraditória com o espaço sagrado, produz humor e crítica. Sim. Ao convite do sino para que os fiéis venham se purificar segue uma resposta dos próprios romeiros. O imperativo, o vocativo dirigido ao sino e a fórmula de agradecimento marcam a alternância mesmo sem travessões de diálogo.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMzI2ZWQ4YjNkMGRiZjliMWU0MTk3NWM3MGJlYzE1NWU4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 1,
+      "metadata": {
+        "topic": "As vozes dos romeiros em Drummond",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMzI2ZWQ4YjNkMGRiZjliMWU0MTk3NWM3MGJlYzE1NWU4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "As vozes dos romeiros em Drummond",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O eu lírico descreve a cena com distanciamento irônico. Um romeiro pede amor; outro, dinheiro; outro, coragem para vingar o ciúme; e outro espera escapar da prisão. A variedade, por vezes contraditória com o espaço sagrado, produz humor e crítica."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Sim. Ao convite do sino para que os fiéis venham se purificar segue uma resposta dos próprios romeiros. O imperativo, o vocativo dirigido ao sino e a fórmula de agradecimento marcam a alternância mesmo sem travessões de diálogo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMzI2ZWQ4YjNkMGRiZjliMWU0MTk3NWM3MGJlYzE1NWU4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2017-segunda-fase-lingua-portuguesa--2",
+      "examSourceKey": "uel-2017-segunda-fase-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na leitura do trecho de O Ateneu, de Raul Pompeia, relacione a perspectiva do adolescente e a do narrador adulto."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Sérgio narrador e Sérgio adolescente Na leitura do trecho de O Ateneu, de Raul Pompeia, relacione a perspectiva do adolescente e a do narrador adulto.",
+      "answer": "O jovem vive o colégio entre fascínio, medo e vulnerabilidade; por exemplo, a figura do diretor se agiganta em sua percepção. O adulto narra retrospectivamente e reorganiza essas impressões, atribuindo-lhes sentido crítico. A mesma primeira pessoa, portanto, reúne o tempo da experiência e o trabalho posterior da memória, sem os tornar idênticos.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMzI2ZWQ4YjNkMGRiZjliMWU0MTk3NWM3MGJlYzE1NWU4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Sérgio narrador e Sérgio adolescente",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMzI2ZWQ4YjNkMGRiZjliMWU0MTk3NWM3MGJlYzE1NWU4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Sérgio narrador e Sérgio adolescente",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O jovem vive o colégio entre fascínio, medo e vulnerabilidade; por exemplo, a figura do diretor se agiganta em sua percepção. O adulto narra retrospectivamente e reorganiza essas impressões, atribuindo-lhes sentido crítico. A mesma primeira pessoa, portanto, reúne o tempo da experiência e o trabalho posterior da memória, sem os tornar idênticos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMzI2ZWQ4YjNkMGRiZjliMWU0MTk3NWM3MGJlYzE1NWU4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2017-segunda-fase-lingua-portuguesa--3",
+      "examSourceKey": "uel-2017-segunda-fase-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No conto Colheita, de Nélida Piñon, compare a caracterização da vida conjugal como paraíso e o gesto de eliminar o retrato do marido."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Paraíso doméstico e retrato em Colheita No conto Colheita, de Nélida Piñon, compare a caracterização da vida conjugal como paraíso e o gesto de eliminar o retrato do marido.",
+      "answer": "O marido, que partiu e depois voltou, pode chamar de paraíso a casa e o vínculo que imagina disponíveis para recebê-lo. A mulher atravessa o tempo da espera e se cansa do papel que lhe coube. Ao retirar o retrato, rompe simbolicamente com a presença fixa que organizava sua rotina. A diferença dos gestos revela o descompasso entre as duas experiências da união.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMzI2ZWQ4YjNkMGRiZjliMWU0MTk3NWM3MGJlYzE1NWU4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Paraíso doméstico e retrato em Colheita",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMzI2ZWQ4YjNkMGRiZjliMWU0MTk3NWM3MGJlYzE1NWU4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Paraíso doméstico e retrato em Colheita",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O marido, que partiu e depois voltou, pode chamar de paraíso a casa e o vínculo que imagina disponíveis para recebê-lo. A mulher atravessa o tempo da espera e se cansa do papel que lhe coube. Ao retirar o retrato, rompe simbolicamente com a presença fixa que organizava sua rotina. A diferença dos gestos revela o descompasso entre as duas experiências da união."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMzI2ZWQ4YjNkMGRiZjliMWU0MTk3NWM3MGJlYzE1NWU4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2017-segunda-fase-lingua-portuguesa--4",
+      "examSourceKey": "uel-2017-segunda-fase-lingua-portuguesa",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine no fôlder os trechos sobre reconhecer sintomas e sobre vacinação."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Diferencie ao em ao perceber e aos em semelhantes aos da gripe."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em uma frase que começa por assim como a gripe, explique o efeito de retirar como a gripe."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Infinitivo, retomada nominal e comparação Examine no fôlder os trechos sobre reconhecer sintomas e sobre vacinação. Diferencie ao em ao perceber e aos em semelhantes aos da gripe. Em uma frase que começa por assim como a gripe, explique o efeito de retirar como a gripe.",
+      "answer": "Ao + infinitivo introduz uma circunstância temporal: quando a pessoa percebe. Em aos da gripe, a preposição exigida por semelhantes combina-se com a retomada plural equivalente a os sintomas, evitando a repetição do substantivo. Assim como estabelece comparação entre gripe e pneumonia pneumocócica quanto à prevenção. Sem como a gripe, o assim isolado pode introduzir uma conclusão ou retomada; desaparece a comparação entre as duas doenças.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMzI2ZWQ4YjNkMGRiZjliMWU0MTk3NWM3MGJlYzE1NWU4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Infinitivo, retomada nominal e comparação",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMzI2ZWQ4YjNkMGRiZjliMWU0MTk3NWM3MGJlYzE1NWU4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Infinitivo, retomada nominal e comparação",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Ao + infinitivo introduz uma circunstância temporal: quando a pessoa percebe. Em aos da gripe, a preposição exigida por semelhantes combina-se com a retomada plural equivalente a os sintomas, evitando a repetição do substantivo."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Assim como estabelece comparação entre gripe e pneumonia pneumocócica quanto à prevenção. Sem como a gripe, o assim isolado pode introduzir uma conclusão ou retomada; desaparece a comparação entre as duas doenças."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMzI2ZWQ4YjNkMGRiZjliMWU0MTk3NWM3MGJlYzE1NWU4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

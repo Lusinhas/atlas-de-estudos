@@ -1,0 +1,794 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2027-exame-discursivo-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2027,
+    "phase": "2ª fase",
+    "booklet": "Espanhol",
+    "title": "UERJ 2027 · Exame Discursivo · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "coverage": "Espanhol, seção integral (questões 01–10), páginas 2–9 do PDF.",
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+      "sectionPages": [2, 9],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2027-discursivo-espanhol-01",
+      "examSourceKey": "uerj-2027-exame-discursivo-espanhol",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que momentos da vida de Aureliano se encontram na lembrança narrada no início? Qual valor temporal tem a forma llevó? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, Cien años de soledad. Alfaguara, 2007 [1967]. Trecho na página 2 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Duas idades de Aureliano Que momentos da vida de Aureliano se encontram na lembrança narrada no início? Qual valor temporal tem a forma llevó? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "O coronel adulto, diante do pelotão de fuzilamento, recorda quando o pai, na infância, o levou para conhecer o gelo. Llevó apresenta um acontecimento pontual e concluído no passado.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Duas idades de Aureliano",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Duas idades de Aureliano",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Separe a cena a partir da qual Aureliano recorda daquela que volta à sua memória. O pretérito marca a ida com o pai como episódio delimitado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-espanhol-02",
+      "examSourceKey": "uerj-2027-exame-discursivo-espanhol",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na descrição do movimento causado pelos ímãs, que figura de linguagem atribui desespero aos objetos? Qual o efeito na cena? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, Cien años de soledad. Alfaguara, 2007 [1967]. Trecho na página 2 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "A reação dos objetos Na descrição do movimento causado pelos ímãs, que figura de linguagem atribui desespero aos objetos? Qual o efeito na cena? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "É personificação. Atribuir aos objetos um sentimento humano intensifica a impressão de que a força magnética provoca acontecimentos extraordinários.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "A reação dos objetos",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "A reação dos objetos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O texto descreve um efeito físico como se os objetos experimentassem uma emoção e agissem por vontade própria. A escolha é coerente com a atmosfera de maravilhamento do relato."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-espanhol-03",
+      "examSourceKey": "uerj-2027-exame-discursivo-espanhol",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que José Arcadio compra os ímãs? Identifique em espanhol no terceiro parágrafo a passagem que permite entender por que ele ignora o conselho recebido. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, Cien años de soledad. Alfaguara, 2007 [1967]. Trecho na página 2 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Uma compra contra o conselho de Melquíades Por que José Arcadio compra os ímãs? Identifique em espanhol no terceiro parágrafo a passagem que permite entender por que ele ignora o conselho recebido. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Ele acredita que poderá encontrar ouro subterrâneo. Desconfia de Melquíades porque, à época, “no creía en aquel tiempo en la honradez de los gitanos”.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Uma compra contra o conselho de Melquíades",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Uma compra contra o conselho de Melquíades",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A finalidade atribuída aos ímãs pertence à imaginação de José Arcadio. Sua desconfiança, apresentada como crença do personagem, ajuda a explicar por que não aceita o aviso de Melquíades."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-espanhol-04",
+      "examSourceKey": "uerj-2027-exame-discursivo-espanhol",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nas linhas 21 e 23–24, identifique os referentes de lo e la. Em que circunstâncias surgem as ações de dissuadir e de consolar? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, Cien años de soledad. Alfaguara, 2007 [1967]. Trecho na página 2 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Quem dissuade e quem consola Nas linhas 21 e 23–24, identifique os referentes de lo e la. Em que circunstâncias surgem as ações de dissuadir e de consolar? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Lo retoma José Arcadio, a quem Melquíades tenta dissuadir de empregar a lupa na guerra. La retoma Úrsula, que chora ao saber que suas moedas de ouro serviram para comprar a lupa.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Quem dissuade e quem consola",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Quem dissuade e quem consola",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Primeiro, o objeto do verbo é aquele que recebe o conselho. Na outra passagem, a pessoa que poderia receber consolo reage à perda das economias da família."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-espanhol-05",
+      "examSourceKey": "uerj-2027-exame-discursivo-espanhol",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No quinto parágrafo, que oposição se estabelece entre o comportamento de José Arcadio e a atividade de seus familiares? Explique o sentido de se partían el espinazo. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, Cien años de soledad. Alfaguara, 2007 [1967]. Trecho na página 2 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Trabalho e isolamento No quinto parágrafo, que oposição se estabelece entre o comportamento de José Arcadio e a atividade de seus familiares? Explique o sentido de se partían el espinazo. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Ele anda pela casa absorto e falando sozinho. Úrsula e os filhos trabalham intensamente para garantir o sustento; a expressão indica esforço exaustivo.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Trabalho e isolamento",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Trabalho e isolamento",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O contraste contrapõe a dedicação solitária do personagem a seus pensamentos ao esforço cotidiano de quem mantém a família."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-espanhol-06",
+      "examSourceKey": "uerj-2027-exame-discursivo-espanhol",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como Úrsula julga as ideias do marido? Retire do último parágrafo um trecho em espanhol que contrarie seu julgamento. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, Cien años de soledad. Alfaguara, 2007 [1967]. Trecho na página 2 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "O desacordo de Úrsula Como Úrsula julga as ideias do marido? Retire do último parágrafo um trecho em espanhol que contrarie seu julgamento. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Ela as considera loucura. Melquíades, ao contrário, exalta publicamente a inteligência do homem que chegara por si a uma teoria já confirmada; a frase começa por “Exaltó en público” na página 2.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "O desacordo de Úrsula",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 6,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "O desacordo de Úrsula",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A reação doméstica e o reconhecimento público avaliam a mesma descoberta segundo critérios distintos. Para a transcrição, localize o elogio de Melquíades no último parágrafo, reproduzido por inteiro no padrão oficial."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-espanhol-07",
+      "examSourceKey": "uerj-2027-exame-discursivo-espanhol",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em relação a José Arcadio Buendía, que papéis diferentes Melquíades e Úrsula exercem? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, Cien años de soledad. Alfaguara, 2007 [1967]. Trecho na página 2 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Melquíades e Úrsula Em relação a José Arcadio Buendía, que papéis diferentes Melquíades e Úrsula exercem? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Melquíades lhe apresenta conhecimentos e invenções. Úrsula chama atenção para o custo e as consequências de alguns projetos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Melquíades e Úrsula",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 7,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Melquíades e Úrsula",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro amplia o horizonte de descobertas do personagem. A esposa observa o efeito concreto de suas experiências sobre a vida e os recursos da família."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-espanhol-08",
+      "examSourceKey": "uerj-2027-exame-discursivo-espanhol",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A quem se dirige a forma Imagínate no início da resenha? Que efeito ela provoca? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Vicente, resenha de Cien años de soledad, libroadictos.com. Trecho na página 7 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "O convite ao leitor A quem se dirige a forma Imagínate no início da resenha? Que efeito ela provoca? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Dirige-se ao leitor. É um convite para que ele imagine a fundação de Macondo e entre no universo da narrativa.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "O convite ao leitor",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 8,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourceSupportPages": [7],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "O convite ao leitor",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A segunda pessoa do imperativo transforma a abertura em interlocução. O resenhista envolve o público antes de passar ao comentário sobre o livro."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-espanhol-09",
+      "examSourceKey": "uerj-2027-exame-discursivo-espanhol",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Transcreva do primeiro parágrafo da resenha, em espanhol, dois exemplos de acontecimentos que aproximam o mágico e o cotidiano em Macondo. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Vicente, resenha de Cien años de soledad, libroadictos.com. Trecho na página 7 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "Maravilhoso e cotidiano Transcreva do primeiro parágrafo da resenha, em espanhol, dois exemplos de acontecimentos que aproximam o mágico e o cotidiano em Macondo. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Duas possibilidades: “los muertos no se quieren ir” e “las alfombras vuelan”.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Maravilhoso e cotidiano",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 9,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourceSupportPages": [7],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Maravilhoso e cotidiano",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O parágrafo apresenta feitos extraordinários como parte do funcionamento habitual do povoado. É essa convivência, e não uma explicação racional do fenômeno, que fundamenta a associação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-espanhol-10",
+      "examSourceKey": "uerj-2027-exame-discursivo-espanhol",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual é a função de en resumen no último parágrafo? No mesmo trecho, como traduzir larga ao qualificar a história? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Vicente, resenha de Cien años de soledad, libroadictos.com. Trecho na página 7 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "O encerramento da resenha Qual é a função de en resumen no último parágrafo? No mesmo trecho, como traduzir larga ao qualificar a história? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "O marcador introduz uma síntese do que a resenha discutiu. Larga significa longa ou extensa.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "O encerramento da resenha",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 10,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourceSupportPages": [7],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "O encerramento da resenha",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O parágrafo retoma ideias já desenvolvidas e as reúne numa apreciação final. No adjetivo espanhol, o sentido relevante aqui é extensão da narrativa."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

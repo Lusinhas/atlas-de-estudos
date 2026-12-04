@@ -1,0 +1,74 @@
+.attemptBar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 12rem));
+  gap: 0.65rem;
+  padding-top: 1rem;
+  border-top: 1px solid #d8e2f2;
+}
+.attemptBar > :is(.button, .reviewChoice) {
+  justify-content: center;
+  width: 100%;
+  min-height: 43px;
+  border-width: 1.5px;
+  border-radius: 9px;
+  padding: 0.5rem 0.7rem;
+  font: 660 0.93rem / 1.25 var(--text);
+}
+.attemptBar > .button {
+  box-shadow: 0 3px 0 var(--action-depth, #273e83);
+}
+.attemptBar .button:disabled {
+  --action-depth: #a0aec7;
+}
+.reviewChoice {
+  --relief-base: 3px;
+  --relief-color: var(--action-depth);
+  --action-depth: #9aaed1;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 41px;
+  padding: 0.45rem 0.78rem;
+  border: 1px solid #acbfdf;
+  border-radius: 9px;
+  background: #f5f8ff;
+  color: #405b8b;
+  font-size: 0.86rem;
+  font-weight: 640;
+  cursor: pointer;
+}
+.reviewChoice input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+@media (hover: hover) and (pointer: fine) {
+  .reviewChoice:hover {
+    border-color: #718cc1;
+    background: #e9f0ff;
+  }
+}
+.reviewChoice:has(:checked) {
+  --action-depth: #617fb5;
+  border-color: #5877b7;
+  background: #dce8ff;
+  color: #21458d;
+}
+@media (max-width: 360px) {
+  .attemptBar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.reviewChoice:has(input:focus-visible) {
+  --relief-offset: -1px;
+  outline: 2px solid #4368bd;
+  outline-offset: 3px;
+}
+.reviewChoice:has(input:focus-visible):is(:active, [data-press]) {
+  --relief-offset: 1px;
+}

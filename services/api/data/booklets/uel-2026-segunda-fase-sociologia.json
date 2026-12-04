@@ -1,0 +1,268 @@
+{
+  "exam": {
+    "sourceKey": "uel-2026-segunda-fase-sociologia",
+    "institutionSlug": "uel",
+    "year": 2026,
+    "phase": "2ª fase",
+    "booklet": "Sociologia",
+    "title": "UEL · 2026 · 2ª fase · Sociologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "questionCount": 3,
+    "metadata": {
+      "totalOriginal": 3,
+      "questionCount": 3,
+      "includedNumbers": [1, 2, 3],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+      "sourceSha256": "095d1626a2e798558aff27000e60d3fbd3d0f66583ede2e3ff87bef554b46765",
+      "nativeCoverage": "Bloco disciplinar completo, com 3 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2026-segunda-fase-sociologia--1",
+      "examSourceKey": "uel-2026-segunda-fase-sociologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Confronte a experiência narrada por Carolina Maria de Jesus com os direitos sociais da Constituição de 1988."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que contradição a comparação revela?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Apresente um exemplo atual de dificuldade enfrentada por grupos vulneráveis no Brasil."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Direito inscrito e experiência de privação Confronte a experiência narrada por Carolina Maria de Jesus com os direitos sociais da Constituição de 1988. Que contradição a comparação revela? Apresente um exemplo atual de dificuldade enfrentada por grupos vulneráveis no Brasil.",
+      "answer": "O diário, anterior à Constituição, descreve fome, moradia insegura e exclusão. Lido ao lado das garantias posteriores, mostra a distância que pode existir entre reconhecer um direito e dispor de condições concretas para exercê-lo; não se deve situar a escrita do diário depois de 1988. Pessoas que vivem nas ruas podem enfrentar dificuldade para guardar documentos, conseguir atendimento e manter trabalho, além da exposição à violência. Sua situação torna concreta a diferença entre o direito à moradia e o acesso efetivo.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 1,
+      "metadata": {
+        "topic": "Direito inscrito e experiência de privação",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2026,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Direito inscrito e experiência de privação",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O diário, anterior à Constituição, descreve fome, moradia insegura e exclusão. Lido ao lado das garantias posteriores, mostra a distância que pode existir entre reconhecer um direito e dispor de condições concretas para exercê-lo; não se deve situar a escrita do diário depois de 1988."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Pessoas que vivem nas ruas podem enfrentar dificuldade para guardar documentos, conseguir atendimento e manter trabalho, além da exposição à violência. Sua situação torna concreta a diferença entre o direito à moradia e o acesso efetivo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2026-segunda-fase-sociologia--2",
+      "examSourceKey": "uel-2026-segunda-fase-sociologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare as abordagens de Durkheim, Marx e Weber quanto ao objeto privilegiado da análise sociológica."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Objetos da sociologia clássica Compare as abordagens de Durkheim, Marx e Weber quanto ao objeto privilegiado da análise sociológica.",
+      "answer": "Durkheim investiga fatos sociais: modos coletivos de agir, pensar e sentir que se impõem aos indivíduos. Marx analisa relações sociais de produção, classes e conflitos dentro de formações históricas. Weber procura compreender a ação social pelo sentido que o agente lhe atribui ao orientar-se pela conduta de outros. Assim, normas, classes e sentidos oferecem pontos de partida distintos para pesquisar a vida coletiva.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 2,
+      "metadata": {
+        "topic": "Objetos da sociologia clássica",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2026,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Objetos da sociologia clássica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Durkheim investiga fatos sociais: modos coletivos de agir, pensar e sentir que se impõem aos indivíduos. Marx analisa relações sociais de produção, classes e conflitos dentro de formações históricas. Weber procura compreender a ação social pelo sentido que o agente lhe atribui ao orientar-se pela conduta de outros. Assim, normas, classes e sentidos oferecem pontos de partida distintos para pesquisar a vida coletiva."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2026-segunda-fase-sociologia--3",
+      "examSourceKey": "uel-2026-segunda-fase-sociologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Defina etnocentrismo à luz dos textos antropológicos da prova e mostre como ele pode aparecer nas relações sociais brasileiras."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "As lentes do próprio grupo Defina etnocentrismo à luz dos textos antropológicos da prova e mostre como ele pode aparecer nas relações sociais brasileiras.",
+      "answer": "É julgar outras formas de vida exclusivamente pelas categorias do próprio grupo, convertendo diferenças em inferioridade. Por exemplo, alguém que considera atrasada uma comunidade indígena porque seu uso da terra não busca maximizar lucro transforma uma finalidade particular em medida universal. Entender os significados locais permite analisar a diferença sem presumir uma hierarquia natural.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 3,
+      "metadata": {
+        "topic": "As lentes do próprio grupo",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2026,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["modelagem com restrições", "comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "As lentes do próprio grupo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "É julgar outras formas de vida exclusivamente pelas categorias do próprio grupo, convertendo diferenças em inferioridade. Por exemplo, alguém que considera atrasada uma comunidade indígena porque seu uso da terra não busca maximizar lucro transforma uma finalidade particular em medida universal. Entender os significados locais permite analisar a diferença sem presumir uma hierarquia natural."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwNGFjYWRhNGZmNDUwNWZlMGY0ZjkwMDc5ODM0NThlYmY4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=3",
+        "sourcePage": 3
+      }
+    }
+  ]
+}

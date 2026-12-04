@@ -1,0 +1,3433 @@
+{
+  "exam": {
+    "sourceKey": "uem-2015-inverno-matematica",
+    "institutionSlug": "uem",
+    "year": 2015,
+    "phase": "Prova 3",
+    "booklet": "Inverno · Matemática · Gabarito 1",
+    "title": "UEM · Inverno 2015 · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+    "questionCount": 20,
+    "metadata": {
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito 1",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+      "coverage": "Todas as questões do PDF específico publicado pela Comissão do Vestibular Unificado.",
+      "questionCount": 20,
+      "officialDocumentSha256": "ee503053a49554f82524975280b3a9d432bbef31534ed953d0cb01bed3a64a07",
+      "officialKeySha256": "875fb4cdecd83c52ed8e3b4f7edca6ede61beef992a7a1c20104bb2a176c4ca8",
+      "totalOriginal": 20
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2015-inverno-matematica--1",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em ℝ, considere f(x)=3⁻ˣ e g(x)=abs(x−x²), ambas com valores reais. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A imagem de qualquer x por f é positiva."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O valor de g em 3/2 é 3/4."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "f atinge todo valor real."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "g(f(0)) coincide com f(g(0))."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O gráfico completo de g é uma parábola."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma exponencial e o módulo de uma quadrática Em ℝ, considere f(x)=3⁻ˣ e g(x)=abs(x−x²), ambas com valores reais. Responda pela soma dos códigos das afirmações verdadeiras. A imagem de qualquer x por f é positiva. O valor de g em 3/2 é 3/4. f atinge todo valor real. g(f(0)) coincide com f(g(0)). O gráfico completo de g é uma parábola.",
+      "answer": "03 (01 + 02).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma exponencial e o módulo de uma quadrática",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Toda potência real de base 3 é maior que zero."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A diferença 3/2−9/4 vale −3/4, cujo módulo é 3/4."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A imagem é (0,+∞), de modo que f nunca assume o valor zero."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Temos f(0)=1 e g(0)=0. As composições valem g(1)=0 e f(0)=1."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O módulo reflete os trechos negativos de x−x² e mantém o arco entre 0 e 1. As partes resultantes têm concavidades diferentes."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--2",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Se f(x)=a₀+a₁x+a₂x²+a₃x³, conhecem-se f(−1)=3, f(0)=1, f(1)=0 e f(3)=25. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A fatoração é (x−1)(x+1/2)(x+1)."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O coeficiente linear é −5/2."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O termo constante é 1."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O valor de f em 2 é 6."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As três raízes são −1, 1 e 2."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Reconstrução de um polinômio Se f(x)=a₀+a₁x+a₂x²+a₃x³, conhecem-se f(−1)=3, f(0)=1, f(1)=0 e f(3)=25. Responda pela soma dos códigos das afirmações verdadeiras. A fatoração é (x−1)(x+1/2)(x+1). O coeficiente linear é −5/2. O termo constante é 1. O valor de f em 2 é 6. As três raízes são −1, 1 e 2.",
+      "answer": "14 (02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Reconstrução de um polinômio",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Essa expressão se anula em −1, mas o valor dado ali é 3."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. De f(0) segue a₀=1. Somar e subtrair as condições em ±1 dá a₂=1/2 e a₁+a₃=−3/2. A condição em 3 dá a₃=1 e a₁=−5/2."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Avaliar um polinômio em zero isola o coeficiente a₀."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Substituindo na expressão obtida, 1−5+2+8=6."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Só 1, dentre esses três números, anula f. Em −1 e 2 os valores são 3 e 6."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--3",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para matrizes quadradas da mesma ordem, A é semelhante a B quando existe P inversível com A=P⁻¹BP. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Matrizes semelhantes têm o mesmo determinante."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se A é semelhante a B e B²=B, então A² é semelhante a B²."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A semelhança de A com B e de B com C implica a de A com C."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para quaisquer A e B vale (A−B)²=A²−2AB+B²."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se det A=0, qualquer AB tem determinante nulo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Semelhança e produtos de matrizes Para matrizes quadradas da mesma ordem, A é semelhante a B quando existe P inversível com A=P⁻¹BP. Responda pela soma dos códigos das afirmações verdadeiras. Matrizes semelhantes têm o mesmo determinante. Se A é semelhante a B e B²=B, então A² é semelhante a B². A semelhança de A com B e de B com C implica a de A com C. Para quaisquer A e B vale (A−B)²=A²−2AB+B². Se det A=0, qualquer AB tem determinante nulo.",
+      "answer": "23 (01 + 02 + 04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 3,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "04", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "integração de conceitos avançados",
+            "comparação ou inferência",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Semelhança e produtos de matrizes",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O produto dos determinantes de P e de P⁻¹ é 1, portanto det A=det B."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. No produto de duas cópias de P⁻¹BP, os fatores centrais se cancelam e A²=P⁻¹B²P."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Escrevendo B=Q⁻¹CQ, obtém-se A=(QP)⁻¹C(QP), com QP inversível."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os termos centrais são −AB−BA. Por exemplo, as matrizes elementares E₁₂ e E₂₁ de ordem 2 não comutam."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A multiplicatividade dá det(AB)=det(A)det(B)=0."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--4",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A cada dia de treino, a corrida fica 280 m mais longa. No quarto dia, a distância é 2.240 m. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As corridas dos dias 2 e 4 somam o mesmo que as dos dias 1 e 5."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As distâncias compõem uma PG de razão 280."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "No dia 100, o atleta corre 29.120 m."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A distância acumulada nos sete primeiros dias é 15.680 m."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A distância inicial é 1.120 m."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Distâncias diárias de um maratonista A cada dia de treino, a corrida fica 280 m mais longa. No quarto dia, a distância é 2.240 m. Responda pela soma dos códigos das afirmações verdadeiras. As corridas dos dias 2 e 4 somam o mesmo que as dos dias 1 e 5. As distâncias compõem uma PG de razão 280. No dia 100, o atleta corre 29.120 m. A distância acumulada nos sete primeiros dias é 15.680 m. A distância inicial é 1.120 m.",
+      "answer": "13 (01 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 4,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Distâncias diárias de um maratonista",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os índices têm a mesma soma, 6, em uma progressão aritmética. Ambos os pares somam 2 vezes a distância do dia 3."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O acréscimo é uma diferença constante, não um fator de multiplicação."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Do dia 4 ao 100 há 96 acréscimos. Assim, 2.240+96×280=29.120."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O termo central é a média dos sete, logo a soma é 7×2.240."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Três acréscimos separam o início do quarto dia. O valor inicial é 2.240−840=1.400 m."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--5",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a unidade imaginária i²=−1 e números reais a e b. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O polinômio x²−2x+5 tem uma raiz real e outra complexa."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O quadrado de a+bi é a²+2abi+b²."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O módulo de −2+4i é 2√5."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "i elevado a 2015 é −i."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "(−2/7+4i/3)−(3/4−i/2)=−29/28+11i/6."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Contas no plano complexo Considere a unidade imaginária i²=−1 e números reais a e b. Responda pela soma dos códigos das afirmações verdadeiras. O polinômio x²−2x+5 tem uma raiz real e outra complexa. O quadrado de a+bi é a²+2abi+b². O módulo de −2+4i é 2√5. i elevado a 2015 é −i. (−2/7+4i/3)−(3/4−i/2)=−29/28+11i/6.",
+      "answer": "28 (04 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 5,
+        "originalFormat": "Somatória",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["04", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Contas no plano complexo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O discriminante é −16. As raízes 1+2i e 1−2i são ambas não reais."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O último termo é (bi)²=−b²."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Seu quadrado é (−2)²+4²=20."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O resto de 2015 por 4 é 3, e i³=−i."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A parte real é (−8−21)/28 e a imaginária é (8+3)/6."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--6",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 6,
+      "code": "06",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere r de equação y=−x−1, s de equação −x+y=3 e t dada por 2x+1=0. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As direções de r e s são paralelas."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O menor ângulo entre s e t vale 45°."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O ponto de encontro de r e t é (−3/2,−2)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O ponto (−2/3,−1/3) pertence a t."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O eixo vertical dista 1/2 de t."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Três retas no plano Considere r de equação y=−x−1, s de equação −x+y=3 e t dada por 2x+1=0. Responda pela soma dos códigos das afirmações verdadeiras. As direções de r e s são paralelas. O menor ângulo entre s e t vale 45°. O ponto de encontro de r e t é (−3/2,−2). O ponto (−2/3,−1/3) pertence a t. O eixo vertical dista 1/2 de t.",
+      "answer": "18 (02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 6,
+        "originalFormat": "Somatória",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Três retas no plano",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os coeficientes angulares são −1 e 1. As retas são perpendiculares."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A direção de s faz 45° com a horizontal e t é vertical."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Em t vale x=−1/2, que em r dá y=−1/2."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Sua abscissa difere de −1/2."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. São verticais em x=0 e em x=−1/2."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--7",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 7,
+      "code": "07",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma pirâmide, que pode ser oblíqua, tem altura de 4 cm e base quadrada de lado 2 cm. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Sua aresta mais longa mede 4 cm."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Um plano perpendicular à direção da altura tem a direção do plano da base."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Há cinco faces, oito vértices e oito arestas."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O volume é 4 cm³."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Uma das faces pode ultrapassar 40 cm²."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pirâmide de base quadrada Uma pirâmide, que pode ser oblíqua, tem altura de 4 cm e base quadrada de lado 2 cm. Responda pela soma dos códigos das afirmações verdadeiras. Sua aresta mais longa mede 4 cm. Um plano perpendicular à direção da altura tem a direção do plano da base. Há cinco faces, oito vértices e oito arestas. O volume é 4 cm³. Uma das faces pode ultrapassar 40 cm².",
+      "answer": "18 (02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 7,
+        "originalFormat": "Somatória",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "officialCorrection": "O gabarito definitivo assinala retificação.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pirâmide de base quadrada",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Cada aresta lateral mede a hipotenusa formada pela altura e a distância horizontal até o vértice da base. Pelo menos uma dessas distâncias é positiva."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os dois planos têm uma mesma normal, dada pela direção da altura."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Há quatro vértices na base e um no ápice, logo são cinco vértices."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O volume vale um terço de 2²×4, ou 16/3 cm³."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A projeção do ápice pode ficar arbitrariamente longe da reta de um lado da base. A altura do triângulo lateral então pode exceder 40 cm e sua área, com base 2 cm, excede 40 cm²."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--8",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 8,
+      "code": "08",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na etapa 1 há um triângulo equilátero de lado 1 cm. Em cada avanço, substitua o terço central de cada lado pelos dois lados externos de um triângulo equilátero com esse terço como base. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A sucessão dos perímetros é geométrica e crescente."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A quantidade de lados triplica por etapa."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A área dobra em todas as etapas."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Na etapa 3, a área é 4√3/9 cm²."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A etapa 3 tem perímetro de 16/9 cm."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Perímetro e área do floco de Koch Na etapa 1 há um triângulo equilátero de lado 1 cm. Em cada avanço, substitua o terço central de cada lado pelos dois lados externos de um triângulo equilátero com esse terço como base. Responda pela soma dos códigos das afirmações verdadeiras. A sucessão dos perímetros é geométrica e crescente. A quantidade de lados triplica por etapa. A área dobra em todas as etapas. Na etapa 3, a área é 4√3/9 cm². A etapa 3 tem perímetro de 16/9 cm.",
+      "answer": "01 (01).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 8,
+        "originalFormat": "Somatória",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "officialCorrection": "O gabarito definitivo assinala retificação.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Perímetro e área do floco de Koch",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Cada segmento de comprimento L é substituído por quatro de comprimento L/3, multiplicando o perímetro por 4/3."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Cada segmento dá origem a quatro novos segmentos."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Na primeira passagem acrescentam-se três triângulos de lado 1/3, cada qual com 1/9 da área original. A área fica multiplicada por 4/3."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Na etapa 3 a área é (√3/4)(1+3/9+12/81)=10√3/27 cm²."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O fator acumulado é 16/9, mas o perímetro inicial mede 3 cm. O resultado é 16/3 cm."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--9",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 9,
+      "code": "09",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O histograma da página 5 apresenta, para as notas de 0 a 10 em ordem, as frequências 3, 2, 4, 6, 5, 5, 8, 4, 6, 5 e 2. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O total de estudantes é 36."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Exatamente metade da turma obteve menos de 6."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A média das notas é 6."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As frequências combinadas das notas 4 e 5 igualam as das notas 8 e 2."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A soma das cinco notas mais altas obtidas é 40."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Leitura das frequências de notas O histograma da página 5 apresenta, para as notas de 0 a 10 em ordem, as frequências 3, 2, 4, 6, 5, 5, 8, 4, 6, 5 e 2. Responda pela soma dos códigos das afirmações verdadeiras. O total de estudantes é 36. Exatamente metade da turma obteve menos de 6. A média das notas é 6. As frequências combinadas das notas 4 e 5 igualam as das notas 8 e 2. A soma das cinco notas mais altas obtidas é 40.",
+      "answer": "11 (01 + 02 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 9,
+        "originalFormat": "Somatória",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "officialCorrection": "O gabarito definitivo assinala retificação.",
+        "editorialNote": "A CVU atribui 01 como verdadeira na chave definitiva retificada, mas o histograma soma 50 alunos. Pela leitura do gráfico, a soma seria 10.",
+        "originalAnswer": "11",
+        "editorialAnswer": "10",
+        "keyDisputed": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Leitura das frequências de notas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A CVU atribui 01 como verdadeira na chave definitiva retificada, mas o histograma soma 50 alunos. Pela leitura do gráfico, a soma seria 10."
+          }
+        ],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Divergência com a chave oficial. Somando as alturas lidas no histograma, chega-se a 50. A CVU incluiu este código no gabarito definitivo, embora a afirmação contradiga o gráfico."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As seis primeiras frequências somam 25 de um total de 50."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A soma das notas ponderadas pelas frequências é 262. Dividindo por 50, obtém-se 5,24."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As somas são 5+5=10 e 6+4=10."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. São duas notas 10 e três notas 9, cuja soma é 47."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--10",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare x²+y²=1 com y=ax²−1, para a real não nulo. A prova discute tangência no sentido de contato único entre as curvas. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com a negativo, as curvas só compartilham (0,−1)."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qualquer a positivo produz três interseções."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quando a=1/2, as curvas são tangentes."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quando a=1, as curvas são tangentes."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quando a=2, as curvas são tangentes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Contato entre uma parábola e uma circunferência Compare x²+y²=1 com y=ax²−1, para a real não nulo. A prova discute tangência no sentido de contato único entre as curvas. Responda pela soma dos códigos das afirmações verdadeiras. Com a negativo, as curvas só compartilham (0,−1). Qualquer a positivo produz três interseções. Quando a=1/2, as curvas são tangentes. Quando a=1, as curvas são tangentes. Quando a=2, as curvas são tangentes.",
+      "answer": "05 (01 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 10,
+        "originalFormat": "Somatória",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "editorialNote": "A CVU usa tangentes para o caso de contato único. As curvas também têm tangente comum na origem transladada (0, −1) para os demais valores de a.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Contato entre uma parábola e uma circunferência",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A CVU usa tangentes para o caso de contato único. As curvas também têm tangente comum na origem transladada (0, −1) para os demais valores de a."
+          }
+        ],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A substituição resulta em x²[a²x²+1−2a]=0. Para a<0, o fator entre colchetes é sempre positivo."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Para que apareçam duas abscissas não nulas, é preciso 2a−1>0. Por exemplo, a=1/4 só produz x=0."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Resta apenas x=0 e o ponto (0,−1). Ambas as curvas têm tangente horizontal nesse ponto."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Além do contato em (0,−1), as curvas se cruzam em (−1,0) e (1,0). A chave exclui essa configuração com cruzamentos."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Há outros dois cruzamentos, em x=±√3/2. O contato comum em x=0 persiste, mas não é único."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--11",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Três homens e duas mulheres, todos distintos, ocupam cinco cadeiras em fila. Para a última afirmação, suponha atendimento inicial equiprovável. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Há 12 acomodações sem dois homens consecutivos."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O total de acomodações não ultrapassa 60."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com as duas mulheres vizinhas, há no máximo 48 arranjos."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com apenas as duas mulheres, o máximo de acomodações seria 25."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A chance de o primeiro atendido ser homem é 60%."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Assentos de uma sala de espera Três homens e duas mulheres, todos distintos, ocupam cinco cadeiras em fila. Para a última afirmação, suponha atendimento inicial equiprovável. Responda pela soma dos códigos das afirmações verdadeiras. Há 12 acomodações sem dois homens consecutivos. O total de acomodações não ultrapassa 60. Com as duas mulheres vizinhas, há no máximo 48 arranjos. Com apenas as duas mulheres, o máximo de acomodações seria 25. A chance de o primeiro atendido ser homem é 60%.",
+      "answer": "21 (01 + 04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 11,
+        "originalFormat": "Somatória",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "editorialNote": "A chave interpreta os limites máximos como contagens exatas. Lido como desigualdade, o limite de 25 da proposição 08 também é satisfeito pelas 20 disposições.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Assentos de uma sala de espera",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A chave interpreta os limites máximos como contagens exatas. Lido como desigualdade, o limite de 25 da proposição 08 também é satisfeito pelas 20 disposições."
+          }
+        ],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O único padrão é H–M–H–M–H. As pessoas podem permutar-se em 3!×2!=12 ordens."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Sem restrições, são 5!=120."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Trate as duas como um bloco. São 4! ordens dos blocos, vezes duas ordens internas, totalizando 48."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Excluída pela chave oficial. Há 5 escolhas para a primeira e 4 para a segunda, dando exatamente 20. Interpretado apenas como limite superior, 25 também é um limite válido."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Há três homens entre cinco pessoas igualmente prováveis."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--12",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine as igualdades e a comparação numérica. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "−3/4−(−2+2/3) vale 7/12."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "log₃(20/3) é igual a log₃(20)−1."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "√(4×7) coincide com √7+√7."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "(1/5) elevado a 1/2 é menor que (1/5) elevado a 1."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "18 dividido por (6/7) vale 3/7."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Operações com frações, potências e logaritmos Examine as igualdades e a comparação numérica. Responda pela soma dos códigos das afirmações verdadeiras. −3/4−(−2+2/3) vale 7/12. log₃(20/3) é igual a log₃(20)−1. √(4×7) coincide com √7+√7. (1/5) elevado a 1/2 é menor que (1/5) elevado a 1. 18 dividido por (6/7) vale 3/7.",
+      "answer": "07 (01 + 02 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 12,
+        "originalFormat": "Somatória",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "04"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Operações com frações, potências e logaritmos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O resultado é −3/4+4/3=(−9+16)/12."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O logaritmo do quociente é a diferença dos logaritmos, e log₃(3)=1."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Ambos os lados valem 2√7."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Com base entre zero e um, a potência é decrescente no expoente. A raiz quadrada é a maior das duas."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Dividir por 6/7 equivale a multiplicar por 7/6. O resultado é 21."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--13",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Antes dos reajustes, João pagava R$ 150 em combustível, x em aluguel e R$ 400 em alimentos. O combustível subiu 12%, o aluguel subiu 6% ou R$ 48, e os alimentos passaram a R$ 432. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O aluguel antes da mudança era R$ 780."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Depois do reajuste, o combustível custa R$ 166,50."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A alimentação encareceu 108%."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O aluguel teve o menor reajuste relativo e o maior em reais."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Considerando os três itens, o gasto aumentou cerca de 7%."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Variações de despesas domésticas Antes dos reajustes, João pagava R$ 150 em combustível, x em aluguel e R$ 400 em alimentos. O combustível subiu 12%, o aluguel subiu 6% ou R$ 48, e os alimentos passaram a R$ 432. Responda pela soma dos códigos das afirmações verdadeiras. O aluguel antes da mudança era R$ 780. Depois do reajuste, o combustível custa R$ 166,50. A alimentação encareceu 108%. O aluguel teve o menor reajuste relativo e o maior em reais. Considerando os três itens, o gasto aumentou cerca de 7%.",
+      "answer": "24 (08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 13,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Variações de despesas domésticas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Temos 0,06x=48, logo x=800."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O acréscimo é 0,12×150=18, dando R$ 168."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O aumento foi de 32/400=8%. O novo preço representa 108% do antigo."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os percentuais são 12%, 6% e 8%, com aumentos de R$ 18, R$ 48 e R$ 32, respectivamente."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A elevação de R$ 98 sobre R$ 1.350 representa aproximadamente 7,26%."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--14",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma prova traz 15 questões de Física, valendo +6 ou −3, e 20 de Matemática, valendo +8 ou −5. Cada questão recebe a pontuação integral de acerto ou de erro. A nota total soma as duas provas. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Acertar um terço de Física resulta em zero nessa disciplina."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A nota total máxima é 280."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para obter 43 em Matemática, é preciso cometer mais erros que acertos."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ninguém consegue zero em Matemática."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Acertar metade de Matemática rende metade dos pontos máximos da disciplina."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pontuação por acertos e erros Uma prova traz 15 questões de Física, valendo +6 ou −3, e 20 de Matemática, valendo +8 ou −5. Cada questão recebe a pontuação integral de acerto ou de erro. A nota total soma as duas provas. Responda pela soma dos códigos das afirmações verdadeiras. Acertar um terço de Física resulta em zero nessa disciplina. A nota total máxima é 280. Para obter 43 em Matemática, é preciso cometer mais erros que acertos. Ninguém consegue zero em Matemática. Acertar metade de Matemática rende metade dos pontos máximos da disciplina.",
+      "answer": "09 (01 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 14,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pontuação por acertos e erros",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. São cinco acertos e dez erros. Temos 5×6−10×3=0."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Acertar tudo dá 15×6+20×8=250."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Com n acertos, a pontuação é 13n−100. A nota 43 exige 11 acertos e 9 erros."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A igualdade 13n−100=0 exigiria que o número de acertos fosse 100/13, que não é inteiro."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Dez acertos e dez erros valem 80−50=30, bem abaixo dos 80 pontos que seriam metade do máximo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--15",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No suco, a razão concentrado para água é 1:3. Na vitamina, é 3:2. Os volumes se somam. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em 200 mL de suco, a participação da água é 75%."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em 500 mL de suco, as parcelas são 350 mL de água e 150 mL de concentrado."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Juntar 2.150 mL de concentrado e 850 mL de água a 1 L de suco produz 4 L de vitamina."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Uma mistura com um terço de concentrado e dois terços de água é suco."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ao unir 1 L de suco e 2 L de vitamina, predomina o concentrado."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Proporções de duas bebidas de açaí No suco, a razão concentrado para água é 1:3. Na vitamina, é 3:2. Os volumes se somam. Responda pela soma dos códigos das afirmações verdadeiras. Em 200 mL de suco, a participação da água é 75%. Em 500 mL de suco, as parcelas são 350 mL de água e 150 mL de concentrado. Juntar 2.150 mL de concentrado e 850 mL de água a 1 L de suco produz 4 L de vitamina. Uma mistura com um terço de concentrado e dois terços de água é suco. Ao unir 1 L de suco e 2 L de vitamina, predomina o concentrado.",
+      "answer": "05 (01 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 15,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Proporções de duas bebidas de açaí",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Três das quatro partes são água, seja qual for o volume."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. As parcelas corretas são 375 e 125 mL."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O total de concentrado é 250+2.150=2.400 mL e o de água é 750+850=1.600 mL. A razão é 3:2."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Essa mistura tem razão 1:2, em vez de 1:3."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Há 0,25+1,2=1,45 L de concentrado em 3 L. Os 1,55 L restantes são água."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--16",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O triângulo ACB é retângulo em C, com AC=CB=2. O arco AB de centro C delimita com a corda AB a região indicada. D pertence a AC, com AD=1,5. A paralela a CB por D encontra AB em E. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O comprimento do arco AB é π."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A região entre arco e corda tem área π−2."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A área do trapézio DCBE é 1."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O comprimento de EB é √2/2."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O comprimento de ED é 1,7."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Um setor de círculo e sua corda O triângulo ACB é retângulo em C, com AC=CB=2. O arco AB de centro C delimita com a corda AB a região indicada. D pertence a AC, com AD=1,5. A paralela a CB por D encontra AB em E. Responda pela soma dos códigos das afirmações verdadeiras. O comprimento do arco AB é π. A região entre arco e corda tem área π−2. A área do trapézio DCBE é 1. O comprimento de EB é √2/2. O comprimento de ED é 1,7.",
+      "answer": "11 (01 + 02 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 16,
+        "originalFormat": "Somatória",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Um setor de círculo e sua corda",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Um quarto da circunferência de raio 2 mede (2π×2)/4=π."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Subtraia a área do triângulo, 2×2/2=2, da área do setor, π×2²/4=π."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Por semelhança, ED=1,5. A área do trapézio é (1,5+2)×0,5/2=0,875."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. De E a B há uma variação de 0,5 em cada direção. A distância vale √(0,5²+0,5²)."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os catetos do triângulo ADE são iguais como os de ACB. Assim, ED=AD=1,5."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--17",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Três operários de mesma produtividade assentam 210 m² em dois dias de oito horas. A obra total envolve 23.100 m² e o prazo é de 30 dias. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A equipe assenta 630 m² em cinco dias normais."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Sem novas contratações, nem uma jornada de 24 h por dia bastaria para o prazo."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A produção horária individual é 35/4 m²."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dobrar a equipe e reduzir em um quarto a jornada permite assentar 315 m² em dois dias."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Mantida a jornada de oito horas, é preciso contratar pelo menos outros 19 trabalhadores."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Instalação de piso por uma equipe Três operários de mesma produtividade assentam 210 m² em dois dias de oito horas. A obra total envolve 23.100 m² e o prazo é de 30 dias. Responda pela soma dos códigos das afirmações verdadeiras. A equipe assenta 630 m² em cinco dias normais. Sem novas contratações, nem uma jornada de 24 h por dia bastaria para o prazo. A produção horária individual é 35/4 m². Dobrar a equipe e reduzir em um quarto a jornada permite assentar 315 m² em dois dias. Mantida a jornada de oito horas, é preciso contratar pelo menos outros 19 trabalhadores.",
+      "answer": "26 (02 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 17,
+        "originalFormat": "Somatória",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Instalação de piso por uma equipe",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A produção diária é 105 m², o que dá 525 m² em cinco dias."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Triplicar a jornada dá 315 m² por dia. Em 30 dias, a equipe ainda faria apenas 9.450 m²."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. São 48 horas-pessoa no exemplo, e 210/48=35/8 m² por hora-pessoa."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A produção fica multiplicada por 2×3/4=1,5. Em dois dias, chega a 315 m²."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Cada trabalhador faz 35 m² por dia, ou 1.050 m² no prazo. São necessários 23.100/1.050=22, dos quais três já estão na equipe."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--18",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma coxinha custa R$ 0,20. Em pedidos de x unidades, até 150, a promoção concede desconto de (x/2)%. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para 100 unidades, o montante pago é R$ 10."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Comprar 120 unidades dá desconto de R$ 12."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O preço do pedido para 0≤x≤150 é x(200−x)/1.000 reais."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Na promoção, 150 unidades custam menos que 50 unidades ao preço normal."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Aumentar a quantidade comprada reduz o preço unitário efetivo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Desconto progressivo por quantidade Uma coxinha custa R$ 0,20. Em pedidos de x unidades, até 150, a promoção concede desconto de (x/2)%. Responda pela soma dos códigos das afirmações verdadeiras. Para 100 unidades, o montante pago é R$ 10. Comprar 120 unidades dá desconto de R$ 12. O preço do pedido para 0≤x≤150 é x(200−x)/1.000 reais. Na promoção, 150 unidades custam menos que 50 unidades ao preço normal. Aumentar a quantidade comprada reduz o preço unitário efetivo.",
+      "answer": "29 (01 + 04 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 18,
+        "originalFormat": "Somatória",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Desconto progressivo por quantidade",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O preço sem desconto é R$ 20 e a redução é de 50%."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. São 60% de R$ 24, isto é, R$ 14,40 de desconto."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O total é 0,20x(1−x/200), equivalente à expressão proposta."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O pedido maior sai por 25% de R$ 30, isto é, R$ 7,50. Sem desconto, 50 custam R$ 10."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Para um pedido não vazio, o preço de uma unidade é (200−x)/1.000, decrescente em x."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--19",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 19,
+      "code": "19",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use as relações de adição do seno e do cosseno, a identidade sen²x+cos²x=1 e os valores de seno e cosseno em π/6, π/4 e π/3. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "cos(2x) é igual a (cos²x−1)/2."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "sen(π/5) é menor que 1/2."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para qualquer x real, cos(x+π)+cos x se anula."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para qualquer x real, sen(x+π/2)−cos x se anula."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Vale sen(3x)=(4cos²x−1)sen x."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fórmulas de adição e ângulos notáveis Use as relações de adição do seno e do cosseno, a identidade sen²x+cos²x=1 e os valores de seno e cosseno em π/6, π/4 e π/3. Responda pela soma dos códigos das afirmações verdadeiras. cos(2x) é igual a (cos²x−1)/2. sen(π/5) é menor que 1/2. Para qualquer x real, cos(x+π)+cos x se anula. Para qualquer x real, sen(x+π/2)−cos x se anula. Vale sen(3x)=(4cos²x−1)sen x.",
+      "answer": "28 (04 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 19,
+        "originalFormat": "Somatória",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["04", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Fórmulas de adição e ângulos notáveis",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Em x=0, o lado esquerdo é 1 e o direito é zero."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Como π/6<π/5<π/2 e o seno cresce nesse intervalo, sen(π/5)>sen(π/6)=1/2."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Somar π inverte o sinal do cosseno, conforme a fórmula de adição."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Na adição, resulta sen x×0+cos x×1=cos x."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Escreva sen(2x+x)=2sen x cos²x+(2cos²x−1)sen x e reúna os termos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2015-inverno-matematica--20",
+      "examSourceKey": "uem-2015-inverno-matematica",
+      "number": 20,
+      "code": "20",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Marcelo reinveste mensalmente todo o dinheiro disponível à taxa de 10%. Compare valores na mesma data. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dois meses de aplicação rendem 20% sobre o capital inicial."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O ganho sobre R$ 400 investidos por três meses é 400(1,1³−1) reais."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Pagar R$ 100 agora é melhor que pagar duas parcelas de R$ 52, uma agora e uma no mês seguinte."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Pagar R$ 100 agora é melhor que pagar três mensalidades de R$ 40 começando no mês seguinte."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Doze depósitos de R$ 100 no início dos meses dão saldo final de 1.100(1,1¹²−1) reais."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fluxos de caixa a 10% ao mês Marcelo reinveste mensalmente todo o dinheiro disponível à taxa de 10%. Compare valores na mesma data. Responda pela soma dos códigos das afirmações verdadeiras. Dois meses de aplicação rendem 20% sobre o capital inicial. O ganho sobre R$ 400 investidos por três meses é 400(1,1³−1) reais. Pagar R$ 100 agora é melhor que pagar duas parcelas de R$ 52, uma agora e uma no mês seguinte. Pagar R$ 100 agora é melhor que pagar três mensalidades de R$ 40 começando no mês seguinte. Doze depósitos de R$ 100 no início dos meses dão saldo final de 1.100(1,1¹²−1) reais.",
+      "answer": "18 (02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/matematica_g1.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 20,
+        "originalFormat": "Somatória",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2015-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Fluxos de caixa a 10% ao mês",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O fator composto é 1,1²=1,21, dando rendimento de 21%."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O saldo final é 400×1,1³. O ganho exclui o principal."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O valor presente do parcelamento é 52+52/1,1≈99,27 reais. O parcelamento é mais barato."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Descontadas as parcelas, o valor presente é 40/1,1+40/1,1²+40/1,1³≈99,47 reais, inferior a R$ 100."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. No fim do ano, o último depósito vale R$ 110 e o primeiro cresceu por doze meses. A soma geométrica é 110(1,1¹²−1)/(1,1−1)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

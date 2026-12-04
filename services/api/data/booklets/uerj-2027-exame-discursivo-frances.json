@@ -1,0 +1,794 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2027-exame-discursivo-frances",
+    "institutionSlug": "uerj",
+    "year": 2027,
+    "phase": "2ª fase",
+    "booklet": "Francês",
+    "title": "UERJ 2027 · Exame Discursivo · Francês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "coverage": "Francês, seção integral (questões 01–10), páginas 10–16 do PDF.",
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+      "sectionPages": [10, 16],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2027-discursivo-frances-01",
+      "examSourceKey": "uerj-2027-exame-discursivo-frances",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que relação o narrador percebe entre uma tradição celta e sua experiência da memória? Como a expressão sobre aqueles a quem perdemos pode ser lida como metáfora e eufemismo? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Marcel Proust, Du côté de chez Swann, 1913. Lembranças de Combray. Trecho na página 10 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "Uma crença celta e o passado Que relação o narrador percebe entre uma tradição celta e sua experiência da memória? Como a expressão sobre aqueles a quem perdemos pode ser lida como metáfora e eufemismo? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "O reencontro com os mortos, na tradição, e o acesso ao passado, na memória, dependem de um encontro fortuito com algo que os guarda. Falar em perder alguém desloca a noção de perda para a morte e suaviza a menção direta a morrer.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Uma crença celta e o passado",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 1,
+        "sourcePage": 11,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourceSupportPages": [10],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Uma crença celta e o passado",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A comparação não assegura que a recordação reaparecerá. Pode-se atravessar a vida sem encontrar o objeto capaz de trazê-la de volta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-frances-02",
+      "examSourceKey": "uerj-2027-exame-discursivo-frances",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Recupere em francês os referentes de l’, le, lui e y, respectivamente, nos quatro trechos destacados. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Marcel Proust, Du côté de chez Swann, 1913. Lembranças de Combray. Trecho na página 10 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "Os antecedentes dos pronomes Recupere em francês os referentes de l’, le, lui e y, respectivamente, nos quatro trechos destacados. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "“Notre passé”; “cet objet”; “ma tante Léonie”; “un bol de porcelaine” ou “l’eau”.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Os antecedentes dos pronomes",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 2,
+        "sourcePage": 11,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourceSupportPages": [10],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Os antecedentes dos pronomes",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Acompanhe a mudança de objeto entre as passagens: primeiro aquilo que desejamos reencontrar, depois o objeto do encontro, em seguida a pessoa cumprimentada e por fim o local em que algo é mergulhado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-frances-03",
+      "examSourceKey": "uerj-2027-exame-discursivo-frances",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No terceiro parágrafo, além do imperfeito, quais dois tempos do passado aparecem? Transcreva um exemplo francês de cada e indique seu valor. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Marcel Proust, Du côté de chez Swann, 1913. Lembranças de Combray. Trecho na página 10 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "A ordem dos acontecimentos No terceiro parágrafo, além do imperfeito, quais dois tempos do passado aparecem? Transcreva um exemplo francês de cada e indique seu valor. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Passé simple, por exemplo proposa: narra ocorrência pontual. Plus-que-parfait, por exemplo avais laissé: situa uma ação antes de outro momento passado.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "A ordem dos acontecimentos",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 3,
+        "sourcePage": 12,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourceSupportPages": [10],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "A ordem dos acontecimentos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A distinção organiza o episódio em planos. Um tempo marca o avanço da sequência; o outro recupera o que já havia ocorrido em relação a ela."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-frances-04",
+      "examSourceKey": "uerj-2027-exame-discursivo-frances",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como o estado emocional do narrador muda e qual sensação provoca a transformação? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Marcel Proust, Du côté de chez Swann, 1913. Lembranças de Combray. Trecho na página 10 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "O gosto da madeleine Como o estado emocional do narrador muda e qual sensação provoca a transformação? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Um intenso prazer o domina e ele deixa de se sentir triste, medíocre ou desvalorizado. A transformação vem do sabor da madeleine molhada no chá.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "O gosto da madeleine",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 4,
+        "sourcePage": 12,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourceSupportPages": [10],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "O gosto da madeleine",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Primeiro o narrador registra a mudança de sentimento. A investigação posterior da lembrança parte desse efeito sensorial, que ocorre antes de uma explicação consciente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-frances-05",
+      "examSourceKey": "uerj-2027-exame-discursivo-frances",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que dois sentidos são comparados no quarto parágrafo e qual deles recupera a lembrança? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Marcel Proust, Du côté de chez Swann, 1913. Lembranças de Combray. Trecho na página 10 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "Visão, paladar e lembrança Que dois sentidos são comparados no quarto parágrafo e qual deles recupera a lembrança? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Visão e paladar. É o paladar que desencadeia a recordação.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 13,
+      "metadata": {
+        "topic": "Visão, paladar e lembrança",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 5,
+        "sourcePage": 13,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourceSupportPages": [10],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Visão, paladar e lembrança",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Reconhecer visualmente o doce não havia produzido o mesmo efeito que prová-lo. O contraste mostra que o acesso à memória não depende apenas da decisão de recordar."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-frances-06",
+      "examSourceKey": "uerj-2027-exame-discursivo-frances",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como as enumerações dos dois trechos destacados se distinguem quanto à conjunção? Qual o efeito do procedimento no segundo? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Marcel Proust, Du côté de chez Swann, 1913. Lembranças de Combray. Trecho na página 10 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "Enumeração e abundância Como as enumerações dos dois trechos destacados se distinguem quanto à conjunção? Qual o efeito do procedimento no segundo? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "No primeiro, a série se encadeia sem repetição da conjunção entre os elementos destacados; no segundo, et reaparece sucessivamente. A repetição dá a impressão de abundância de lembranças recuperadas.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 13,
+      "metadata": {
+        "topic": "Enumeração e abundância",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 6,
+        "sourcePage": 13,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourceSupportPages": [10],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Enumeração e abundância",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada novo et introduz mais um elemento do espaço rememorado. A própria forma da lista acompanha a expansão do que ressurge na memória."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-frances-07",
+      "examSourceKey": "uerj-2027-exame-discursivo-frances",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual é o tema das quatro perguntas no fim do terceiro parágrafo? Por que o trecho destacado na página 14 funciona como resposta? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Marcel Proust, Du côté de chez Swann, 1913. Lembranças de Combray. Trecho na página 10 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "A origem da alegria Qual é o tema das quatro perguntas no fim do terceiro parágrafo? Por que o trecho destacado na página 14 funciona como resposta? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "As perguntas tentam compreender a origem e o significado da alegria experimentada. O sabor do doce com chá acaba revelando a fonte das lembranças que estavam emergindo.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 14,
+      "metadata": {
+        "topic": "A origem da alegria",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 7,
+        "sourcePage": 14,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourceSupportPages": [10],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "A origem da alegria",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O sentimento inicialmente não tem explicação para o narrador. Identificar sua ligação com as experiências de infância permite relacionar a pergunta afetiva ao reaparecimento do passado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-frances-08",
+      "examSourceKey": "uerj-2027-exame-discursivo-frances",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que motivo leva Vincent Delarue a escrever a crítica e como esse motivo dialoga com o romance de Proust? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Vincent Delarue, crítica de Du côté de chez Swann, 8 de julho de 2019. Trecho na página 15 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=15",
+          "page": 15
+        }
+      ],
+      "searchText": "Escrever para não esquecer Que motivo leva Vincent Delarue a escrever a crítica e como esse motivo dialoga com o romance de Proust? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Ele quer conservar sua própria experiência de leitura, evitando que ela desapareça no esquecimento. O gesto retoma a memória, tema central do livro.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 15,
+      "metadata": {
+        "topic": "Escrever para não esquecer",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 8,
+        "sourcePage": 15,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourceSupportPages": [15],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Escrever para não esquecer",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A crítica não se limita a enunciar uma opinião literária. Escrever sobre o que foi vivido na leitura também produz um registro para poder recordar."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-frances-09",
+      "examSourceKey": "uerj-2027-exame-discursivo-frances",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que figuras de linguagem se encontram na referência a ler Proust e na imagem de segurar o touro pelos chifres? Relacione a segunda à recomendação do crítico. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Vincent Delarue, crítica de Du côté de chez Swann, 8 de julho de 2019. Trecho na página 15 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=15",
+          "page": 15
+        }
+      ],
+      "searchText": "Uma leitura integral Que figuras de linguagem se encontram na referência a ler Proust e na imagem de segurar o touro pelos chifres? Relacione a segunda à recomendação do crítico. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "No primeiro caso há metonímia, o autor pela obra. No segundo, metáfora: enfrentar a leitura integral exige aceitar uma tarefa difícil em vez de contorná-la com uma versão simplificada.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 15,
+      "metadata": {
+        "topic": "Uma leitura integral",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 9,
+        "sourcePage": 15,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourceSupportPages": [15],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Uma leitura integral",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O nome do escritor substitui o título de seus textos. A imagem do touro, por sua vez, transfere a dificuldade de uma ação física para a experiência intelectual que se recomenda."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-frances-10",
+      "examSourceKey": "uerj-2027-exame-discursivo-frances",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na avaliação de Delarue, o que aproxima a escrita de Proust da ciência e o que a distingue? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Vincent Delarue, crítica de Du côté de chez Swann, 8 de julho de 2019. Trecho na página 15 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf#page=15",
+          "page": 15
+        }
+      ],
+      "searchText": "Literatura e ciência na crítica Na avaliação de Delarue, o que aproxima a escrita de Proust da ciência e o que a distingue? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "O exame minucioso é comparável a uma aula de anatomia. O tom poético da obra lhe dá uma qualidade propriamente literária.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Linguas_Estrangeiras.pdf",
+      "page": 16,
+      "metadata": {
+        "topic": "Literatura e ciência na crítica",
+        "institution": "UERJ",
+        "edition": 2027,
+        "originalNumber": 10,
+        "sourcePage": 16,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourceSupportPages": [15],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Literatura e ciência na crítica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A aproximação diz respeito ao olhar analítico e à atenção ao detalhe. Ela não transforma o romance em tratado científico: a maneira poética de apresentar a experiência continua decisiva."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Frances.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

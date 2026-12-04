@@ -1,0 +1,840 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2014-exame-discursivo-frances",
+    "institutionSlug": "uerj",
+    "year": 2014,
+    "phase": "2ª fase",
+    "booklet": "Francês",
+    "title": "UERJ 2014 · Exame Discursivo · Francês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Questões 01–10 da prova específica de Francês (integral).",
+      "sectionPages": [9, 15],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2014-discursivo-frances-01",
+      "examSourceKey": "uerj-2014-exame-discursivo-frances",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Traduza os dois grupos sublinhados, ressaltando a diferença de referência de chez."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Resenha de La symphonie pastorale, de André Gide. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Duas construções com chez Traduza os dois grupos sublinhados, ressaltando a diferença de referência de chez.",
+      "answer": "No primeiro, significa “na obra do autor”; no segundo, “no pastor” ou “em relação ao pastor”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 9,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Duas construções com chez",
+        "originalNumber": 1,
+        "edition": 2014,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas construções com chez",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Não é sempre um endereço físico. O termo pode delimitar um universo literário ou localizar um traço numa pessoa."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-frances-02",
+      "examSourceKey": "uerj-2014-exame-discursivo-frances",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais qualidades do livro aparecem associadas e o que o conector et pourtant acrescenta à associação?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Resenha de La symphonie pastorale, de André Gide. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 10.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "Simplicidade e profundidade Quais qualidades do livro aparecem associadas e o que o conector et pourtant acrescenta à associação?",
+      "answer": "Grande simplicidade e profundidade da análise psicológica. Et pourtant aproxima as duas, mas indica contraste com a expectativa de que uma excluísse a outra.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 10,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Simplicidade e profundidade",
+        "originalNumber": 2,
+        "edition": 2014,
+        "sourcePage": 10,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Simplicidade e profundidade",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A segunda qualidade surpreende diante da primeira, embora ambas pertençam à mesma obra."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-frances-03",
+      "examSourceKey": "uerj-2014-exame-discursivo-frances",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como diferem os dois momentos do romance apresentados na resenha e que episódio marca a transição?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Resenha de La symphonie pastorale, de André Gide. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 10.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "A reviravolta de Gertrude Como diferem os dois momentos do romance apresentados na resenha e que episódio marca a transição?",
+      "answer": "Primeiro parece sustentar-se a ideia de um amor generoso; depois ocorre um confronto doloroso com a realidade. A cirurgia de Gertrude marca a passagem.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 10,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A reviravolta de Gertrude",
+        "originalNumber": 3,
+        "edition": 2014,
+        "sourcePage": 10,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A reviravolta de Gertrude",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O acontecimento médico tem também uma função narrativa: altera o que as personagens podem perceber sobre a situação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-frances-04",
+      "examSourceKey": "uerj-2014-exame-discursivo-frances",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que dois substantivos franceses designam cegueira na resenha? Que duas condições são comparadas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Resenha de La symphonie pastorale, de André Gide. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 11.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=11",
+          "page": 11
+        }
+      ],
+      "searchText": "Duas cegueiras Que dois substantivos franceses designam cegueira na resenha? Que duas condições são comparadas?",
+      "answer": "“Aveuglement” e “cécité”. Gertrude é fisicamente cega; o pastor é figuradamente cego por não querer reconhecer o que acontece.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 11,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Duas cegueiras",
+        "originalNumber": 4,
+        "edition": 2014,
+        "sourcePage": 11,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas cegueiras",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Distinguir incapacidade sensorial de recusa em perceber esclarece a crítica moral ao pastor."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-frances-05",
+      "examSourceKey": "uerj-2014-exame-discursivo-frances",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que palavra francesa do trecho indica continuidade do raciocínio e que relação introduz?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "André Gide, La symphonie pastorale, diálogo do pastor com Amélie. Caderno oficial, páginas 11 e 12.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Uma conclusão lógica Que palavra francesa do trecho indica continuidade do raciocínio e que relação introduz?",
+      "answer": "“Donc”; conclusão.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 12,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma conclusão lógica",
+        "originalNumber": 5,
+        "edition": 2014,
+        "sourcePage": 12,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [11, 12],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma conclusão lógica",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O marcador apresenta a afirmação como consequência do que já foi pensado ou dito, e não como começo de assunto independente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-frances-06",
+      "examSourceKey": "uerj-2014-exame-discursivo-frances",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Transcreva a frase francesa que manifesta impaciência por falar com Amélie. Por que o pastor se sente tímido?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "André Gide, La symphonie pastorale, diálogo do pastor com Amélie. Caderno oficial, páginas 11 e 12.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 13.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=13",
+          "page": 13
+        }
+      ],
+      "searchText": "O desejo de falar com a mulher Transcreva a frase francesa que manifesta impaciência por falar com Amélie. Por que o pastor se sente tímido?",
+      "answer": "“Il me tardait de lui parler”. Era raro estar a sós com a esposa.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 13,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O desejo de falar com a mulher",
+        "originalNumber": 6,
+        "edition": 2014,
+        "sourcePage": 13,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [11, 12],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O desejo de falar com a mulher",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A expectativa de ter a conversa não elimina o embaraço gerado por uma intimidade pouco habitual."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-frances-07",
+      "examSourceKey": "uerj-2014-exame-discursivo-frances",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Traduza a forma destacada nas duas ocorrências, respeitando as diferenças entre os contextos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "André Gide, La symphonie pastorale, diálogo do pastor com Amélie. Caderno oficial, páginas 11 e 12.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 13.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=13",
+          "page": 13
+        }
+      ],
+      "searchText": "Um advérbio no contexto Traduza a forma destacada nas duas ocorrências, respeitando as diferenças entre os contextos.",
+      "answer": "Na primeira, “então”; na segunda, “naquele momento”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 13,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Um advérbio no contexto",
+        "originalNumber": 7,
+        "edition": 2014,
+        "sourcePage": 13,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [11, 12],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Um advérbio no contexto",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Determine se a ocorrência acompanha o encadeamento do relato ou aponta para um instante específico da situação recordada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-frances-08",
+      "examSourceKey": "uerj-2014-exame-discursivo-frances",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "De que o pastor se queixa e por que o tempo verbal destacado exprime uma possibilidade não realizada?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "André Gide, La symphonie pastorale, diálogo do pastor com Amélie. Caderno oficial, páginas 11 e 12.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 14.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=14",
+          "page": 14
+        }
+      ],
+      "searchText": "Uma censura a Amélie De que o pastor se queixa e por que o tempo verbal destacado exprime uma possibilidade não realizada?",
+      "answer": "Ele se queixa de que a esposa não o advertiu do amor de Jacques por Gertrude. A forma empregada representa o aviso como algo que poderia ter acontecido.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 14,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma censura a Amélie",
+        "originalNumber": 8,
+        "edition": 2014,
+        "sourcePage": 14,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [11, 12],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma censura a Amélie",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O comentário volta ao passado para avaliar uma conduta alternativa, em vez de afirmar que o aviso foi efetivamente dado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-frances-09",
+      "examSourceKey": "uerj-2014-exame-discursivo-frances",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais as duas ideias sobre o pastor contidas nas observações de Amélie?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "André Gide, La symphonie pastorale, diálogo do pastor com Amélie. Caderno oficial, páginas 11 e 12.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 14.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=14",
+          "page": 14
+        }
+      ],
+      "searchText": "O alcance da insinuação Quais as duas ideias sobre o pastor contidas nas observações de Amélie?",
+      "answer": "Ele não percebe muito do que se passa ao redor. Apesar da idade, não conhece sequer os próprios sentimentos.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 14,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O alcance da insinuação",
+        "originalNumber": 9,
+        "edition": 2014,
+        "sourcePage": 14,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [11, 12],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O alcance da insinuação",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O diálogo aproxima falha de percepção externa e falta de autoconhecimento. O comentário não trata apenas da idade ou do comportamento de Jacques."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-frances-10",
+      "examSourceKey": "uerj-2014-exame-discursivo-frances",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A quem se referem as formas pronominais assinaladas em cada trecho final?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "André Gide, La symphonie pastorale, diálogo do pastor com Amélie. Caderno oficial, páginas 11 e 12.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 15.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=15",
+          "page": 15
+        }
+      ],
+      "searchText": "Duas pessoas do discurso A quem se referem as formas pronominais assinaladas em cada trecho final?",
+      "answer": "No primeiro caso, às pessoas em geral; no segundo, a Amélie.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 15,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Duas pessoas do discurso",
+        "originalNumber": 10,
+        "edition": 2014,
+        "sourcePage": 15,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [11, 12],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas pessoas do discurso",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A referência genérica se distingue da referência recuperável na situação concreta de diálogo entre o pastor e a esposa."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Frances.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

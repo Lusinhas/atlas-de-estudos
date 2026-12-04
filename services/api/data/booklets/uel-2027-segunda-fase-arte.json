@@ -1,0 +1,355 @@
+{
+  "exam": {
+    "sourceKey": "uel-2027-segunda-fase-arte",
+    "institutionSlug": "uel",
+    "year": 2027,
+    "phase": "2ª fase",
+    "booklet": "Artes",
+    "title": "UEL · 2027 · 2ª fase · Artes",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjYyMzE0ZTQ2OWQ1NGU0NThjMDRlZDRlYjc4MDRlYjEwNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjYyMzE0ZTQ2OWQ1NGU0NThjMDRlZDRlYjc4MDRlYjEwNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+    "questionCount": 3,
+    "metadata": {
+      "totalOriginal": 3,
+      "questionCount": 3,
+      "includedNumbers": [1, 2, 3],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+      "sourceSha256": "2e46d78d97bf77a9e33c2221e89eaeaa5f50dee77d4fddce347334a6b1a581de",
+      "nativeCoverage": "Bloco disciplinar completo, com 3 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2027-segunda-fase-arte--1",
+      "examSourceKey": "uel-2027-segunda-fase-arte",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o texto e a produção escultórica de Conceição dos Bugres reproduzidos na questão."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Descreva dois traços do modernismo brasileiro."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Relacione dois traços da arte popular às obras da artista."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Modernismo e criação popular brasileira Considere o texto e a produção escultórica de Conceição dos Bugres reproduzidos na questão. Descreva dois traços do modernismo brasileiro. Relacione dois traços da arte popular às obras da artista.",
+      "answer": "A crítica à disciplina acadêmica abriu espaço à experimentação formal. A procura de uma arte ligada ao Brasil levou à releitura de culturas indígenas, afro-brasileiras e populares, muitas vezes em diálogo com vanguardas europeias. Conceição desenvolveu uma linguagem própria fora do ensino acadêmico e trabalhou com materiais e formas ligados a seu entorno, em pequenas figuras esculpidas. A recorrência dos motivos e a transmissão de saberes relacionam a obra à memória cultural local, sem anular a autoria individual.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjYyMzE0ZTQ2OWQ1NGU0NThjMDRlZDRlYjc4MDRlYjEwNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 1,
+      "metadata": {
+        "topic": "Modernismo e criação popular brasileira",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2027,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjYyMzE0ZTQ2OWQ1NGU0NThjMDRlZDRlYjc4MDRlYjEwNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Modernismo e criação popular brasileira",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A crítica à disciplina acadêmica abriu espaço à experimentação formal. A procura de uma arte ligada ao Brasil levou à releitura de culturas indígenas, afro-brasileiras e populares, muitas vezes em diálogo com vanguardas europeias."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Conceição desenvolveu uma linguagem própria fora do ensino acadêmico e trabalhou com materiais e formas ligados a seu entorno, em pequenas figuras esculpidas. A recorrência dos motivos e a transmissão de saberes relacionam a obra à memória cultural local, sem anular a autoria individual."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjYyMzE0ZTQ2OWQ1NGU0NThjMDRlZDRlYjc4MDRlYjEwNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2027-segunda-fase-arte--2",
+      "examSourceKey": "uel-2027-segunda-fase-arte",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observe a obra de Vik Muniz reproduzida na página 2, cujo título remete a Lampedusa."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em que contexto artístico ela se insere?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Descreva três características de sua realização como instalação."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Lampedusa e o espaço de instalação Observe a obra de Vik Muniz reproduzida na página 2, cujo título remete a Lampedusa. Em que contexto artístico ela se insere? Descreva três características de sua realização como instalação.",
+      "answer": "Na arte contemporânea, em que meios, materiais e lugares de circulação podem ser combinados conforme a proposta artística. A obra usa um objeto tridimensional em escala que interfere no espaço; a aparência de uma dobra de papel e o emprego de imagens de imprensa deslocam materiais e referências cotidianos; a relação com a travessia de migrantes transforma o lugar de exibição em espaço de reflexão sobre visibilidade, fronteiras e desigualdade.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjYyMzE0ZTQ2OWQ1NGU0NThjMDRlZDRlYjc4MDRlYjEwNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 2,
+      "metadata": {
+        "topic": "Lampedusa e o espaço de instalação",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2027,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjYyMzE0ZTQ2OWQ1NGU0NThjMDRlZDRlYjc4MDRlYjEwNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Lampedusa e o espaço de instalação",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na arte contemporânea, em que meios, materiais e lugares de circulação podem ser combinados conforme a proposta artística."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A obra usa um objeto tridimensional em escala que interfere no espaço; a aparência de uma dobra de papel e o emprego de imagens de imprensa deslocam materiais e referências cotidianos; a relação com a travessia de migrantes transforma o lugar de exibição em espaço de reflexão sobre visibilidade, fronteiras e desigualdade."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjYyMzE0ZTQ2OWQ1NGU0NThjMDRlZDRlYjc4MDRlYjEwNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2027-segunda-fase-arte--3",
+      "examSourceKey": "uel-2027-segunda-fase-arte",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a integração entre arte e tecnologia no contexto apresentado."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Situe-a no período artístico solicitado."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Cite e explique três características da arte digital."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Arte e meios digitais Considere a integração entre arte e tecnologia no contexto apresentado. Situe-a no período artístico solicitado. Cite e explique três características da arte digital.",
+      "answer": "A referência é a arte contemporânea, que amplia os meios de produção, circulação e recepção para incluir tecnologias digitais. Imagens e sons podem ser calculados, editados e recombinados em software. A interação por sensores ou comandos permite transformar a obra durante a recepção. A conexão em rede possibilita circulação e colaboração a distância, podendo alterar a ideia tradicional de objeto único e fixo.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjYyMzE0ZTQ2OWQ1NGU0NThjMDRlZDRlYjc4MDRlYjEwNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 3,
+      "metadata": {
+        "topic": "Arte e meios digitais",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2027,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjYyMzE0ZTQ2OWQ1NGU0NThjMDRlZDRlYjc4MDRlYjEwNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Arte e meios digitais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A referência é a arte contemporânea, que amplia os meios de produção, circulação e recepção para incluir tecnologias digitais."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Imagens e sons podem ser calculados, editados e recombinados em software. A interação por sensores ou comandos permite transformar a obra durante a recepção. A conexão em rede possibilita circulação e colaboração a distância, podendo alterar a ideia tradicional de objeto único e fixo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjYyMzE0ZTQ2OWQ1NGU0NThjMDRlZDRlYjc4MDRlYjEwNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=3",
+        "sourcePage": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+.lessonSequence {
+  grid-area: sequence;
+  position: sticky;
+  top: 1rem;
+  min-width: 0;
+  overflow: clip;
+  border: 1px solid #a7bddc;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 3px 0 #c1d1e8;
+}
+.lessonSequence h2 {
+  padding: 0.88rem 1rem;
+  background: #deebff;
+  border-bottom: 1px solid #c2d2e9;
+  color: #233b65;
+  font: 720 1.04rem / 1.4 var(--book-face);
+  letter-spacing: -0.02em;
+}
+.lessonSequence ol {
+  display: grid;
+  padding: 0;
+  list-style: none;
+  margin: 0;
+}
+.lessonSequence li + li {
+  border-block-start: 1px solid #d8e3f2;
+}
+.lessonStep {
+  display: grid;
+  gap: 0.32rem;
+  padding: 0.85rem 1rem;
+  color: #203b6b;
+  text-decoration: none;
+}
+.lessonStep small {
+  font: 620 0.85rem / 1.35 var(--book-face);
+  color: #476798;
+}
+.lessonStep strong {
+  font: 650 0.97rem / 1.45 var(--book-face);
+  letter-spacing: -0.012em;
+}
+.lessonStep:is(:hover, :focus-visible) {
+  background: transparent;
+}
+.lessonStep:is(:hover, :focus-visible) strong {
+  color: #254e89;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+.sequenceCourse {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 37px;
+  margin: 0.28rem 0.9rem 1rem;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid #a9bfdf;
+  border-radius: 8px;
+  color: #2d4d87;
+  background: #eef4ff;
+  box-shadow: 0 2px 0 #c0d0e7;
+  font: 650 0.89rem / 1.35 var(--book-face);
+  text-decoration: none;
+}
+.sequenceCourse:is(:hover, :focus-visible) {
+  background: #dfeaff;
+}
+.lessonSequence .lessonStep:focus-visible {
+  outline-offset: -3px;
+}

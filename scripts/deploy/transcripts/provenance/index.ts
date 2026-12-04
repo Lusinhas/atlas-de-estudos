@@ -1,0 +1,1 @@
+export { located } from "./document";

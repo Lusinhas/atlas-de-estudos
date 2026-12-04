@@ -1,0 +1,886 @@
+{
+  "exam": {
+    "sourceKey": "uem-2022-verao-lingua-espanhol",
+    "institutionSlug": "uem",
+    "year": 2022,
+    "phase": "Prova única",
+    "booklet": "Verão · Língua estrangeira · Espanhol",
+    "title": "UEM · Verão 2022 · Língua estrangeira · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "totalOriginal": 50,
+      "includedNumbers": [26, 27, 28, 29, 30],
+      "questionCount": 5,
+      "nativeCoverage": "Opção alternativa de língua estrangeira do mesmo caderno, números 26–30. São 5 questões próprias. As demais questões comuns são compartilhadas com a versão de referência.",
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito definitivo da CVU",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+      "sourceSha256": "e0a7e6be2b6fe70221d5377bb8ef0bc96a3e2e25f677a04755fb88136a797b2d",
+      "coverage": "Opção alternativa de língua estrangeira do mesmo caderno, números 26–30. São 5 questões próprias. As demais questões comuns são compartilhadas com a versão de referência.",
+      "courseExample": "Engenharia Química",
+      "courseManual": "https://www.vestibular.uem.br/manuais/manual_candidato_30.pdf#page=24",
+      "relatedExamSourceKey": "uem-2022-verao-matematica",
+      "language": "espanhol",
+      "alternativeTo": "ingles",
+      "sectionSize": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2022-verao-lingua-espanhol--26",
+      "examSourceKey": "uem-2022-verao-lingua-espanhol",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Lee la propuesta de las páginas 12–13 y distingue la actividad que se propone del relato usado como ejemplo. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El texto es en sí un cuento de hadas trasladado al presente."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Un resumen de Cenicienta serviría únicamente de tema para una conversación entre amigos."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se trataría de una guía de metodología para profesores de español."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La revista propone una actividad lúdica para niños durante las vacaciones."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La propuesta, adaptada de una revista, usa historias infantiles como base de una sugerencia de entretenimiento."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Recrear cuentos infantiles Lee la propuesta de las páginas 12–13 y distingue la actividad que se propone del relato usado como ejemplo. El texto es en sí un cuento de hadas trasladado al presente. Un resumen de Cenicienta serviría únicamente de tema para una conversación entre amigos. Se trataría de una guía de metodología para profesores de español. La revista propone una actividad lúdica para niños durante las vacaciones. La propuesta, adaptada de una revista, usa historias infantiles como base de una sugerencia de entretenimiento.",
+      "answer": "24 (08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 13,
+      "metadata": {
+        "originalNumber": 26,
+        "originalFormat": "Somatória",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Recrear cuentos infantiles",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. É um texto de revista que sugere uma atividade; a história adaptada é uma possibilidade do que a criança produzirá."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O exemplo ilustra a transformação de uma narrativa conhecida, não apenas uma conversa sobre seu resumo."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O destinatário e a finalidade são de entretenimento e criação com crianças, não de planejamento de aula de idioma."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O convite é imaginar e recriar histórias nesse período."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A familiaridade com os contos tradicionais permite modificar personagens, objetos e circunstâncias."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-lingua-espanhol--27",
+      "examSourceKey": "uem-2022-verao-lingua-espanhol",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use las indicaciones de las páginas 12–13. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Bolígrafo y papel, máquina de escribir u ordenador aparecen como posibles medios para escribir."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El texto trataría de etimología y de una unidad de cuidados para jóvenes."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La grabadora y las cintas permiten realizar oralmente la actualización de un cuento."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Contar historias no guardaría relación con la lengua ni con el manejo del idioma."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La propuesta atribuida a Homero Ventura Telo consiste en adaptar al presente del niño un relato conocido."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Materiales y objetivos de la actividad Use las indicaciones de las páginas 12–13. Bolígrafo y papel, máquina de escribir u ordenador aparecen como posibles medios para escribir. El texto trataría de etimología y de una unidad de cuidados para jóvenes. La grabadora y las cintas permiten realizar oralmente la actualización de un cuento. Contar historias no guardaría relación con la lengua ni con el manejo del idioma. La propuesta atribuida a Homero Ventura Telo consiste en adaptar al presente del niño un relato conocido.",
+      "answer": "21 (01 + 04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 13,
+      "metadata": {
+        "originalNumber": 27,
+        "originalFormat": "Somatória",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "04", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Materiales y objetivos de la actividad",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O texto apresenta recursos que viabilizam a versão escrita, sem exigir que se usem todos simultaneamente."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O eixo é criar uma nova versão de contos, não estudar a história das palavras ou um programa de cuidados."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A alternativa oral preserva a finalidade narrativa quando não se opta pela escrita."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Selecionar palavras, encadear acontecimentos e comunicar ao ouvinte são práticas de linguagem."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O texto convida a imaginar como seriam personagens e circunstâncias de uma história em outro tempo histórico."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-lingua-espanhol--28",
+      "examSourceKey": "uem-2022-verao-lingua-espanhol",
+      "number": 28,
+      "code": "28",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examina los ejemplos señalados en la página 13. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Hadas sería nombre masculino plural."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El sería artículo indefinido plural y un, artículo definido singular."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Tres, noventa y 2025 son cardinales; el último se escribe dos mil veinticinco."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "En arte divertido el sustantivo está en masculino singular y el adjetivo concuerda con él."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Sus en sus amigos es posesivo y remite a los amigos del niño que cuenta historias."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Artículos y concordancia Examina los ejemplos señalados en la página 13. Hadas sería nombre masculino plural. El sería artículo indefinido plural y un, artículo definido singular. Tres, noventa y 2025 son cardinales; el último se escribe dos mil veinticinco. En arte divertido el sustantivo está en masculino singular y el adjetivo concuerda con él. Sus en sus amigos es posesivo y remite a los amigos del niño que cuenta historias.",
+      "answer": "28 (04 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 13,
+      "metadata": {
+        "originalNumber": 28,
+        "originalFormat": "Somatória",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["04", "08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Artículos y concordancia",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. É feminino plural: las hadas. O uso singular de el hada diante de a tônico não torna masculino o nome."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. El é definido masculino singular; un é indefinido masculino singular."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Essas formas exprimem quantidades, não posições em uma sequência."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Nesse uso, arte seleciona a forma singular masculina divertido."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O determinante acompanha o nome plural e a referência ao possuidor vem do contexto."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-lingua-espanhol--29",
+      "examSourceKey": "uem-2022-verao-lingua-espanhol",
+      "number": 29,
+      "code": "29",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compara los significados en las líneas indicadas del texto. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Novelista designa a quien escribe novelas, narraciones extensas publicadas como libros."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Guionista escribiría instrucciones de dirección para automovilistas."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La lingüística estudia los fenómenos del lenguaje y el lingüista se ocupa de ese campo."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Tener inclinación por la escritura significa mostrar predisposición o interés por escribir."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Recrear historias conocidas equivaldría a creer que los cuentos infantiles son ciertos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Oficios y escritura Compara los significados en las líneas indicadas del texto. Novelista designa a quien escribe novelas, narraciones extensas publicadas como libros. Guionista escribiría instrucciones de dirección para automovilistas. La lingüística estudia los fenómenos del lenguaje y el lingüista se ocupa de ese campo. Tener inclinación por la escritura significa mostrar predisposición o interés por escribir. Recrear historias conocidas equivaldría a creer que los cuentos infantiles son ciertos.",
+      "answer": "13 (01 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 13,
+      "metadata": {
+        "originalNumber": 29,
+        "originalFormat": "Somatória",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "04", "08"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Oficios y escritura",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Em espanhol novela, nesse contexto, é o gênero de ficção em prosa, próximo de romance em português."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Guionista elabora roteiros, por exemplo para cinema ou televisão."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O nome de profissão e o da disciplina têm essa relação de sentido."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Não é uma inclinação física, mas uma tendência em relação a uma atividade."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Recrear significa elaborar ou criar de novo; creer diz respeito a acreditar."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-lingua-espanhol--30",
+      "examSourceKey": "uem-2022-verao-lingua-espanhol",
+      "number": 30,
+      "code": "30",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique os tempos, os modos e as pessoas dos exemplos espanhóis no trecho das páginas 12–13. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Intente y aproveche son formas de verbos en −ar compatibles con la tercera persona singular del presente de subjuntivo."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Actualizando es gerundio y actualicen es presente de subjuntivo de actualizar."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Puede vivir y haya mostrado serían tiempos compuestos de indicativo de vivir y mostrar."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quiere y sugiere serían formas regulares de tercera persona singular del presente de subjuntivo."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Estarías y podría son condicionales, respectivamente de segunda y tercera persona singular en los contextos indicados."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Formas e modos verbais Identifique os tempos, os modos e as pessoas dos exemplos espanhóis no trecho das páginas 12–13. Intente y aproveche son formas de verbos en −ar compatibles con la tercera persona singular del presente de subjuntivo. Actualizando es gerundio y actualicen es presente de subjuntivo de actualizar. Puede vivir y haya mostrado serían tiempos compuestos de indicativo de vivir y mostrar. Quiere y sugiere serían formas regulares de tercera persona singular del presente de subjuntivo. Estarías y podría son condicionales, respectivamente de segunda y tercera persona singular en los contextos indicados.",
+      "answer": "19 (01 + 02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 13,
+      "metadata": {
+        "originalNumber": 30,
+        "originalFormat": "Somatória",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Formas e modos verbais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Intentar e aprovechar são da primeira conjugação; as formas também aparecem em recomendações de tratamento formal."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O gerúndio termina em −ando, enquanto actualicen tem flexão plural e ajuste ortográfico de z para c."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O primeiro é construção modal com infinitivo. O segundo traz haya no subjuntivo, seguido de particípio."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. No contexto são indicativas, com ditongação no radical; os subjuntivos correspondentes são quiera e sugiera."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As terminações −ías e −ía permitem essa leitura de pessoa nas orações da prova."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

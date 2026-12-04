@@ -1,0 +1,75 @@
+.foldAction {
+  display: inline-grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0.44rem;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  min-block-size: 42px;
+  padding: 0.43rem 0.75rem;
+  box-sizing: border-box;
+  border: 1px solid #b6c8df;
+  border-radius: 8px;
+  color: #294a78;
+  background: #f6f9fd;
+  box-shadow: 0 2px 0 var(--fold-base, #bfcee1);
+  font: 645 0.93rem / 1.4 var(--text);
+  list-style: none;
+  cursor: pointer;
+}
+.foldAction::-webkit-details-marker {
+  display: none;
+}
+.foldAction:hover {
+  border-color: #8ca7cc;
+  background: #eaf1fb;
+}
+.foldAction:focus-visible {
+  outline: 2px solid #3b62a8;
+  outline-offset: 2px;
+}
+details[open]:not([data-folding="closing"]) > .foldAction,
+details[open]:not([data-folding="closing"]) > summary .foldAction {
+  --fold-base: #afc3df;
+  border-color: #9bb2d3;
+  background: #e8f0fc;
+  color: #244574;
+}
+.foldAction > .foldLabels {
+  display: grid;
+  min-inline-size: 0;
+  text-align: start;
+  white-space: nowrap;
+}
+.foldLabels > span {
+  grid-area: 1 / 1;
+}
+.lessonSolution > summary.foldAction {
+  --relief-base: 2px;
+  --relief-color: var(--fold-base, #b7c9df);
+  justify-content: start;
+  padding-inline: 0.65rem;
+  box-shadow: 0 calc(var(--relief-base) - var(--relief-offset)) 0 var(--relief-color);
+}
+.lessonSolution > .foldAction > .foldLabels {
+  overflow: clip;
+}
+.lessonSolution:not([open]) > summary .whenOpen,
+.lessonSolution[data-folding="closing"] > summary .whenOpen,
+.lessonSolution[open]:not([data-folding="closing"]) > summary .whenClosed {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .foldAction {
+    transition:
+      background-color 160ms ease,
+      border-color 160ms ease;
+  }
+}
+
+@media (max-width: 20em) {
+  .foldAction > .foldLabels {
+    white-space: normal;
+  }
+}

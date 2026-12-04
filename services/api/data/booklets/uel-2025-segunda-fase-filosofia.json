@@ -1,0 +1,228 @@
+{
+  "exam": {
+    "sourceKey": "uel-2025-segunda-fase-filosofia",
+    "institutionSlug": "uel",
+    "year": 2025,
+    "phase": "2ª fase",
+    "booklet": "Filosofia",
+    "title": "UEL · 2025 · 2ª fase · Filosofia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNDhlNzlmOWM5ZTg5OGI3NmQwYTU3NmU1MmJlY2VhYzE5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNDhlNzlmOWM5ZTg5OGI3NmQwYTU3NmU1MmJlY2VhYzE5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "questionCount": 3,
+    "metadata": {
+      "totalOriginal": 3,
+      "questionCount": 3,
+      "includedNumbers": [1, 2, 3],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+      "sourceSha256": "72af267fef9f991344a4458c919b86ad8c3ecab50e82f09bcf4526b58579ac4a",
+      "nativeCoverage": "Bloco disciplinar completo, com 3 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2025-segunda-fase-filosofia--1",
+      "examSourceKey": "uel-2025-segunda-fase-filosofia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que Descartes leva a dúvida até as hipóteses do Deus enganador e do gênio maligno na primeira Meditação?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Engano e dúvida radical em Descartes Por que Descartes leva a dúvida até as hipóteses do Deus enganador e do gênio maligno na primeira Meditação?",
+      "answer": "Ele busca uma certeza que não dependa sequer das crenças mais firmes. O erro dos sentidos e o sonho já abalam a experiência; imaginar um poder que o engana até quando calcula estende a dúvida às evidências intelectuais. O gênio maligno mantém deliberadamente ativa essa suspensão. Não são teses sobre a existência real desses seres, mas instrumentos de um método que procura o indubitável.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNDhlNzlmOWM5ZTg5OGI3NmQwYTU3NmU1MmJlY2VhYzE5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 1,
+      "metadata": {
+        "topic": "Engano e dúvida radical em Descartes",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2025,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNDhlNzlmOWM5ZTg5OGI3NmQwYTU3NmU1MmJlY2VhYzE5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Engano e dúvida radical em Descartes",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ele busca uma certeza que não dependa sequer das crenças mais firmes. O erro dos sentidos e o sonho já abalam a experiência; imaginar um poder que o engana até quando calcula estende a dúvida às evidências intelectuais. O gênio maligno mantém deliberadamente ativa essa suspensão. Não são teses sobre a existência real desses seres, mas instrumentos de um método que procura o indubitável."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNDhlNzlmOWM5ZTg5OGI3NmQwYTU3NmU1MmJlY2VhYzE5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2025-segunda-fase-filosofia--2",
+      "examSourceKey": "uel-2025-segunda-fase-filosofia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual a importância de um critério de demarcação para distinguir, segundo Popper, investigações empíricas de sistemas que parecem científicos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ciência e pseudociência em Popper Qual a importância de um critério de demarcação para distinguir, segundo Popper, investigações empíricas de sistemas que parecem científicos?",
+      "answer": "Uma teoria científica faz afirmações que podem entrar em conflito com observações possíveis. Se todo resultado é reinterpretado para preservar a teoria, falta um teste capaz de expô-la ao erro. O critério é a falseabilidade e não o número de exemplos favoráveis; ele distingue modos de investigação, não declara verdade definitiva para tudo o que é científico.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNDhlNzlmOWM5ZTg5OGI3NmQwYTU3NmU1MmJlY2VhYzE5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 2,
+      "metadata": {
+        "topic": "Ciência e pseudociência em Popper",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2025,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNDhlNzlmOWM5ZTg5OGI3NmQwYTU3NmU1MmJlY2VhYzE5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ciência e pseudociência em Popper",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma teoria científica faz afirmações que podem entrar em conflito com observações possíveis. Se todo resultado é reinterpretado para preservar a teoria, falta um teste capaz de expô-la ao erro. O critério é a falseabilidade e não o número de exemplos favoráveis; ele distingue modos de investigação, não declara verdade definitiva para tudo o que é científico."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNDhlNzlmOWM5ZTg5OGI3NmQwYTU3NmU1MmJlY2VhYzE5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2025-segunda-fase-filosofia--3",
+      "examSourceKey": "uel-2025-segunda-fase-filosofia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base na passagem de A República, explique a arte como mimese e o problema de conhecimento que ela apresenta."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O pintor e o carpinteiro em Platão Com base na passagem de A República, explique a arte como mimese e o problema de conhecimento que ela apresenta.",
+      "answer": "O pintor pode produzir a aparência de um carpinteiro ou de seu trabalho sem saber exercer o ofício. Na hierarquia platônica, o objeto sensível já é uma realização imperfeita do modelo inteligível e a pintura imita o modo como ele aparece. Essa distância explica a desconfiança de Platão diante de imagens que convencem sem oferecer conhecimento do que representam.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNDhlNzlmOWM5ZTg5OGI3NmQwYTU3NmU1MmJlY2VhYzE5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 3,
+      "metadata": {
+        "topic": "O pintor e o carpinteiro em Platão",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2025,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNDhlNzlmOWM5ZTg5OGI3NmQwYTU3NmU1MmJlY2VhYzE5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O pintor e o carpinteiro em Platão",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O pintor pode produzir a aparência de um carpinteiro ou de seu trabalho sem saber exercer o ofício. Na hierarquia platônica, o objeto sensível já é uma realização imperfeita do modelo inteligível e a pintura imita o modo como ele aparece. Essa distância explica a desconfiança de Platão diante de imagens que convencem sem oferecer conhecimento do que representam."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNDhlNzlmOWM5ZTg5OGI3NmQwYTU3NmU1MmJlY2VhYzE5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=3",
+        "sourcePage": 3
+      }
+    }
+  ]
+}

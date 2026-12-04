@@ -1,0 +1,794 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2024-exame-discursivo-lingua-portuguesa",
+    "institutionSlug": "uerj",
+    "year": 2024,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UERJ 2024 · Exame Discursivo · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "coverage": "Língua Portuguesa e Literaturas, seção integral (questões 01–10), páginas 3–14 do PDF.",
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+      "sectionPages": [3, 14],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2024-discursivo-lingua-portuguesa-01",
+      "examSourceKey": "uerj-2024-exame-discursivo-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quem são os dois narradores e que função cada um exerce na organização de Coração, cabeça e estômago?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Camilo Castelo Branco, Coração, cabeça e estômago (1862). Preâmbulo. Trecho na página 3 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "Duas vozes no romance Quem são os dois narradores e que função cada um exerce na organização de Coração, cabeça e estômago?",
+      "answer": "Silvestre da Silva conta a própria vida nos manuscritos. Camilo Castelo Branco, figurado como editor, organiza os escritos, participa de episódios e assume a narração em algumas passagens.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Duas vozes no romance",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 1,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourceSupportPages": [3],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Duas vozes no romance",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Observe os níveis narrativos. O relato deixado por Silvestre chega ao público por outra voz, que o ordena e também comenta sua história."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-lingua-portuguesa-02",
+      "examSourceKey": "uerj-2024-exame-discursivo-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare a fala sobre o vocabulário do filósofo no preâmbulo com a versão sem o auxiliar dever. O que muda no sentido?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Camilo Castelo Branco, Coração, cabeça e estômago (1862). Preâmbulo. Trecho na página 3 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "Prescrição e constatação Compare a fala sobre o vocabulário do filósofo no preâmbulo com a versão sem o auxiliar dever. O que muda no sentido?",
+      "answer": "Com dever, a frase prescreve como o filósofo deve empregar a palavra morte. Sem o auxiliar, declara o que ele faz.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Prescrição e constatação",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 2,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourceSupportPages": [3],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Prescrição e constatação",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A negação permanece nas duas versões. O que muda é a modalidade: de uma orientação sobre o procedimento adequado para uma afirmação sobre um hábito."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-lingua-portuguesa-03",
+      "examSourceKey": "uerj-2024-exame-discursivo-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que palavra do comentário sobre a lápide indica que o narrador rejeita a morte de Silvestre como fim absoluto? Reescreva o trecho introduzido por posto que com uma locução equivalente."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Camilo Castelo Branco, Coração, cabeça e estômago (1862). Preâmbulo. Trecho na página 3 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "Metamorfose e concessão Que palavra do comentário sobre a lápide indica que o narrador rejeita a morte de Silvestre como fim absoluto? Reescreva o trecho introduzido por posto que com uma locução equivalente.",
+      "answer": "A palavra é “mentira”. Uma reescrita é “embora os parentes teimem em lhe ter uma lousa sobre o chão”.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Metamorfose e concessão",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 3,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourceSupportPages": [3],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Metamorfose e concessão",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao chamar de mentira o que afirma o túmulo, o narrador sustenta a tese da metamorfose. A insistência da família cria uma ressalva que não invalida essa tese; embora também expressa esse valor."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-lingua-portuguesa-04",
+      "examSourceKey": "uerj-2024-exame-discursivo-lingua-portuguesa",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O que deixação significa na passagem sobre os bens terrenos? Como a palavra é formada?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Camilo Castelo Branco, Coração, cabeça e estômago (1862). Preâmbulo. Trecho na página 3 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "Uma palavra para o legado O que deixação significa na passagem sobre os bens terrenos? Como a palavra é formada?",
+      "answer": "É o ato de deixar bens em herança. A palavra se forma por derivação sufixal.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Uma palavra para o legado",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 4,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourceSupportPages": [3],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Uma palavra para o legado",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O contexto dos credores delimita qual espécie de ato de deixar está em jogo. A terminação -ção forma um substantivo que nomeia a ação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-lingua-portuguesa-05",
+      "examSourceKey": "uerj-2024-exame-discursivo-lingua-portuguesa",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que distinção os credores fazem entre papéis e papelada? O que a aceitação dessa distinção pelo editor sugere sobre o romance de Silvestre?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Camilo Castelo Branco, Coração, cabeça e estômago (1862). Preâmbulo. Trecho na página 3 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "Papéis de crédito e manuscritos Que distinção os credores fazem entre papéis e papelada? O que a aceitação dessa distinção pelo editor sugere sobre o romance de Silvestre?",
+      "answer": "Papéis seriam documentos comerciais com valor de crédito; papelada, em tom depreciativo, seriam os escritos literários. O editor adota uma designação que diminui o valor do romance.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Papéis de crédito e manuscritos",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 5,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourceSupportPages": [3],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Papéis de crédito e manuscritos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os credores perdem o interesse ao descobrir que os manuscritos não podem satisfazer a dívida. A mudança de termo transfere essa desvalorização financeira para um julgamento sobre o texto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-lingua-portuguesa-06",
+      "examSourceKey": "uerj-2024-exame-discursivo-lingua-portuguesa",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione o volume menor de Cabeça e o maior de Estômago com a caracterização de Silvestre ao longo do romance."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Camilo Castelo Branco, Coração, cabeça e estômago (1862). Preâmbulo. Trecho na página 3 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "A espessura dos volumes Relacione o volume menor de Cabeça e o maior de Estômago com a caracterização de Silvestre ao longo do romance.",
+      "answer": "A escassez da parte dedicada à cabeça ironiza a inteligência e os feitos intelectuais de Silvestre. O estômago, mais volumoso, figura a entrega aos prazeres da mesa depois das frustrações do amor e do pensamento.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "A espessura dos volumes",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 6,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourceSupportPages": [3],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "A espessura dos volumes",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A medida física dos manuscritos converte-se em comentário sobre o peso de cada dimensão na trajetória da personagem."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-lingua-portuguesa-07",
+      "examSourceKey": "uerj-2024-exame-discursivo-lingua-portuguesa",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No início de Coração, como a experiência de Silvestre põe em questão a idealização amorosa? Que expressão o pronome em passei-o retoma e que efeito sua posição produz?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Camilo Castelo Branco, Coração, cabeça e estômago (1862). Parte I, Coração. Trecho na página 10 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "A educação amorosa No início de Coração, como a experiência de Silvestre põe em questão a idealização amorosa? Que expressão o pronome em passei-o retoma e que efeito sua posição produz?",
+      "answer": "O narrador ama sucessivamente várias mulheres, contrariando o ideal de um amor único e eterno. O pronome retoma “o meu noviciado de amor”, antecipado e depois retomado para dar relevo à fase amorosa.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "A educação amorosa",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 7,
+        "sourcePage": 10,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourceSupportPages": [10],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "A educação amorosa",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A oração poderia pôr o objeto após o verbo. Deslocá-lo para a abertura e recuperá-lo pelo pronome cria ênfase, enquanto a multiplicação imediata das paixões revela sua volubilidade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-lingua-portuguesa-08",
+      "examSourceKey": "uerj-2024-exame-discursivo-lingua-portuguesa",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No fragmento sobre o afastamento de Silvestre, que informação anterior é retomada por de lá e por nesta carta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Camilo Castelo Branco, Coração, cabeça e estômago (1862). Comentário do editor. Trecho na página 12 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf#page=12",
+          "page": 12
+        }
+      ],
+      "searchText": "Progressão e retomada No fragmento sobre o afastamento de Silvestre, que informação anterior é retomada por de lá e por nesta carta?",
+      "answer": "De lá recupera a província para a qual ele se retirou. Nesta carta retoma a correspondência já introduzida por “me escreveu”.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Progressão e retomada",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 8,
+        "sourcePage": 12,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourceSupportPages": [12],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Progressão e retomada",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O leitor carrega de um período para o outro primeiro uma referência espacial e depois um ato de comunicação, agora nomeado pelo documento produzido."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-lingua-portuguesa-09",
+      "examSourceKey": "uerj-2024-exame-discursivo-lingua-portuguesa",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na descrição da doença, copie a palavra que assinala consequência e o grupo que nomeia o efeito sofrido por Silvestre."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Camilo Castelo Branco, Coração, cabeça e estômago (1862). Comentário do editor. Trecho na página 12 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf#page=12",
+          "page": 12
+        }
+      ],
+      "searchText": "Consequência expressa no léxico Na descrição da doença, copie a palavra que assinala consequência e o grupo que nomeia o efeito sofrido por Silvestre.",
+      "answer": "“Resultante”; “todos os sintomas de caquexia”.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf",
+      "page": 13,
+      "metadata": {
+        "topic": "Consequência expressa no léxico",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 9,
+        "sourcePage": 13,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourceSupportPages": [12],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Consequência expressa no léxico",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O termo resultante liga o quadro observado à imobilidade e ao desgaste digestivo apresentados como suas causas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-lingua-portuguesa-10",
+      "examSourceKey": "uerj-2024-exame-discursivo-lingua-portuguesa",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que ironia encerra a apreciação do soneto de Silvestre? Como os dois-pontos contribuem para ela?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Camilo Castelo Branco, Coração, cabeça e estômago (1862). O editor ao respeitável público. Trecho na página 11 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf#page=11",
+          "page": 11
+        }
+      ],
+      "searchText": "O elogio ao último soneto Que ironia encerra a apreciação do soneto de Silvestre? Como os dois-pontos contribuem para ela?",
+      "answer": "O mérito atribuído ao soneto é apenas ser o último, o que sugere má qualidade. Os dois-pontos suspendem o elogio e criam expectativa de uma virtude que o complemento desfaz.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL.pdf",
+      "page": 14,
+      "metadata": {
+        "topic": "O elogio ao último soneto",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 10,
+        "sourcePage": 14,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourceSupportPages": [11],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "O elogio ao último soneto",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Leia a frase em duas etapas. A abertura parece anunciar uma apreciação positiva; a explicação após a pausa faz do fim da produção o único motivo de satisfação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/LPL_1.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

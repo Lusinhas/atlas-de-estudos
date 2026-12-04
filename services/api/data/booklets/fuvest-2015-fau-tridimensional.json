@@ -1,0 +1,162 @@
+{
+  "exam": {
+    "sourceKey": "fuvest-2015-fau-tridimensional",
+    "institutionSlug": "fuvest",
+    "year": 2015,
+    "phase": "Habilidades específicas",
+    "booklet": "FAU · Tridimensional",
+    "title": "Fuvest · 2015 · FAU · Tridimensional",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Tridimensional_2015.pdf",
+    "answerUrl": null,
+    "questionCount": 2,
+    "metadata": {
+      "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+      "wholeOnly": false,
+      "totalOriginal": 2,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "pageCount": 2,
+      "questionCount": 2
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "fuvest-2015-fau-tridimensional--1",
+      "examSourceKey": "fuvest-2015-fau-tridimensional",
+      "number": 1,
+      "code": "Modelo",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir de um dos conceitos expressos por Gaston Bachelard na passagem indicada no caderno, construa uma composição tridimensional com o papel branco. Explore as propriedades do material e use o cartão apenas como base."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Abrigo, curva e ângulo A partir de um dos conceitos expressos por Gaston Bachelard na passagem indicada no caderno, construa uma composição tridimensional com o papel branco. Explore as propriedades do material e use o cartão apenas como base.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Tridimensional_2015.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "originalLabel": "Modelo",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Abrigo, curva e ângulo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolhendo a ideia de acolhimento, faça uma curva de papel que envolva uma cavidade sem fechá-la. Um segundo plano, dobrado em ângulo mais agudo, pode orientar o acesso para a face aberta. O contraste entre a entrada estreita e o espaço interno arredondado traduz a relação proposta pelo texto em uma experiência espacial."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "fuvest-2015-fau-tridimensional--2",
+      "examSourceKey": "fuvest-2015-fau-tridimensional",
+      "number": 2,
+      "code": "Desenhos",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe em grafite, na folha A3 de resposta, o volume que construiu. Omita marcas acidentais da montagem e use tantas vistas quanto sejam necessárias."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Registrar o modelo e seus espaços Desenhe em grafite, na folha A3 de resposta, o volume que construiu. Omita marcas acidentais da montagem e use tantas vistas quanto sejam necessárias.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Tridimensional_2015.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "originalLabel": "Desenhos",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Registrar o modelo e seus espaços",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha uma vista que permita enxergar o interior da curva e outra que mostre a dobra angular. Identifique a mesma extremidade de papel em ambas para conservar proporções. Uma gradação contínua pode descrever a curvatura. A passagem abrupta entre dois valores indica o vinco."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

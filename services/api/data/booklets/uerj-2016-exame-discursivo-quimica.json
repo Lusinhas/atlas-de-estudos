@@ -1,0 +1,786 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2016-exame-discursivo-quimica",
+    "institutionSlug": "uerj",
+    "year": 2016,
+    "phase": "2ª fase",
+    "booklet": "Química",
+    "kind": "vestibular",
+    "title": "UERJ 2016 · Exame Discursivo · Química",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Caderno integral de Química, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2016-discursivo-quimica-01",
+      "examSourceKey": "uerj-2016-exame-discursivo-quimica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nomeie CO₂, indique a geometria de SO₂, a fórmula do óxido neutro e o símbolo do elemento do grupo 15 presente na mistura."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mistura com CO₂, CO, SO₂, N₂ e O₂. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Óxidos em gases residuais Nomeie CO₂, indique a geometria de SO₂, a fórmula do óxido neutro e o símbolo do elemento do grupo 15 presente na mistura.",
+      "answer": "Dióxido de carbono, geometria angular, CO e N, respectivamente.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Óxidos em gases residuais",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Óxidos em gases residuais",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O par isolado do enxofre torna SO₂ angular. O monóxido de carbono se classifica como óxido neutro. N₂ é formado por nitrogênio, elemento do grupo 15."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-quimica-02",
+      "examSourceKey": "uerj-2016-exame-discursivo-quimica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Represente a reação completa do HCl com essa base e nomeie o produto iônico."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O ácido fornece um próton por molécula e a base, hidróxido de bário, tem duas hidroxilas por unidade. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Neutralização total Represente a reação completa do HCl com essa base e nomeie o produto iônico.",
+      "answer": "2 HCl + Ba(OH)₂ → BaCl₂ + 2 H₂O. O sal é o cloreto de bário.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Neutralização total",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Neutralização total",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada uma das duas hidroxilas requer um H⁺. Dois Cl⁻ compensam a carga de Ba²⁺."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-quimica-03",
+      "examSourceKey": "uerj-2016-exame-discursivo-quimica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para um consumo de 408 kg de H₂S, que massa de FeS se forma no rendimento teórico? Identifique o elemento oxidado e o agente oxidante."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O balanço da remoção de sulfeto relaciona 3 H₂S a 2 FeS, além de enxofre elementar. O ferro do óxido inicial está no estado +3. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Remoção de sulfeto em tratamento industrial Para um consumo de 408 kg de H₂S, que massa de FeS se forma no rendimento teórico? Identifique o elemento oxidado e o agente oxidante.",
+      "answer": "704 kg. O elemento oxidado é S e o agente oxidante é o óxido de ferro(III), Fe₂O₃.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Remoção de sulfeto em tratamento industrial",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Remoção de sulfeto em tratamento industrial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Três mols de H₂S pesam 102 g e dois de FeS pesam 176 g. Multiplique 408 por 176/102. Parte do S passa de −2 a zero e o Fe recebe elétrons."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-quimica-04",
+      "examSourceKey": "uerj-2016-exame-discursivo-quimica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escreva a equação com a amina de maior caráter básico no modelo da questão. Dê duas estruturas de aminas primárias lineares isômeras do produto."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "No esquema R–Br + R′–NH₂ → R–NH–R′ + HBr, consideram-se bromoetano, metilamina e etilamina. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Aminas de mesma fórmula molecular Escreva a equação com a amina de maior caráter básico no modelo da questão. Dê duas estruturas de aminas primárias lineares isômeras do produto.",
+      "answer": "CH₃CH₂Br + H₂NCH₂CH₃ → CH₃CH₂NHCH₂CH₃ + HBr. Os isômeros são CH₃CH₂CH₂CH₂NH₂ e CH₃CH(NH₂)CH₂CH₃.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Aminas de mesma fórmula molecular",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Aminas de mesma fórmula molecular",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O grupo etila exerce efeito doador sobre o nitrogênio. A dietilamina formada contém quatro carbonos. A posição de NH₂ ao longo da cadeia linear distingue as duas aminas primárias."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-quimica-05",
+      "examSourceKey": "uerj-2016-exame-discursivo-quimica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual isomeria espacial ocorre em cada molécula? Nomeie as funções dos grupos com oxigênio ligados diretamente aos anéis."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Fórmulas de shogaol e gingerol com grupos fenólico e metóxi no anel. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Grupos funcionais do gengibre Qual isomeria espacial ocorre em cada molécula? Nomeie as funções dos grupos com oxigênio ligados diretamente aos anéis.",
+      "answer": "Geométrica no shogaol e óptica no gingerol. As funções ligadas aos anéis são fenol e éter.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Grupos funcionais do gengibre",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Grupos funcionais do gengibre",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A dupla do shogaol possui substituintes diferentes em cada extremidade. O gingerol apresenta um carbono assimétrico ligado a OH."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-quimica-06",
+      "examSourceKey": "uerj-2016-exame-discursivo-quimica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escreva as estruturas de A e B e classifique o mecanismo da primeira reação."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Na sequência, o but-2-eno recebe HCl e o composto A sofre substituição pelo grupo hidroxila para gerar B. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Adição e substituição no buteno Escreva as estruturas de A e B e classifique o mecanismo da primeira reação.",
+      "answer": "A = CH₃–CHCl–CH₂–CH₃ e B = CH₃–CH(OH)–CH₂–CH₃. A primeira etapa é adição eletrofílica.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Adição e substituição no buteno",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Adição e substituição no buteno",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O próton reage com a ligação dupla do alceno simétrico. Na segunda transformação, o grupo OH ocupa a posição anteriormente ligada ao cloro."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-quimica-07",
+      "examSourceKey": "uerj-2016-exame-discursivo-quimica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual a ordem global e qual dos mecanismos está de acordo com os dados?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Dobrar isoladamente [HBr] ou [NO₂] dobra v. No mecanismo I, HBr e NO₂ aparecem juntos na etapa lenta. No II, a etapa lenta requer duas moléculas de HBr. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Cinética e mecanismo Qual a ordem global e qual dos mecanismos está de acordo com os dados?",
+      "answer": "Segunda ordem global. O mecanismo I é compatível com v = k[HBr][NO₂].",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Cinética e mecanismo",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "composição artística com critérios",
+            "cálculo ou transformação"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cinética e mecanismo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada concentração contribui com expoente um. Se a etapa lenta fosse a do mecanismo II, a velocidade dependeria do quadrado de [HBr] e esse comportamento não foi observado."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-quimica-08",
+      "examSourceKey": "uerj-2016-exame-discursivo-quimica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine a energia absorvida na decomposição de 1 L de solução 0,005 mol/L e o NOX do carbono em CH₂O."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Ácido glioxílico → metanal + CO₂. Energias em kJ/mol: C–C 348, C=O 744, C–H 413, C–O 357 e O–H 462. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Entalpia por energias de ligação Determine a energia absorvida na decomposição de 1 L de solução 0,005 mol/L e o NOX do carbono em CH₂O.",
+      "answer": "0,050 kJ e NOX zero.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Entalpia por energias de ligação",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Entalpia por energias de ligação",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das ligações dos reagentes é 3068 kJ/mol e a dos produtos é 3058. A diferença de 10 kJ/mol corresponde a 0,050 kJ para 0,005 mol. Em CH₂O, as contribuições de H e O se cancelam."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-quimica-09",
+      "examSourceKey": "uerj-2016-exame-discursivo-quimica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha o par do tampão, calcule o pH da solução adicional e escreva a reação que limita a elevação do pH após a mistura."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Estão disponíveis HCl, NaCl, NH₄Cl, NaOH e amônia em água, representada como NH₄OH. A solução adicional de Ca(OH)₂ é 0,005 mol/L a 25 °C. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Ação do tampão Escolha o par do tampão, calcule o pH da solução adicional e escreva a reação que limita a elevação do pH após a mistura.",
+      "answer": "NH₄Cl e amônia aquosa. A base adicionada tem pH 12. A reação é NH₄⁺ + OH⁻ → NH₃ + H₂O.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Ação do tampão",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ação do tampão",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada Ca(OH)₂ libera dois OH⁻, dando 0,010 mol/L e pOH 2. O íon amônio do tampão consome a pequena quantidade de base adicionada."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-quimica-10",
+      "examSourceKey": "uerj-2016-exame-discursivo-quimica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Calcule a ddp padrão e a massa do metal consumido no ânodo da pilha."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Os potenciais de Zn²⁺/Zn e Cu²⁺/Cu são −0,76 e +0,34 V. A célula alimenta a deposição de toda a prata em 500 mL de AgNO₃ 0,010 mol/L. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Pilha de Daniell e deposição de prata Calcule a ddp padrão e a massa do metal consumido no ânodo da pilha.",
+      "answer": "1,10 V e aproximadamente 0,164 g de zinco.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Quimica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Pilha de Daniell e deposição de prata",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pilha de Daniell e deposição de prata",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Há 0,0050 mol de Ag⁺, que requerem 0,0050 mol de elétrons. Um mol de Zn libera dois mols de elétrons, logo são consumidos 0,0025 mol de Zn. A ddp é 0,34 − (−0,76)."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Quimica.pdf"
+      }
+    }
+  ]
+}

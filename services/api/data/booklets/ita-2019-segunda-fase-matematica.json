@@ -1,0 +1,737 @@
+{
+  "exam": {
+    "sourceKey": "ita-2019-segunda-fase-matematica",
+    "institutionSlug": "ita",
+    "year": 2019,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "ITA 2019 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2019_2f.pdf",
+    "answerUrl": null,
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+      "coverage": "Conjunto integral de questões do PDF independente de Matemática publicado no acervo de segunda fase do ITA.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ita-2019-segunda-fase-matematica--1",
+      "examSourceKey": "ita-2019-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As cúbicas x³ + ax² + 18 e x³ + bx + 12 têm duas raízes em comum. Encontre os parâmetros reais a e b e as raízes compartilhadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Duas raízes compartilhadas As cúbicas x³ + ax² + 18 e x³ + bx + 12 têm duas raízes em comum. Encontre os parâmetros reais a e b e as raízes compartilhadas. ",
+      "answer": "a = 1; b = 2; raízes 1 + i√5 e 1 − i√5.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2019_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "da2be8b3d3e8ef8820d138e22e87758cb7a292ab60ad9f88926d2d4ff61b4243",
+            "skill": "Duas raízes compartilhadas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Sejam S e P a soma e o produto das duas raízes. A terceira raiz da segunda cúbica é −S, logo SP = 12. A terceira da primeira é −18/P. Como o coeficiente de x na primeira é zero, P − 18S/P = 0."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Assim P³ = 216, P = 6 e S = 2. Como o fator comum das duas cúbicas reais é quadrático real (elas são distintas e o máximo divisor comum tem grau dois), S e P são reais. As terceiras raízes são −3 e −2. As relações de Viète dão a = 1 e b = 6 − 4 = 2. Resolvendo t² − 2t + 6 = 0 vêm as raízes comuns."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Duas raízes compartilhadas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2019-segunda-fase-matematica--2",
+      "examSourceKey": "ita-2019-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Resolva em radianos a equação sen⁶x + cos⁶x = 7/12."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Sextas potências de seno e cosseno Resolva em radianos a equação sen⁶x + cos⁶x = 7/12. ",
+      "answer": "x = kπ/2 ± (1/2)arcsen(√5/3), k inteiro.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2019_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e90a86a01680440da2965ef63a522926f11da2258616df9072d223342ce434ad",
+            "skill": "Sextas potências de seno e cosseno"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para u = sen²x e v = cos²x, a soma de cubos é (u + v)³ − 3uv(u + v) = 1 − 3uv. Da equação, uv = 5/36."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Então sen²(2x) = 4uv = 5/9. A periodicidade do seno ao quadrado permite escrever 2x = kπ ± arcsen(√5/3)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Sextas potências de seno e cosseno",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2019-segunda-fase-matematica--3",
+      "examSourceKey": "ita-2019-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No plano complexo, determine o ponto de menor argumento no disco |z − 25i| ≤ 15, tomando o argumento principal."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Menor argumento em um disco No plano complexo, determine o ponto de menor argumento no disco |z − 25i| ≤ 15, tomando o argumento principal. ",
+      "answer": "z = 12 + 16i.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2019_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "9062de076b1052a91bc649b0dcc9ce29f1bcec2033279b6c61d5087e21914c94",
+            "skill": "Menor argumento em um disco"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O disco fica no semiplano superior. O semieixo a partir da origem com menor ângulo que o encontra é a tangente pelo lado direito. O triângulo formado pela origem, pelo centro e pelo ponto de tangência tem hipotenusa 25 e cateto radial 15."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O segmento tangente mede √(25² − 15²) = 20. Seu ângulo com a vertical tem seno 15/25 = 3/5 e cosseno 4/5. As coordenadas do ponto são 20·(3/5, 4/5)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Menor argumento em um disco",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2019-segunda-fase-matematica--4",
+      "examSourceKey": "ita-2019-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em 1 ≤ x ≤ 64, maximize (log₂x)⁴ + 12(log₂x)² log₂(8/x)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Extremo de uma expressão logarítmica Em 1 ≤ x ≤ 64, maximize (log₂x)⁴ + 12(log₂x)² log₂(8/x). ",
+      "answer": "Máximo 81, atingido em x = 8.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2019_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c8d8bed223a885be5b4c88f9f3c15cd33494effb5105d5cfc63997bc1abeb730",
+            "skill": "Extremo de uma expressão logarítmica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escreva t = log₂x. O domínio vira [0, 6] e a expressão é t⁴ + 12t²(3 − t) = [t(6 − t)]²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nesse intervalo t(6 − t) = 9 − (t − 3)² está entre 0 e 9. O maior quadrado é 81, com t = 3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Extremo de uma expressão logarítmica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2019-segunda-fase-matematica--5",
+      "examSourceKey": "ita-2019-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "F é o foco da parábola (y − 5)² = 4(x − 7). A e B são os focos da elipse (x − 4)²/9 + (y − 2)²/8 = 1. Determine o lugar dos pontos P onde a área de ABP é o dobro de PF."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área de triângulo como condição geométrica F é o foco da parábola (y − 5)² = 4(x − 7). A e B são os focos da elipse (x − 4)²/9 + (y − 2)²/8 = 1. Determine o lugar dos pontos P onde a área de ABP é o dobro de PF. ",
+      "answer": "Elipse (x − 8)²/3 + (y − 6)²/4 = 1.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2019_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "58bd0198a17c56a77b2676ff695b2e458cb43555428dc9a991bae70d592eb241",
+            "skill": "Área de triângulo como condição geométrica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na parábola, F = (8, 5). Para a elipse dada, a distância focal em relação ao centro é √(9 − 8) = 1; os focos são (3, 2) e (5, 2). Com base de comprimento 2, a área de ABP é |y − 2|."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Imponha |y − 2| = 2√[(x − 8)² + (y − 5)²]. Os lados são não negativos; elevar ao quadrado e completar quadrados fornece 4(x − 8)² + 3(y − 6)² = 12."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Área de triângulo como condição geométrica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2019-segunda-fase-matematica--6",
+      "examSourceKey": "ita-2019-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Os reais a < b < c formam uma PA. As somas dos senos desses três ângulos e dos respectivos cossenos valem zero. Qual a menor razão positiva possível?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Três ângulos em progressão Os reais a < b < c formam uma PA. As somas dos senos desses três ângulos e dos respectivos cossenos valem zero. Qual a menor razão positiva possível? ",
+      "answer": "2π/3.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2019_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "31adc8c3c754d4098d335656369575bd6ed53d6d30578b933c72c99c8cd1e26f",
+            "skill": "Três ângulos em progressão"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se a razão é d, a soma complexa vale exp(ib)[exp(−id) + 1 + exp(id)]. As condições anulam simultaneamente suas partes real e imaginária."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como exp(ib) não se anula, 1 + 2 cos d = 0. O primeiro d positivo com cosseno −1/2 é 2π/3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Três ângulos em progressão",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2019-segunda-fase-matematica--7",
+      "examSourceKey": "ita-2019-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um inteiro de seis dígitos começa por 2. Levar esse 2 ao último lugar, mantendo a ordem dos outros cinco dígitos, triplica o número. Qual é o inteiro?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Rotação do algarismo inicial Um inteiro de seis dígitos começa por 2. Levar esse 2 ao último lugar, mantendo a ordem dos outros cinco dígitos, triplica o número. Qual é o inteiro? ",
+      "answer": "285.714.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2019_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "92b64ebdd6129f818c6e00947a84d7590bff68e592119a8e80c8186caa2d67c4",
+            "skill": "Rotação do algarismo inicial"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se s é o valor dos cinco dígitos finais, o inteiro é 200.000 + s e a rotação é 10s + 2. De 10s + 2 = 3(200.000 + s) sai s = 85.714. A rotação produz 857.142."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Rotação do algarismo inicial",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2019-segunda-fase-matematica--8",
+      "examSourceKey": "ita-2019-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um cone reto de altura h e um cilindro reto têm bases de raio comum. O cone possui metade do volume do cilindro e as duas áreas laterais coincidem. Determine o raio da esfera inscrita no cone."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Esfera inscrita no cone Um cone reto de altura h e um cilindro reto têm bases de raio comum. O cone possui metade do volume do cilindro e as duas áreas laterais coincidem. Determine o raio da esfera inscrita no cone. ",
+      "answer": "h√7/(4 + √7).",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2019_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 8,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "5348052a69b43c00e66254561202ea512f4321b7b76e18f5af8dc47acf8652d6",
+            "skill": "Esfera inscrita no cone"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se H é a altura do cilindro e R o raio comum, a equação dos volumes dá H = 2h/3. Igualar πRg a 2πRH dá geratriz g = 4h/3. De R² = g² − h² vem R = h√7/3."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na secção axial do cone, o raio inscrito é a área do triângulo dividida pelo semiperímetro: r = Rh/(R + g). Substitua R e g."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Esfera inscrita no cone",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2019-segunda-fase-matematica--9",
+      "examSourceKey": "ita-2019-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um triângulo ABC valem sen(A + B) = sen(A − C) = 4/5. Encontre sen B."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ângulos de um triângulo Em um triângulo ABC valem sen(A + B) = sen(A − C) = 4/5. Encontre sen B. ",
+      "answer": "44/125.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2019_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "38b420270a44dea1aaa3ca99ab7c354ce21a6b75128ebf538b5ed9d28d58467a",
+            "skill": "Ângulos de um triângulo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como A + B = π − C, obtemos sen C = 4/5. A igualdade sen(A − C) = sen C dá A = 2C ou A = π, módulo 2π; somente a primeira é possível para ângulos internos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Assim B = π − 3C. A identidade sen 3C = 3 sen C − 4 sen³C fornece 12/5 − 256/125 = 44/125."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Ângulos de um triângulo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2019-segunda-fase-matematica--10",
+      "examSourceKey": "ita-2019-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Três inteiros distintos são sorteados uniformemente de 1 a 30. Qual a probabilidade de sua soma ser divisível por 3?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Soma múltipla de três Três inteiros distintos são sorteados uniformemente de 1 a 30. Qual a probabilidade de sua soma ser divisível por 3? ",
+      "answer": "68/203.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2019_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "db601659d455c077f3e55c0b9d72c56c7c44c9a09d66245b5ecaf60eef7d5eb0",
+            "skill": "Soma múltipla de três"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As três classes de resto têm 10 elementos cada. A soma tem resto zero quando os três restos são iguais ou quando cada classe aparece uma vez."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Contando os trios sem ordem, há 3·C(10,3) + 10³ = 1.360 casos favoráveis entre C(30,3) = 4.060. Reduza a fração."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Soma múltipla de três",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

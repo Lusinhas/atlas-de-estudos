@@ -1,0 +1,462 @@
+{
+  "exam": {
+    "sourceKey": "uel-2024-segunda-fase-historia",
+    "institutionSlug": "uel",
+    "year": 2024,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "title": "UEL · 2024 · 2ª fase · História",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+      "sourceSha256": "b1218527ec09a72ccdfc0fc36391c8fd3a48aec0b5a27ac3de44e717b55d2695",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2024-segunda-fase-historia--1",
+      "examSourceKey": "uel-2024-segunda-fase-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A reportagem questiona a realização em Madri da final de uma competição chamada Libertadores da América."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique o argumento de que a escolha da cidade contrariaria a memória dos libertadores."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Compare a organização política do Brasil e de países hispano-americanos depois da independência no século XIX."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Independências e memória da Libertadores A reportagem questiona a realização em Madri da final de uma competição chamada Libertadores da América. Explique o argumento de que a escolha da cidade contrariaria a memória dos libertadores. Compare a organização política do Brasil e de países hispano-americanos depois da independência no século XIX.",
+      "answer": "O nome homenageia quem participou da ruptura com a dominação colonial espanhola. Disputar a final na capital da antiga metrópole é apresentado simbolicamente como contradição com essa homenagem; essa é uma interpretação política da escolha da sede. O Brasil manteve forma monárquica, dinastia ligada à coroa portuguesa e grande parte da unidade territorial, além da escravidão. Na maior parte da antiga América espanhola formaram-se diferentes repúblicas, com conflitos sobre centralização e ritmos diversos de abolição. Não houve um único percurso hispano-americano.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Independências e memória da Libertadores",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2024,
+        "sourcePage": 1,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Independências e memória da Libertadores",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O nome homenageia quem participou da ruptura com a dominação colonial espanhola. Disputar a final na capital da antiga metrópole é apresentado simbolicamente como contradição com essa homenagem; essa é uma interpretação política da escolha da sede."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O Brasil manteve forma monárquica, dinastia ligada à coroa portuguesa e grande parte da unidade territorial, além da escravidão. Na maior parte da antiga América espanhola formaram-se diferentes repúblicas, com conflitos sobre centralização e ritmos diversos de abolição. Não houve um único percurso hispano-americano."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2024-segunda-fase-historia--2",
+      "examSourceKey": "uel-2024-segunda-fase-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o mapa das alianças europeias em 1955."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Cite três países do Leste Europeu que assinaram o pacto com a URSS."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique a finalidade do pacto e sua dissolução."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O Pacto de Varsóvia na Guerra Fria Considere o mapa das alianças europeias em 1955. Cite três países do Leste Europeu que assinaram o pacto com a URSS. Explique a finalidade do pacto e sua dissolução.",
+      "answer": "Polônia, Hungria e Tchecoslováquia são três exemplos de signatários originais. O pacto organizava aliança e assistência militar entre governos do bloco soviético no contexto da rivalidade com a OTAN e da incorporação da Alemanha Ocidental a essa organização. As transformações políticas no Leste Europeu e o fim da hegemonia soviética esvaziaram a aliança, dissolvida em 1991.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "O Pacto de Varsóvia na Guerra Fria",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2024,
+        "sourcePage": 3,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O Pacto de Varsóvia na Guerra Fria",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Polônia, Hungria e Tchecoslováquia são três exemplos de signatários originais."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O pacto organizava aliança e assistência militar entre governos do bloco soviético no contexto da rivalidade com a OTAN e da incorporação da Alemanha Ocidental a essa organização. As transformações políticas no Leste Europeu e o fim da hegemonia soviética esvaziaram a aliança, dissolvida em 1991."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2024-segunda-fase-historia--3",
+      "examSourceKey": "uel-2024-segunda-fase-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare os dois textos da questão sobre a disciplina temporal imposta aos trabalhadores."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que processo histórico é descrito no primeiro e qual foi um de seus efeitos?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Aponte uma mudança e uma permanência ao comparar os contextos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tempo de trabalho da fábrica à plataforma Compare os dois textos da questão sobre a disciplina temporal imposta aos trabalhadores. Que processo histórico é descrito no primeiro e qual foi um de seus efeitos? Aponte uma mudança e uma permanência ao comparar os contextos.",
+      "answer": "O primeiro remete à Revolução Industrial e à fábrica, onde relógio, horários e supervisão subordinam o tempo do trabalhador ao ritmo da produção. Limites legais de jornada e organização sindical foram conquistas posteriores. Mesmo assim, o motorista de aplicativo do segundo texto enfrenta jornada prolongada e pressão por produtividade. Mudam a forma de contratação e os meios de controle, mas a disputa pela duração e o ritmo do trabalho permanece.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 5,
+      "metadata": {
+        "topic": "Tempo de trabalho da fábrica à plataforma",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2024,
+        "sourcePage": 5,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tempo de trabalho da fábrica à plataforma",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O primeiro remete à Revolução Industrial e à fábrica, onde relógio, horários e supervisão subordinam o tempo do trabalhador ao ritmo da produção."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Limites legais de jornada e organização sindical foram conquistas posteriores. Mesmo assim, o motorista de aplicativo do segundo texto enfrenta jornada prolongada e pressão por produtividade. Mudam a forma de contratação e os meios de controle, mas a disputa pela duração e o ritmo do trabalho permanece."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=6",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "uel-2024-segunda-fase-historia--4",
+      "examSourceKey": "uel-2024-segunda-fase-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia os quadrinhos de Marjane Satrapi e o texto da prova."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique e caracterize a revolução referida."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Por que o uso do hijab pode ser imposto em certos países? Diferencie imposição e prática religiosa voluntária."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Persépolis e a Revolução Iraniana Leia os quadrinhos de Marjane Satrapi e o texto da prova. Identifique e caracterize a revolução referida. Por que o uso do hijab pode ser imposto em certos países? Diferencie imposição e prática religiosa voluntária.",
+      "answer": "A Revolução Iraniana de 1979 derrubou o xá e levou à constituição de uma República Islâmica em que o clero xiita, sob Khomeini, ganhou poder central. Antigas alianças externas foram revistas e a nova ordem passou a regulamentar condutas cotidianas. Em certos regimes uma interpretação religiosa torna-se norma estatal para a aparência feminina; a imposição pode expressar controle social e um projeto político. As práticas variam entre sociedades e mulheres: uso por convicção pessoal não se confunde com obrigação legal.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 7,
+      "metadata": {
+        "topic": "Persépolis e a Revolução Iraniana",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2024,
+        "sourcePage": 7,
+        "answerSourcePage": 8,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=8",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Persépolis e a Revolução Iraniana",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A Revolução Iraniana de 1979 derrubou o xá e levou à constituição de uma República Islâmica em que o clero xiita, sob Khomeini, ganhou poder central. Antigas alianças externas foram revistas e a nova ordem passou a regulamentar condutas cotidianas."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em certos regimes uma interpretação religiosa torna-se norma estatal para a aparência feminina; a imposição pode expressar controle social e um projeto político. As práticas variam entre sociedades e mulheres: uso por convicção pessoal não se confunde com obrigação legal."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=8",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

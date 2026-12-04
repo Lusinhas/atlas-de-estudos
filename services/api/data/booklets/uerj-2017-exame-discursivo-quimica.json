@@ -1,0 +1,709 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2017-exame-discursivo-quimica",
+    "institutionSlug": "uerj",
+    "year": 2017,
+    "phase": "2ª fase",
+    "booklet": "Química",
+    "kind": "vestibular",
+    "title": "UERJ 2017 · Exame Discursivo · Química",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf",
+    "questionCount": 9,
+    "metadata": {
+      "questionCount": 9,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Cobertura parcial do caderno original de dez questões.",
+      "includedNumbers": [1, 2, 3, 4, 5, 6, 7, 9, 10],
+      "nativeCoverage": "Questões 1, 2, 3, 4, 5, 6, 7, 9, 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2017-discursivo-quimica-01",
+      "examSourceKey": "uerj-2017-exame-discursivo-quimica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Entre os metais, indique o símbolo daquele de maior massa atômica e o nome do elemento do grupo 14. Represente o cátion divalente do menor metal do grupo 11 considerado e o cloreto do metal da medalha de prata."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Ouro, prata e bronze nas medalhas. O bronze inclui cobre e estanho. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Metais de medalhas Entre os metais, indique o símbolo daquele de maior massa atômica e o nome do elemento do grupo 14. Represente o cátion divalente do menor metal do grupo 11 considerado e o cloreto do metal da medalha de prata.",
+      "answer": "Au, estanho, Cu²⁺ e AgCl.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Metais de medalhas",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2017,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Metais de medalhas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O estanho pertence ao grupo do carbono. Entre Cu, Ag e Au, o cobre ocupa a posição mais alta no grupo. Prata monovalente e cloreto se combinam 1:1."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-quimica-02",
+      "examSourceKey": "uerj-2017-exame-discursivo-quimica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escreva a fórmula e identifique a função inorgânica, o NOX do magnésio e a natureza da ligação C–O."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pó de carbonato de magnésio utilizado nas mãos de atletas. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Carbonato na ginástica Escreva a fórmula e identifique a função inorgânica, o NOX do magnésio e a natureza da ligação C–O.",
+      "answer": "MgCO₃, sal, magnésio +2 e ligação covalente entre C e O.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Carbonato na ginástica",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2017,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Carbonato na ginástica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Há uma interação iônica entre magnésio e carbonato. Dentro do ânion poliatômico, carbono e oxigênio compartilham elétrons."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-quimica-03",
+      "examSourceKey": "uerj-2017-exame-discursivo-quimica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nomeie as funções dos grupos ligados a carbonos alifáticos. Quantos carbonos terciários há no salbutamol e quantos enantiômeros apresenta a terbutalina?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Estruturas de salbutamol e terbutalina na prancha da questão. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Grupos funcionais e assimetria Nomeie as funções dos grupos ligados a carbonos alifáticos. Quantos carbonos terciários há no salbutamol e quantos enantiômeros apresenta a terbutalina?",
+      "answer": "Álcool e amina. Três carbonos terciários no salbutamol e dois enantiômeros da terbutalina.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Grupos funcionais e assimetria",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2017,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Grupos funcionais e assimetria",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Conte como terciário o carbono ligado a outros três carbonos, inclusive os do anel que satisfazem o critério. Um único centro assimétrico na terbutalina permite duas configurações."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-quimica-04",
+      "examSourceKey": "uerj-2017-exame-discursivo-quimica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Represente a sequência de mudanças no anel para formar o isômero meta e indique os outros dois isômeros de posição do produto."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O alvo estrutural é o derivado de benzeno com Cl e NO₂ em relação meta. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Direcionamento na substituição aromática Represente a sequência de mudanças no anel para formar o isômero meta e indique os outros dois isômeros de posição do produto.",
+      "answer": "A ordem estrutural é C₆H₆ → C₆H₅NO₂ → 1-Cl-3-NO₂-C₆H₄. Os demais isômeros apresentam substituintes 1,2 e 1,4.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Direcionamento na substituição aromática",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2017,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Direcionamento na substituição aromática",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O grupo nitro orienta a próxima substituição para a posição meta. O cloro como primeiro substituinte orientaria preferencialmente para outras posições."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-quimica-05",
+      "examSourceKey": "uerj-2017-exame-discursivo-quimica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que cor se prevê ao adicionar KNO₃ a solo neutro? Qual aditivo favorece o azul? Nomeie o óxido e escreva sua reação com água."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "No modelo das hortênsias, solo ácido dá flores azuis e solo neutro, vermelhas. Aditivos: NaHCO₃, CaO, Al₂(SO₄)₃ e KNO₃. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Hidrólise de sais e pH Que cor se prevê ao adicionar KNO₃ a solo neutro? Qual aditivo favorece o azul? Nomeie o óxido e escreva sua reação com água.",
+      "answer": "Vermelha. Al₂(SO₄)₃ favorece a acidificação. O óxido de cálcio reage segundo CaO + H₂O → Ca(OH)₂.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Hidrólise de sais e pH",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2017,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Hidrólise de sais e pH",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "K⁺ e NO₃⁻ praticamente não alteram o pH por hidrólise. O cátion alumínio hidratado favorece a liberação de H⁺, enquanto CaO origina uma base."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-quimica-06",
+      "examSourceKey": "uerj-2017-exame-discursivo-quimica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escreva a reação de cloreto de bário com ácido sulfúrico e calcule a solubilidade molar do precipitado em água pura."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O sulfato de bário tem Kps = 1 × 10⁻¹⁰ a 25 °C. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Precipitação e solubilidade Escreva a reação de cloreto de bário com ácido sulfúrico e calcule a solubilidade molar do precipitado em água pura.",
+      "answer": "BaCl₂(aq) + H₂SO₄(aq) → BaSO₄(s) + 2 HCl(aq). A solubilidade é 1 × 10⁻⁵ mol/L.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Precipitação e solubilidade",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2017,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Precipitação e solubilidade",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para cada mol dissolvido formam-se um mol de Ba²⁺ e um mol de SO₄²⁻. Assim Kps = s²."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-quimica-07",
+      "examSourceKey": "uerj-2017-exame-discursivo-quimica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para 27 g de alumínio, qual energia requer a rota termoquímica e qual carga exige a redução eletrolítica de Al³⁺, a rendimento integral?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "As etapas termoquímicas dadas têm −460 e +820 kJ por conjunto que produz 2 mol de Al. Use F = 96 500 C/mol. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Energia e carga na produção de alumínio Para 27 g de alumínio, qual energia requer a rota termoquímica e qual carga exige a redução eletrolítica de Al³⁺, a rendimento integral?",
+      "answer": "180 kJ e 289 500 C.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Energia e carga na produção de alumínio",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2017,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Energia e carga na produção de alumínio",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As etapas somam +360 kJ para 54 g. Na eletrólise, um mol de Al³⁺ recebe três mols de elétrons. Triplique a constante de Faraday."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-quimica-09",
+      "examSourceKey": "uerj-2017-exame-discursivo-quimica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Complete o balanço nuclear, encontre a meia-vida e escreva a fórmula do hidróxido de berquélio(II)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "A curva de Bk-249 diminui de 100% para 50% em 300 dias. A transformação nuclear do enunciado soma Bk-249 e Ca-48 e emite três nêutrons. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Leitura de gráfico de meia-vida Complete o balanço nuclear, encontre a meia-vida e escreva a fórmula do hidróxido de berquélio(II).",
+      "answer": "²⁴⁹₉₇Bk + ⁴⁸₂₀Ca → ²⁹⁴₁₁₇Ts + 3 ¹₀n. Meia-vida: 300 dias. Hidróxido: Bk(OH)₂.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Leitura de gráfico de meia-vida",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2017,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Leitura de gráfico de meia-vida",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma dos números atômicos é 117, elemento designado Uus na nomenclatura provisória da prova. Subtraindo os três nêutrons da massa total, restam 294 unidades."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-quimica-10",
+      "examSourceKey": "uerj-2017-exame-discursivo-quimica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Calcule a concentração de álcool consumida em B, nomeie o produto e classifique a transformação. Represente também o produto de A."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O propan-1-ol forma um produto no reator A e outro em B. Em B, a formação de água chega a 36 g/L. Em A, duas moléculas de álcool fornecem um éter. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Desidratação de um álcool Calcule a concentração de álcool consumida em B, nomeie o produto e classifique a transformação. Represente também o produto de A.",
+      "answer": "120 g/L. Em B forma-se propeno por eliminação, ou desidratação intramolecular. Em A forma-se CH₃CH₂CH₂–O–CH₂CH₂CH₃.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Quimica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Desidratação de um álcool",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2017,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Desidratação de um álcool",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em B cada mol de álcool fornece um mol de H₂O. O valor de 36 g/L equivale a dois mols por litro. A 60 g/mol isso corresponde a 120 g/L de propan-1-ol."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Quimica.pdf"
+      }
+    }
+  ]
+}

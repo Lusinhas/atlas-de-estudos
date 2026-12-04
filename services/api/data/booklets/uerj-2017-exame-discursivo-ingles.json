@@ -1,0 +1,847 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2017-exame-discursivo-ingles",
+    "institutionSlug": "uerj",
+    "year": 2017,
+    "phase": "2ª fase",
+    "booklet": "Inglês",
+    "title": "UERJ 2017 · Exame Discursivo · Inglês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Questões 01–10 da prova específica de Inglês (integral).",
+      "sectionPages": [16, 22],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2017-discursivo-ingles-01",
+      "examSourceKey": "uerj-2017-exame-discursivo-ingles",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que Harry passou a viver com a família Dursley? Dê dois nomes e indique o parentesco com ele."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "J. K. Rowling, Harry Potter and the Sorcerer’s Stone. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 1 e trechos destacados, página 17.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=17",
+          "page": 17
+        }
+      ],
+      "searchText": "Quem criou Harry? Por que Harry passou a viver com a família Dursley? Dê dois nomes e indique o parentesco com ele.",
+      "answer": "Segundo o relato que recebeu, os pais haviam morrido num acidente. Vernon é seu tio e Petunia, sua tia.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 17,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Quem criou Harry?",
+        "originalNumber": 1,
+        "edition": 2017,
+        "sourcePage": 17,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Quem criou Harry?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A resposta reconstitui a versão apresentada à criança no excerto e as relações da casa em que cresceu."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-ingles-02",
+      "examSourceKey": "uerj-2017-exame-discursivo-ingles",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Transcreva a frase inglesa que explica por que os colegas não enfrentavam o grupo de Dudley e dê duas características atribuídas ao menino."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "J. K. Rowling, Harry Potter and the Sorcerer’s Stone. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 17.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=17",
+          "page": 17
+        }
+      ],
+      "searchText": "O poder de Dudley Transcreva a frase inglesa que explica por que os colegas não enfrentavam o grupo de Dudley e dê duas características atribuídas ao menino.",
+      "answer": "“Nobody liked to disagree with Dudley’s gang”. Dudley é descrito como o maior e o mais estúpido do grupo.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 17,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O poder de Dudley",
+        "originalNumber": 2,
+        "edition": 2017,
+        "sourcePage": 17,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O poder de Dudley",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A relação entre tamanho, intimidação e silêncio dos colegas ajuda a entender a posição de Dudley."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-ingles-03",
+      "examSourceKey": "uerj-2017-exame-discursivo-ingles",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que mudança representa uma perspectiva de alívio para Harry? Traduza a expressão idiomática destacada."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "J. K. Rowling, Harry Potter and the Sorcerer’s Stone. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 18.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=18",
+          "page": 18
+        }
+      ],
+      "searchText": "A luz que Harry enxerga Que mudança representa uma perspectiva de alívio para Harry? Traduza a expressão idiomática destacada.",
+      "answer": "Ele começaria numa nova escola, separando-se de Dudley. A expressão corresponde a uma luz no fim do túnel.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 18,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A luz que Harry enxerga",
+        "originalNumber": 3,
+        "edition": 2017,
+        "sourcePage": 18,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A luz que Harry enxerga",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O alívio não está em atravessar um túnel real: depois de anos difíceis, Harry vê uma saída para a convivência forçada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-ingles-04",
+      "examSourceKey": "uerj-2017-exame-discursivo-ingles",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que função tem o marcador destacado e como as duas escolas são apresentadas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "J. K. Rowling, Harry Potter and the Sorcerer’s Stone. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 18.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=18",
+          "page": 18
+        }
+      ],
+      "searchText": "O contraste entre as escolas Que função tem o marcador destacado e como as duas escolas são apresentadas?",
+      "answer": "Introduz contraste. Smeltings é uma escola particular e tradicional; Stonewall High é a escola pública local.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 18,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O contraste entre as escolas",
+        "originalNumber": 4,
+        "edition": 2017,
+        "sourcePage": 18,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O contraste entre as escolas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A oposição institucional também evidencia a diferença de tratamento entre os dois meninos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-ingles-05",
+      "examSourceKey": "uerj-2017-exame-discursivo-ingles",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A que humilhação dos novos alunos Dudley se refere e que proposta faz a Harry?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "J. K. Rowling, Harry Potter and the Sorcerer’s Stone. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 5 e trechos destacados, página 19.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=19",
+          "page": 19
+        }
+      ],
+      "searchText": "A ameaça de um trote A que humilhação dos novos alunos Dudley se refere e que proposta faz a Harry?",
+      "answer": "Fala de enfiar a cabeça de calouros no vaso sanitário e ameaça usar Harry para encenar o trote.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 19,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A ameaça de um trote",
+        "originalNumber": 5,
+        "edition": 2017,
+        "sourcePage": 19,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A ameaça de um trote",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A fala é apresentada na narrativa como intimidação, em continuidade com a maneira como Dudley trata Harry."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-ingles-06",
+      "examSourceKey": "uerj-2017-exame-discursivo-ingles",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que sentimento Petunia mostra em relação ao uniforme de Dudley e o que prepara para Harry?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "J. K. Rowling, Harry Potter and the Sorcerer’s Stone. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 19.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=19",
+          "page": 19
+        }
+      ],
+      "searchText": "Dois uniformes Que sentimento Petunia mostra em relação ao uniforme de Dudley e o que prepara para Harry?",
+      "answer": "Orgulho pelo filho. Para Harry, tinge peças já usadas de Dudley, que servirão como uniforme na nova escola.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 19,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Dois uniformes",
+        "originalNumber": 6,
+        "edition": 2017,
+        "sourcePage": 19,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Dois uniformes",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Comparar a compra ou exibição de um traje com o reaproveitamento do outro revela o tratamento desigual."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-ingles-07",
+      "examSourceKey": "uerj-2017-exame-discursivo-ingles",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que informação inicia a conversa entre Calvin e o pai? Identifique o referente de we no primeiro e no último quadro."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Bill Watterson, tira sobre Calvin, seu pai e a escola. Caderno oficial, página 20.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=20",
+          "page": 20,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Quem está incluído em we? Que informação inicia a conversa entre Calvin e o pai? Identifique o referente de we no primeiro e no último quadro.",
+      "answer": "As notas do boletim. No primeiro, we corresponde aos pais de Calvin; no último, a Calvin e seus colegas.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 20,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Quem está incluído em we?",
+        "originalNumber": 7,
+        "edition": 2017,
+        "sourcePage": 20,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [20],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Quem está incluído em we?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira pessoa plural não tem referente fixo: o grupo depende de quem toma a palavra em cada balão."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-ingles-08",
+      "examSourceKey": "uerj-2017-exame-discursivo-ingles",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que dúvida o pai pretende esclarecer e que frase inglesa do texto é recuperada pelo auxiliar do?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Bill Watterson, tira sobre Calvin, seu pai e a escola. Caderno oficial, página 20.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=20",
+          "page": 20,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 21.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=21",
+          "page": 21
+        }
+      ],
+      "searchText": "O auxiliar do Que dúvida o pai pretende esclarecer e que frase inglesa do texto é recuperada pelo auxiliar do?",
+      "answer": "Quer saber por que Calvin não gosta da escola. A frase recuperada é “You like to read and you like to learn”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 21,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O auxiliar do",
+        "originalNumber": 8,
+        "edition": 2017,
+        "sourcePage": 21,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [20],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O auxiliar do",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O auxiliar evita repetir os dois predicados já enunciados, que ao pai parecem incompatíveis com a atitude diante da escola."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-ingles-09",
+      "examSourceKey": "uerj-2017-exame-discursivo-ingles",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual função de I mean na fala do pai e que duas palavras inglesas reforçam seu argumento?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Bill Watterson, tira sobre Calvin, seu pai e a escola. Caderno oficial, página 20.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=20",
+          "page": 20,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 21.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=21",
+          "page": 21
+        }
+      ],
+      "searchText": "A ênfase nos livros Qual função de I mean na fala do pai e que duas palavras inglesas reforçam seu argumento?",
+      "answer": "Introduz um esclarecimento. As palavras são every e ever.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 21,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A ênfase nos livros",
+        "originalNumber": 9,
+        "edition": 2017,
+        "sourcePage": 21,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [20],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A ênfase nos livros",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O exemplo dos muitos livros de dinossauros ilustra a disposição real de Calvin para ler. Os dois intensificadores ampliam o alcance do exemplo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-ingles-10",
+      "examSourceKey": "uerj-2017-exame-discursivo-ingles",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que esclarecimento dá ao pai e que crítica à escola fica implícita na resposta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Bill Watterson, tira sobre Calvin, seu pai e a escola. Caderno oficial, página 20.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=20",
+          "page": 20,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 22.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf#page=22",
+          "page": 22
+        }
+      ],
+      "searchText": "O interesse de Calvin Que esclarecimento dá ao pai e que crítica à escola fica implícita na resposta?",
+      "answer": "Não se lê sobre dinossauros na escola. A tira questiona um ensino que desconsidera os interesses dos estudantes.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 22,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O interesse de Calvin",
+        "originalNumber": 10,
+        "edition": 2017,
+        "sourcePage": 22,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [20],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O interesse de Calvin",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A contradição aparente desaparece quando se distingue a vontade de aprender de Calvin do conteúdo que lhe é oferecido."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

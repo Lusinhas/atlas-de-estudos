@@ -1,0 +1,689 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2026-qualificacao-2-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2026,
+    "phase": "1ª fase",
+    "booklet": "2º Exame de Qualificação · Espanhol",
+    "title": "UERJ · 2026 · 2º Exame de Qualificação · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/262/Gabarito_VESTIBULAR.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "questionCount": 5,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15994",
+      "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/54.pdf",
+      "qualificationExam": 2,
+      "language": "espanhol",
+      "languageRange": [23, 27],
+      "includedNumbers": [23, 24, 25, 26, 27],
+      "sectionSize": 5,
+      "nativeCoverage": "Questões presentes: 23, 24, 25, 26, 27.",
+      "relatedExamSourceKey": "uerj-2026-qualificacao-2-ingles",
+      "alternativeTo": "ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2026-qualificacao-2-espanhol-23",
+      "examSourceKey": "uerj-2026-qualificacao-2-espanhol",
+      "number": 23,
+      "code": "23",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "El título del artículo pregunta por la utilidad de la filosofía y anuncia que Eilenberger contesta. ¿Qué recurso emplea?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 23. Caderno da UERJ, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "crítica objetiva"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "cuestión retórica"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "refutación implícita"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "explicación modalizada"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf",
+      "page": 13,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "El título del artículo pregunta por la utilidad de la filosofía y anuncia que Eilenberger contesta. ¿Qué recurso emplea?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 23,
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15994",
+        "sourcePage": 13,
+        "sourceSupportPages": [12, 13],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/262/Gabarito_VESTIBULAR.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/54.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O próprio texto encaminha a resposta. A interrogação organiza a exposição e convida o leitor a acompanhar o argumento."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/262/Gabarito_VESTIBULAR.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-qualificacao-2-espanhol-24",
+      "examSourceKey": "uerj-2026-qualificacao-2-espanhol",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "En las dos expresiones entre comillas señaladas en la p. 13, ¿para qué sirven respectivamente las comillas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 24. Caderno da UERJ, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ironizar y nombrar."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Enfatizar e ironizar."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Citar y enfatizar."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Nombrar y citar."
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf",
+      "page": 13,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "En las dos expresiones entre comillas señaladas en la p. 13, ¿para qué sirven respectivamente las comillas?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 24,
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15994",
+        "sourcePage": 13,
+        "sourceSupportPages": [12, 13],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/262/Gabarito_VESTIBULAR.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/54.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "dificil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/54.pdf",
+          "sourcePage": 26,
+          "percentCorrect": 14.91,
+          "sourceSha256": "5a25398f8a2cfb32840936ff2f62c9d354df667f5ec2c9220b952841738ed747"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No primeiro caso, delimitam a denominação de uma obra. No segundo, reproduzem uma expressão atribuída a outra voz."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/262/Gabarito_VESTIBULAR.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-qualificacao-2-espanhol-25",
+      "examSourceKey": "uerj-2026-qualificacao-2-espanhol",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Cuál de las formulaciones presenta una obligación o necesidad, y no solo posesión o descripción?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 25. Caderno da UERJ, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Todos tenemos una filosofía."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Tenemos que saber dónde está."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Tenemos una conversación."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La vida que tenemos es insostenible."
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf",
+      "page": 13,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "¿Cuál de las formulaciones presenta una obligación o necesidad, y no solo posesión o descripción?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 25,
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15994",
+        "sourcePage": 13,
+        "sourceSupportPages": [12, 13],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/262/Gabarito_VESTIBULAR.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/54.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "dificil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/54.pdf",
+          "sourcePage": 27,
+          "percentCorrect": 24.75,
+          "sourceSha256": "5a25398f8a2cfb32840936ff2f62c9d354df667f5ec2c9220b952841738ed747"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tener que seguido de infinitivo exprime necessidade e dá valor prescritivo ao enunciado."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/262/Gabarito_VESTIBULAR.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-qualificacao-2-espanhol-26",
+      "examSourceKey": "uerj-2026-qualificacao-2-espanhol",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué hace la frase sobre vivir mejor al final del desarrollo anterior?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 26. Caderno da UERJ, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "introducir conclusión"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "presentar oposición"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "señalar reformulación"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "contradecir información"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf",
+      "page": 13,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "¿Qué hace la frase sobre vivir mejor al final del desarrollo anterior?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 26,
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15994",
+        "sourcePage": 13,
+        "sourceSupportPages": [12, 13],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/262/Gabarito_VESTIBULAR.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/54.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/54.pdf",
+          "sourcePage": 27,
+          "percentCorrect": 55.09,
+          "sourceSha256": "5a25398f8a2cfb32840936ff2f62c9d354df667f5ec2c9220b952841738ed747"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ela reúne a reflexão precedente e extrai dela uma consequência final, em vez de contradizê-la."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/262/Gabarito_VESTIBULAR.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-qualificacao-2-espanhol-27",
+      "examSourceKey": "uerj-2026-qualificacao-2-espanhol",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Según el entrevistado, ¿qué tipo de libro puede servir de entrada a los estudios filosóficos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 27. Caderno da UERJ, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "teóricos"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "teatrales"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "biográficos"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "ficcionales"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/262/Prova_2_EQ.pdf",
+      "page": 13,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Según el entrevistado, ¿qué tipo de libro puede servir de entrada a los estudios filosóficos?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 27,
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15994",
+        "sourcePage": 13,
+        "sourceSupportPages": [12, 13],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/262/Gabarito_VESTIBULAR.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/54.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/54.pdf",
+          "sourcePage": 28,
+          "percentCorrect": 71.71,
+          "sourceSha256": "5a25398f8a2cfb32840936ff2f62c9d354df667f5ec2c9220b952841738ed747"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As trajetórias biográficas oferecem um caminho para compreender como os filósofos pensavam e viviam, antes de abordar tratados teóricos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/262/Gabarito_VESTIBULAR.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

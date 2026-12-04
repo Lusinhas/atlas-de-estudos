@@ -1,0 +1,937 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2023-exame-unico-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2023,
+    "phase": "Exame único",
+    "booklet": "Espanhol · seção alternativa",
+    "kind": "vestibular",
+    "title": "UERJ · 2023 · Exame Único · Espanhol · seção alternativa",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+    "questionCount": 7,
+    "metadata": {
+      "questionCount": 7,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+      "nativeCoverage": "Questões 12 a 18, seção alternativa de Espanhol. As 53 questões comuns estão no caderno principal da edição.",
+      "languageOption": "Espanhol",
+      "languageRange": [12, 18],
+      "includedNumbers": [12, 13, 14, 15, 16, 17, 18],
+      "relatedExamSourceKey": "uerj-2023-exame-unico-ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2023-exame-unico-espanhol-12",
+      "examSourceKey": "uerj-2023-exame-unico-espanhol",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué recurso usa la autora al reconocer la experiencia de Puerto Rico en su lectura sobre otro pueblo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre Porto Rico, publicado em Tamaimos, agosto de 2018. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=9",
+          "provider": "UERJ",
+          "page": 9
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 12. Caderno oficial, página 10.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=10",
+          "provider": "UERJ",
+          "page": 10
+        }
+      ],
+      "searchText": "Puerto Rico y Túnez ¿Qué recurso usa la autora al reconocer la experiencia de Puerto Rico en su lectura sobre otro pueblo?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Puerto Rico y Túnez",
+        "edition": 2023,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+        "originalNumber": 12,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+          "sourcePage": 15,
+          "percentCorrect": 36.45,
+          "sourceSha256": "feeb623d28ddd953f494e96f02b03bc8af038095f2b56114498c87eea2c1d062"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Comparación"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Generalización"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Particularización"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Contraargumentación"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Puerto Rico y Túnez",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Apresentar uma experiência como espelho de outra estabelece uma comparação. O argumento parte das relações entre os casos, sem torná-los idênticos."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2023-exame-unico-espanhol-13",
+      "examSourceKey": "uerj-2023-exame-unico-espanhol",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué critica la expresión que presenta la libertad de Puerto Rico como acompañada de un asterisco?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre Porto Rico, publicado em Tamaimos, agosto de 2018. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=9",
+          "provider": "UERJ",
+          "page": 9
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 13. Caderno oficial, página 10.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=10",
+          "provider": "UERJ",
+          "page": 10
+        }
+      ],
+      "searchText": "Una libertad con salvedades ¿Qué critica la expresión que presenta la libertad de Puerto Rico como acompañada de un asterisco?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Una libertad con salvedades",
+        "edition": 2023,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+        "originalNumber": 13,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+          "sourcePage": 15,
+          "percentCorrect": 45.87,
+          "sourceSha256": "feeb623d28ddd953f494e96f02b03bc8af038095f2b56114498c87eea2c1d062"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La existencia de restricciones."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La desconfianza hacia una independencia ya alcanzada."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La autonomía plena."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La abundancia ilimitada de privilegios."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Una libertad con salvedades",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O asterisco sugere uma ressalva à palavra liberdade. O acesso a certas possibilidades individuais não equivale à soberania plena descrita no debate."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2023-exame-unico-espanhol-14",
+      "examSourceKey": "uerj-2023-exame-unico-espanhol",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Cuál de los fragmentos numerados en el texto incluye una forma de tratamiento formal?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre Porto Rico, publicado em Tamaimos, agosto de 2018. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=9",
+          "provider": "UERJ",
+          "page": 9
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 14. Caderno oficial, página 10.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=10",
+          "provider": "UERJ",
+          "page": 10
+        }
+      ],
+      "searchText": "Tratamiento formal ¿Cuál de los fragmentos numerados en el texto incluye una forma de tratamiento formal?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Tratamiento formal",
+        "edition": 2023,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+        "originalNumber": 14,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+          "sourcePage": 16,
+          "percentCorrect": 35.87,
+          "sourceSha256": "feeb623d28ddd953f494e96f02b03bc8af038095f2b56114498c87eea2c1d062"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La posibilidad de tomar un avión, línea 8."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La minoría que desearía la libertad, líneas 11–12."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La idea de exterioridad, líneas 17–18."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La forma pregúnteme, línea 20."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Tratamiento formal",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A forma verbal do último trecho é o imperativo de usted. É a relação de tratamento que assinala o registro formal."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2023-exame-unico-espanhol-15",
+      "examSourceKey": "uerj-2023-exame-unico-espanhol",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué pasaje señala específicamente una consecuencia de la colonización española para el pueblo taíno?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre Porto Rico, publicado em Tamaimos, agosto de 2018. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=9",
+          "provider": "UERJ",
+          "page": 9
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 15. Caderno oficial, página 10.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=10",
+          "provider": "UERJ",
+          "page": 10
+        }
+      ],
+      "searchText": "Huella de la colonización española ¿Qué pasaje señala específicamente una consecuencia de la colonización española para el pueblo taíno?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Huella de la colonización española",
+        "edition": 2023,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+        "originalNumber": 15,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "dificil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+          "sourcePage": 16,
+          "percentCorrect": 22.55,
+          "sourceSha256": "feeb623d28ddd953f494e96f02b03bc8af038095f2b56114498c87eea2c1d062"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Las limitaciones comerciales presentes, línea 9."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La dificultad de imaginar la soberanía, línea 11."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La afirmación general sobre la cultura híbrida, línea 14."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Los pocos nombres taínos y espacios ceremoniales que quedan, líneas 16–17."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Huella de la colonización española",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "São os poucos vestígios da presença indígena que o texto liga diretamente ao impacto dessa colonização. As outras opções discutem restrições atuais ou efeitos culturais mais gerais."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2023-exame-unico-espanhol-16",
+      "examSourceKey": "uerj-2023-exame-unico-espanhol",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿A qué antecedente corresponde le en la observación de la línea 23 sobre la desaparición de espacios culturales?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre Porto Rico, publicado em Tamaimos, agosto de 2018. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=9",
+          "provider": "UERJ",
+          "page": 9
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 16. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        }
+      ],
+      "searchText": "A quién le importa ¿A qué antecedente corresponde le en la observación de la línea 23 sobre la desaparición de espacios culturales?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "A quién le importa",
+        "edition": 2023,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+        "originalNumber": 16,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+          "sourcePage": 17,
+          "percentCorrect": 50.61,
+          "sourceSha256": "feeb623d28ddd953f494e96f02b03bc8af038095f2b56114498c87eea2c1d062"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Mucha gente."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Nuestra cultura."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "El peligro inminente."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "El Ateneo Puertorriqueño."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "A quién le importa",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A estrutura importar algo a alguien distingue o que pode desaparecer de quem poderia se importar com isso. Le remete às pessoas."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2023-exame-unico-espanhol-17",
+      "examSourceKey": "uerj-2023-exame-unico-espanhol",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué relación introduce sin embargo entre el cuarto párrafo y la idea siguiente?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre Porto Rico, publicado em Tamaimos, agosto de 2018. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=9",
+          "provider": "UERJ",
+          "page": 9
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 17. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        }
+      ],
+      "searchText": "Sin embargo ¿Qué relación introduce sin embargo entre el cuarto párrafo y la idea siguiente?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Sin embargo",
+        "edition": 2023,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+        "originalNumber": 17,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+          "sourcePage": 17,
+          "percentCorrect": 46.34,
+          "sourceSha256": "feeb623d28ddd953f494e96f02b03bc8af038095f2b56114498c87eea2c1d062"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Modo"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Finalidad"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Oposición"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Consecuencia"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Sin embargo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O conector adversativo indica mudança de direção no argumento em relação ao que vinha sendo afirmado."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2023-exame-unico-espanhol-18",
+      "examSourceKey": "uerj-2023-exame-unico-espanhol",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué verbo conserva el sentido de lograr al hablar de la lucha de los tunecinos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre Porto Rico, publicado em Tamaimos, agosto de 2018. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=9",
+          "provider": "UERJ",
+          "page": 9
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 18. Caderno oficial, página 11.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=11",
+          "provider": "UERJ",
+          "page": 11
+        }
+      ],
+      "searchText": "Lograr la independencia ¿Qué verbo conserva el sentido de lograr al hablar de la lucha de los tunecinos?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Lograr la independencia",
+        "edition": 2023,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+        "originalNumber": 18,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+          "sourcePage": 18,
+          "percentCorrect": 79.41,
+          "sourceSha256": "feeb623d28ddd953f494e96f02b03bc8af038095f2b56114498c87eea2c1d062"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Desear"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Celebrar"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Alcanzar"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Disfrutar"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Lograr la independencia",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A palavra destaca que o objetivo foi atingido. Apenas desejar a independência ou celebrá-la não equivale a conquistá-la."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    }
+  ]
+}

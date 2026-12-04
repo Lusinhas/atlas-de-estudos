@@ -1,0 +1,769 @@
+{
+  "exam": {
+    "sourceKey": "ime-2025-segunda-fase-matematica",
+    "institutionSlug": "ime",
+    "year": 2025,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "IME 2024/2025 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2024-2025/CFG_-_Matematica_Discursiva2024.pdf",
+    "answerUrl": null,
+    "applicationYear": 2024,
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+      "originalQuestionCount": 10,
+      "questionCount": 10,
+      "coverage": "Caderno completo em formulação independente. Numeração, dados e objetivos matemáticos do original preservados.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ime-2025-segunda-fase-matematica--1",
+      "examSourceKey": "ime-2025-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para que valores de α em (0,π) são reais as raízes de (cossec²α)x²−(cot α)x+cos α?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Discriminante com parâmetro angular Para que valores de α em (0,π) são reais as raízes de (cossec²α)x²−(cot α)x+cos α?",
+      "answer": "π/2 ≤ α < π.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2024-2025/CFG_-_Matematica_Discursiva2024.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Discriminante com parâmetro angular",
+        "institution": "IME",
+        "edition": "2024/2025",
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c69e0cb5d962bfea4364186369081114bcec004e108c42d67de098772bdfa2a8",
+            "skill": "Discriminante com parâmetro angular"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O coeficiente de x² é positivo em todo o intervalo. O sinal do discriminante é o de cos²α−4cos α, pois o denominador sen²α é positivo."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como cos α−4<0, o produto cos α(cos α−4) é não negativo exatamente quando cos α≤0."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Discriminante com parâmetro angular",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2025-segunda-fase-matematica--2",
+      "examSourceKey": "ime-2025-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma equação x³−αx+β=0, com α e β reais, tem uma raiz não real de módulo γ. Escreva α em função de β e γ."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Par conjugado de módulo conhecido Uma equação x³−αx+β=0, com α e β reais, tem uma raiz não real de módulo γ. Escreva α em função de β e γ.",
+      "answer": "α=β²/γ⁴−γ².",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2024-2025/CFG_-_Matematica_Discursiva2024.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Par conjugado de módulo conhecido",
+        "institution": "IME",
+        "edition": "2024/2025",
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "2bbe696108c67dca729bfe5a7aaf0e15d2c34138c2ac9bf03bd09a518665d3e0",
+            "skill": "Par conjugado de módulo conhecido"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O par não real tem produto γ². Se t é a raiz real, pelo termo constante tγ²=−β. A soma do par é −t pela ausência de x²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Somando os produtos dois a dois, −α=γ²−t². Substituir t dá a resposta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Par conjugado de módulo conhecido",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2025-segunda-fase-matematica--3",
+      "examSourceKey": "ime-2025-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em cada rodada, A,B,C recebem em alguma ordem os valores das três casas de números k<m<n, naturais positivos. Houve pelo menos duas rodadas e os totais finais de A,B,C são 10,9,14. Na última, B recebeu n. Identifique os números das casas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Reconstrução de três números por sorteios Em cada rodada, A,B,C recebem em alguma ordem os valores das três casas de números k<m<n, naturais positivos. Houve pelo menos duas rodadas e os totais finais de A,B,C são 10,9,14. Na última, B recebeu n. Identifique os números das casas.",
+      "answer": "2, 4 e 5.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2024-2025/CFG_-_Matematica_Discursiva2024.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Reconstrução de três números por sorteios",
+        "institution": "IME",
+        "edition": "2024/2025",
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "7f5599edf306ca26c817dd49cfbc9a49f71b5bc25425273cdd77896b9792cd32",
+            "skill": "Reconstrução de três números por sorteios"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O total 33 é múltiplo de k+m+n≥6. Assim houve três rodadas e as casas somam 11. As possibilidades crescentes são (1,2,8),(1,3,7),(1,4,6),(2,3,6),(2,4,5)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para B, a soma das duas primeiras rodadas precisaria ser 9−n. Isso elimina os trios com n=8 ou com n=6: 1 ou 3 não se escreve como soma de dois valores disponíveis nos respectivos trios. Com (1,3,7), C não consegue totalizar 14 em três recebimentos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A última possibilidade funciona: nas duas primeiras rodadas (A,B,C) recebem (4,2,5), e na terceira (2,5,4)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Reconstrução de três números por sorteios",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2025-segunda-fase-matematica--4",
+      "examSourceKey": "ime-2025-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Resolva em ℂ o produto [(x²+(1+i√3)/2)/(x+1)]·[(x²+(1−i√3)/2)/(x−1)]=16/(x²−1)²."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Identidade de diferença de cubos Resolva em ℂ o produto [(x²+(1+i√3)/2)/(x+1)]·[(x²+(1−i√3)/2)/(x−1)]=16/(x²−1)².",
+      "answer": "x=17^(1/6)·exp(kiπ/3), para k=0,1,2,3,4,5.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2024-2025/CFG_-_Matematica_Discursiva2024.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Identidade de diferença de cubos",
+        "institution": "IME",
+        "edition": "2024/2025",
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "3e93536c3f76c75a18f8066afb52b6a72d0534b909a61109ad37161d3449e6a9",
+            "skill": "Identidade de diferença de cubos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "É necessário excluir ±1. As constantes conjugadas dos numeradores somam 1 e têm produto 1. Com u=x², a multiplicação pelos denominadores dá (u²+u+1)(u−1)=16."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Portanto u³=17, ou x⁶=17. As seis raízes listadas pertencem ao domínio."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Identidade de diferença de cubos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2025-segunda-fase-matematica--5",
+      "examSourceKey": "ime-2025-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para um prisma triangular, prove que seu volume é metade do produto da área de uma face lateral pela distância da reta da aresta oposta ao plano dessa face."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volume de prisma triangular e face lateral Para um prisma triangular, prove que seu volume é metade do produto da área de uma face lateral pela distância da reta da aresta oposta ao plano dessa face.",
+      "answer": "V=Fh/2, sendo F a área da face escolhida e h a distância indicada.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2024-2025/CFG_-_Matematica_Discursiva2024.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Volume de prisma triangular e face lateral",
+        "institution": "IME",
+        "edition": "2024/2025",
+        "originalNumber": 5,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "139e22478194e9929885b11035dfb927e4ee7e4e84464e27eea9b7ae9b3b8fa6",
+            "skill": "Volume de prisma triangular e face lateral"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Complete a base triangular a um paralelogramo e prolongue a translação que gera o prisma. O paralelepípedo obtido contém duas cópias de mesmo volume do prisma triangular."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tomando a face lateral como base do paralelepípedo, sua altura é justamente a distância até o plano paralelo pela aresta oposta. Divida o volume Fh por 2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Volume de prisma triangular e face lateral",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2025-segunda-fase-matematica--6",
+      "examSourceKey": "ime-2025-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Faça s=sen((4x+π)/8), t=sen((4x−π)/8). A tem linhas (1,s,3), (s,1,1), (−2,−1,1); B tem linhas (−1/2,3,−2), (2,−1/2,t), (1/2,t,−1/2). Para x∈[0,2π], encontre os zeros de det(2AB+A−2B−I)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fatoração de uma expressão matricial Faça s=sen((4x+π)/8), t=sen((4x−π)/8). A tem linhas (1,s,3), (s,1,1), (−2,−1,1); B tem linhas (−1/2,3,−2), (2,−1/2,t), (1/2,t,−1/2). Para x∈[0,2π], encontre os zeros de det(2AB+A−2B−I).",
+      "answer": "x=π/4 e x=7π/4.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2024-2025/CFG_-_Matematica_Discursiva2024.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Fatoração de uma expressão matricial",
+        "institution": "IME",
+        "edition": "2024/2025",
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "81636b9b83e553b9d0c8b4582bd0fdd84aa68093a24a7e346d33b2fa3da5eecd",
+            "skill": "Fatoração de uma expressão matricial"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A matriz fatoriza como (A−I)(2B+I), na ordem indicada. Os fatores têm diagonal zero; expandindo os determinantes, resultam −5s e −20t."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O produto se anula quando (4x+π)/8 ou (4x−π)/8 é múltiplo de π. No intervalo dado essas condições fornecem, respectivamente, 7π/4 e π/4."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Fatoração de uma expressão matricial",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2025-segunda-fase-matematica--7",
+      "examSourceKey": "ime-2025-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Calcule o coeficiente de x³ em [(x²⁰²⁵−1)/(x−1)]²⁰²⁵, interpretado como polinômio."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Coeficiente cúbico de potência geométrica Calcule o coeficiente de x³ em [(x²⁰²⁵−1)/(x−1)]²⁰²⁵, interpretado como polinômio.",
+      "answer": "C(2027,3).",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2024-2025/CFG_-_Matematica_Discursiva2024.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Coeficiente cúbico de potência geométrica",
+        "institution": "IME",
+        "edition": "2024/2025",
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "2041da0b28dc708d182b9c5596c179cef9ef858e291543498f8468bc83f4c6f8",
+            "skill": "Coeficiente cúbico de potência geométrica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A base é 1+x+⋯+x²⁰²⁴. Para produzir grau 3 basta escolher, em cada um dos 2025 fatores, um expoente não negativo, com soma 3."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nenhuma escolha excederá 2024. Pelo método de barras e estrelas há C(3+2025−1,3) distribuições."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Coeficiente cúbico de potência geométrica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2025-segunda-fase-matematica--8",
+      "examSourceKey": "ime-2025-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma semicircunferência superior tem diâmetro AB no eixo x, A=(0,0). A tangente em T encontra o eixo em C, à direita de B, com BC=5. H é a projeção de T no eixo e HB=4. A circunferência de centro T e raio TH encontra a tangente em D e E, com x_D<x_B<x_E. Encontre D."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Duas circunferências e uma tangente Uma semicircunferência superior tem diâmetro AB no eixo x, A=(0,0). A tangente em T encontra o eixo em C, à direita de B, com BC=5. H é a projeção de T no eixo e HB=4. A circunferência de centro T e raio TH encontra a tangente em D e E, com x_D<x_B<x_E. Encontre D.",
+      "answer": "D=(144/5,108/5).",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2024-2025/CFG_-_Matematica_Discursiva2024.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Duas circunferências e uma tangente",
+        "institution": "IME",
+        "edition": "2024/2025",
+        "originalNumber": 8,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6a6ee14f47e3982ce3bf25b271ba0169b5f351dcedcb417dbfab05fe3cc82894",
+            "skill": "Duas circunferências e uma tangente"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se R é o raio da semicircunferência, x_B=2R, x_T=2R−4 e x_C=2R+5. No triângulo retângulo que une centro, contato e C, a projeção do raio de T no eixo é R²/(R+5)=R−4. Isso dá R=20."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Portanto T=(36,12), C=(45,0) e o versor de T para C é (3/5,−4/5). Dos pontos na tangente a distância 12 de T, D está à esquerda, então subtraia 12 vezes esse versor."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Duas circunferências e uma tangente",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2025-segunda-fase-matematica--9",
+      "examSourceKey": "ime-2025-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A,B,C são colineares, com AB≠BC. Para dois círculos de mesmo raio, um por A e B e outro por B e C, M é seu ponto comum além de B. Determine o lugar de M."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Interseções de circunferências de mesmo raio A,B,C são colineares, com AB≠BC. Para dois círculos de mesmo raio, um por A e B e outro por B e C, M é seu ponto comum além de B. Determine o lugar de M.",
+      "answer": "A mediatriz de AC, exceto seu ponto sobre a reta ABC.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2024-2025/CFG_-_Matematica_Discursiva2024.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Interseções de circunferências de mesmo raio",
+        "institution": "IME",
+        "edition": "2024/2025",
+        "originalNumber": 9,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "039e1da38e2bf8425e272beb0900c18a439f875be7fc600c6fffd185d53f97b0",
+            "skill": "Interseções de circunferências de mesmo raio"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um segundo ponto M não pode pertencer à reta ABC, que já corta cada circunferência em dois pontos. Para sua altura h até a reta, a área de ABM é AB·h/2. A fórmula do circunraio dá R_ABM=AM·BM/(2h). Analogamente R_BCM=CM·BM/(2h)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A igualdade dos raios equivale então a AM=CM. Reciprocamente, para qualquer M da mediatriz fora da reta, as circunferências circunscritas a esses triângulos são distintas, têm o mesmo raio e passam por B e M."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Interseções de circunferências de mesmo raio",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2025-segunda-fase-matematica--10",
+      "examSourceKey": "ime-2025-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere k>1 e todos os z complexos para os quais a soma dos termos |(z−1)/(z+1)|ⁿ, de n=1 a infinito, não excede k−1. Quanto pode valer no máximo |z|?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Máximo do módulo em disco de Apolônio Considere k>1 e todos os z complexos para os quais a soma dos termos |(z−1)/(z+1)|ⁿ, de n=1 a infinito, não excede k−1. Quanto pode valer no máximo |z|?",
+      "answer": "2k−1.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2024-2025/CFG_-_Matematica_Discursiva2024.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Máximo do módulo em disco de Apolônio",
+        "institution": "IME",
+        "edition": "2024/2025",
+        "originalNumber": 10,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ac8dae2bb827fdb89de12d4b65268fa2d7730dc272f43f0ee239d224dd94f0f8",
+            "skill": "Máximo do módulo em disco de Apolônio"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se t=|(z−1)/(z+1)|, a soma é t/(1−t), exigindo t<1. A desigualdade se reduz a t≤c com c=(k−1)/k."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A região |z−1|≤c|z+1| é um disco de centro real (1+c²)/(1−c²) e raio 2c/(1−c²). O ponto mais distante da origem é sua extremidade direita, de módulo (1+c)/(1−c)=2k−1."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Máximo do módulo em disco de Apolônio",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

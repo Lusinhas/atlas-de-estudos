@@ -1,0 +1,199 @@
+{
+  "exam": {
+    "sourceKey": "fuvest-2016-fau-geometria",
+    "institutionSlug": "fuvest",
+    "year": 2016,
+    "phase": "Habilidades específicas",
+    "booklet": "FAU · Geometria",
+    "title": "Fuvest · 2016 · FAU · Geometria",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2016.pdf",
+    "answerUrl": null,
+    "questionCount": 2,
+    "metadata": {
+      "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+      "sourceSha256": "2c43cdd687f075697dafcaa1d25f3cf44674a01c6478c27292da5d324af48d63",
+      "originalQuestionCount": 2,
+      "includedNumbers": [1, 2],
+      "pendingNumbers": [],
+      "coverage": "Caderno de geometria da FAU/USP completo, com as 2 questões e as respectivas partes do exame de ingresso.",
+      "totalOriginal": 2
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "fuvest-2016-fau-geometria--1",
+      "examSourceKey": "fuvest-2016-fau-geometria",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Reconstrua em grafite preto o perfil da chaise longue Rio, de Oscar e Anna Maria Niemeyer, usando a fotografia e comprimento final de 26 cm. Trabalhe na folha A3 horizontal com régua, esquadros e compasso. Assinale concordâncias e conserve todas as linhas de construção."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura ou a folha de respostas integra a questão. Consulte o original da FAU/USP."
+        },
+        {
+          "type": "source",
+          "provider": "FAU/USP",
+          "text": "Fotografia e orientação de escala da cadeira, página 2.",
+          "url": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2016.pdf#page=2"
+        }
+      ],
+      "searchText": "Perfil da chaise longue Rio em escala Reconstrua em grafite preto o perfil da chaise longue Rio, de Oscar e Anna Maria Niemeyer, usando a fotografia e comprimento final de 26 cm. Trabalhe na folha A3 horizontal com régua, esquadros e compasso. Assinale concordâncias e conserve todas as linhas de construção.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2016.pdf",
+      "page": 2,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "wording": "Enunciado adaptado a partir da prova da FAU/USP.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [2],
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Perfil da chaise longue Rio em escala",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Fixe os extremos longitudinais a 26 cm de distância e marque uma horizontal de referência. Na fotografia, meça a largura do perfil e use o mesmo fator 26/largura para transferir as alturas do encosto, da região mais baixa do assento, da ponta dos pés e dos apoios. Um reticulado leve ajuda a conservar as proporções."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Separe o contorno superior da linha do suporte e dos pequenos elementos. Para cada trecho aproximadamente circular, escolha três pontos do perfil, trace as mediatrizes de duas cordas e localize o centro. No encontro de dois arcos concordantes, os centros e o ponto de contato devem estar alinhados; no encontro com uma reta, o raio é perpendicular à tangente."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Acerte as curvas contra a fotografia antes de reforçar o contorno. Não há um conjunto único de raios numéricos fornecido: a checagem é a largura total, as proporções do objeto e a ausência de quinas nas concordâncias suaves."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "fuvest-2016-fau-geometria--2",
+      "examSourceKey": "fuvest-2016-fau-geometria",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Construa no centro de A3 um triângulo com ângulo reto em B e AB=BC=3 cm, com A no centro da folha. Faça seis cópias contando a original, em giros horários de 60° em torno de A. Numere as pontas Bᵢ,Cᵢ e ligue Cᵢ a Bᵢ₊₁ ciclicamente. Use a figura como base de uma pirâmide de ápice D, a 8 cm na vertical sobre A. Construa sobre a base a planificação das faces."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura ou a folha de respostas integra a questão. Consulte o original da FAU/USP."
+        },
+        {
+          "type": "source",
+          "provider": "FAU/USP",
+          "text": "Orientação do triângulo e da rotação na figura da página 3.",
+          "url": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2016.pdf#page=3"
+        }
+      ],
+      "searchText": "Rosácea e planificação de uma pirâmide Construa no centro de A3 um triângulo com ângulo reto em B e AB=BC=3 cm, com A no centro da folha. Faça seis cópias contando a original, em giros horários de 60° em torno de A. Numere as pontas Bᵢ,Cᵢ e ligue Cᵢ a Bᵢ₊₁ ciclicamente. Use a figura como base de uma pirâmide de ápice D, a 8 cm na vertical sobre A. Construa sobre a base a planificação das faces.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2016.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "wording": "Enunciado adaptado a partir da prova da FAU/USP.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [3],
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Rosácea e planificação de uma pirâmide",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Trace ao redor de A as direções obtidas por sucessivos giros de 60° do triângulo ilustrado. Os seis B ficam em raio 3 e os seis C em raio 3√2. Una Bᵢ a Cᵢ e Cᵢ a Bᵢ₊₁, fechando C₆B₁. Os segmentos de A até esses pontos são construções no interior da base: seu contorno tem doze arestas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No espaço, as arestas laterais medem DBᵢ=√(8²+3²)=√73 cm e DCᵢ=√(8²+18)=√82 cm. Construa essas medidas por Pitágoras. Para cada aresta da base, abra externamente a face correspondente por interseção de arcos: use √73 a partir da extremidade B e √82 a partir da extremidade C."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Marque cada cópia plana do ápice e una-a às duas pontas da respectiva aresta. As doze faces laterais alternam bases de 3 cm e 3√(2−√3) cm. Para verificar a segunda medida, o ângulo entre ACᵢ e ABᵢ₊₁ é 60°−45°=15°; a lei dos cossenos com os raios 3√2 e 3 dá CᵢBᵢ₊₁²=9(2−√3). A simetria é de ordem seis. Mantenha o mesmo lado exterior para cada rebatimento."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

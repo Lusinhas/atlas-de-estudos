@@ -1,0 +1,386 @@
+{
+  "exam": {
+    "sourceKey": "uel-2016-segunda-fase-arte",
+    "institutionSlug": "uel",
+    "year": 2016,
+    "phase": "2ª fase",
+    "booklet": "Artes",
+    "title": "UEL · 2016 · 2ª fase · Artes",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjg4MjA3ZmM1YjdhOWJiNmYzMWVkMmQwNTNlYTNiYjk4NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjg4MjA3ZmM1YjdhOWJiNmYzMWVkMmQwNTNlYTNiYjk4NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/190/Fase/2/Atividade/5255",
+      "sourceSha256": "e14c460b816828cd75f5bc0a7948cc7a648a4c71dacb6a4532b69a53475c2927",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2016-segunda-fase-arte--1",
+      "examSourceKey": "uel-2016-segunda-fase-arte",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare as fotografias de Haruo Ohara e Sebastião Salgado na página 1."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Apresente três elementos que permitem reconhecer a elaboração artística de uma fotografia."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Estabeleça duas diferenças entre as imagens."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Escolhas na fotografia de Ohara e Salgado Compare as fotografias de Haruo Ohara e Sebastião Salgado na página 1. Apresente três elementos que permitem reconhecer a elaboração artística de uma fotografia. Estabeleça duas diferenças entre as imagens.",
+      "answer": "Enquadramento e escolha do ponto de vista selecionam o que se vê; luz e contraste distribuem importância entre os elementos; a insistência em um tema constitui uma investigação do fotógrafo. O caráter documental não exclui esses procedimentos. Ohara posiciona o horizonte embaixo e dá muito espaço ao céu e às nuvens. Salgado faz ganhar peso o chão, as pessoas e os instrumentos de trabalho. Assim à leveza dos elementos atmosféricos na primeira se contrapõe a materialidade do trabalho na segunda.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjg4MjA3ZmM1YjdhOWJiNmYzMWVkMmQwNTNlYTNiYjk4NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 1,
+      "metadata": {
+        "topic": "Escolhas na fotografia de Ohara e Salgado",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2016,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/190/Fase/2/Atividade/5255",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjg4MjA3ZmM1YjdhOWJiNmYzMWVkMmQwNTNlYTNiYjk4NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "leitura de evidência visual",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Escolhas na fotografia de Ohara e Salgado",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Enquadramento e escolha do ponto de vista selecionam o que se vê; luz e contraste distribuem importância entre os elementos; a insistência em um tema constitui uma investigação do fotógrafo. O caráter documental não exclui esses procedimentos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Ohara posiciona o horizonte embaixo e dá muito espaço ao céu e às nuvens. Salgado faz ganhar peso o chão, as pessoas e os instrumentos de trabalho. Assim à leveza dos elementos atmosféricos na primeira se contrapõe a materialidade do trabalho na segunda."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjg4MjA3ZmM1YjdhOWJiNmYzMWVkMmQwNTNlYTNiYjk4NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2016-segunda-fase-arte--2",
+      "examSourceKey": "uel-2016-segunda-fase-arte",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare a finalidade da perspectiva em A Santa Ceia, de Leonardo, e na instalação Abyssal, de Regina Silveira, reproduzidas na página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Perspectiva renascentista e instalação contemporânea Compare a finalidade da perspectiva em A Santa Ceia, de Leonardo, e na instalação Abyssal, de Regina Silveira, reproduzidas na página 3.",
+      "answer": "Na pintura, ortogonais e ponto de fuga prolongam ilusoriamente a arquitetura e concentram o olhar em Cristo, a partir de uma posição privilegiada. Na instalação, a deformação em perspectiva age sobre a arquitetura real: ao entrar e mudar de posição, o visitante percebe que o espaço aparente se altera. Um recurso semelhante pode, portanto, estabilizar a visão ou pôr em questão sua estabilidade.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjg4MjA3ZmM1YjdhOWJiNmYzMWVkMmQwNTNlYTNiYjk4NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 3,
+      "metadata": {
+        "topic": "Perspectiva renascentista e instalação contemporânea",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2016,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/190/Fase/2/Atividade/5255",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjg4MjA3ZmM1YjdhOWJiNmYzMWVkMmQwNTNlYTNiYjk4NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Perspectiva renascentista e instalação contemporânea",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na pintura, ortogonais e ponto de fuga prolongam ilusoriamente a arquitetura e concentram o olhar em Cristo, a partir de uma posição privilegiada. Na instalação, a deformação em perspectiva age sobre a arquitetura real: ao entrar e mudar de posição, o visitante percebe que o espaço aparente se altera. Um recurso semelhante pode, portanto, estabilizar a visão ou pôr em questão sua estabilidade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjg4MjA3ZmM1YjdhOWJiNmYzMWVkMmQwNTNlYTNiYjk4NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2016-segunda-fase-arte--3",
+      "examSourceKey": "uel-2016-segunda-fase-arte",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine as transformações da criação musical no início do século XX."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indique três transformações que contestam os padrões da tradição tonal."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Defina paisagem sonora."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Novos materiais e ambiente sonoro Examine as transformações da criação musical no início do século XX. Indique três transformações que contestam os padrões da tradição tonal. Defina paisagem sonora.",
+      "answer": "Compositores exploraram materiais e instrumentos não convencionais, incorporaram ruídos cotidianos e organizaram alturas sem a hierarquia de um centro tonal. O piano preparado de Cage exemplifica a transformação de timbres de um instrumento já conhecido. É o conjunto de sons que caracteriza um ambiente e a forma como eles são percebidos: vozes, vento, trânsito e máquinas podem compor, por exemplo, a paisagem sonora de uma praça.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjg4MjA3ZmM1YjdhOWJiNmYzMWVkMmQwNTNlYTNiYjk4NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 5,
+      "metadata": {
+        "topic": "Novos materiais e ambiente sonoro",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2016,
+        "sourcePage": 5,
+        "answerSourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/190/Fase/2/Atividade/5255",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjg4MjA3ZmM1YjdhOWJiNmYzMWVkMmQwNTNlYTNiYjk4NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=5",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Novos materiais e ambiente sonoro",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Compositores exploraram materiais e instrumentos não convencionais, incorporaram ruídos cotidianos e organizaram alturas sem a hierarquia de um centro tonal. O piano preparado de Cage exemplifica a transformação de timbres de um instrumento já conhecido."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "É o conjunto de sons que caracteriza um ambiente e a forma como eles são percebidos: vozes, vento, trânsito e máquinas podem compor, por exemplo, a paisagem sonora de uma praça."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjg4MjA3ZmM1YjdhOWJiNmYzMWVkMmQwNTNlYTNiYjk4NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=5",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "uel-2016-segunda-fase-arte--4",
+      "examSourceKey": "uel-2016-segunda-fase-arte",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observe a obra de Rosana Paulino apresentada no caderno e explique três características que permitem vinculá-la à arte contemporânea."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Rosana Paulino e os materiais da memória Observe a obra de Rosana Paulino apresentada no caderno e explique três características que permitem vinculá-la à arte contemporânea.",
+      "answer": "O tecido preso ao bastidor desloca para a arte materiais ligados ao fazer doméstico. A imagem fotográfica transferida e a costura combinam técnicas distintas. As intervenções sobre a figura de uma mulher negra evocam silenciamento e violência e ligam memória pessoal a questões sociais de raça e gênero. A escolha do material participa do significado.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjg4MjA3ZmM1YjdhOWJiNmYzMWVkMmQwNTNlYTNiYjk4NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 6,
+      "metadata": {
+        "topic": "Rosana Paulino e os materiais da memória",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2016,
+        "sourcePage": 6,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/190/Fase/2/Atividade/5255",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjg4MjA3ZmM1YjdhOWJiNmYzMWVkMmQwNTNlYTNiYjk4NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Rosana Paulino e os materiais da memória",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O tecido preso ao bastidor desloca para a arte materiais ligados ao fazer doméstico. A imagem fotográfica transferida e a costura combinam técnicas distintas. As intervenções sobre a figura de uma mulher negra evocam silenciamento e violência e ligam memória pessoal a questões sociais de raça e gênero. A escolha do material participa do significado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjg4MjA3ZmM1YjdhOWJiNmYzMWVkMmQwNTNlYTNiYjk4NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=6",
+        "sourcePage": 6
+      }
+    }
+  ]
+}

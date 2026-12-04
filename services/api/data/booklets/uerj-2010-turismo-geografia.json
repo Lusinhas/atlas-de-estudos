@@ -1,0 +1,384 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2010-turismo-geografia",
+    "institutionSlug": "uerj",
+    "year": 2010,
+    "phase": "Exame discursivo",
+    "booklet": "Vestibular de Turismo · Geografia",
+    "title": "UERJ 2010 · Vestibular de Turismo · Geografia",
+    "kind": "vestibular",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26258/uerj-2010-uerj-vestibular-geografia-discursiva-prova.pdf",
+    "answerUrl": null,
+    "questionCount": 5,
+    "metadata": {
+      "totalOriginal": 5,
+      "originalQuestionCount": 5,
+      "questionCount": 5,
+      "pageCount": 8,
+      "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+      "coverage": "Cinco questões do caderno de Geografia na prova de Turismo."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2010-turismo-geografia-01",
+      "examSourceKey": "uerj-2010-turismo-geografia",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique dois benefícios para a população e o território e dois possíveis danos ao ambiente quando áreas protegidas passam a receber visitantes."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "UERJ · Vestibular de Turismo · Geografia · material de apoio, página 2 do PDF.",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/26258/uerj-2010-uerj-vestibular-geografia-discursiva-prova.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Turismo em áreas de preservação Indique dois benefícios para a população e o território e dois possíveis danos ao ambiente quando áreas protegidas passam a receber visitantes.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 2,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26258/uerj-2010-uerj-vestibular-geografia-discursiva-prova.pdf",
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 2,
+        "printedPage": 2,
+        "sourceSupportPages": [2],
+        "sourceMaterialRequired": true,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Turismo em áreas de preservação",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A visitação pode gerar renda para guias e pequenos negócios locais e financiar a manutenção de trilhas e estruturas de conservação. Sem manejo, o pisoteio pode degradar a vegetação e acelerar a erosão; resíduos e esgoto podem contaminar cursos de água. Os resultados dependem de como a visitação é organizada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-turismo-geografia-02",
+      "examSourceKey": "uerj-2010-turismo-geografia",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione a localização da Islândia à atividade vulcânica. Indique duas atividades econômicas que podem aproveitar características desse ambiente."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "UERJ · Vestibular de Turismo · Geografia · material de apoio, página 3 do PDF.",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/26258/uerj-2010-uerj-vestibular-geografia-discursiva-prova.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O vulcanismo na Islândia Relacione a localização da Islândia à atividade vulcânica. Indique duas atividades econômicas que podem aproveitar características desse ambiente.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26258/uerj-2010-uerj-vestibular-geografia-discursiva-prova.pdf",
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "printedPage": 3,
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": true,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O vulcanismo na Islândia",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ilha fica sobre a dorsal mesoatlântica, onde as placas Norte-Americana e Eurasiática se afastam. A ascensão de magma é favorecida nessa região. O calor subterrâneo é aproveitado para gerar energia geotérmica, e gêiseres, fontes termais e paisagens vulcânicas sustentam atividades turísticas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-turismo-geografia-03",
+      "examSourceKey": "uerj-2010-turismo-geografia",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique o peso dos países desenvolvidos nas exportações agrícolas mundiais e a intensidade das trocas agrícolas entre os países da União Europeia."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "UERJ · Vestibular de Turismo · Geografia · material de apoio, página 4 do PDF.",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/26258/uerj-2010-uerj-vestibular-geografia-discursiva-prova.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Quem participa do comércio agrícola mundial? Explique o peso dos países desenvolvidos nas exportações agrícolas mundiais e a intensidade das trocas agrícolas entre os países da União Europeia.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26258/uerj-2010-uerj-vestibular-geografia-discursiva-prova.pdf",
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "printedPage": 4,
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": true,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Quem participa do comércio agrícola mundial?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Produtividade elevada, mecanização, infraestrutura de distribuição e políticas de apoio favorecem a participação desses países. Dentro da União Europeia, a integração do mercado reduz barreiras entre membros; a política agrícola comum e a proximidade entre grandes produtores e consumidores também sustentam as trocas internas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-turismo-geografia-04",
+      "examSourceKey": "uerj-2010-turismo-geografia",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A tabela compara o setor automobilístico brasileiro de 1990 a 2006. Que duas mudanças econômicas ajudam a explicar o aumento da produção? Como a produção pôde crescer sem aumento equivalente do emprego?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "UERJ · Vestibular de Turismo · Geografia · material de apoio, página 5 do PDF.",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/26258/uerj-2010-uerj-vestibular-geografia-discursiva-prova.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Mais veículos com menos empregados A tabela compara o setor automobilístico brasileiro de 1990 a 2006. Que duas mudanças econômicas ajudam a explicar o aumento da produção? Como a produção pôde crescer sem aumento equivalente do emprego?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26258/uerj-2010-uerj-vestibular-geografia-discursiva-prova.pdf",
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 5,
+        "printedPage": 5,
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": true,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Mais veículos com menos empregados",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ampliação do crédito para compra de veículos sustentou a demanda, e investimentos de montadoras expandiram a capacidade instalada. Automação e reorganização das linhas de montagem elevaram a produção por trabalhador. Assim, o total de veículos podia subir mesmo com menos empregos diretos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-turismo-geografia-05",
+      "examSourceKey": "uerj-2010-turismo-geografia",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Apresente uma intervenção da reforma urbana do início do século XX ligada à saúde pública e indique seu objetivo. Relacione as obras ao crescimento das favelas cariocas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "UERJ · Vestibular de Turismo · Geografia · material de apoio, página 6 do PDF.",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/26258/uerj-2010-uerj-vestibular-geografia-discursiva-prova.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A reforma Pereira Passos Apresente uma intervenção da reforma urbana do início do século XX ligada à saúde pública e indique seu objetivo. Relacione as obras ao crescimento das favelas cariocas.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26258/uerj-2010-uerj-vestibular-geografia-discursiva-prova.pdf",
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 6,
+        "printedPage": 6,
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": true,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A reforma Pereira Passos",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A demolição de cortiços foi apresentada como medida de saneamento destinada a enfrentar condições que favoreciam doenças. A perda de moradias centrais baratas, sem alternativa acessível para todos, levou famílias a buscar os morros próximos ao trabalho. As reformas aceleraram uma ocupação popular que já havia começado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    }
+  ]
+}

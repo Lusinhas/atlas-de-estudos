@@ -1,0 +1,3423 @@
+{
+  "exam": {
+    "sourceKey": "ita-2018-exame-de-escolaridade-matematica",
+    "institutionSlug": "ita",
+    "year": 2018,
+    "phase": "Exame de escolaridade",
+    "booklet": "Matemática",
+    "title": "ITA 2018 · Exame de escolaridade · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+    "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+    "questionCount": 30,
+    "metadata": {
+      "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+      "originalQuestionCount": 30,
+      "questionCount": 30,
+      "coverage": "Caderno completo em formulação independente. Numeração, dados e objetivos matemáticos do original preservados.",
+      "totalOriginal": 30
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--1",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O triângulo ABC tem \\(AB=3\\), \\(BC=7\\) e \\(CA=8\\) cm. O incírculo toca AB em N e AC em K. Quanto mede NK?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pontos de tangência do incírculo O triângulo ABC tem \\(AB=3\\), \\(BC=7\\) e \\(CA=8\\) cm. O incírculo toca AB em N e AC em K. Quanto mede NK?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Pontos de tangência do incírculo",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "06df5a0c19ad840add2dda4a6b8ff0b587f15f4e4ae7a84bccc2dde925ea332c",
+            "skill": "Pontos de tangência do incírculo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2\\sqrt2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(3\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2\\sqrt3\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(7/2\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O semiperímetro é 9. Os dois segmentos tangentes saindo de A medem \\(AN=AK=9-7=2\\). Pela lei dos cossenos em A, \\(\\cos A=(3^2+8^2-7^2)/(2\\cdot3\\cdot8)=1/2\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O triângulo ANK tem dois lados iguais e ângulo entre eles de 60°. Ele é equilátero, com NK = 2 cm."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Pontos de tangência do incírculo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--2",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um real x satisfaz \\(x^3=x+2\\). A qual expressão se reduz \\(x^{10}\\)?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Potência reduzida por uma equação Um real x satisfaz \\(x^3=x+2\\). A qual expressão se reduz \\(x^{10}\\)?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Potência reduzida por uma equação",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "0638be9224de33281c5a0458e67f103dc37f10a4ba1e7cf48a03ad8fedf9316c",
+            "skill": "Potência reduzida por uma equação"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(5x^2+7x+9\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(3x^2+6x+8\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(13x^2+16x+12\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(7x^2+5x+9\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(9x^2+3x+10\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Da relação dada, \\(x^5=x^2(x+2)=2x^2+x+2\\). Eleve ao quadrado: \\(x^{10}=4x^4+4x^3+9x^2+4x+4\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Substitua \\(x^4=x^2+2x\\) e \\(x^3=x+2\\); agrupando, resultam \\(13x^2+16x+12\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Potência reduzida por uma equação",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--3",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Os inteiros positivos a e b são termos sucessivos de uma PG de razão 1/2. O termo constante da expansão de \\((ax-b/\\sqrt x)^{12}\\) é 7920. Calcule \\(a+b\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Termo independente de um binômio Os inteiros positivos a e b são termos sucessivos de uma PG de razão 1/2. O termo constante da expansão de \\((ax-b/\\sqrt x)^{12}\\) é 7920. Calcule \\(a+b\\).",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Termo independente de um binômio",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 3,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "91abf2823d9d5f0f9ef49d31315cb19ffa658c28d8c643440e448c7cb5efea0f",
+            "skill": "Termo independente de um binômio"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(3\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(4\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(5\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(6\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com k escolhas do segundo termo, o expoente de x é \\(12-k-k/2\\), nulo para \\(k=8\\). O coeficiente constante é \\(\\binom{12}{8}a^4b^8=495a^4b^8\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como \\(a=2b\\), o produto vale \\(7920b^{12}\\). Assim \\(b=1,a=2\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Termo independente de um binômio",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--4",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere \\(f(x)=ax+b\\) e \\(g(x)=cx+d\\), com \\(a,c\\ne0\\). Se suas inversas comutam por composição, que igualdade vale entre os coeficientes?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Comutatividade de funções afins Considere \\(f(x)=ax+b\\) e \\(g(x)=cx+d\\), com \\(a,c\\ne0\\). Se suas inversas comutam por composição, que igualdade vale entre os coeficientes?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Comutatividade de funções afins",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 4,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "85a85c23dc8c4c9552cb671a2eb7c7467d19e2ba35411d8f8568f1f36c4f2757",
+            "skill": "Comutatividade de funções afins"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(b+ad=d+bc\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(d+ba=c+db\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(a+db=b+cd\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(b+ac=d+ba\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(c+da=b+cd\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tomar inversas dos dois lados mostra que também \\(f\\circ g=g\\circ f\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os termos lineares das composições são ambos \\(acx\\); igualar os termos constantes dá \\(ad+b=cb+d\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Comutatividade de funções afins",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--5",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em uma matriz real de ordem 5, \\(a_{ij}=x_i+y_j\\). Qual o maior posto possível quando os dez números reais são escolhidos livremente?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Posto máximo de matriz aditiva Em uma matriz real de ordem 5, \\(a_{ij}=x_i+y_j\\). Qual o maior posto possível quando os dez números reais são escolhidos livremente?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Posto máximo de matriz aditiva",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 5,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "4eb017a92ed2a298b9a25982f6d6d10b6e6f7f3a7659d75d4a8ecdd5dd01bf46",
+            "skill": "Posto máximo de matriz aditiva"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(1\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(3\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(4\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(5\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada coluna é o vetor \\((x_i)\\) somado a um múltiplo do vetor de uns. O espaço gerado tem dimensão no máximo 2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O limite é alcançável: tome o vetor x não constante e dois valores diferentes para y. A diferença das colunas gera o vetor de uns e uma coluna recupera então x."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Posto máximo de matriz aditiva",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--6",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Treze pontos se repartem entre duas retas paralelas: m na primeira e n na segunda, com \\(m>n\\). A quantidade de quadriláteros convexos dividida pela de triângulos, usando esses pontos, é 15/11. Encontre (n,m)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Polígonos com vértices em paralelas Treze pontos se repartem entre duas retas paralelas: m na primeira e n na segunda, com \\(m>n\\). A quantidade de quadriláteros convexos dividida pela de triângulos, usando esses pontos, é 15/11. Encontre (n,m).",
+      "answer": "E",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Polígonos com vértices em paralelas",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "0fc5bd33567de454e7237cb9239cb961df063d0246fbef737059a66929e30526",
+            "skill": "Polígonos com vértices em paralelas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\((2,11)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\((3,10)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\((4,9)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\((5,8)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\((6,7)\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um quadrilátero usa dois pontos de cada reta. Um triângulo usa dois de uma e um de outra. Assim o quociente é \\(\\binom m2\\binom n2/[n\\binom m2+m\\binom n2]=(m-1)(n-1)/[2(m+n-2)]\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com soma 13, isso dá \\((m-1)(n-1)=30\\), isto é, \\(mn=42\\). Os números são 6 e 7."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Polígonos com vértices em paralelas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--7",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Circunferências que se cruzam são ortogonais quando as tangentes em cada interseção são perpendiculares. Para \\(C_1:x^2+(y+4)^2=7,\\ C_2:x^2+y^2=9,\\ C_3:(x-5)^2+y^2=16\\), quais são ortogonais?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ortogonalidade de circunferências Circunferências que se cruzam são ortogonais quando as tangentes em cada interseção são perpendiculares. Para \\(C_1:x^2+(y+4)^2=7,\\ C_2:x^2+y^2=9,\\ C_3:(x-5)^2+y^2=16\\), quais são ortogonais?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Ortogonalidade de circunferências",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "aa87bd11edd47e5f765d3105497ab24a39440ce177e10ae175a76f69fda50e6e",
+            "skill": "Ortogonalidade de circunferências"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente o par C₁ e C₂."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente o par C₁ e C₃."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "C₂ é ortogonal a C₁ e a C₃."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Todos os pares."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Nenhum par."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os raios até o ponto de interseção também precisam ser perpendiculares. Por Pitágoras, exige-se que o quadrado da distância entre centros seja a soma dos quadrados dos raios."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para (1,2), vale \\(16=7+9\\). Para (2,3), vale \\(25=9+16\\). Para (1,3), os valores são 41 e 23, distintos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Ortogonalidade de circunferências",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--8",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine a área do polígono convexo cujos vértices são as raízes de \\(1+z+\\dots+z^7\\), representadas no plano complexo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Polígono de raízes da unidade Determine a área do polígono convexo cujos vértices são as raízes de \\(1+z+\\dots+z^7\\), representadas no plano complexo.",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Polígono de raízes da unidade",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 8,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "4aca5ec172f609e1ab700551568976c9d8f89c8a5dbccfe1e92ae2bffe1e149f",
+            "skill": "Polígono de raízes da unidade"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\((\\sqrt2-1)/2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\((\\sqrt2+1)/2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\sqrt2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\((3\\sqrt2+1)/2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(3\\sqrt2\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "São as oito raízes oitavas da unidade sem o ponto 1. O octógono inteiro tem área \\(8\\sin(\\pi/4)/2=2\\sqrt2\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao retirar o vértice 1, sai o triângulo de base vertical \\(\\sqrt2\\) e altura \\(1-\\sqrt2/2\\). Subtraindo sua área, obtemos \\((3\\sqrt2+1)/2\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Polígono de raízes da unidade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--9",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escreva \\(a=\\log_2\\pi\\), \\(b=\\log_5\\pi\\) e \\(S=1/a+1/b\\). Qual intervalo contém S?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Troca de base em logaritmos Escreva \\(a=\\log_2\\pi\\), \\(b=\\log_5\\pi\\) e \\(S=1/a+1/b\\). Qual intervalo contém S?",
+      "answer": "E",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Troca de base em logaritmos",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 9,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "3c3ec8db50bf3fb9fcff13eedae6e10a17a7f05334453a3e93c494466eb000f6",
+            "skill": "Troca de base em logaritmos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(S\\le1/2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(1/2<S\\le1\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(1<S\\le3/2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(3/2<S\\le2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2<S\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela troca de base, \\(S=\\log_\\pi2+\\log_\\pi5=\\log_\\pi10\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como \\(\\pi^2\\approx9{,}87<10\\) e a base é maior que 1, S excede 2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Troca de base em logaritmos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--10",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ao variar o parâmetro real \\(b\\) em \\((-2,2)\\), que lugar do plano complexo é percorrido pelas raízes de \\(x^2+bx+1=0\\)?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Lugar das raízes de uma quadrática Ao variar o parâmetro real \\(b\\) em \\((-2,2)\\), que lugar do plano complexo é percorrido pelas raízes de \\(x^2+bx+1=0\\)?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Lugar das raízes de uma quadrática",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 10,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "535d9d4853ed262964082c7ba5c2b2c30127aaf0ce26b737b997606d94e9c25f",
+            "skill": "Lugar das raízes de uma quadrática"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Dois pontos."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Um segmento de reta."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma circunferência sem dois pontos."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma circunferência sem um ponto."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma circunferência inteira."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O discriminante é negativo: as raízes são conjugadas. O produto 1 dá módulo unitário a ambas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A parte real é \\(-b/2\\), que percorre \\((-1,1)\\). As duas escolhas para o sinal da parte imaginária cobrem a circunferência unitária com exceção de 1 e −1."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Lugar das raízes de uma quadrática",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--11",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um triângulo tem \\(B=\\pi/2,\\ C=\\pi/3\\) e \\(BC=1\\) cm. Tomando AB como diâmetro de um círculo, quanto da área do triângulo fica fora dele, em cm²?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Parte do triângulo fora do círculo Um triângulo tem \\(B=\\pi/2,\\ C=\\pi/3\\) e \\(BC=1\\) cm. Tomando AB como diâmetro de um círculo, quanto da área do triângulo fica fora dele, em cm²?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Parte do triângulo fora do círculo",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 11,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "23562390a79fce37d5af28b378ec5c90108e98d7defd4e18e5ad114ba904f27a",
+            "skill": "Parte do triângulo fora do círculo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\pi/8-3\\sqrt3/16\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(5\\sqrt3/4-\\pi/2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(5\\pi/8-3\\sqrt3/4\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(5\\sqrt3/16-\\pi/8\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(5\\pi/8-3\\sqrt3/16\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Temos \\(AB=\\sqrt3, AC=2\\). O outro encontro H entre AC e a circunferência é o pé da perpendicular de B a AC. Daí \\(CH=1/2, BH=\\sqrt3/2\\), e BHC tem área \\(\\sqrt3/8\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O arco BH subtende ângulo central de 60°. Seu segmento circular tem área \\(\\pi/8-3\\sqrt3/16\\), setor menos triângulo central. Retire-o de BHC."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Parte do triângulo fora do círculo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--12",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise \\((\\tan^3x-3\\tan x)/(1-3\\tan^2x)+1=0\\). Qual frase é correta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Soma das soluções de uma equação trigonométrica Analise \\((\\tan^3x-3\\tan x)/(1-3\\tan^2x)+1=0\\). Qual frase é correta?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Soma das soluções de uma equação trigonométrica",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 12,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b5e488487da53f2ac314ec17700019052f0bf723f4e0bd9dddafd3c07730d573",
+            "skill": "Soma das soluções de uma equação trigonométrica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Em (−π/2,π/2), a soma das soluções é zero."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Em (−π/2,π/2), a soma das soluções é positiva."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Existe somente uma solução real."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Existe somente uma solução em [0,π/2]."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Existem duas soluções em (−π/2,0)."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A fração é \\(-\\tan3x\\). Obtemos \\(x=\\pi/12+k\\pi/3\\); essas soluções não anulam os denominadores."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No intervalo aberto entre −π/2 e π/2 estão \\(-\\pi/4,\\pi/12,5\\pi/12\\). A soma é \\(\\pi/4>0\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Soma das soluções de uma equação trigonométrica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--13",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Matrizes quadradas A e B satisfazem \\(A+B=AB\\). Com I denotando a identidade, julgue: I. \\(I-B\\) é inversível. II. \\(I-A\\) é inversível. III. \\(AB=BA\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Inversão por identidade matricial Matrizes quadradas A e B satisfazem \\(A+B=AB\\). Com I denotando a identidade, julgue: I. \\(I-B\\) é inversível. II. \\(I-A\\) é inversível. III. \\(AB=BA\\).",
+      "answer": "E",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Inversão por identidade matricial",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 13,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ac3ce6ec2a8da829cc8bb106428e549238ebbb949c4a4ca59666a25537c2991d",
+            "skill": "Inversão por identidade matricial"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente I."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente II."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente III."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I, II e III."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Temos \\((I-A)(I-B)=I-A-B+AB=I\\). Para matrizes quadradas, a existência de inversa de um lado dá a inversa dos dois lados."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Logo ambos os fatores são inversíveis e \\((I-B)(I-A)=I\\). Expandir essa última igualdade dá \\(BA=A+B=AB\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Inversão por identidade matricial",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--14",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para quais parâmetros reais a o sistema \\(x+y+z=0,\\ 2a^2y+(2a^4-a)z=0,\\ x+ay+(a^3-1)z=0\\) possui infinitas soluções?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Parâmetro de um sistema homogêneo Para quais parâmetros reais a o sistema \\(x+y+z=0,\\ 2a^2y+(2a^4-a)z=0,\\ x+ay+(a^3-1)z=0\\) possui infinitas soluções?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Parâmetro de um sistema homogêneo",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 14,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e759d5c312bc127ebb83e489a1db26fe42c73625df27a2e778633d38d3794e8e",
+            "skill": "Parâmetro de um sistema homogêneo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(0,-1,(-1-\\sqrt3)/2,(-1+\\sqrt3)/2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(0,-1,(1-\\sqrt3)/2,(1+\\sqrt3)/2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(0,-1,(-1+\\sqrt3)/2,(1+\\sqrt3)/2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(0,-1,-1-\\sqrt3,-1+\\sqrt3\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(0,-1,1-\\sqrt3,1+\\sqrt3\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O sistema, por ser homogêneo e quadrado, tem infinitas soluções quando seu determinante se anula. Subtraia a primeira linha da terceira e expanda pela primeira coluna."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O resultado é \\(2a^2(a^3-2)-(2a^4-a)(a-1)=a(a+1)(2a^2-2a-1)\\), cujas raízes dão a segunda lista."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Parâmetro de um sistema homogêneo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--15",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O polinômio p é o determinante da matriz de linhas \\((1,x,x^2,x^3),(1,2,3,4),(-1,3,4,5),(-2,2,1,1)\\). Qual é o produto de suas raízes?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Produto das raízes de um determinante O polinômio p é o determinante da matriz de linhas \\((1,x,x^2,x^3),(1,2,3,4),(-1,3,4,5),(-2,2,1,1)\\). Qual é o produto de suas raízes?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Produto das raízes de um determinante",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 15,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ee29daced5f3828b8000919db95bae30dac42061943a385c22cd7922487ef8d3",
+            "skill": "Produto das raízes de um determinante"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(1/2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(1/3\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(1/5\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(1/7\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(1/11\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela expansão na primeira linha, o termo independente é o cofator da primeira coluna, −1, e o coeficiente de \\(x^3\\) é o cofator da quarta, 7."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Assim p é cúbico e, pelas relações de Viète, o produto das três raízes é \\(-(-1)/7=1/7\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Produto das raízes de um determinante",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--16",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um paralelepípedo de arestas 3, 4 e 5 cm, quatro vértices que não compartilham aresta formam um tetraedro. Cada par de arestas opostas do tetraedro tem comprimentos iguais. Determine seu volume em cm³."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tetraedro de vértices alternados Em um paralelepípedo de arestas 3, 4 e 5 cm, quatro vértices que não compartilham aresta formam um tetraedro. Cada par de arestas opostas do tetraedro tem comprimentos iguais. Determine seu volume em cm³.",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Tetraedro de vértices alternados",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 16,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "fff8b560fedb2568ed62f93d81cdb2ee9eae60b3cf687bc6872771ee168dd13e",
+            "skill": "Tetraedro de vértices alternados"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(10\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(12\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(15\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(20\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(30\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Sejam u,v,w os vetores das arestas incidentes do paralelepípedo. Um par de arestas opostas do tetraedro mede \\(|u+v|\\) e \\(|u-v|\\); sua igualdade obriga \\(u\\cdot v=0\\). Os outros dois pares dão as outras ortogonalidades, logo o volume da caixa é 60."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tomando um vértice do tetraedro como origem, as três direções aos demais podem ser \\(u+v,u+w,v+w\\). O determinante tem módulo duas vezes o da caixa. O volume do tetraedro é \\(2\\cdot60/6=20\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Tetraedro de vértices alternados",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--17",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois triângulos equiláteros ABC e ABD compartilham AB. M é o ponto médio de AB e N, de CD. Dado \\(MN=CN=2\\) cm, calcule a altura de A sobre o lado CD no triângulo ACD."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Altura em duas faces equiláteras Dois triângulos equiláteros ABC e ABD compartilham AB. M é o ponto médio de AB e N, de CD. Dado \\(MN=CN=2\\) cm, calcule a altura de A sobre o lado CD no triângulo ACD.",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Altura em duas faces equiláteras",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 17,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a7d631e05330bd8b5a435ffcb9c95d5a55db97dc0135323196178efb6bbdd1d3",
+            "skill": "Altura em duas faces equiláteras"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\sqrt{60}/3\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\sqrt{50}/3\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\sqrt{40}/3\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\sqrt{30}/3\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2\\sqrt6/3\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como MC=MD, MN é perpendicular a CD. Então \\(MC=\\sqrt8\\). A altura MC de ABC dá \\(AM=MC/\\sqrt3=\\sqrt{8/3}\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "AB é perpendicular tanto a MC quanto a MD e, portanto, ao plano MCD. Por Pitágoras, \\(AN=\\sqrt{AM^2+MN^2}=\\sqrt{60}/3\\). Como AC=AD, AN é a altura procurada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Altura em duas faces equiláteras",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--18",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As somas parciais de uma PA satisfazem \\(S_n=2n^2+5n\\). Qual é o determinante da matriz de linhas \\((a_1,a_2,a_3),(a_4,a_5,a_6),(a_7+2,a_8,a_9)\\)?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Determinante obtido de uma PA As somas parciais de uma PA satisfazem \\(S_n=2n^2+5n\\). Qual é o determinante da matriz de linhas \\((a_1,a_2,a_3),(a_4,a_5,a_6),(a_7+2,a_8,a_9)\\)?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Determinante obtido de uma PA",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 18,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "542a1f961771291c89c8cda3bd2127124c693aca6bc290d17dddc04b6dd0aad4",
+            "skill": "Determinante obtido de uma PA"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(-96\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(-85\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(63\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(99\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(115\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença \\(S_n-S_{n-1}\\) fornece \\(a_n=4n+3\\). Sem o acréscimo 2, cada diferença entre linhas consecutivas seria (12,12,12), e o determinante seria zero."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O acréscimo contribui duas vezes o cofator (3,1), ou \\(2(11\\cdot27-15\\cdot23)=-96\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Determinante obtido de uma PA",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--19",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 19,
+      "code": "19",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma urna tem 3 bolas brancas e 2 pretas; a outra, 2 brancas e 1 preta. Sorteia-se independentemente uma de cada. Se \\(P_1\\) é a chance de pelo menos uma preta e \\(P_2\\) a chance de cores iguais, determine \\(P_1+P_2\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Experimentos em duas urnas Uma urna tem 3 bolas brancas e 2 pretas; a outra, 2 brancas e 1 preta. Sorteia-se independentemente uma de cada. Se \\(P_1\\) é a chance de pelo menos uma preta e \\(P_2\\) a chance de cores iguais, determine \\(P_1+P_2\\).",
+      "answer": "E",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Experimentos em duas urnas",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 19,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "98f7005014bd1890e0624858dbc4258b437c111cb2127aea8c7176e6f91ab9dd",
+            "skill": "Experimentos em duas urnas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(8/15\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(7/15\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(6/15\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(1\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(17/15\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Duas brancas têm probabilidade \\((3/5)(2/3)=6/15\\); logo \\(P_1=9/15\\). Duas pretas têm probabilidade \\((2/5)(1/3)=2/15\\), dando \\(P_2=8/15\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma pedida é \\(17/15\\); os eventos não são disjuntos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Experimentos em duas urnas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--20",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 20,
+      "code": "20",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que conjunto descreve os valores reais de c para os quais as soluções de \\(x+y=1,\\ x^3+y^3=c^2\\) são reais?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Realidade das raízes de um sistema Que conjunto descreve os valores reais de c para os quais as soluções de \\(x+y=1,\\ x^3+y^3=c^2\\) são reais?",
+      "answer": "E",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Realidade das raízes de um sistema",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 20,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2018.pdf",
+        "choicesProvenance": "Dados, distinções e ordem das cinco opções do original, em notação matemática ou descrição editorial.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "04cd9d2a80d47d9a0334de29fce343afce416935a5554d7979433b6e8ab65565",
+            "skill": "Realidade das raízes de um sistema"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\((-\\infty,-1/4)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\((-\\infty,-1/4]\\cup[1/4,+\\infty)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\([-1/2,-1/4]\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\([1/2,+\\infty)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\((-\\infty,-1/2]\\cup[1/2,+\\infty)\\)"
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A identidade para a soma de cubos fornece \\(c^2=1-3xy\\), portanto \\(xy=(1-c^2)/3\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As duas incógnitas são raízes de \\(t^2-t+(1-c^2)/3=0\\), com discriminante \\((4c^2-1)/3\\). Ele não é negativo exatamente quando \\(|c|\\ge1/2\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Realidade das raízes de um sistema",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--21",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 21,
+      "code": "21",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um poliedro convexo tem somente faces triangulares e quadrangulares. O número de arestas e os números de faces triangulares e quadrangulares, nessa ordem, formam PA de razão −5. Quantos vértices possui?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Euler e a contagem das faces Um poliedro convexo tem somente faces triangulares e quadrangulares. O número de arestas e os números de faces triangulares e quadrangulares, nessa ordem, formam PA de razão −5. Quantos vértices possui?",
+      "answer": "6 vértices.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Euler e a contagem das faces",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 21,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "bf294ab9db805628f44d0836e690b494185c2ecf99a1d2cee201254619581954",
+            "skill": "Euler e a contagem das faces"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se há E arestas, os números de faces são \\(E-5\\) e \\(E-10\\). Contar incidências de lados em todas as faces dá \\(3(E-5)+4(E-10)=2E\\), portanto \\(E=11\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Há seis faces triangulares e uma quadrangular. Pela identidade de Euler, \\(V=2+11-7=6\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Euler e a contagem das faces",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--22",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 22,
+      "code": "22",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine os reais x tais que \\(3^{x-2}+\\sum_{k=1}^{4}3^{x+k}\\le1081/18\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Soma de potências com expoente variável Determine os reais x tais que \\(3^{x-2}+\\sum_{k=1}^{4}3^{x+k}\\le1081/18\\).",
+      "answer": "\\(x\\le-\\log_3 2\\).",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Soma de potências com expoente variável",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 22,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "cb8376b426d456882dfd078868584caa2a46ae235985bf371cfdd62c50222789",
+            "skill": "Soma de potências com expoente variável"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Coloque \\(3^x\\) em evidência. O fator numérico restante é \\(1/9+3+9+27+81=1081/9\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A inequação se reduz a \\(3^x\\le1/2\\). Use a monotonicidade da exponencial para obter o intervalo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Soma de potências com expoente variável",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--23",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 23,
+      "code": "23",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere \\(C_1:x^2+y^2=1\\), \\(C_2:(x-4)^2+y^2=4\\) e \\(A=(3,\\sqrt3)\\). Determine centro e raio de uma circunferência que passe por A e tangencie as duas dadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Circunferência tangente a duas outras Considere \\(C_1:x^2+y^2=1\\), \\(C_2:(x-4)^2+y^2=4\\) e \\(A=(3,\\sqrt3)\\). Determine centro e raio de uma circunferência que passe por A e tangencie as duas dadas.",
+      "answer": "Uma possibilidade é o centro \\((1/4,15\\sqrt3/4)\\) e o raio \\(11/2\\). Outra é \\((23/4,-7\\sqrt3/4)\\) com o mesmo raio.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Circunferência tangente a duas outras",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 23,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a45dc66193582de6b93e457593baee64a71e38906362b600777a8bb1f220df7b",
+            "skill": "Circunferência tangente a duas outras"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ponto A está em \\(C_2\\); para a tangência nele, escreva o centro procurado como \\(O=(4-t,\\sqrt3 t)\\), sobre a reta que une \\((4,0)\\) a A. O raio é \\(2|t-1|\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Busque, por exemplo, \\(t>1\\) com tangência externa a \\(C_1\\). A condição é \\((4-t)^2+3t^2=(2t-1)^2\\), dando \\(t=15/4\\). Para o outro centro, \\(t=-7/4\\): a distância à origem é 13/2 e a distância ao centro de \\(C_2\\) é 7/2, conferindo tangência externa à primeira e interna à segunda."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Circunferência tangente a duas outras",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--24",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para \\(z=\\cos(\\pi/7)+i\\sin(\\pi/7)\\), (a) escreva os cossenos de \\(\\pi/7,3\\pi/7,5\\pi/7\\) em função de z, usando potências. (b) Encontre inteiros a e b cuja razão seja a soma dos três cossenos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cossenos nas raízes da unidade Para \\(z=\\cos(\\pi/7)+i\\sin(\\pi/7)\\), (a) escreva os cossenos de \\(\\pi/7,3\\pi/7,5\\pi/7\\) em função de z, usando potências. (b) Encontre inteiros a e b cuja razão seja a soma dos três cossenos.",
+      "answer": "(a) \\((z^k+z^{-k})/2\\), respectivamente para \\(k=1,3,5\\). (b) \\(a=1,b=2\\).",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Cossenos nas raízes da unidade",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 24,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1610d87dec703bd26b2669a56cd13352d29c11b4d343287a3314ebda57baa243",
+            "skill": "Cossenos nas raízes da unidade"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como \\(|z|=1\\), \\(z^{-k}\\) é conjugado de \\(z^k\\). A média fornece a parte real, isto é, o cosseno pedido."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma \\(z+z^3+\\cdots+z^{13}\\) é zero pela fórmula da PG, pois \\(z^{14}=1\\) e \\(z^2\\ne1\\). Há três pares conjugados e o termo \\(z^7=-1\\); logo duas vezes a soma dos cossenos vale 1."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Cossenos nas raízes da unidade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--25",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma reta separa A e B em semiplanos opostos. As distâncias de A e B à reta são 3 e 6, e AB mede 15. Um círculo passa por A e B e corta a reta em M e N. Encontre o menor comprimento possível de MN."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Corda mínima em uma família de círculos Uma reta separa A e B em semiplanos opostos. As distâncias de A e B à reta são 3 e 6, e AB mede 15. Um círculo passa por A e B e corta a reta em M e N. Encontre o menor comprimento possível de MN.",
+      "answer": "\\(10\\sqrt2\\).",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Corda mínima em uma família de círculos",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 25,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "83a646259834dc2472e6accf708bec875e86cec5f0d9b843e8220e91c6bacdf3",
+            "skill": "Corda mínima em uma família de círculos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tome a reta como eixo x e \\(A=(0,3)\\). Podemos tomar \\(B=(12,-6)\\), pois a separação horizontal vale \\(\\sqrt{15^2-9^2}=12\\). Escreva o círculo como \\(x^2+y^2+ux+vy+w=0\\). As condições nos dois pontos dão \\(v=19+4u/3,\\ w=-66-4u\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No eixo, as duas raízes da quadrática distam \\(\\sqrt{u^2-4w}=\\sqrt{(u+8)^2+200}\\). O mínimo, atingido em \\(u=-8\\), é \\(10\\sqrt2\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Corda mínima em uma família de círculos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--26",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolhem-se k bolas sem reposição dentre dez brancas e seis pretas. (a) Para \\(0\\le k\\le10\\) e \\(0\\le k-r\\le6\\), determine a chance de sair exatamente r brancas. (b) Use o resultado para calcular \\(\\sum_{r=0}^6\\binom{10}{r}\\binom6{6-r}\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Distribuição hipergeométrica Escolhem-se k bolas sem reposição dentre dez brancas e seis pretas. (a) Para \\(0\\le k\\le10\\) e \\(0\\le k-r\\le6\\), determine a chance de sair exatamente r brancas. (b) Use o resultado para calcular \\(\\sum_{r=0}^6\\binom{10}{r}\\binom6{6-r}\\).",
+      "answer": "(a) \\(\\binom{10}{r}\\binom6{k-r}/\\binom{16}k\\) nos casos viáveis; zero se a quantidade pedida for impossível. (b) 8.008.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Distribuição hipergeométrica",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 26,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f59d3cf3a72fc9782a44d4847165550baa251d1150b89171c2e9b87dc036b984",
+            "skill": "Distribuição hipergeométrica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Todas as amostras de tamanho k são equiprováveis. Para o evento desejado, escolha as r brancas entre dez e as demais entre seis pretas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para k=6, somar os numeradores sobre r conta todas as amostras uma única vez. O resultado é \\(\\binom{16}{6}=8008\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Distribuição hipergeométrica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--27",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quantos pares não ordenados de inteiros positivos têm mínimo múltiplo comum \\(126\\cdot10^3\\)?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pares com mínimo múltiplo comum fixo Quantos pares não ordenados de inteiros positivos têm mínimo múltiplo comum \\(126\\cdot10^3\\)?",
+      "answer": "473 pares.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Pares com mínimo múltiplo comum fixo",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 27,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "8635e6a31326a5c6a7965ddde0dd45d1c2cc6c602e27b53f86258b9bdbbe9b1b",
+            "skill": "Pares com mínimo múltiplo comum fixo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A fatoração é \\(2^4\\cdot3^2\\cdot5^3\\cdot7\\). Para um primo com expoente e, o máximo dos expoentes no par deve ser e. Há \\((e+1)^2-e^2=2e+1\\) escolhas ordenadas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O produto é \\(9\\cdot5\\cdot7\\cdot3=945\\). Só o par de dois números iguais ao próprio MMC é fixado pela troca; portanto a contagem sem ordem é \\((945+1)/2=473\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Pares com mínimo múltiplo comum fixo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--28",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 28,
+      "code": "28",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma pirâmide reta de base quadrada tem arestas laterais de 13 cm. O círculo inscrito na base ocupa \\(25\\pi/2\\) cm². Dois planos paralelos à base dividem a pirâmide em três sólidos de volumes iguais. Quais são as três alturas, do vértice para a base?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cortes de igual volume em pirâmide Uma pirâmide reta de base quadrada tem arestas laterais de 13 cm. O círculo inscrito na base ocupa \\(25\\pi/2\\) cm². Dois planos paralelos à base dividem a pirâmide em três sólidos de volumes iguais. Quais são as três alturas, do vértice para a base?",
+      "answer": "\\(12/\\sqrt[3]3\\), \\(12[\\sqrt[3]{2/3}-\\sqrt[3]{1/3}]\\) e \\(12[1-\\sqrt[3]{2/3}]\\) cm.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Cortes de igual volume em pirâmide",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 28,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c71f26262a8aa25b3e6e5a2ac79c3df1332fa1ad2c174fa18d1c5d1f6301655b",
+            "skill": "Cortes de igual volume em pirâmide"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O inraio da base é \\(5/\\sqrt2\\), e o raio até um vértice do quadrado é 5. A altura da pirâmide vale \\(\\sqrt{13^2-5^2}=12\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os volumes das pirâmides semelhantes desde a ponta são proporcionais aos cubos de suas alturas. A primeira altura acumulada vale \\(12\\sqrt[3]{1/3}\\), a segunda \\(12\\sqrt[3]{2/3}\\); as diferenças sucessivas dão as três espessuras."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Cortes de igual volume em pirâmide",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--29",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 29,
+      "code": "29",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um polinômio não nulo p é divisível por \\(x^3-4x^2+5x-2\\) e por \\(x^3-5x^2+8x-4\\). Determine o menor grau possível de p."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Grau do múltiplo comum mínimo Um polinômio não nulo p é divisível por \\(x^3-4x^2+5x-2\\) e por \\(x^3-5x^2+8x-4\\). Determine o menor grau possível de p.",
+      "answer": "Grau 4.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Grau do múltiplo comum mínimo",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 29,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "17463df1ca9622be6b5203ab926a9425037135cab526dc902edad650bed66a99",
+            "skill": "Grau do múltiplo comum mínimo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os divisores fatoram como \\((x-1)^2(x-2)\\) e \\((x-1)(x-2)^2\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O mínimo múltiplo comum retém a maior multiplicidade de cada raiz: \\((x-1)^2(x-2)^2\\). Ele próprio é admissível e tem grau 4."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Grau do múltiplo comum mínimo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2018-exame-de-escolaridade-matematica--30",
+      "examSourceKey": "ita-2018-exame-de-escolaridade-matematica",
+      "number": 30,
+      "code": "30",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Os pontos \\(A=(0,0),B=(3,0),C=(3,2)\\) delimitam um triângulo. Determine um ponto N no eixo x tal que a reta entre \\(P=(0,3)\\) e N divida a área do triângulo em partes iguais."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Reta que bissecta a área Os pontos \\(A=(0,0),B=(3,0),C=(3,2)\\) delimitam um triângulo. Determine um ponto N no eixo x tal que a reta entre \\(P=(0,3)\\) e N divida a área do triângulo em partes iguais.",
+      "answer": "\\(N=((1+\\sqrt{19})/2,0)\\).",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2018.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Reta que bissecta a área",
+        "institution": "ITA",
+        "edition": 2018,
+        "originalNumber": 30,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "3b3224e3a5890c2e84135486d67a052e86a98bc7bec55ef521ce1bec39b5b26a",
+            "skill": "Reta que bissecta a área"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Procure \\(N=(n,0)\\) entre A e B. A reta PN tem equação \\(y=3-3x/n\\) e encontra \\(AC:y=2x/3\\) à altura \\(6n/(9+2n)\\). O triângulo limitado por AN e esse ponto tem área \\(3n^2/(9+2n)\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A área total é 3. Igualar a expressão a 3/2 fornece \\(2n^2-2n-9=0\\), cuja raiz positiva está entre 0 e 3 e vale \\((1+\\sqrt{19})/2\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Reta que bissecta a área",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

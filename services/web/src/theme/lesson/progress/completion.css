@@ -1,0 +1,59 @@
+.lessonActions .lessonCompletion {
+  position: relative;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: none;
+}
+.lessonActions .lessonCompletion[aria-pressed="true"] {
+  --primary-hover: #206446;
+  --action-depth: #17503e;
+  --button-depth: var(--action-depth);
+  border-color: #246547;
+  background-color: #277354;
+  color: #fff;
+}
+.completionLabel {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  pointer-events: none;
+}
+.completionLabel[data-current="false"] {
+  position: absolute;
+  opacity: 0;
+  transform: translateY(-3px);
+}
+.completionLabel svg {
+  flex: none;
+  stroke-dasharray: 24;
+  stroke-dashoffset: 0;
+}
+.completionLabel[data-current="false"] svg {
+  stroke-dashoffset: 24;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lessonActions .lessonCompletion[data-motion] {
+    transition:
+      background-color 300ms ease,
+      border-color 300ms ease,
+      box-shadow 300ms ease,
+      translate 140ms ease;
+  }
+  .lessonCompletion[data-motion] .completionLabel {
+    transition:
+      opacity 115ms ease-out,
+      transform 150ms ease-out;
+  }
+  .lessonCompletion[data-motion] .completionLabel[data-current="true"] {
+    transition-duration: 190ms, 210ms;
+    transition-delay: 100ms;
+  }
+  .lessonCompletion[data-motion] .completionLabel svg {
+    transition: stroke-dashoffset 235ms ease;
+  }
+  .lessonCompletion[data-motion] .completionLabel[data-current="true"] svg {
+    transition-delay: 80ms;
+  }
+}

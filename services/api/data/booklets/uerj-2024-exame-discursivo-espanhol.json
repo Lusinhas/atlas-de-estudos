@@ -1,0 +1,792 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2024-exame-discursivo-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2024,
+    "phase": "2ª fase",
+    "booklet": "Espanhol",
+    "title": "UERJ 2024 · Exame Discursivo · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "coverage": "Espanhol, seção integral (questões 01–10), páginas 2–8 do PDF.",
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+      "sectionPages": [2, 8],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2024-discursivo-espanhol-01",
+      "examSourceKey": "uerj-2024-exame-discursivo-espanhol",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que os pais de Totó e Joel hesitaram em dar um bote aos filhos? Qual condição colocaram para o presente? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, La luz es como el agua, em Doce cuentos peregrinos. Trecho na página 2 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "O pedido do bote Por que os pais de Totó e Joel hesitaram em dar um bote aos filhos? Qual condição colocaram para o presente? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Não viam onde as crianças poderiam navegar na cidade. Para ganhar o bote, os irmãos deveriam conquistar um prêmio na escola.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "O pedido do bote",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "O pedido do bote",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare a objeção baseada no espaço urbano com o acordo feito depois: os pais aceitam o desejo dos filhos, mas o vinculam ao desempenho escolar."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-espanhol-02",
+      "examSourceKey": "uerj-2024-exame-discursivo-espanhol",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "A família retratada na história possui casa em cidades diferentes.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aponte quais são essas cidades e onde a família reside no momento em que se passa a narrativa.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Além do nome da cidade, destaque do texto, em espanhol, o elemento dêitico que também faz referência ao local de moradia.",
+          "role": "body"
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "AS QUESTÕES DEVERÃO SER RESPONDIDAS EM LÍNGUA PORTUGUESA. A LÍNGUA ESTRANGEIRA SÓ DEVERÁ SER UTILIZADA QUANDO O ENUNCIADO EXIGIR.",
+          "role": "body"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "LA LUZ ES COMO EL AGUA"
+        },
+        {
+          "type": "quote",
+          "text": "En Navidad los niños volvieron a pedir un bote de remos.\n\n−De acuerdo −dijo el papá−, lo compraremos cuando volvamos a Cartagena.\n\nTotó, de nueve años, y Joel, de siete, estaban más decididos de lo que sus padres creían.\n\n−No −dijeron a coro−. Nos hace falta ahora y aquí en Madrid.\n\n−Para empezar −dijo la madre−, aquí no hay más aguas navegables que la que sale de la ducha.\n\nTanto ella como el esposo tenían razón. En la casa de Cartagena de Indias había un patio con un muelle sobre la bahía, y un refugio para dos yates grandes. En cambio, aquí vivían apretados en el piso quinto del número 47 del Paseo de la Castellana. Pero al final ni él ni ella pudieron negarse, porque les habían prometido un bote de remos con su sextante y su brújula si se ganaban el laurel del tercer año de primaria, y se lo habían ganado. Así que el papá compró todo sin decirle nada a su esposa, que era la más reacia a pagar deudas de juego. Era un precioso bote de aluminio con un hilo dorado en la línea de flotación.\n\nEl miércoles por la noche, como todos los miércoles, los padres se fueron al cine. Los niños, dueños y señores de la casa, cerraron puertas y ventanas, y rompieron la bombilla encendida de una lámpara de la sala. Un chorro de luz dorada y fresca como el agua empezó a salir de la bombilla rota, y lo dejaron correr hasta que el nivel llegó a cuatro palmos. Entonces cortaron la corriente, sacaron el bote, y navegaron a placer por entre las islas de la casa. De modo que siguieron navegando los miércoles en la noche, aprendiendo el manejo del sextante y la brújula, hasta que los padres regresaban del cine y los encontraban dormidos como ángeles de tierra firme. Meses después, ansiosos de ir más lejos, pidieron unos equipos de pesca submarina. Con todo: máscaras, aletas, tanques y escopetas de aire comprimido.\n\nLos padres no dijeron al fin ni que sí ni que no. Pero Totó y Joel, que habían sido los últimos en los dos años anteriores, se ganaron en julio las dos gardenias de oro y el reconocimiento público del rector. Esa misma tarde, sin que hubieran vuelto a pedirlos, encontraron en el dormitorio los equipos de buzos en su empaque original.\n\nEn la premiación final los hermanos fueron aclamados como ejemplo para la escuela, y les dieron diplomas de excelencia. Esta vez no tuvieron que pedir nada, porque los padres les preguntaron qué querían. Ellos fueron tan razonables, que sólo quisieron una fiesta en casa para agasajar a los compañeros de curso.\n\nEl miércoles siguiente, mientras los padres veían otra película en el cine, la gente que pasó por la calle vio una cascada de luz que caía de un viejo edificio escondido entre los árboles. Salía por los balcones, se derramaba a raudales por la fachada, y se encauzó por la gran avenida en un torrente dorado que iluminó la ciudad. Llamados de urgencia, los bomberos forzaron la puerta del quinto piso, y encontraron la casa rebosada de luz hasta el techo.\n\nAl final del corredor, flotando entre dos aguas, Totó estaba sentado en la popa del bote, aferrado a los remos y con la máscara puesta, buscando el faro del puerto hasta donde le alcanzó el aire de los tanques, y Joel flotaba en la proa buscando todavía la altura de la estrella polar con el sextante, y flotaban por toda la casa sus treinta y siete compañeros de clase eternizados. Pues habían abierto tantas luces al mismo tiempo que la casa se había rebosado, y todo el cuarto año elemental de la escuela se había ahogado en el piso quinto del número 47 del Paseo de la Castellana. En Madrid de España, una ciudad remota de veranos ardientes y vientos helados, sin mar ni río, nunca fueron maestros en la ciencia de navegar en la luz."
+        },
+        {
+          "type": "source",
+          "text": "GABRIEL GARCÍA MÁRQUEZ Adaptado de Doce cuentos peregrinos. Bogotá: Pinguim, 2002."
+        }
+      ],
+      "searchText": null,
+      "answer": null,
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf#page=3",
+      "page": null,
+      "metadata": {
+        "group": "treino",
+        "external": true,
+        "sourceLabel": "UERJ 2024",
+        "phaseLabel": "2ª fase · Exame Discursivo",
+        "method": "Marque os nomes das duas cidades. Depois procure no espanhol um indicador de lugar ligado ao ponto de vista das personagens no momento da fala.",
+        "originalSource": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/46.pdf#page=55",
+        "alias": "uerj-2024-discursivo-espanhol-02"
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": null,
+        "steps": [],
+        "why": "A casa com cais fica em Cartagena de Índias. Os meninos querem usar o barco onde estão agora e dizem «aquí en Madrid». A família mora em Madri nesse momento. A palavra que se deve transcrever é «aquí».",
+        "parts": [],
+        "sourceProvider": null,
+        "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/46.pdf#page=55",
+        "sourcePage": null,
+        "author": "Atlas",
+        "kind": "editorial"
+      },
+      "external": true
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-espanhol-03",
+      "examSourceKey": "uerj-2024-exame-discursivo-espanhol",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nas linhas 1 e 14, que sentido os verbos auxiliares acrescentam às ações de pedir e de sair? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, La luz es como el agua, em Doce cuentos peregrinos. Trecho na página 2 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Repetição e início Nas linhas 1 e 14, que sentido os verbos auxiliares acrescentam às ações de pedir e de sair? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Com volver a, o pedido ocorre novamente. Com empezar a, marca-se o começo da saída.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Repetição e início",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Repetição e início",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As perífrases mostram como a ação acontece no tempo. Uma pressupõe uma ocorrência anterior e a outra destaca o limite inicial do acontecimento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-espanhol-04",
+      "examSourceKey": "uerj-2024-exame-discursivo-espanhol",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como Totó e Joel transformam o apartamento para usar o bote? Copie em espanhol o trecho das linhas 17–18 que mostra que os pais ignoravam essa atividade. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, La luz es como el agua, em Doce cuentos peregrinos. Trecho na página 2 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Como os meninos navegam Como Totó e Joel transformam o apartamento para usar o bote? Copie em espanhol o trecho das linhas 17–18 que mostra que os pais ignoravam essa atividade. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Eles quebram uma lâmpada, deixam a luz atingir quatro palmos de altura e navegam nela. A passagem pedida começa em “hasta que los padres regresaban del cine” e vai até o fim da comparação com anjos de terra firme.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Como os meninos navegam",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Como os meninos navegam",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na lógica do conto, a luz adquire propriedades de um líquido. A volta dos pais encerra o passeio e os meninos já parecem dormir, razão pela qual os adultos não descobrem a brincadeira."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-espanhol-05",
+      "examSourceKey": "uerj-2024-exame-discursivo-espanhol",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na linha 12, compare o valor temporal de miércoles nos grupos com o artigo singular e com o artigo plural. Explique a diferença gramatical. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, La luz es como el agua, em Doce cuentos peregrinos. Trecho na página 2 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Uma vez e todas as semanas Na linha 12, compare o valor temporal de miércoles nos grupos com o artigo singular e com o artigo plural. Explique a diferença gramatical. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "El miércoles localiza o fato em uma quarta-feira determinada. Los miércoles, com a indicação de totalidade, indica repetição nas quartas-feiras.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Uma vez e todas as semanas",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Uma vez e todas as semanas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O nome do dia mantém a mesma forma. O número do artigo distingue a ocorrência localizada do hábito que se repete semanalmente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-espanhol-06",
+      "examSourceKey": "uerj-2024-exame-discursivo-espanhol",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nas linhas 2, 10, 14 e 22, recupere em espanhol os referentes de lo ou los nos quatro trechos destacados na prova. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, La luz es como el agua, em Doce cuentos peregrinos. Trecho na página 2 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Objetos retomados pelos pronomes Nas linhas 2, 10, 14 e 22, recupere em espanhol os referentes de lo ou los nos quatro trechos destacados na prova. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Em ordem: un bote; el laurel del tercer año de primaria; un chorro de luz dorada y fresca; unos equipos de pesca submarina.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Objetos retomados pelos pronomes",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 6,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Objetos retomados pelos pronomes",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Procure o objeto que se compra, o prêmio conquistado, o que se deixa correr e os equipamentos pedidos de novo. O plural do último pronome ajuda a localizar o último referente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-espanhol-07",
+      "examSourceKey": "uerj-2024-exame-discursivo-espanhol",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O que acontece aos colegas dos irmãos no fim do conto? Que relação há entre o destino deles e a comparação presente no título? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, La luz es como el agua, em Doce cuentos peregrinos. Trecho na página 2 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "O desfecho e o título O que acontece aos colegas dos irmãos no fim do conto? Que relação há entre o destino deles e a comparação presente no título? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Os colegas se afogam na luz. O título compara a luz à água, e o fim da narrativa leva essa associação às consequências de um verdadeiro afogamento.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "O desfecho e o título",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 7,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "O desfecho e o título",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O mesmo recurso fantástico que permitiu às crianças navegar cria o perigo final. A comparação anunciada no título organiza os dois acontecimentos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-espanhol-08",
+      "examSourceKey": "uerj-2024-exame-discursivo-espanhol",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual regra o adulto viola ao levar Gaturro ao cinema? No primeiro quadrinho, indique uma pista visual e uma fala que permitam inferir a infração. Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Nik, Gaturro. Tira ambientada em uma sala de cinema, reproduzida pela UERJ. Trecho na página 7 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "Uma norma na sala de cinema Qual regra o adulto viola ao levar Gaturro ao cinema? No primeiro quadrinho, indique uma pista visual e uma fala que permitam inferir a infração. Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "O cinema não permite a entrada de animais. O homem olha para o lado, preocupado em ser visto, e avisa ao gato que já pode sair.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Uma norma na sala de cinema",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 8,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourceSupportPages": [7],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Uma norma na sala de cinema",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O gesto de verificar os arredores e a ordem dada somente depois de entrar sugerem que o animal precisou ser escondido."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-espanhol-09",
+      "examSourceKey": "uerj-2024-exame-discursivo-espanhol",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que recurso linguístico aparece em plop e toing? Qual é sua função e que efeito seu uso frequente produz na leitura de quadrinhos? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Nik, Gaturro. Tira ambientada em uma sala de cinema, reproduzida pela UERJ. Trecho na página 7 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "O som nos quadrinhos Que recurso linguístico aparece em plop e toing? Qual é sua função e que efeito seu uso frequente produz na leitura de quadrinhos? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "São onomatopeias. Representam ruídos pela escrita e tornam os movimentos e acontecimentos mais expressivos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "O som nos quadrinhos",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 9,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourceSupportPages": [7],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "O som nos quadrinhos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Numa narrativa gráfica, o leitor vê o salto e lê uma palavra que lhe sugere o som. Os dois signos reforçam a percepção do movimento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2024-discursivo-espanhol-10",
+      "examSourceKey": "uerj-2024-exame-discursivo-espanhol",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No terceiro quadrinho, por que a senhora interroga o companheiro sobre o gato? Como a resposta dele cria humor? Responda em português, mantendo no original as transcrições solicitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Nik, Gaturro. Tira ambientada em uma sala de cinema, reproduzida pela UERJ. Trecho na página 7 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "O salto e os efeitos especiais No terceiro quadrinho, por que a senhora interroga o companheiro sobre o gato? Como a resposta dele cria humor? Responda em português, mantendo no original as transcrições solicitadas.",
+      "answer": "Ela busca confirmar se o gato realmente passou sobre suas cabeças. Ele toma o salto real por um efeito especial do filme.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Estrangeiras.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "O salto e os efeitos especiais",
+        "institution": "UERJ",
+        "edition": 2024,
+        "originalNumber": 10,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=13975",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourceSupportPages": [7],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "O salto e os efeitos especiais",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A personagem tenta verificar algo ocorrido na sala. O interlocutor interpreta o mesmo fato segundo o que se espera de uma produção cinematográfica; a divergência entre as explicações produz o humor."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/243/prova/Espanhol.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,1809 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2023-primeira-fase-ingles",
+    "institutionSlug": "ufpr",
+    "year": 2023,
+    "phase": "1ª fase",
+    "kind": "vestibular",
+    "booklet": "Conhecimentos gerais · Inglês",
+    "title": "UFPR · 2023 · 1ª fase · Conhecimentos gerais · Inglês",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+    "questionCount": 14,
+    "metadata": {
+      "originalQuestionCount": 90,
+      "totalOriginal": 90,
+      "includedNumbers": [9, 13, 14, 15, 22, 24, 39, 43, 54, 60, 63, 67, 76, 80]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--9",
+      "examSourceKey": "ufpr-2023-primeira-fase-ingles",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "biologia",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+      "page": 4,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "A respeito das trocas gasosas em tecidos e órgãos das plantas, é correto afirmar:",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nos manguezais, o sedimento encharcado possui pouco oxigênio disponível. As raízes continuam realizando respiração celular e precisam manter trocas gasosas com um meio que forneça oxigênio."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os pneumatóforos crescem acima do substrato e apresentam aberturas que permitem a entrada de ar. Esse é o mecanismo identificado em C."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf"
+      },
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 4,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A respeito das trocas gasosas em tecidos e órgãos das plantas, é correto afirmar:"
+        }
+      ],
+      "context": null,
+      "answer": "C",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As folhas são as partes das plantas que mais realizam trocas gasosas com o ambiente, garantindo que a taxa de fotossíntese seja sempre mais alta do que a taxa respiratória."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Em cactáceas, as trocas gasosas ocorrem somente durante dia, pois a alta incidência de luz solar promove a abertura dos estômatos."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Devido à baixa disponibilidade de oxigênio dissolvido na água ou presente no solo, plantas de mangues retiram oxigênio do ar por meio de pneumatóforos."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Plantas são adaptadas a manter as trocas gasosas em taxas constantes, independentemente das variações de temperatura e luminosidade ambiental."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As plantas realizam apenas respiração anaeróbica, pois o gás oxigênio não é utilizado pela planta, mas liberado para a atmosfera durante a fotossíntese."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--13",
+      "examSourceKey": "ufpr-2023-primeira-fase-ingles",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "matematica",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+      "page": 5,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Na figura ao lado, tem-se duas circunferências que se tangenciam no ponto \\(Q\\). Os raios dessas circunferências são \\(R_1\\) e \\(R_2\\), com \\(R_1<R_2\\). Cada uma das retas \\(r\\) e \\(s\\) é tangente simultaneamente às duas circunferências; adicionalmente, essas retas se intersectam no ponto \\(P\\). Qual é a distância entre os pontos \\(P\\) e \\(Q\\)?",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os centros das circunferências estão na bissetriz do ângulo entre as tangentes. Chame de \\(d\\) a distância de \\(P\\) ao centro da menor. A distância entre os centros é \\(R_1+R_2\\), pois as circunferências se tocam externamente."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao traçar um raio até cada ponto de tangência com a reta \\(r\\), formam-se dois triângulos retângulos semelhantes. A razão entre as distâncias de \\(P\\) aos centros é igual à razão entre os raios."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[\\frac{d+R_1+R_2}{d}=\\frac{R_2}{R_1}\\quad\\Longrightarrow\\quad d=\\frac{R_1(R_1+R_2)}{R_2-R_1}.\\]"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ponto \\(Q\\) fica um raio além do centro menor. Portanto,"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[PQ=d+R_1=\\frac{2R_1R_2}{R_2-R_1}.\\]"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 5,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf"
+      },
+      "metadata": {
+        "originalNumber": 13,
+        "sourcePage": 5,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na figura ao lado, tem-se duas circunferências que se tangenciam no ponto \\(Q\\). Os raios dessas circunferências são \\(R_1\\) e \\(R_2\\), com \\(R_1<R_2\\). Cada uma das retas \\(r\\) e \\(s\\) é tangente simultaneamente às duas circunferências; adicionalmente, essas retas se intersectam no ponto \\(P\\). Qual é a distância entre os pontos \\(P\\) e \\(Q\\)?"
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/363608ef9ce90f65974fe881.webp",
+            "alt": "Duas circunferências de raios diferentes se tangenciam em Q. Duas tangentes comuns r e s encontram-se em P."
+          }
+        }
+      ],
+      "context": null,
+      "answer": "E",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2\\frac{R_1+R_2}{R_2-R_1}\\)."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2\\frac{R_2-R_1}{R_1R_2}\\)."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2\\frac{R_1+R_2}{R_2R_1}\\)."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2\\frac{R_2-R_1}{R_1+R_2}\\)."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2\\frac{R_1R_2}{R_2-R_1}\\)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--14",
+      "examSourceKey": "ufpr-2023-primeira-fase-ingles",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "matematica",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+      "page": 5,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Sejam \\(r\\) e \\(s\\) retas no plano cartesiano que são perpendiculares e se intersectam no ponto \\((3,3)\\). Sabendo-se que a reta \\(r\\) intersecta o eixo \\(x\\) no ponto \\((2,0)\\), assinale a alternativa que corresponde ao valor numérico da área do triângulo delimitado pelas retas \\(r\\) e \\(s\\) e pelo eixo \\(x\\).",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A reta \\(r\\) passa por \\((2,0)\\) e \\((3,3)\\). Logo, seu coeficiente angular é \\(m_r=(3-0)/(3-2)=3\\). Como \\(s\\) é perpendicular a \\(r\\), seu coeficiente é \\(m_s=-1/3\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[y-3=-\\frac13(x-3).\\]"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para achar a intersecção de \\(s\\) com o eixo horizontal, coloque \\(y=0\\). Isso dá \\(x=12\\). A base do triângulo vai de 2 a 12 e a altura é a ordenada 3 do encontro das duas retas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[A=\\frac{(12-2)\\cdot3}{2}=15.\\]"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 5,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf"
+      },
+      "metadata": {
+        "originalNumber": 14,
+        "sourcePage": 5,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sejam \\(r\\) e \\(s\\) retas no plano cartesiano que são perpendiculares e se intersectam no ponto \\((3,3)\\). Sabendo-se que a reta \\(r\\) intersecta o eixo \\(x\\) no ponto \\((2,0)\\), assinale a alternativa que corresponde ao valor numérico da área do triângulo delimitado pelas retas \\(r\\) e \\(s\\) e pelo eixo \\(x\\)."
+        }
+      ],
+      "context": null,
+      "answer": "B",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "12."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "15."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "21."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "24."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "30."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--15",
+      "examSourceKey": "ufpr-2023-primeira-fase-ingles",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "matematica",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+      "page": 5,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Ana, Beatriz e Carlos escolhem lugares para se sentar em uma mesa hexagonal regular. Cada lugar corresponde a um dos lados do hexágono, que estão numerados de 1 a 6, conforme a figura ao lado. Os lados 1 e 4 são considerados lados opostos na mesa, assim como 2 e 5, e 3 e 6. De quantas formas diferentes Ana, Beatriz e Carlos podem escolher os lugares numerados de modo que nenhum deles fique sentado ao lado oposto do outro?",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Há três pares de lados opostos: 1 e 4, 2 e 5, 3 e 6. Para que ninguém fique em frente de outra pessoa, cada par deve contribuir com exatamente um lado."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "São duas escolhas para cada um dos três pares. Uma vez escolhidos os lados, as três pessoas podem ser distribuídas entre eles de seis maneiras, pois os lugares são numerados."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[2^3\\cdot3!=8\\cdot6=48.\\]"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 5,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf"
+      },
+      "metadata": {
+        "originalNumber": 15,
+        "sourcePage": 5,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ana, Beatriz e Carlos escolhem lugares para se sentar em uma mesa hexagonal regular. Cada lugar corresponde a um dos lados do hexágono, que estão numerados de 1 a 6, conforme a figura ao lado. Os lados 1 e 4 são considerados lados opostos na mesa, assim como 2 e 5, e 3 e 6. De quantas formas diferentes Ana, Beatriz e Carlos podem escolher os lugares numerados de modo que nenhum deles fique sentado ao lado oposto do outro?"
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/fc25e25a1870a165cf0aa982.webp",
+            "alt": "Hexágono regular com os seis lados numerados em volta da mesa, de 1 a 6."
+          }
+        }
+      ],
+      "context": null,
+      "answer": "A",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "48."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "36."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "24."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "12."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "8."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--22",
+      "examSourceKey": "ufpr-2023-primeira-fase-ingles",
+      "number": 22,
+      "code": "22",
+      "subjectSlug": "historia",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+      "page": 7,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "A doutrina de “Destino Manifesto” surgiu nos Estados Unidos no século XIX e se tornou influente no pensamento político daquele país. Nesse contexto, “Destino Manifesto” designa uma doutrina:",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "“Destino Manifesto” dava à expansão territorial norte-americana a aparência de uma missão necessária ou providencial. O argumento convertia interesses históricos e políticos em um destino supostamente excepcional da nação."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Essa associação de justificativas religiosas e civilizatórias corresponde à alternativa C. Ela também ajuda a entender como a ideologia foi usada para legitimar a ocupação de territórios já habitados."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 7,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf"
+      },
+      "metadata": {
+        "originalNumber": 22,
+        "sourcePage": 7,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A doutrina de “Destino Manifesto” surgiu nos Estados Unidos no século XIX e se tornou influente no pensamento político daquele país. Nesse contexto, “Destino Manifesto” designa uma doutrina:"
+        }
+      ],
+      "context": null,
+      "answer": "C",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "anticolonial que visa resguardar a autonomia e a soberania das Américas contra a interferência das nações europeias."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "pan-americanista e busca a união política entre os Estados da América Latina e da América do Norte."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "de excepcionalismo dos Estados Unidos baseada em argumentos religiosos e civilizacionais."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "emancipatória que propunha a abolição da escravidão nas Américas e a demarcação de terras indígenas."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "revolucionária que defendia a independência dos Estados Unidos e o fim das relações políticas com o Império Britânico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--24",
+      "examSourceKey": "ufpr-2023-primeira-fase-ingles",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "historia",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+      "page": 8,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "A partir dos conhecimentos sobre o período da Independência do Brasil e do período do Império brasileiro, assinale a alternativa que indica corretamente aspectos que o referido projeto conservador manteve no Brasil após a Independência.",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A independência rompeu o vínculo político com Portugal, mas não desfez as relações sociais e econômicas que sustentavam as elites. A escravidão e o predomínio da grande propriedade permaneceram durante o Império."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A participação política também seguiu restrita. Associar esses três elementos permite reconhecer a continuidade destacada pelo excerto, na alternativa E."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 8,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf"
+      },
+      "metadata": {
+        "originalNumber": 24,
+        "sourcePage": 8,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir dos conhecimentos sobre o período da Independência do Brasil e do período do Império brasileiro, assinale a alternativa que indica corretamente aspectos que o referido projeto conservador manteve no Brasil após a Independência."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o excerto que a historiadora Lilia Schwarcz escreveu sobre a Independência do Brasil em 1822:"
+        },
+        {
+          "type": "quote",
+          "text": "A independência brasileira resultou, além do mais, de um projeto muito conservador que pretendia manter, mais do que mudar."
+        },
+        {
+          "type": "source",
+          "text": "(SCHWARCZ, Lilia. 2022 é aqui e agora. [i]Nexo Jornal[/i], São Paulo, 17 jan. 2022.)"
+        }
+      ],
+      "answer": "E",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O sistema imperialista, a propriedade colonial e o poder moderador."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O sistema feudalista, a propriedade comunal e o gabinete de conciliação."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O sistema mercantilista, a propriedade estatal e o parlamentarismo às avessas."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O sistema oligopolista, a propriedade multicultora e a política do café-com-leite."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O sistema escravista, a propriedade latifundiária e a política restrita à elite."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--39",
+      "examSourceKey": "ufpr-2023-primeira-fase-ingles",
+      "number": 39,
+      "code": "39",
+      "subjectSlug": "lingua-portuguesa",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+      "page": 11,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Para a adequada interpretação do texto, é necessário identificar a que informações, apresentadas previamente, correspondem algumas expressões de sentido vago e empregadas pelo autor. Isso posto, considere as seguintes afirmativas: 1. Na expressão “para que”, linha 9, “que” é pronome relativo cujo referente é “ele próprio”. 2. O termo destacado na expressão “trata-[u]se[/u]”, linha 6, refere-se a “técnica de atenção”. 3. O termo grifado na expressão “que [u]se[/u] assemelha”, linha 12, é marca de indeterminação. 4. “Por isso”, linha 10, estabelece relação conclusiva com o período imediatamente anterior. Assinale a alternativa correta.",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na primeira afirmação, “para que” introduz uma finalidade. O “que” não retoma “ele próprio”. Em “trata-se de”, o “se” não é um pronome substituindo a expressão “técnica de atenção”. Já em “se assemelha” há sujeito identificável e o “se” integra o verbo pronominal. As três primeiras afirmações são falsas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O período anterior enumera atividades simultâneas do animal. “Por isso” introduz a consequência dessa atenção dividida: a dificuldade de aprofundamento contemplativo. Só a afirmação 4 é verdadeira."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 11,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf"
+      },
+      "metadata": {
+        "originalNumber": 39,
+        "sourcePage": 11,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para a adequada interpretação do texto, é necessário identificar a que informações, apresentadas previamente, correspondem algumas expressões de sentido vago e empregadas pelo autor. Isso posto, considere as seguintes afirmativas:"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "1. Na expressão “para que”, linha 9, “que” é pronome relativo cujo referente é “ele próprio”."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "2. O termo destacado na expressão “trata-[u]se[/u]”, linha 6, refere-se a “técnica de atenção”."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "3. O termo grifado na expressão “que [u]se[/u] assemelha”, linha 12, é marca de indeterminação."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "4. “Por isso”, linha 10, estabelece relação conclusiva com o período imediatamente anterior."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Assinale a alternativa correta."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto a seguir é referência para as questões 37 a 41."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "O tédio profundo"
+        },
+        {
+          "type": "quote",
+          "text": "1  O excesso de positividade se manifesta também como excesso de estímulos, informações e impulsos. Modifica radicalmente a\n2  estrutura e economia da atenção. Com isso se fragmenta e destrói a atenção. Também a crescente sobrecarga de trabalho torna\n3  necessária uma técnica específica relacionada ao tempo e à atenção, que tem efeitos novamente na estrutura da atenção. A técnica\n4  temporal e de atenção multitasking (multitarefa) não representa nenhum progresso civilizatório. A multitarefa não é uma capacidade\n5  para a qual só seria capaz o homem na sociedade trabalhista e de informação pós-moderna. Trata-se antes de um retrocesso. A\n6  multitarefa está amplamente disseminada entre os animais em estado selvagem. Trata-se de uma técnica de atenção, indispensável\n7  para sobreviver na vida selvagem."
+        },
+        {
+          "type": "quote",
+          "text": "8  Um animal ocupado no exercício da mastigação de sua comida tem de ocupar-se ao mesmo tempo com outras atividades. Deve\n9  cuidar para que, ao comer, ele próprio não acabe comido. Na vida selvagem, o animal está obrigado a dividir sua atenção em\n10  diversas atividades. Por isso, não é capaz de aprofundamento contemplativo – nem para comer, nem no copular. O animal não\n11  pode mergulhar contemplativamente no que tem diante de si, pois tem de elaborar ao mesmo tempo o que tem atrás de si. Não\n12  apenas a multitarefa, mas também atividades como jogos de computador geram uma atenção ampla, mas rasa, que se assemelha\n13  à atenção de um animal selvagem. As mais recentes evoluções sociais e a mudança de estrutura da atenção aproximam cada vez\n14  mais a sociedade humana da vida selvagem."
+        },
+        {
+          "type": "source",
+          "text": "(Extraído e Adaptado de: HAN, Byung-Chul. Sociedade do cansaço. Petrópolis, RJ: Vozes, 2017. p. 31-32.)"
+        }
+      ],
+      "answer": "A",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente a afirmativa 4 é verdadeira."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas 1 e 4 são verdadeiras."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas 2 e 3 são verdadeiras."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas 1, 2 e 3 são verdadeiras."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As afirmativas 1, 2, 3 e 4 são verdadeiras."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--43",
+      "examSourceKey": "ufpr-2023-primeira-fase-ingles",
+      "number": 43,
+      "code": "43",
+      "subjectSlug": "lingua-portuguesa",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+      "page": 11,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Assinale, dentre as alternativas a seguir, aquela que traz o ditado popular cujo sentido se assemelha aos versos de Ataulfo Alves.",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma laranja madura e à mão parece uma oportunidade. O segundo verso pergunta, implicitamente, por que ninguém a colheu: ela pode estar bichada ou o pé pode abrigar marimbondos. O que parecia vantajoso desperta suspeita."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O provérbio da alternativa E é construído sobre a mesma mudança de perspectiva. Um benefício aparentemente generoso demais leva a desconfiar de um problema oculto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 11,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf"
+      },
+      "metadata": {
+        "originalNumber": 43,
+        "sourcePage": 11,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Assinale, dentre as alternativas a seguir, aquela que traz o ditado popular cujo sentido se assemelha aos versos de Ataulfo Alves."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere os versos da canção “Laranja Madura”, de Ataulfo Alves:"
+        },
+        {
+          "type": "quote",
+          "text": "“Laranja madura na beira da estrada\nTá bichada Zé ou tem marimbondo no pé”"
+        }
+      ],
+      "answer": "E",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A cavalo dado não se olham os dentes."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Quem ama o feio bonito lhe parece."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Pimenta nos olhos dos outros é refresco."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Um dia é da caça, outro, do caçador."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Quando a esmola é demais, o santo desconfia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--54",
+      "examSourceKey": "ufpr-2023-primeira-fase-ingles",
+      "number": 54,
+      "code": "54",
+      "subjectSlug": "literatura",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+      "page": 14,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Considerando esse poema e a integralidade da obra de que foi retirado, assinale a alternativa correta.",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No poema, os copos de fato se quebram: caem na pia ou no chão e deixam cacos. A voz que fala trata esses fragmentos com cuidado, mas também descreve a si mesma como alguém sujeita a “quebrar”."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O mesmo verbo passa, nesse segundo uso, da quebra material para uma experiência subjetiva de fragilidade. O contraste entre o sentido literal aplicado aos copos e o figurado aplicado ao eu poético sustenta B."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 14,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf"
+      },
+      "metadata": {
+        "originalNumber": 54,
+        "sourcePage": 14,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considerando esse poema e a integralidade da obra de que foi retirado, assinale a alternativa correta."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o poema a seguir."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Tenho quebrado copos"
+        },
+        {
+          "type": "quote",
+          "text": "Tenho quebrado copos\né o que tenho feito\nraramente me machuco embora uma vez sim\numa vez quebrei um copo com as mãos\nera frágil demais foi o que pensei\nera feito para quebrar-se foi o que pensei\ne não: eu fui feita para quebrar\nem geral eles apenas se espatifam\nna pia entre a louça branca e os talheres\n(esses não quebram nunca) ou no chão\nespalhando-se então com um baque luminoso\ntenho recolhido cacos\ntenho observado brevemente seu formato\npensando que acontecer é irreversível\npensando em como é fácil destroçar\ntenho embrulhado os cacos com jornal\npara que ninguém se machuque\ncomo minha mãe me ensinou\ncomo se fosse mesmo possível\nevitar os cortes\n(mas que não seja eu a ferir)\ntenho andado a tentar\nnão me ferir e não ferir os outros\nenquanto esgoto o estoque de copos\nmas não tenho quebrado minhas próprias mãos\ngolpeando os azulejos\nnão tenho passado a noite\ndeitada no chão de mármore\nestudando as trocas de calor\nnão tenho mastigado o vidro\nprocurando separar na boca\no sabor do sangue o sabor do sabão\nnem tenho feito uma oração\npelo destino variado\ndo que antes era um\ne por minha força morre múltiplo\ntenho quebrado copos\npara isso parece deram-me mãos\ntenho depois encontrado\ncacos que não recolhi\ne que identifico por um brilho súbito\nno chão da cozinha de manhã\ntenho andado com cuidado\ncom os olhos no chão\nà procura de algo que brilhe\ne tenho quebrado copos\né o que tenho feito"
+        },
+        {
+          "type": "source",
+          "text": "(MARQUES, Ana Martins. [i]O livro das semelhanças[/i]. São Paulo. Companhia das Letras, 2015. p. 101-102.)"
+        }
+      ],
+      "answer": "B",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O poema apresenta eventos sobrenaturais, envolvendo objetos raros e incomuns."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O verbo “quebrar”, quando se refere ao eu do poema, é empregado em sentido figurado."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O poema usa parênteses em dois versos, sendo que no primeiro a expressão retomada é a pia da cozinha."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O texto afirma que os copos são mastigados à noite e deixam na boca um gosto de sabão misturado ao de sangue."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Os cacos de copo são deixados no chão de mármore, onde é costume se deitar à noite."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--60",
+      "examSourceKey": "ufpr-2023-primeira-fase-ingles",
+      "number": 60,
+      "code": "60",
+      "subjectSlug": "quimica",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+      "page": 16,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Considere as seguintes informações acerca dos compostos orgânicos A, B e C.  Com base nessas informações, os compostos A, B e C são, respectivamente:",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para que ocorra adição de \\(\\mathrm{HBr}\\), A precisa ter uma insaturação. Entre as opções apresentadas, o hidrocarboneto de fórmula \\(\\mathrm{C_3H_6}\\) é o propeno."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na adição usual de HBr ao propeno, o bromo fica predominantemente ligado ao carbono central, formando 2-bromopropano. Na substituição descrita, a hidroxila ocupa o lugar do bromo e forma propan-2-ol. Essa sequência corresponde a C."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 16,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf"
+      },
+      "metadata": {
+        "originalNumber": 60,
+        "sourcePage": 16,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere as seguintes informações acerca dos compostos orgânicos A, B e C."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "O composto A possui fórmula molecular \\(\\mathrm{C_3H_6}\\).",
+            "O composto B é o produto majoritário da reação de adição do ácido bromídrico em A \\((\\mathrm{A+HBr\\rightarrow B})\\).",
+            "O composto C é o produto orgânico de substituição da reação entre B e hidróxido de potássio \\((\\mathrm{B+KOH\\rightarrow C})\\)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base nessas informações, os compostos A, B e C são, respectivamente:"
+        }
+      ],
+      "context": null,
+      "answer": "C",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Propano; 1-bromopropano; propano-1-ol."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Propino; 2-bromopropano; propan-2-ol."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Propeno; 2-bromopropano; propan-2-ol."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Propino; 1-bromopropano; propan-1-ol."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Propeno; 1-bromopropano; propan-1-ol."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--63",
+      "examSourceKey": "ufpr-2023-primeira-fase-ingles",
+      "number": 63,
+      "code": "63",
+      "subjectSlug": "quimica",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+      "page": 17,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "O gráfico de barras a seguir mostra a relação da intensidade de cor observada para uma amostra de 10 mL em função da concentração de fosfato.  Uma amostra de 2 mL da água de um rio foi misturada com 8 mL de água pura (destilada) de modo a produzir 10 mL de solução. Essa solução foi submetida ao teste com azul de molibdênio que forneceu o resultado de intensidade de cor igual a 3 unidades arbitrárias. O valor de concentração de fosfato na água desse rio é mais próximo de:",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No gráfico, intensidade de cor 3 corresponde à concentração de \\(0{,}5\\,\\mathrm{mg/L}\\). Essa é a concentração após a diluição de 2 mL de água do rio até o volume final de 10 mL."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O acréscimo de água destilada não altera a massa de fosfato. Igualando concentração vezes volume antes e depois, obtemos"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[c_{\\mathrm{rio}}\\cdot2=0{,}5\\cdot10\\quad\\Longrightarrow\\quad c_{\\mathrm{rio}}=2{,}5\\,\\mathrm{mg/L}.\\]"
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 17,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf"
+      },
+      "metadata": {
+        "originalNumber": 63,
+        "sourcePage": 17,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O gráfico de barras a seguir mostra a relação da intensidade de cor observada para uma amostra de 10 mL em função da concentração de fosfato."
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/d3c5bed926bfe7a252e11420.webp",
+            "alt": "Gráfico que associa as concentrações 2; 1; 0,5; 0,25; 0,125 mg por litro às intensidades de cor 5, 4, 3, 2 e 1."
+          }
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma amostra de 2 mL da água de um rio foi misturada com 8 mL de água pura (destilada) de modo a produzir 10 mL de solução. Essa solução foi submetida ao teste com azul de molibdênio que forneceu o resultado de intensidade de cor igual a 3 unidades arbitrárias. O valor de concentração de fosfato na água desse rio é mais próximo de:"
+        }
+      ],
+      "context": null,
+      "answer": "A",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2{,}5\\,\\mathrm{mg\\,L^{-1}}\\)."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(2{,}0\\,\\mathrm{mg\\,L^{-1}}\\)."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(1{,}0\\,\\mathrm{mg\\,L^{-1}}\\)."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(0{,}2\\,\\mathrm{mg\\,L^{-1}}\\)."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(0{,}1\\,\\mathrm{mg\\,L^{-1}}\\)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--67",
+      "examSourceKey": "ufpr-2023-primeira-fase-ingles",
+      "number": 67,
+      "code": "67",
+      "subjectSlug": "filosofia",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+      "page": 18,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Nessa passagem, Maquiavel elogia a instituição romana da acusação pública porque ela:",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A acusação pública cria um meio regulado pelo qual cidadãos podem expor conflitos e cobrar responsabilidade. Assim, a insatisfação pode ser discutida diante das instituições em vez de depender de ataques privados."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "É por oferecer esse canal institucional para a manifestação de conflitos que Maquiavel considera a acusação útil à república."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 18,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf"
+      },
+      "metadata": {
+        "originalNumber": 67,
+        "sourcePage": 18,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nessa passagem, Maquiavel elogia a instituição romana da acusação pública porque ela:"
+        }
+      ],
+      "context": [
+        {
+          "type": "quote",
+          "text": "Maquiavel considera que é muito útil “poder acusar perante o povo, perante um magistrado ou mesmo perante um conselho, os cidadãos que praticarem algum ato contra o estado livre”. Pois, com isso, escreve ele, “se institui um lugar para o desafogo daqueles humores que crescem nas cidades contra qualquer cidadão. Quando estes humores não têm onde se desafogar ordinariamente, buscam modos extraordinários”."
+        },
+        {
+          "type": "source",
+          "text": "(MAQUIAVEL, Nicolau. Discursos sobre a Primeira década de Tito Livio. [i]In[/i]: MARÇAL, J. (org.). [i]Antologia de textos filosóficos[/i]. Curitiba: SEED, 2009. p. 437.)"
+        }
+      ],
+      "answer": "C",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "reconhece os direitos dos cidadãos de maneira equitativa."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "confere soberania ao povo, reconhecendo-o como a fonte das leis."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "oferece um lugar institucional para a manifestação de conflitos."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "garante a todos os indivíduos a plena liberdade de expressão."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "impõe obediência às leis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--76",
+      "examSourceKey": "ufpr-2023-primeira-fase-ingles",
+      "number": 76,
+      "code": "76",
+      "subjectSlug": "geografia",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+      "page": 19,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Sobre os fatores que afetam a dinâmica demográfica e as políticas de controle populacional, é correto afirmar:",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No início de uma transição demográfica, avanços sanitários e médicos podem reduzir a mortalidade antes que a natalidade caia. Durante esse intervalo, nascimentos e mortes se afastam e o crescimento vegetativo aumenta."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No século XX, esse cenário alimentou políticas baseadas na ideia neomalthusiana de que reduzir a natalidade ajudaria a combater a pobreza. C trata da difusão histórica dessa interpretação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 19,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf"
+      },
+      "metadata": {
+        "originalNumber": 76,
+        "sourcePage": 19,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sobre os fatores que afetam a dinâmica demográfica e as políticas de controle populacional, é correto afirmar:"
+        }
+      ],
+      "context": null,
+      "answer": "C",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "No Brasil, o regime de 1964 não implantou políticas de controle de natalidade para conter a explosão demográfica porque estava focado em povoar os \"vazios\" do território nacional, como a região Amazônica."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A rígida política de controle de natalidade adotada na China a partir de 1978 conseguiu reduzir o crescimento demográfico a quase zero porque esse país apresentava altas taxas de urbanização."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Em meados do século XX, a rápida queda das taxas de mortalidade, somada à manutenção de taxas de natalidade elevadas, fortaleceu a ideia de que o controle populacional era necessário para evitar a expansão da pobreza mundial."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As taxas de natalidade dos países subdesenvolvidos se mantiveram elevadas nas últimas décadas devido à alta participação da população rural na população total desses países."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Nos países desenvolvidos, as políticas de controle populacional começaram a ser aplicadas após 1970 para contrabalançar o desemprego gerado pela Terceira Revolução Industrial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceKey": "ufpr-2023-primeira-fase-ingles--80",
+      "examSourceKey": "ufpr-2023-primeira-fase-ingles",
+      "number": 80,
+      "code": "80",
+      "subjectSlug": "sociologia",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+      "page": 21,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Qual é, dentre as afirmativas a seguir, a que sintetiza a contribuição do sociólogo Florestan Fernandes para os estudos das relações raciais no Brasil?",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ideia de convivência racial harmoniosa pode esconder desigualdades persistentes mesmo quando há contato cotidiano entre grupos. A existência de miscigenação, por si só, não prova igualdade de oportunidades."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O excerto identifica como mito a imagem de uma democracia racial já realizada. Esse mito contribui para manter as desigualdades que encobre, conforme a alternativa A."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 21,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf"
+      },
+      "metadata": {
+        "originalNumber": 80,
+        "sourcePage": 21,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual é, dentre as afirmativas a seguir, a que sintetiza a contribuição do sociólogo Florestan Fernandes para os estudos das relações raciais no Brasil?"
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sobre o tema do racismo na sociedade brasileira, considere o excerto a seguir:"
+        },
+        {
+          "type": "quote",
+          "text": "A visão de convívio harmonioso entre as raças foi desconstruída pelos estudos de Florestan Fernandes, que participou com Roger Bastide das pesquisas financiadas pela Unesco, e redundaram no livro [i]A integração do negro na sociedade de  classes[/i] (1965)."
+        },
+        {
+          "type": "source",
+          "text": "(SILVA, Afrânio [i]et. al[/i]. [i]Sociologia em movimento[/i]. São Paulo: Moderna, 2016. p. 121.)"
+        }
+      ],
+      "answer": "A",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O autor demonstra que uma das particularidades do caso brasileiro é a vigência da ideia de que somos uma democracia racial, o que não é senão um mito que assegura a manutenção da desigualdade entre brancas e brancos por um lado e negras e negros de outro."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O racismo reverso é seu argumento analítico para a crítica da imagem de que as relações raciais são harmoniosas no Brasil."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O autor elabora o conceito de racismo estrutural ainda na década de 1960, num momento em que o Brasil era impactado pelas conquistas do movimento pelos direitos civis, nos EUA."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Sua proposta foi o estabelecimento de uma política de cotas, encaminhada como projeto ao governo militar instaurado em 1964 visando à crítica das noções idealizadas do racismo."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O autor elabora normativas para a criação de organizações não governamentais (ONGs) atuantes como instrumentos para exercer a crítica e combater o racismo no Brasil."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

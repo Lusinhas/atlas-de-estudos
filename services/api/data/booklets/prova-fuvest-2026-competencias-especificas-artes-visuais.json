@@ -1,0 +1,154 @@
+{
+  "exam": {
+    "sourceKey": "prova-fuvest-2026-competencias-especificas-artes-visuais",
+    "institutionSlug": "fuvest",
+    "year": 2026,
+    "phase": "Competências específicas",
+    "booklet": "Artes Visuais",
+    "kind": "vestibular",
+    "title": "Fuvest · 2026 · Competências específicas · Artes Visuais",
+    "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2026_prova_artes-visuais.pdf",
+    "answerUrl": null,
+    "questionCount": 2,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2026-competencias-especificas-artes-visuais",
+      "label": "Competências específicas · Artes Visuais",
+      "aliases": [],
+      "notes": "A página 3 apresenta a proposta comum às duas partes. A página 4 começa a área de resposta da parte escrita.",
+      "wholeOnly": false,
+      "sourceLabel": "Fuvest · caderno aplicado",
+      "pageCount": 8,
+      "totalOriginal": 2,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.fuvest.br/acervo-vestibular-2026/",
+      "questionCount": 2
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-fuvest-2026-competencias-especificas-artes-visuais--1",
+      "examSourceKey": "prova-fuvest-2026-competencias-especificas-artes-visuais",
+      "number": 1,
+      "code": "Prática",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considerando a discussão de Shearer West, produza dois desenhos de autorretrato em A3 e entregue também a folha de esboços. O pequeno espelho oferecido pode servir de apoio. Articule os desenhos às anotações escritas, sem se identificar."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Um autorretrato em duas folhas e um esboço Considerando a discussão de Shearer West, produza dois desenhos de autorretrato em A3 e entregue também a folha de esboços. O pequeno espelho oferecido pode servir de apoio. Articule os desenhos às anotações escritas, sem se identificar.",
+      "answer": null,
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2026_prova_artes-visuais.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fuvest.br/acervo-vestibular-2026/",
+        "originalLabel": "Prática",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Um autorretrato em duas folhas e um esboço",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma proposta é desenhar primeiro a face refletida num espelho segurado pela própria mão. Na segunda folha, repita somente as marcas dessa mão, agora sobre os materiais e lugares em que aprendeu a desenhar. A primeira imagem investiga a aparência e a segunda apresenta o sujeito por seus gestos. O esboço pode testar a correspondência entre as duas diagonais antes de definir as versões finais."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-fuvest-2026-competencias-especificas-artes-visuais--2",
+      "examSourceKey": "prova-fuvest-2026-competencias-especificas-artes-visuais",
+      "number": 2,
+      "code": "Escrita",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em até 60 linhas, escreva anotações que façam parte do autorretrato e dialoguem com seu percurso até as Artes Visuais. As folhas de desenho e a escrita serão avaliadas em conjunto. Omita informações que identifiquem a autoria."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Um diário de bordo para o autorretrato Em até 60 linhas, escreva anotações que façam parte do autorretrato e dialoguem com seu percurso até as Artes Visuais. As folhas de desenho e a escrita serão avaliadas em conjunto. Omita informações que identifiquem a autoria.",
+      "answer": null,
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2026_prova_artes-visuais.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fuvest.br/acervo-vestibular-2026/",
+        "originalLabel": "Escrita",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Um diário de bordo para o autorretrato",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma entrada possível começa pelo grafite que fica na lateral da mão depois de desenhar. Outra recorda a primeira vez em que essa marca apareceu ao copiar a janela de um ônibus. Uma terceira acompanha o gesto de segurar o espelho. Os três episódios acrescentam tempo e memória aos desenhos. Deixam ao leitor perceber o percurso sem simplesmente descrever as imagens."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

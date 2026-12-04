@@ -1,0 +1,767 @@
+{
+  "exam": {
+    "sourceKey": "ita-2021-segunda-fase-matematica",
+    "institutionSlug": "ita",
+    "year": 2021,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "ITA 2021 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2021_2f.pdf",
+    "answerUrl": null,
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+      "coverage": "Conjunto integral de questões do PDF independente de Matemática publicado no acervo de segunda fase do ITA.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ita-2021-segunda-fase-matematica--1",
+      "examSourceKey": "ita-2021-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um trapézio isósceles tem bases de comprimentos 4 e 2 e altura 3. Encontre o raio do seu círculo circunscrito."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Raio de um trapézio isósceles cíclico Um trapézio isósceles tem bases de comprimentos 4 e 2 e altura 3. Encontre o raio do seu círculo circunscrito. ",
+      "answer": "√5.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2021_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "308d467df343a086ddbbfd96b97ec894201962e64c66e5677546562e81ce1986",
+            "skill": "Raio de um trapézio isósceles cíclico"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Coloque os extremos da base maior em (−2, 0) e (2, 0) e os da outra em (−1, 3) e (1, 3). Por simetria o centro é (0, k). Igualar as distâncias ao quadrado fornece 4 + k² = 1 + (3 − k)², logo k = 1 e R² = 5."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Raio de um trapézio isósceles cíclico",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2021-segunda-fase-matematica--2",
+      "examSourceKey": "ita-2021-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para quais a reais é inversível a matriz de linhas (1, a³, −a, 3, 2), (2, a², 1, a³, a), (0, 0, 0, a, −a²), (−a, 0, 0, 0, 3) e (a², 0, 0, −3, 0)?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Singularidade de uma matriz de ordem cinco Para quais a reais é inversível a matriz de linhas (1, a³, −a, 3, 2), (2, a², 1, a³, a), (0, 0, 0, a, −a²), (−a, 0, 0, 0, 3) e (a², 0, 0, −3, 0)? ",
+      "answer": "Nenhum a real.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2021_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "693ec3595b5205d10335628084362284123d6e3e0e1ea74e506531b1ffd48c9c",
+            "skill": "Singularidade de uma matriz de ordem cinco"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As três últimas linhas só podem ser não nulas nas colunas 1, 4 e 5. Nessas colunas o bloco é antissimétrico de ordem 3: diagonal nula, entradas opostas de cada lado da diagonal."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um bloco antissimétrico de ordem ímpar tem determinante igual ao seu negativo pela transposição, logo nulo. Suas três linhas são dependentes, e acrescentar duas colunas nulas a elas conserva essa dependência."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Singularidade de uma matriz de ordem cinco",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2021-segunda-fase-matematica--3",
+      "examSourceKey": "ita-2021-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma PG real inicia em 1. A soma dos 79 primeiros termos é igual ao produto dos 13 primeiros."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a soma dos 40 primeiros termos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule o produto dos sete primeiros termos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Igualdade entre soma e produto numa PG Uma PG real inicia em 1. A soma dos 79 primeiros termos é igual ao produto dos 13 primeiros. Calcule a soma dos 40 primeiros termos. Calcule o produto dos sete primeiros termos.",
+      "answer": "a) Zero. b) −1.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2021_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "2e021e7f1dc7bb154f93a5c7726a6f2468ccb3242ca90eecce87d986b4ba1056",
+            "skill": "Igualdade entre soma e produto numa PG"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "De razão r, o produto dos 13 termos é r^(0 + ⋯ + 12) = r⁷⁸. Cancelando esse termo da soma, resta 1 + r + ⋯ + r⁷⁷ = 0. A razão 1 não serve. Multiplicar por r − 1 dá r⁷⁸ = 1, de onde r = −1 entre os reais restantes. Os primeiros 40 termos se anulam em pares."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O produto é (−1)^(0 + 1 + ⋯ + 6) = (−1)²¹ = −1."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Igualdade entre soma e produto numa PG",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2021-segunda-fase-matematica--4",
+      "examSourceKey": "ita-2021-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No círculo de centro (5, 0) e raio 5, ache todos os pontos da circunferência nos quais √(3x − y − 4) = √(x² − 7x − 5y − 4)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Circunferência e radicais No círculo de centro (5, 0) e raio 5, ache todos os pontos da circunferência nos quais √(3x − y − 4) = √(x² − 7x − 5y − 4). ",
+      "answer": "(10, 0), (2, −4) e (8, −4).",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2021_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "4a08c188f23120f19854e0dd0f4f1aee3e044954a50edc8b1156bf3baac3c6a3",
+            "skill": "Circunferência e radicais"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A igualdade dos radicandos dá x² − 10x = 4y. A equação da circunferência dá x² − 10x = −y². Portanto y(y + 4) = 0."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para y = 0 temos x = 0 ou 10; a origem tem radicando negativo. Para y = −4 temos x = 2 ou 8, ambos com radicandos não negativos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Circunferência e radicais",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2021-segunda-fase-matematica--5",
+      "examSourceKey": "ita-2021-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais são os zeros comuns de p(x) = x⁵ + x⁴ − 8x² − 9x + 15 e q(x) = 3x⁴ + 6x³ + 13x² − 4x − 10?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fator comum entre graus quatro e cinco Quais são os zeros comuns de p(x) = x⁵ + x⁴ − 8x² − 9x + 15 e q(x) = 3x⁴ + 6x³ + 13x² − 4x − 10? ",
+      "answer": "−1 + 2i e −1 − 2i.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2021_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "fa61d9d45f913ac9b2582dcdda5c6aa296a798fdd2c824a2fa53d854efa9563e",
+            "skill": "Fator comum entre graus quatro e cinco"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Por multiplicação pode-se verificar p = (x − 1)(x² − 3)(x² + 2x + 5) e q = (3x² − 2)(x² + 2x + 5). Os demais fatores não têm zeros comuns, pois 1 e ±√3 não satisfazem 3x² = 2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A equação restante é (x + 1)² = −4, que fornece o par de conjugados."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Fator comum entre graus quatro e cinco",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2021-segunda-fase-matematica--6",
+      "examSourceKey": "ita-2021-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Se z = a(√3 + i), com a real, para quais a os pontos z⁷ e z¹³ distam igualmente de z?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Potências equidistantes de um número complexo Se z = a(√3 + i), com a real, para quais a os pontos z⁷ e z¹³ distam igualmente de z? ",
+      "answer": "a = 0 ou a = ±2^(1/6)/2.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2021_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6b393cdc96ea30e2b56545162ef47af96a409ea1ef5fb624c98a10d91b6c6709",
+            "skill": "Potências equidistantes de um número complexo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em z = 0 a condição é imediata. Nos outros casos, escreva √3 + i = 2 exp(iπ/6) e ponha t = (2a)⁶. Assim z⁶ = −t e z¹² = t²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Depois de dividir |z⁷ − z| = |z¹³ − z| por |z|, resta t + 1 = |t² − 1|. Como t > 0, dividir por t + 1 leva a |t − 1| = 1, de onde t = 2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Potências equidistantes de um número complexo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2021-segunda-fase-matematica--7",
+      "examSourceKey": "ita-2021-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um relógio exibe horas de 1 a 12, e minutos e segundos inteiros entre 0 e 59. Em um dia inteiro, quantos horários têm os três campos, nessa ordem, em PA de razão positiva?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Três campos de um relógio em PA Um relógio exibe horas de 1 a 12, e minutos e segundos inteiros entre 0 e 59. Em um dia inteiro, quantos horários têm os três campos, nessa ordem, em PA de razão positiva? ",
+      "answer": "624 horários.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2021_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e77b6ed4bc61531e99e0743f5595b826f0bdbf7e0245cb1682520137d2f00720",
+            "skill": "Três campos de um relógio em PA"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para hora h, as outras entradas são h + d e h + 2d, com 1 ≤ d ≤ ⌊(59 − h)/2⌋. Em cada ciclo de 12 horas as quantidades são 29, 28, 28, 27, 27, 26, 26, 25, 25, 24, 24 e 23, totalizando 312. Há dois ciclos por dia."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Três campos de um relógio em PA",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2021-segunda-fase-matematica--8",
+      "examSourceKey": "ita-2021-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em uma pirâmide regular de base quadrada, a esfera inscrita e a circunscrita são concêntricas. Determine a razão entre a área da circunscrita e a da inscrita."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Duas esferas concêntricas de uma pirâmide Em uma pirâmide regular de base quadrada, a esfera inscrita e a circunscrita são concêntricas. Determine a razão entre a área da circunscrita e a da inscrita. ",
+      "answer": "3 + 2√2.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2021_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 8,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a3fb58ef209b2a713f23d1ef415c74a362d00b5c4ff71c2de74795a93fa6f4dd",
+            "skill": "Duas esferas concêntricas de uma pirâmide"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Sejam r e R os raios interno e externo, e s a metade do lado da base. A altura da pirâmide é H = R + r. Da distância do centro a um vértice da base vem R² = r² + 2s²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na secção axial pelos pontos médios de lados opostos, a área e o semiperímetro do triângulo dão r = sH/(s + √(s² + H²)). Isso implica √(s² + H²) = sR/r. Elevando ao quadrado e usando as duas relações anteriores, (R − r)² = 2r². Portanto R/r = 1 + √2 e a razão de áreas é seu quadrado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Duas esferas concêntricas de uma pirâmide",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2021-segunda-fase-matematica--9",
+      "examSourceKey": "ita-2021-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dados α + β + γ = −3π, sen α + sen β + sen γ = 1/2 e cos α + cos β + cos γ = −1/2, calcule cos²α + cos²β + cos²γ."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Soma de quadrados de cossenos Dados α + β + γ = −3π, sen α + sen β + sen γ = 1/2 e cos α + cos β + cos γ = −1/2, calcule cos²α + cos²β + cos²γ. ",
+      "answer": "1.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2021_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ac14a68bd5f05b73c4c3bd541a0facd74befe26002a0b51aedcd18a9d287fb4b",
+            "skill": "Soma de quadrados de cossenos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se u, v, w são os três exponenciais unitários, S = u + v + w = (−1 + i)/2 e uvw = −1. Como 1/u é o conjugado de u, temos uv + uw + vw = −conj(S)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma u² + v² + w² é S² + 2conj(S), com parte real −1. Esta é a soma dos cossenos dos ângulos duplos. Pela fórmula do meio ângulo, o resultado é (3 − 1)/2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Soma de quadrados de cossenos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2021-segunda-fase-matematica--10",
+      "examSourceKey": "ita-2021-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Lance uma moeda equilibrada independentemente até a segunda ocorrência de cara. Qual a probabilidade de que o número total de lançamentos seja par?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Paridade do tempo para duas caras Lance uma moeda equilibrada independentemente até a segunda ocorrência de cara. Qual a probabilidade de que o número total de lançamentos seja par? ",
+      "answer": "5/9.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2021_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "4cfdd07882e73214873f1038a58fedf688232219e383587803853fb3fc99649f",
+            "skill": "Paridade do tempo para duas caras"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Separe o tempo até a primeira cara do número de novos lançamentos até a seguinte. Os dois tempos são independentes, ambos com probabilidade 2⁻ᵏ de valer k. A chance de cada um ser ímpar é 1/2 + 1/8 + ⋯ = 2/3, e a de ser par é 1/3."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O total é par quando as paridades coincidem, com probabilidade (2/3)² + (1/3)²."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Paridade do tempo para duas caras",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

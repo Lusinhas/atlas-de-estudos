@@ -1,0 +1,704 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais",
+    "institutionSlug": "unicamp",
+    "year": 2010,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Visuais",
+    "kind": "vestibular",
+    "title": "Unicamp · 2010 · Habilidades específicas · Artes Visuais",
+    "sourceUrl": "https://www.comvest.unicamp.br/vest2010/F2/provas/aptidao/artesvisuais2010.pdf",
+    "answerUrl": null,
+    "questionCount": 10,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2010-unicamp-he-artes-visuais",
+      "label": "Habilidades específicas · Artes Visuais",
+      "aliases": [],
+      "wholeOnly": false,
+      "officialArchive": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/provas-e-habilidades-especificas-2011/",
+      "pageCount": 5,
+      "totalOriginal": 10,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+      "questionCount": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais--1",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais",
+      "number": 1,
+      "code": "Prática · 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Depois de ler a discussão de Rudolf Arnheim sobre como organizamos uma paisagem visualmente, produza em A3 uma colagem que privilegie cor e forma. Use papéis coloridos, tesoura e cola."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Perceber a paisagem por cores e formas Depois de ler a discussão de Rudolf Arnheim sobre como organizamos uma paisagem visualmente, produza em A3 uma colagem que privilegie cor e forma. Use papéis coloridos, tesoura e cola.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2010/F2/provas/aptidao/artesvisuais2010.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "Prática · 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Perceber a paisagem por cores e formas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma possibilidade é representar um conjunto de árvores com três famílias de recortes: massas arredondadas para as copas, faixas oblíquas para os galhos e pequenas interrupções claras para o céu entre folhas. Variar o tamanho dos recortes e sobrepô-los cria profundidade. O verde por si só não define a árvore. A direção dos galhos e o desenho do espaço vazio também comunicam sua forma."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais--2",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais",
+      "number": 2,
+      "code": "Prática · 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Converta sua colagem em um desenho A3 em tons de cinza, usando lápis de grafite de durezas variadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma colagem traduzida em valores tonais Converta sua colagem em um desenho A3 em tons de cinza, usando lápis de grafite de durezas variadas.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2010/F2/provas/aptidao/artesvisuais2010.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "Prática · 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma colagem traduzida em valores tonais",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Observe a colagem de longe e escolha o intervalo do tom mais claro ao mais escuro. Antes de preencher as superfícies, faça uma escala à margem do rascunho. Dois papéis de cores diferentes podem ter o mesmo valor tonal. Nessa situação, preserve o encontro das formas pela direção da textura ou por uma borda precisa. Contornar tudo de preto criaria contrastes que a composição inicial não possuía."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais--3",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais",
+      "number": 3,
+      "code": "Prática · 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Produza um trabalho em que a linha conecte observação, construção e representação. Use os materiais entregues, entre eles corda, grafite, lápis de cor, papéis e caderno pautado. O suporte pode ser o A3 ou o caderno."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Observar, construir e representar com linhas Produza um trabalho em que a linha conecte observação, construção e representação. Use os materiais entregues, entre eles corda, grafite, lápis de cor, papéis e caderno pautado. O suporte pode ser o A3 ou o caderno.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2010/F2/provas/aptidao/artesvisuais2010.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "Prática · 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Observar, construir e representar com linhas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Observe uma curva real da corda. Fixe essa curva sobre a folha e prolongue uma das suas extremidades em grafite. Faça a linha desenhada cruzar, em diferentes ângulos, os segmentos do papel pautado. O mesmo percurso aparece como objeto material, traço observado e construção espacial. A diferença de espessura deixa o observador acompanhar essas passagens."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais--4",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais",
+      "number": 4,
+      "code": "História · Brasil 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte no Brasil: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na prova, o candidato escolhia uma das três questões sobre arte brasileira. Nesta opção, discuta como Monteiro Lobato relaciona a pintura de Almeida Júnior à formação de uma arte nacional. Analise temas e soluções pictóricas em obras do artista."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Almeida Júnior e o trabalhador rural Na prova, o candidato escolhia uma das três questões sobre arte brasileira. Nesta opção, discuta como Monteiro Lobato relaciona a pintura de Almeida Júnior à formação de uma arte nacional. Analise temas e soluções pictóricas em obras do artista.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2010/F2/provas/aptidao/artesvisuais2010.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "História · Brasil 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte no Brasil",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Almeida Júnior e o trabalhador rural",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Caipira picando fumo, o gesto com a faca, os pés no chão e a forte luz sobre a parede localizam a cena numa experiência rural particular. Em O violeiro, o instrumento e a relação entre os personagens organizam uma cena de convivência. Lobato valoriza justamente a atenção a sujeitos reconhecíveis do interior. O tratamento do volume e da anatomia também revela a formação acadêmica do pintor: a escolha do tema modifica uma linguagem aprendida."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais--5",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais",
+      "number": 5,
+      "code": "História · Brasil 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte no Brasil: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base na carta de Tarsila do Amaral escrita em Paris em 1923, analise a contribuição da artista para o modernismo brasileiro e seu diálogo com as vanguardas europeias. Esta é a segunda opção do grupo Brasil."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tarsila entre Paris e o Brasil Com base na carta de Tarsila do Amaral escrita em Paris em 1923, analise a contribuição da artista para o modernismo brasileiro e seu diálogo com as vanguardas europeias. Esta é a segunda opção do grupo Brasil.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2010/F2/provas/aptidao/artesvisuais2010.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "História · Brasil 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte no Brasil",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tarsila entre Paris e o Brasil",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em E.F.C.B., estruturas de ferro, casas e vegetação se articulam por planos geométricos e cores intensas. A disciplina da composição dialoga com a experiência parisiense, inclusive com Léger. O material representado reúne ferrovia, cotidiano e paisagem do Brasil. Mais tarde, a alteração de escala do pé e da cabeça em Abaporu oferece outro exemplo de apropriação de recursos modernos para inventar uma imagem própria."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais--6",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais",
+      "number": 6,
+      "code": "História · Brasil 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte no Brasil: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione a defesa de materiais baratos e perecíveis no manifesto de Artur Barrio, de 1969, à recepção de suas intervenções no Brasil dos anos 1970. Esta é a terceira opção do grupo Brasil."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Artur Barrio e a duração da obra Relacione a defesa de materiais baratos e perecíveis no manifesto de Artur Barrio, de 1969, à recepção de suas intervenções no Brasil dos anos 1970. Esta é a terceira opção do grupo Brasil.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2010/F2/provas/aptidao/artesvisuais2010.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "História · Brasil 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte no Brasil",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Artur Barrio e a duração da obra",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nas Situações com trouxas ensanguentadas, o público encontra volumes inesperados fora da galeria e precisa decidir o que vê. Em plena ditadura, um embrulho que parece conter um corpo tem implicações políticas particulares. A decomposição impede tratar a intervenção como um objeto duradouro de luxo. Encontros, reações e registros constituem parte de sua história."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais--7",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais",
+      "number": 7,
+      "code": "História · Internacional 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte internacional: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A prova pedia a escolha de uma das três questões internacionais. Nesta opção, analise O grito e explique por que a posição de Edvard Munch se afasta do projeto impressionista."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A construção da angústia em Munch A prova pedia a escolha de uma das três questões internacionais. Nesta opção, analise O grito e explique por que a posição de Edvard Munch se afasta do projeto impressionista.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2010/F2/provas/aptidao/artesvisuais2010.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "História · Internacional 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte internacional",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A construção da angústia em Munch",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O corrimão da ponte recua em diagonal rígida, enquanto o céu e o rosto se curvam em faixas ondulantes. O vermelho e o laranja carregam tensão mesmo onde uma descrição naturalista poderia usar outras cores. Ao contrário de uma pesquisa centrada na variação instantânea da luz, esses recursos submetem a paisagem a uma experiência de angústia. A oposição se demonstra no tratamento do espaço, e não apenas na expressão da boca."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais--8",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais",
+      "number": 8,
+      "code": "História · Internacional 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte internacional: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Discuta o Construtivismo russo ligando seus materiais, propostas de uso e contexto revolucionário a trabalhos concretos. Esta é a segunda opção internacional."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A arte como construção na Rússia Discuta o Construtivismo russo ligando seus materiais, propostas de uso e contexto revolucionário a trabalhos concretos. Esta é a segunda opção internacional.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2010/F2/provas/aptidao/artesvisuais2010.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "História · Internacional 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte internacional",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A arte como construção na Rússia",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nos contrarrelevos de canto de Tatlin, as chapas e tensores dependem das paredes e da tensão real dos materiais. Seu projeto do Monumento à Terceira Internacional ampliou essa investigação para uma estrutura pública que associava arquitetura, comunicação e política. Nos cartazes e fotomontagens de Rodchenko, fotografia, tipografia e diagonais organizam mensagens para circulação coletiva. Essas soluções levam o trabalho do artista para problemas de fabricação e uso social."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais--9",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais",
+      "number": 9,
+      "code": "História · Internacional 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte internacional: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir da reflexão de Rosalind Krauss, explique como intervenções das décadas de 1960 e 1970 deslocaram os limites da escultura. Analise um exemplo. Esta é a terceira opção internacional."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Escultura no campo ampliado A partir da reflexão de Rosalind Krauss, explique como intervenções das décadas de 1960 e 1970 deslocaram os limites da escultura. Analise um exemplo. Esta é a terceira opção internacional.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2010/F2/provas/aptidao/artesvisuais2010.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "História · Internacional 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte internacional",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Escultura no campo ampliado",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Spiral Jetty, Robert Smithson usa o próprio terreno do Grande Lago Salgado como parte da obra. Pedras, percurso e variações da água alteram o que se pode ver e percorrer. A retirada de uma pedra para o museu não transportaria a espiral. O exemplo ajuda a entender o argumento de Krauss: o campo se amplia quando a obra passa a operar entre paisagem, construção e experiência do lugar."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais--10",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-artes-visuais",
+      "number": 10,
+      "code": "Análise de obra",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise uma ou ambas as reproduções da prova: Les Demoiselles d’Avignon, de Picasso, e a primeira versão de A dança, de Matisse. Relacione aspectos formais e conteúdo."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 4–5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Picasso e Matisse: figura, ritmo e espaço Analise uma ou ambas as reproduções da prova: Les Demoiselles d’Avignon, de Picasso, e a primeira versão de A dança, de Matisse. Relacione aspectos formais e conteúdo.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2010/F2/provas/aptidao/artesvisuais2010.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "Análise de obra",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "4–5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Picasso e Matisse: figura, ritmo e espaço",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Picasso, figuras e fundo disputam o mesmo plano por meio de ângulos e cortes. A multiplicidade de pontos de vista dificulta uma leitura tranquila da cena, e os olhos de algumas figuras interpelam o observador. Em Matisse, os corpos se ligam num círculo quase contínuo, apoiado pelo contraste entre solo, céu e figuras. Uma comparação pode partir das linhas de contorno: as que fraturam o grupo em Picasso produzem outro efeito que as curvas que fazem circular o olhar em Matisse."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,774 @@
+{
+  "exam": {
+    "sourceKey": "ime-2012-segunda-fase-matematica",
+    "institutionSlug": "ime",
+    "year": 2012,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "IME 2011/2012 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/Mat_CFG_2011_2012.pdf",
+    "answerUrl": null,
+    "applicationYear": 2011,
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+      "originalQuestionCount": 10,
+      "questionCount": 10,
+      "coverage": "Caderno completo em formulação independente. Numeração, dados e objetivos matemáticos do original preservados.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ime-2012-segunda-fase-matematica--1",
+      "examSourceKey": "ime-2012-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Os termos de índices 2, 7 e 27 de uma PA de inteiros, nessa ordem, também formam uma PG. Ambas as razões são inteiras positivas. (a) Encontre a menor razão da PA. (b) Nessa situação, calcule seu termo de índice 18."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Progressões com três termos comuns Os termos de índices 2, 7 e 27 de uma PA de inteiros, nessa ordem, também formam uma PG. Ambas as razões são inteiras positivas. (a) Encontre a menor razão da PA. (b) Nessa situação, calcule seu termo de índice 18.",
+      "answer": "(a) 3. (b) 53.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/Mat_CFG_2011_2012.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Progressões com três termos comuns",
+        "institution": "IME",
+        "edition": "2011/2012",
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "8903627623a6f91e7a585d19199b310535c698df25f058b4c378e7330e783fae",
+            "skill": "Progressões com três termos comuns"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As diferenças de termos consecutivos do trio são 5r e 20r, onde r é a razão da PA. Numa PG essas diferenças também têm razão q; logo q = 4."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se a₂ = t, então 4t − t = 5r. Para que t seja inteiro, r deve ser múltiplo de 3. O mínimo dá t=5, e a₁₈ = 5 + 16·3 = 53."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Progressões com três termos comuns",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-segunda-fase-matematica--2",
+      "examSourceKey": "ime-2012-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As três raízes u,v,w de x³ − ax² + bx/2 − aᵇ = 0 são positivas. Para b natural e a ≠ 1, calcule log de base a de [uvw·(u+v+w)^(u²+v²+w²)]ᵇ."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Relações de Viète e logaritmo As três raízes u,v,w de x³ − ax² + bx/2 − aᵇ = 0 são positivas. Para b natural e a ≠ 1, calcule log de base a de [uvw·(u+v+w)^(u²+v²+w²)]ᵇ.",
+      "answer": "a²b.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/Mat_CFG_2011_2012.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Relações de Viète e logaritmo",
+        "institution": "IME",
+        "edition": "2011/2012",
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ea8bff78e4ec679bbadea8a34b3fed5158a6837be05b4c07063f7fc8368bfd8d",
+            "skill": "Relações de Viète e logaritmo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pelas relações de Viète, u+v+w=a, uv+uw+vw=b/2 e uvw=aᵇ. Logo u²+v²+w²=a²−b."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O argumento é [aᵇ·a^(a²−b)]ᵇ = a^(a²b). A base a é positiva por ser a soma das raízes."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Relações de Viète e logaritmo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-segunda-fase-matematica--3",
+      "examSourceKey": "ime-2012-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Os ângulos de um triângulo medem 105°, α e β. (a) Encontre os x reais que satisfazem 3 sec x + m(√3 cos x − 3 sen x) = 3 cos x + √3 sen x para cada m real. (b) Determine m se tanto α quanto β satisfazem a igualdade."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Equação trigonométrica e ângulos do triângulo Os ângulos de um triângulo medem 105°, α e β. (a) Encontre os x reais que satisfazem 3 sec x + m(√3 cos x − 3 sen x) = 3 cos x + √3 sen x para cada m real. (b) Determine m se tanto α quanto β satisfazem a igualdade.",
+      "answer": "(a) x = π/6 + kπ ou x = arctan(m) + kπ, k inteiro. (b) Para ângulos distintos, m=1. Se o triângulo for isósceles, também serve m=tan(37,5°).",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/Mat_CFG_2011_2012.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Equação trigonométrica e ângulos do triângulo",
+        "institution": "IME",
+        "edition": "2011/2012",
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6279a007073bc8cfd125bee677697a9204df60c743058b0e7afc76a276e12e33",
+            "skill": "Equação trigonométrica e ângulos do triângulo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A secante exige cos x ≠ 0. Divida a equação por cos x e ponha t=tan x. Com sec²x=1+t², o resultado é (t−m)(3t−√3)=0."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Temos α+β=75° e ambos são agudos. Se distintos, só uma solução pode ter tangente 1/√3: seus valores são 30° e 45°, daí m=1. Se iguais, ambos são 37,5°, e a solução variável precisa ter exatamente essa tangente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Equação trigonométrica e ângulos do triângulo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-segunda-fase-matematica--4",
+      "examSourceKey": "ime-2012-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para z=a+bi, com a,b reais, determine |z| sabendo que a³−3ab²=3 e b³−3a²b=−3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Módulo a partir de um sistema cúbico Para z=a+bi, com a,b reais, determine |z| sabendo que a³−3ab²=3 e b³−3a²b=−3.",
+      "answer": "∛(3√2).",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/Mat_CFG_2011_2012.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Módulo a partir de um sistema cúbico",
+        "institution": "IME",
+        "edition": "2011/2012",
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "3369d0c7e94bf7ea880f082ef1851d29f3cb5ff1feeeb3e0650f6f7d2018bb45",
+            "skill": "Módulo a partir de um sistema cúbico"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No desenvolvimento de (a+bi)³, a parte real é a³−3ab² e a imaginária é 3a²b−b³. O sistema diz, portanto, que z³=3+3i."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O módulo da potência é |z|³=√18. Extraia a raiz cúbica."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Módulo a partir de um sistema cúbico",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-segunda-fase-matematica--5",
+      "examSourceKey": "ime-2012-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma pirâmide regular de base triangular possui volume V. O ângulo entre as arestas de cada face lateral no ápice é 30°. Expresse em V o circunraio de uma dessas faces."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Raio circunscrito de face lateral Uma pirâmide regular de base triangular possui volume V. O ângulo entre as arestas de cada face lateral no ápice é 30°. Expresse em V o circunraio de uma dessas faces.",
+      "answer": "R = ∛(12V/√(5+3√3)).",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/Mat_CFG_2011_2012.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Raio circunscrito de face lateral",
+        "institution": "IME",
+        "edition": "2011/2012",
+        "originalNumber": 5,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "002225d0501558251a59a1eabf3b3917427f1148a68a0536150af6c8e0d2d31c",
+            "skill": "Raio circunscrito de face lateral"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se s é o lado da base, a lei dos senos na face lateral dá R=s/(2 sen 30°)=s. A aresta lateral mede s/(2 sen 15°), e seu quadrado é s²(2+√3)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A distância entre o centro da base e um vértice é s/√3. Por Pitágoras, a altura vale s√(5/3+√3). Em V=(√3 s²/4)·h/3, isole s³ para obter a expressão acima."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Raio circunscrito de face lateral",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-segunda-fase-matematica--6",
+      "examSourceKey": "ime-2012-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma corda que passa pelo foco de uma parábola faz 60° com seu eixo. Sua reta encontra a diretriz em R e os pontos da corda se ordenam M,N,R. Q é a projeção ortogonal de M na diretriz. Qual o perímetro de MQR em função do parâmetro p (distância foco–diretriz)?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Corda focal oblíqua de parábola Uma corda que passa pelo foco de uma parábola faz 60° com seu eixo. Sua reta encontra a diretriz em R e os pontos da corda se ordenam M,N,R. Q é a projeção ortogonal de M na diretriz. Qual o perímetro de MQR em função do parâmetro p (distância foco–diretriz)?",
+      "answer": "(6 + 2√3)p.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/Mat_CFG_2011_2012.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Corda focal oblíqua de parábola",
+        "institution": "IME",
+        "edition": "2011/2012",
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6d3ddbc43b82c507dc5dbfa09b23af11b36e15fb016e17d5b178c3a56315a9ed",
+            "skill": "Corda focal oblíqua de parábola"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em coordenadas com foco na origem e diretriz x=−p, oriente a corda para M na direção (1/2,√3/2). Se MF=t, o x de M é t/2. A definição da parábola dá t=p+t/2, portanto t=2p e MQ=2p."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ponto R corresponde ao parâmetro −2p ao longo da mesma reta. Assim MR=4p e o outro cateto QR é √(16p²−4p²)=2√3 p."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Corda focal oblíqua de parábola",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-segunda-fase-matematica--7",
+      "examSourceKey": "ime-2012-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para r e s inteiros, justifique que 17 divide 2r+3s exatamente quando divide 9r+5s."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Equivalência de divisibilidade Para r e s inteiros, justifique que 17 divide 2r+3s exatamente quando divide 9r+5s.",
+      "answer": "As duas formas lineares diferem por um fator invertível módulo 17.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/Mat_CFG_2011_2012.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Equivalência de divisibilidade",
+        "institution": "IME",
+        "edition": "2011/2012",
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "242ac8c542f66b6e94a5d2d233aed56ce1fee958fffd520c5b4e66cb81639e16",
+            "skill": "Equivalência de divisibilidade"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Calcule 13(2r+3s)−(9r+5s)=17r+34s, múltiplo de 17. Assim a segunda forma é congruente a 13 vezes a primeira."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como 13 e 17 são coprimos, a multiplicação por 13 preserva em ambas as direções a congruência a zero."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Equivalência de divisibilidade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-segunda-fase-matematica--8",
+      "examSourceKey": "ime-2012-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine os x reais que anulam a matriz determinante de linhas (x,a,b,c), (a,x,c,b), (b,c,x,a), (c,b,a,x), para parâmetros reais a,b,c."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Zeros de determinante simétrico Determine os x reais que anulam a matriz determinante de linhas (x,a,b,c), (a,x,c,b), (b,c,x,a), (c,b,a,x), para parâmetros reais a,b,c.",
+      "answer": "x = −a−b−c, −a+b+c, a−b+c ou a+b−c, com possíveis coincidências.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/Mat_CFG_2011_2012.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Zeros de determinante simétrico",
+        "institution": "IME",
+        "edition": "2011/2012",
+        "originalNumber": 8,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "2a394adcb2dec24c055ec93a63404de45ad2db0d28d3b9f0b28139e7578ce7cc",
+            "skill": "Zeros de determinante simétrico"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os vetores (1,1,1,1), (1,1,−1,−1), (1,−1,1,−1) e (1,−1,−1,1) são ortogonais e formam uma base."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Multiplicando-os pela matriz, seus autovalores são x+a+b+c, x+a−b−c, x−a+b−c e x−a−b+c. Basta anular um desses quatro fatores."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Zeros de determinante simétrico",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-segunda-fase-matematica--9",
+      "examSourceKey": "ime-2012-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "(a) Identifique o conjunto x²−2xy−y²=0 no plano. (b) Uma reta por P=(2,3) encontra esse conjunto em A e B. Quais são todas as retas para as quais |PA|·|PB|=17?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Produto das distâncias em uma secante (a) Identifique o conjunto x²−2xy−y²=0 no plano. (b) Uma reta por P=(2,3) encontra esse conjunto em A e B. Quais são todas as retas para as quais |PA|·|PB|=17?",
+      "answer": "(a) y=(−1±√2)x. (b) x=2, y=3, y=x+1 ou y=−x+5.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/Mat_CFG_2011_2012.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Produto das distâncias em uma secante",
+        "institution": "IME",
+        "edition": "2011/2012",
+        "originalNumber": 9,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "bba1085b43a248428e95f008e3eab0a3984fd7f2d0bc384f59efdc8d3bc62f9a",
+            "skill": "Produto das distâncias em uma secante"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para x ≠ 0, a razão y/x resolve t²+2t−1=0. O único ponto adicional quando x=0 é a origem, já incluída nas duas retas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Parametrize a secante por P+t(u,v) com u²+v²=1. A equação em t tem termo constante −17 e coeficiente líder u²−2uv−v². Assim o produto das distâncias é 17 se |u²−2uv−v²|=1."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Comparar com u²+v² produz v(u+v)=0 ou u(u−v)=0. São exatamente as direções horizontal, vertical e as duas diagonais indicadas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Produto das distâncias em uma secante",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-segunda-fase-matematica--10",
+      "examSourceKey": "ime-2012-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma matriz 3×3 tem entradas independentes, cada uma valendo −1 ou 1 com iguais probabilidades. (a) Qual seu maior determinante? (b) Com que probabilidade ele ocorre?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Determinantes aleatórios de sinais Uma matriz 3×3 tem entradas independentes, cada uma valendo −1 ou 1 com iguais probabilidades. (a) Qual seu maior determinante? (b) Com que probabilidade ele ocorre?",
+      "answer": "(a) 4. (b) 3/16.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/Mat_CFG_2011_2012.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Determinantes aleatórios de sinais",
+        "institution": "IME",
+        "edition": "2011/2012",
+        "originalNumber": 10,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "807eedff964de0d4f2a151802b68af2ce656bc34eea6cfd9bd3ac570ead9853d",
+            "skill": "Determinantes aleatórios de sinais"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Subtraindo a primeira linha das outras duas, o determinante fica múltiplo de 4. Pela desigualdade de Hadamard seu módulo não supera 3√3; os únicos valores possíveis são −4, 0 e 4."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Fixada uma primeira linha, entre 8 escolhas para a segunda há 6 que não são paralelas. No plano gerado por essas duas linhas de sinais, só há quatro vértices do cubo {−1,1}³: as duas linhas e seus opostos. Para ver isso, normalize a primeira para (1,1,1) por trocas de sinais nas colunas; duas coordenadas da segunda coincidem, e o plano exige essa mesma igualdade."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Assim, a chance de posto 3 é (6/8)(4/8)=3/8. Trocar o sinal da última linha emparelha determinantes 4 e −4, o que confirma que o máximo existe e lhe dá probabilidade 3/16."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Determinantes aleatórios de sinais",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

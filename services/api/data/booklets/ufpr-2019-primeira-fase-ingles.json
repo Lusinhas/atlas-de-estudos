@@ -1,0 +1,573 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2019-primeira-fase-ingles",
+    "year": 2019,
+    "institutionSlug": "ufpr",
+    "phase": "1ª fase",
+    "kind": "vestibular",
+    "booklet": "Conhecimentos gerais · Inglês",
+    "title": "UFPR · 2019 · 1ª fase · Conhecimentos gerais · Inglês",
+    "sourceUrl": "https://drive.google.com/file/d/1itRxxpZi9266LKJ7ugJ_HRpejXWPcUAS/view",
+    "answerUrl": "https://drive.google.com/file/d/1itRxxpZi9266LKJ7ugJ_HRpejXWPcUAS/view",
+    "metadata": {
+      "totalOriginal": 90,
+      "originalQuestionCount": 90,
+      "includedNumbers": [24, 41, 49, 50],
+      "language": "ingles",
+      "sourceIndexUrl": "https://petlitoralsocial.ufpr.br/provas-anteriores/"
+    },
+    "questionCount": 4
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2019-primeira-fase-ingles--24",
+      "examSourceKey": "ufpr-2019-primeira-fase-ingles",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 9,
+      "sourceUrl": "https://drive.google.com/file/d/1itRxxpZi9266LKJ7ugJ_HRpejXWPcUAS/view",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Em relação às espermatófitas, é correto afirmar:",
+      "metadata": {
+        "originalNumber": 24,
+        "sourcePage": 9,
+        "answerSourcePage": 9,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As espermatófitas são plantas com sementes, grupo que reúne gimnospermas e angiospermas. O grão de pólen é o gametófito masculino, com células haploides. Alternativa D."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As sementes das gimnospermas não se desenvolvem dentro de frutos. Em ambos os grupos, a fase dominante é o esporófito, e o embrião é multicelular. Briófitas e pteridófitas não formam sementes."
+          }
+        ],
+        "sourcePage": 9,
+        "sourceProvider": "Núcleo de Concursos da UFPR · caderno gabaritado",
+        "sourceUrl": "https://drive.google.com/file/d/1itRxxpZi9266LKJ7ugJ_HRpejXWPcUAS/view"
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Em relação às espermatófitas, é correto afirmar:"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Gimnospermas e angiospermas apresentam embriões unicelulares que se desenvolvem dentro de sementes envolvidas por frutos."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Nas angiospermas, a geração esporofítica (2n) é dominante, enquanto nas gimnospermas a geração gametofítica (n) é dominante."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Nas espermatófitas, a semente é bitegumentar e envolvida por fruto."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As espermatófitas apresentam grão de pólen haploide que corresponde ao gametófito masculino."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Briófitas, pteridófitas, gimnospermas e angiospermas possuem embrião multicelular bem como sementes, motivo pelo qual são denominadas espermatófitas."
+            }
+          ]
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "sourceKey": "ufpr-2019-primeira-fase-ingles--41",
+      "examSourceKey": "ufpr-2019-primeira-fase-ingles",
+      "number": 41,
+      "code": "41",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 13,
+      "sourceUrl": "https://drive.google.com/file/d/1itRxxpZi9266LKJ7ugJ_HRpejXWPcUAS/view",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Assinale a alternativa que preenche corretamente as lacunas do primeiro parágrafo, na ordem em que aparecem no texto:",
+      "metadata": {
+        "originalNumber": 41,
+        "sourcePage": 13,
+        "answerSourcePage": 13,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Quem se dedica, dedica-se a algo. Como “especulação imobiliária” admite artigo feminino, ocorre a fusão em “à especulação”. Em “submetidos a alterações”, a preposição singular precede um plural sem artigo."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em “acrescentou a ela”, o pronome pessoal não admite artigo. Por fim, “quanto às intenções” reúne a preposição da locução e o artigo plural. A sequência é à – a – a – às, alternativa C."
+          }
+        ],
+        "sourcePage": 13,
+        "sourceProvider": "Núcleo de Concursos da UFPR · caderno gabaritado",
+        "sourceUrl": "https://drive.google.com/file/d/1itRxxpZi9266LKJ7ugJ_HRpejXWPcUAS/view"
+      },
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto a seguir é referência para as questões 41 a 45."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Era uma vez um lobo vegano que não engolia a vovozinha, três porquinhos que se dedicavam _____ especulação imobiliária e uma estilista chamada Gretel que trabalhava de garçonete em Berlim. Não deveria nos surpreender que os contos tradicionais se adaptem aos tempos. Eles foram submetidos _____ alterações no processo de transmissão, oral ou escrita, ao longo dos séculos para adaptá-los aos gostos de cada momento. Vejamos, por exemplo, Chapeuzinho Vermelho. Em 1697 – quando a história foi colocada no papel –, Charles Perrault acrescentou _____ ela uma moral, com o objetivo de alertar as meninas quanto _____ intenções perversas dos desconhecidos."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Pouco mais de um século depois, os irmãos Grimm abrandaram o enredo do conto e o coroaram com um final feliz. Se a Chapeuzinho Vermelho do século XVII era devorada pelo lobo, não seria de surpreender que a atual repreendesse a fera por sua atitude sexista quando [b][u]a[/u][/b] abordasse no bosque. A força do conto, no entanto, está no fato de que ele fala por meio de uma linguagem simbólica e nos convida a explorar a escuridão do mundo, a cartografia dos medos, tanto ancestrais como íntimos. Por isso ele desafia todos nós, incluindo os adultos. [...]"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A poetisa Wislawa Szymborska falou sobre um amigo escritor que propôs a algumas editoras uma peça infantil protagonizada por uma bruxa. As editoras rejeitaram a ideia. Motivo? É proibido assustar as crianças. A ganhadora do prêmio Nobel, admiradora de Andersen – [b][u]cuja[/u][/b] coragem se destacava por ter criado finais tristes –, ressalta a importância de se assustar, porque as crianças sentem uma necessidade natural de viver grandes emoções: “A figura que aparece [em [b][u]seus[/u][/b] contos] com mais frequência é a morte, um personagem implacável que penetra no âmago da felicidade e arranca o melhor, o mais amado. Andersen tratava as crianças com seriedade. Não lhes falava apenas da alegre aventura que é a vida, mas também dos infortúnios, das tristezas e de suas nem sempre merecidas calamidades”. C. S. Lewis dizia que fazer as crianças acreditar que vivem em um mundo sem violência, morte ou covardia só daria asas ao escapismo, no sentido negativo da palavra."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Depois de passar dois anos mergulhado em relatos compilados durante dois séculos, Italo Calvino selecionou e editou os 200 melhores contos da tradição popular italiana. Após essa investigação literária, sentenciou: “Le fiabe sono vere [os contos de fadas são verdadeiros]”. O autor de [i]O Barão nas Árvores[/i] tinha confirmado sua intuição de que os contos, em sua “infinita variedade e infinita repetição”, não só encapsulam os mitos duradouros de uma cultura, como também “contêm uma explicação geral do mundo, onde cabe todo o mal e todo o bem, e onde sempre se encontra o caminho para romper os mais terríveis feitiços”. Com sua extrema concisão, os contos de fadas nos falam do medo, da pobreza, da desigualdade, da inveja, da crueldade, da avareza... Por isso são verdadeiros. Os animais falantes e as fadas madrinhas não procuram confortar as crianças, e sim dotá-[b][u]las[/u][/b] de ferramentas para viver, em vez de incutir rígidos patrões de conduta, e estimular seu raciocínio moral. Se eliminarmos as partes escuras e incômodas, os contos de fadas deixarão de ser essas surpreendentes árvores sonoras que crescem na memória humana, como definiu o poeta Robert Bly."
+        },
+        {
+          "type": "source",
+          "text": "(Marta Rebón. Disponível em: <https://brasil.elpais.com/brasil/2018/09/18/eps/1537265048_460929.html>.)"
+        }
+      ],
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Assinale a alternativa que preenche corretamente as lacunas do primeiro parágrafo, na ordem em que aparecem no texto:"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "a – a – à – às."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "à – à – a – as."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "à – a – a – às."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "a – à – à – as."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "à – à – à – as."
+            }
+          ]
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "sourceKey": "ufpr-2019-primeira-fase-ingles--49",
+      "examSourceKey": "ufpr-2019-primeira-fase-ingles",
+      "number": 49,
+      "code": "49",
+      "subjectSlug": "literatura",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 14,
+      "sourceUrl": "https://drive.google.com/file/d/1itRxxpZi9266LKJ7ugJ_HRpejXWPcUAS/view",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Segundo Antonio Candido: Gonçalves Dias é um grande poeta, em parte por encontrar na poesia o veículo natural para a sensação de deslumbramento ante o Novo Mundo [...]. O seu verso, incorporando o detalhe pitoresco da vida americana ao ângulo romântico e europeu de visão, criou (verdadeiramente criou) uma convenção poética nova. Esse [i]cocktail[/i] de medievismo, idealismo e etnografia fantasiada nos aparece como construção lírica e heroica, de que resulta uma composição nova para sentirmos os velhos temas da poesia ocidental. ([i]Formação da literatura brasileira[/i]. Rio de Janeiro: Itatiaia (8. ed.) vol. 2, 1975, p. 73.) Considerando o trecho citado e a leitura integral do livro [i]Últimos Cantos[/i], de Gonçalves Dias, assinale a alternativa correta.",
+      "metadata": {
+        "originalNumber": 49,
+        "sourcePage": 14,
+        "answerSourcePage": 14,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O comentário de Antonio Candido articula dois aspectos da poesia de Gonçalves Dias: o interesse pela vida indígena e a criação de uma expressão lírica. A tradição coletiva pode conviver com sentimentos individuais."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em “I-Juca-Pirama”, por exemplo, o conflito entre o dever perante o grupo e a preocupação do guerreiro com seu pai dá dimensão pessoal à narrativa. Essa combinação está descrita em A."
+          }
+        ],
+        "sourcePage": 14,
+        "sourceProvider": "Núcleo de Concursos da UFPR · caderno gabaritado",
+        "sourceUrl": "https://drive.google.com/file/d/1itRxxpZi9266LKJ7ugJ_HRpejXWPcUAS/view"
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Segundo Antonio Candido:"
+        },
+        {
+          "type": "quote",
+          "text": "Gonçalves Dias é um grande poeta, em parte por encontrar na poesia o veículo natural para a sensação de deslumbramento ante o Novo Mundo [...]. O seu verso, incorporando o detalhe pitoresco da vida americana ao ângulo romântico e europeu de visão, criou (verdadeiramente criou) uma convenção poética nova. Esse [i]cocktail[/i] de medievismo, idealismo e etnografia fantasiada nos aparece como construção lírica e heroica, de que resulta uma composição nova para sentirmos os velhos temas da poesia ocidental."
+        },
+        {
+          "type": "source",
+          "text": "([i]Formação da literatura brasileira[/i]. Rio de Janeiro: Itatiaia (8. ed.) vol. 2, 1975, p. 73.)"
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Considerando o trecho citado e a leitura integral do livro [i]Últimos Cantos[/i], de Gonçalves Dias, assinale a alternativa correta."
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A representação dos povos indígenas descreve as tradições coletivas dessas comunidades, mas pode, por vezes, apresentar os sentimentos individuais e particulares de alguns de seus membros."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Gonçalves Dias demonstra em sua poesia americana o interesse de se distanciar da tradição indianista, apresentando temas universais, nos quais o gosto pelo exótico e pela tematização do nacional não deveria predominar."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A tematização da miscigenação entre índios e brancos é considerada prejudicial, uma vez que apagaria os traços próprios da cultura indígena que deveriam ser preservados."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O emprego exclusivo de poemas narrativos longos demonstra que o livro pretende ser uma epopeia que cultua os valores heroicos e descarta a expressão lírica amorosa."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A diversidade de temas e de modelos formais se contrapõe ao emprego da mesma medida métrica em todos os poemas."
+            }
+          ]
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "sourceKey": "ufpr-2019-primeira-fase-ingles--50",
+      "examSourceKey": "ufpr-2019-primeira-fase-ingles",
+      "number": 50,
+      "code": "50",
+      "subjectSlug": "literatura",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "objetiva",
+      "page": 15,
+      "sourceUrl": "https://drive.google.com/file/d/1itRxxpZi9266LKJ7ugJ_HRpejXWPcUAS/view",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "[i]O Uraguai[/i] foi publicado pela primeira vez antes da independência do Brasil, em 1769, e narra as disputas entre espanhóis e portugueses pelos territórios do sul do continente, envolvendo os índios e os jesuítas. No fragmento abaixo, podemos conferir um trecho da fala do comandante português: O nosso último rei e o rei de Espanha\nDeterminaram por cortar de um golpe,\nComo sabeis, neste ângulo da terra,\nAs desordens de povos confinantes,\nQue mais certos sinais nos dividissem. (GAMA, Basílio da. “Canto Primeiro”. [i]O Uraguai[/i]. Porto Alegre: L&PM, 2009, p. 47.) O talento de Basílio da Gama, que transforma o árido assunto em matéria literária, recebe, cem anos depois, o elogio de Machado de Assis. Ao compará-lo com seu contemporâneo, Tomás Antônio Gonzaga, o escritor afirma: “Não lhe falta, também a ele, nem sensibilidade, nem estilo, que em alto grau possui; a imaginação é grandemente superior à de Gonzaga, e quanto à versificação nenhum outro, em nossa língua, a possui mais harmoniosa e pura” (MACHADO DE ASSIS. A nova geração. In. Obras completas. Rio de Janeiro: José Aguilar Editora, 1973. p.815). Sobre o poema de Basílio da Gama, considere as seguintes afirmativas: 1. O contexto histórico trabalhado no poema de Basílio da Gama é fundamental para o seu entendimento: a descentralização do poder colonial, protagonizada pelo Marquês de Pombal, e a disputa de territórios coloniais entre Espanha e Portugal, mediada e pacificada pelos jesuítas, na segunda metade do século XVIII. 2. Ao longo dos cinco cantos de [i]O Uraguai[/i], compostos em decassílabos sem rima, podemos perceber a marca da epopeia, na narração da guerra e dos feitos dos heroicos portugueses, e a presença da sátira, na caricatura dos jesuítas, particularmente na figura do Padre Balda. 3. O grande destaque dado aos índios e à defesa da sua terra, a exaltação lírica da natureza e a centralidade do par amor/morte, presente na relação de Lindoia e Cacambo, deram ao poema de Basílio da Gama o lugar de inaugurador do romantismo em todos os manuais de história da literatura brasileira. 4. Para narrar acontecimentos reais da ação de portugueses e espanhóis na disputa dos territórios delimitados pelo rio Uruguai, que hoje correspondem ao noroeste do Rio Grande do Sul e ao norte da Argentina, Basílio da Gama toma o cuidado de inserir apenas personagens ficcionais no seu poema, para não se comprometer. Assinale a alternativa correta.",
+      "metadata": {
+        "originalNumber": 50,
+        "sourcePage": 15,
+        "answerSourcePage": 15,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A segunda afirmação identifica características formais e temáticas de O Uraguai: cinco cantos em decassílabos brancos, narrativa épica e sátira aos jesuítas por meio do Padre Balda."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A política pombalina centralizou o poder e a ação jesuítica não pode ser descrita como mediadora pacificadora do conflito. A obra integra o Arcadismo, embora antecipe temas retomados pelo Romantismo. Também inclui personagens históricos. Assim, apenas a afirmação 2 é verdadeira, alternativa B."
+          }
+        ],
+        "sourcePage": 15,
+        "sourceProvider": "Núcleo de Concursos da UFPR · caderno gabaritado",
+        "sourceUrl": "https://drive.google.com/file/d/1itRxxpZi9266LKJ7ugJ_HRpejXWPcUAS/view"
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "[i]O Uraguai[/i] foi publicado pela primeira vez antes da independência do Brasil, em 1769, e narra as disputas entre espanhóis e portugueses pelos territórios do sul do continente, envolvendo os índios e os jesuítas. No fragmento abaixo, podemos conferir um trecho da fala do comandante português:"
+        },
+        {
+          "type": "quote",
+          "text": "O nosso último rei e o rei de Espanha\nDeterminaram por cortar de um golpe,\nComo sabeis, neste ângulo da terra,\nAs desordens de povos confinantes,\nQue mais certos sinais nos dividissem."
+        },
+        {
+          "type": "source",
+          "text": "(GAMA, Basílio da. “Canto Primeiro”. [i]O Uraguai[/i]. Porto Alegre: L&PM, 2009, p. 47.)"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O talento de Basílio da Gama, que transforma o árido assunto em matéria literária, recebe, cem anos depois, o elogio de Machado de Assis. Ao compará-lo com seu contemporâneo, Tomás Antônio Gonzaga, o escritor afirma: “Não lhe falta, também a ele, nem sensibilidade, nem estilo, que em alto grau possui; a imaginação é grandemente superior à de Gonzaga, e quanto à versificação nenhum outro, em nossa língua, a possui mais harmoniosa e pura”"
+        },
+        {
+          "type": "source",
+          "text": "(MACHADO DE ASSIS. A nova geração. In. Obras completas. Rio de Janeiro: José Aguilar Editora, 1973. p.815)."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sobre o poema de Basílio da Gama, considere as seguintes afirmativas:"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "1. O contexto histórico trabalhado no poema de Basílio da Gama é fundamental para o seu entendimento: a descentralização do poder colonial, protagonizada pelo Marquês de Pombal, e a disputa de territórios coloniais entre Espanha e Portugal, mediada e pacificada pelos jesuítas, na segunda metade do século XVIII."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "2. Ao longo dos cinco cantos de [i]O Uraguai[/i], compostos em decassílabos sem rima, podemos perceber a marca da epopeia, na narração da guerra e dos feitos dos heroicos portugueses, e a presença da sátira, na caricatura dos jesuítas, particularmente na figura do Padre Balda."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "3. O grande destaque dado aos índios e à defesa da sua terra, a exaltação lírica da natureza e a centralidade do par amor/morte, presente na relação de Lindoia e Cacambo, deram ao poema de Basílio da Gama o lugar de inaugurador do romantismo em todos os manuais de história da literatura brasileira."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "4. Para narrar acontecimentos reais da ação de portugueses e espanhóis na disputa dos territórios delimitados pelo rio Uruguai, que hoje correspondem ao noroeste do Rio Grande do Sul e ao norte da Argentina, Basílio da Gama toma o cuidado de inserir apenas personagens ficcionais no seu poema, para não se comprometer."
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Assinale a alternativa correta."
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente a afirmativa 1 é verdadeira."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente a afirmativa 2 é verdadeira."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas 2 e 3 são verdadeiras."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas 1, 3 e 4 são verdadeiras."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As afirmativas 1, 2, 3 e 4 são verdadeiras."
+            }
+          ]
+        }
+      ],
+      "answer": "B"
+    }
+  ]
+}

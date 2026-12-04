@@ -1,0 +1,1106 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2010-segunda-fase-matematica",
+    "institutionSlug": "ufpr",
+    "year": 2010,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UFPR 2010 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://quantaaulas.com/estudar/ufpr/",
+    "answerUrl": null,
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+      "questionCount": 10,
+      "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2010/provas2fase/matematica.pdf",
+      "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/",
+      "coverage": "Caderno completo de Matemática. As figuras necessárias estão descritas no enunciado.",
+      "mirrorFormat": "Reproduções do caderno disponibilizadas por questão; cada registro contém o endereço individual.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2010-segunda-fase-matematica--1",
+      "examSourceKey": "ufpr-2010-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Modele a velocidade do som v, em m/s, por v = 20√(t + 273), em que t é a temperatura em graus Celsius."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule v a 27 °C usando √3 ≈ 1,73."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em qual temperatura v chega a 340 m/s?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Velocidade do som e temperatura Modele a velocidade do som v, em m/s, por v = 20√(t + 273), em que t é a temperatura em graus Celsius. Calcule v a 27 °C usando √3 ≈ 1,73. Em qual temperatura v chega a 340 m/s?",
+      "answer": "a) Cerca de 346 m/s. b) 16 °C.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q001/",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2010/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q001/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "modelagem com restrições",
+            "cálculo ou transformação",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Velocidade do som e temperatura",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O radicando é 300. Logo v = 20·10√3 ≈ 346."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Dividir ambos os lados por 20 dá √(t + 273) = 17. Elevando ao quadrado, t = 289 − 273 = 16."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2010-segunda-fase-matematica--2",
+      "examSourceKey": "ufpr-2010-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma bandeira retangular de 20 m por 14 m contém um losango amarelo cujos vértices ficam a 1,7 m dos lados do retângulo, sobre as respectivas linhas centrais. Um disco azul de raio 3,5 m ocupa o centro do losango. Use π ≈ 3,14."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a área visível em amarelo."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em uma reprodução proporcional com o lado maior medindo 2 m, quanto amarelo fica visível?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área amarela de uma bandeira Uma bandeira retangular de 20 m por 14 m contém um losango amarelo cujos vértices ficam a 1,7 m dos lados do retângulo, sobre as respectivas linhas centrais. Um disco azul de raio 3,5 m ocupa o centro do losango. Use π ≈ 3,14. Calcule a área visível em amarelo. Em uma reprodução proporcional com o lado maior medindo 2 m, quanto amarelo fica visível?",
+      "answer": "a) 49,515 m². b) 0,49515 m².",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q002/",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2010/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q002/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Área amarela de uma bandeira",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As diagonais são 20 − 3,4 = 16,6 m e 14 − 3,4 = 10,6 m. Da área 16,6·10,6/2 = 87,98, subtraia a do disco, 3,14·3,5² = 38,465."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As dimensões lineares caíram a um décimo, então a área ficou em um centésimo da anterior."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2010-segunda-fase-matematica--3",
+      "examSourceKey": "ufpr-2010-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O tempo t(n), em minutos, de aquecimento de n copos de água satisfaz t(n) = a·nᵇ. Um copo requer 1 min 30 s e dois copos requerem 2 min. A prova sugere log 2 ≈ 0,30 e log 3 ≈ 0,45."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre a e b."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule o tempo para quatro copos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Lei de potência para aquecimento O tempo t(n), em minutos, de aquecimento de n copos de água satisfaz t(n) = a·nᵇ. Um copo requer 1 min 30 s e dois copos requerem 2 min. A prova sugere log 2 ≈ 0,30 e log 3 ≈ 0,45. Encontre a e b. Calcule o tempo para quatro copos.",
+      "answer": "a) a = 3/2 e b = log(4/3)/log 2. b) 8/3 min (2 min 40 s) pelos dados exatos; 3 min com o expoente arredondado a 1/2.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q003/",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2010/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q003/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "comparação ou inferência",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Lei de potência para aquecimento",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O caso n = 1 fixa a = 3/2. Para n = 2, temos 2ᵇ = 4/3. Assim b = 2 − log 3/log 2, aproximadamente 0,415 com maior precisão, ou 0,5 com os logaritmos sugeridos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Sem arredondar o expoente: t(4) = (3/2)(2ᵇ)² = (3/2)(4/3)² = 8/3 min. Se b for substituído previamente por 0,5, a aproximação fornece 3 min."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2010-segunda-fase-matematica--4",
+      "examSourceKey": "ufpr-2010-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A cada passo pinta-se metade da região de um quadrado que ainda estava em branco. O quadrado começa totalmente em branco."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que percentual está pintado ao final do quarto passo?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quantos passos são necessários, no mínimo, para pintar pelo menos 99,9%?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Preenchimento sucessivo de um quadrado A cada passo pinta-se metade da região de um quadrado que ainda estava em branco. O quadrado começa totalmente em branco. Que percentual está pintado ao final do quarto passo? Quantos passos são necessários, no mínimo, para pintar pelo menos 99,9%?",
+      "answer": "a) 93,75%. b) 10 passos.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q004/",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2010/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q004/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Preenchimento sucessivo de um quadrado",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A parte em branco é (1/2)⁴ = 1/16, e a parte pintada corresponde a 15/16."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A parte em branco deve ser no máximo 1/1000. Isso exige 2ⁿ ≥ 1000. Como 2⁹ = 512 e 2¹⁰ = 1024, o mínimo é dez."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2010-segunda-fase-matematica--5",
+      "examSourceKey": "ufpr-2010-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma folha de 1 m por 40 cm será dobrada em duas linhas paralelas ao lado de 1 m. Levantam-se perpendicularmente duas abas iguais de largura x, formando uma calha de seção retangular."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Escreva o volume interno em função de x."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual largura de aba maximiza o volume?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volume de uma calha dobrada Uma folha de 1 m por 40 cm será dobrada em duas linhas paralelas ao lado de 1 m. Levantam-se perpendicularmente duas abas iguais de largura x, formando uma calha de seção retangular. Escreva o volume interno em função de x. Qual largura de aba maximiza o volume?",
+      "answer": "a) V = 100x(40 − 2x) cm³ com x em cm. b) 10 cm.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q005/",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2010/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q005/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": ["modelagem com restrições", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Volume de uma calha dobrada",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A largura da base é 40 − 2x e a altura é x. Multiplique pelo comprimento 100 cm, com 0 < x < 20."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O volume é uma quadrática de coeficiente líder negativo e tem raízes 0 e 20. Seu máximo ocorre no ponto médio, x = 10."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2010-segunda-fase-matematica--6",
+      "examSourceKey": "ufpr-2010-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma circunferência de diâmetro 10 está à direita do eixo y e o tangencia na origem. Seu centro C fica no eixo x. A reta x + 3y = 20 passa por A = (8, 4) na circunferência e por B no eixo x. Ela reencontra a circunferência em D, distinto de A."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a área do triângulo CAB."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine D."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Secante a uma circunferência Uma circunferência de diâmetro 10 está à direita do eixo y e o tangencia na origem. Seu centro C fica no eixo x. A reta x + 3y = 20 passa por A = (8, 4) na circunferência e por B no eixo x. Ela reencontra a circunferência em D, distinto de A. Calcule a área do triângulo CAB. Determine D.",
+      "answer": "a) 30 unidades de área. b) D = (5, 5).",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q006/",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2010/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q006/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Secante a uma circunferência",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O centro é C = (5, 0) e o intercepto é B = (20, 0). Com base 15 e altura 4, a área vale 15·4/2."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em (x − 5)² + y² = 25, substitua y = (20 − x)/3. O resultado, após simplificar, é (x − 8)(x − 5) = 0. A raiz 8 já corresponde a A; para x = 5, a reta dá y = 5."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2010-segunda-fase-matematica--7",
+      "examSourceKey": "ufpr-2010-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Seja f(x) o determinante da matriz de linhas (cos(2x), sen x, 0), (cos x, 1/2, 0) e (1, 0, 2). Considere x real em radianos."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule f(0) e f(π/4)."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine todos os zeros de f."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Determinante e ângulo duplo Seja f(x) o determinante da matriz de linhas (cos(2x), sen x, 0), (cos x, 1/2, 0) e (1, 0, 2). Considere x real em radianos. Calcule f(0) e f(π/4). Determine todos os zeros de f.",
+      "answer": "a) 1 e −1. b) x = π/8 + kπ/2, k inteiro.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q007/",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2010/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q007/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "integração de conceitos avançados",
+            "cálculo ou transformação",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Determinante e ângulo duplo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Expanda pela última coluna: f(x) = cos(2x) − 2 sen x cos x = cos(2x) − sen(2x). Nos dois argumentos os valores são, respectivamente, 1 e −1."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A igualdade cos(2x) = sen(2x) ocorre se 2x = π/4 + kπ. Dividindo por dois, obtém-se a família indicada."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2010-segunda-fase-matematica--8",
+      "examSourceKey": "ufpr-2010-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um cadeado tem três discos, cada um com os dez algarismos de 0 a 9. A ordem importa e é permitido iniciar por zero."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quantos códigos têm exatamente um algarismo 3?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Entre todos os códigos igualmente prováveis, qual a chance de haver um 3 e de os três algarismos serem diferentes?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Segredo de três discos Um cadeado tem três discos, cada um com os dez algarismos de 0 a 9. A ordem importa e é permitido iniciar por zero. Quantos códigos têm exatamente um algarismo 3? Entre todos os códigos igualmente prováveis, qual a chance de haver um 3 e de os três algarismos serem diferentes?",
+      "answer": "a) 243. b) 216/1000 = 21,6%.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q008/",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 8,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2010/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q008/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Segredo de três discos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Escolha um dos três discos para o 3 e qualquer um dos outros nove algarismos para cada disco restante: 3·9² = 243."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Há 3·9·8 = 216 códigos favoráveis: depois de colocar o 3, os dois algarismos restantes precisam ser distintos entre si. Divida por 10³."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2010-segunda-fase-matematica--9",
+      "examSourceKey": "ufpr-2010-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o gráfico de f(x) = ax² + bx + c, com a diferente de zero."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre a função que passa por (−1, 2), (1, 2) e (2, 5)."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Existe uma parábola desse tipo por (−1, −1), (1, 3) e (2, 5)? Explique."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Parábola definida por três pontos Considere o gráfico de f(x) = ax² + bx + c, com a diferente de zero. Encontre a função que passa por (−1, 2), (1, 2) e (2, 5). Existe uma parábola desse tipo por (−1, −1), (1, 3) e (2, 5)? Explique.",
+      "answer": "a) f(x) = x² + 1. b) Não.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q009/",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2010/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q009/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Parábola definida por três pontos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Como os valores em −1 e 1 são iguais, b = 0. As demais condições dão a + c = 2 e 4a + c = 5. Seguem a = c = 1."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os três pontos estão na reta y = 2x + 1. Uma função quadrática genuína não pode coincidir com uma função afim em três abscissas distintas, pois a diferença teria três raízes."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2010-segunda-fase-matematica--10",
+      "examSourceKey": "ufpr-2010-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O interior da parte útil de uma taça é um cone reto com altura 12 cm e diâmetro de boca 4 cm. O líquido alcança a altura x a partir do vértice inferior."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual a capacidade total?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Como varia o volume com a altura x, em centímetros?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volume de líquido em uma taça O interior da parte útil de uma taça é um cone reto com altura 12 cm e diâmetro de boca 4 cm. O líquido alcança a altura x a partir do vértice inferior. Qual a capacidade total? Como varia o volume com a altura x, em centímetros?",
+      "answer": "a) 16π cm³. b) V(x) = πx³/108 cm³ para 0 ≤ x ≤ 12.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q010/",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2010/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2010-2fase-prova-matematica-mat-q010/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Volume de líquido em uma taça",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A boca tem raio 2 cm. O volume do cone é π·2²·12/3 = 16π cm³."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Por semelhança, o raio da superfície é x/6. Substituir esse raio e a altura x na fórmula do volume de cone dá πx³/108."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    }
+  ]
+}

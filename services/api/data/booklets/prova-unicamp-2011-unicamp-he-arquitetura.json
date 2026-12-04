@@ -1,0 +1,363 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2011-unicamp-he-arquitetura",
+    "institutionSlug": "unicamp",
+    "year": 2011,
+    "phase": "Habilidades específicas",
+    "booklet": "Arquitetura",
+    "kind": "vestibular",
+    "title": "Unicamp · 2011 · Habilidades específicas · Arquitetura",
+    "sourceUrl": "https://www.comvest.unicamp.br/vest2011/F2/provas/he/arquitetura2011.pdf",
+    "answerUrl": null,
+    "questionCount": 5,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2011-unicamp-he-arquitetura",
+      "label": "Habilidades específicas · Arquitetura",
+      "aliases": [],
+      "wholeOnly": false,
+      "officialArchive": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2011/provas-e-habilidades-especificas-2011/",
+      "pageCount": 3,
+      "totalOriginal": 5,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2011/",
+      "questionCount": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2011-unicamp-he-arquitetura--1",
+      "examSourceKey": "prova-unicamp-2011-unicamp-he-arquitetura",
+      "number": 1,
+      "code": "1.1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe à mão livre o conjunto de cubos da figura depois de uma rotação de 90° que apoie as faces escuras no chão. Mantenha o observador acima do conjunto."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 1."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma rotação de um quarto de volta Desenhe à mão livre o conjunto de cubos da figura depois de uma rotação de 90° que apoie as faces escuras no chão. Mantenha o observador acima do conjunto.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2011/F2/provas/he/arquitetura2011.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2011/",
+        "originalLabel": "1.1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "1",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma rotação de um quarto de volta",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tome como eixo de rotação uma direção horizontal paralela às arestas inferiores das faces marcadas. O sentido correto é aquele em que a normal destas faces passa a apontar para baixo. Transfira cada cubo junto com os vizinhos, conservando todos os contatos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na nova perspectiva o bloco perpendicular à antiga face escura sobe ou desce com a rotação. Se uma face escura continuar visível como teto ou se o desenho apenas trocar direita e esquerda, o movimento representado é diferente do pedido."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2011-unicamp-he-arquitetura--2",
+      "examSourceKey": "prova-unicamp-2011-unicamp-he-arquitetura",
+      "number": 2,
+      "code": "1.2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe três cubos opacos sobre o mesmo plano. As arestas medem, respectivamente, um pé marciano e meio, duas mãos marcianas e um pé mais duas mãos. Um pé equivale a três mãos. Faça os três tamanhos aparecerem sem usar sombras."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Três arestas, uma unidade Desenhe três cubos opacos sobre o mesmo plano. As arestas medem, respectivamente, um pé marciano e meio, duas mãos marcianas e um pé mais duas mãos. Um pé equivale a três mãos. Faça os três tamanhos aparecerem sem usar sombras.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2011/F2/provas/he/arquitetura2011.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2011/",
+        "originalLabel": "1.2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Três arestas, uma unidade",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em mãos, as arestas medem 4,5, 2 e 5. Escolhendo meia mão como unidade gráfica, a relação passa a 9:4:10. Coloque o cubo intermediário ao lado do maior e o menor à frente, com as bases próximas na mesma profundidade. A aresta de 9 unidades deve ficar quase da altura da de 10, e não a meio caminho entre 4 e 10."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2011-unicamp-he-arquitetura--3",
+      "examSourceKey": "prova-unicamp-2011-unicamp-he-arquitetura",
+      "number": 3,
+      "code": "1.3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As fotos 1 e 6 mostram as extremidades de um percurso aéreo em torno de uma construção composta por dois tipos de blocos. Use o percurso em planta e as elevações para completar, com os números correspondentes, as fotos 2 a 5."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quatro fotografias entre duas vistas conhecidas As fotos 1 e 6 mostram as extremidades de um percurso aéreo em torno de uma construção composta por dois tipos de blocos. Use o percurso em planta e as elevações para completar, com os números correspondentes, as fotos 2 a 5.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2011/F2/provas/he/arquitetura2011.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2011/",
+        "originalLabel": "1.3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quatro fotografias entre duas vistas conhecidas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em cada ponto da trajetória, trace mentalmente a direção de visada sobre a planta e anote qual bloco intercepta primeiro essa linha. Esse é o bloco que encobre o vizinho na foto. Transfira as alturas da elevação e preserve o contorno das faces que a nova posição deixa ver."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Use as fotos 1 e 6 para testar o sentido do percurso. Não basta interpolar as silhuetas desenhadas: uma aresta reaparece precisamente quando deixa de ficar atrás do bloco mais próximo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2011-unicamp-he-arquitetura--4",
+      "examSourceKey": "prova-unicamp-2011-unicamp-he-arquitetura",
+      "number": 4,
+      "code": "2.0",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe uma banca de jornal em grafite, à mão livre. Use gradações de luz e sombra para distinguir o abrigo e os objetos expostos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma banca de jornal no espaço público Desenhe uma banca de jornal em grafite, à mão livre. Use gradações de luz e sombra para distinguir o abrigo e os objetos expostos.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2011/F2/provas/he/arquitetura2011.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2011/",
+        "originalLabel": "2.0",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma banca de jornal no espaço público",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma vista da esquina permite enxergar a lateral em chapa, o toldo e a frente de revistas simultaneamente. Reserve o branco para as capas que recebem sol e para um reflexo no vidro. O interior sob o toldo deve formar uma massa escura contínua. Hachuras curtas nas lombadas e longas na chapa distinguem os materiais sem escrever cada título."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2011-unicamp-he-arquitetura--5",
+      "examSourceKey": "prova-unicamp-2011-unicamp-he-arquitetura",
+      "number": 5,
+      "code": "3.0",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Imagine ter o tamanho de um clipe dentro da gaveta aberta da escrivaninha. Invente uma saída com os materiais de desenho guardados e mostre em cores a perspectiva imediatamente antes de subir. Inclua o que se enxerga do cômodo e da janela ao fundo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma gaveta à escala de um clipe Imagine ter o tamanho de um clipe dentro da gaveta aberta da escrivaninha. Invente uma saída com os materiais de desenho guardados e mostre em cores a perspectiva imediatamente antes de subir. Inclua o que se enxerga do cômodo e da janela ao fundo.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2011/F2/provas/he/arquitetura2011.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2011/",
+        "originalLabel": "3.0",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma gaveta à escala de um clipe",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um lápis apoiado de viés na quina da gaveta pode servir de rampa. Borrachas de alturas diferentes sustentam o primeiro trecho. Do fundo, a espessura da madeira ocupa boa parte do campo visual. A borda do lápis aponta para a faixa de quarto que se vê pelo vão. Lá fora, a janela enquadra um fragmento de céu. Essa cadeia de escalas explica o tamanho do observador e mostra como ele sairia."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

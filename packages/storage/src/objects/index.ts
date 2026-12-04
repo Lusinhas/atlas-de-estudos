@@ -1,0 +1,1 @@
+export { AssetStorage } from "./storage";

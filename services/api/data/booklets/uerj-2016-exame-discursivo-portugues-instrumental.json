@@ -1,0 +1,384 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2016-exame-discursivo-portugues-instrumental",
+    "institutionSlug": "uerj",
+    "year": 2016,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa Instrumental com Redação",
+    "title": "UERJ 2016 · Língua Portuguesa Instrumental com Redação",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_LPI.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_LPI.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "questionCount": 5,
+      "originalQuestionCount": 5,
+      "pageCount": 8,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "As cinco questões discursivas. A proposta de redação do mesmo caderno está na Oficina de redação.",
+      "totalOriginal": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2016-exame-discursivo-portugues-instrumental-01",
+      "examSourceKey": "uerj-2016-exame-discursivo-portugues-instrumental",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No penúltimo parágrafo de Nomes do horror, que duas condições, além da fidelidade aos fatos, ajudam a comunicar uma experiência de violência?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_LPI.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Relatar um fato basta para sensibilizar? No penúltimo parágrafo de Nomes do horror, que duas condições, além da fidelidade aos fatos, ajudam a comunicar uma experiência de violência?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 2,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [2],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Relatar um fato basta para sensibilizar?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma condição está do lado de quem fala: saber construir a narrativa. A outra está do lado de quem a recebe: ter disposição para compreendê-la. O testemunho produz efeito no encontro entre um relato e uma escuta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · padrão de respostas",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_LPI.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-exame-discursivo-portugues-instrumental-02",
+      "examSourceKey": "uerj-2016-exame-discursivo-portugues-instrumental",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que função tem a enumeração do último parágrafo de Nomes do horror? Que risco a conclusão aponta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_LPI.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "O que a enumeração reúne? Que função tem a enumeração do último parágrafo de Nomes do horror? Que risco a conclusão aponta?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [2],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O que a enumeração reúne?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As palavras retomam diferentes episódios de violência que o texto vinha examinando. A aproximação torna visível a repetição histórica e sustenta o alerta de que novos massacres podem ocorrer."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · padrão de respostas",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_LPI.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-exame-discursivo-portugues-instrumental-03",
+      "examSourceKey": "uerj-2016-exame-discursivo-portugues-instrumental",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Reescreva a passagem sobre as vítimas e o receptor trocando o conectivo da oração destacada. Indique a relação de sentido preservada."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_LPI.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Um obstáculo que não muda a conclusão Reescreva a passagem sobre as vítimas e o receptor trocando o conectivo da oração destacada. Indique a relação de sentido preservada.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 3,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [2],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Um obstáculo que não muda a conclusão",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma formulação possível é “Sem alguém disposto a compreendê-la, a mensagem não produz efeito, ainda que o sofrimento das vítimas comova”. A segunda oração admite uma condição que poderia favorecer a recepção e que, mesmo assim, não garante o entendimento. É uma concessão."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · padrão de respostas",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_LPI.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-exame-discursivo-portugues-instrumental-04",
+      "examSourceKey": "uerj-2016-exame-discursivo-portugues-instrumental",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No episódio de Vidas secas, identifique dois obstáculos à comunicação do menino além de sua dificuldade em falar."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 4.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_LPI.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "Por que o menino tem dificuldade em se fazer entender? No episódio de Vidas secas, identifique dois obstáculos à comunicação do menino além de sua dificuldade em falar.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 5,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [4],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Por que o menino tem dificuldade em se fazer entender?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Seus pais não sustentam o diálogo: respondem vagamente ou interrompem suas perguntas. Ele também desconhece o sentido de palavras usadas pelos adultos. Falta tanto acesso ao vocabulário quanto alguém que o ajude a explorá-lo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · padrão de respostas",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_LPI.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-exame-discursivo-portugues-instrumental-05",
+      "examSourceKey": "uerj-2016-exame-discursivo-portugues-instrumental",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Distinga os dois meios de convencimento que aparecem em Vidas secas e mostre por que o menino considera um deles mais válido."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 4.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_LPI.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "Que explicação convenceria o menino? Distinga os dois meios de convencimento que aparecem em Vidas secas e mostre por que o menino considera um deles mais válido.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [4],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Que explicação convenceria o menino?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "De um lado, há uma explicação verbal apoiada em quem conhece o assunto. Do outro, há a pancada. O menino aceitaria, por exemplo, o testemunho da mãe de que conhecera o lugar. A agressão só prova que ela se zangou; não responde à pergunta que ele fez."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · padrão de respostas",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_LPI.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "exam": {
+    "sourceKey": "uel-2024-segunda-fase-matematica",
+    "institutionSlug": "uel",
+    "year": 2024,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UEL 2024 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMGYwZTIxZjUxNTcwNTczOWMyZjI3YmE3YjM4OGMzZWQ4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMGYwZTIxZjUxNTcwNTczOWMyZjI3YmE3YjM4OGMzZWQ4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "questionCount": 4,
+    "metadata": {
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+      "questionCount": 4,
+      "coverage": "Todas as questões e subitens do caderno específico publicado pela banca.",
+      "totalOriginal": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2024-segunda-fase-matematica--1",
+      "examSourceKey": "uel-2024-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma casquinha cônica tem raio interno de 2 cm e altura de 9 cm. Despreze espessura e perdas."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quantas casquinhas podem ser preenchidas totalmente com o conteúdo de um cilindro cheio de raio 11 cm e altura 20 cm?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Uma nova casquinha mantém a altura e duplica o raio. Está correta a previsão de que ela comporta o dobro do recheio?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volume de recheio em cones Uma casquinha cônica tem raio interno de 2 cm e altura de 9 cm. Despreze espessura e perdas. Quantas casquinhas podem ser preenchidas totalmente com o conteúdo de um cilindro cheio de raio 11 cm e altura 20 cm? Uma nova casquinha mantém a altura e duplica o raio. Está correta a previsão de que ela comporta o dobro do recheio?",
+      "answer": "a) 201 casquinhas. b) A capacidade quadruplica.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMGYwZTIxZjUxNTcwNTczOWMyZjI3YmE3YjM4OGMzZWQ4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMGYwZTIxZjUxNTcwNTczOWMyZjI3YmE3YjM4OGMzZWQ4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 2,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "composição artística com critérios",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Volume de recheio em cones",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Cada cone comporta 12π cm³, e o cilindro armazena 2420π cm³. O quociente 201,66… permite completar 201 porções."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na fórmula V = πr²h/3, trocar r por 2r multiplica a capacidade por quatro."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMGYwZTIxZjUxNTcwNTczOWMyZjI3YmE3YjM4OGMzZWQ4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2024-segunda-fase-matematica--2",
+      "examSourceKey": "uel-2024-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Adote 1 atm ao nível do mar e uma redução de 11% sobre a pressão anterior a cada quilômetro de subida. Use log(0,56) ≈ −0,25 e log(0,89) ≈ −0,05."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a pressão estimada em Loja, no Equador, a 2 km de altitude."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Pelo modelo, em qual altitude a pressão chega a 0,56 atm?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pressão em altitude Adote 1 atm ao nível do mar e uma redução de 11% sobre a pressão anterior a cada quilômetro de subida. Use log(0,56) ≈ −0,25 e log(0,89) ≈ −0,05. Calcule a pressão estimada em Loja, no Equador, a 2 km de altitude. Pelo modelo, em qual altitude a pressão chega a 0,56 atm?",
+      "answer": "a) Aproximadamente 0,79 atm. b) Aproximadamente 5 km pelos logaritmos fornecidos.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMGYwZTIxZjUxNTcwNTczOWMyZjI3YmE3YjM4OGMzZWQ4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMGYwZTIxZjUxNTcwNTczOWMyZjI3YmE3YjM4OGMzZWQ4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 4,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pressão em altitude",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A pressão restante corresponde a 0,89² = 0,7921 atm."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Escreva 0,89ʰ = 0,56. O quociente log(0,56)/log(0,89) fica aproximadamente 5 com os valores indicados."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMGYwZTIxZjUxNTcwNTczOWMyZjI3YmE3YjM4OGMzZWQ4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2024-segunda-fase-matematica--3",
+      "examSourceKey": "uel-2024-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A = (1, 0) e B = (3, 0) são vértices de um triângulo de área 4. O pé D da perpendicular de C ao eixo horizontal está na reta AB; B é o ponto médio de AD, e C fica acima do eixo. Determine o perímetro de ABC."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Perímetro de um triângulo no plano A = (1, 0) e B = (3, 0) são vértices de um triângulo de área 4. O pé D da perpendicular de C ao eixo horizontal está na reta AB; B é o ponto médio de AD, e C fica acima do eixo. Determine o perímetro de ABC.",
+      "answer": "2 + 2√5 + 4√2 unidades.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMGYwZTIxZjUxNTcwNTczOWMyZjI3YmE3YjM4OGMzZWQ4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMGYwZTIxZjUxNTcwNTczOWMyZjI3YmE3YjM4OGMzZWQ4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 6,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Perímetro de um triângulo no plano",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A simetria de D e A em relação a B dá D = (5, 0). A base AB mede 2; pela área, a altura CD mede 4. Com C = (5, 4), os lados oblíquos são √20 e √32. Some-os à base."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMGYwZTIxZjUxNTcwNTczOWMyZjI3YmE3YjM4OGMzZWQ4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "uel-2024-segunda-fase-matematica--4",
+      "examSourceKey": "uel-2024-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No beisebol, considere a pontuação SLG = (s + xd + yt + zh)/N, para N tentativas e contagens s, d, t e h de simples, duplas, triplas e home runs. Os dados (N, s, d, t, h) dos atletas A, B e C são (30, 2, 1, 4, 2), (45, 6, 4, 3, 1) e (82, 5, 1, 6, 4); seus índices são 0,8, 0,6 e 0,5. Calcule o índice de D, com (75, 8, 5, 7, 3)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pesos das rebatidas No beisebol, considere a pontuação SLG = (s + xd + yt + zh)/N, para N tentativas e contagens s, d, t e h de simples, duplas, triplas e home runs. Os dados (N, s, d, t, h) dos atletas A, B e C são (30, 2, 1, 4, 2), (45, 6, 4, 3, 1) e (82, 5, 1, 6, 4); seus índices são 0,8, 0,6 e 0,5. Calcule o índice de D, com (75, 8, 5, 7, 3).",
+      "answer": "0,68.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMGYwZTIxZjUxNTcwNTczOWMyZjI3YmE3YjM4OGMzZWQ4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMGYwZTIxZjUxNTcwNTczOWMyZjI3YmE3YjM4OGMzZWQ4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 8,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pesos das rebatidas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Multiplicar pelo total de tentativas e retirar as simples dá x + 4y + 2z = 22, 4x + 3y + z = 21 e x + 6y + 4z = 36. Da terceira menos a primeira, y + z = 7. Substituir nas duas primeiras fornece x = 2, y = 3 e z = 4."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para D, o total ponderado é 8 + 2·5 + 3·7 + 4·3 = 51. O índice vale 51/75 = 0,68."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMGYwZTIxZjUxNTcwNTczOWMyZjI3YmE3YjM4OGMzZWQ4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

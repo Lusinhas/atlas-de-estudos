@@ -1,0 +1,89 @@
+.material {
+  display: inline;
+}
+fieldset {
+  min-width: 0;
+  margin: 1rem 0;
+  padding: 0.75rem;
+  border: 1px solid #c9d6e6;
+  border-radius: 8px;
+}
+label,
+.downloads li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.65rem;
+  padding: 0.45rem 0;
+}
+.downloads {
+  list-style: none;
+  padding: 0;
+}
+.downloads li {
+  align-items: center;
+  justify-content: space-between;
+}
+.material p {
+  white-space: pre-line;
+}
+label label .material p {
+  display: inline;
+  margin-left: 0.5rem;
+}
+table {
+  border-collapse: collapse;
+}
+td,
+th {
+  padding: 0.5rem;
+  border: 1px solid #c3cede;
+}
+.material {
+  overflow-wrap: anywhere;
+}
+.material table,
+.material .formula.displayed {
+  display: block;
+  overflow-x: auto;
+}
+
+.adaptedCase {
+  --book-face: var(--text);
+  --surface-paper: #fff;
+  --tool-fill: #e8f1fb;
+  --tool-ink: #30577d;
+  --tool-edge: #b9cce1;
+  --sub: #4d627c;
+}
+.adaptedCase .studyHead,
+.adaptedCase .studyOrigin,
+.adaptedCase .studyResult h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.adaptedCase .studyHead {
+  justify-content: space-between;
+}
+.adaptedCase .studyResult {
+  padding: 0.7rem 0.85rem;
+  border: 1px solid #b8d4cc;
+  border-radius: 8px;
+  background: #edf6f1;
+}
+.adaptedCase .studyResult > :is(h3, p, ol) {
+  margin-block: 0.2rem;
+}
+.adaptedCase .foldLabels,
+.adaptedCase .foldAction {
+  display: inline-grid;
+  gap: 0.45rem;
+  align-items: center;
+}
+.adaptedCase .foldAction {
+  grid-template-columns: auto 1fr;
+}
+.adaptedCase .foldLabels > span {
+  grid-area: 1 / 1;
+}

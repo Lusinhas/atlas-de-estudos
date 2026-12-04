@@ -1,0 +1,451 @@
+{
+  "exam": {
+    "sourceKey": "uel-2017-segunda-fase-quimica",
+    "institutionSlug": "uel",
+    "year": 2017,
+    "phase": "2ª fase",
+    "booklet": "Química",
+    "title": "UEL · 2017 · 2ª fase · Química",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjVkZDUyOTcxNjJhMzQ1NjE4NzBhOGMyMTBlNTU1ZGI1ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjVkZDUyOTcxNjJhMzQ1NjE4NzBhOGMyMTBlNTU1ZGI1ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+      "sourceSha256": "9a3bdbcada71a0fc080dbcc996fa62c9a105fb9d28f8240344c1c21690d7ff7c",
+      "nativeCoverage": "Quatro números presentes, com questões 2 a 4 completas e apenas o subitem a da primeira. Falta o subitem 1b.",
+      "omittedSubitems": {
+        "1": ["b"]
+      }
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2017-segunda-fase-quimica--1",
+      "examSourceKey": "uel-2017-segunda-fase-quimica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A questão original reúne dois problemas independentes. Este registro contém o subitem a, sobre energia alimentar."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Usando 4,20 kcal por grama de carboidrato, 1 kcal = 4,18 kJ e aproveitamento de 30%, qual massa do alimento, modelado como carboidrato, corresponde a 40,0 kJ úteis?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Energia útil de carboidratos A questão original reúne dois problemas independentes. Este registro contém o subitem a, sobre energia alimentar. Usando 4,20 kcal por grama de carboidrato, 1 kcal = 4,18 kJ e aproveitamento de 30%, qual massa do alimento, modelado como carboidrato, corresponde a 40,0 kJ úteis?",
+      "answer": "Cada grama fornece 4,20 × 4,18 × 0,30 ≈ 5,27 kJ úteis no modelo simplificado. A massa é 40,0/5,27 ≈ 7,6 g. O resultado é uma equivalência de energia no exercício, não uma recomendação nutricional para uma partida.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjVkZDUyOTcxNjJhMzQ1NjE4NzBhOGMyMTBlNTU1ZGI1ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Energia útil de carboidratos",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjVkZDUyOTcxNjJhMzQ1NjE4NzBhOGMyMTBlNTU1ZGI1ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "includedSubitems": ["a"],
+        "omittedSubitems": ["b"],
+        "nativeCoverage": "Somente o subitem a foi incorporado. O subitem b não integra a edição digital.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Energia útil de carboidratos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Cada grama fornece 4,20 × 4,18 × 0,30 ≈ 5,27 kJ úteis no modelo simplificado. A massa é 40,0/5,27 ≈ 7,6 g. O resultado é uma equivalência de energia no exercício, não uma recomendação nutricional para uma partida."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjVkZDUyOTcxNjJhMzQ1NjE4NzBhOGMyMTBlNTU1ZGI1ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2017-segunda-fase-quimica--2",
+      "examSourceKey": "uel-2017-segunda-fase-quimica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura da página 3 usa o mesmo símbolo e a mesma escala para as partículas de um soluto nos béqueres A–E."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indique as duas soluções mais concentradas e justifique pelo diagrama."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ao misturar B e E, obtém-se a concentração inicial de A? Explique."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Partículas de soluto e volume A figura da página 3 usa o mesmo símbolo e a mesma escala para as partículas de um soluto nos béqueres A–E. Indique as duas soluções mais concentradas e justifique pelo diagrama. Ao misturar B e E, obtém-se a concentração inicial de A? Explique.",
+      "answer": "Conte as partículas e divida pelo volume de cada béquer. A e E empatam na maior razão, equivalente a seis partículas por 250 unidades de volume. Mais partículas em um recipiente não implicam maior concentração se o volume também for maior. Não. Somam-se partículas e volumes, resultando em 9/500. Já 6/250 = 12/500, maior que a concentração final da mistura.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjVkZDUyOTcxNjJhMzQ1NjE4NzBhOGMyMTBlNTU1ZGI1ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Partículas de soluto e volume",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjVkZDUyOTcxNjJhMzQ1NjE4NzBhOGMyMTBlNTU1ZGI1ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Partículas de soluto e volume",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Conte as partículas e divida pelo volume de cada béquer. A e E empatam na maior razão, equivalente a seis partículas por 250 unidades de volume. Mais partículas em um recipiente não implicam maior concentração se o volume também for maior."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Não. Somam-se partículas e volumes, resultando em 9/500. Já 6/250 = 12/500, maior que a concentração final da mistura."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjVkZDUyOTcxNjJhMzQ1NjE4NzBhOGMyMTBlNTU1ZGI1ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2017-segunda-fase-quimica--3",
+      "examSourceKey": "uel-2017-segunda-fase-quimica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a ligação reversível da hemoglobina ao O₂ e o equilíbrio HbO₂ + CO ⇌ HbCO + O₂. O modelo químico da prova relaciona acidez e transporte de oxigênio."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Por que a produção elevada de CO₂ nos tecidos em atividade favorece liberação de O₂ pela hemoglobina?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para K = 200 e pressão parcial de O₂ dez vezes a de CO, determine a razão [HbCO]/[HbO₂] nas condições do exercício."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Equilíbrios de ligação da hemoglobina Considere a ligação reversível da hemoglobina ao O₂ e o equilíbrio HbO₂ + CO ⇌ HbCO + O₂. O modelo químico da prova relaciona acidez e transporte de oxigênio. Por que a produção elevada de CO₂ nos tecidos em atividade favorece liberação de O₂ pela hemoglobina? Para K = 200 e pressão parcial de O₂ dez vezes a de CO, determine a razão [HbCO]/[HbO₂] nas condições do exercício.",
+      "answer": "A presença de CO₂ favorece formação de H⁺ e bicarbonato; a diminuição de pH reduz a afinidade da hemoglobina pelo O₂, facilitando sua liberação nos tecidos. K = ([HbCO]/[HbO₂]) × (pO₂/pCO) no modelo dado. Portanto 200 = 10 × [HbCO]/[HbO₂] e a razão é 20.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjVkZDUyOTcxNjJhMzQ1NjE4NzBhOGMyMTBlNTU1ZGI1ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Equilíbrios de ligação da hemoglobina",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjVkZDUyOTcxNjJhMzQ1NjE4NzBhOGMyMTBlNTU1ZGI1ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Equilíbrios de ligação da hemoglobina",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A presença de CO₂ favorece formação de H⁺ e bicarbonato; a diminuição de pH reduz a afinidade da hemoglobina pelo O₂, facilitando sua liberação nos tecidos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "K = ([HbCO]/[HbO₂]) × (pO₂/pCO) no modelo dado. Portanto 200 = 10 × [HbCO]/[HbO₂] e a razão é 20."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjVkZDUyOTcxNjJhMzQ1NjE4NzBhOGMyMTBlNTU1ZGI1ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2017-segunda-fase-quimica--4",
+      "examSourceKey": "uel-2017-segunda-fase-quimica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise a última estrutura em fórmula de linhas da página 5. Cada vértice e cada extremidade não identificados representam um átomo de carbono."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual é a fórmula molecular da substância?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quantos substituintes estão ligados à cadeia principal?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fórmula de linhas de um alcano Analise a última estrutura em fórmula de linhas da página 5. Cada vértice e cada extremidade não identificados representam um átomo de carbono. Qual é a fórmula molecular da substância? Quantos substituintes estão ligados à cadeia principal?",
+      "answer": "A cadeia mais longa contém oito carbonos; os dois ramos acrescentam um carbono cada. São dez no total, com ligações simples e sem ciclo: C₁₀H₂₂. Há dois substituintes metila. Contar apenas a cadeia de oito carbonos produziria uma fórmula molecular incorreta.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjVkZDUyOTcxNjJhMzQ1NjE4NzBhOGMyMTBlNTU1ZGI1ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 5,
+      "metadata": {
+        "topic": "Fórmula de linhas de um alcano",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 5,
+        "answerSourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjVkZDUyOTcxNjJhMzQ1NjE4NzBhOGMyMTBlNTU1ZGI1ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=5",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Fórmula de linhas de um alcano",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A cadeia mais longa contém oito carbonos; os dois ramos acrescentam um carbono cada. São dez no total, com ligações simples e sem ciclo: C₁₀H₂₂."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Há dois substituintes metila. Contar apenas a cadeia de oito carbonos produziria uma fórmula molecular incorreta."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjVkZDUyOTcxNjJhMzQ1NjE4NzBhOGMyMTBlNTU1ZGI1ZDQxNDQ1Zjg3YmJjNjI5MmYxZjAyYWI4ZWI2OGI0ZDMzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=5",
+        "sourcePage": 5
+      }
+    }
+  ]
+}

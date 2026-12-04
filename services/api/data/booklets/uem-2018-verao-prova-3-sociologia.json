@@ -1,0 +1,148 @@
+{
+  "exam": {
+    "sourceKey": "uem-2018-verao-prova-3-sociologia",
+    "institutionSlug": "uem",
+    "year": 2018,
+    "phase": "Prova 3",
+    "booklet": "Verão · Sociologia · Gabarito 1",
+    "title": "UEM · Verão 2018 · Prova 3 · Sociologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/ve18/P3G1-SOC.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/ve18/gabdef.pdf",
+    "metadata": {
+      "totalOriginal": 20,
+      "originalQuestionCount": 20,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito definitivo da CVU",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+      "sourceSha256": "8ae62950a9428bc66c244a13b2a11b5c34bfcd6114208f78dc4dc976ac3482ef",
+      "includedNumbers": [3]
+    },
+    "questionCount": 1
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2018-verao-prova-3-sociologia--3",
+      "examSourceKey": "uem-2018-verao-prova-3-sociologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve18/P3G1-SOC.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "A análise sociológica da sociedade se consolida com o estabelecimento de métodos que colaboram na compreensão da realidade social. Sobre os métodos de pesquisa em Sociologia, assinale o que for correto.",
+      "metadata": {
+        "originalNumber": 3,
+        "originalFormat": "Somatória",
+        "correctAssertionCodes": ["01", "02", "04", "16"],
+        "sourcePage": 2,
+        "answerSourcePage": 7,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve18/gabdef.pdf",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O funcionalismo dialogou com modelos das ciências naturais. Na pesquisa social, procedimentos qualitativos e quantitativos permitem investigar fenômenos de maneiras complementares. São as afirmações 01 e 02."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A sociologia compreensiva interpreta o sentido que os agentes atribuem a suas ações. O materialismo histórico articula condições materiais e análise dialética. Assim, 04 e 16 são corretas. A proposição 08 dispensa indevidamente a verificação das interpretações."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Somam-se os códigos 01, 02, 04 e 16, obtendo 23."
+          }
+        ],
+        "sourcePage": 7,
+        "sourceProvider": "CVU / UEM · gabarito definitivo",
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve18/gabdef.pdf"
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "A análise sociológica da sociedade se consolida com o estabelecimento de métodos que colaboram na compreensão da realidade social. Sobre os métodos de pesquisa em Sociologia, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O funcionalismo constitui-se em uma adaptação do método experimental das Ciências Naturais para o estudo da realidade social."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As principais abordagens para a pesquisa em Sociologia são a qualitativa e a quantitativa."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O método compreensivo defende que a ação humana tem intenção e sentido próprios, cabendo à Sociologia interpretar essa maneira de agir."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A investigação sociológica independe da verificação e da comprovação das análises e das interpretações do pesquisador."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O materialismo histórico combina a interpretação materialista da história e a análise dialética da realidade social."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "23 (01 + 02 + 04 + 16)."
+    }
+  ]
+}

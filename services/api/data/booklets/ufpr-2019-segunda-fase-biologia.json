@@ -1,0 +1,869 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2019-segunda-fase-biologia",
+    "institutionSlug": "ufpr",
+    "year": 2019,
+    "phase": "2ª fase",
+    "booklet": "Biologia",
+    "kind": "vestibular",
+    "title": "UFPR · 2019 · 2ª fase · Biologia",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/003-biologia.pdf",
+    "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=3",
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+      "totalOriginal": 7,
+      "originalQuestionCount": 7,
+      "pageCount": 6,
+      "sourceSha256": "2c5f38c3c8e5280f19c7ac5f7bf7ba96353f31ffb7be482c1942356a49739a45",
+      "questionCount": 7,
+      "includedNumbers": [1, 2, 3, 4, 5, 6, 7]
+    },
+    "questionCount": 7
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-biologia--1",
+      "examSourceKey": "ufpr-2019-segunda-fase-biologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O enunciado descreve um antibiótico que impede o RNAt de se ligar ao conjunto formado por ribossomo e RNAm numa bactéria."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que processo celular é interrompido? Justifique."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O que fazem o RNAm e o RNAt nesse processo?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Biologia · material da questão 1, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/003-biologia.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "A ligação de um antibiótico ao ribossomo O enunciado descreve um antibiótico que impede o RNAt de se ligar ao conjunto formado por ribossomo e RNAm numa bactéria. Que processo celular é interrompido? Justifique. O que fazem o RNAm e o RNAt nesse processo?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/003-biologia.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A ligação de um antibiótico ao ribossomo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A tradução é interrompida. Sem a entrada do RNAt correspondente ao códon, o ribossomo não incorpora normalmente o próximo aminoácido na proteína."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O RNAm fornece a sequência de códons que orienta a montagem. Cada RNAt carrega um aminoácido e seu anticódon reconhece o códon correspondente."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=3",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-biologia--2",
+      "examSourceKey": "ufpr-2019-segunda-fase-biologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na situação hipotética da prova, uma população viral varia geneticamente. O tratamento reduz inicialmente a quantidade de vírus, mas a população pode voltar a crescer ao longo das gerações."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "É preciso que o fármaco esteja presente para que surjam as mutações relevantes? Explique."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Interprete a recuperação da população em termos de seleção natural."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Biologia · material da questão 2, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/003-biologia.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "Mutação e seleção natural Na situação hipotética da prova, uma população viral varia geneticamente. O tratamento reduz inicialmente a quantidade de vírus, mas a população pode voltar a crescer ao longo das gerações. É preciso que o fármaco esteja presente para que surjam as mutações relevantes? Explique. Interprete a recuperação da população em termos de seleção natural.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/003-biologia.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Mutação e seleção natural",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As variantes surgem sem direção determinada pela necessidade de resistir ao tratamento. Não se confunde a origem da variação com o ambiente em que ela tem efeitos distintos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O tratamento desfavorece as variantes sensíveis. Se já houver variantes menos sensíveis capazes de deixar descendentes nas condições consideradas, sua proporção pode aumentar com o tempo, explicando a recuperação observada no modelo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=3",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-biologia--3",
+      "examSourceKey": "ufpr-2019-segunda-fase-biologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um sistema aquapônico, peixes, plantas e bactérias compartilham um circuito de água."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual excreta nitrogenada dos peixes inicia o processo e o que fazem as bactérias nitrificantes?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dê dois exemplos de compostos nitrogenados produzidos pelas plantas, ligados respectivamente a proteínas e hereditariedade."
+                }
+              ]
+            },
+            {
+              "label": "c",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual o papel da fotossíntese nesse sistema?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Biologia · material da questão 3, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/003-biologia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "Fluxos de nitrogênio e de energia na aquaponia Em um sistema aquapônico, peixes, plantas e bactérias compartilham um circuito de água. Qual excreta nitrogenada dos peixes inicia o processo e o que fazem as bactérias nitrificantes? Dê dois exemplos de compostos nitrogenados produzidos pelas plantas, ligados respectivamente a proteínas e hereditariedade. Qual o papel da fotossíntese nesse sistema?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/003-biologia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Fluxos de nitrogênio e de energia na aquaponia",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A amônia, em equilíbrio com o amônio na água, é um dos principais resíduos do metabolismo dos peixes. Na nitrificação, grupos de bactérias oxidam amônia a nitrito e, depois, nitrito a nitrato, que pode ser absorvido pelas plantas."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Aminoácidos integram proteínas e nucleotídeos são as unidades dos ácidos nucleicos, como o DNA."
+              }
+            ]
+          },
+          {
+            "label": "c",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As plantas usam luz para incorporar carbono inorgânico em matéria orgânica, que sustenta seu crescimento, e liberam oxigênio na fotossíntese."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=3",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-biologia--4",
+      "examSourceKey": "ufpr-2019-segunda-fase-biologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere duas cadeias lineares, A e B, cada uma com produtores, consumidores primários, secundários e terciários. A versão retificada do caderno suprimiu o terceiro subitem."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Na cadeia A, como a extinção dos consumidores primários afeta os secundários e os produtores?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em B, que efeitos o aumento acentuado dos consumidores terciários tende a ter nos três níveis abaixo deles?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Biologia · material da questão 4, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/003-biologia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "Efeitos em cascata em duas cadeias alimentares Considere duas cadeias lineares, A e B, cada uma com produtores, consumidores primários, secundários e terciários. A versão retificada do caderno suprimiu o terceiro subitem. Na cadeia A, como a extinção dos consumidores primários afeta os secundários e os produtores? Em B, que efeitos o aumento acentuado dos consumidores terciários tende a ter nos três níveis abaixo deles?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/003-biologia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Efeitos em cascata em duas cadeias alimentares",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os secundários perdem sua fonte de alimento e tendem a diminuir. Os produtores ficam menos sujeitos à herbivoria e podem aumentar."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Mais terciários tendem a reduzir os secundários. Sob menor predação pelos secundários, os primários podem aumentar e consumir mais produtores, que tendem a diminuir. Essas tendências pressupõem a cadeia simplificada descrita."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=3",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-biologia--5",
+      "examSourceKey": "ufpr-2019-segunda-fase-biologia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare briófitas, pteridófitas, gimnospermas e angiospermas."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O que diferencia plantas vasculares de avasculares? Classifique os quatro grupos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Classifique araucária, samambaia e ipê-amarelo e indique a presença de flores e sementes em cada um."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Biologia · material da questão 5, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/003-biologia.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        }
+      ],
+      "searchText": "Vasos condutores, flores e sementes Compare briófitas, pteridófitas, gimnospermas e angiospermas. O que diferencia plantas vasculares de avasculares? Classifique os quatro grupos. Classifique araucária, samambaia e ipê-amarelo e indique a presença de flores e sementes em cada um.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/003-biologia.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Vasos condutores, flores e sementes",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Plantas vasculares têm tecidos especializados de condução, xilema e floema. Pteridófitas, gimnospermas e angiospermas são vasculares; briófitas são avasculares."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A araucária é gimnosperma e forma sementes sem frutos nem flores verdadeiras. A samambaia é pteridófita, sem flores e sem sementes. O ipê é angiosperma: tem flores e produz sementes protegidas em frutos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=3",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-biologia--6",
+      "examSourceKey": "ufpr-2019-segunda-fase-biologia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere uma célula humana diploide e genes com segregação independente."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Na prófase da mitose, quantos cromossomos, cromátides e fitas de DNA cromossômico há?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Faça a mesma contagem para cada célula ao fim da meiose."
+                }
+              ]
+            },
+            {
+              "label": "c",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quais combinações de alelos pode conter um gameta de um homem AaBb? Quantos cromossomos há em cada gameta?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Biologia · material da questão 6, página 6 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/003-biologia.pdf#page=6",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 6
+        }
+      ],
+      "searchText": "Cromossomos, cromátides e fitas de DNA Considere uma célula humana diploide e genes com segregação independente. Na prófase da mitose, quantos cromossomos, cromátides e fitas de DNA cromossômico há? Faça a mesma contagem para cada célula ao fim da meiose. Quais combinações de alelos pode conter um gameta de um homem AaBb? Quantos cromossomos há em cada gameta?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/003-biologia.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cromossomos, cromátides e fitas de DNA",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A duplicação do DNA ocorre antes da prófase, mas não duplica o número de centrômeros: são 46 cromossomos, 92 cromátides e 184 fitas, pois cada cromátide contém uma molécula de dupla fita."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A separação de homólogos e, depois, de cromátides produz células haploides com 23 cromossomos, 23 cromátides e 46 fitas de DNA."
+              }
+            ]
+          },
+          {
+            "label": "c",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A segregação independente permite AB, Ab, aB e ab. Cada gameta normal contém 23 cromossomos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=3",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 8
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-biologia--7",
+      "examSourceKey": "ufpr-2019-segunda-fase-biologia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique duas adaptações das aves relacionadas ao voo."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O que são ossos pneumáticos e como contribuem para o voo?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O que são sacos aéreos e que vantagem oferecem?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Biologia · material da questão 7, página 6 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/003-biologia.pdf#page=6",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 6
+        }
+      ],
+      "searchText": "Ossos pneumáticos e sacos aéreos Explique duas adaptações das aves relacionadas ao voo. O que são ossos pneumáticos e como contribuem para o voo? O que são sacos aéreos e que vantagem oferecem?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/003-biologia.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ossos pneumáticos e sacos aéreos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Ossos pneumáticos possuem cavidades com ar, frequentemente conectadas ao sistema de sacos aéreos. Com estruturas internas de sustentação, permitem combinar resistência e menor massa relativa."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os sacos aéreos são expansões de paredes finas ligadas aos pulmões. Funcionam como foles e mantêm ventilação eficiente, favorecendo o fornecimento de oxigênio ao metabolismo intenso do voo. As trocas gasosas ocorrem principalmente nos pulmões."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=3",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 10
+      }
+    }
+  ]
+}

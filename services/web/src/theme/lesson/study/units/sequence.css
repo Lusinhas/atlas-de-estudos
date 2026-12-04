@@ -1,0 +1,68 @@
+.sequenceTitle {
+  padding: 0.94rem 1rem;
+  border-bottom: 1px solid #c2d2e9;
+  background: #e6effd;
+}
+.sequenceTitle small,
+.sequenceTitle p {
+  color: #466286;
+  font: 620 0.83rem / 1.45 var(--book-face);
+}
+.lessonSequence .sequenceTitle h2 {
+  margin: 0.14rem 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #224270;
+  font: 710 1.2rem / 1.25 var(--book-face);
+}
+.unitOpening,
+.sequenceIntroduction summary {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  padding: 0.75rem 1rem;
+  color: #294a78;
+  border-bottom: 1px solid #d8e3f2;
+  text-decoration: none;
+}
+.unitOpening strong,
+.sequenceIntroduction summary {
+  font: 640 0.93rem / 1.42 var(--book-face);
+}
+.unitOpening svg {
+  flex: none;
+  margin-top: 0.2em;
+}
+.sequenceIntroduction summary {
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  list-style: none;
+}
+.sequenceIntroduction summary strong {
+  display: block;
+  font-size: 0.89rem;
+}
+.unitProse,
+.sequenceStart {
+  padding: 0.75rem 1rem;
+  color: #435b7c;
+  font: 440 0.92rem / 1.55 var(--book-face);
+}
+.unitProse p + p {
+  margin-top: 0.7rem;
+}
+.sequenceIntroduction[open] .unitProse {
+  padding-bottom: 0.35rem;
+  max-height: 16rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.sequenceIntroduction[open] + ol > .sequenceStart:first-child {
+  padding-top: 0.35rem;
+}
+.unitOpening:is(:hover, :focus-visible),
+.sequenceIntroduction summary:is(:hover, :focus-visible) {
+  background: #f2f6fd;
+}

@@ -1,0 +1,76 @@
+.creditAnchor {
+  position: relative;
+  display: flex;
+}
+.creditPop {
+  position: absolute;
+  z-index: 22;
+  inset-inline-end: 0;
+  inset-block-end: calc(100% + 0.45rem);
+  width: min(18rem, calc(100vw - 3rem));
+  padding: 0.9rem 1rem;
+  border: 1px solid #9bb2d7;
+  border-radius: 12px;
+  box-shadow:
+    0 3px 0 #a8bbd8,
+    0 8px 20px #172e5c20;
+  color: var(--ink);
+  background: white;
+  opacity: 0;
+  visibility: hidden;
+}
+.creditPop[data-open="true"] {
+  opacity: 1;
+  visibility: visible;
+}
+.creditCap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.45rem;
+}
+.creditCap h2 {
+  font: 690 1rem / 1.3 var(--text);
+  letter-spacing: -0.025em;
+}
+.creditCap button {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  border: 0;
+  border-radius: 7px;
+  background: #ebf1fc;
+  color: #3e578c;
+}
+.creditCap button:hover {
+  background: #d9e7ff;
+}
+.creditPop p {
+  margin-top: 0.42rem;
+  font-size: 0.85rem;
+  color: var(--sub);
+}
+.creditPop a {
+  font-weight: 630;
+  color: #2c4f99;
+  text-underline-offset: 0.22em;
+}
+.creditPop :is(a, button):focus-visible {
+  outline: 2px solid #315ab1;
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .creditPop {
+    transform: translateY(5px);
+    transition:
+      opacity 150ms,
+      transform 170ms var(--ease),
+      visibility 0s linear 170ms;
+  }
+  .creditPop[data-open="true"] {
+    transform: translateY(0);
+    transition-delay: 0s;
+  }
+}

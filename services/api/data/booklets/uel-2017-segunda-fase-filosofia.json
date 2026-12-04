@@ -1,0 +1,296 @@
+{
+  "exam": {
+    "sourceKey": "uel-2017-segunda-fase-filosofia",
+    "institutionSlug": "uel",
+    "year": 2017,
+    "phase": "2ª fase",
+    "booklet": "Filosofia",
+    "title": "UEL · 2017 · 2ª fase · Filosofia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMzM2ODQ2YTZiNmQ5OWNjZjgyMjhhODJlZjNjNDVjZDk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMzM2ODQ2YTZiNmQ5OWNjZjgyMjhhODJlZjNjNDVjZDk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+      "sourceSha256": "70f946eaf67dbef4ac1b2c6e7cdc14407608ff5cb65b89ac38c9c7d9d8851202",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2017-segunda-fase-filosofia--1",
+      "examSourceKey": "uel-2017-segunda-fase-filosofia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir da Crítica da razão pura, explique em que consiste examinar criticamente o conhecimento humano."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A crítica kantiana do conhecimento A partir da Crítica da razão pura, explique em que consiste examinar criticamente o conhecimento humano.",
+      "answer": "Antes de construir afirmações metafísicas, Kant pergunta o que torna possível conhecer e até onde chegam nossas faculdades. A sensibilidade fornece o diverso nas formas do espaço e do tempo, e o entendimento o organiza por conceitos e categorias. Essas condições tornam possível conhecer fenômenos, mas não autorizam tratar a coisa em si como objeto de uma experiência que não podemos ter.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMzM2ODQ2YTZiNmQ5OWNjZjgyMjhhODJlZjNjNDVjZDk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 1,
+      "metadata": {
+        "topic": "A crítica kantiana do conhecimento",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMzM2ODQ2YTZiNmQ5OWNjZjgyMjhhODJlZjNjNDVjZDk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A crítica kantiana do conhecimento",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Antes de construir afirmações metafísicas, Kant pergunta o que torna possível conhecer e até onde chegam nossas faculdades. A sensibilidade fornece o diverso nas formas do espaço e do tempo, e o entendimento o organiza por conceitos e categorias. Essas condições tornam possível conhecer fenômenos, mas não autorizam tratar a coisa em si como objeto de uma experiência que não podemos ter."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMzM2ODQ2YTZiNmQ5OWNjZjgyMjhhODJlZjNjNDVjZDk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2017-segunda-fase-filosofia--2",
+      "examSourceKey": "uel-2017-segunda-fase-filosofia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione a tese aristotélica do caráter político do ser humano com a formação ética do cidadão."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ética e política em Aristóteles Relacione a tese aristotélica do caráter político do ser humano com a formação ética do cidadão.",
+      "answer": "O ser humano dispõe de linguagem e pode discutir o justo e o injusto em comum. A pólis, portanto, não atende apenas à sobrevivência: suas leis e educação formam hábitos voltados à vida boa. A virtude individual se exercita na convivência pública, enquanto a política deve criar condições para que a comunidade e seus cidadãos realizem o bem.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMzM2ODQ2YTZiNmQ5OWNjZjgyMjhhODJlZjNjNDVjZDk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 2,
+      "metadata": {
+        "topic": "Ética e política em Aristóteles",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMzM2ODQ2YTZiNmQ5OWNjZjgyMjhhODJlZjNjNDVjZDk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ética e política em Aristóteles",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ser humano dispõe de linguagem e pode discutir o justo e o injusto em comum. A pólis, portanto, não atende apenas à sobrevivência: suas leis e educação formam hábitos voltados à vida boa. A virtude individual se exercita na convivência pública, enquanto a política deve criar condições para que a comunidade e seus cidadãos realizem o bem."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMzM2ODQ2YTZiNmQ5OWNjZjgyMjhhODJlZjNjNDVjZDk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2017-segunda-fase-filosofia--3",
+      "examSourceKey": "uel-2017-segunda-fase-filosofia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique consequências da reprodução técnica para a arte segundo Walter Benjamin."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Benjamin e a reprodução técnica Explique consequências da reprodução técnica para a arte segundo Walter Benjamin.",
+      "answer": "A cópia afasta a imagem do lugar e da tradição específicos do original, enfraquecendo sua aura. Ao circular para muitos públicos, a obra ganha valor de exposição e pode ser percebida em condições inteiramente novas. O cinema exemplifica essa mudança, que tanto permite usos políticos e novos acessos quanto altera o tipo de atenção antes dedicado à obra única.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMzM2ODQ2YTZiNmQ5OWNjZjgyMjhhODJlZjNjNDVjZDk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 3,
+      "metadata": {
+        "topic": "Benjamin e a reprodução técnica",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMzM2ODQ2YTZiNmQ5OWNjZjgyMjhhODJlZjNjNDVjZDk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Benjamin e a reprodução técnica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A cópia afasta a imagem do lugar e da tradição específicos do original, enfraquecendo sua aura. Ao circular para muitos públicos, a obra ganha valor de exposição e pode ser percebida em condições inteiramente novas. O cinema exemplifica essa mudança, que tanto permite usos políticos e novos acessos quanto altera o tipo de atenção antes dedicado à obra única."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMzM2ODQ2YTZiNmQ5OWNjZjgyMjhhODJlZjNjNDVjZDk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2017-segunda-fase-filosofia--4",
+      "examSourceKey": "uel-2017-segunda-fase-filosofia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em O Leviatã, como Hobbes liga as relações entre indivíduos à necessidade do poder político?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Conflito e instituição do soberano Em O Leviatã, como Hobbes liga as relações entre indivíduos à necessidade do poder político?",
+      "answer": "Sem autoridade comum, pessoas vulneráveis umas às outras podem disputar os mesmos bens e desconfiar das intenções alheias. A condição de guerra consiste também nessa insegurança persistente, não apenas em batalhas. Para assegurar a própria preservação, os indivíduos pactuam entre si e autorizam um soberano capaz de fazer cumprir as regras e sustentar a paz civil.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMzM2ODQ2YTZiNmQ5OWNjZjgyMjhhODJlZjNjNDVjZDk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 4,
+      "metadata": {
+        "topic": "Conflito e instituição do soberano",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2017,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/207/Fase/2/Atividade/5499",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMzM2ODQ2YTZiNmQ5OWNjZjgyMjhhODJlZjNjNDVjZDk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Conflito e instituição do soberano",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Sem autoridade comum, pessoas vulneráveis umas às outras podem disputar os mesmos bens e desconfiar das intenções alheias. A condição de guerra consiste também nessa insegurança persistente, não apenas em batalhas. Para assegurar a própria preservação, os indivíduos pactuam entre si e autorizam um soberano capaz de fazer cumprir as regras e sustentar a paz civil."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmMzM2ODQ2YTZiNmQ5OWNjZjgyMjhhODJlZjNjNDVjZDk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

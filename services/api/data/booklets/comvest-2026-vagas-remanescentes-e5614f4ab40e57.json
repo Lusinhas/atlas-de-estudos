@@ -1,0 +1,636 @@
+{
+  "exam": {
+    "sourceKey": "comvest-2026-vagas-remanescentes-e5614f4ab40e57",
+    "institutionSlug": "unicamp",
+    "year": 2026,
+    "phase": "Vagas Remanescentes",
+    "booklet": "Ciências Humanas e Artes · Dissertativa",
+    "title": "Unicamp 2026 · Vagas Remanescentes · Ciências Humanas e Artes · Dissertativa",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-CH_A-dissertativas.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-RE_VR_CHA.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "modality": "Vagas Remanescentes",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2026/vagas-remanescentes-2026/",
+      "originalQuestionCount": 5,
+      "questionCount": 5,
+      "includedNumbers": [1, 2, 3, 4, 5],
+      "pageCount": 7,
+      "totalOriginal": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "comvest-2026-vagas-remanescentes-e5614f4ab40e57--1",
+      "examSourceKey": "comvest-2026-vagas-remanescentes-e5614f4ab40e57",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O excerto apresentado pela Comvest discute a valorização de temas brasileiros por intelectuais e artistas nas primeiras décadas do século XX."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Essa redescoberta rejeitou por completo os padrões europeus? Sustente sua posição com dois argumentos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique o evento artístico e literário de 1922 e cite uma obra ou um artista que expresse o movimento."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 3 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-CH_A-dissertativas.pdf#page=3",
+          "page": 3,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "O Brasil reinterpretado pelos modernistas O excerto apresentado pela Comvest discute a valorização de temas brasileiros por intelectuais e artistas nas primeiras décadas do século XX. Essa redescoberta rejeitou por completo os padrões europeus? Sustente sua posição com dois argumentos. Identifique o evento artístico e literário de 1922 e cite uma obra ou um artista que expresse o movimento.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-CH_A-dissertativas.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2026/vagas-remanescentes-2026/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-RE_VR_CHA.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "argumentação em perspectivas distintas",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O Brasil reinterpretado pelos modernistas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A valorização de paisagens, falas e práticas locais mudou os temas considerados dignos de arte. Ao mesmo tempo, os modernistas dialogaram com as vanguardas europeias e transformaram recursos como a fragmentação da forma. Apropriar-se seletivamente de uma técnica é diferente de simplesmente copiar um modelo."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A Semana de Arte Moderna ocorreu em São Paulo. Mário de Andrade é um exemplo: os poemas de Pauliceia desvairada trabalham a experiência da metrópole brasileira com verso livre e rupturas de linguagem."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-RE_VR_CHA.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2026-vagas-remanescentes-e5614f4ab40e57--2",
+      "examSourceKey": "comvest-2026-vagas-remanescentes-e5614f4ab40e57",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A questão compara a explicação de Darwin para as transformações das espécies com o emprego político posterior do vocabulário da evolução."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique o papel da seleção natural na teoria publicada em 1859, sua importância científica e uma objeção religiosa da época."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O que se chamou darwinismo social? Explique um efeito político dessa interpretação."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 4 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-CH_A-dissertativas.pdf#page=4",
+          "page": 4,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Darwin e o uso social de uma teoria biológica A questão compara a explicação de Darwin para as transformações das espécies com o emprego político posterior do vocabulário da evolução. Explique o papel da seleção natural na teoria publicada em 1859, sua importância científica e uma objeção religiosa da época. O que se chamou darwinismo social? Explique um efeito político dessa interpretação.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-CH_A-dissertativas.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2026/vagas-remanescentes-2026/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-RE_VR_CHA.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Darwin e o uso social de uma teoria biológica",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em populações com variação hereditária, diferenças na sobrevivência e na reprodução podem alterar a frequência das características ao longo das gerações. Isso forneceu um mecanismo natural para a adaptação e contrariou leituras religiosas que defendiam a criação independente e a imutabilidade das espécies."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Defensores do darwinismo social transferiram noções biológicas à competição entre sociedades e naturalizaram desigualdades historicamente produzidas. Isso serviu para legitimar imperialismo, racismo e eugenia. A descrição de um processo biológico não fundamenta uma hierarquia moral ou política entre povos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-RE_VR_CHA.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2026-vagas-remanescentes-e5614f4ab40e57--3",
+      "examSourceKey": "comvest-2026-vagas-remanescentes-e5614f4ab40e57",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A Comvest aproxima um testemunho da família de Rubens Paiva de uma fotografia difundida durante a ditadura brasileira. Observe a imagem e leia o relato na página indicada."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Como uma memória individual pode se tornar coletiva? Indique suportes que possibilitam essa passagem."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique duas contradições presentes na produção ou na circulação da fotografia e explique-as."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 5 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-CH_A-dissertativas.pdf#page=5",
+          "page": 5,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "A fotografia da família Paiva e a memória pública A Comvest aproxima um testemunho da família de Rubens Paiva de uma fotografia difundida durante a ditadura brasileira. Observe a imagem e leia o relato na página indicada. Como uma memória individual pode se tornar coletiva? Indique suportes que possibilitam essa passagem. Identifique duas contradições presentes na produção ou na circulação da fotografia e explique-as.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-CH_A-dissertativas.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2026/vagas-remanescentes-2026/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-RE_VR_CHA.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A fotografia da família Paiva e a memória pública",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Quando um testemunho é compartilhado, confrontado com outros relatos e preservado, uma experiência familiar pode se tornar referência para compreender uma época. Livros, arquivos, filmes e atividades escolares fazem o relato circular entre pessoas que não viveram aquele episódio."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A família sorri num momento marcado pela dor e pela incerteza do desaparecimento. Além disso, uma revista associada a imagens otimistas do país faz circular o retrato de pessoas atingidas pela perseguição política do próprio regime. Em ambos os casos, o contexto altera o sentido de uma imagem aparentemente cotidiana."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-RE_VR_CHA.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2026-vagas-remanescentes-e5614f4ab40e57--4",
+      "examSourceKey": "comvest-2026-vagas-remanescentes-e5614f4ab40e57",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na charge apresentada na página 6, profissionais são retratados como vilões na discussão pública sobre o Congresso e a jornada de trabalho."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Interprete a ironia da charge e identifique a reivindicação trabalhista associada à campanha."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indique duas funções do Congresso e diferencie a representação na Câmara dos Deputados e no Senado."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 6 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-CH_A-dissertativas.pdf#page=6",
+          "page": 6,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Trabalho e representação no Congresso Na charge apresentada na página 6, profissionais são retratados como vilões na discussão pública sobre o Congresso e a jornada de trabalho. Interprete a ironia da charge e identifique a reivindicação trabalhista associada à campanha. Indique duas funções do Congresso e diferencie a representação na Câmara dos Deputados e no Senado.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-CH_A-dissertativas.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2026/vagas-remanescentes-2026/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-RE_VR_CHA.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "leitura de evidência visual",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Trabalho e representação no Congresso",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os rótulos de vilão e vilã recaem sobre trabalhadores de ocupações comuns. A inversão satiriza a tentativa de culpá-los por reivindicar a redução da jornada e o fim da escala de seis dias de trabalho para um de descanso."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O Congresso legisla e fiscaliza o Executivo. Na Câmara, deputados representam a população, em bancadas estaduais de tamanhos distintos. No Senado, cada estado e o Distrito Federal têm três representantes, independentemente da população."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-RE_VR_CHA.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2026-vagas-remanescentes-e5614f4ab40e57--5",
+      "examSourceKey": "comvest-2026-vagas-remanescentes-e5614f4ab40e57",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O excerto de Benjamin R. Teitelbaum e a discussão da prova tratam da disputa em torno da relação entre religião, Estado e direitos. Consulte a referência original no caderno."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Defina laicidade. Por que grupos tradicionalistas disputam esse princípio? Exemplifique."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "No contexto político norte-americano discutido na prova, dê dois exemplos de medidas que permitem debater os riscos à liberdade e à igualdade."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 7 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-CH_A-dissertativas.pdf#page=7",
+          "page": 7,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Laicidade, liberdade e igualdade O excerto de Benjamin R. Teitelbaum e a discussão da prova tratam da disputa em torno da relação entre religião, Estado e direitos. Consulte a referência original no caderno. Defina laicidade. Por que grupos tradicionalistas disputam esse princípio? Exemplifique. No contexto político norte-americano discutido na prova, dê dois exemplos de medidas que permitem debater os riscos à liberdade e à igualdade.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-CH_A-dissertativas.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2026/vagas-remanescentes-2026/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-RE_VR_CHA.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [7],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Laicidade, liberdade e igualdade",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Um Estado laico não adota a doutrina de uma religião como critério obrigatório de cidadania. Isso protege tanto a prática religiosa quanto a liberdade de não professar uma fé. Há disputa, por exemplo, quando um grupo pretende converter sua própria norma sobre casamento em regra civil aplicável a todos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em 2025, a ordem executiva 14160 buscou restringir o reconhecimento da cidadania de certas crianças nascidas nos EUA segundo a condição migratória de seus pais. Outra ordem, a 14168, determinou critérios federais de classificação por sexo. Uma resposta pode discutir como tratar de modos diferentes pessoas nascidas no mesmo país e limitar o reconhecimento de identidades tensionam igualdade jurídica e liberdade individual. A análise distingue as medidas propostas de sua aplicação definitiva pelos tribunais."
+              },
+              {
+                "type": "source",
+                "text": "Federal Register · Executive Order 14160, 20 de janeiro de 2025.",
+                "url": "https://www.federalregister.gov/documents/2025/01/29/2025-02007/protecting-the-meaning-and-value-of-american-citizenship"
+              },
+              {
+                "type": "source",
+                "text": "Casa Branca · Executive Order 14168, 20 de janeiro de 2025.",
+                "url": "https://www.whitehouse.gov/presidential-actions/2025/01/defending-women-from-gender-ideology-extremism-and-restoring-biological-truth-to-the-federal-government/"
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/VR_2026-RE_VR_CHA.pdf",
+        "sourcePage": null
+      }
+    }
+  ]
+}

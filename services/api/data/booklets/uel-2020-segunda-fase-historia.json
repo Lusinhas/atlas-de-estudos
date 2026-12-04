@@ -1,0 +1,466 @@
+{
+  "exam": {
+    "sourceKey": "uel-2020-segunda-fase-historia",
+    "institutionSlug": "uel",
+    "year": 2020,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "title": "UEL · 2020 · 2ª fase · História",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwOWZkNDJhMzY5N2UxNWRjZDYwOWVjMzZkMWJiM2M5ZjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwOWZkNDJhMzY5N2UxNWRjZDYwOWVjMzZkMWJiM2M5ZjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/245/Fase/2/Atividade/6409",
+      "sourceSha256": "b4d47ad3c32d102ccc8fff2fd528570bf176b3f223263fe581f1bfdbc5c5e6a6",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2020-segunda-fase-historia--1",
+      "examSourceKey": "uel-2020-segunda-fase-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o colecionismo de Pedro II e o incêndio de 2018 discutidos no caderno."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual imagem de chefe de Estado o imperador tentava construir? Justifique com dois elementos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dê ao menos dois exemplos de patrimônio histórico atingido pelo incêndio."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pedro II e o Museu Nacional Considere o colecionismo de Pedro II e o incêndio de 2018 discutidos no caderno. Qual imagem de chefe de Estado o imperador tentava construir? Justifique com dois elementos. Dê ao menos dois exemplos de patrimônio histórico atingido pelo incêndio.",
+      "answer": "O interesse por arqueologia e história natural projetava a imagem de monarca culto e moderno. Reunir coleções e apoiar instituições de pesquisa também associava seu governo à construção de uma história e de um conhecimento científico da nação. O próprio Paço de São Cristóvão, antiga residência imperial, foi atingido. O fogo também danificou ou destruiu parte de acervos como a coleção egípcia e conjuntos de peças e registros indígenas, além de coleções científicas.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwOWZkNDJhMzY5N2UxNWRjZDYwOWVjMzZkMWJiM2M5ZjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Pedro II e o Museu Nacional",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2020,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/245/Fase/2/Atividade/6409",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwOWZkNDJhMzY5N2UxNWRjZDYwOWVjMzZkMWJiM2M5ZjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pedro II e o Museu Nacional",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O interesse por arqueologia e história natural projetava a imagem de monarca culto e moderno. Reunir coleções e apoiar instituições de pesquisa também associava seu governo à construção de uma história e de um conhecimento científico da nação."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O próprio Paço de São Cristóvão, antiga residência imperial, foi atingido. O fogo também danificou ou destruiu parte de acervos como a coleção egípcia e conjuntos de peças e registros indígenas, além de coleções científicas."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwOWZkNDJhMzY5N2UxNWRjZDYwOWVjMzZkMWJiM2M5ZjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2020-segunda-fase-historia--2",
+      "examSourceKey": "uel-2020-segunda-fase-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine criticamente a caricatura antissemita e seu slogan reproduzidos na questão."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique três elementos e explique o significado discriminatório que lhes foi atribuído."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Discuta o papel da imprensa nazista e compare com um exemplo contemporâneo de circulação de imagens hostis a adversários."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Propaganda e construção de um inimigo Examine criticamente a caricatura antissemita e seu slogan reproduzidos na questão. Identifique três elementos e explique o significado discriminatório que lhes foi atribuído. Discuta o papel da imprensa nazista e compare com um exemplo contemporâneo de circulação de imagens hostis a adversários.",
+      "answer": "A representação desumaniza pessoas pela deformação de traços físicos; associa um símbolo religioso a símbolos políticos como se fossem uma conspiração única; e culpa coletivamente a população judaica pelos problemas da nação. Esses são recursos de propaganda, não características das pessoas retratadas. A repetição de imagens e acusações na imprensa transformava preconceito em narrativa de ameaça interna e procurava legitimar exclusão e perseguição. Hoje, por exemplo, imagens retiradas de contexto nas redes podem atribuir coletivamente crimes a refugiados. Comparar o mecanismo não significa equiparar os regimes políticos.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwOWZkNDJhMzY5N2UxNWRjZDYwOWVjMzZkMWJiM2M5ZjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Propaganda e construção de um inimigo",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2020,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/245/Fase/2/Atividade/6409",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwOWZkNDJhMzY5N2UxNWRjZDYwOWVjMzZkMWJiM2M5ZjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Propaganda e construção de um inimigo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A representação desumaniza pessoas pela deformação de traços físicos; associa um símbolo religioso a símbolos políticos como se fossem uma conspiração única; e culpa coletivamente a população judaica pelos problemas da nação. Esses são recursos de propaganda, não características das pessoas retratadas."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A repetição de imagens e acusações na imprensa transformava preconceito em narrativa de ameaça interna e procurava legitimar exclusão e perseguição. Hoje, por exemplo, imagens retiradas de contexto nas redes podem atribuir coletivamente crimes a refugiados. Comparar o mecanismo não significa equiparar os regimes políticos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwOWZkNDJhMzY5N2UxNWRjZDYwOWVjMzZkMWJiM2M5ZjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2020-segunda-fase-historia--3",
+      "examSourceKey": "uel-2020-segunda-fase-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a notícia e a charge sobre o uso do véu na Europa."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Apresente três características do islamismo."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique duas possíveis motivações para a discriminação contra muçulmanos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Islã e discriminação religiosa Considere a notícia e a charge sobre o uso do véu na Europa. Apresente três características do islamismo. Explique duas possíveis motivações para a discriminação contra muçulmanos.",
+      "answer": "É uma religião monoteísta; reconhece Maomé como profeta; e tem no Alcorão seu texto sagrado. A hégira de Meca a Medina, em 622, é marco de seu calendário. Uma fonte de discriminação é confundir a ação de grupos extremistas com a fé de todos os muçulmanos. Outra é a xenofobia que constrói imigrantes como ameaça à identidade nacional e transforma vestimentas religiosas em alvos. Sociedade, nacionalidade e religião não são categorias equivalentes.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwOWZkNDJhMzY5N2UxNWRjZDYwOWVjMzZkMWJiM2M5ZjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Islã e discriminação religiosa",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2020,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/245/Fase/2/Atividade/6409",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwOWZkNDJhMzY5N2UxNWRjZDYwOWVjMzZkMWJiM2M5ZjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Islã e discriminação religiosa",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "É uma religião monoteísta; reconhece Maomé como profeta; e tem no Alcorão seu texto sagrado. A hégira de Meca a Medina, em 622, é marco de seu calendário."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Uma fonte de discriminação é confundir a ação de grupos extremistas com a fé de todos os muçulmanos. Outra é a xenofobia que constrói imigrantes como ameaça à identidade nacional e transforma vestimentas religiosas em alvos. Sociedade, nacionalidade e religião não são categorias equivalentes."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwOWZkNDJhMzY5N2UxNWRjZDYwOWVjMzZkMWJiM2M5ZjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2020-segunda-fase-historia--4",
+      "examSourceKey": "uel-2020-segunda-fase-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use o mapa e o texto sobre diferentes formas históricas de escravidão."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Caracterize a escravidão existente em algumas sociedades africanas do século XV."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Como o tráfico atlântico e a escravidão na América portuguesa reorganizaram essas relações?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Escravidão africana e circuito atlântico Use o mapa e o texto sobre diferentes formas históricas de escravidão. Caracterize a escravidão existente em algumas sociedades africanas do século XV. Como o tráfico atlântico e a escravidão na América portuguesa reorganizaram essas relações?",
+      "answer": "As práticas variavam entre sociedades; prisioneiros de guerra, devedores e outras pessoas podiam ser submetidos a dependência e trabalho compulsório. Em certos contextos havia incorporação a grupos domésticos. Não se deve pressupor um único modelo africano. A produção colonial criou demanda duradoura por grandes contingentes de trabalhadores escravizados. Negociantes europeus e intermediários africanos integraram circuitos de captura e comércio oceânico; no Brasil, a condição escrava tornou-se mercantil, frequentemente hereditária e racializada, sempre contestada por diferentes formas de resistência.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwOWZkNDJhMzY5N2UxNWRjZDYwOWVjMzZkMWJiM2M5ZjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Escravidão africana e circuito atlântico",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2020,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/245/Fase/2/Atividade/6409",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwOWZkNDJhMzY5N2UxNWRjZDYwOWVjMzZkMWJiM2M5ZjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Escravidão africana e circuito atlântico",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As práticas variavam entre sociedades; prisioneiros de guerra, devedores e outras pessoas podiam ser submetidos a dependência e trabalho compulsório. Em certos contextos havia incorporação a grupos domésticos. Não se deve pressupor um único modelo africano."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A produção colonial criou demanda duradoura por grandes contingentes de trabalhadores escravizados. Negociantes europeus e intermediários africanos integraram circuitos de captura e comércio oceânico; no Brasil, a condição escrava tornou-se mercantil, frequentemente hereditária e racializada, sempre contestada por diferentes formas de resistência."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwOWZkNDJhMzY5N2UxNWRjZDYwOWVjMzZkMWJiM2M5ZjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

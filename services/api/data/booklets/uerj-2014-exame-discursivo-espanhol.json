@@ -1,0 +1,840 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2014-exame-discursivo-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2014,
+    "phase": "2ª fase",
+    "booklet": "Espanhol",
+    "title": "UERJ 2014 · Exame Discursivo · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Questões 01–10 da prova específica de Espanhol (integral).",
+      "sectionPages": [2, 8],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2014-discursivo-espanhol-01",
+      "examSourceKey": "uerj-2014-exame-discursivo-espanhol",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na resenha, que valores políticos podem ser associados à primavera e ao inverno?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Resenha de Primavera con una esquina rota, de Mario Benedetti. Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Duas estações como imagens políticas Na resenha, que valores políticos podem ser associados à primavera e ao inverno?",
+      "answer": "Primavera remete a liberdade ou esperança democrática; inverno, a repressão e ditadura.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Duas estações como imagens políticas",
+        "originalNumber": 1,
+        "edition": 2014,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas estações como imagens políticas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Interprete as estações em relação ao contexto uruguaio evocado pelo romance, e não somente como períodos do calendário."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-espanhol-02",
+      "examSourceKey": "uerj-2014-exame-discursivo-espanhol",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Retire em espanhol as duas construções comparativas que aproximam a obra de outros textos de Benedetti. Qual tema permanece em comum?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Resenha de Primavera con una esquina rota, de Mario Benedetti. Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 3.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "Comparar romances Retire em espanhol as duas construções comparativas que aproximam a obra de outros textos de Benedetti. Qual tema permanece em comum?",
+      "answer": "“Como en el resto de su obra” e “al igual que en La tregua”. São situações dolorosas da vida e as reações humanas a elas.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Comparar romances",
+        "originalNumber": 2,
+        "edition": 2014,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Comparar romances",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As duas expressões situam o romance numa trajetória literária e convidam a comparar o tratamento de experiências semelhantes."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-espanhol-03",
+      "examSourceKey": "uerj-2014-exame-discursivo-espanhol",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A que se refere o termo destacado na resenha? Reescreva o grupo em espanhol tornando explícito seu referente."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Resenha de Primavera con una esquina rota, de Mario Benedetti. Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 3.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "Referência à obra A que se refere o termo destacado na resenha? Reescreva o grupo em espanhol tornando explícito seu referente.",
+      "answer": "Ao romance Primavera con una esquina rota. Pode-se usar “en esta novela”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Referência à obra",
+        "originalNumber": 3,
+        "edition": 2014,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Referência à obra",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A substituição por um nome esclarece de qual obra se está falando e mantém a relação expressa pela preposição."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-espanhol-04",
+      "examSourceKey": "uerj-2014-exame-discursivo-espanhol",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que leitores a resenha identifica como especialmente prováveis interessados? Por quê?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Resenha de Primavera con una esquina rota, de Mario Benedetti. Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 4.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "Um público particular Que leitores a resenha identifica como especialmente prováveis interessados? Por quê?",
+      "answer": "Leitores de história, porque a obra se situa num período decisivo da história uruguaia.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Um público particular",
+        "originalNumber": 4,
+        "edition": 2014,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Um público particular",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A experiência das personagens é inseparável do contexto político que a resenha apresenta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-espanhol-05",
+      "examSourceKey": "uerj-2014-exame-discursivo-espanhol",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual regra ligada ao atraso de Beatriz aparece no relato? Quem a impõe e quem deve cumpri-la?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mario Benedetti, Primavera con una esquina rota; narrativa de Beatriz. Caderno oficial, páginas 4 e 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Uma regra da escola Qual regra ligada ao atraso de Beatriz aparece no relato? Quem a impõe e quem deve cumpri-la?",
+      "answer": "A professora exige que a mãe escreva uma justificativa para a chegada tardia da filha.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma regra da escola",
+        "originalNumber": 5,
+        "edition": 2014,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4, 5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma regra da escola",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Separe a pessoa a quem aconteceu o atraso daquela que a escola considera responsável pela explicação escrita."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-espanhol-06",
+      "examSourceKey": "uerj-2014-exame-discursivo-espanhol",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique a diferença de sentido entre libertad e Libertad e relacione-a ao uso de maiúscula."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mario Benedetti, Primavera con una esquina rota; narrativa de Beatriz. Caderno oficial, páginas 4 e 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "Libertad com duas grafias Explique a diferença de sentido entre libertad e Libertad e relacione-a ao uso de maiúscula.",
+      "answer": "Libertad nomeia a prisão; libertad é a condição de estar livre. A maiúscula marca o nome próprio, e a minúscula, o substantivo comum.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Libertad com duas grafias",
+        "originalNumber": 6,
+        "edition": 2014,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4, 5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Libertad com duas grafias",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A coincidência entre o nome do presídio e seu contrário semântico sustenta parte da reflexão da menina."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-espanhol-07",
+      "examSourceKey": "uerj-2014-exame-discursivo-espanhol",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que semelhança e diferença Beatriz vê entre si e o homem citado? Transcreva o marcador espanhol da diferença."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mario Benedetti, Primavera con una esquina rota; narrativa de Beatriz. Caderno oficial, páginas 4 e 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "Beatriz e sua comparação Que semelhança e diferença Beatriz vê entre si e o homem citado? Transcreva o marcador espanhol da diferença.",
+      "answer": "Os dois têm ideias, mas ele é famoso e ela, por enquanto, não. A marca é “todavía no”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Beatriz e sua comparação",
+        "originalNumber": 7,
+        "edition": 2014,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4, 5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Beatriz e sua comparação",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O advérbio introduz um limite temporal: a menina não considera que a falta de fama seja necessariamente definitiva."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-espanhol-08",
+      "examSourceKey": "uerj-2014-exame-discursivo-espanhol",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que conduta materna Beatriz critica e como a contrapõe à sua própria relação com a boneca?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mario Benedetti, Primavera con una esquina rota; narrativa de Beatriz. Caderno oficial, páginas 4 e 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 7.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "A filha e a boneca Que conduta materna Beatriz critica e como a contrapõe à sua própria relação com a boneca?",
+      "answer": "A mãe bate na menina. Beatriz destaca que não bate na boneca.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A filha e a boneca",
+        "originalNumber": 8,
+        "edition": 2014,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4, 5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A filha e a boneca",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ela usa uma comparação entre relações desiguais de força para questionar a atitude da adulta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-espanhol-09",
+      "examSourceKey": "uerj-2014-exame-discursivo-espanhol",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que Beatriz desejaria a presença de suas bonecas na prisão? Copie a forma verbal espanhola que introduz a hipótese."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mario Benedetti, Primavera con una esquina rota; narrativa de Beatriz. Caderno oficial, páginas 4 e 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 7.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "Companhia na hipótese de prisão Por que Beatriz desejaria a presença de suas bonecas na prisão? Copie a forma verbal espanhola que introduz a hipótese.",
+      "answer": "Gosta de dormir abraçada a elas. A forma é “estuviera”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Companhia na hipótese de prisão",
+        "originalNumber": 9,
+        "edition": 2014,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4, 5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Companhia na hipótese de prisão",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O imperfeito do subjuntivo apresenta a prisão da menina como situação imaginada, e não como fato do relato."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-espanhol-10",
+      "examSourceKey": "uerj-2014-exame-discursivo-espanhol",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que Beatriz usa designações diferentes para a mãe? Explique o valor de Ella, Graciela e Mamá ou Mami."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mario Benedetti, Primavera con una esquina rota; narrativa de Beatriz. Caderno oficial, páginas 4 e 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 8.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=8",
+          "page": 8
+        }
+      ],
+      "searchText": "Os nomes da mãe Por que Beatriz usa designações diferentes para a mãe? Explique o valor de Ella, Graciela e Mamá ou Mami.",
+      "answer": "A escolha acompanha seu humor: Ella é mais ríspido; Graciela cabe nas situações habituais; Mamá ou Mami manifesta afeto.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 8,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Os nomes da mãe",
+        "originalNumber": 10,
+        "edition": 2014,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4, 5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Os nomes da mãe",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A identidade da pessoa não muda. A variação lexical registra como a filha se posiciona em cada momento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

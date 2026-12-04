@@ -1,0 +1,792 @@
+{
+  "exam": {
+    "sourceKey": "ita-2027-segunda-fase-matematica",
+    "institutionSlug": "ita",
+    "year": 2027,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "ITA 2027 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2027_2f.pdf",
+    "answerUrl": "https://www.vestibular.ita.br/provas/2027_gabaritos_e_criterios_de_pontuacao.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.vestibular.ita.br/principal.htm",
+      "questionCount": 10,
+      "coverage": "Caderno completo em redação matemática independente. Numeração e dados da edição preservados.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ita-2027-segunda-fase-matematica--1",
+      "examSourceKey": "ita-2027-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Parametrize as sequências ordenadas (a₁, …, a₁₀) de inteiros estritamente positivos com diferença constante e soma 435. Inclua também as decrescentes."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Progressões aritméticas positivas Parametrize as sequências ordenadas (a₁, …, a₁₀) de inteiros estritamente positivos com diferença constante e soma 435. Inclua também as decrescentes.",
+      "answer": "aⱼ = (87 − 9d)/2 + (j − 1)d, para d ∈ {±1, ±3, ±5, ±7, ±9}.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2027_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Progressões aritméticas positivas",
+        "institution": "ITA",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/principal.htm",
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resultado conferido com o gabarito oficial; resolução editorial do Atlas.",
+        "answerUrl": "https://www.vestibular.ita.br/provas/2027_gabaritos_e_criterios_de_pontuacao.pdf",
+        "printedPage": 2,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "65a42ad84f1f6a6f8fd610b5e332255568a3fa4c7337987b2d0399832d767ef3",
+            "skill": "Progressões aritméticas positivas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A média entre as extremidades é 43,5; portanto a₁ + a₁₀ = 87. Escrevendo a₁₀ = a₁ + 9d, obtemos a₁ = (87 − 9d)/2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As duas extremidades precisam ser positivas e inteiras. Isso equivale a |9d| < 87 com d ímpar. Qualquer desses dez valores produz uma sequência válida."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Progressões aritméticas positivas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2027-segunda-fase-matematica--2",
+      "examSourceKey": "ita-2027-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Resolva em ℝ a comparação estrita |log₂(2ˣ + 2)| > 2|x|."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Inequação logarítmica Resolva em ℝ a comparação estrita |log₂(2ˣ + 2)| > 2|x|.",
+      "answer": "log₂((√5 − 1)/2) < x < 1.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2027_2f.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Inequação logarítmica",
+        "institution": "ITA",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/principal.htm",
+        "originalNumber": 2,
+        "sourcePage": 2,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resultado conferido com o gabarito oficial; resolução editorial do Atlas.",
+        "answerUrl": "https://www.vestibular.ita.br/provas/2027_gabaritos_e_criterios_de_pontuacao.pdf",
+        "printedPage": 3,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6ceead08df9b25141b5a5d3c184ceccbb9b36bea2842e9dab6abc741a510f821",
+            "skill": "Inequação logarítmica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escreva t = 2ˣ, sempre positivo. O logaritmo do enunciado é positivo. A comparação equivale a t + 2 superar simultaneamente t² e t⁻²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira condição dá 0 < t < 2. A segunda exige t³ + 2t² − 1 = (t + 1)(t² + t − 1) > 0, isto é, t > (√5 − 1)/2. Aplique log₂ aos extremos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Inequação logarítmica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2027-segunda-fase-matematica--3",
+      "examSourceKey": "ita-2027-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No plano de Argand, ligue em ordem circular os pontos que resolvem z⁸ = ir, com r > 0. O polígono assim delimitado tem área √2. Calcule r e a distância entre vértices consecutivos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Octógono das raízes complexas No plano de Argand, ligue em ordem circular os pontos que resolvem z⁸ = ir, com r > 0. O polígono assim delimitado tem área √2. Calcule r e a distância entre vértices consecutivos.",
+      "answer": "r = 1/16; lado = √(1 − √2/2).",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2027_2f.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Octógono das raízes complexas",
+        "institution": "ITA",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/principal.htm",
+        "originalNumber": 3,
+        "sourcePage": 3,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resultado conferido com o gabarito oficial; resolução editorial do Atlas.",
+        "answerUrl": "https://www.vestibular.ita.br/provas/2027_gabaritos_e_criterios_de_pontuacao.pdf",
+        "printedPage": 4,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "80feeac8fba1fc54c5d345d3272f0ec4c09b74554836c120e455f5b3b7d2a694",
+            "skill": "Octógono das raízes complexas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As oito raízes estão num círculo de raio R = r^(1/8) e os ângulos centrais sucessivos medem π/4. A área é 8·R²·sen(π/4)/2 = 2√2·R²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Igualando a √2, segue R² = 1/2 e r = R⁸ = 1/16. Para a corda, a lei dos cossenos fornece lado² = 2R²(1 − cos(π/4)) = 1 − √2/2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Octógono das raízes complexas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2027-segunda-fase-matematica--4",
+      "examSourceKey": "ita-2027-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O polinômio x⁷ − x⁵ + 7x³ + 9x + a(3x⁶ − 5x⁴ − 7x² + 1) é múltiplo de x³ − 3x − 2. Encontre seus zeros complexos e indique as multiplicidades."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fatoração por um divisor conhecido O polinômio x⁷ − x⁵ + 7x³ + 9x + a(3x⁶ − 5x⁴ − 7x² + 1) é múltiplo de x³ − 3x − 2. Encontre seus zeros complexos e indique as multiplicidades.",
+      "answer": "−1 (duplo), 2, i, −i, 3 − 2√2 e 3 + 2√2 (simples).",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2027_2f.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Fatoração por um divisor conhecido",
+        "institution": "ITA",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/principal.htm",
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resultado conferido com o gabarito oficial; resolução editorial do Atlas.",
+        "answerUrl": "https://www.vestibular.ita.br/provas/2027_gabaritos_e_criterios_de_pontuacao.pdf",
+        "printedPage": 5,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "04496b3cd644823679ffc814cdb26f578637a47d8bad2e50d862a5f8048b004f",
+            "skill": "Fatoração por um divisor conhecido"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O divisor vale (x + 1)²(x − 2). O zero x = 2 impõe 170 + 85a = 0; assim a = −2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A divisão pelo fator cúbico produz x⁴ − 6x³ + 2x² − 6x + 1 = (x² + 1)(x² − 6x + 1). O primeiro fator dá ±i e o segundo dá 3 ± 2√2. Nenhum deles repete os zeros do divisor."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Fatoração por um divisor conhecido",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2027-segunda-fase-matematica--5",
+      "examSourceKey": "ita-2027-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na curva 2x² + y² = 6, fixe os dois pontos com x = 1. Um terceiro ponto da curva completa com eles um triângulo de perímetro 10. Qual é a coordenada x desse terceiro vértice?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Interseção de elipses Na curva 2x² + y² = 6, fixe os dois pontos com x = 1. Um terceiro ponto da curva completa com eles um triângulo de perímetro 10. Qual é a coordenada x desse terceiro vértice?",
+      "answer": "x = −9 + 5√3.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2027_2f.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Interseção de elipses",
+        "institution": "ITA",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/principal.htm",
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resultado conferido com o gabarito oficial; resolução editorial do Atlas.",
+        "answerUrl": "https://www.vestibular.ita.br/provas/2027_gabaritos_e_criterios_de_pontuacao.pdf",
+        "printedPage": 6,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "311769c8692cd03e4c958bc4033171b742860910376efd94f2c43ec5aabc62aa",
+            "skill": "Interseção de elipses"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os vértices fixos são (1,2) e (1,−2), separados por 4. O ponto restante dista deles um total de 6 e, portanto, está em outra elipse, com centro (1,0), semieixo maior 3 e distância focal ao centro 2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Sua equação é (x − 1)²/5 + y²/9 = 1. Substitua y² = 6 − 2x² para obter x² + 18x + 6 = 0. Entre −9 ± 5√3, apenas o sinal positivo satisfaz |x| ≤ √3 e produz pontos da elipse."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Interseção de elipses",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2027-segunda-fase-matematica--6",
+      "examSourceKey": "ita-2027-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com a,b,c,d,e,f inteiros positivos, quantas listas ordenadas (a,b,c,d,e,f) obedecem simultaneamente a a+b+c+d+e+3f=30, a+2b+2c+2d+2e+4f=52 e 2a+2b+3c+3d+3e+7f=76?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Contagem de soluções inteiras positivas Com a,b,c,d,e,f inteiros positivos, quantas listas ordenadas (a,b,c,d,e,f) obedecem simultaneamente a a+b+c+d+e+3f=30, a+2b+2c+2d+2e+4f=52 e 2a+2b+3c+3d+3e+7f=76?",
+      "answer": "235.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2027_2f.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Contagem de soluções inteiras positivas",
+        "institution": "ITA",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/principal.htm",
+        "originalNumber": 6,
+        "sourcePage": 6,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resultado conferido com o gabarito oficial; resolução editorial do Atlas.",
+        "answerUrl": "https://www.vestibular.ita.br/provas/2027_gabaritos_e_criterios_de_pontuacao.pdf",
+        "printedPage": 7,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "10e907a63b4c52f0fa2b27d59a083ae3fbb4d611b260240dde57e49d0a6882b5",
+            "skill": "Contagem de soluções inteiras positivas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Some as duas primeiras equações e subtraia a última para obter b = 6. O dobro da primeira menos a segunda dá a = 8 − 2f; a diferença entre segunda e primeira dá c + d + e = 16 − f. Essas três igualdades também recuperam o sistema inicial."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A positividade de a permite f = 1, 2 ou 3. Em cada caso separam-se 16 − f unidades em três parcelas positivas com dois cortes: C(15−f,2) opções. A soma é 91 + 78 + 66 = 235."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Contagem de soluções inteiras positivas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2027-segunda-fase-matematica--7",
+      "examSourceKey": "ita-2027-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para quais n inteiros é exata, com resultado inteiro, a divisão de 2n³ − 5n² − 52n + 90 por n² − 2n − 27?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Divisibilidade de um quociente Para quais n inteiros é exata, com resultado inteiro, a divisão de 2n³ − 5n² − 52n + 90 por n² − 2n − 27?",
+      "answer": "n ∈ {−6, −4, 6, 8}.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2027_2f.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Divisibilidade de um quociente",
+        "institution": "ITA",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/principal.htm",
+        "originalNumber": 7,
+        "sourcePage": 7,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resultado conferido com o gabarito oficial; resolução editorial do Atlas.",
+        "answerUrl": "https://www.vestibular.ita.br/provas/2027_gabaritos_e_criterios_de_pontuacao.pdf",
+        "printedPage": 8,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b94fbdf8784332c28c55d8c622056865fed42e88e8ea476e85f37baba2af35e6",
+            "skill": "Divisibilidade de um quociente"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O numerador é (2n − 1)(n² − 2n − 27) + 63. Assim o denominador deve ser um divisor não nulo d de 63."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Precisamos de (n − 1)² = 28 + d. Testando d em {±1, ±3, ±7, ±9, ±21, ±63}, os únicos quadrados perfeitos são 25 e 49. Disso vêm 1 ± 5 e 1 ± 7."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Divisibilidade de um quociente",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2027-segunda-fase-matematica--8",
+      "examSourceKey": "ita-2027-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No contorno de um retângulo de base 10 e altura 6, marque os vértices consecutivos de outro retângulo, um em cada lado. O primeiro está no interior da base, a distância x da extremidade esquerda, e o segundo está no interior do lado direito. Quais x são possíveis? Se a área do retângulo interno for 30, encontre os lados."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Retângulo com vértices em quatro lados No contorno de um retângulo de base 10 e altura 6, marque os vértices consecutivos de outro retângulo, um em cada lado. O primeiro está no interior da base, a distância x da extremidade esquerda, e o segundo está no interior do lado direito. Quais x são possíveis? Se a área do retângulo interno for 30, encontre os lados.",
+      "answer": "x ∈ (0,1] ∪ [9,10); os lados são √10 e 3√10.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2027_2f.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Retângulo com vértices em quatro lados",
+        "institution": "ITA",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/principal.htm",
+        "originalNumber": 8,
+        "sourcePage": 8,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resultado conferido com o gabarito oficial; resolução editorial do Atlas.",
+        "answerUrl": "https://www.vestibular.ita.br/provas/2027_gabaritos_e_criterios_de_pontuacao.pdf",
+        "printedPage": 9,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1c373388b2d5a0ca6accdc9a52a3651d28551120da3d10616a6d9d39928cc8ca",
+            "skill": "Retângulo com vértices em quatro lados"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha (x,0) e (10,y) como primeiros vértices. Os seguintes são (10−x,6) e (0,6−y), pois as diagonais têm o mesmo ponto médio. A perpendicularidade equivale a x(10−x) = y(6−y)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para 0 < y < 6, o produto do lado direito percorre (0,9]. Assim, x(10−x) ≤ 9 com 0 < x < 10, que dá os intervalos indicados."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A área dos quatro triângulos externos é x(6−y)+(10−x)y. Igualar a 30 dá (x−5)(y−3)=0. Como x não pode valer 5, temos y=3 e x=1 ou 9. Os lados são as hipotenusas de catetos 1 e 3, e de catetos 9 e 3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Retângulo com vértices em quatro lados",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2027-segunda-fase-matematica--9",
+      "examSourceKey": "ita-2027-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma pirâmide reta tem base hexagonal regular de lado 4. O ângulo no ápice de cada face lateral mede 30°. Um corte contém uma diagonal maior da base e é paralelo a uma face lateral. Determine a área do corte."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Seção plana de uma pirâmide Uma pirâmide reta tem base hexagonal regular de lado 4. O ângulo no ápice de cada face lateral mede 30°. Um corte contém uma diagonal maior da base e é paralelo a uma face lateral. Determine a área do corte.",
+      "answer": "5(2 + √3).",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2027_2f.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Seção plana de uma pirâmide",
+        "institution": "ITA",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/principal.htm",
+        "originalNumber": 9,
+        "sourcePage": 9,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resultado conferido com o gabarito oficial; resolução editorial do Atlas.",
+        "answerUrl": "https://www.vestibular.ita.br/provas/2027_gabaritos_e_criterios_de_pontuacao.pdf",
+        "printedPage": 10,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "91d9e461d064b77d8179cfba7263acd4234ec2f0f97aecb4cee2a6ad59ccd896",
+            "skill": "Seção plana de uma pirâmide"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diagonal escolhida tem comprimento 8. Ela é paralela a dois lados opostos da base. Se M e N são os pontos médios desses lados e O é o centro do hexágono, então O é o ponto médio de MN. Denote o ápice por V e tome o corte paralelo à face que passa por M."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No triângulo VMN, a reta do corte que passa por O é paralela a VM; ela encontra VN no ponto médio T. Na face oposta, o corte está à meia altura e mede metade do lado da base, isto é, 2. O segmento OT é perpendicular à diagonal e vale VM/2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na face isósceles, VM = 2 cot(15°). A seção é, portanto, um trapézio de bases 8 e 2 e altura cot(15°) = 2 + √3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Seção plana de uma pirâmide",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2027-segunda-fase-matematica--10",
+      "examSourceKey": "ita-2027-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere g(t) = √(1 + cos 2t) + √(1 − cos 2t) − sen t − cos t. Quais inteiros aparecem na imagem quando o ponto de ângulo t está no interior do primeiro ou do terceiro quadrante?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Imagem inteira de uma função trigonométrica Considere g(t) = √(1 + cos 2t) + √(1 − cos 2t) − sen t − cos t. Quais inteiros aparecem na imagem quando o ponto de ângulo t está no interior do primeiro ou do terceiro quadrante?",
+      "answer": "Apenas o inteiro 3.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2027_2f.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Imagem inteira de uma função trigonométrica",
+        "institution": "ITA",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/principal.htm",
+        "originalNumber": 10,
+        "sourcePage": 10,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resultado conferido com o gabarito oficial; resolução editorial do Atlas.",
+        "answerUrl": "https://www.vestibular.ita.br/provas/2027_gabaritos_e_criterios_de_pontuacao.pdf",
+        "printedPage": 11,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "d14de7e16f6ef80944eab0f1676d66efe2861b43a90f8fa96e39ca4fc0df597c",
+            "skill": "Imagem inteira de uma função trigonométrica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os radicais valem √2|cos t| e √2|sen t|. Nos dois quadrantes considerados, u = |sen t| + |cos t| percorre (1,√2], atingindo o máximo nas bissetrizes."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No primeiro quadrante g = (√2−1)u, com valores estritamente entre 0 e 1. No terceiro, g = (√2+1)u percorre (1+√2,2+√2], cujo único inteiro é 3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Imagem inteira de uma função trigonométrica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

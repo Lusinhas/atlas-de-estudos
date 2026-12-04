@@ -1,0 +1,468 @@
+{
+  "exam": {
+    "sourceKey": "uel-2013-segunda-fase-historia",
+    "institutionSlug": "uel",
+    "year": 2013,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "title": "UEL · 2013 · 2ª fase · História",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1MTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1MTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+      "sourceSha256": "0f9b65efe703bbc53563c57dcbbbe9f73d04eda20959f3590652f44de667eff4",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2013-segunda-fase-historia--1",
+      "examSourceKey": "uel-2013-segunda-fase-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observe a fotografia de manifestação durante a ditadura brasileira na página 1."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique dois elementos que caracterizam o período e explique-os."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Relacione a luta por anistia com a Comissão Nacional da Verdade."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Anistia e direito à memória Observe a fotografia de manifestação durante a ditadura brasileira na página 1. Identifique dois elementos que caracterizam o período e explique-os. Relacione a luta por anistia com a Comissão Nacional da Verdade.",
+      "answer": "A faixa relativa a Vladimir Herzog recorda a morte de um jornalista sob custódia da repressão. O apelo por anistia ampla remete a prisões, exílios e cassações e à mobilização pública em favor do retorno de perseguidos políticos. A anistia integrou a disputa pela abertura política, mas não esclareceu por si os crimes de Estado. A Comissão, criada em 2011 e instalada em 2012, recolheu testemunhos e documentos sobre graves violações de direitos humanos; investigou e produziu relatório, sem ser tribunal penal.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1MTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Anistia e direito à memória",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1MTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "leitura de evidência visual",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Anistia e direito à memória",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A faixa relativa a Vladimir Herzog recorda a morte de um jornalista sob custódia da repressão. O apelo por anistia ampla remete a prisões, exílios e cassações e à mobilização pública em favor do retorno de perseguidos políticos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A anistia integrou a disputa pela abertura política, mas não esclareceu por si os crimes de Estado. A Comissão, criada em 2011 e instalada em 2012, recolheu testemunhos e documentos sobre graves violações de direitos humanos; investigou e produziu relatório, sem ser tribunal penal."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1MTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-historia--2",
+      "examSourceKey": "uel-2013-segunda-fase-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia a passagem de Antonil sobre a produção açucareira colonial na página 2."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique a imagem das mãos e dos pés do senhor de engenho."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Analise a posição de Antonil diante do tratamento imposto aos escravizados."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Trabalho escravizado no engenho Leia a passagem de Antonil sobre a produção açucareira colonial na página 2. Explique a imagem das mãos e dos pés do senhor de engenho. Analise a posição de Antonil diante do tratamento imposto aos escravizados.",
+      "answer": "Do plantio e corte da cana às etapas do engenho, o trabalho escravizado sustentava a riqueza e o poder do senhor. A metáfora torna visível a dependência da própria direção senhorial em relação a esse trabalho. Antonil critica excessos e recomenda cuidado com alimentação, descanso e punições, mas não rejeita a escravidão. Sua prescrição cristã e paternalista também busca manter a produção e a autoridade dos senhores.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1MTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Trabalho escravizado no engenho",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1MTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Trabalho escravizado no engenho",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Do plantio e corte da cana às etapas do engenho, o trabalho escravizado sustentava a riqueza e o poder do senhor. A metáfora torna visível a dependência da própria direção senhorial em relação a esse trabalho."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Antonil critica excessos e recomenda cuidado com alimentação, descanso e punições, mas não rejeita a escravidão. Sua prescrição cristã e paternalista também busca manter a produção e a autoridade dos senhores."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1MTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-historia--3",
+      "examSourceKey": "uel-2013-segunda-fase-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o texto sobre tecnologia e transformação social na página 3."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Descreva duas características da Revolução Industrial inglesa do século XVIII."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Discuta se progresso técnico assegura bem-estar social hoje."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Indústria e bem-estar Considere o texto sobre tecnologia e transformação social na página 3. Descreva duas características da Revolução Industrial inglesa do século XVIII. Discuta se progresso técnico assegura bem-estar social hoje.",
+      "answer": "A mecanização e a fábrica concentraram trabalhadores e impuseram novos ritmos de produção. Cercamentos e migração do campo contribuíram para formar um proletariado urbano que dependia do salário. Uma tecnologia pode reduzir esforço ou melhorar serviços e, ao mesmo tempo, substituir postos ou concentrar ganhos. Seus efeitos dependem de acesso, direitos e distribuição social da produtividade; não são decorrência automática da invenção.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1MTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Indústria e bem-estar",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1MTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Indústria e bem-estar",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A mecanização e a fábrica concentraram trabalhadores e impuseram novos ritmos de produção. Cercamentos e migração do campo contribuíram para formar um proletariado urbano que dependia do salário."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Uma tecnologia pode reduzir esforço ou melhorar serviços e, ao mesmo tempo, substituir postos ou concentrar ganhos. Seus efeitos dependem de acesso, direitos e distribuição social da produtividade; não são decorrência automática da invenção."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1MTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-historia--4",
+      "examSourceKey": "uel-2013-segunda-fase-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare os três documentos da página 4 sobre Estados Unidos e América Latina."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Contextualize a projeção norte-americana na região durante as décadas de 1960 e 1970."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Diferencie as perspectivas dos documentos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Imperialismo e perspectivas documentais Compare os três documentos da página 4 sobre Estados Unidos e América Latina. Contextualize a projeção norte-americana na região durante as décadas de 1960 e 1970. Diferencie as perspectivas dos documentos.",
+      "answer": "No contexto da Guerra Fria, a potência econômica e diplomática dos EUA, os investimentos de empresas e a política anticomunista influenciaram governos e sociedades latino-americanos. Ajuda, pressão e apoio a regimes autoritários combinaram-se de formas diferentes conforme o país. A tira de Mafalda usa humor crítico latino-americano. O texto sociológico investiga a difusão de valores anticomunistas. O documento oficial norte-americano orienta empresas interessadas em preservar seus negócios diante do antiamericanismo.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1MTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Imperialismo e perspectivas documentais",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1MTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Imperialismo e perspectivas documentais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No contexto da Guerra Fria, a potência econômica e diplomática dos EUA, os investimentos de empresas e a política anticomunista influenciaram governos e sociedades latino-americanos. Ajuda, pressão e apoio a regimes autoritários combinaram-se de formas diferentes conforme o país."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A tira de Mafalda usa humor crítico latino-americano. O texto sociológico investiga a difusão de valores anticomunistas. O documento oficial norte-americano orienta empresas interessadas em preservar seus negócios diante do antiamericanismo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1MTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

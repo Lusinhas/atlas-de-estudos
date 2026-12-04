@@ -1,0 +1,75 @@
+.importLayout {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+}
+.importFrame[data-resizing] {
+  overflow: clip;
+  overflow-clip-margin: 6px;
+}
+.importFlow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.importFlow details {
+  margin-top: 0.9rem;
+}
+.importPause {
+  display: inline-flex;
+}
+.importMessage {
+  --notice-line: #c2d6ec;
+  --notice-fill: #f0f5fc;
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  color: #334e75;
+}
+.importMessage::before {
+  content: "";
+  position: absolute;
+  inset: 0.9rem 0 0;
+  z-index: -1;
+  border: 1px solid var(--notice-line);
+  border-radius: 8px;
+  background: var(--notice-fill);
+}
+.importCaption {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 1.56rem 0.75rem 0.66rem;
+}
+.importCaption svg {
+  margin-top: 0.08rem;
+}
+.importCaption p {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+  font: 500 0.88rem / 1.5 var(--text);
+}
+.importMessage[data-phase="done"] {
+  --notice-line: #b3d5c6;
+  --notice-fill: #eff8f3;
+  color: #215d4a;
+}
+.importMessage[data-phase="error"] {
+  --notice-line: #e0bdbe;
+  --notice-fill: #fff5f5;
+  color: #7e353d;
+}
+.importMessage[data-visible="false"] .importCaption {
+  position: absolute;
+  inset: 0 0 auto;
+}
+.importAnnouncement {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.importPause[hidden] {
+  display: none;
+}

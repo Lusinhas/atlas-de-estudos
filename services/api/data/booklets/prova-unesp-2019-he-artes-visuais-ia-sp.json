@@ -1,0 +1,377 @@
+{
+  "exam": {
+    "sourceKey": "prova-unesp-2019-he-artes-visuais-ia-sp",
+    "institutionSlug": "unesp",
+    "year": 2019,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Visuais · IA/São Paulo",
+    "kind": "vestibular",
+    "title": "Unesp · 2019 · Habilidades específicas · Artes Visuais · IA/São Paulo",
+    "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-visuais.pdf",
+    "answerUrl": null,
+    "questionCount": 4,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "unesp-2019-he-artes-visuais-ia-sp",
+      "label": "Habilidades específicas · Artes Visuais · IA/São Paulo",
+      "wholeOnly": false,
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "applicationDate": "2018-12-11",
+      "course": "Bacharelado e Licenciatura em Artes Visuais",
+      "campus": "Instituto de Artes, São Paulo",
+      "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "sourceIndexUrl": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "officialDocument": "Caderno 011 de Artes Visuais",
+      "sourceSha256": "1da880000195818fb83fde299af61572e9715c2a7a2c86131375768a64b098c9",
+      "pageCount": 6,
+      "coverage": "Todas as questões deste caderno; obras, imagens, excertos e matrizes visuais identificados por página no PDF.",
+      "answerProvenance": "Resoluções e exemplos de trabalho elaborados pelo Atlas, sem simular espelho de correção da banca.",
+      "solutionCoverage": "As quatro questões têm resolução editorial; a primeira explicita quais identificações foram diretamente corroboradas e quais dependem de comparação formal.",
+      "partialSolutionCount": 0,
+      "partialSolutionItems": [],
+      "completeSolutionCount": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unesp-2019-he-artes-visuais-ia-sp--1",
+      "examSourceKey": "prova-unesp-2019-he-artes-visuais-ia-sp",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione as obras A–E da página indicada aos cinco nomes na coluna da direita."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A lista traz Carlos Fajardo, Lygia Pape, Luiz Sacilotto, Alfredo Volpi e José Resende. Consulte o painel original; ele não traz legendas individuais de autoria."
+        }
+      ],
+      "choices": [],
+      "answer": "Na ordem dos artistas, a associação editorial proposta é E, C, B, A, D.",
+      "page": 2,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-visuais.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2018-12-11",
+        "edition": 2019,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "01",
+        "sourcePage": 2,
+        "printedPage": 3,
+        "topic": "Velas, construção concreta, volume e intervenção urbana",
+        "openResponse": false,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Associação ou identificação editorial baseada na página de prova; sem chave oficial publicada.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "solutionCompleteness": "complete",
+        "verifiedImageMatches": {
+          "B": "Luiz Sacilotto",
+          "D": "José Resende"
+        },
+        "comparativeAttributions": {
+          "A": "Alfredo Volpi — comparação do motivo das velas com o MASP",
+          "C": "Lygia Pape — comparação formal com série KV256 em Ação Dentro, pp. 64–69",
+          "E": "Carlos Fajardo — comparação com esferas documentadas pelo MACRS"
+        },
+        "verificationSources": [
+          "https://sacilotto.com.br/acervo/obras-completas/concretion-5629/",
+          "https://www.moma.org/artists/35353-jose-resende",
+          "https://masp.org.br/acervo/obra/velas",
+          "https://acervo.macrs.rs.gov.br/acervo-macrs/sem-titulo-530/",
+          "https://almeidaedale.com.br/wp-content/uploads/2025/04/2024_lygia-pape_acao-dentro_compressed_compressed.pdf#page=35",
+          "https://bdpa.eca.usp.br/items/show/244"
+        ],
+        "directlyCorroboratedImageMatches": {
+          "B": "Luiz Sacilotto",
+          "D": "José Resende"
+        },
+        "editorialArtistOrder": "E,C,B,A,D",
+        "officialAnswerKeyVerified": false,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Velas, construção concreta, volume e intervenção urbana Relacione as obras A–E da página indicada aos cinco nomes na coluna da direita.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na ordem da coluna da direita, associe Carlos Fajardo a E, Lygia Pape a C, Luiz Sacilotto a B, Alfredo Volpi a A e José Resende a D. A atribuição de B pode ser conferida diretamente em Concreção 5629: as fileiras de triângulos escuros alternam sua posição e os intervalos claros produzem uma segunda figura. Em D, os vagões erguidos e ligados entre si permitem reconhecer a intervenção de José Resende no Arte/Cidade."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para A, compare as três formas curvas e alongadas que se destacam do fundo com o motivo das velas documentado na pintura de Volpi no MASP. Para E, os registros museológicos de esferas de glicerina de Fajardo dão um paralelo com a figura isolada e apoiada no chão."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em C, chapas de faces escuras e claras dobram-se em ângulos retos; pequenos módulos quadrados entram no vão e desenham seu contorno interno. As peças KV256 de Lygia Pape reproduzidas no catálogo Ação Dentro, páginas impressas 64–69, exibem essa articulação de metal, encaixe e vazio. A comparação formal e a correspondência entre os cinco nomes sustentam a escolha de C. Trata-se da resposta interpretativa do Atlas para a lista da prova; não se identificou o exemplar exato de A, C ou E nem uma chave oficial publicada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Associação comentada do Atlas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2019-he-artes-visuais-ia-sp--2",
+      "examSourceKey": "prova-unesp-2019-he-artes-visuais-ia-sp",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Depois de ler O vento no canavial, de João Cabral de Melo Neto, descreva uma pintura ou escultura que você já tenha visto e que a leitura faça lembrar."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O poema deve ser consultado na página 3 do PDF, impressa como página 4."
+        }
+      ],
+      "choices": [],
+      "answer": "Resposta aberta. Exemplo: Campo de trigo com ciprestes, de Vincent van Gogh.",
+      "page": 3,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-visuais.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2018-12-11",
+        "edition": 2019,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "02",
+        "sourcePage": 3,
+        "printedPage": 4,
+        "topic": "Relação entre poesia e imagem",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Relação entre poesia e imagem Depois de ler O vento no canavial, de João Cabral de Melo Neto, descreva uma pintura ou escultura que você já tenha visto e que a leitura faça lembrar.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Campo de trigo com ciprestes, o cipreste escuro se eleva à direita enquanto a faixa dourada do campo e as nuvens se prolongam em curvas. As pinceladas direcionam o olhar em ondas e dão unidade a plantas e céu."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Essa imagem me lembra a transformação descrita no poema: à distância, uma plantação parece uma superfície contínua; quando o vento a atravessa, aparecem trajetórias e agrupamentos. A comparação nasce do ritmo visual, mesmo que as duas obras tratem de plantas diferentes."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Relação entre poesia e imagem",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2019-he-artes-visuais-ia-sp--3",
+      "examSourceKey": "prova-unesp-2019-he-artes-visuais-ia-sp",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com material preto e branco, desenhe o ar durante uma ventania."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": "Produção gráfica aberta em preto e branco.",
+      "page": 4,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-visuais.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2018-12-11",
+        "edition": 2019,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "03",
+        "sourcePage": 4,
+        "printedPage": 5,
+        "topic": "Desenho do ar em ventania",
+        "openResponse": true,
+        "sourceMaterialRequired": false,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Desenho do ar em ventania Com material preto e branco, desenhe o ar durante uma ventania.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em vez de dar um contorno ao ar, espalhe no papel uma folha de jornal em diferentes posições, galhos inclinados e poeira em suspensão. Use linhas quebradas nas mudanças de direção e reserve um trecho claro para acentuar uma interrupção brusca da rajada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Desenho do ar em ventania",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2019-he-artes-visuais-ia-sp--4",
+      "examSourceKey": "prova-unesp-2019-he-artes-visuais-ia-sp",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com material colorido, desenhe o ar da sala em que você está fazendo a prova."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": "Produção gráfica aberta em cores.",
+      "page": 5,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-visuais.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2018-12-11",
+        "edition": 2019,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "04",
+        "sourcePage": 5,
+        "printedPage": 6,
+        "topic": "Desenho do ar de uma sala",
+        "openResponse": true,
+        "sourceMaterialRequired": false,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Desenho do ar de uma sala Com material colorido, desenhe o ar da sala em que você está fazendo a prova.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma solução é observar onde a luz atravessa o ambiente. Represente um feixe com pequenas variações de cor entre a janela e as carteiras; faça partículas e uma borda de cortina sugerirem uma corrente suave. A diferença de intensidade deve distinguir o ar perto da abertura do ar entre as pessoas sentadas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Desenho do ar de uma sala",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

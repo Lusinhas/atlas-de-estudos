@@ -1,0 +1,40 @@
+import { type Context, invalid, type Row } from "../../../runtime";
+import { audit } from "../../session";
+import { children, mutation } from "../persistence";
+import { type Changes, type Resource, schemas } from "./schemas";
+
+export async function save(
+  ctx: Context,
+  user: string,
+  name: Resource,
+  id: string,
+  input: Row,
+  patch: boolean,
+) {
+  const schema = patch ? schemas[name].partial() : schemas[name];
+  const parsed = schema.safeParse(input);
+
+  if (!parsed.success) {
+    invalid(parsed.error.issues[0]?.message);
+  }
+
+  const db = ctx.env.DB;
+  const data: Changes = parsed.data;
+
+  if (patch) {
+    for (const key of Object.keys(data)) {
+      if (!Object.hasOwn(input, key)) {
+        delete data[key];
+      }
+    }
+  }
+
+  const statements = [mutation(db, name, id, data, patch)];
+
+  if (name === "questions") {
+    statements.push(...children(db, id, data));
+  }
+
+  statements.push(audit(ctx, user, patch ? "update" : "create", name, id));
+  await db.batch(statements);
+}

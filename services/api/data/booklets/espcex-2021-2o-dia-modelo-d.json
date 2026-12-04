@@ -1,0 +1,425 @@
+{
+  "exam": {
+    "sourceKey": "espcex-2021-2o-dia-modelo-d",
+    "institutionSlug": "espcex",
+    "year": 2021,
+    "phase": "2º dia",
+    "booklet": "Modelo D",
+    "title": "EsPCEx 2021/2022 · 2º dia · Modelo D",
+    "kind": "vestibular",
+    "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/Provas_EsPCEx_2021.rar",
+    "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/Provas_EsPCEx_2021.rar",
+    "metadata": {
+      "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+      "archiveMember": "Provas/2021 PROVA DIA 2 MODELO D.pdf",
+      "yearType": "concurso",
+      "includedNumbers": [12, 14, 17]
+    },
+    "questionCount": 3
+  },
+  "questions": [
+    {
+      "sourceKey": "espcex-2021-2o-dia-modelo-d--12",
+      "examSourceKey": "espcex-2021-2o-dia-modelo-d",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dado um dodecaedro regular, exatamente, quantas retas ligam dois de seus vértices mas não pertencem a uma mesma face desse dodecaedro?"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "60"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "100"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "130"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "160"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "190"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/Provas_EsPCEx_2021.rar",
+      "page": 7,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Retas entre vértices que não estão numa face comum",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O dodecaedro regular tem 12 faces pentagonais. Como cada aresta pertence a duas faces, há \\(12\\cdot5/2=30\\) arestas. Pela relação de Euler, o número de vértices é \\(V=2+30-12=20\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dois vértices definem uma reta e não há três vértices colineares. Entre as retas determinadas pelos pares, retire as que contêm uma aresta e as que contêm uma diagonal de uma face. Cada pentágono tem cinco diagonais. Cada diagonal pertence a uma única face."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "\\binom{20}{2}-30-12\\cdot5=190-30-60=100."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Restam 100 retas, alternativa B."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESPCEX · gabarito definitivo",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/Provas_EsPCEx_2021.rar",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 12,
+        "sourcePage": 7,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "B",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "Dado um dodecaedro regular, exatamente, quantas retas ligam dois de seus vértices mas não pertencem a uma mesma face desse dodecaedro?"
+    },
+    {
+      "sourceKey": "espcex-2021-2o-dia-modelo-d--14",
+      "examSourceKey": "espcex-2021-2o-dia-modelo-d",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Abaixo temos 3 proposições:"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "I) \\(\\sqrt{x^2}=x\\), para todo \\(x\\) real."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "II) \\(|-x|=x\\), para todo \\(x\\) real."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "III) \\(\\dfrac{(x-a)(x-b)}{(x-a)}=x-b\\), para todo \\(x\\) real."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analisando as proposições acima, podemos afirmar que"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I é a única proposição verdadeira."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III são as únicas proposições verdadeiras."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "todas as proposições são verdadeiras."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "nenhuma proposição é verdadeira."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III são as únicas proposições verdadeiras."
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/Provas_EsPCEx_2021.rar",
+      "page": 8,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Teste o domínio de cada afirmação",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As duas primeiras proposições falham para o mesmo valor. Tome \\(x=-1\\). Na primeira, o lado esquerdo vale \\(\\sqrt{(-1)^2}=1\\). Na segunda, vale \\(|-(-1)|=1\\). Nenhum deles é igual a \\(-1\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na terceira, a simplificação funciona sempre que o fator cancelado é diferente de zero."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "\\frac{(x-a)(x-b)}{x-a}=x-b\\qquad(x\\ne a)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Quando \\(x=a\\), o denominador se anula. A igualdade, portanto, não vale para todo real. As três afirmações são falsas, alternativa D."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESPCEX · gabarito definitivo",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/Provas_EsPCEx_2021.rar",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 14,
+        "sourcePage": 8,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "D",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "Abaixo temos 3 proposições: I) \\(\\sqrt{x^2}=x\\), para todo \\(x\\) real. II) \\(|-x|=x\\), para todo \\(x\\) real. III) \\(\\dfrac{(x-a)(x-b)}{(x-a)}=x-b\\), para todo \\(x\\) real. Analisando as proposições acima, podemos afirmar que"
+    },
+    {
+      "sourceKey": "espcex-2021-2o-dia-modelo-d--17",
+      "examSourceKey": "espcex-2021-2o-dia-modelo-d",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A circunferência que tem seu centro no ponto \\((1,-1)\\) e é tangente à reta de equação \\(y=\\dfrac34x+2\\) tem equação dada por"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(x^2+y^2-2x+2y-7=0\\)."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(x^2+y^2-2x-2y-7=0\\)."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(x^2+y^2+2x+2y+7=0\\)."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(x^2+y^2-2x-2y+7=0\\)."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(x^2+y^2-2x+2y=0\\)."
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/Provas_EsPCEx_2021.rar",
+      "page": 10,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Raio como distância entre o centro e a tangente",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O raio até o ponto de tangência é perpendicular à reta. Seu comprimento é a distância do centro \\((1,-1)\\) à reta, cuja forma geral é \\(3x-4y+8=0\\)."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "r=\\frac{|3\\cdot1-4(-1)+8|}{\\sqrt{3^2+(-4)^2}}=\\frac{15}{5}=3."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A circunferência de centro \\((1,-1)\\) e raio 3 tem equação \\((x-1)^2+(y+1)^2=9\\). Desenvolvendo os quadrados e levando todos os termos para o primeiro membro, obtemos"
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "x^2+y^2-2x+2y-7=0."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Essa é a alternativa A."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESPCEX · gabarito definitivo",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/Provas_EsPCEx_2021.rar",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 17,
+        "sourcePage": 10,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "A",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "A circunferência que tem seu centro no ponto \\((1,-1)\\) e é tangente à reta de equação \\(y=\\dfrac34x+2\\) tem equação dada por"
+    }
+  ]
+}

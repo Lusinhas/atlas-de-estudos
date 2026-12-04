@@ -1,0 +1,742 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2015-exame-discursivo-fisica",
+    "institutionSlug": "uerj",
+    "year": 2015,
+    "phase": "2ª fase",
+    "booklet": "Física",
+    "title": "UERJ 2015 · Exame Discursivo · Física",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Fisica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Fisica.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "questionCount": 10,
+      "coverage": "Todas as dez questões numeradas do caderno, com redação independente, grandezas e condições físicas preservadas e resoluções do Atlas conferidas com o padrão da UERJ.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2015-discursivo-fisica-01",
+      "examSourceKey": "uerj-2015-exame-discursivo-fisica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A legenda de um mapa de temperatura contém os extremos −3,5 °C e +4,5 °C. Determine, em kelvins, o módulo da variação entre os dois extremos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Amplitude de uma escala termométrica A legenda de um mapa de temperatura contém os extremos −3,5 °C e +4,5 °C. Determine, em kelvins, o módulo da variação entre os dois extremos.",
+      "answer": "8 K.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Fisica.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Amplitude de uma escala termométrica",
+        "institution": "UERJ",
+        "edition": 2015,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença em graus Celsius é \\(4{,}5-(-3{,}5)=8\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma variação de 1 °C tem o mesmo tamanho que uma variação de 1 K. As origens das escalas diferem por uma constante, que se cancela na subtração."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Amplitude de uma escala termométrica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-fisica-02",
+      "examSourceKey": "uerj-2015-exame-discursivo-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma amostra de 500 g absorve integralmente a potência constante de 100 cal/min de uma fonte. Durante 30 min sua temperatura aumenta 40 °C, sem mudança de fase. Determine o calor específico da substância e a capacidade térmica da amostra."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Calor específico e capacidade térmica Uma amostra de 500 g absorve integralmente a potência constante de 100 cal/min de uma fonte. Durante 30 min sua temperatura aumenta 40 °C, sem mudança de fase. Determine o calor específico da substância e a capacidade térmica da amostra.",
+      "answer": "\\(c=0{,}15\\,\\mathrm{cal/(g\\,°C)}\\); \\(C=75\\,\\mathrm{cal/°C}\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Fisica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Calor específico e capacidade térmica",
+        "institution": "UERJ",
+        "edition": 2015,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A amostra recebe \\(Q=100\\cdot30=3000\\) cal. Para aumentar sua temperatura em um grau são necessárias \\(Q/\\Delta T=3000/40=75\\) cal: essa é a capacidade térmica do corpo."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O calor específico é a capacidade por unidade de massa: \\(c=75/500=0{,}15\\,\\mathrm{cal/(g\\,°C)}\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Calor específico e capacidade térmica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-fisica-03",
+      "examSourceKey": "uerj-2015-exame-discursivo-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um esquiador de massa 70 kg chega a um ponto da trajetória com rapidez de 72 km/h, imediatamente antes de uma colisão elástica. Calcule, no SI, o módulo da quantidade de movimento e a energia cinética nesse instante."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Momento linear e energia cinética Um esquiador de massa 70 kg chega a um ponto da trajetória com rapidez de 72 km/h, imediatamente antes de uma colisão elástica. Calcule, no SI, o módulo da quantidade de movimento e a energia cinética nesse instante.",
+      "answer": "\\(1\\,400\\,\\mathrm{kg\\,m/s}\\) e \\(14\\,000\\,\\mathrm J\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Fisica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Momento linear e energia cinética",
+        "institution": "UERJ",
+        "edition": 2015,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Converta a rapidez: \\(72/3{,}6=20\\,\\mathrm{m/s}\\). A quantidade de movimento tem módulo \\(p=mv=70\\cdot20=1400\\,\\mathrm{kg\\,m/s}\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A energia é \\(K=mv^2/2=70\\cdot400/2=14\\,000\\,\\mathrm J\\). Os valores são anteriores a qualquer alteração da velocidade pela colisão."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Momento linear e energia cinética",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-fisica-04",
+      "examSourceKey": "uerj-2015-exame-discursivo-fisica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um ensaio acústico na água, um emissor e um receptor estão no mesmo ponto. Um pulso reflete em uma superfície fixa a 290 m de distância. A velocidade de propagação na água é constante e vale 1.450 m/s. Qual intervalo separa a emissão da chegada do eco?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tempo de retorno de um eco Em um ensaio acústico na água, um emissor e um receptor estão no mesmo ponto. Um pulso reflete em uma superfície fixa a 290 m de distância. A velocidade de propagação na água é constante e vale 1.450 m/s. Qual intervalo separa a emissão da chegada do eco?",
+      "answer": "0,4 s.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Fisica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Tempo de retorno de um eco",
+        "institution": "UERJ",
+        "edition": 2015,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O som percorre 290 m até a superfície e mais 290 m no retorno. A distância total é 580 m."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com a velocidade dada, \\(\\Delta t=580/1450=0{,}4\\) s."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Tempo de retorno de um eco",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-fisica-05",
+      "examSourceKey": "uerj-2015-exame-discursivo-fisica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um elevador projetado para atingir até 72 km/h sobe do térreo ao 95º andar em 43 s. Cada andar corresponde a 4 m de desnível. Para a estimativa, considere partida do repouso, aceleração constante e massa total, com carga, de 3.000 kg. Qual é a força resultante média sobre o conjunto nesse percurso?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Força resultante sobre um elevador Um elevador projetado para atingir até 72 km/h sobe do térreo ao 95º andar em 43 s. Cada andar corresponde a 4 m de desnível. Para a estimativa, considere partida do repouso, aceleração constante e massa total, com carga, de 3.000 kg. Qual é a força resultante média sobre o conjunto nesse percurso?",
+      "answer": "Aproximadamente \\(1{,}23\\times10^3\\) N para cima.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Fisica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Força resultante sobre um elevador",
+        "institution": "UERJ",
+        "edition": 2015,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O deslocamento é \\(95\\cdot4=380\\) m. Pela lei horária com velocidade inicial zero, \\(380=a\\cdot43^2/2\\), logo \\(a=760/1849\\,\\mathrm{m/s^2}\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como a aceleração é constante no modelo, a resultante média tem módulo \\(ma=3000\\cdot760/1849\\approx1233\\) N. Ela já inclui a composição das forças verticais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Força resultante sobre um elevador",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-fisica-06",
+      "examSourceKey": "uerj-2015-exame-discursivo-fisica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um objeto de 20 cm de altura está a 50 cm do vértice de um espelho côncavo. Sua imagem real tem 5 cm de altura em módulo. A que distância do espelho se forma essa imagem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ampliação de um espelho côncavo Um objeto de 20 cm de altura está a 50 cm do vértice de um espelho côncavo. Sua imagem real tem 5 cm de altura em módulo. A que distância do espelho se forma essa imagem?",
+      "answer": "12,5 cm diante do espelho.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Fisica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Ampliação de um espelho côncavo",
+        "institution": "UERJ",
+        "edition": 2015,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 6,
+        "sourcePage": 8,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A razão entre os módulos das alturas é \\(5/20=1/4\\). Essa é também a razão entre as distâncias da imagem e do objeto ao vértice."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Daí \\(p_i=50/4=12{,}5\\) cm. O caráter real indica que a imagem se forma no lado do objeto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Ampliação de um espelho côncavo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-fisica-07",
+      "examSourceKey": "uerj-2015-exame-discursivo-fisica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No esquema idealizado, uma fonte de 127 V alimenta em série uma resistência R e um elemento de aquecimento de 200 Ω. A corrente prescrita pelo modelo é 127 mA. Calcule R e a potência dissipada apenas no elemento de 200 Ω."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Modelo de resistores em série No esquema idealizado, uma fonte de 127 V alimenta em série uma resistência R e um elemento de aquecimento de 200 Ω. A corrente prescrita pelo modelo é 127 mA. Calcule R e a potência dissipada apenas no elemento de 200 Ω.",
+      "answer": "\\(R=800\\,\\Omega\\); potência de aproximadamente 3,2 W.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Fisica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Modelo de resistores em série",
+        "institution": "UERJ",
+        "edition": 2015,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 7,
+        "sourcePage": 9,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A corrente na série vale 0,127 A. Por \\(U=R_{\\text{total}}I\\), precisamos de uma resistência total de \\(127/0{,}127=1000\\,\\Omega\\). Subtraia os 200 Ω já presentes."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No elemento de aquecimento, \\(P=I^2r=0{,}127^2\\cdot200=3{,}2258\\) W, ou cerca de 3,2 W."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Modelo de resistores em série",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-fisica-08",
+      "examSourceKey": "uerj-2015-exame-discursivo-fisica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Durante 165 s, um aquecedor operando a 127 V fornece 1.273 W a 1 L de água. Admita massa de 1.000 g, capacidade térmica desprezível do recipiente, absorção integral pela água, calor específico de 1 cal/(g·°C) e 1 cal = 4,2 J. Qual a variação de temperatura?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Energia elétrica e aquecimento da água Durante 165 s, um aquecedor operando a 127 V fornece 1.273 W a 1 L de água. Admita massa de 1.000 g, capacidade térmica desprezível do recipiente, absorção integral pela água, calor específico de 1 cal/(g·°C) e 1 cal = 4,2 J. Qual a variação de temperatura?",
+      "answer": "Aproximadamente 50 °C.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Fisica.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Energia elétrica e aquecimento da água",
+        "institution": "UERJ",
+        "edition": 2015,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 8,
+        "sourcePage": 10,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A energia fornecida é \\(Q=P\\Delta t=1273\\cdot165=210\\,045\\) J, aproximadamente 50.000 cal."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em \\(Q=mc\\Delta T\\), a capacidade térmica dos 1.000 g é 1.000 cal/°C. Dividindo a energia por esse valor, encontramos cerca de 50 °C de aumento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Energia elétrica e aquecimento da água",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-fisica-09",
+      "examSourceKey": "uerj-2015-exame-discursivo-fisica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois pontos de prospecção marítima, correspondentes aos registros de 1977 e 2003, tinham profundidades de 124 m e 1.886 m. Use densidade da água de \\(10^3\\,\\mathrm{kg/m^3}\\), \\(g=10\\,\\mathrm{m/s^2}\\) e \\(1\\,\\mathrm{atm}=10^5\\,\\mathrm{Pa}\\). Em quantas atmosferas a pressão no segundo ponto supera a do primeiro?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Diferença de pressão com a profundidade Dois pontos de prospecção marítima, correspondentes aos registros de 1977 e 2003, tinham profundidades de 124 m e 1.886 m. Use densidade da água de \\(10^3\\,\\mathrm{kg/m^3}\\), \\(g=10\\,\\mathrm{m/s^2}\\) e \\(1\\,\\mathrm{atm}=10^5\\,\\mathrm{Pa}\\). Em quantas atmosferas a pressão no segundo ponto supera a do primeiro?",
+      "answer": "176,2 atm.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Fisica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Diferença de pressão com a profundidade",
+        "institution": "UERJ",
+        "edition": 2015,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 9,
+        "sourcePage": 11,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A pressão na superfície se cancela na diferença. O desnível é \\(1886-124=1762\\) m, e a diferença hidrostática vale \\(\\Delta p=\\rho g\\Delta h=1{,}762\\times10^7\\) Pa."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para converter em atmosferas, divida o resultado em pascals por \\(10^5\\). Obtemos 176,2 atm."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Diferença de pressão com a profundidade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-fisica-10",
+      "examSourceKey": "uerj-2015-exame-discursivo-fisica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um campo magnético uniforme de módulo \\(B\\), uma partícula de massa \\(m\\) e carga \\(q\\ne0\\) entra com velocidade de módulo \\(v_0\\) perpendicular ao campo. Admitindo movimento circular sob a ação da força magnética, exprima o raio em função desses dados."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Raio de uma trajetória em campo magnético Em um campo magnético uniforme de módulo \\(B\\), uma partícula de massa \\(m\\) e carga \\(q\\ne0\\) entra com velocidade de módulo \\(v_0\\) perpendicular ao campo. Admitindo movimento circular sob a ação da força magnética, exprima o raio em função desses dados.",
+      "answer": "\\(R=mv_0/(|q|B)\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Fisica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Raio de uma trajetória em campo magnético",
+        "institution": "UERJ",
+        "edition": 2015,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 10,
+        "sourcePage": 12,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como a velocidade é perpendicular ao campo, a força magnética tem módulo \\(|q|v_0B\\). Sua direção perpendicular à velocidade permite que ela exerça o papel de força centrípeta."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Iguale \\(|q|v_0B=mv_0^2/R\\) e isole \\(R\\). O sinal da carga determina o sentido da curva, enquanto o raio usa o módulo da carga."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Raio de uma trajetória em campo magnético",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

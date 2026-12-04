@@ -1,0 +1,459 @@
+{
+  "exam": {
+    "sourceKey": "uel-2020-segunda-fase-fisica",
+    "institutionSlug": "uel",
+    "year": 2020,
+    "phase": "2ª fase",
+    "booklet": "Física",
+    "title": "UEL · 2020 · 2ª fase · Física",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxNGU0ZGQwMjNjMDUyNmQ2ODdlMzUxZjlkMzJiZDEwNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxNGU0ZGQwMjNjMDUyNmQ2ODdlMzUxZjlkMzJiZDEwNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/245/Fase/2/Atividade/6409",
+      "sourceSha256": "413d71eec3a8086beee28f84a20113b52947cde2296271fa3556977094782700",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2020-segunda-fase-fisica--1",
+      "examSourceKey": "uel-2020-segunda-fase-fisica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere lentes vendidas como polarizadoras e uma fonte ideal que irradia uniformemente em todas as direções."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Como verificar a polarização com dois pares de óculos? Descreva o arranjo e o que se observaria."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Uma lâmpada irradia 48 W. Calcule a potência por área a 2 m da fonte, usando π = 3."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Polarização e distribuição de potência luminosa Considere lentes vendidas como polarizadoras e uma fonte ideal que irradia uniformemente em todas as direções. Como verificar a polarização com dois pares de óculos? Descreva o arranjo e o que se observaria. Uma lâmpada irradia 48 W. Calcule a potência por área a 2 m da fonte, usando π = 3.",
+      "answer": "Observe uma fonte através de duas lentes sobrepostas e gire uma em relação à outra. Se forem polarizadores lineares, a passagem varia com o ângulo entre seus eixos: é máxima quando paralelos e mínima quando cruzados a 90°. Uma lente apenas escura não produziria esse padrão com a rotação. A esfera de raio 2 m tem área 4πr² = 48 m². Assim I = P/A = 48/48 = 1 W/m², no sentido de irradiância adotado pela questão.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxNGU0ZGQwMjNjMDUyNmQ2ODdlMzUxZjlkMzJiZDEwNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 1,
+      "metadata": {
+        "topic": "Polarização e distribuição de potência luminosa",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2020,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/245/Fase/2/Atividade/6409",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxNGU0ZGQwMjNjMDUyNmQ2ODdlMzUxZjlkMzJiZDEwNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Polarização e distribuição de potência luminosa",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Observe uma fonte através de duas lentes sobrepostas e gire uma em relação à outra. Se forem polarizadores lineares, a passagem varia com o ângulo entre seus eixos: é máxima quando paralelos e mínima quando cruzados a 90°. Uma lente apenas escura não produziria esse padrão com a rotação."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A esfera de raio 2 m tem área 4πr² = 48 m². Assim I = P/A = 48/48 = 1 W/m², no sentido de irradiância adotado pela questão."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxNGU0ZGQwMjNjMDUyNmQ2ODdlMzUxZjlkMzJiZDEwNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2020-segunda-fase-fisica--2",
+      "examSourceKey": "uel-2020-segunda-fase-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Coloque Q₁ e Q₂ na base e Q₃ no vértice oposto de um triângulo equilátero de lado 1 m. No vácuo, use k = 9 × 10⁹ N·m²/C² e sen30° = 0,5."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para Q₁ = +1 nC e Q₂ = +5 nC, ache Q₃ para anular a componente vertical do campo no centro."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se as três cargas forem +1 nC, determine o potencial no centro."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Campo e potencial no centro do triângulo Coloque Q₁ e Q₂ na base e Q₃ no vértice oposto de um triângulo equilátero de lado 1 m. No vácuo, use k = 9 × 10⁹ N·m²/C² e sen30° = 0,5. Para Q₁ = +1 nC e Q₂ = +5 nC, ache Q₃ para anular a componente vertical do campo no centro. Se as três cargas forem +1 nC, determine o potencial no centro.",
+      "answer": "As distâncias ao centro são iguais. A componente vertical das cargas da base é proporcional a (1 + 5)sen30° = 3. Para apontar no sentido oposto a partir do vértice, Q₃ deve ser positiva: +3 nC. A componente horizontal não precisa ser nula. A distância de qualquer vértice ao centro é 1/√3 m. Potencial é escalar, logo V = 3kQ/r = 27√3 V, tomando o zero no infinito.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxNGU0ZGQwMjNjMDUyNmQ2ODdlMzUxZjlkMzJiZDEwNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 2,
+      "metadata": {
+        "topic": "Campo e potencial no centro do triângulo",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2020,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/245/Fase/2/Atividade/6409",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxNGU0ZGQwMjNjMDUyNmQ2ODdlMzUxZjlkMzJiZDEwNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Campo e potencial no centro do triângulo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As distâncias ao centro são iguais. A componente vertical das cargas da base é proporcional a (1 + 5)sen30° = 3. Para apontar no sentido oposto a partir do vértice, Q₃ deve ser positiva: +3 nC. A componente horizontal não precisa ser nula."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A distância de qualquer vértice ao centro é 1/√3 m. Potencial é escalar, logo V = 3kQ/r = 27√3 V, tomando o zero no infinito."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxNGU0ZGQwMjNjMDUyNmQ2ODdlMzUxZjlkMzJiZDEwNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2020-segunda-fase-fisica--3",
+      "examSourceKey": "uel-2020-segunda-fase-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma nave de 10⁴ kg passa perto de um planeta de 8 × 10²⁴ kg e de um satélite com 1% dessa massa, distantes 3,3 × 10⁸ m entre si. Use G = 6,6 × 10⁻¹¹ N·m²/kg²."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Onde, na linha entre os astros, se anulam as atrações sobre a nave? Dê a distância ao satélite."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quando os três formam um triângulo equilátero, qual trabalho corresponde a vencer a ligação gravitacional até o infinito? Adote a comparação de energias potenciais pedida e despreze o movimento dos astros."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Gravitação de um planeta e seu satélite Uma nave de 10⁴ kg passa perto de um planeta de 8 × 10²⁴ kg e de um satélite com 1% dessa massa, distantes 3,3 × 10⁸ m entre si. Use G = 6,6 × 10⁻¹¹ N·m²/kg². Onde, na linha entre os astros, se anulam as atrações sobre a nave? Dê a distância ao satélite. Quando os três formam um triângulo equilátero, qual trabalho corresponde a vencer a ligação gravitacional até o infinito? Adote a comparação de energias potenciais pedida e despreze o movimento dos astros.",
+      "answer": "A força do planeta iguala a do satélite quando a razão das distâncias é a raiz da razão das massas, isto é, 10. Se x é a distância ao satélite, 10x + x = 3,3 × 10⁸; resulta x = 3,0 × 10⁷ m. As duas energias potenciais são negativas e se somam. A elevação até zero corresponde a Gm(M + 0,01M)/r = 6,6 × 10⁻¹¹ × 10⁴ × 8,08 × 10²⁴/(3,3 × 10⁸) ≈ 1,616 × 10¹⁰ J, sem descontar energia cinética inicial não fornecida.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxNGU0ZGQwMjNjMDUyNmQ2ODdlMzUxZjlkMzJiZDEwNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 4,
+      "metadata": {
+        "topic": "Gravitação de um planeta e seu satélite",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2020,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/245/Fase/2/Atividade/6409",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxNGU0ZGQwMjNjMDUyNmQ2ODdlMzUxZjlkMzJiZDEwNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Gravitação de um planeta e seu satélite",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A força do planeta iguala a do satélite quando a razão das distâncias é a raiz da razão das massas, isto é, 10. Se x é a distância ao satélite, 10x + x = 3,3 × 10⁸; resulta x = 3,0 × 10⁷ m."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As duas energias potenciais são negativas e se somam. A elevação até zero corresponde a Gm(M + 0,01M)/r = 6,6 × 10⁻¹¹ × 10⁴ × 8,08 × 10²⁴/(3,3 × 10⁸) ≈ 1,616 × 10¹⁰ J, sem descontar energia cinética inicial não fornecida."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxNGU0ZGQwMjNjMDUyNmQ2ODdlMzUxZjlkMzJiZDEwNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2020-segunda-fase-fisica--4",
+      "examSourceKey": "uel-2020-segunda-fase-fisica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No problema idealizado, um tanque cilíndrico tem diâmetro 1 m e altura 2,5 m. Um líquido de densidade 800 kg/m³ ocupa inicialmente até a altura de 2 m; a pressão na superfície é 4,48 × 10⁵ Pa e a externa 10⁵ Pa. Use π = 3 e g = 10 m/s²."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule o volume perdido em uma hora pela abertura acidental de diâmetro 1 mm a 0,5 m da base no modelo de nível e pressão aproximadamente constantes."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Depois do reparo, o tanque é preenchido até a borda e mantido aberto. Quanto transborda se a temperatura sobe 20 °C? Use coeficientes volumétricos 10⁻³ e 7 × 10⁻⁵ °C⁻¹ para líquido e metal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Escoamento e dilatação de um reservatório No problema idealizado, um tanque cilíndrico tem diâmetro 1 m e altura 2,5 m. Um líquido de densidade 800 kg/m³ ocupa inicialmente até a altura de 2 m; a pressão na superfície é 4,48 × 10⁵ Pa e a externa 10⁵ Pa. Use π = 3 e g = 10 m/s². Calcule o volume perdido em uma hora pela abertura acidental de diâmetro 1 mm a 0,5 m da base no modelo de nível e pressão aproximadamente constantes. Depois do reparo, o tanque é preenchido até a borda e mantido aberto. Quanto transborda se a temperatura sobe 20 °C? Use coeficientes volumétricos 10⁻³ e 7 × 10⁻⁵ °C⁻¹ para líquido e metal.",
+      "answer": "A diferença de altura é 1,5 m. No balanço de Bernoulli, v² = 2[(4,48 × 10⁵ − 10⁵)/800 + 10 × 1,5] = 900. A área é 3(0,0005)² m²; em 3.600 s passam A × 30 × 3.600 = 0,081 m³, ou 81 L. A estimativa é a aproximação do enunciado; a variação de pressão ao longo do tempo não foi especificada. O volume inicial é 3 × 0,5² × 2,5 = 1,875 m³. O transbordamento é a expansão do líquido menos o aumento da capacidade do tanque: 1,875 × (0,001 − 0,00007) × 20 = 0,034875 m³, ou 34,875 L.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxNGU0ZGQwMjNjMDUyNmQ2ODdlMzUxZjlkMzJiZDEwNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 6,
+      "metadata": {
+        "topic": "Escoamento e dilatação de um reservatório",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2020,
+        "sourcePage": 6,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/245/Fase/2/Atividade/6409",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxNGU0ZGQwMjNjMDUyNmQ2ODdlMzUxZjlkMzJiZDEwNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Escoamento e dilatação de um reservatório",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A diferença de altura é 1,5 m. No balanço de Bernoulli, v² = 2[(4,48 × 10⁵ − 10⁵)/800 + 10 × 1,5] = 900. A área é 3(0,0005)² m²; em 3.600 s passam A × 30 × 3.600 = 0,081 m³, ou 81 L. A estimativa é a aproximação do enunciado; a variação de pressão ao longo do tempo não foi especificada."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O volume inicial é 3 × 0,5² × 2,5 = 1,875 m³. O transbordamento é a expansão do líquido menos o aumento da capacidade do tanque: 1,875 × (0,001 − 0,00007) × 20 = 0,034875 m³, ou 34,875 L."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxNGU0ZGQwMjNjMDUyNmQ2ODdlMzUxZjlkMzJiZDEwNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=6",
+        "sourcePage": 6
+      }
+    }
+  ]
+}

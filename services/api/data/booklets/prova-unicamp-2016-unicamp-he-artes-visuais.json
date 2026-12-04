@@ -1,0 +1,704 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais",
+    "institutionSlug": "unicamp",
+    "year": 2016,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Visuais",
+    "kind": "vestibular",
+    "title": "Unicamp · 2016 · Habilidades específicas · Artes Visuais",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/artesvisuais2016.pdf",
+    "answerUrl": null,
+    "questionCount": 10,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2016-unicamp-he-artes-visuais",
+      "label": "Habilidades específicas · Artes Visuais",
+      "aliases": [],
+      "wholeOnly": false,
+      "officialArchive": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/1a-fase-2a-fase-habilidades-especificas/",
+      "pageCount": 5,
+      "totalOriginal": 10,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+      "questionCount": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais--1",
+      "examSourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais",
+      "number": 1,
+      "code": "Prática · 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observe o modelo de bandeira brasileira fornecido e desenhe-o em preto e branco com lápis 6B."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A bandeira observada em grafite Observe o modelo de bandeira brasileira fornecido e desenhe-o em preto e branco com lápis 6B.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/artesvisuais2016.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+        "originalLabel": "Prática · 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A bandeira observada em grafite",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Comece pela proporção do retângulo, pela posição das pontas do losango e pelo diâmetro do círculo. Traduza as diferenças de luminosidade entre as cores em valores de grafite, mantendo legível a faixa clara. Se o modelo estiver inclinado ou dobrado, o losango e o círculo devem acompanhar a mesma deformação."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais--2",
+      "examSourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais",
+      "number": 2,
+      "code": "Prática · 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Faça em grafite e cor uma composição em que formas geométricas da bandeira sejam incorporadas a um elemento do folclore brasileiro."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Geometria da bandeira e folclore Faça em grafite e cor uma composição em que formas geométricas da bandeira sejam incorporadas a um elemento do folclore brasileiro.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/artesvisuais2016.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+        "originalLabel": "Prática · 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Geometria da bandeira e folclore",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um estandarte de bumba meu boi pode nascer de um losango que se dobra para formar o corpo do boi. O círculo entra como ornamento da testa e pequenas estrelas ritmam a barra do tecido. A forma geométrica passa a realizar uma função no desenho. Apenas colar uma bandeira pronta junto ao personagem não produziria essa integração."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais--3",
+      "examSourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais",
+      "number": 3,
+      "code": "Prática · 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe uma bandeira que expresse a coexistência humana com a diversidade étnica, cultural e biológica do planeta. Use 6B e cor."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma bandeira para a diversidade Desenhe uma bandeira que expresse a coexistência humana com a diversidade étnica, cultural e biológica do planeta. Use 6B e cor.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/artesvisuais2016.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+        "originalLabel": "Prática · 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma bandeira para a diversidade",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma proposta reúne faixas de cores distintas que se entrelaçam sem se dissolver numa só cor. Nos cruzamentos, alterna-se qual faixa passa por cima, evitando um centro dominante permanente. Um campo claro contínuo mantém o conjunto legível de longe. A construção do símbolo traduz convivência por relação, e não por um catálogo de figuras estereotipadas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais--4",
+      "examSourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais",
+      "number": 4,
+      "code": "História · comparação",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare Three Flags, de Jasper Johns, e Aliança para o Progresso, de Marcelo Nitsche. Considere materiais, composição e tratamento dos símbolos políticos."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O símbolo nacional como material de arte Compare Three Flags, de Jasper Johns, e Aliança para o Progresso, de Marcelo Nitsche. Considere materiais, composição e tratamento dos símbolos políticos.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/artesvisuais2016.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+        "originalLabel": "História · comparação",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O símbolo nacional como material de arte",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Johns sobrepõe três bandeiras de tamanhos diferentes. A superfície de encáustica retém marcas do fazer e a sobreposição dá espessura a um desenho plano familiar. Nitsche aproxima sinais heráldicos, listras e um aperto de mãos de uma corrente real. A união sugerida pelo gesto é tensionada pelo vínculo físico da corrente. Os dois partem de sinais reconhecidos, mas interferem neles por operações materiais e políticas distintas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais--5",
+      "examSourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais",
+      "number": 5,
+      "code": "História · Internacional 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte internacional: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise como Picasso e Braque constroem suas naturezas-mortas cubistas. Aponte aproximações e diferenças sem perder a colaboração entre ambos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Construir a natureza-morta no cubismo Analise como Picasso e Braque constroem suas naturezas-mortas cubistas. Aponte aproximações e diferenças sem perder a colaboração entre ambos.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/artesvisuais2016.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+        "originalLabel": "História · Internacional 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte internacional",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Construir a natureza-morta no cubismo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os dois fragmentam objetos e articulam planos que podem mostrar mais de um ângulo. Um sinal parcial, como a abertura de um instrumento, basta para que o espectador reconstrua uma forma. Em Natureza-morta com cadeira de palha, Picasso introduz um oleado industrial estampado. Nos papiers collés de Braque, papéis que simulam textura de madeira desempenham outras funções de superfície. Os exemplos concretos são mais precisos do que atribuir uma técnica exclusivamente a um dos dois."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais--6",
+      "examSourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais",
+      "number": 6,
+      "code": "História · Internacional 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte internacional: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique a tendência associada a Donald Judd no trecho da prova. Justifique sua resposta e cite outros artistas ligados a ela."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A presença literal do objeto Identifique a tendência associada a Donald Judd no trecho da prova. Justifique sua resposta e cite outros artistas ligados a ela.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/artesvisuais2016.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+        "originalLabel": "História · Internacional 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte internacional",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A presença literal do objeto",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A referência é ao minimalismo. Módulos industriais, repetição e formas elementares deslocam a atenção da representação para a escala e a presença do objeto no espaço. Nos empilhamentos de Judd, o intervalo entre módulos é parte da percepção. Dan Flavin usa lâmpadas fluorescentes que alteram a luz da sala; Carl Andre organiza unidades no chão e põe em jogo o percurso do visitante."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais--7",
+      "examSourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais",
+      "number": 7,
+      "code": "História · Internacional 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte internacional: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir da reflexão de Allan Kaprow sobre o legado de Pollock, analise manifestações que passam do gesto pintado para a ação e o ambiente."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Depois de Pollock, o que pode ser obra? A partir da reflexão de Allan Kaprow sobre o legado de Pollock, analise manifestações que passam do gesto pintado para a ação e o ambiente.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/artesvisuais2016.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+        "originalLabel": "História · Internacional 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte internacional",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Depois de Pollock, o que pode ser obra?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se percorrer a tela no chão já é uma ação com ritmo, pode-se retirar a própria tela e organizar acontecimentos no espaço. Nos happenings de Kaprow, instruções, participantes e materiais banais distribuem a atenção por diferentes momentos e lugares. A passagem não se reduz a imitar o traço de Pollock: ela transfere o problema do processo para a situação que o público vive."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais--8",
+      "examSourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais",
+      "number": 8,
+      "code": "História · Brasil 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte no Brasil: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise o papel de Victor Meirelles na construção oitocentista de uma imagem inaugural da história brasileira."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Como se construiu uma imagem do descobrimento? Analise o papel de Victor Meirelles na construção oitocentista de uma imagem inaugural da história brasileira.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/artesvisuais2016.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+        "originalLabel": "História · Brasil 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte no Brasil",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Como se construiu uma imagem do descobrimento?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na Primeira missa no Brasil, a cruz e a cerimônia ordenam grupos de figuras em torno de um ponto central. A composição faz parecer coesa uma cena realizada por pintura histórica mais de três séculos depois dos fatos. Encomenda, pesquisa e convenções acadêmicas explicam como a imagem pôde circular como memória nacional e ocultar conflitos do processo colonial."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais--9",
+      "examSourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais",
+      "number": 9,
+      "code": "História · Brasil 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte no Brasil: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Entre Anita Malfatti e Tarsila do Amaral, identifique a artista que exibiu cerca de vinte trabalhos na Semana de Arte Moderna de 1922. Analise sua apropriação de experiências internacionais."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Anita Malfatti na Semana de 1922 Entre Anita Malfatti e Tarsila do Amaral, identifique a artista que exibiu cerca de vinte trabalhos na Semana de Arte Moderna de 1922. Analise sua apropriação de experiências internacionais.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/artesvisuais2016.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+        "originalLabel": "História · Brasil 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte no Brasil",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Anita Malfatti na Semana de 1922",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Foi Anita Malfatti. Em A estudante russa e O homem amarelo, cores e contornos podem organizar a expressão sem obedecer estritamente à aparência naturalista. A formação na Alemanha e nos Estados Unidos ampliou o contato com linguagens modernas. Sua exposição de 1917 em São Paulo já havia transformado esses procedimentos em foco de debate público, antes da Semana."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais--10",
+      "examSourceKey": "prova-unicamp-2016-unicamp-he-artes-visuais",
+      "number": 10,
+      "code": "História · Brasil 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte no Brasil: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique o que se chamou de Geração 80 no Brasil e por que o termo pode ser entendido como construção histórica e crítica. Apoie a análise em artistas e obras."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O rótulo Geração 80 Explique o que se chamou de Geração 80 no Brasil e por que o termo pode ser entendido como construção histórica e crítica. Apoie a análise em artistas e obras.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/artesvisuais2016.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+        "originalLabel": "História · Brasil 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte no Brasil",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O rótulo Geração 80",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A mostra Como vai você, Geração 80? reuniu em 1984 uma produção bastante heterogênea associada ao renovado interesse pela pintura. As telas de grandes dimensões e o trabalho com o gesto em Jorge Guinle não coincidem com as experiências em veludo e imagem de Leda Catunda. O rótulo deu visibilidade conjunta a esses percursos, mas não corresponde a um único manifesto ou método de trabalho."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

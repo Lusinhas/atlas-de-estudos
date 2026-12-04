@@ -1,0 +1,177 @@
+{
+  "exam": {
+    "slug": "espcex-2019-1o-dia-modelo-a",
+    "sourceKey": "espcex-2019-1o-dia-modelo-a",
+    "institutionSlug": "espcex",
+    "year": 2019,
+    "edition": "2019/2020",
+    "phase": "1º dia",
+    "booklet": "Modelo A",
+    "title": "EsPCEx 2019/2020 · 1º dia · Modelo A",
+    "kind": "vestibular",
+    "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2019.zip",
+    "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/2019.zip",
+    "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+    "archiveMember": "provas_2019/Mod_A_2019.pdf",
+    "answerArchiveMembers": [
+      "provas_2019/publicação_Gabarito_Port_Red_Fis_Qui_2019_1ª prova.odt",
+      "provas_2019/publicação_Gabarito_Mat_Geo_His_2019_Ingl_2ª prova.odt"
+    ],
+    "yearType": "concurso",
+    "admissionYear": 2020,
+    "container": "zip",
+    "questionCount": 1,
+    "metadata": {
+      "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+      "yearType": "concurso",
+      "archiveMember": "provas_2019/Mod_A_2019.pdf",
+      "includedNumbers": [24]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "espcex-2019-1o-dia-modelo-a--24",
+      "examSourceKey": "espcex-2019-1o-dia-modelo-a",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O sistema de polias, sendo uma fixa e três móveis, encontra-se em equilíbrio estático, conforme mostra o desenho. A constante elástica da mola, ideal, de peso desprezível, é igual a 50 N/cm e a força \\(\\vec F\\) na extremidade da corda é de intensidade igual a 100 N. Os fios e as polias, iguais, são ideais."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O valor do peso do corpo X e a deformação sofrida pela mola são, respectivamente,"
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/a32f2d427a8f91bd9642d757.webp",
+            "alt": "Uma polia fixa e três polias móveis em cascata sustentam X. A mola está no extremo do último fio."
+          }
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "800 N e 16 cm."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "400 N e 8 cm."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "600 N e 7 cm."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "800 N e 8 cm."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "950 N e 10 cm."
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2019.zip",
+      "page": 9,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Acompanhe as trações ao longo das polias móveis",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A polia fixa muda a direção da primeira corda. A tração continua valendo 100 N em cada trecho. Na primeira polia móvel, os dois ramos de 100 N sustentam uma força de 200 N no eixo. Na segunda, os dois ramos de 200 N sustentam 400 N. Na terceira, os dois ramos de 400 N sustentam o corpo X."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "P_X=2\\cdot2\\cdot2\\cdot100\\,\\mathrm N=800\\,\\mathrm N."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A mola está ligada a uma extremidade do último fio. Nessa extremidade atua a tração de um único ramo, 400 N. A lei de Hooke fornece a deformação:"
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "\\Delta x=\\frac{400\\,\\mathrm N}{50\\,\\mathrm{N/cm}}=8\\,\\mathrm{cm}."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Portanto, o peso é 800 N e a deformação é 8 cm, alternativa D."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESPCEX · gabarito definitivo",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/2019.zip",
+        "sourcePage": null
+      },
+      "metadata": {
+        "originalNumber": 24,
+        "sourcePage": 9,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "D",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "O sistema de polias, sendo uma fixa e três móveis, encontra-se em equilíbrio estático, conforme mostra o desenho. A constante elástica da mola, ideal, de peso desprezível, é igual a 50 N/cm e a força \\(\\vec F\\) na extremidade da corda é de intensidade igual a 100 N. Os fios e as polias, iguais, são ideais. O valor do peso do corpo X e a deformação sofrida pela mola são, respectivamente, "
+    }
+  ]
+}

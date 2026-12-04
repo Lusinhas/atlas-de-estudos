@@ -1,0 +1,292 @@
+{
+  "exam": {
+    "sourceKey": "uem-2016-verao-prova-3-filosofia",
+    "institutionSlug": "uem",
+    "year": 2016,
+    "phase": "Prova 3",
+    "booklet": "Verão · Filosofia · Gabarito 1",
+    "title": "UEM · Verão 2016 · Prova 3 · Filosofia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/ve16/P3G1-FIL.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/ve16/GabDef3.pdf",
+    "metadata": {
+      "totalOriginal": 20,
+      "originalQuestionCount": 20,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito definitivo da CVU",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+      "sourceSha256": "bb454f6dd795d8fbb9fa919a688a33cb97e8b6488f8243bbf4ced1159fd6e5e4",
+      "includedNumbers": [5, 9]
+    },
+    "questionCount": 2
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2016-verao-prova-3-filosofia--5",
+      "examSourceKey": "uem-2016-verao-prova-3-filosofia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve16/P3G1-FIL.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "“Embora o cristianismo não seja uma filosofia, ele afeta de forma profunda o pensamento filosófico da época [Idade Média], uma vez que o filósofo cristão se depara com o problema da sua realidade finita e imperfeita diante da divindade infinita e perfeita.” (ARANHA, M. L. de A. Temas de filosofia. 3ª. ed. rev. São Paulo: Moderna, 2005, p.110). Sobre a patrística e a escolástica, assinale o que for correto.",
+      "metadata": {
+        "originalNumber": 5,
+        "originalFormat": "Somatória",
+        "correctAssertionCodes": ["02", "04", "08"],
+        "sourcePage": 3,
+        "answerSourcePage": 2,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve16/GabDef3.pdf",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na patrística, Agostinho é uma referência para pensar a relação entre fé e razão. A revelação orienta o uso das faculdades humanas, inclusive a interpretação do que os sentidos mostram. Assim se sustentam 02 e 04."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para Tomás de Aquino, a razão possui campo próprio, e a verdade pode ser formulada como adequação entre o intelecto e a coisa, como diz 08. A incorporação da filosofia grega envolveu reelaboração, tornando 01 inadequada. A querela dos universais designa um debate, sem o resultado único afirmado em 16."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Somam-se os códigos 02, 04 e 08, obtendo 14."
+          }
+        ],
+        "sourcePage": 2,
+        "sourceProvider": "CVU / UEM · gabarito definitivo",
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve16/GabDef3.pdf"
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "quote",
+          "text": "“Embora o cristianismo não seja uma filosofia, ele afeta de forma profunda o pensamento filosófico da época [Idade Média], uma vez que o filósofo cristão se depara com o problema da sua realidade finita e imperfeita diante da divindade infinita e perfeita.”"
+        },
+        {
+          "type": "source",
+          "text": "(ARANHA, M. L. de A. Temas de filosofia. 3ª. ed. rev. São Paulo: Moderna, 2005, p.110)."
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Sobre a patrística e a escolástica, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A filosofia medieval assume a herança dos filósofos gregos, sobretudo Platão (na patrística) e Aristóteles (na escolástica), de forma submissa e dogmática."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Santo Agostinho (354-430) é o maior representante da filosofia patrística. A patrística preocupava-se em encontrar justificativas racionais para as verdades reveladas."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Segundo a filosofia patrística, a revelação divina ensina quem tem fé a utilizar corretamente o conhecimento sensível."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Tomás de Aquino (1225-1274) considera a filosofia como conhecimento racional e tem como um dos seus principais temas filosóficos a adequação entre as coisas e o entendimento."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O problema de maior relevância para a filosofia do século XIII é a querela dos universais, doutrina filosófica segundo a qual os realistas preponderam sobre os nominalistas."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "14 (02 + 04 + 08)."
+    },
+    {
+      "sourceKey": "uem-2016-verao-prova-3-filosofia--9",
+      "examSourceKey": "uem-2016-verao-prova-3-filosofia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve16/P3G1-FIL.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "“Sören Kierkegaard (1813-1885), pensador dinamarquês, é um dos precursores do existencialismo contemporâneo. […] Para Kierkegaard, a existência é permeada de contradições que a razão é incapaz de solucionar. Critica o sistema hegeliano por explicar o dinamismo da dialética por meio do conceito. Ao contrário, deveria fazê-lo pela paixão, sem a qual o espírito não receberia o impulso para o salto qualitativo, entendido como decisão, ou seja, como ato de liberdade. Por isso é importante na filosofia de Kierkegaard a reflexão sobre a angústia que precede o ato livre.” (ARANHA, M. L. de A. Filosofar com textos: temas e história da filosofia. São Paulo: Moderna, 2012, p. 461 e 462). A partir do excerto acima, assinale o que for correto.",
+      "metadata": {
+        "originalNumber": 9,
+        "originalFormat": "Somatória",
+        "correctAssertionCodes": ["01", "04", "16"],
+        "sourcePage": 4,
+        "answerSourcePage": 2,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve16/GabDef3.pdf",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O texto trata a existência concreta e a decisão livre como dimensões que uma explicação puramente conceitual não esgota. Assim, 01 é verdadeira. A angústia é vivida antes da escolha e também constitui um problema filosófico, confirmando 04."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolher implica incerteza, como registra 16. A liberdade não é reduzida a decisões inconscientes e predeterminadas. Ao criticar Hegel, Kierkegaard destaca a importância da paixão na decisão, o que contraria 02 e 08."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O excerto da prova imprime 1885 como ano de morte. Kierkegaard viveu de 1813 a 1855. Essa correção biográfica não altera a soma."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Somam-se os códigos 01, 04 e 16, obtendo 21."
+          }
+        ],
+        "sourcePage": 2,
+        "sourceProvider": "CVU / UEM · gabarito definitivo",
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve16/GabDef3.pdf"
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "quote",
+          "text": "“Sören Kierkegaard (1813-1885), pensador dinamarquês, é um dos precursores do existencialismo contemporâneo. […] Para Kierkegaard, a existência é permeada de contradições que a razão é incapaz de solucionar. Critica o sistema hegeliano por explicar o dinamismo da dialética por meio do conceito. Ao contrário, deveria fazê-lo pela paixão, sem a qual o espírito não receberia o impulso para o salto qualitativo, entendido como decisão, ou seja, como ato de liberdade. Por isso é importante na filosofia de Kierkegaard a reflexão sobre a angústia que precede o ato livre.”"
+        },
+        {
+          "type": "source",
+          "text": "(ARANHA, M. L. de A. Filosofar com textos: temas e história da filosofia. São Paulo: Moderna, 2012, p. 461 e 462)."
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "A partir do excerto acima, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A compreensão filosófica sobre o sentido da vida não pode ser apenas racional, mas também existencial."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O pensamento de Kierkegaard sobre a liberdade é determinista, pois nossas decisões são inconscientes."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Entre os sentimentos humanos destaca-se a angústia, pois ela possui uma dimensão prática e, ao mesmo tempo, filosófica."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As paixões representam as ilusões dos sentidos, razão pela qual Kierkegaard critica o sistema de Hegel."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As determinações da existência, longe de serem claras, são enigmáticas e acarretam incertezas."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "21 (01 + 04 + 16)."
+    }
+  ]
+}

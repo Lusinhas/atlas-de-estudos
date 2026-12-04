@@ -1,0 +1,191 @@
+[
+  {
+    "sourceKey": "durkheim-fato-social",
+    "slug": "durkheim-fato-social",
+    "name": "As regras do método sociológico",
+    "author": "Émile Durkheim · 1895",
+    "idea": "Uma pessoa encontra, ao nascer, uma língua, costumes e regras que já estavam em uso. Durkheim chama atenção para a força dessas maneiras coletivas de agir e pensar. Uma sanção, ou a resistência encontrada por quem contraria uma regra, ajuda a perceber essa força até quando ela passa despercebida por quem a segue.",
+    "uses": [
+      {
+        "eixo": "Educação e trabalho",
+        "tema": "A pressão por responder fora do expediente",
+        "trecho": "Uma empresa pode declarar que responder mensagens à noite é opcional. Se a chefia prestigia quem responde imediatamente e cobra explicações de quem espera até o dia seguinte, a expectativa coletiva tem efeitos observáveis. Com Durkheim, é possível explicar por que desligar o celular se torna difícil mesmo sem uma ordem escrita."
+      },
+      {
+        "eixo": "Cultura e linguagem",
+        "tema": "O julgamento social de um sotaque",
+        "trecho": "Quando os colegas passam a imitar um estudante sempre que ele usa uma pronúncia regional, o riso pode funcionar como sanção. A ideia de fato social ajuda a investigar como a turma impõe um padrão e por que o aluno começa a vigiar a própria fala."
+      }
+    ],
+    "limitNote": "Identifique a regra, quem a sustenta e o que acontece quando alguém a contraria. A frequência de um comportamento, sozinha, é insuficiente para demonstrar coerção.",
+    "sourceUrl": "https://classiques.uqam.ca/classiques/Durkheim_emile/regles_methode/regles_methode_tdm.html"
+  },
+  {
+    "sourceKey": "durkheim-solidariedade-organica",
+    "slug": "durkheim-solidariedade-organica",
+    "name": "Da divisão do trabalho social",
+    "author": "Émile Durkheim · 1893",
+    "idea": "Na solidariedade orgânica, pessoas que exercem funções diferentes dependem umas das outras. Para Durkheim, a divisão do trabalho pode criar vínculos sociais. A maneira como as funções se articulam e as regras que orientam essa relação importam para entender tanto a cooperação quanto suas falhas.",
+    "uses": [
+      {
+        "eixo": "Saúde e cuidado",
+        "tema": "Por que a limpeza faz parte do cuidado hospitalar",
+        "trecho": "Uma cirurgia depende da equipe que opera e também de quem esteriliza os instrumentos, transporta o paciente e limpa a sala. Uma redação pode usar a solidariedade orgânica para mostrar como uma atividade de pouco prestígio é indispensável ao resultado que costuma ser atribuído apenas ao cirurgião."
+      },
+      {
+        "eixo": "Trabalho e cidadania",
+        "tema": "O caminho de uma encomenda",
+        "trecho": "Quando uma compra atrasa, o cliente vê o entregador à porta. Antes dele trabalharam estoquistas, atendentes e separadores. Reconstituir essa dependência ajuda a questionar uma regra que concentra a penalidade pelo atraso em quem controla apenas a última etapa."
+      }
+    ],
+    "limitNote": "A interdependência pode coexistir com desigualdade de poder, remuneração e reconhecimento. Use evidências adicionais se o argumento tratar de exploração ou das condições de uma profissão.",
+    "sourceUrl": "https://classiques.uqam.ca/classiques/Durkheim_emile/division_du_travail/division_travail.html"
+  },
+  {
+    "sourceKey": "weber-acao-social",
+    "slug": "weber-acao-social",
+    "name": "Economia e sociedade — ação social",
+    "author": "Max Weber · 1922",
+    "idea": "Weber investiga o sentido que a pessoa atribui ao próprio comportamento. Uma ação é social quando se orienta pela conduta de outras pessoas, passada, presente ou esperada. Entender o que o agente leva em conta permite distinguir ações exteriormente semelhantes.",
+    "uses": [
+      {
+        "eixo": "Tecnologia e sociedade",
+        "tema": "Por que alguém compartilha uma mensagem",
+        "trecho": "Duas pessoas podem encaminhar a mesma postagem por motivos distintos. Uma espera alertar um vizinho; outra teme parecer indiferente diante do grupo. A noção de ação social orienta uma investigação sobre essas expectativas e explica por que uma contagem de compartilhamentos diz pouco sobre a intenção de quem clicou."
+      },
+      {
+        "eixo": "Participação e cidadania",
+        "tema": "O silêncio numa reunião",
+        "trecho": "Diante de uma proposta, uma moradora pode permanecer calada por concordar ou por prever represália. O comportamento visível é o mesmo. Investigar as relações da reunião e ouvir a participante ajuda a sustentar uma interpretação do silêncio."
+      }
+    ],
+    "limitNote": "O conceito orienta perguntas sobre os motivos. Para atribuir uma intenção específica a uma pessoa, procure depoimentos, documentos ou outros indícios que a sustentem.",
+    "sourceUrl": "https://www.textlog.de/7298.html"
+  },
+  {
+    "sourceKey": "bourdieu-capital-cultural",
+    "slug": "bourdieu-capital-cultural",
+    "name": "Os três estados do capital cultural",
+    "author": "Pierre Bourdieu · 1979",
+    "idea": "Bourdieu distingue disposições aprendidas ao longo do tempo, bens culturais como livros e instrumentos, e títulos que certificam competências. Essas formas de capital cultural ajudam a explicar por que a mesma oportunidade escolar pode encontrar condições de aproveitamento muito diferentes.",
+    "uses": [
+      {
+        "eixo": "Educação e desigualdade",
+        "tema": "Ter o instrumento e poder aprender a tocá-lo",
+        "trecho": "Duas escolas recebem os mesmos violinos. Em uma delas há aulas regulares e tempo reservado para ensaio. A outra guarda os instrumentos sem oferecer acompanhamento. A distinção entre o objeto e o saber incorporado explica por que contar os violinos entregues mede apenas parte do acesso à música."
+      },
+      {
+        "eixo": "Cultura e acesso",
+        "tema": "Ler as legendas de um museu",
+        "trecho": "A entrada gratuita reduz uma barreira econômica. Ainda assim, um visitante habituado ao vocabulário das legendas pode interpretar a exposição com mais autonomia. Uma visita mediada atua justamente sobre essa diferença de familiaridade."
+      }
+    ],
+    "limitNote": "Evite transformar diferenças de repertório em juízo sobre inteligência ou valor pessoal. Especifique quais práticas a instituição reconhece e como as oportunidades de aprendê-las se distribuem.",
+    "sourceUrl": "https://www.persee.fr/doc/arss_0335-5322_1979_num_30_1_2654"
+  },
+  {
+    "sourceKey": "gonzalez-racismo-e-sexismo",
+    "slug": "gonzalez-racismo-e-sexismo",
+    "name": "Racismo e sexismo na cultura brasileira",
+    "author": "Lélia Gonzalez · 1984",
+    "idea": "Gonzalez examina como racismo e sexismo se articulam na representação das mulheres negras no Brasil. Um mesmo imaginário pode celebrar sua presença em um espetáculo e restringir os papéis que lhes são reconhecidos no cotidiano.",
+    "uses": [
+      {
+        "eixo": "Comunicação e representação",
+        "tema": "Ser retratada e poder falar",
+        "trecho": "Uma campanha pode dar grande visibilidade às mulheres negras e reservar a outras pessoas todas as falas de autoridade. O ensaio de Gonzalez permite comparar quem aparece na imagem, quem interpreta o problema e quem é ouvido na decisão."
+      },
+      {
+        "eixo": "Trabalho e desigualdade",
+        "tema": "O trabalho que desaparece da homenagem",
+        "trecho": "Ao analisar uma homenagem pública às mulheres brasileiras, vale observar se as trabalhadoras domésticas aparecem como sujeitos com direitos e reivindicações. A presença de uma personagem afetuosa no anúncio não informa, por si, quais condições de trabalho a instituição oferece."
+      }
+    ],
+    "limitNote": "Situe o argumento na experiência histórica discutida pela autora. Quando tratar de salários ou de representação numa empresa específica, acrescente dados sobre essa instituição.",
+    "sourceUrl": "https://memoriafeminista.com.br/lelia-gonzalez-acervo-textual/racismo-e-sexismo-na-cultura-brasileira/"
+  },
+  {
+    "sourceKey": "freire-leitura-do-mundo",
+    "slug": "freire-leitura-do-mundo",
+    "name": "Da leitura do mundo à leitura da palavra",
+    "author": "Paulo Freire · 1982",
+    "idea": "Para Freire, aprender a ler envolve relacionar a palavra escrita à experiência social de quem lê. As situações vividas oferecem perguntas para o texto, e o trabalho com a linguagem pode levar o leitor a reinterpretar o que parecia familiar.",
+    "uses": [
+      {
+        "eixo": "Educação e cidadania",
+        "tema": "Ler um itinerário de ônibus",
+        "trecho": "Uma turma pode começar com o percurso que já conhece e compará-lo ao mapa oficial. Ao ler nomes de ruas, símbolos e intervalos entre horários, os estudantes conseguem formular uma pergunta nova: quais bairros perdem acesso depois de certa hora? A experiência cotidiana dá propósito à leitura do documento."
+      },
+      {
+        "eixo": "Linguagem e participação",
+        "tema": "Compreender um comunicado público",
+        "trecho": "Em um aviso sobre a coleta de lixo, reconhecer todas as palavras ainda pode deixar uma dúvida prática: a regra vale para aquela rua? Discutir a situação concreta ajuda a localizar a informação decisiva e a avaliar se o órgão comunicou a mudança com clareza."
+      }
+    ],
+    "limitNote": "A referência ajuda a explicar uma escolha pedagógica. Para afirmar que uma prática melhorou a aprendizagem de determinada turma, é preciso observar o que os estudantes passaram a conseguir ler e interpretar.",
+    "sourceUrl": "https://acervo.paulofreire.org/items/2b65dab9-c4f6-405a-bf80-fc87661df9a9"
+  },
+  {
+    "sourceKey": "evaristo-escrevivencia",
+    "slug": "evaristo-escrevivencia",
+    "name": "A escrevivência e seus subtextos",
+    "author": "Conceição Evaristo · 2020",
+    "idea": "Evaristo situa a escrevivência na experiência histórica das mulheres negras. A memória vivida participa da criação literária e pode carregar vozes de uma coletividade. Isso permite discutir autoria, invenção e direito de narrar a partir de um lugar social.",
+    "uses": [
+      {
+        "eixo": "Literatura e memória",
+        "tema": "Quem narra o cotidiano de um bairro",
+        "trecho": "Duas narrativas sobre a mesma rua podem escolher cenas e vozes muito diferentes. A escrevivência oferece uma via para analisar como uma escritora negra elabora lembranças próprias e compartilhadas e transforma em matéria literária experiências pouco presentes no arquivo oficial."
+      },
+      {
+        "eixo": "Educação e diversidade",
+        "tema": "Ler a forma de um relato",
+        "trecho": "Ao trabalhar uma narrativa de Evaristo, uma turma pode observar onde a voz individual dá lugar a uma memória coletiva. Essa pergunta valoriza as escolhas de linguagem da autora e evita reduzir a obra a uma ilustração de tema social."
+      }
+    ],
+    "limitNote": "Escrevivência tem uma história e uma formulação próprias. Ao mobilizá-la, mantenha essa relação com a autoria negra e examine o texto concreto; uma narrativa em primeira pessoa, por si, não basta.",
+    "sourceUrl": "https://www.itausocial.org.br/wp-content/uploads/2021/04/Escrevivencia-A-Escrita-de-Nos-Conceicao-Evaristo.pdf#page=26"
+  },
+  {
+    "sourceKey": "goffman-estigma",
+    "slug": "goffman-estigma",
+    "name": "Estigma",
+    "author": "Erving Goffman · 1963",
+    "idea": "Goffman analisa como expectativas sociais podem transformar uma característica atribuída a alguém em motivo de descrédito. O estigma surge na relação entre pessoas e grupos e pode fazer um único traço dominar a interpretação de toda uma trajetória.",
+    "uses": [
+      {
+        "eixo": "Trabalho e reinserção",
+        "tema": "O endereço usado como julgamento",
+        "trecho": "Se um recrutador associa um bairro à falta de confiabilidade, o endereço pode interferir na entrevista antes que o candidato mostre suas competências. A leitura de Goffman ajuda a explicar como uma marca social passa a comandar a interação."
+      },
+      {
+        "eixo": "Educação e convivência",
+        "tema": "Quando um rótulo substitui a escuta",
+        "trecho": "Um estudante que já recebeu uma advertência pode ser apontado como responsável por um problema novo antes que alguém investigue o ocorrido. A repetição desse tratamento ajuda a explicar por que desfazer um rótulo exige mudar também as práticas de quem o atribui."
+      }
+    ],
+    "limitNote": "Identifique a expectativa, a interação e a consequência observável. Um episódio individual pode ilustrar um mecanismo; para medir sua frequência é necessária outra base de evidência.",
+    "sourceUrl": "https://www.simonandschuster.com/books/Stigma/Erving-Goffman/9780671622442"
+  },
+  {
+    "sourceKey": "sen-liberdades-e-capacidades",
+    "slug": "sen-liberdades-e-capacidades",
+    "name": "Desenvolvimento como liberdade",
+    "author": "Amartya Sen · 1999",
+    "idea": "Sen propõe avaliar o desenvolvimento pelas liberdades efetivas das pessoas para viver de maneiras que têm razão para valorizar. Recursos e renda importam, mas sua conversão em oportunidades depende também das condições de vida, dos serviços e das barreiras enfrentadas.",
+    "uses": [
+      {
+        "eixo": "Mobilidade e inclusão",
+        "tema": "A mesma passagem, duas possibilidades de viajar",
+        "trecho": "Duas pessoas recebem o mesmo vale-transporte. Para uma delas, a ausência de elevador acessível impede o embarque na estação mais próxima. A comparação mostra por que distribuir um recurso igual pode produzir oportunidades de deslocamento desiguais."
+      },
+      {
+        "eixo": "Educação e permanência",
+        "tema": "Matrícula aberta depois do último ônibus",
+        "trecho": "Uma vaga num curso noturno amplia a oferta formal. Para quem mora longe e sai da aula após o último ônibus, frequentá-lo continua difícil. A perspectiva de Sen ajuda a avaliar a política perguntando quem efetivamente consegue estudar e quais medidas tornariam essa escolha possível."
+      }
+    ],
+    "limitNote": "A abordagem orienta a escolha do que avaliar. Para julgar uma política específica, mostre quais oportunidades ela alterou, para quem e em que condições.",
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/163962/development-as-freedom-by-amartya-sen/9780307874290/"
+  }
+]

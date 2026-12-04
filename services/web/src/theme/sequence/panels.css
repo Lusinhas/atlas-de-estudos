@@ -1,0 +1,66 @@
+.courseUnits {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.8rem;
+}
+.courseStage,
+.courseUnit {
+  overflow: clip;
+  border: 1px solid #b8cae1;
+  border-radius: 14px;
+  background: white;
+  box-shadow: var(--panel-shadow);
+}
+.courseStage {
+  scroll-margin-block-start: 5rem;
+}
+.courseStage[open]:where(:not([data-folding="closing"])) {
+  border-color: #94abd0;
+}
+.courseStage[open]:where(:not([data-folding="closing"])) > summary {
+  background: #edf3ff;
+}
+.courseUnit[open]:not([data-folding="closing"]) > summary {
+  background: #f2f6fc;
+  box-shadow: inset 0 -1px 0 #d3dfef;
+}
+.courseUnit .courseReadings {
+  margin: 0;
+  padding-block: 0.4rem;
+}
+.courseUnit .courseReading {
+  align-content: center;
+  padding-block: 0.65rem;
+}
+.stageContent {
+  border-top: 1px solid #d3dfef;
+}
+.stageIntro {
+  margin: 0;
+  padding: 0.95rem 1.2rem 0.45rem;
+  color: #465b78;
+  line-height: 1.55;
+}
+.stagePractice {
+  display: flex;
+  align-items: center;
+  --relief-base: 2px;
+  padding: calc(0.7rem - 1px) clamp(0.75rem, 1.6vw, 1.25rem) calc(0.7rem + 1px);
+  border-top: 1px solid #d5dfed;
+  background: #f6f9fe;
+}
+.stagePractice a {
+  --relief-color: #b5c8e4;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 38px;
+  white-space: nowrap;
+  padding: 0.38rem 0.75rem;
+  border: 1px solid #a4bcdf;
+  border-radius: 8px;
+  background: #fff;
+  color: #2a4784;
+  text-decoration: none;
+  font: 650 0.88rem / 1.4 var(--text);
+}

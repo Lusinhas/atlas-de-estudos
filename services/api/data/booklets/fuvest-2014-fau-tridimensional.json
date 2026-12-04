@@ -1,0 +1,162 @@
+{
+  "exam": {
+    "sourceKey": "fuvest-2014-fau-tridimensional",
+    "institutionSlug": "fuvest",
+    "year": 2014,
+    "phase": "Habilidades específicas",
+    "booklet": "FAU · Tridimensional",
+    "title": "Fuvest · 2014 · FAU · Tridimensional",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Tridimensional_2014.pdf",
+    "answerUrl": null,
+    "questionCount": 2,
+    "metadata": {
+      "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+      "wholeOnly": false,
+      "totalOriginal": 2,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "pageCount": 2,
+      "questionCount": 2
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "fuvest-2014-fau-tridimensional--1",
+      "examSourceKey": "fuvest-2014-fau-tridimensional",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Crie um volume a partir de figuras geométricas planas que se encaixam. Use repetição, mudança de escala, rotação ou translação para comunicar expansão. A base cinza só deve servir de apoio."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Expansão por repetição de planos Crie um volume a partir de figuras geométricas planas que se encaixam. Use repetição, mudança de escala, rotação ou translação para comunicar expansão. A base cinza só deve servir de apoio.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Tridimensional_2014.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "originalLabel": "1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Expansão por repetição de planos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Faça uma família de planos que partem de uma região estreita e aumentam de área ao se afastar dela. Gradue também o intervalo e o ângulo entre as peças: quando todos crescem exatamente na mesma direção, o conjunto pode parecer uma pilha plana. Verifique de frente e de perfil se o volume de fato se abre a partir da origem escolhida."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "fuvest-2014-fau-tridimensional--2",
+      "examSourceKey": "fuvest-2014-fau-tridimensional",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na outra folha de resposta, represente o volume construído somente a grafite. Use quantos desenhos forem necessários e omita os vestígios de cola ou fita da montagem."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Mostrar a expansão em grafite Na outra folha de resposta, represente o volume construído somente a grafite. Use quantos desenhos forem necessários e omita os vestígios de cola ou fita da montagem.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Tridimensional_2014.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "originalLabel": "2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Mostrar a expansão em grafite",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma vista tomada da extremidade estreita evidencia o aumento progressivo das aberturas. Uma perspectiva lateral mostra a variação da altura e da distância entre planos. Mantenha a base como referência comum e marque as arestas sobrepostas de acordo com a profundidade. As duas vistas devem sustentar a mesma ideia de expansão."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

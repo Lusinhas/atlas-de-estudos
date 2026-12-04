@@ -1,0 +1,106 @@
+.referenceCollection {
+  width: 100%;
+}
+.referenceCard.disclosure {
+  border: 1px solid #a9bddb;
+  border-radius: 14px;
+  box-shadow: 0 2px 0 #bdcfe6;
+  background: #f9fbff;
+}
+.referenceCard.disclosure > summary,
+.referenceCard.disclosure[open] > summary {
+  align-items: center;
+  padding: 1rem clamp(1rem, 2.2vw, 1.55rem);
+  border-bottom: 1px solid transparent;
+  background: white;
+}
+.referenceCard.disclosure[open] > summary {
+  border-bottom-color: #c9d7ea;
+  background: #f9fbff;
+}
+.referenceLabel {
+  display: grid;
+  gap: 0.2rem;
+  min-width: 0;
+}
+.referenceLabel small {
+  color: #465f86;
+  font: 600 0.85rem / 1.45 var(--text);
+}
+.referenceLabel strong {
+  font: 720 clamp(1.4rem, 2vw, 1.8rem) / 1.18 var(--face);
+}
+.referenceCard .foldBody > .answer {
+  padding: 0;
+}
+.referenceBody {
+  padding: 1.1rem clamp(1rem, 2.2vw, 1.55rem) 1.3rem;
+}
+.referenceBody .referenceIdea {
+  max-width: none;
+  color: #283c5e;
+  font: 450 1.02rem / 1.65 var(--text);
+}
+.referenceEnd {
+  margin-block-start: 0.9rem;
+  border: 1px solid #c9d6e8;
+  border-radius: 12px;
+  background: #f0f4fb;
+}
+.referenceLimits {
+  padding: 1rem clamp(0.9rem, 2.4vw, 1.45rem);
+}
+.referenceLimits p {
+  margin: 0.42rem 0 0;
+  max-inline-size: none;
+  color: #344a6a;
+}
+.referencePublication {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem 1rem;
+  padding: 0.72rem clamp(0.9rem, 2.4vw, 1.45rem) 0.85rem;
+  border-radius: inherit;
+  background: #fbfdff;
+}
+.referenceLimits + .referencePublication {
+  border-block-start: 1px solid #c9d6e8;
+  border-radius: 0 0 11px 11px;
+}
+.referencePublisher {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.46rem;
+  color: #47617d;
+  overflow-wrap: anywhere;
+  font: 590 0.86rem / 1.4 var(--text);
+}
+.referencePublisher svg {
+  flex: none;
+}
+.referenceSource {
+  --relief-base: 3px;
+  --relief-color: #92aacc;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.5rem;
+  margin-inline-start: auto;
+  padding: 0.42rem 0.8rem;
+  border: 1px solid #9cb2ce;
+  border-radius: 8px;
+  background: #eef4fd;
+  color: #274d84;
+  white-space: nowrap;
+  font: 660 0.88rem / 1.4 var(--text);
+  text-decoration: none;
+}
+.referenceSource:is(:hover, :focus-visible) {
+  background: #dfebfb;
+  border-color: #7995ba;
+}
+.referenceSource svg {
+  transform: rotate(-45deg);
+}

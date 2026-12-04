@@ -1,0 +1,854 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2010-exame-discursivo-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2010,
+    "phase": "2ª fase",
+    "booklet": "Espanhol",
+    "title": "UERJ 2010 · Exame Discursivo · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf",
+    "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+      "coverage": "Questões 01–10 da prova específica de Espanhol (integral).",
+      "sectionPages": [3, 9],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2010-discursivo-espanhol-01",
+      "examSourceKey": "uerj-2010-exame-discursivo-espanhol",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Defina urbanidad no texto e explique por que a autora diz que a palavra precisa ser tirada da poeira e voltar ao dicionário."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Nuria Martínez Sastre, texto sobre buenos modales e urbanidad. Caderno oficial, página 3.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 1 e trechos destacados, página 4.",
+          "provider": "UERJ",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "O sentido de urbanidad Defina urbanidad no texto e explique por que a autora diz que a palavra precisa ser tirada da poeira e voltar ao dicionário.",
+      "answer": "Urbanidad é saber conviver com respeito pelas outras pessoas. A imagem pede a retomada da civilidade na prática cotidiana.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf",
+      "metadata": {
+        "topic": "O sentido de urbanidad",
+        "originalNumber": 1,
+        "edition": 2010,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O sentido de urbanidad",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A proposta não é apenas recuperar um vocábulo. O que teria caído em desuso seriam as condutas designadas por ele."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-espanhol-02",
+      "examSourceKey": "uerj-2010-exame-discursivo-espanhol",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare os dois momentos descritos pela autora e dê um marcador espanhol de cada um."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Nuria Martínez Sastre, texto sobre buenos modales e urbanidad. Caderno oficial, página 3.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 4.",
+          "provider": "UERJ",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "Os modos de antes e de agora Compare os dois momentos descritos pela autora e dê um marcador espanhol de cada um.",
+      "answer": "Antes, a educação doméstica ensinava desde cedo a cortesia; no presente, ela percebe descuido no trato com os outros. Marcadores possíveis são “entonces” e “Hoy en día”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf",
+      "metadata": {
+        "topic": "Os modos de antes e de agora",
+        "originalNumber": 2,
+        "edition": 2010,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Os modos de antes e de agora",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Identifique os advérbios junto das avaliações correspondentes. Eles organizam no tempo a oposição entre aprendizagem antiga e comportamento atual."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-espanhol-03",
+      "examSourceKey": "uerj-2010-exame-discursivo-espanhol",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que função tem a frase sobre o poder desumanizador dos avanços modernos? Cite três problemas de convivência mencionados no parágrafo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Nuria Martínez Sastre, texto sobre buenos modales e urbanidad. Caderno oficial, página 3.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "Uma explicação que sintetiza outras Que função tem a frase sobre o poder desumanizador dos avanços modernos? Cite três problemas de convivência mencionados no parágrafo.",
+      "answer": "Ela resume causas anteriormente enumeradas: pouco contato entre as crianças, pouco tempo dos filhos com os pais e baixa qualidade de parte desse convívio.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf",
+      "metadata": {
+        "topic": "Uma explicação que sintetiza outras",
+        "originalNumber": 3,
+        "edition": 2010,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma explicação que sintetiza outras",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A frase não introduz uma situação isolada. Reúne observações concretas sob uma interpretação geral sobre as mudanças sociais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-espanhol-04",
+      "examSourceKey": "uerj-2010-exame-discursivo-espanhol",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique duas medidas de civilidade atribuídas aos pais e duas atribuídas à comunidade."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Nuria Martínez Sastre, texto sobre buenos modales e urbanidad. Caderno oficial, página 3.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "Responsabilidades da família e da comunidade Indique duas medidas de civilidade atribuídas aos pais e duas atribuídas à comunidade.",
+      "answer": "Os pais podem dar exemplo de respeito e distribuir responsabilidades domésticas. A comunidade pode promover campanhas educativas periódicas e reforçar os hábitos pela escola.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf",
+      "metadata": {
+        "topic": "Responsabilidades da família e da comunidade",
+        "originalNumber": 4,
+        "edition": 2010,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Responsabilidades da família e da comunidade",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Separe o que pode ser praticado diariamente em casa das iniciativas coletivas ou institucionais que sustentam as mesmas normas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-espanhol-05",
+      "examSourceKey": "uerj-2010-exame-discursivo-espanhol",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na oposição construída com pero no e sino, que atitude corresponde a cada expressão?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Nuria Martínez Sastre, texto sobre buenos modales e urbanidad. Caderno oficial, página 3.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 5 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "Alienação e participação Na oposição construída com pero no e sino, que atitude corresponde a cada expressão?",
+      "answer": "A primeira afasta uma atitude alienada; a segunda introduz a atitude participativa que a autora defende.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf",
+      "metadata": {
+        "topic": "Alienação e participação",
+        "originalNumber": 5,
+        "edition": 2010,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Alienação e participação",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Observe o que a correção adversativa rejeita e o que coloca em seu lugar. O sentido depende da relação entre os dois segmentos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-espanhol-06",
+      "examSourceKey": "uerj-2010-exame-discursivo-espanhol",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que ação a autora realiza para participar do debate e que duas formas em espanhol mostram a quem ela se dirige?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Nuria Martínez Sastre, texto sobre buenos modales e urbanidad. Caderno oficial, página 3.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "O texto e seus destinatários Que ação a autora realiza para participar do debate e que duas formas em espanhol mostram a quem ela se dirige?",
+      "answer": "Ela escreve para defender a necessidade dos bons modos. Entre as marcas de interlocução estão “os”, “a todos” e “vuestro”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf",
+      "metadata": {
+        "topic": "O texto e seus destinatários",
+        "originalNumber": 6,
+        "edition": 2010,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O texto e seus destinatários",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As formas de segunda pessoa e o chamamento ao público fazem do próprio texto um exemplo de intervenção no problema discutido."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-espanhol-07",
+      "examSourceKey": "uerj-2010-exame-discursivo-espanhol",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que expressões espanholas introduzem as duas oposições do primeiro parágrafo? Explique cada contraste."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Virginia Carrillo, La vecina de la mala cara. Caderno oficial, página 7.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 8.",
+          "provider": "UERJ",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=8",
+          "page": 8
+        }
+      ],
+      "searchText": "Duas adversativas na carta Que expressões espanholas introduzem as duas oposições do primeiro parágrafo? Explique cada contraste.",
+      "answer": "“Sin embargo” contrasta pouca convivência, devida ao trabalho, com boas relações entre vizinhos. “Pero” contrapõe essa cordialidade ao aumento do muro sem autorização.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 8,
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf",
+      "metadata": {
+        "topic": "Duas adversativas na carta",
+        "originalNumber": 7,
+        "edition": 2010,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourceSupportPages": [7],
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas adversativas na carta",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira ressalva caracteriza a relação habitual. A segunda prepara o conflito que leva a moradora a escrever a carta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-espanhol-08",
+      "examSourceKey": "uerj-2010-exame-discursivo-espanhol",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que duas ocorrências concretas incomodam a moradora? Qual decisão os vizinhos deixaram de tomar com ela?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Virginia Carrillo, La vecina de la mala cara. Caderno oficial, página 7.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 8.",
+          "provider": "UERJ",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=8",
+          "page": 8
+        }
+      ],
+      "searchText": "O conflito no terreno Que duas ocorrências concretas incomodam a moradora? Qual decisão os vizinhos deixaram de tomar com ela?",
+      "answer": "Ergueram mais o muro dos fundos e desapareceram as lâmpadas das luminárias. Não lhe pediram consentimento para alterar o muro.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 8,
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf",
+      "metadata": {
+        "topic": "O conflito no terreno",
+        "originalNumber": 8,
+        "edition": 2010,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourceSupportPages": [7],
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O conflito no terreno",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Diferencie os dois fatos narrados da ausência de consulta que fundamenta a reclamação sobre os limites de sua propriedade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-espanhol-09",
+      "examSourceKey": "uerj-2010-exame-discursivo-espanhol",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que enviar a reclamação a uma revista? Copie a pergunta em espanhol que revela o aborrecimento da autora."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Virginia Carrillo, La vecina de la mala cara. Caderno oficial, página 7.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 9.",
+          "provider": "UERJ",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=9",
+          "page": 9
+        }
+      ],
+      "searchText": "Da carta privada ao debate Por que enviar a reclamação a uma revista? Copie a pergunta em espanhol que revela o aborrecimento da autora.",
+      "answer": "Ela amplia o debate sobre conflitos de vizinhança. A pergunta é “¿Cómo, si el muro es mío y está dentro de los límites de mi terreno?”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 9,
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf",
+      "metadata": {
+        "topic": "Da carta privada ao debate",
+        "originalNumber": 9,
+        "edition": 2010,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourceSupportPages": [7],
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Da carta privada ao debate",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A interrogação contesta a intervenção sem consentimento apelando ao direito da proprietária. Publicá-la transforma o caso em questão de convivência comum."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-espanhol-10",
+      "examSourceKey": "uerj-2010-exame-discursivo-espanhol",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique os referentes, no segundo parágrafo, de éste, nuestra, ello e ahí."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Virginia Carrillo, La vecina de la mala cara. Caderno oficial, página 7.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 9.",
+          "provider": "UERJ",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf#page=9",
+          "page": 9
+        }
+      ],
+      "searchText": "Pronomes e lugar na carta Identifique os referentes, no segundo parágrafo, de éste, nuestra, ello e ahí.",
+      "answer": "Éste retoma o exemplo de abuso; nuestra inclui os habitantes da cidade da autora; ello retoma a falta de normas de convivência; ahí aponta para a Itália.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 9,
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/cfe894b4-a6ed-4794-9a02-b48119d3d60e/prova.pdf",
+      "metadata": {
+        "topic": "Pronomes e lugar na carta",
+        "originalNumber": 10,
+        "edition": 2010,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourceSupportPages": [7],
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Pronomes e lugar na carta",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Diferencie referência a um episódio, pertencimento a um grupo, retomada de uma situação inteira e indicação de lugar."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/7a758782-aa02-4248-844b-a831c30e863a/prova.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

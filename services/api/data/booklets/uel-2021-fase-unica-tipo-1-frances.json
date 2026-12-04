@@ -1,0 +1,537 @@
+{
+  "exam": {
+    "sourceKey": "uel-2021-fase-unica-tipo-1-frances",
+    "institutionSlug": "uel",
+    "year": 2021,
+    "phase": "Fase única",
+    "booklet": "Tipo 1 · Francês",
+    "title": "UEL · 2021 · Fase única · Tipo 1 · Francês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdhZjg3Y2RhYmZkM2NiM2JiYWM4ZDJmOWY3NTA0MWU5YjgwZmQ2M2RkZmY5YzlmNWEyYzY1MGJlYWM2MGE5ZTRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJhYTE5NWFhNTlhM2YxZjc1MzY4MTYwZDhhMDljOGUyZWZjZWJkNzMyOGNiOGFmMDUzODcxMzEzMTA1YjZiYzg5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 50,
+      "questionCount": 4,
+      "includedNumbers": [47, 48, 49, 50],
+      "language": "frances",
+      "languageRange": [47, 50],
+      "officialVariants": [
+        {
+          "type": 1,
+          "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdhZjg3Y2RhYmZkM2NiM2JiYWM4ZDJmOWY3NTA0MWU5YjgwZmQ2M2RkZmY5YzlmNWEyYzY1MGJlYWM2MGE5ZTRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+          "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJhYTE5NWFhNTlhM2YxZjc1MzY4MTYwZDhhMDljOGUyZWZjZWJkNzMyOGNiOGFmMDUzODcxMzEzMTA1YjZiYzg5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ=="
+        }
+      ],
+      "nativeCoverage": "As quatro questões de língua estrangeira do tipo 1 estão individualizadas; as 46 comuns pertencem à versão de referência.",
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/DivulgacaoProvasGabaritosFaseUnicaVestibularDefinitivo/Selecao/255/Atividade/17966",
+      "sourceSha256": "e70802e4cf6144ac4eb033006c6744034fdb09729321367145dd42a8e1c67625",
+      "relatedExamSourceKey": "uel-2021-fase-unica-tipo-1-ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2021-fase-unica-tipo-1-frances--47",
+      "examSourceKey": "uel-2021-fase-unica-tipo-1-frances",
+      "number": 47,
+      "code": "47",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o guia da associação ATA na página 46. Classifique: (1) a ação ambiental considera gerações futuras; (2) o guia seria sobre doenças provocadas por comida contaminada; (3) ofereceria viagens de aventura de semanas a meses em Dannemois; (4) reduzir resíduos requer mudanças graduais e possíveis; (5) as orientações impressas em papel reciclado devem circular e ser aplicadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Guia francês para a redução de resíduos Leia o guia da associação ATA na página 46. Classifique: (1) a ação ambiental considera gerações futuras; (2) o guia seria sobre doenças provocadas por comida contaminada; (3) ofereceria viagens de aventura de semanas a meses em Dannemois; (4) reduzir resíduos requer mudanças graduais e possíveis; (5) as orientações impressas em papel reciclado devem circular e ser aplicadas. V, V, F, F, V. V, F, F, V, V. V, F, V, F, F. F, V, F, V, V. F, V, V, F, F.",
+      "answer": "B",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdhZjg3Y2RhYmZkM2NiM2JiYWM4ZDJmOWY3NTA0MWU5YjgwZmQ2M2RkZmY5YzlmNWEyYzY1MGJlYWM2MGE5ZTRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 47,
+      "metadata": {
+        "topic": "Guia francês para a redução de resíduos",
+        "institution": "UEL",
+        "edition": 2021,
+        "originalNumber": 47,
+        "sourcePage": 47,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/DivulgacaoProvasGabaritosFaseUnicaVestibularDefinitivo/Selecao/255/Atividade/17966",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJhYTE5NWFhNTlhM2YxZjc1MzY4MTYwZDhhMDljOGUyZWZjZWJkNzMyOGNiOGFmMDUzODcxMzEzMTA1YjZiYzg5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+        "wording": "Formulação autoral do Atlas baseada nas proposições e alternativas da edição. Numeração e ordem da Cops.",
+        "answerProvenance": "Gabarito oficial definitivo da Cops/UEL; raciocínio elaborado pelo Atlas de Estudos.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.cops.uel.br/v2/documento.php?id=23",
+          "sourcePage": 66,
+          "percentCorrect": 76.0,
+          "sourceSha256": "7ead03e5fcd99c099817ad8e1a8127ce5b1a6c51832694d40a21ed64b3b9133d"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "V, V, F, F, V."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "V, F, F, V, V."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "V, F, V, F, F."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "F, V, F, V, V."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "F, V, V, F, F."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O material propõe ação ambiental coletiva e progressiva, incluindo a prática e a divulgação das orientações. Não é roteiro turístico nem manual de prevenção de doenças por alimentos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Guia francês para a redução de resíduos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uel-2021-fase-unica-tipo-1-frances--48",
+      "examSourceKey": "uel-2021-fase-unica-tipo-1-frances",
+      "number": 48,
+      "code": "48",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No lema do guia da página 46, a palavra tri refere-se a separar resíduos. O que a comparação entre trier e ne rien avoir à trier comunica?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dois níveis de ação ambiental No lema do guia da página 46, a palavra tri refere-se a separar resíduos. O que a comparação entre trier e ne rien avoir à trier comunica? Conquistar um tricampeonato é bom, mas festejá-lo três vezes seria melhor. Conquistar o tri permitiria rever o caminho percorrido. Fazer uma trilha seria bom e não ter trilhas seria melhor. Separar seria bom, mas repetir três vezes seria melhor. Separar os resíduos é bom; evitar gerá-los, de modo que nada reste para separar, é melhor.",
+      "answer": "E",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdhZjg3Y2RhYmZkM2NiM2JiYWM4ZDJmOWY3NTA0MWU5YjgwZmQ2M2RkZmY5YzlmNWEyYzY1MGJlYWM2MGE5ZTRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 47,
+      "metadata": {
+        "topic": "Dois níveis de ação ambiental",
+        "institution": "UEL",
+        "edition": 2021,
+        "originalNumber": 48,
+        "sourcePage": 47,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/DivulgacaoProvasGabaritosFaseUnicaVestibularDefinitivo/Selecao/255/Atividade/17966",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJhYTE5NWFhNTlhM2YxZjc1MzY4MTYwZDhhMDljOGUyZWZjZWJkNzMyOGNiOGFmMDUzODcxMzEzMTA1YjZiYzg5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+        "wording": "Formulação autoral do Atlas baseada nas proposições e alternativas da edição. Numeração e ordem da Cops.",
+        "answerProvenance": "Gabarito oficial definitivo da Cops/UEL; raciocínio elaborado pelo Atlas de Estudos.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.cops.uel.br/v2/documento.php?id=23",
+          "sourcePage": 67,
+          "percentCorrect": 64.0,
+          "sourceSha256": "7ead03e5fcd99c099817ad8e1a8127ce5b1a6c51832694d40a21ed64b3b9133d"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Conquistar um tricampeonato é bom, mas festejá-lo três vezes seria melhor."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Conquistar o tri permitiria rever o caminho percorrido."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Fazer uma trilha seria bom e não ter trilhas seria melhor."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Separar seria bom, mas repetir três vezes seria melhor."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Separar os resíduos é bom; evitar gerá-los, de modo que nada reste para separar, é melhor."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O trecho joga com a triagem, não com o numeral três ou com trilhas. A prevenção da geração de lixo antecede e pode reduzir a necessidade de separação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Dois níveis de ação ambiental",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uel-2021-fase-unica-tipo-1-frances--49",
+      "examSourceKey": "uel-2021-fase-unica-tipo-1-frances",
+      "number": 49,
+      "code": "49",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na citação atribuída a Margaret Mead no guia da página 46, qual ideia se defende?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pequenos grupos e transformação social Na citação atribuída a Margaret Mead no guia da página 46, qual ideia se defende? Pessoas conscientes e empenhadas, ainda que em pequeno número, podem desencadear mudanças históricas. Grupos pequenos nunca teriam transformado o mundo conscientemente. Doze pessoas muito ricas controlariam transporte de mercadorias. Mesmo pessoas empenhadas jamais conseguiriam alterar a realidade em grupos pequenos. A transformação histórica seguiria sempre sete etapas.",
+      "answer": "A",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdhZjg3Y2RhYmZkM2NiM2JiYWM4ZDJmOWY3NTA0MWU5YjgwZmQ2M2RkZmY5YzlmNWEyYzY1MGJlYWM2MGE5ZTRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 48,
+      "metadata": {
+        "topic": "Pequenos grupos e transformação social",
+        "institution": "UEL",
+        "edition": 2021,
+        "originalNumber": 49,
+        "sourcePage": 48,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/DivulgacaoProvasGabaritosFaseUnicaVestibularDefinitivo/Selecao/255/Atividade/17966",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJhYTE5NWFhNTlhM2YxZjc1MzY4MTYwZDhhMDljOGUyZWZjZWJkNzMyOGNiOGFmMDUzODcxMzEzMTA1YjZiYzg5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+        "wording": "Formulação autoral do Atlas baseada nas proposições e alternativas da edição. Numeração e ordem da Cops.",
+        "answerProvenance": "Gabarito oficial definitivo da Cops/UEL; raciocínio elaborado pelo Atlas de Estudos.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.cops.uel.br/v2/documento.php?id=23",
+          "sourcePage": 68,
+          "percentCorrect": 80.0,
+          "sourceSha256": "7ead03e5fcd99c099817ad8e1a8127ce5b1a6c51832694d40a21ed64b3b9133d"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Pessoas conscientes e empenhadas, ainda que em pequeno número, podem desencadear mudanças históricas."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Grupos pequenos nunca teriam transformado o mundo conscientemente."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Doze pessoas muito ricas controlariam transporte de mercadorias."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Mesmo pessoas empenhadas jamais conseguiriam alterar a realidade em grupos pequenos."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A transformação histórica seguiria sempre sete etapas."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O conselho de não duvidar da capacidade de um pequeno grupo afirma sua eficácia possível. Ele não menciona riqueza, etapas fixas ou impossibilidade de mudança."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Pequenos grupos e transformação social",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uel-2021-fase-unica-tipo-1-frances--50",
+      "examSourceKey": "uel-2021-fase-unica-tipo-1-frances",
+      "number": 50,
+      "code": "50",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha a sequência de equivalentes de avenir, ensemble, zéro déchet, développement durable e petit à petit, no contexto do guia."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Vocabulário de sustentabilidade Escolha a sequência de equivalentes de avenir, ensemble, zéro déchet, développement durable e petit à petit, no contexto do guia. Avenida; ensinamento; abaixo de zero; envelopamento durável; muito pequeno. Avenida; ensinamento; zero grau; aumento da duração; muito pequeno. Futuro; semente; lixo zero; desenvolvimento sustentável; pouco a pouco. Futuro; juntos; lixo zero; desenvolvimento sustentável; pouco a pouco. Vinda; semente; zero álcool; desenvolvimento sustentável; muito pequeno.",
+      "answer": "D",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdhZjg3Y2RhYmZkM2NiM2JiYWM4ZDJmOWY3NTA0MWU5YjgwZmQ2M2RkZmY5YzlmNWEyYzY1MGJlYWM2MGE5ZTRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 48,
+      "metadata": {
+        "topic": "Vocabulário de sustentabilidade",
+        "institution": "UEL",
+        "edition": 2021,
+        "originalNumber": 50,
+        "sourcePage": 48,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/DivulgacaoProvasGabaritosFaseUnicaVestibularDefinitivo/Selecao/255/Atividade/17966",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJhYTE5NWFhNTlhM2YxZjc1MzY4MTYwZDhhMDljOGUyZWZjZWJkNzMyOGNiOGFmMDUzODcxMzEzMTA1YjZiYzg5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+        "wording": "Formulação autoral do Atlas baseada nas proposições e alternativas da edição. Numeração e ordem da Cops.",
+        "answerProvenance": "Gabarito oficial definitivo da Cops/UEL; raciocínio elaborado pelo Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.cops.uel.br/v2/documento.php?id=23",
+          "sourcePage": 68,
+          "percentCorrect": 68.0,
+          "sourceSha256": "7ead03e5fcd99c099817ad8e1a8127ce5b1a6c51832694d40a21ed64b3b9133d"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Avenida; ensinamento; abaixo de zero; envelopamento durável; muito pequeno."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Avenida; ensinamento; zero grau; aumento da duração; muito pequeno."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Futuro; semente; lixo zero; desenvolvimento sustentável; pouco a pouco."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Futuro; juntos; lixo zero; desenvolvimento sustentável; pouco a pouco."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Vinda; semente; zero álcool; desenvolvimento sustentável; muito pequeno."
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Avenir nomeia o futuro e ensemble expressa ação conjunta. Déchet é resíduo, durable tem o sentido ambiental de sustentável e petit à petit indica progressão gradual."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Vocabulário de sustentabilidade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    }
+  ]
+}

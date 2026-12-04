@@ -1,0 +1,794 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2026-exame-discursivo-lingua-portuguesa",
+    "institutionSlug": "uerj",
+    "year": 2026,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UERJ 2026 · Exame Discursivo · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "coverage": "Língua Portuguesa e Literaturas, seção integral (questões 01–10), páginas 3–11 do PDF.",
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+      "sectionPages": [3, 11],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2026-discursivo-lingua-portuguesa-01",
+      "examSourceKey": "uerj-2026-exame-discursivo-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que a cidade africana de Calpe pode funcionar como metonímia no romance? Explique a ironia presente na composição do grupo que sobrevive ao desastre."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pepetela, O quase fim do mundo. Kapulana, 2019. Relato de Simba Ukolo no capítulo 1. Trecho na página 3 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "Calpe como parte de um mundo Por que a cidade africana de Calpe pode funcionar como metonímia no romance? Explique a ironia presente na composição do grupo que sobrevive ao desastre.",
+      "answer": "Calpe reúne uma parte da humanidade que pode dar origem a uma nova civilização, representando um conjunto maior. É irônico que sobrevivam sobretudo africanos negros quando o plano pretendia eliminar os povos não brancos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Calpe como parte de um mundo",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 1,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourceSupportPages": [3],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Calpe como parte de um mundo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Metonímia envolve uma relação de contiguidade, como a da parte com o todo. A ironia vem do descompasso entre a intenção racista de quem provocou o desastre e o resultado efetivo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-lingua-portuguesa-02",
+      "examSourceKey": "uerj-2026-exame-discursivo-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais duas formas verbais do segundo parágrafo incluem o leitor no percurso de Simba? Cite-as e explique o efeito."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pepetela, O quase fim do mundo. Kapulana, 2019. Relato de Simba Ukolo no capítulo 1. Trecho na página 3 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "O leitor como interlocutor Quais duas formas verbais do segundo parágrafo incluem o leitor no percurso de Simba? Cite-as e explique o efeito.",
+      "answer": "“Vamos” e “voltemos”. A primeira pessoa do plural convida o leitor a raciocinar e a acompanhar o relato com o narrador.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "O leitor como interlocutor",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourceSupportPages": [3],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "O leitor como interlocutor",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Embora seja Simba quem conta a experiência, o plural sugere uma atividade compartilhada com seu interlocutor e cria proximidade entre os dois."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-lingua-portuguesa-03",
+      "examSourceKey": "uerj-2026-exame-discursivo-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na advertência de Simba, retire uma expressão que indique como não se deve tratar o quase fim do mundo e outra que indique como fazê-lo. Qual a função sintática e o valor semântico dessas expressões?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pepetela, O quase fim do mundo. Kapulana, 2019. Relato de Simba Ukolo no capítulo 1. Trecho na página 3 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "Modos de narrar um desastre Na advertência de Simba, retire uma expressão que indique como não se deve tratar o quase fim do mundo e outra que indique como fazê-lo. Qual a função sintática e o valor semântico dessas expressões?",
+      "answer": "“Com ligeireza” contrasta, por exemplo, com “com prudência”. São adjuntos adverbiais de modo.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Modos de narrar um desastre",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourceSupportPages": [3],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Modos de narrar um desastre",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os grupos preposicionados não nomeiam o objeto discutido: especificam a atitude com que o narrador deve abordá-lo. A oposição ajuda a definir o tom de seu relato."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-lingua-portuguesa-04",
+      "examSourceKey": "uerj-2026-exame-discursivo-lingua-portuguesa",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quando Simba pondera se deve escrever desaparecimento, sobre o que reflete? Como se chama o procedimento de linguagem que utiliza?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pepetela, O quase fim do mundo. Kapulana, 2019. Relato de Simba Ukolo no capítulo 1. Trecho na página 3 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "A escolha da palavra Quando Simba pondera se deve escrever desaparecimento, sobre o que reflete? Como se chama o procedimento de linguagem que utiliza?",
+      "answer": "Reflete sobre a adequação das palavras para nomear o acontecimento. A reflexão sobre o próprio vocabulário é metalinguística; ele também compara sinônimos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "A escolha da palavra",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 4,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourceSupportPages": [3],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "A escolha da palavra",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O narrador interrompe a descrição para avaliar o poder explicativo de termos próximos, como sumiço e eclipse. Essa avaliação da linguagem se torna parte do relato."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-lingua-portuguesa-05",
+      "examSourceKey": "uerj-2026-exame-discursivo-lingua-portuguesa",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que tipos de discurso Simba e Geny representam? Qual deles se apaga no manuscrito do físico, e por que isso acontece?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pepetela, O quase fim do mundo. Kapulana, 2019. Fragmentos dos capítulos 1 e 17. Trecho na página 6 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "Ciência e crença no manuscrito Que tipos de discurso Simba e Geny representam? Qual deles se apaga no manuscrito do físico, e por que isso acontece?",
+      "answer": "Simba representa a investigação científica; Geny, a crença religiosa. No manuscrito, o discurso científico é silenciado por sua submissão à doutrina da Coroa Sagrada.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Ciência e crença no manuscrito",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 5,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourceSupportPages": [6],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Ciência e crença no manuscrito",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare as bases usadas para explicar os acontecimentos. A autoridade religiosa, quando impõe obediência irrestrita, elimina o espaço para a autonomia da ciência."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-lingua-portuguesa-06",
+      "examSourceKey": "uerj-2026-exame-discursivo-lingua-portuguesa",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No trecho numerado do capítulo 5, nomeie em uma palavra a relação de (3) com (2) e a de (4) com (3). Qual efeito o e inicial de (6) produz no fim da passagem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pepetela, O quase fim do mundo. Kapulana, 2019. Capítulo 5. Trecho na página 7 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "Relações entre períodos No trecho numerado do capítulo 5, nomeie em uma palavra a relação de (3) com (2) e a de (4) com (3). Qual efeito o e inicial de (6) produz no fim da passagem?",
+      "answer": "Explicação e oposição, respectivamente. O e que abre o último período concentra a atenção no que é reiterado, intensificando a advertência.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Relações entre períodos",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 6,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourceSupportPages": [7],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Relações entre períodos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A percepção de que antes poderia estar louco é primeiro justificada e depois contrastada com outra avaliação. A separação em períodos dá peso adicional à afirmação final."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-lingua-portuguesa-07",
+      "examSourceKey": "uerj-2026-exame-discursivo-lingua-portuguesa",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique em ordem as duas vozes narrativas do trecho sobre a chegada de Ísis. O que a expressão é verdade produz na passagem de uma à outra?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pepetela, O quase fim do mundo. Kapulana, 2019. Capítulo 7. Trecho na página 8 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf#page=8",
+          "page": 8
+        }
+      ],
+      "searchText": "Quando o foco muda Identifique em ordem as duas vozes narrativas do trecho sobre a chegada de Ísis. O que a expressão é verdade produz na passagem de uma à outra?",
+      "answer": "Primeiro há um narrador em terceira pessoa; depois, a primeira pessoa de Simba, que é personagem. A expressão cria a impressão de que a segunda voz responde à primeira.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Quando o foco muda",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 7,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourceSupportPages": [8],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Quando o foco muda",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Observe quando Simba deixa de ser nome mencionado por um observador e passa a falar como eu. A confirmação inicial liga as duas perspectivas como numa conversa."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-lingua-portuguesa-08",
+      "examSourceKey": "uerj-2026-exame-discursivo-lingua-portuguesa",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que significados a escolha do suaíli como língua de interação pode ter para a história? Apresente dois."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pepetela, O quase fim do mundo. Kapulana, 2019. Capítulo 14. Trecho na página 9 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf#page=9",
+          "page": 9
+        }
+      ],
+      "searchText": "Uma língua entre sobreviventes Que significados a escolha do suaíli como língua de interação pode ter para a história? Apresente dois.",
+      "answer": "Valoriza uma língua africana perante as línguas de colonização e permite estabelecer uma comunicação comum entre sobreviventes de diferentes origens.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Uma língua entre sobreviventes",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 8,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourceSupportPages": [9],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Uma língua entre sobreviventes",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O grupo não perde sua diversidade linguística ao optar por uma língua compartilhada. A escolha tem simultaneamente uma função prática e valor cultural."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-lingua-portuguesa-09",
+      "examSourceKey": "uerj-2026-exame-discursivo-lingua-portuguesa",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que medo suaviza a atitude dos europeus no trecho do capítulo 16? O que a alternância de pessoas gramaticais marca na segunda fala?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pepetela, O quase fim do mundo. Kapulana, 2019. Capítulo 16. Trecho na página 10 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "Os dois continentes no diálogo Por que medo suaviza a atitude dos europeus no trecho do capítulo 16? O que a alternância de pessoas gramaticais marca na segunda fala?",
+      "answer": "A palavra ameniza a xenofobia, o racismo ou a indiferença representados no diálogo. A primeira pessoa do plural une os africanos; a terceira designa os europeus como outro grupo.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Os dois continentes no diálogo",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 9,
+        "sourcePage": 10,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourceSupportPages": [10],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Os dois continentes no diálogo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O sentido depende de quem ocupa o lugar de falante e de como caracteriza a relação histórica com o outro continente. Nomear a discriminação apenas como medo atenua sua gravidade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-lingua-portuguesa-10",
+      "examSourceKey": "uerj-2026-exame-discursivo-lingua-portuguesa",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Retire uma palavra de cada fragmento que nomeie uma prática de memória. Por que essas práticas são necessárias aos sobreviventes?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pepetela, O quase fim do mundo. Kapulana, 2019. Fragmentos sobre o relato e o registro. Trecho na página 11 do caderno.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf#page=11",
+          "page": 11
+        }
+      ],
+      "searchText": "Escrita e preservação da memória Retire uma palavra de cada fragmento que nomeie uma prática de memória. Por que essas práticas são necessárias aos sobreviventes?",
+      "answer": "“Relato” e “registro”. Permitem preservar para gerações futuras o que aconteceu e como os sobreviventes recomeçaram.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/LPL.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Escrita e preservação da memória",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 10,
+        "sourcePage": 11,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourceSupportPages": [11],
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado pelo Atlas; a fonte indicada contém o material de apoio integral.",
+        "answerProvenance": "Conferência no padrão oficial de respostas da disciplina.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Escrita e preservação da memória",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O desaparecimento de parte da humanidade ameaça a transmissão entre gerações. Documentar os acontecimentos cria um vestígio que pode sobreviver às próprias testemunhas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/LPL.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

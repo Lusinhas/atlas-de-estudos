@@ -1,0 +1,532 @@
+{
+  "exam": {
+    "sourceKey": "prova-unesp-2017-he-arte-teatro-ia-sp-grupo-3",
+    "institutionSlug": "unesp",
+    "year": 2017,
+    "phase": "Habilidades específicas",
+    "booklet": "Arte-Teatro · IA/São Paulo · Grupo 3",
+    "kind": "vestibular",
+    "title": "Unesp · 2017 · Habilidades específicas · Arte-Teatro · IA/São Paulo · Grupo 3",
+    "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2017.pdf",
+    "answerUrl": null,
+    "questionCount": 6,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "unesp-2017-he-arte-teatro-ia-sp-grupo-3",
+      "label": "Habilidades específicas · Arte-Teatro · IA/São Paulo · Grupo 3",
+      "wholeOnly": false,
+      "totalOriginal": 6,
+      "questionCount": 6,
+      "applicationDate": "2016-12-14",
+      "course": "Licenciatura em Arte-Teatro",
+      "campus": "Instituto de Artes, São Paulo",
+      "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "sourceIndexUrl": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "officialDocument": "Caderno 007 · Grupo 3",
+      "sourceSha256": "cd70ffaf538f3a577ac7ae8c2f905d0a6bea014c09be9824310b01e09fb031fa",
+      "pageCount": 14,
+      "coverage": "Todas as questões deste caderno; obras, imagens, excertos e matrizes visuais identificados por página no PDF.",
+      "answerProvenance": "Resoluções e exemplos de trabalho elaborados pelo Atlas, sem simular espelho de correção da banca."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unesp-2017-he-arte-teatro-ia-sp-grupo-3--1",
+      "examSourceKey": "prova-unesp-2017-he-arte-teatro-ia-sp-grupo-3",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique o sentido que a integração das pessoas marginalizadas poderia ter em Freire. Examine a ideia, presente no comando, de que elas estariam fora da sociedade."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto ou a referência indicada pela banca é Paulo Freire, Pedagogia do oprimido. Consulte no caderno a passagem e seus termos. Quando a pergunta envolve o conjunto de uma obra, o candidato deve considerar também o texto de leitura prévia."
+        }
+      ],
+      "choices": [],
+      "answer": "Os oprimidos já participam de uma sociedade que os coloca em posição subordinada. A tarefa é transformar essa relação.",
+      "page": 9,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2017.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2016-12-14",
+        "edition": 2017,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "01",
+        "sourcePage": 9,
+        "printedPage": 3,
+        "topic": "Quem está à margem pertence à sociedade?",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Quem está à margem pertence à sociedade? Explique o sentido que a integração das pessoas marginalizadas poderia ter em Freire. Examine a ideia, presente no comando, de que elas estariam fora da sociedade.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um trabalhador explorado contribui para a produção e encontra restrições justamente dentro dessa estrutura. Propor apenas que se adapte a ela preserva a causa de sua exclusão."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A educação dialógica permite que os envolvidos nomeiem juntos o problema, confrontem explicações e articulem reflexão e ação para mudar as condições em que vivem. Isso lhes reconhece a autoria do processo de transformação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Quem está à margem pertence à sociedade?",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2017-he-arte-teatro-ia-sp-grupo-3--2",
+      "examSourceKey": "prova-unesp-2017-he-arte-teatro-ia-sp-grupo-3",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha uma técnica da última etapa de Boal entre as apresentadas na página e justifique uma ação cultural ligada à conjuntura brasileira da data da prova."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto ou a referência indicada pela banca é Augusto Boal, Teatro do oprimido e outras poéticas políticas. Consulte no caderno a passagem e seus termos. Quando a pergunta envolve o conjunto de uma obra, o candidato deve considerar também o texto de leitura prévia."
+        }
+      ],
+      "choices": [],
+      "answer": "Uma oficina de teatro-jornal pode investigar como se noticiavam as ocupações de escolas em 2016.",
+      "page": 10,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2017.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2016-12-14",
+        "edition": 2017,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "02",
+        "sourcePage": 10,
+        "printedPage": 4,
+        "topic": "Uma ação cultural com teatro-jornal",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Uma ação cultural com teatro-jornal Escolha uma técnica da última etapa de Boal entre as apresentadas na página e justifique uma ação cultural ligada à conjuntura brasileira da data da prova.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os participantes selecionam duas notícias datadas sobre a mesma ocupação, identificam de quem são as falas e encenam cada versão. Depois, repetem a leitura à luz do documento de reivindicações dos estudantes. A troca de fonte pode mudar a interpretação de um mesmo gesto."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O teatro-jornal permite comparar escolhas de título, ordem e vocabulário diante do público. A discussão final pode apontar tanto o que a notícia documenta quanto os sujeitos que ela deixou sem voz."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Uma ação cultural com teatro-jornal",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2017-he-arte-teatro-ia-sp-grupo-3--3",
+      "examSourceKey": "prova-unesp-2017-he-arte-teatro-ia-sp-grupo-3",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na passagem reproduzida, como a intervenção de Maíra se relaciona com as questões políticas e humanas da peça?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto ou a referência indicada pela banca é Gianfrancesco Guarnieri, Ponto de partida. Consulte no caderno a passagem e seus termos. Quando a pergunta envolve o conjunto de uma obra, o candidato deve considerar também o texto de leitura prévia."
+        }
+      ],
+      "choices": [],
+      "answer": "Maíra questiona a versão do suicídio e propõe investigar os interesses dos que se sentiam ameaçados por Birdo.",
+      "page": 11,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2017.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2016-12-14",
+        "edition": 2017,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "03",
+        "sourcePage": 11,
+        "printedPage": 5,
+        "topic": "O argumento de Maíra sobre a morte de Birdo",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "O argumento de Maíra sobre a morte de Birdo Na passagem reproduzida, como a intervenção de Maíra se relaciona com as questões políticas e humanas da peça?",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ela reconstitui relações que davam sentido à vida do rapaz, incluindo seu trabalho junto aos moradores. Isso põe em dúvida uma explicação que encerra o caso, embora a lembrança de seus planos, sozinha, não prove quem o matou."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao perguntar quem teria interesse em silenciá-lo, Maíra devolve à comunidade o direito de procurar a verdade. O medo de confrontar os poderosos aparece como obstáculo coletivo a essa investigação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "O argumento de Maíra sobre a morte de Birdo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2017-he-arte-teatro-ia-sp-grupo-3--4",
+      "examSourceKey": "prova-unesp-2017-he-arte-teatro-ia-sp-grupo-3",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione o conflito de Ponto de partida ao contexto brasileiro em que Guarnieri escreveu a peça."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto ou a referência indicada pela banca é Gianfrancesco Guarnieri, Ponto de partida. Consulte no caderno a passagem e seus termos. Quando a pergunta envolve o conjunto de uma obra, o candidato deve considerar também o texto de leitura prévia."
+        }
+      ],
+      "choices": [],
+      "answer": "A obra de 1976 dialoga com a ditadura e a falsa versão oficial de suicídio para a morte de Vladimir Herzog em 1975.",
+      "page": 12,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2017.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2016-12-14",
+        "edition": 2017,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "04",
+        "sourcePage": 12,
+        "printedPage": 6,
+        "topic": "O tempo da escrita de Ponto de partida",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "O tempo da escrita de Ponto de partida Relacione o conflito de Ponto de partida ao contexto brasileiro em que Guarnieri escreveu a peça.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O jornalista morreu sob custódia da repressão. Na peça, a tentativa de definir a morte de Birdo por decreto põe em cena mecanismo semelhante. O poder alcança tanto os corpos quanto as condições em que a comunidade pode saber o que ocorreu."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ambientação distante do Brasil contemporâneo dá ao público espaço para fazer essa associação sob censura. A correspondência histórica se sustenta pelo conflito em torno da verdade, sem exigir uma identidade exata entre cada personagem e uma pessoa real."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "O tempo da escrita de Ponto de partida",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2017-he-arte-teatro-ia-sp-grupo-3--5",
+      "examSourceKey": "prova-unesp-2017-he-arte-teatro-ia-sp-grupo-3",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considerando o balanço do grupo feito por Campos na passagem indicada, discuta a importância do Teatro de Arena no Brasil."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto ou a referência indicada pela banca é Cláudia de Arruda Campos, Zumbi, Tiradentes e outras histórias contadas pelo Teatro de Arena de São Paulo. Consulte no caderno a passagem e seus termos. Quando a pergunta envolve o conjunto de uma obra, o candidato deve considerar também o texto de leitura prévia."
+        }
+      ],
+      "choices": [],
+      "answer": "O grupo criou condições para uma dramaturgia brasileira contemporânea e para um encontro próximo entre elenco e público.",
+      "page": 13,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2017.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2016-12-14",
+        "edition": 2017,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "05",
+        "sourcePage": 13,
+        "printedPage": 7,
+        "topic": "O Arena e sua relação com a cidade",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "O Arena e sua relação com a cidade Considerando o balanço do grupo feito por Campos na passagem indicada, discuta a importância do Teatro de Arena no Brasil.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A sala pequena e o palco cercado pelos espectadores favoreciam o trabalho do ator e dispensavam parte do aparato cenográfico. O repertório sobre trabalho, greve e conflitos de classe aproximava a experiência do público das questões encenadas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Mais tarde, nos musicais históricos, os atores também narravam e comentavam a ação. As mudanças no bairro rememoradas por Campos ajudam a entender que essa pesquisa dependia de encontros entre artistas, estudantes e espectadores em lugares concretos da cidade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "O Arena e sua relação com a cidade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2017-he-arte-teatro-ia-sp-grupo-3--6",
+      "examSourceKey": "prova-unesp-2017-he-arte-teatro-ia-sp-grupo-3",
+      "number": 6,
+      "code": "06",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Reconstrua o processo histórico que Campos associa à semiclandestinidade do Teatro de Arena."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto ou a referência indicada pela banca é Cláudia de Arruda Campos, Zumbi, Tiradentes e outras histórias contadas pelo Teatro de Arena de São Paulo. Consulte no caderno a passagem e seus termos. Quando a pergunta envolve o conjunto de uma obra, o candidato deve considerar também o texto de leitura prévia."
+        }
+      ],
+      "choices": [],
+      "answer": "O estreitamento dos espaços de atuação pública durante a ditadura atingiu o repertório, os integrantes e os interlocutores do grupo.",
+      "page": 14,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2017.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2016-12-14",
+        "edition": 2017,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "06",
+        "sourcePage": 14,
+        "printedPage": 8,
+        "topic": "Por que o Arena passou à semiclandestinidade?",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Por que o Arena passou à semiclandestinidade? Reconstrua o processo histórico que Campos associa à semiclandestinidade do Teatro de Arena.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O endurecimento posterior ao AI-5 aumentou os obstáculos para expor conflitos políticos no palco. A censura às apresentações e a perseguição aos artistas dificultavam tanto o contato regular com a plateia quanto a manutenção de um grupo estável."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Experiências como o teatro-jornal buscavam públicos e circuitos menores. Em 1971, a prisão de Boal, seguida de seu exílio, atingiu diretamente o grupo. A palavra semiclandestinidade dá conta de uma atuação progressivamente constrangida, anterior à dissolução da experiência coletiva."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Por que o Arena passou à semiclandestinidade?",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

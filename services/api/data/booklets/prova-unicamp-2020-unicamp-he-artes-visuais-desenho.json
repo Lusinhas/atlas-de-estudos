@@ -1,0 +1,152 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2020-unicamp-he-artes-visuais-desenho",
+    "institutionSlug": "unicamp",
+    "year": 2020,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Visuais – Desenho",
+    "kind": "vestibular",
+    "title": "Unicamp · 2020 · Habilidades específicas · Artes Visuais – Desenho",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/01/ARTES-VISUAIS_Desenho.pdf",
+    "answerUrl": null,
+    "questionCount": 2,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2020-unicamp-he-artes-visuais-desenho",
+      "label": "Habilidades específicas · Artes Visuais – Desenho",
+      "aliases": [],
+      "wholeOnly": false,
+      "pageCount": 3,
+      "totalOriginal": 2,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2020/",
+      "questionCount": 2
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2020-unicamp-he-artes-visuais-desenho--1",
+      "examSourceKey": "prova-unicamp-2020-unicamp-he-artes-visuais-desenho",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir do objeto entregue, faça em A3 uma representação expressiva e abstrata. Você pode observar a peça inteira ou isolar uma parte e trabalhar com grafite e lápis de cor."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Observar uma pedra e abstrair A partir do objeto entregue, faça em A3 uma representação expressiva e abstrata. Você pode observar a peça inteira ou isolar uma parte e trabalhar com grafite e lápis de cor.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/01/ARTES-VISUAIS_Desenho.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2020/",
+        "originalLabel": "1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Observar uma pedra e abstrair",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha o encontro entre uma aresta e uma mancha de cor da pedra. Amplie esse encontro até ele ocupar boa parte da folha. Repita com grafite as direções das fissuras, deixando que os espaços mais claros integrem a composição. O resultado já não precisa reproduzir a silhueta da pedra inteira, mas seu desenho ainda nasce de uma observação identificável."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2020-unicamp-he-artes-visuais-desenho--2",
+      "examSourceKey": "prova-unicamp-2020-unicamp-he-artes-visuais-desenho",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Reinterprete a afirmação de que uma pedra pode ser mais do que apenas uma pedra. Faça uma composição com recorte, colagem ou montagem, usando papel, lápis e fita adesiva."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Da pedra à montagem Reinterprete a afirmação de que uma pedra pode ser mais do que apenas uma pedra. Faça uma composição com recorte, colagem ou montagem, usando papel, lápis e fita adesiva.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/01/ARTES-VISUAIS_Desenho.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2020/",
+        "originalLabel": "2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Da pedra à montagem",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Recorte papéis como camadas de uma formação geológica. Dobre uma faixa para que se projete e lance sombra sobre a camada seguinte. A sequência pode ser lida ao mesmo tempo como corte de uma rocha e como registro da passagem do tempo. Deixe uma junta de fita visível como parte da montagem em vez de esconder todas as ligações."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

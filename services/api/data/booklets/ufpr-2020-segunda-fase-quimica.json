@@ -1,0 +1,1122 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2020-segunda-fase-quimica",
+    "institutionSlug": "ufpr",
+    "year": 2020,
+    "phase": "2ª fase",
+    "booklet": "Química",
+    "kind": "vestibular",
+    "title": "UFPR · 2020 · 2ª fase · Química",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf",
+    "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=10",
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+      "totalOriginal": 7,
+      "originalQuestionCount": 7,
+      "pageCount": 7,
+      "sourceSha256": "8350b7b4d127b84642c036177d8ff753700db38ab1f1fd64f4508cb7d80da248",
+      "questionCount": 7,
+      "includedNumbers": [1, 2, 3, 4, 5, 6, 7]
+    },
+    "questionCount": 7
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-quimica--1",
+      "examSourceKey": "ufpr-2020-segunda-fase-quimica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Poluentes atmosféricos participam de reações que produzem ozônio ao nível do solo. Outra reação do dióxido de nitrogênio com água e oxigênio forma ácido nítrico."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A que problema ambiental contribui a formação desse ácido?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que classe de materiais de um automóvel pode ser danificada pelo ozônio?"
+                }
+              ]
+            },
+            {
+              "label": "c",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual é a importância do ozônio na estratosfera?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Química · material da questão 1, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "Ozônio em diferentes camadas da atmosfera Poluentes atmosféricos participam de reações que produzem ozônio ao nível do solo. Outra reação do dióxido de nitrogênio com água e oxigênio forma ácido nítrico. A que problema ambiental contribui a formação desse ácido? Que classe de materiais de um automóvel pode ser danificada pelo ozônio? Qual é a importância do ozônio na estratosfera?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=10",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ozônio em diferentes camadas da atmosfera",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Ao se incorporar à água das nuvens, o ácido contribui para a precipitação ácida."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O ozônio pode degradar polímeros, como a borracha dos pneus, alterando suas cadeias e favorecendo rachaduras."
+              }
+            ]
+          },
+          {
+            "label": "c",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na estratosfera, o ozônio absorve parte da radiação ultravioleta solar, reduzindo a intensidade que atinge a superfície. Seu efeito depende da altitude em que está presente."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=10",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-quimica--2",
+      "examSourceKey": "ufpr-2020-segunda-fase-quimica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use os valores fornecidos na prova: no ar monitorado há 0,06 ppm em massa de NO₂, com densidade do ar igual a 1,2 × 10⁻³ g/L. A fotodissociação de uma molécula de NO₂ libera um átomo de oxigênio, que pode originar uma molécula de O₃."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a massa molar do NO₂, com N = 14 e O = 16."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a concentração inicial de NO₂ em mol/L."
+                }
+              ]
+            },
+            {
+              "label": "c",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual a concentração de O₃ formada com 50% de rendimento na primeira etapa e 100% na segunda?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Química · material da questão 2, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "Do ppm à quantidade de matéria Use os valores fornecidos na prova: no ar monitorado há 0,06 ppm em massa de NO₂, com densidade do ar igual a 1,2 × 10⁻³ g/L. A fotodissociação de uma molécula de NO₂ libera um átomo de oxigênio, que pode originar uma molécula de O₃. Calcule a massa molar do NO₂, com N = 14 e O = 16. Calcule a concentração inicial de NO₂ em mol/L. Qual a concentração de O₃ formada com 50% de rendimento na primeira etapa e 100% na segunda?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=10",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Do ppm à quantidade de matéria",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A contribuição do nitrogênio é 14 e a dos dois oxigênios é 32; a soma é 46 g/mol."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Uma parte por milhão em massa equivale à fração 10⁻⁶. Em um litro, a massa do gás é 0,06 × 10⁻⁶ × 1,2 × 10⁻³ = 7,2 × 10⁻¹¹ g. Dividindo por 46, obtemos cerca de 1,57 × 10⁻¹² mol/L."
+              }
+            ]
+          },
+          {
+            "label": "c",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A proporção teórica entre NO₂ consumido e O₃ formado é 1:1. Com os rendimentos indicados, metade do valor inicial dá aproximadamente 7,8 × 10⁻¹³ mol/L."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=10",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-quimica--3",
+      "examSourceKey": "ufpr-2020-segunda-fase-quimica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O caderno compara a oxidação do magnésio e a formação de CO₂ pelos dados termoquímicos 2 Mg + O₂ → 2 MgO (−1.200 kJ) e C + O₂ → CO₂ (−400 kJ)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indique os sentidos em que somar as equações para eliminar O₂ e obter CO₂ entre os reagentes."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Escreva a equação global."
+                }
+              ]
+            },
+            {
+              "label": "c",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine a variação de entalpia."
+                }
+              ]
+            },
+            {
+              "label": "d",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Classifique a transformação."
+                }
+              ]
+            },
+            {
+              "label": "e",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Compare o módulo da energia liberada por essa transformação e pela oxidação por O₂."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Química · material da questão 3, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "Lei de Hess e compatibilidade de extintores O caderno compara a oxidação do magnésio e a formação de CO₂ pelos dados termoquímicos 2 Mg + O₂ → 2 MgO (−1.200 kJ) e C + O₂ → CO₂ (−400 kJ). Indique os sentidos em que somar as equações para eliminar O₂ e obter CO₂ entre os reagentes. Escreva a equação global. Determine a variação de entalpia. Classifique a transformação. Compare o módulo da energia liberada por essa transformação e pela oxidação por O₂.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=10",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Lei de Hess e compatibilidade de extintores",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Mantenha a primeira equação e inverta a segunda. A inversão troca também o sinal de sua entalpia."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Somar as equações cancela O₂ nos dois lados e deixa 2 Mg + CO₂ → 2 MgO + C."
+              }
+            ]
+          },
+          {
+            "label": "c",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A soma algébrica é −1.200 + 400 = −800 kJ para a equação escrita."
+              }
+            ]
+          },
+          {
+            "label": "d",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O sinal negativo indica liberação de energia, portanto processo exotérmico. Esse é o fundamento da advertência da questão sobre a inadequação de CO₂ nesse tipo de incêndio."
+              }
+            ]
+          },
+          {
+            "label": "e",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Para a mesma quantidade de magnésio nas equações, a reação com O₂ libera mais energia: 1.200 kJ contra 800 kJ."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=10",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-quimica--4",
+      "examSourceKey": "ufpr-2020-segunda-fase-quimica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Consulte as estruturas da análise forense representadas na página 5. O composto inicial tem massa molar 303 g/mol e a proporção entre ele e o produto volátil é 1:1."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique e classifique a função nitrogenada do composto inicial."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quais funções oxigenadas aparecem no produto I?"
+                }
+              ]
+            },
+            {
+              "label": "c",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Nomeie o produto volátil."
+                }
+              ]
+            },
+            {
+              "label": "d",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine sua fórmula e massa molar."
+                }
+              ]
+            },
+            {
+              "label": "e",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que massa dessa substância corresponde à conversão total de 0,152 g do composto inicial puro?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Química · material da questão 4, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        }
+      ],
+      "searchText": "Grupos funcionais em uma identificação forense Consulte as estruturas da análise forense representadas na página 5. O composto inicial tem massa molar 303 g/mol e a proporção entre ele e o produto volátil é 1:1. Identifique e classifique a função nitrogenada do composto inicial. Quais funções oxigenadas aparecem no produto I? Nomeie o produto volátil. Determine sua fórmula e massa molar. Que massa dessa substância corresponde à conversão total de 0,152 g do composto inicial puro?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": true,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=10",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Grupos funcionais em uma identificação forense",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O nitrogênio participa de uma amina terciária, pois está ligado a três carbonos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No produto I reconhecem-se a hidroxila alcoólica e o grupo éster."
+              }
+            ]
+          },
+          {
+            "label": "c",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O produto volátil é o benzoato de metila."
+              }
+            ]
+          },
+          {
+            "label": "d",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Sua fórmula é C₈H₈O₂. A massa molar é 8 × 12 + 8 × 1 + 2 × 16 = 136 g/mol."
+              }
+            ]
+          },
+          {
+            "label": "e",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A quantidade inicial é 0,152/303 mol. Pela proporção 1:1, a massa correspondente é (0,152/303) × 136 ≈ 0,0682 g."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=10",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-quimica--5",
+      "examSourceKey": "ufpr-2020-segunda-fase-quimica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A desidratação do álcool cíclico representado na página 5 pode formar os alquenos 2 e 3."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Nomeie o álcool usando a posição da hidroxila como referência."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que tipo de isomeria plana distingue os dois produtos?"
+                }
+              ]
+            },
+            {
+              "label": "c",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual produto predomina e como sua estrutura explica a preferência?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Química · material da questão 5, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        },
+        {
+          "type": "source",
+          "text": "Química · material da questão 5, página 6 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf#page=6",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 6
+        }
+      ],
+      "searchText": "Produtos de uma eliminação em um ciclo A desidratação do álcool cíclico representado na página 5 pode formar os alquenos 2 e 3. Nomeie o álcool usando a posição da hidroxila como referência. Que tipo de isomeria plana distingue os dois produtos? Qual produto predomina e como sua estrutura explica a preferência?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [5, 6],
+        "sourceMaterialRequired": true,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=10",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Produtos de uma eliminação em um ciclo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Numere o anel de seis carbonos a partir do que leva o grupo OH. A metila está no carbono vizinho: 2-metilcicloexan-1-ol."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os produtos têm o mesmo esqueleto e a mesma função; a dupla ligação aparece em posições diferentes. Trata-se de isomeria de posição."
+              }
+            ]
+          },
+          {
+            "label": "c",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O produto 2 tem a dupla ligação mais substituída por grupos carbônicos. Essa distribuição estabiliza o alqueno e explica sua formação preferencial nas condições consideradas."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=10",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 7
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-quimica--6",
+      "examSourceKey": "ufpr-2020-segunda-fase-quimica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na figura do guaiacol, o rótulo 1 indica a hidroxila, 2 o anel aromático, 3 o oxigênio do éter e 4 a metila. Considere como muda a distribuição das moléculas nas misturas de água e etanol."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que região faz a ligação de hidrogênio com a água na mistura a 45%?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quais regiões são hidrofóbicas?"
+                }
+              ]
+            },
+            {
+              "label": "c",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que interação entre as partes apolares também favorece a afinidade com o etanol?"
+                }
+              ]
+            },
+            {
+              "label": "d",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dê seu nome específico."
+                }
+              ]
+            },
+            {
+              "label": "e",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Esquematize a orientação de moléculas de etanol ao redor do guaiacol na mistura acima de 59%."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Química · material da questão 6, página 6 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf#page=6",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 6
+        }
+      ],
+      "searchText": "Interações entre água, etanol e guaiacol Na figura do guaiacol, o rótulo 1 indica a hidroxila, 2 o anel aromático, 3 o oxigênio do éter e 4 a metila. Considere como muda a distribuição das moléculas nas misturas de água e etanol. Que região faz a ligação de hidrogênio com a água na mistura a 45%? Quais regiões são hidrofóbicas? Que interação entre as partes apolares também favorece a afinidade com o etanol? Dê seu nome específico. Esquematize a orientação de moléculas de etanol ao redor do guaiacol na mistura acima de 59%.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": true,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=10",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Interações entre água, etanol e guaiacol",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A região 1, hidroxila fenólica, estabelece ligação de hidrogênio com a água."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O anel (2) e o grupo metila (4) são as regiões apolares destacadas."
+              }
+            ]
+          },
+          {
+            "label": "c",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As superfícies hidrocarbonadas também se atraem pela polarização temporária das nuvens eletrônicas e pela indução de dipolos vizinhos."
+              }
+            ]
+          },
+          {
+            "label": "d",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Essa contribuição é chamada de força de dispersão de London."
+              }
+            ]
+          },
+          {
+            "label": "e",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No esquema represente grupos OH do etanol voltados para os sítios de ligação de hidrogênio do guaiacol e as extremidades hidrocarbonadas do etanol próximas ao anel ou à metila. Assim ficam visíveis as duas contribuições."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=10",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 8
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-quimica--7",
+      "examSourceKey": "ufpr-2020-segunda-fase-quimica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um resíduo contém CaF₂, antraceno, ácido cítrico e ácido palmítico. Segundo os dados da prova, só o ácido cítrico é solúvel em água; em etanol, apenas o CaF₂ é insolúvel. Primeiro filtra-se o resíduo após tratar com água: a fração 1 é o sólido e a 2 o filtrado. Trata-se a fração 1 com etanol e filtra-se novamente, obtendo o sólido 3 e o filtrado 4."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quais componentes ficam em 1?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual fica em 3?"
+                }
+              ]
+            },
+            {
+              "label": "c",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que componentes do resíduo continuam juntos e onde? Justifique."
+                }
+              ]
+            },
+            {
+              "label": "d",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Como recuperar o etanol presente em 4?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Química · material da questão 7, página 7 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf#page=7",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 7
+        }
+      ],
+      "searchText": "Como acompanhar as frações de uma separação Um resíduo contém CaF₂, antraceno, ácido cítrico e ácido palmítico. Segundo os dados da prova, só o ácido cítrico é solúvel em água; em etanol, apenas o CaF₂ é insolúvel. Primeiro filtra-se o resíduo após tratar com água: a fração 1 é o sólido e a 2 o filtrado. Trata-se a fração 1 com etanol e filtra-se novamente, obtendo o sólido 3 e o filtrado 4. Quais componentes ficam em 1? Qual fica em 3? Que componentes do resíduo continuam juntos e onde? Justifique. Como recuperar o etanol presente em 4?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/quimica.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [7],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=10",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Como acompanhar as frações de uma separação",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A água leva o ácido cítrico ao filtrado. CaF₂, antraceno e ácido palmítico permanecem na fração 1."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Entre esses três, o etanol deixa apenas o fluoreto de cálcio no sólido 3."
+              }
+            ]
+          },
+          {
+            "label": "c",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Antraceno e ácido palmítico permanecem juntos na fração 4 porque ambos passaram ao etanol."
+              }
+            ]
+          },
+          {
+            "label": "d",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A destilação simples permite vaporizar, condensar e recolher o etanol, que tem ponto de ebulição muito inferior ao dos solutos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=10",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 9
+      }
+    }
+  ]
+}

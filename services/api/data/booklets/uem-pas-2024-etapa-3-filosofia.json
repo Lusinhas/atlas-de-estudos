@@ -1,0 +1,146 @@
+{
+  "exam": {
+    "sourceKey": "uem-pas-2024-etapa-3-filosofia",
+    "institutionSlug": "uem",
+    "year": 2024,
+    "phase": "Etapa 3",
+    "booklet": "Etapa 3 · Filosofia · Gabarito 1",
+    "title": "PAS-UEM 2024 · Etapa 3 · Filosofia · Gabarito 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/pas24/E3.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/pas24/gabdef.pdf",
+    "questionCount": 1,
+    "metadata": {
+      "totalOriginal": 5,
+      "originalQuestionCount": 5,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito Definitivo",
+      "sourceIndexUrl": "https://cvu.uem.br/provas-gabaritos.html",
+      "sourceSha256": "15ea3aa1bd5270fadefe1165254779b84615dd0520f8756c6cc2c16f00dbabed",
+      "includedNumbers": [
+        31
+      ],
+      "candidateQuestionCount": 40,
+      "sectionSize": 5,
+      "sectionSubject": "Filosofia"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-pas-2024-etapa-3-filosofia--31",
+      "examSourceKey": "uem-pas-2024-etapa-3-filosofia",
+      "number": 31,
+      "code": "31",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 24,
+      "sourceUrl": "https://www.vestibular.uem.br/provas/pas24/E3.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Sobre a filosofia de Descartes e a sua prova da existência de Deus, assinale o que for correto. A prova da existência de Deus é conhecida como argumento cosmológico. Descartes parte da premissa de que todas as coisas da natureza, assim como o cosmos inteiro, devem a sua existência a uma causa única e necessária, que é a ação criadora de Deus. Descartes classifica os vários gêneros de pensamento em ideias, afecções e juízos. As ideias se classificam em adventícias, fictícias e inatas. Destas, somente as ideias inatas são concebidas clara e distintamente. A filosofia de Descartes caracteriza-se pela tríplice divisão da substância: a res cogitans infinita (Deus), a res cogitans finita (o homem) e a res extensa (os corpos). Somente a existência da res cogitans infinita pode ser demonstrada e plenamente conhecida. Para a prova da existência de Deus o argumento de Descartes faz uso do princípio de causalidade e correspondência, segundo o qual deve haver pelo menos tanta realidade na causa eficiente e total quanto há no efeito, pois a realidade objetiva no efeito só pode ter sua origem na causa correspondente. A ideia de Deus é a ideia de um ser perfeito; é a essência de uma substância infinita, eterna, imutável, onisciente, onipotente e criadora de todas as coisas, portanto é uma ideia inata, pois é clara e distinta.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A grade associa a classificação dos pensamentos e das ideias (02) ao argumento causal que exige causa adequada à realidade representada na ideia (08). A ideia de um ser infinito e perfeito é tratada como inata no argumento cartesiano (16)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O 01 não reconstrói o caminho específico da demonstração cartesiana a partir da ideia de Deus. O 04 erra ao sustentar que apenas a existência divina poderia ser conhecida, desconsiderando a certeza do sujeito pensante."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 02 + 08 + 16 = 26."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Definitivo",
+        "sourceUrl": "https://www.vestibular.uem.br/provas/pas24/gabdef.pdf",
+        "sourcePage": 4
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Sobre a filosofia de Descartes e a sua prova da existência de Deus, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A prova da existência de Deus é conhecida como argumento cosmológico. Descartes parte da premissa de que todas as coisas da natureza, assim como o cosmos inteiro, devem a sua existência a uma causa única e necessária, que é a ação criadora de Deus."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Descartes classifica os vários gêneros de pensamento em ideias, afecções e juízos. As ideias se classificam em adventícias, fictícias e inatas. Destas, somente as ideias inatas são concebidas clara e distintamente."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A filosofia de Descartes caracteriza-se pela tríplice divisão da substância: a res cogitans infinita (Deus), a res cogitans finita (o homem) e a res extensa (os corpos). Somente a existência da res cogitans infinita pode ser demonstrada e plenamente conhecida."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para a prova da existência de Deus o argumento de Descartes faz uso do princípio de causalidade e correspondência, segundo o qual deve haver pelo menos tanta realidade na causa eficiente e total quanto há no efeito, pois a realidade objetiva no efeito só pode ter sua origem na causa correspondente."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A ideia de Deus é a ideia de um ser perfeito; é a essência de uma substância infinita, eterna, imutável, onisciente, onipotente e criadora de todas as coisas, portanto é uma ideia inata, pois é clara e distinta."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "26 (02 + 08 + 16)."
+    }
+  ]
+}

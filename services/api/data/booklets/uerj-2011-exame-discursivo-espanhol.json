@@ -1,0 +1,854 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2011-exame-discursivo-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2011,
+    "phase": "2ª fase",
+    "booklet": "Espanhol",
+    "title": "UERJ 2011 · Exame Discursivo · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf",
+    "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+      "coverage": "Questões 01–10 da prova específica de Espanhol (integral).",
+      "sectionPages": [3, 10],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2011-discursivo-espanhol-01",
+      "examSourceKey": "uerj-2011-exame-discursivo-espanhol",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que duas atitudes iniciais o texto associa a um consumidor que procura agir de maneira ecológica?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Eric Wilson, texto de La Nación sobre moda verde e publicidade. Caderno oficial, página 3.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 1 e trechos destacados, página 4.",
+          "provider": "UERJ",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "Duas escolhas de consumo Que duas atitudes iniciais o texto associa a um consumidor que procura agir de maneira ecológica?",
+      "answer": "Comprar roupas apresentadas como ecológicas e usar sacolas reutilizáveis.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Duas escolhas de consumo",
+        "originalNumber": 1,
+        "edition": 2011,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas escolhas de consumo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A introdução parte de escolhas correntes do comprador antes de examinar o alcance real dos rótulos verdes."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-espanhol-02",
+      "examSourceKey": "uerj-2011-exame-discursivo-espanhol",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Resuma numa frase o argumento sobre marketing verde. Transcreva uma marca de ironia em espanhol."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Eric Wilson, texto de La Nación sobre moda verde e publicidade. Caderno oficial, página 3.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 4.",
+          "provider": "UERJ",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "O ponto de vista e sua ironia Resuma numa frase o argumento sobre marketing verde. Transcreva uma marca de ironia em espanhol.",
+      "answer": "Uma etiqueta ecológica não garante que toda a produção seja ambientalmente responsável. A interpelação “¡oh, cínicos!” é um exemplo de ironia.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O ponto de vista e sua ironia",
+        "originalNumber": 2,
+        "edition": 2011,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O ponto de vista e sua ironia",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A linguagem irônica cria distância em relação às promessas comerciais, em vez de endossá-las."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-espanhol-03",
+      "examSourceKey": "uerj-2011-exame-discursivo-espanhol",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique três designações dadas à roupa ecológica e uma característica atribuída a ela."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Eric Wilson, texto de La Nación sobre moda verde e publicidade. Caderno oficial, página 3.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "Nomes para a moda verde Indique três designações dadas à roupa ecológica e uma característica atribuída a ela.",
+      "answer": "Roupa ecológica, roupa sensível ao meio ambiente e roupa para a natureza. Alega-se que seja feita de matéria-prima ecológica.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Nomes para a moda verde",
+        "originalNumber": 3,
+        "edition": 2011,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Nomes para a moda verde",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Observe que os diferentes nomes se referem ao mesmo tipo de apelo ambiental; a matéria-prima é um dos critérios evocados."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-espanhol-04",
+      "examSourceKey": "uerj-2011-exame-discursivo-espanhol",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que medida cabe às instituições que regulam o mercado e que atitude se recomenda ao consumidor?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Eric Wilson, texto de La Nación sobre moda verde e publicidade. Caderno oficial, página 3.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "Rótulos e responsabilidades Que medida cabe às instituições que regulam o mercado e que atitude se recomenda ao consumidor?",
+      "answer": "Rever os critérios para anunciar algo como verde. Ao consumidor cabe examinar a promessa e decidir com discernimento.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Rótulos e responsabilidades",
+        "originalNumber": 4,
+        "edition": 2011,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Rótulos e responsabilidades",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A regulação recai sobre o que pode ser anunciado; a escolha individual diz respeito à avaliação das informações disponíveis."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-espanhol-05",
+      "examSourceKey": "uerj-2011-exame-discursivo-espanhol",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que o comprador tem dificuldade para avaliar a roupa? Cite duas questões que precisam ser pesadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Eric Wilson, texto de La Nación sobre moda verde e publicidade. Caderno oficial, página 3.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 5 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "O comprador e a incerteza Por que o comprador tem dificuldade para avaliar a roupa? Cite duas questões que precisam ser pesadas.",
+      "answer": "Pode ser difícil confirmar que a peça é ecológica. É preciso considerar, por exemplo, a origem da matéria-prima e o custo ambiental do transporte.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O comprador e a incerteza",
+        "originalNumber": 5,
+        "edition": 2011,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O comprador e a incerteza",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A avaliação não termina no tecido: fabricação, envio e cuidados exigidos ao longo do uso podem produzir impactos diferentes."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-espanhol-06",
+      "examSourceKey": "uerj-2011-exame-discursivo-espanhol",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como os exemplos de bambu e cânhamo mostram os limites do rótulo ecológico?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Eric Wilson, texto de La Nación sobre moda verde e publicidade. Caderno oficial, página 3.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "Os exemplos de fibras Como os exemplos de bambu e cânhamo mostram os limites do rótulo ecológico?",
+      "answer": "Podem ser cultivados sem pesticidas, mas o processamento para amaciar a fibra pode recorrer a tratamentos poluentes.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Os exemplos de fibras",
+        "originalNumber": 6,
+        "edition": 2011,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Os exemplos de fibras",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um ponto positivo na etapa agrícola não torna automaticamente benéfico o ciclo completo do produto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-espanhol-07",
+      "examSourceKey": "uerj-2011-exame-discursivo-espanhol",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que conclusão se oferece ao consumidor e por que a autora citada pode sustentá-la?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Eric Wilson, texto de La Nación sobre moda verde e publicidade. Caderno oficial, página 3.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 7.",
+          "provider": "UERJ",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "A autoridade de Leslie Hoffman Que conclusão se oferece ao consumidor e por que a autora citada pode sustentá-la?",
+      "answer": "É difícil encontrar um produto inteiramente isento de impacto. Hoffman trabalha com desenvolvimento e tecnologia sustentáveis, o que fundamenta sua autoridade no tema.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A autoridade de Leslie Hoffman",
+        "originalNumber": 7,
+        "edition": 2011,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A autoridade de Leslie Hoffman",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A fala especializada reforça a necessidade de escolhas informadas, em vez da crença em um rótulo absoluto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-espanhol-08",
+      "examSourceKey": "uerj-2011-exame-discursivo-espanhol",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique quatro imagens pelas quais a peça associa decoração de Natal e cuidado ambiental."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Cartaz ambiental Reducir para compartir. Caderno oficial, página 8.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 9.",
+          "provider": "UERJ",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=9",
+          "page": 9
+        }
+      ],
+      "searchText": "Um cartaz de Natal Identifique quatro imagens pelas quais a peça associa decoração de Natal e cuidado ambiental.",
+      "answer": "Entre os enfeites estão os três Rs, o símbolo de reciclagem, o planeta Terra e a indicação de um ponto de coleta (“punto limpio”).",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 9,
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Um cartaz de Natal",
+        "originalNumber": 8,
+        "edition": 2011,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourceSupportPages": [8],
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Um cartaz de Natal",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os motivos natalinos ganham uma segunda função: são usados como suporte visual para práticas de redução e reaproveitamento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-espanhol-09",
+      "examSourceKey": "uerj-2011-exame-discursivo-espanhol",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No jogo de palavras destacado no cartaz, identifique os dois sentidos explorados."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Cartaz ambiental Reducir para compartir. Caderno oficial, página 8.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 9.",
+          "provider": "UERJ",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=9",
+          "page": 9
+        }
+      ],
+      "searchText": "Duas acepções No jogo de palavras destacado no cartaz, identifique os dois sentidos explorados.",
+      "answer": "Formar rimas e estar de acordo ou combinar.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 9,
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Duas acepções",
+        "originalNumber": 9,
+        "edition": 2011,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourceSupportPages": [8],
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas acepções",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A mesma palavra pode indicar semelhança sonora e concordância de ideias, ligando o efeito verbal à mensagem da campanha."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-espanhol-10",
+      "examSourceKey": "uerj-2011-exame-discursivo-espanhol",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que duas medidas de economia aparecem no cartaz? Transcreva em espanhol o termo associado ao desperdício e o que indica economizar."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Cartaz ambiental Reducir para compartir. Caderno oficial, página 8.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 10.",
+          "provider": "UERJ",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "Enfeites e iluminação Que duas medidas de economia aparecem no cartaz? Transcreva em espanhol o termo associado ao desperdício e o que indica economizar.",
+      "answer": "Reaproveitar enfeites antigos e moderar a iluminação de Natal. Os termos são “derroches” e “ahorrar”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 10,
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Enfeites e iluminação",
+        "originalNumber": 10,
+        "edition": 2011,
+        "sourcePage": 10,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourceSupportPages": [8],
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Enfeites e iluminação",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A oposição lexical ajuda a organizar as recomendações: conservar recursos em vez de consumir mais material ou energia sem necessidade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

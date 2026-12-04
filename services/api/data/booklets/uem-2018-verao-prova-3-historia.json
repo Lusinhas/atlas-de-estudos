@@ -1,0 +1,143 @@
+{
+  "exam": {
+    "sourceKey": "uem-2018-verao-prova-3-historia",
+    "institutionSlug": "uem",
+    "year": 2018,
+    "phase": "Prova 3",
+    "booklet": "Prova 3 - História · Gabarito 1",
+    "title": "Vestibular de Verão 2018 · Prova 3 - História · Gabarito 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/ve18/P3G1-HIS.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/ve18/gabdef.pdf",
+    "questionCount": 1,
+    "metadata": {
+      "totalOriginal": 20,
+      "originalQuestionCount": 20,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito Definitivo",
+      "sourceIndexUrl": "https://cvu.uem.br/provas-gabaritos.html",
+      "sourceSha256": "450ca8693165ac2eefc95d58beedc27077c1e8d635f383d37fd4bec2dfd3d12a",
+      "includedNumbers": [
+        4
+      ]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2018-verao-prova-3-historia--4",
+      "examSourceKey": "uem-2018-verao-prova-3-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve18/P3G1-HIS.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Entre o final da Idade Média e o início da Idade Moderna ocorreu na Europa o movimento cultural denominado “Renascimento”. Sobre esse movimento, assinale o que for correto. Em razão das grandes navegações, Portugal conheceu um grande crescimento da burguesia no século XV e, por conseguinte, teve participação importante no Renascimento, especialmente com as pinturas de Joaquim de Prés e de Doménikos Theotokópoulos, conhecido como “O Grego”. Pensadores humanistas como Erasmo de Roterdã manifestaram seu descontentamento com a Igreja Cristã, propondo uma reforma interna, isto é, sem romper com a instituição. O Renascimento questionou o monopólio da explicação do mundo natural por parte da Igreja. Aos poucos, o método experimental foi se tornando o principal meio de se alcançar o conhecimento científico. Na pintura, o Renascimento é caracterizado pelo abandono de temas religiosos, como santos, anjos e profetas; a partir de então, as imagens do cotidiano e da natureza passaram a predominar. Um dos elementos centrais do Renascimento foi o humanismo, isto é, o antropocentrismo, a valorização da vida terrena e da natureza.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Erasmo de Roterdã criticou práticas da Igreja e propôs renovação interna (02). Mudanças renascentistas contribuíram para questionar a exclusividade da explicação religiosa do mundo natural e para valorizar a investigação experimental ao longo do tempo (04). O humanismo deu destaque à ação humana, à natureza e à vida terrena (16)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O 01 associa de forma inadequada as navegações portuguesas a artistas de outros contextos, como El Greco. O 08 erra ao anunciar o abandono de temas religiosos: eles continuaram presentes em muitas obras renascentistas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 02 + 04 + 16 = 22."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Definitivo",
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve18/gabdef.pdf",
+        "sourcePage": 6
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Entre o final da Idade Média e o início da Idade Moderna ocorreu na Europa o movimento cultural denominado “Renascimento”. Sobre esse movimento, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em razão das grandes navegações, Portugal conheceu um grande crescimento da burguesia no século XV e, por conseguinte, teve participação importante no Renascimento, especialmente com as pinturas de Joaquim de Prés e de Doménikos Theotokópoulos, conhecido como “O Grego”."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Pensadores humanistas como Erasmo de Roterdã manifestaram seu descontentamento com a Igreja Cristã, propondo uma reforma interna, isto é, sem romper com a instituição."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O Renascimento questionou o monopólio da explicação do mundo natural por parte da Igreja. Aos poucos, o método experimental foi se tornando o principal meio de se alcançar o conhecimento científico."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Na pintura, o Renascimento é caracterizado pelo abandono de temas religiosos, como santos, anjos e profetas; a partir de então, as imagens do cotidiano e da natureza passaram a predominar."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Um dos elementos centrais do Renascimento foi o humanismo, isto é, o antropocentrismo, a valorização da vida terrena e da natureza."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "22 (02 + 04 + 16)."
+    }
+  ]
+}

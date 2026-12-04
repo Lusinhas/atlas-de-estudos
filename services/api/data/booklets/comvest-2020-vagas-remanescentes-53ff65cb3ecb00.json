@@ -1,0 +1,621 @@
+{
+  "exam": {
+    "sourceKey": "comvest-2020-vagas-remanescentes-53ff65cb3ecb00",
+    "institutionSlug": "unicamp",
+    "year": 2020,
+    "phase": "Vagas Remanescentes",
+    "booklet": "Ciências Humanas e Artes · Dissertativa",
+    "title": "Unicamp 2020 · Vagas Remanescentes · Ciências Humanas e Artes · Dissertativa",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/10/VR_D_CHumanas.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/11/Resposta-Esperada_CH.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "modality": "Vagas Remanescentes",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vagas-remanescentes-2020/provas-e-gabarito/",
+      "originalQuestionCount": 5,
+      "questionCount": 5,
+      "includedNumbers": [1, 2, 3, 4, 5],
+      "pageCount": 7,
+      "totalOriginal": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "comvest-2020-vagas-remanescentes-53ff65cb3ecb00--1",
+      "examSourceKey": "comvest-2020-vagas-remanescentes-53ff65cb3ecb00",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Renato Mezan compara a análise de uma amostra nas ciências naturais com a construção de um objeto de pesquisa nas humanidades. Leia o excerto no caderno."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que diferença ele identifica entre os campos e que consequência ela tem para a apresentação dos resultados?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As ciências humanas e as artes dispõem de método? Justifique."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 3 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2019/10/VR_D_CHumanas.pdf#page=3",
+          "page": 3,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "O que conta como pesquisa nas humanidades? Renato Mezan compara a análise de uma amostra nas ciências naturais com a construção de um objeto de pesquisa nas humanidades. Leia o excerto no caderno. Que diferença ele identifica entre os campos e que consequência ela tem para a apresentação dos resultados? As ciências humanas e as artes dispõem de método? Justifique.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/10/VR_D_CHumanas.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vagas-remanescentes-2020/provas-e-gabarito/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/11/Resposta-Esperada_CH.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O que conta como pesquisa nas humanidades?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No exemplo de Mezan, uma amostra pode representar as propriedades relevantes de outras sem que sua singularidade seja o centro do estudo. Nas humanidades interessa precisamente como características singulares se vinculam a processos gerais. O texto precisa reconstruir o contexto, discutir outras interpretações e tornar examinável esse vínculo."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Não há um único procedimento para todas as perguntas. Um historiador pode confrontar arquivos produzidos por grupos diferentes; uma pesquisadora de arte pode comparar composições e processos de circulação. Há método quando a pergunta, a seleção do material e o caminho da interpretação são explicitados e submetidos a crítica."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/11/Resposta-Esperada_CH.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2020-vagas-remanescentes-53ff65cb3ecb00--2",
+      "examSourceKey": "comvest-2020-vagas-remanescentes-53ff65cb3ecb00",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O gráfico do Atlas da Violência compara a série de homicídios por arma de fogo com uma projeção a partir de 2003, ano do Estatuto do Desarmamento."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Diga o que cada uma das linhas representa e como elas se afastam após 2003."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "À luz do gráfico, discuta o que se pode sustentar sobre o efeito da política pública."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 4 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2019/10/VR_D_CHumanas.pdf#page=4",
+          "page": 4,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "O que uma trajetória projetada permite concluir? O gráfico do Atlas da Violência compara a série de homicídios por arma de fogo com uma projeção a partir de 2003, ano do Estatuto do Desarmamento. Diga o que cada uma das linhas representa e como elas se afastam após 2003. À luz do gráfico, discuta o que se pode sustentar sobre o efeito da política pública.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/10/VR_D_CHumanas.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vagas-remanescentes-2020/provas-e-gabarito/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/11/Resposta-Esperada_CH.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O que uma trajetória projetada permite concluir?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A linha contínua registra mortes observadas; a pontilhada projeta a continuidade do ritmo anterior. Depois de 2003 o total observado ainda cresce no conjunto do período, mas menos do que o projetado. Em 2017 chega a aproximadamente 47 mil, contra uma projeção próxima de 90 mil."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em relação a esse cenário de referência, os dados são compatíveis com uma desaceleração após a medida. Seria incorreto comparar a curva observada a zero ou chamar os valores projetados de mortes registradas. Para atribuir toda a diferença à lei seria preciso controlar também outras mudanças ocorridas no período."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/11/Resposta-Esperada_CH.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2020-vagas-remanescentes-53ff65cb3ecb00--3",
+      "examSourceKey": "comvest-2020-vagas-remanescentes-53ff65cb3ecb00",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "literatura",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ferréz associa a literatura marginal à produção de grupos localizados fora dos centros que concentram os meios de legitimação cultural."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Por que a obra de Machado de Assis não se enquadra automaticamente nessa categoria, conforme o critério do texto?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que repertórios a literatura marginal produz, para além do confronto com o cânone?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 5 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2019/10/VR_D_CHumanas.pdf#page=5",
+          "page": 5,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Quem define a literatura marginal? Ferréz associa a literatura marginal à produção de grupos localizados fora dos centros que concentram os meios de legitimação cultural. Por que a obra de Machado de Assis não se enquadra automaticamente nessa categoria, conforme o critério do texto? Que repertórios a literatura marginal produz, para além do confronto com o cânone?",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/10/VR_D_CHumanas.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vagas-remanescentes-2020/provas-e-gabarito/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/11/Resposta-Esperada_CH.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quem define a literatura marginal?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A origem social e racial de um autor não basta para classificar a posição de sua obra no campo literário. Machado publicou nos principais circuitos letrados de seu tempo, participou da fundação da Academia Brasileira de Letras e passou a ocupar lugar central no cânone. Isso convive com a crítica que fez à sociedade escravista."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Quando autores das periferias elaboram narrativas sobre seus espaços, relações e formas de falar, passam também a definir os temas e os modos de narrar. Saraus e circuitos locais de publicação criam públicos e memória literária próprios, além de contestar exclusões."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/11/Resposta-Esperada_CH.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2020-vagas-remanescentes-53ff65cb3ecb00--4",
+      "examSourceKey": "comvest-2020-vagas-remanescentes-53ff65cb3ecb00",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No trecho de Do contrato social, Rousseau discute se a renúncia à liberdade pode fundamentar uma obrigação legítima."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Como o argumento permite criticar um poder despótico?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quais são as condições de um pacto legítimo nessa teoria?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 6 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2019/10/VR_D_CHumanas.pdf#page=6",
+          "page": 6,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "Obediência, força e pacto social No trecho de Do contrato social, Rousseau discute se a renúncia à liberdade pode fundamentar uma obrigação legítima. Como o argumento permite criticar um poder despótico? Quais são as condições de um pacto legítimo nessa teoria?",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/10/VR_D_CHumanas.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vagas-remanescentes-2020/provas-e-gabarito/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/11/Resposta-Esperada_CH.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Obediência, força e pacto social",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Se obedecer resulta apenas da força, a obediência dura enquanto dura a coerção. Isso não transforma o poder de um governante em direito. A renúncia unilateral de um povo à liberdade tampouco constitui uma troca legítima."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O pacto tem condições comuns para todos: cada associado se une aos demais e participa da formação do corpo político soberano. A lei legítima exprime a vontade geral, orientada ao interesse comum; obedecer-lhe é submeter-se a uma regra de cuja elaboração se participa como cidadão."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/11/Resposta-Esperada_CH.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2020-vagas-remanescentes-53ff65cb3ecb00--5",
+      "examSourceKey": "comvest-2020-vagas-remanescentes-53ff65cb3ecb00",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observe a pintura São Paulo, de Tarsila do Amaral, reproduzida no caderno e datada de 1924."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique referências artísticas presentes na composição e situe-as no modernismo."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que transformações econômicas e urbanas da época ajudam a interpretar a cidade pintada?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Comvest · texto ou imagem da questão, página 7 do caderno.",
+          "url": "https://www.comvest.unicamp.br/wp-content/uploads/2019/10/VR_D_CHumanas.pdf#page=7",
+          "page": 7,
+          "provider": "Comvest"
+        }
+      ],
+      "searchText": "A cidade modernista de Tarsila Observe a pintura São Paulo, de Tarsila do Amaral, reproduzida no caderno e datada de 1924. Identifique referências artísticas presentes na composição e situe-as no modernismo. Que transformações econômicas e urbanas da época ajudam a interpretar a cidade pintada?",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/10/VR_D_CHumanas.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vagas-remanescentes-2020/provas-e-gabarito/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/11/Resposta-Esperada_CH.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "sourceSupportPages": [7],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A cidade modernista de Tarsila",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Planos geométricos e formas simplificadas aproximam a composição de experiências cubistas. Tarsila usa esses recursos para construir uma imagem de uma cidade brasileira, combinando a experiência das vanguardas com a busca modernista por temas locais."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A riqueza ligada ao café, a industrialização e a imigração contribuíram para a expansão de São Paulo. A infraestrutura de circulação e os novos edifícios alteraram o ritmo e a paisagem urbana; a geometrização desses elementos condensa visualmente a mudança."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/11/Resposta-Esperada_CH.pdf",
+        "sourcePage": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,854 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2014-exame-discursivo-lingua-portuguesa",
+    "institutionSlug": "uerj",
+    "year": 2014,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UERJ 2014 · Exame Discursivo · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Questões 01–10 da prova específica de Língua Portuguesa e Literaturas (integral).",
+      "sectionPages": [3, 11],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2014-discursivo-lingua-portuguesa-01",
+      "examSourceKey": "uerj-2014-exame-discursivo-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare os pontos de vista nos dois trechos narrativos e aponte uma marca linguística da mudança."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Diálogo da relativa grandeza, texto I do caderno. Caderno oficial, página 3.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 1 e trechos destacados, página 4.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "Narrar de perto ou de longe Compare os pontos de vista nos dois trechos narrativos e aponte uma marca linguística da mudança.",
+      "answer": "A primeira passagem relata à distância em terceira pessoa. Na segunda, a voz se aproxima do pensamento da personagem, com formas de primeira pessoa como nós e nossas.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Narrar de perto ou de longe",
+        "originalNumber": 1,
+        "edition": 2014,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Narrar de perto ou de longe",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A alteração pronominal dá ao leitor uma percepção interna da cena em lugar da descrição mais externa."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-lingua-portuguesa-02",
+      "examSourceKey": "uerj-2014-exame-discursivo-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que recurso de linguagem exprime incerteza ou hipótese em cada uma das quatro passagens destacadas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Diálogo da relativa grandeza, texto I do caderno. Caderno oficial, página 3.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 4.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "Quatro marcas da dúvida Que recurso de linguagem exprime incerteza ou hipótese em cada uma das quatro passagens destacadas?",
+      "answer": "Na ordem: a construção era capaz de, o futuro do pretérito de continuar, o subjuntivo de dizer e a pergunta introduzida por será que.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Quatro marcas da dúvida",
+        "originalNumber": 2,
+        "edition": 2014,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Quatro marcas da dúvida",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A modalização pode aparecer no léxico, no tempo, no modo ou na forma interrogativa; é preciso identificar a marca própria de cada trecho."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-lingua-portuguesa-03",
+      "examSourceKey": "uerj-2014-exame-discursivo-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique dois diálogos nos quais Diana e Doril atribuem sentidos ou valores distintos à mesma situação e explique as divergências."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Diálogo da relativa grandeza, texto I do caderno. Caderno oficial, página 3.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "Divergir no diálogo Identifique dois diálogos nos quais Diana e Doril atribuem sentidos ou valores distintos à mesma situação e explique as divergências.",
+      "answer": "No episódio da fruta, marmelo e banana podem servir igualmente à provocação para Doril, apesar da objeção literal. Na conversa sobre o livro, um valoriza reler e guardar, o outro prefere obter um título diferente.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Divergir no diálogo",
+        "originalNumber": 3,
+        "edition": 2014,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Divergir no diálogo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Localize no texto as falas de cada episódio. O desacordo pode envolver a categorização do objeto ou o uso que cada personagem valoriza."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-lingua-portuguesa-04",
+      "examSourceKey": "uerj-2014-exame-discursivo-lingua-portuguesa",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que registros de língua aparecem nas duas construções pronominais destacadas? Reescreva cada uma empregando a forma do outro registro."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Diálogo da relativa grandeza, texto I do caderno. Caderno oficial, página 3.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "Pronomes entre escrita e fala Que registros de língua aparecem nas duas construções pronominais destacadas? Reescreva cada uma empregando a forma do outro registro.",
+      "answer": "O pronome oblíquo o segue a norma escrita; elas como objeto é uso informal. As substituições pedidas produzem “Soprou ele de leve” e “Será que quem as manda”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Pronomes entre escrita e fala",
+        "originalNumber": 4,
+        "edition": 2014,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Pronomes entre escrita e fala",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A posição sintática continua a de complemento. É a seleção entre forma reta e oblíqua que muda o registro."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-lingua-portuguesa-05",
+      "examSourceKey": "uerj-2014-exame-discursivo-lingua-portuguesa",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique duas palavras ou expressões que localizam a cena do texto II. Qual dos fragmentos propostos corresponde à ideia destacada e que palavra a sustenta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Diálogo da relativa grandeza e poema de Ferreira Gullar, texto II. Caderno oficial, páginas 3 e 6.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 5 e trechos destacados, página 7.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "Palavras do poema e pistas de contexto Identifique duas palavras ou expressões que localizam a cena do texto II. Qual dos fragmentos propostos corresponde à ideia destacada e que palavra a sustenta?",
+      "answer": "Entre as pistas estão “verbete” e “dicionário”. Trata-se do fragmento II, com a palavra “insuspeitado”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Palavras do poema e pistas de contexto",
+        "originalNumber": 5,
+        "edition": 2014,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3, 6],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Palavras do poema e pistas de contexto",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As pistas situam a experiência de leitura do verbete e ajudam a reconhecer a surpresa diante da presença descoberta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-lingua-portuguesa-06",
+      "examSourceKey": "uerj-2014-exame-discursivo-lingua-portuguesa",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Transcreva em cada texto um detalhe diminuto do animal. Que título remete explicitamente à relatividade da grandeza e por quê?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Diálogo da relativa grandeza e poema de Ferreira Gullar, texto II. Caderno oficial, páginas 3 e 6.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 8.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=8",
+          "page": 8
+        }
+      ],
+      "searchText": "A escala dos seres Transcreva em cada texto um detalhe diminuto do animal. Que título remete explicitamente à relatividade da grandeza e por quê?",
+      "answer": "No texto I, “o leve pulsar de fole do pescoço”; no II, “com suas muitas perninhas quase invisíveis”. O título é Diálogo da relativa grandeza: a força de Doril se mede pela comparação com a fragilidade do louva-a-deus.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 8,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "A escala dos seres",
+        "originalNumber": 6,
+        "edition": 2014,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3, 6],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A escala dos seres",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A atenção a detalhes pequenos aproxima os textos, mas o conflito entre as personagens do primeiro torna a diferença de escala tema explícito."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-lingua-portuguesa-07",
+      "examSourceKey": "uerj-2014-exame-discursivo-lingua-portuguesa",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê um exemplo de linguagem técnica e outro de linguagem poética nos trechos em análise."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Diálogo da relativa grandeza e poema de Ferreira Gullar, texto II. Caderno oficial, páginas 3 e 6.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 8.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=8",
+          "page": 8
+        }
+      ],
+      "searchText": "Duas linguagens na mesma cena Dê um exemplo de linguagem técnica e outro de linguagem poética nos trechos em análise.",
+      "answer": "A referência “no verbete Descartes, René” remete ao registro técnico de um dicionário; “uma esfera de ar viva” é uma imagem poética.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 8,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Duas linguagens na mesma cena",
+        "originalNumber": 7,
+        "edition": 2014,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3, 6],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas linguagens na mesma cena",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro grupo identifica uma entrada segundo uma convenção de consulta; o segundo recria a percepção do ser por analogia."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-lingua-portuguesa-08",
+      "examSourceKey": "uerj-2014-exame-discursivo-lingua-portuguesa",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em Gato gato gato, por que renovar o vocabulário? Indique dois termos que exemplifiquem a proposta."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gato gato gato, texto III do caderno de Português e Literatura. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 10.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "Inventar nomes de animais Em Gato gato gato, por que renovar o vocabulário? Indique dois termos que exemplifiquem a proposta.",
+      "answer": "O narrador quer que o som e a forma da palavra figurem melhor o jeito do animal. Entre as criações estão “girarafa” e “felinoso”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 10,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Inventar nomes de animais",
+        "originalNumber": 8,
+        "edition": 2014,
+        "sourcePage": 10,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Inventar nomes de animais",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O neologismo procura produzir uma imagem perceptível no próprio nome, além de simplesmente designar a espécie."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-lingua-portuguesa-09",
+      "examSourceKey": "uerj-2014-exame-discursivo-lingua-portuguesa",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desloque o adjunto em cima do muro em duas versões da frase sobre o gato e o menino. Qual versão fica ambígua e por quê?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gato gato gato, texto III do caderno de Português e Literatura. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 10.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "Onde está quem observa? Desloque o adjunto em cima do muro em duas versões da frase sobre o gato e o menino. Qual versão fica ambígua e por quê?",
+      "answer": "“O gato recebeu, em cima do muro, o aviso da presença do menino.” / “O gato recebeu o aviso da presença do menino em cima do muro.” Na segunda, o local pode ser atribuído ao gato ou ao menino.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 10,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Onde está quem observa?",
+        "originalNumber": 9,
+        "edition": 2014,
+        "sourcePage": 10,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Onde está quem observa?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A posição intercalada vincula o lugar mais claramente à situação do gato. No fim, o adjunto fica também próximo de menino."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-lingua-portuguesa-10",
+      "examSourceKey": "uerj-2014-exame-discursivo-lingua-portuguesa",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Classifique os recursos sonoros em gatochim e no grupo sobre as ancas. Qual deles é neologismo e que associação estabelece?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gato gato gato, texto III do caderno de Português e Literatura. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 11.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf#page=11",
+          "page": 11
+        }
+      ],
+      "searchText": "A sonoridade e o espirro Classifique os recursos sonoros em gatochim e no grupo sobre as ancas. Qual deles é neologismo e que associação estabelece?",
+      "answer": "Gatochim é onomatopeia e neologismo. Em branda alavanca das ancas há rima interna ou assonância. Gatochim aproxima os olhos orientais atribuídos ao gato persa do som de um espirro.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 11,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "A sonoridade e o espirro",
+        "originalNumber": 10,
+        "edition": 2014,
+        "sourcePage": 11,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A sonoridade e o espirro",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira criação sugere um som reconhecível; na segunda expressão, são ecos vocálicos entre palavras já existentes que dão relevo ao movimento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_LP_LB.pdf",
+        "sourcePage": 2
+      }
+    }
+  ]
+}

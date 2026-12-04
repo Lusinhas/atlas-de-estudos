@@ -1,0 +1,72 @@
+[
+  {
+    "sourceKey": "uerj-2026",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Na despedida de Laertes, Polônio aconselha o filho a ouvir os outros e a conservar o próprio juízo. Mais tarde, manda um criado investigar a conduta do rapaz em Paris. Há uma ironia nessa sequência de Hamlet. O jovem a quem se recomendou independência continua sujeito ao olhar de quem pretende julgar o uso que fará dela. A fidelidade a si mesmo permanece possível hoje, desde que a pessoa consiga distinguir o compromisso com seus critérios do apego à imagem que os outros formaram dela.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Considere-se uma estudante que defende a distribuição das vagas de uma oficina por ordem de inscrição. A regra lhe parece justa porque vale igualmente para todos. Ao ouvir os colegas do noturno, ela descobre que o formulário abre pela manhã e que as vagas acabam durante o expediente de quem trabalha. Se o compromisso da estudante era assegurar igualdade de acesso, a descoberta lhe dá razões para mudar de posição. Persistir na defesa da fila apenas para parecer coerente seria abandonar o critério que a levou a defendê-la.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Voltar atrás, entretanto, tem um custo público. Uma mensagem antiga pode circular sozinha, separada das razões que levaram alguém a revê-la. Diante da possibilidade de ser chamado de oportunista, é tentador sustentar até uma opinião em que já se deixou de acreditar. A vigilância que em Shakespeare exigia a viagem de um emissário cabe hoje na tela de um telefone.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "O conselho de Polônio ainda faz sentido se inclui a liberdade de corrigir o próprio julgamento. Em certas circunstâncias, a prova mais exigente dessa fidelidade consiste justamente em explicar aos outros por que se mudou de ideia.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "foco": "A peça como argumento",
+          "texto": "O gesto de mandar vigiar Laertes põe à prova o conselho dado pelo próprio pai. A abertura extrai dessa contradição uma pergunta sobre o peso do julgamento alheio e leva a pergunta ao presente."
+        },
+        {
+          "foco": "Por que mudar de opinião pode ser coerente",
+          "texto": "No exemplo da oficina, o valor defendido pela estudante continua o mesmo. O relato dos colegas muda sua compreensão dos efeitos da fila. Essa diferença sustenta a resposta à pergunta da prova."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Na despedida de Laertes, Polônio aconselha o filho a ouvir os outros e a conservar o próprio juízo. Mais tarde, manda um criado investigar a conduta do rapaz em Paris. Há uma ironia nessa sequência de Hamlet. O jovem a quem se recomendou independência continua sujeito ao olhar de quem pretende julgar o uso que fará dela. A fidelidade a si mesmo permanece possível hoje, desde que a pessoa consiga distinguir o compromisso com seus critérios do apego à imagem que os outros formaram dela.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Considere-se uma estudante que defende a distribuição das vagas de uma oficina por ordem de inscrição. A regra lhe parece justa porque vale igualmente para todos. Ao ouvir os colegas do noturno, ela descobre que o formulário abre pela manhã e que as vagas acabam durante o expediente de quem trabalha. Se o compromisso da estudante era assegurar igualdade de acesso, a descoberta lhe dá razões para mudar de posição. Persistir na defesa da fila apenas para parecer coerente seria abandonar o critério que a levou a defendê-la.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Há uma objeção a essa defesa da mudança. Quem abandona uma opinião ao primeiro sinal de impopularidade também pode alegar que aprendeu algo. No caso da oficina, há como distinguir as duas atitudes: a estudante consegue dizer qual fato ignorava e aceitar que a regra revista valha inclusive para os amigos que se beneficiavam da fila anterior. O oportunista mudaria a regra outra vez para poupá-los. O teste de coerência está aí, nos efeitos que a pessoa consente em assumir, mesmo quando uma mensagem antiga volta a circular e a torna alvo de cobranças.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "O conselho de Polônio permanece possível nos dias atuais, desde que nem o pai, nem os amigos, nem o público de uma tela ditem de antemão qual seria a única prova de fidelidade. A estudante que explica a mudança e aceita suas consequências conserva algo mais exigente do que a primeira opinião: a liberdade de submeter a própria conduta ao princípio que diz professar.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O pai que recomenda juízo próprio a Laertes e manda investigar sua conduta oferece uma leitura da peça para além da máxima citada. A questão contemporânea nasce dessa tensão."
+        },
+        {
+          "texto": "A objeção do oportunismo põe à prova a tese. A estudante precisa nomear o fato novo e aceitar a regra mesmo quando ela desagrada aos amigos antes favorecidos."
+        }
+      ]
+    },
+    "promptKey": "uerj-2026-proposta-de-redacao"
+  }
+]

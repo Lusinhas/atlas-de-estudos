@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2025-exame-discursivo-geografia",
+    "institutionSlug": "uerj",
+    "year": 2025,
+    "phase": "2ª fase",
+    "booklet": "Geografia",
+    "kind": "vestibular",
+    "title": "UERJ 2025 · Exame Discursivo · Geografia",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+      "coverage": "Caderno integral de Geografia, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2025-discursivo-geografia-01",
+      "examSourceKey": "uerj-2025-exame-discursivo-geografia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique um benefício e uma dificuldade para a população local decorrentes da implantação da tarifa zero no transporte coletivo descrito."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem de Jéssica Rodrigues sobre transporte público municipal gratuito, Brasil de Fato, junho de 2023. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Mobilidade e tarifa zero Indique um benefício e uma dificuldade para a população local decorrentes da implantação da tarifa zero no transporte coletivo descrito.",
+      "answer": "A eliminação da tarifa facilita o deslocamento para escolas, unidades de saúde e trabalho. O município precisa assegurar recursos permanentes para operação e manutenção, com possíveis disputas pelo orçamento.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Mobilidade e tarifa zero",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Mobilidade e tarifa zero",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A gratuidade no embarque elimina um custo direto do passageiro. Ela não elimina o custo do serviço: frequência, frota e manutenção continuam a exigir financiamento."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-geografia-02",
+      "examSourceKey": "uerj-2025-exame-discursivo-geografia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que duas características predominam na população mais atingida, segundo o cruzamento dos mapas? Cite um problema ambiental urbano que ampliou os efeitos da inundação."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapas das áreas inundadas em 2024, da renda e da composição racial na região de Porto Alegre. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Desigualdade e inundação em Porto Alegre Que duas características predominam na população mais atingida, segundo o cruzamento dos mapas? Cite um problema ambiental urbano que ampliou os efeitos da inundação.",
+      "answer": "Os mapas apontam maior impacto sobre a população de baixa renda e negra. A impermeabilização do solo, por exemplo, dificulta infiltração e amplia o escoamento superficial.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Desigualdade e inundação em Porto Alegre",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Desigualdade e inundação em Porto Alegre",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare as manchas de inundação com os indicadores territoriais sem presumir que cada pessoa numa área tem o perfil médio dela. A exposição ao risco também reflete os locais em que diferentes grupos conseguem morar."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-geografia-03",
+      "examSourceKey": "uerj-2025-exame-discursivo-geografia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que é possível estabelecer regionalizações diferentes para um mesmo continente? Escolha um dos recortes propostos e caracterize-o."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Seis mapas de regionalizações do continente americano, reproduzidos pela UERJ. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Regionalizações das Américas Por que é possível estabelecer regionalizações diferentes para um mesmo continente? Escolha um dos recortes propostos e caracterize-o.",
+      "answer": "Os limites dependem do critério e do objetivo da análise. América Latina, por exemplo, é um recorte histórico-cultural associado à colonização por países de línguas latinas e a experiências históricas relacionadas.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Regionalizações das Américas",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Regionalizações das Américas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma divisão por forma e posição no continente responde a uma pergunta diferente de outra baseada em línguas, colonização e relações de poder. Regiões podem sobrepor-se sem que uma das divisões seja necessariamente errada."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-geografia-04",
+      "examSourceKey": "uerj-2025-exame-discursivo-geografia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique dois fatores sociais explorados pelo crescimento da extrema direita europeia retratado na reportagem."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem e charge sobre o Parlamento Europeu e as dificuldades da integração continental. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Conflitos sociais e extrema direita europeia Indique dois fatores sociais explorados pelo crescimento da extrema direita europeia retratado na reportagem.",
+      "answer": "Insegurança econômica ligada ao desemprego ou à perda de benefícios e mobilização de discursos xenófobos contra imigrantes e refugiados.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Conflitos sociais e extrema direita europeia",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Conflitos sociais e extrema direita europeia",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Diferencie a existência de tensões socioeconômicas da maneira como atores políticos as interpretam. Atribuir aos imigrantes a culpa pelos problemas é uma estratégia de mobilização, não uma explicação comprovada do desemprego."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-geografia-05",
+      "examSourceKey": "uerj-2025-exame-discursivo-geografia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique duas políticas que respondam ao crescimento da população idosa no estado do Rio de Janeiro."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem A velhice em números no estado do Rio de Janeiro, O Globo, novembro de 2023. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O envelhecimento no Rio de Janeiro Indique duas políticas que respondam ao crescimento da população idosa no estado do Rio de Janeiro.",
+      "answer": "Adaptar veículos, calçadas e pontos de transporte para a mobilidade de pessoas com limitações físicas e ampliar serviços de atenção à saúde e de cuidado continuado.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "O envelhecimento no Rio de Janeiro",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O envelhecimento no Rio de Janeiro",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As demandas mudam tanto nas redes de atendimento quanto no uso cotidiano da cidade. Especificar o que deve ser adaptado evita apenas propor mais investimento sem indicar a necessidade atendida."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-geografia-06",
+      "examSourceKey": "uerj-2025-exame-discursivo-geografia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que condição caracteriza a pessoa refugiada? Cite duas situações capazes de provocar deslocamentos que se enquadrem nessa condição."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre atleta camaronesa da equipe de refugiados e informações do Acnur. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O deslocamento de refugiados Que condição caracteriza a pessoa refugiada? Cite duas situações capazes de provocar deslocamentos que se enquadrem nessa condição.",
+      "answer": "Uma pessoa está fora de seu país e, por fundado temor de perseguição, não pode ou não quer valer-se de sua proteção. Perseguição étnica e perseguição por opinião política são dois exemplos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "O deslocamento de refugiados",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O deslocamento de refugiados",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cruzar uma fronteira não basta por si só para caracterizar refúgio. No conceito clássico, importa a combinação de ameaça à pessoa e ausência de proteção efetiva do Estado de origem."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-geografia-07",
+      "examSourceKey": "uerj-2025-exame-discursivo-geografia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cite e explique dois efeitos negativos que a concentração excessiva de visitantes pode produzir na cidade receptora."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem sobre protestos contra a pressão do turismo em Barcelona, CNN Brasil, julho de 2024. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Turismo intensivo em Barcelona Cite e explique dois efeitos negativos que a concentração excessiva de visitantes pode produzir na cidade receptora.",
+      "answer": "A conversão de moradias em hospedagem temporária pode elevar aluguéis e deslocar residentes. O crescimento do consumo de água e da geração de resíduos pode sobrecarregar a infraestrutura urbana.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Turismo intensivo em Barcelona",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Turismo intensivo em Barcelona",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro efeito passa pela disputa pelo uso do solo. O segundo depende da capacidade dos serviços coletivos para atender uma demanda muito maior ou sazonal."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-geografia-08",
+      "examSourceKey": "uerj-2025-exame-discursivo-geografia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare a variação da área cultivada com a das vendas de agrotóxicos de 2018 a 2020. Indique uma vantagem e uma desvantagem do uso desses produtos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gráfico da área cultivada e da comercialização de agrotóxicos no Brasil de 2010 a 2020, com eixos separados. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Área agrícola e venda de agrotóxicos Compare a variação da área cultivada com a das vendas de agrotóxicos de 2018 a 2020. Indique uma vantagem e uma desvantagem do uso desses produtos.",
+      "answer": "A quantidade comercializada aumentou proporcionalmente mais que a área, em contexto de maior flexibilização das autorizações. Controlar pragas pode reduzir perdas de produção. O uso também pode contaminar cursos d’água e expor trabalhadores a riscos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Área agrícola e venda de agrotóxicos",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Área agrícola e venda de agrotóxicos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare tendências nos eixos próprios, pois hectares e toneladas não são a mesma unidade. Venda crescente por área é um indicador agregado; não informa a aplicação exata feita em cada propriedade."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-geografia-09",
+      "examSourceKey": "uerj-2025-exame-discursivo-geografia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que duas ações socioambientais do poder público municipal podem ajudar a enfrentar episódios de calor extremo no Rio de Janeiro?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem sobre a sensação térmica medida em Guaratiba em março de 2024. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Calor extremo no Rio Que duas ações socioambientais do poder público municipal podem ajudar a enfrentar episódios de calor extremo no Rio de Janeiro?",
+      "answer": "Ampliar a arborização e o sombreamento em bairros com pouca cobertura vegetal; e instalar pontos acessíveis de hidratação e abrigo para períodos de calor intenso.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Calor extremo no Rio",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Calor extremo no Rio",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma medida muda as condições físicas do espaço urbano. A outra reduz a exposição e facilita o acesso à água, especialmente em áreas de circulação a pé e em transporte coletivo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-geografia-10",
+      "examSourceKey": "uerj-2025-exame-discursivo-geografia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique uma forma de preconceito no episódio e explique em que consiste."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Notícia sobre cânticos de jogadores argentinos dirigidos a jogadores franceses de ascendência africana, julho de 2024. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Nacionalidade e preconceito no futebol Identifique uma forma de preconceito no episódio e explique em que consiste.",
+      "answer": "Racismo: a ascendência africana e os traços racializados são usados para inferiorizar os atletas e negar simbolicamente seu pertencimento à França. A xenofobia é outra leitura admitida.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Geografia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Nacionalidade e preconceito no futebol",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Nacionalidade e preconceito no futebol",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A letra contrapõe a origem familiar ao documento de nacionalidade, como se a primeira desautorizasse a segunda. A resposta precisa explicitar esse mecanismo, não apenas classificar o insulto."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Geografia.pdf"
+      }
+    }
+  ]
+}

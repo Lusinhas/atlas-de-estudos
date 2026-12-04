@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2010-exame-discursivo-geografia",
+    "institutionSlug": "uerj",
+    "year": 2010,
+    "phase": "2ª fase",
+    "booklet": "Geografia",
+    "kind": "vestibular",
+    "title": "UERJ 2010 · Exame Discursivo · Geografia",
+    "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf",
+    "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+      "coverage": "Caderno integral de Geografia, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2010-discursivo-geografia-01",
+      "examSourceKey": "uerj-2010-exame-discursivo-geografia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual das duas maiores metrópoles cresceu mais? Explique por um motivo político e dois econômicos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa da população das capitais, de Hervé Théry e Neli Aparecida de Mello. Consulte o material na página 3 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Rio e São Paulo entre 1872 e 2000 Qual das duas maiores metrópoles cresceu mais? Explique por um motivo político e dois econômicos.",
+      "answer": "São Paulo. A mudança da capital federal para Brasília retirou funções do Rio. A concentração industrial e a rede de empresas, comércio e serviços do interior paulista favoreceram a centralidade da capital de São Paulo.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Rio e São Paulo entre 1872 e 2000",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 3,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Rio e São Paulo entre 1872 e 2000",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os círculos são dados de população, mas as causas envolvem a posição das duas cidades em redes políticas e econômicas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-geografia-02",
+      "examSourceKey": "uerj-2010-exame-discursivo-geografia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique a região de maior e a de menor crescimento relativo e explique a diferença no período."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapas do estoque de investimento externo direto em 1980 e 2004. Consulte o material na página 4 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Os investimentos externos em dois momentos Indique a região de maior e a de menor crescimento relativo e explique a diferença no período.",
+      "answer": "Maior: Europa Oriental e ex-URSS, onde a abertura das economias socialistas atraiu investimentos. Menor: África, onde mercados de baixo poder aquisitivo e instabilidade em parte dos países limitaram entradas.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Os investimentos externos em dois momentos",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 4,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Os investimentos externos em dois momentos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare crescimento percentual, não apenas tamanho final do estoque. A interpretação se refere ao período e às regiões agregadas no mapa."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-geografia-03",
+      "examSourceKey": "uerj-2010-exame-discursivo-geografia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que o consumo de água virtual por habitante tende a ser elevado nos países desenvolvidos? Dê dois fatores explicados."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Tabela de água virtual em produtos, com dados do Water Footprint Network. Consulte o material na página 5 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Água incorporada aos bens Por que o consumo de água virtual por habitante tende a ser elevado nos países desenvolvidos? Dê dois fatores explicados.",
+      "answer": "Renda mais alta permite consumir mais bens industriais que requerem água na produção. O consumo elevado de alimentos com grande demanda hídrica, como certos produtos de origem animal, também amplia a pegada.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Água incorporada aos bens",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 5,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Água incorporada aos bens",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Água virtual compreende a água usada ao longo da cadeia de produção, inclusive quando o consumidor final não vê nem utiliza diretamente esse volume."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-geografia-04",
+      "examSourceKey": "uerj-2010-exame-discursivo-geografia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cite um país com distribuição relativamente equilibrada e a região de maior disparidade no mapa. Dê duas razões para a desigualdade de renda brasileira."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Anamorfoses da distribuição da riqueza mundial reproduzidas de Worldmapper. Consulte o material na página 6 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Riqueza e renda em anamorfoses Cite um país com distribuição relativamente equilibrada e a região de maior disparidade no mapa. Dê duas razões para a desigualdade de renda brasileira.",
+      "answer": "O Japão é um exemplo aceito de distribuição relativamente equilibrada; a América Latina se destaca pela disparidade. No Brasil pesam a concentração histórica da terra e o acesso desigual a trabalho formal e serviços sociais.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Riqueza e renda em anamorfoses",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 6,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Riqueza e renda em anamorfoses",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare o peso de cada território nas figuras proporcionais. A dimensão física do país não determina sua deformação no mapa."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-geografia-05",
+      "examSourceKey": "uerj-2010-exame-discursivo-geografia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que processo configurou a estrutura agrária descrita? Apresente uma causa e uma consequência."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Trecho de Herdeiro do pampa pobre e material de apoio sobre o Rio Grande do Sul. Consulte o material na página 7 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A estrutura agrária do pampa Que processo configurou a estrutura agrária descrita? Apresente uma causa e uma consequência.",
+      "answer": "Concentração fundiária, favorecida pela distribuição colonial de grandes propriedades ou por regras que dificultaram o acesso dos pequenos produtores à terra. Uma consequência foi o êxodo rural.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "A estrutura agrária do pampa",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 7,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A estrutura agrária do pampa",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Relacione o desenho das propriedades às condições de permanecer e reproduzir-se economicamente no campo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-geografia-06",
+      "examSourceKey": "uerj-2010-exame-discursivo-geografia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique duas causas que aumentam o risco de deslizamentos e duas ações preventivas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem de 2007 sobre deslizamento próximo ao túnel Rebouças, Rio de Janeiro. Consulte o material na página 8 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Deslizamentos em encostas urbanas Indique duas causas que aumentam o risco de deslizamentos e duas ações preventivas.",
+      "answer": "Chuvas intensas que saturam o solo e ocupação ou supressão de vegetação em encostas muito inclinadas. Drenagem adequada e política habitacional com reassentamento seguro podem reduzir a exposição.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Deslizamentos em encostas urbanas",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 8,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Deslizamentos em encostas urbanas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Separe a instabilidade física do terreno da vulnerabilidade social de quem ocupa a área. Alertas e fiscalização também integram a prevenção."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-geografia-07",
+      "examSourceKey": "uerj-2010-exame-discursivo-geografia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê duas vantagens das imagens orbitais sobre o levantamento aéreo convencional e duas aplicações para estudar a superfície."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Materiais sobre sensoriamento remoto no caderno de Geografia. Consulte o material na página 9 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Imagens de satélite e fotografias aéreas Dê duas vantagens das imagens orbitais sobre o levantamento aéreo convencional e duas aplicações para estudar a superfície.",
+      "answer": "Cobrem áreas extensas e permitem revisitas regulares que tornam comparáveis momentos sucessivos. Podem monitorar desmatamento e expansão urbana, por exemplo.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Imagens de satélite e fotografias aéreas",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 9,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Imagens de satélite e fotografias aéreas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A vantagem depende da escala espacial ou temporal de interesse. Repetir imagens de uma mesma região é especialmente informativo para detectar mudanças."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-geografia-08",
+      "examSourceKey": "uerj-2010-exame-discursivo-geografia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê um exemplo de país que incentivava a natalidade e uma justificativa. Por que o Brasil ainda podia crescer entre 1982 e 2008 com menor fecundidade?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem e dados de natalidade comparados no enunciado. Consulte o material na página 10 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Incentivos ao nascimento e crescimento brasileiro Dê um exemplo de país que incentivava a natalidade e uma justificativa. Por que o Brasil ainda podia crescer entre 1982 e 2008 com menor fecundidade?",
+      "answer": "A França ou o Japão podiam procurar recompor a mão de obra e reduzir os efeitos do envelhecimento. No Brasil, nascimentos ainda superavam óbitos, inclusive porque havia muitas pessoas em idade reprodutiva.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Incentivos ao nascimento e crescimento brasileiro",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 10,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Incentivos ao nascimento e crescimento brasileiro",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Redução da fecundidade não significa imediata queda do total populacional. Importam o saldo natural e a estrutura etária herdada."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-geografia-09",
+      "examSourceKey": "uerj-2010-exame-discursivo-geografia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê dois exemplos de redes ilegais de atuação local e dois problemas transnacionais ligados à insuficiência de regulação estatal."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre Estado e escalas de organização territorial, de Carlos Walter Porto-Gonçalves e colaboradores. Consulte o material na página 11 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Redes locais e problemas mundiais Dê dois exemplos de redes ilegais de atuação local e dois problemas transnacionais ligados à insuficiência de regulação estatal.",
+      "answer": "Milícias locais e exploração clandestina de serviços de transporte em bairros são exemplos locais. Poluição transfronteiriça e redes internacionais de contrabando exigem cooperação em escala maior.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Redes locais e problemas mundiais",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 11,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Redes locais e problemas mundiais",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Classifique o exemplo pelo alcance da atuação descrita, não pela ideia de que todo problema tenha uma única escala possível."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-geografia-10",
+      "examSourceKey": "uerj-2010-exame-discursivo-geografia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê duas características do modelo industrial latino-americano dos países representados e dois fatores da vantagem dos Tigres Asiáticos no período."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Tabela comparando América Latina e Tigres Asiáticos entre 1980 e 2005. Consulte o material na página 12 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Dois caminhos para a industrialização Dê duas características do modelo industrial latino-americano dos países representados e dois fatores da vantagem dos Tigres Asiáticos no período.",
+      "answer": "Na América Latina, substituição de importações orientada ao mercado interno e presença de capital externo. Nos Tigres Asiáticos, orientação exportadora e investimentos em educação e tecnologia ajudaram a ampliar produtividade e competitividade.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/c843e4b3-c4b2-4256-a685-c699edc07bf3/prova.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Dois caminhos para a industrialização",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 12,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dois caminhos para a industrialização",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As políticas alteram tanto o mercado de destino quanto a capacidade de produzir e financiar bens industriais. O contraste é de tendências históricas, não de modelos exclusivos em cada país."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/9dfc2b1c-d93e-4dc1-a56a-6cd30ae0b59e/prova.pdf"
+      }
+    }
+  ]
+}
