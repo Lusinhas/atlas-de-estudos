@@ -6,7 +6,8 @@ dist-ssr
 .env.*.local
 *.log
 .DS_Store
-coverage
+coverage/
+!**/src/**/coverage/
 playwright-report
 test-results
 .wrangler
