@@ -16,5 +16,7 @@ dist-worker
 build
 *.tsbuildinfo
 /services/api/wrangler.jsonc
+/services/api/data/
 /services/web/wrangler.jsonc
-/historico-atlas.git/
+/services/web/data/
+/services/web/public/
