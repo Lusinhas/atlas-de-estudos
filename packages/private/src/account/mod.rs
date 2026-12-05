@@ -1,0 +1,42 @@
+pub(crate) mod access;
+mod login;
+pub(crate) mod password;
+mod session;
+
+pub(crate) use access::authorize;
+use axum::extract::{Request, State};
+use axum::response::Response;
+use axum::routing::{get, post};
+use serde_json::json;
+use worker::Env;
+
+use crate::platform::{Db, Result, reply};
+
+pub fn routes() -> axum::Router<Env> {
+    axum::Router::new()
+        .route("/api/admin/login", post(login::login))
+        .route("/api/admin/me", get(me))
+        .route("/api/admin/logout", post(logout))
+        .route("/api/admin/password", post(login::password))
+}
+
+#[worker::send]
+async fn me(State(env): State<Env>, req: Request) -> Result<Response> {
+    let user = authorize(&Db::open(&env)?, &req).await?;
+    Ok(reply(200, user.public()))
+}
+
+#[worker::send]
+async fn logout(State(env): State<Env>, req: Request) -> Result<Response> {
+    let db = Db::open(&env)?;
+    let user = authorize(&db, &req).await?;
+    db.run(
+        "UPDATE admin_sessions SET revoked_at=strftime('%Y-%m-%dT%H:%M:%fZ','now')
+            WHERE id=?",
+        &[user.session.into()],
+    )
+    .await?;
+    let mut response = reply(200, json!({"ok":true}));
+    session::cookies(&mut response, &req, "", "", 0)?;
+    Ok(response)
+}
