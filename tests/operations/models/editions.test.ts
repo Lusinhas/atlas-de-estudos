@@ -1,13 +1,13 @@
 import { Database } from "bun:sqlite";
 import { expect } from "bun:test";
-import { catalogDatabaseTest as test } from "../../inputs/bun";
-import { migrate } from "../fixtures";
-import { modelRevisions, modelStatements } from "../../../scripts/deploy/models";
-import { firstModel } from "./index";
+import { databaseTest as test } from "../../inputs/bun";
+import { Deployment, migrate } from "../fixtures";
+import { modelEdition } from "./index";
 
 test("o deploy revisa o modelo do Atlas e preserva os comentários do editor", () => {
   using db = new Database(":memory:");
-  const edit = firstModel();
+  using job = new Deployment();
+  const { edit, statements } = modelEdition(job);
   migrate(db);
   db.query(`INSERT INTO essay_models(id,source_key,slug,year,title,theme,author,
     content,comments,created_at) VALUES('m',?,'modelo',2020,'Modelo','Tema','Atlas',?,?,'2020')`).run(
@@ -15,7 +15,6 @@ test("o deploy revisa o modelo do Atlas e preserva os comentários do editor", (
     JSON.stringify(edit.before.content),
     JSON.stringify(edit.before.comments),
   );
-  const statements = modelStatements(modelRevisions()).join("\n");
   db.exec(statements);
   const read = db.query<{ content: string; comments: string }, []>(
     "SELECT content,comments FROM essay_models",

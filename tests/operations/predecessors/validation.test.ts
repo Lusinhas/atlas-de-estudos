@@ -1,8 +1,8 @@
 import { expect } from "bun:test";
-import { catalogTest as test } from "../../inputs/bun";
 import { writeFileSync } from "node:fs";
+import { catalogTest as test } from "../../inputs/bun";
 import { Deployment } from "../fixtures";
-import { generate, scenario } from "./fixture";
+import { scenario } from "./fixture";
 
 test("valida a autoria e a identidade das alternativas anteriores", () => {
   using job = new Deployment();
@@ -27,7 +27,7 @@ test("valida a autoria e a identidade das alternativas anteriores", () => {
 
   for (const entry of cases) {
     writeFileSync(path, JSON.stringify([entry]));
-    const result = generate(job, cwd);
+    const result = job.generateEditions(cwd);
     expect(result.exitCode).toBe(1);
     expect(result.stderr.toString()).toContain("Conferência inválida");
   }

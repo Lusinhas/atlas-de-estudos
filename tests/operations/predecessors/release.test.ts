@@ -1,11 +1,11 @@
 import { Database } from "bun:sqlite";
 import { expect } from "bun:test";
-import { catalogDatabaseTest as test } from "../../inputs/bun";
 import { writeFileSync } from "node:fs";
+import { catalogDatabaseTest as test } from "../../inputs/bun";
 import { Deployment, migrate } from "../fixtures";
 import { read } from "../history/source";
 import { restore } from "../solutions/fixture";
-import { incremental, scenario } from "./fixture";
+import { scenario } from "./fixture";
 
 test("as duas origens conservam os ids e a edição do professor", () => {
   using job = new Deployment();
@@ -16,7 +16,7 @@ test("as duas origens conservam os ids e a edição do professor", () => {
   job.apply(db);
 
   const { previous, ...base } = review;
-  const fixed = incremental(job, cwd);
+  const fixed = job.editionSql(cwd);
   const options = db.query("SELECT id FROM question_choices ORDER BY id");
   const ids = options.values();
   db.exec("SAVEPOINT raw");
@@ -39,7 +39,7 @@ test("as duas origens conservam os ids e a edição do professor", () => {
       },
     ]),
   );
-  db.exec(incremental(job, cwd));
+  db.exec(job.editionSql(cwd));
   expect(read(db, review.key).steps).toEqual(previous.solution.steps);
 
   db.exec("SAVEPOINT previous");

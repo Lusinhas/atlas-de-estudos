@@ -39,7 +39,7 @@ test("subtítulo e tipo editados antes da divisão bloqueiam a substituição", 
   migrate(db);
   seedDivision(db, pair);
   archive.increment(db);
-  const before = { ...pair.before[0]!, subtitle: "Descrição autorizada", kind: "base" };
+  const before = { ...pair.before[0], subtitle: "Descrição autorizada", kind: "base" };
   db.query("DELETE FROM course_lessons WHERE lesson_id=?").run(child.id);
   db.query("DELETE FROM lessons WHERE id=?").run(child.id);
   db.query("UPDATE lessons SET title=?,content=? WHERE id=?").run(
@@ -47,15 +47,14 @@ test("subtítulo e tipo editados antes da divisão bloqueiam a substituição", 
     JSON.stringify(before.content),
     parent.id,
   );
-  const version = { ...pair, before: [before] };
-  archive.catalog(version);
+  archive.catalog({ ...pair, before: [before] });
   const update = db.query("UPDATE lessons SET subtitle=?,kind=? WHERE id=?");
 
   for (const [subtitle, kind] of [
     ["Minha descrição", "base"],
     [before.subtitle, "sub"],
-  ]) {
-    update.run(subtitle!, kind!, parent.id);
+  ] as const) {
+    update.run(subtitle, kind, parent.id);
 
     archive.increment(db);
 

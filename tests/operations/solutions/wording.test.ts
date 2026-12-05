@@ -1,8 +1,8 @@
 import { Database } from "bun:sqlite";
 import { expect } from "bun:test";
-import { catalogDatabaseTest as test } from "../../inputs/bun";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import { catalogDatabaseTest as test } from "../../inputs/bun";
 import { Deployment, migrate } from "../fixtures";
 
 const data = join(import.meta.dir, "../../../services/api/data");

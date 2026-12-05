@@ -1,5 +1,4 @@
-import type { Asset } from "../../../../packages/database/src/source";
-import type { Bank } from "../../../../scripts/deploy/content/schema";
+import type { Asset, Bank } from "../../../../packages/database/src/source";
 
 export function source(root: string): Bank & { root: string; assets: Asset[] } {
   return {

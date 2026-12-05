@@ -1,12 +1,25 @@
-import { readFileSync } from "node:fs";
+import { writeFileSync } from "node:fs";
 import { join } from "node:path";
-import type { ContentBlock } from "@atlas/core";
+import type { Deployment } from "../fixtures";
+import { isolatedCatalog } from "../history/catalog";
 
-type Snapshot = { content: ContentBlock[]; comments: { texto: string }[] };
-type Revision = { sourceKey: string; before: Snapshot; after: Snapshot };
+export function modelEdition(job: Deployment) {
+  const cwd = isolatedCatalog(job);
+  const edit = {
+    sourceKey: "modelo-atlas",
+    before: snapshot("Introdução original.", "Nota de revisão."),
+    after: snapshot("Introdução revisada.", "Nota atualizada."),
+  };
+  const path = join(cwd, "services/api/data/models/modelo.json");
 
-export function firstModel(): Revision {
-  const file = join(import.meta.dir, "../../../services/api/data/models/enem.json");
+  writeFileSync(path, JSON.stringify([edit]));
 
-  return JSON.parse(readFileSync(file, "utf8"))[0];
+  return { edit, statements: job.editionSql(cwd) };
+}
+
+function snapshot(text: string, comment: string) {
+  return {
+    content: [{ type: "paragraph", text, role: "body" }],
+    comments: [{ texto: comment }],
+  };
 }

@@ -1,5 +1,5 @@
 import type { Database } from "bun:sqlite";
-import { dividedCourse, type Division } from "./catalog";
+import { type Division, dividedCourse } from "./catalog";
 import { DivisionPackage } from "./package";
 
 export function dividedSource() {
