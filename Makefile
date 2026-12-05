@@ -18,8 +18,8 @@ export VISUAL_SCREENS
 export WRANGLER_SEND_METRICS := false
 
 .PHONY: help install install-bun install-worker setup build build-frontend build-backend dev serve admin migrate \
-        check check-tree check-space check-origin check-rust check-ts check-workflows test test-unit \
-        test-http test-browser test-frontend test-operations chromium visual parity audit plan deploy migrate-remote
+        check check-tree check-space check-docs check-origin check-rust check-ts check-workflows test test-unit \
+        test-http test-browser test-frontend test-operations chromium visual parity audit plan deploy migrate-remote alerts alerts-plan
 
 help: ## Listar todos os comandos disponíveis.
 	@awk -F ' ## ' '/^[a-z][a-z-]*:/ { sub(/:.*/, "", $$1); printf "  make %-16s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
@@ -57,10 +57,13 @@ build-backend: ## Compilar a API Rust para WebAssembly.
 build-frontend: ## Compilar o site e preparar fontes e ilustrações.
 	$(BUN) run --bun --cwd $(WEB) build
 
-check: check-tree check-space check-rust check-ts ## Verificar estrutura, espaçamento, formatação e tipos.
+check: check-tree check-space check-docs check-rust check-ts ## Verificar estrutura, espaçamento, formatação e tipos.
 
 check-tree: ## Conferir a organização dos módulos e testes.
 	$(BUN) scripts/index.ts verify tree
+
+check-docs: ## Conferir se o mapa descreve os arquivos do projeto.
+	$(BUN) scripts/index.ts verify docs
 
 check-space: ## Conferir o espaçamento entre blocos de código.
 	$(BUN) scripts/index.ts verify space
@@ -130,3 +133,9 @@ deploy: ## Publicar os dois Workers no ambiente configurado.
 
 migrate-remote: ## Aplicar as migrações ao D1 remoto configurado.
 	$(BUN) scripts/index.ts migrate-remote
+
+alerts-plan: ## Exibir o plano local de monitoramento da conta Cloudflare.
+	$(BUN) scripts/index.ts alerts-plan
+
+alerts: ## Cadastrar o destino de webhook no Cloudflare Alerts.
+	$(BUN) scripts/index.ts alerts

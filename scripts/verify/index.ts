@@ -2,6 +2,7 @@ import { relative } from "node:path";
 
 import { currentSources } from "../origin/repository";
 import { layout } from "./layout";
+import { inventory } from "./manual";
 import { separation } from "./spacing";
 
 const independentSuites = [
@@ -22,6 +23,15 @@ function testIndex(path: string) {
 }
 
 export async function verify(part?: string) {
+  if (part === "docs") {
+    const issues = inventory();
+    if (issues.length) {
+      throw new Error(issues.join("\n"));
+    }
+
+    return;
+  }
+
   const errors: string[] = [];
   const sources = currentSources();
 
