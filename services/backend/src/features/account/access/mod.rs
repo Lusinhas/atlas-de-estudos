@@ -1,3 +1,4 @@
+mod delegated;
 mod identity;
 pub(crate) mod origin;
 
@@ -10,6 +11,18 @@ pub(super) use identity::Identity;
 use serde_json::json;
 
 pub async fn authorize(db: &Db, req: &Request, env: &worker::Env) -> Result<Identity> {
+    delegated::authorize(db, req, env, false).await
+}
+
+pub(crate) async fn authorize_admin(
+    db: &Db,
+    req: &Request,
+    env: &worker::Env,
+) -> Result<Identity> {
+    delegated::authorize(db, req, env, true).await
+}
+
+async fn legacy(db: &Db, req: &Request, env: &worker::Env) -> Result<Identity> {
     let token = cookie(req, "atlas_admin_session");
 
     if token.is_empty() {
@@ -47,6 +60,9 @@ pub async fn authorize(db: &Db, req: &Request, env: &worker::Env) -> Result<Iden
 
     Ok(Identity {
         id: row["admin_id"].clone(),
+        role: "admin".into(),
+        student: false,
+        management: true,
         session: row["id"].as_str().unwrap().into(),
         username: row["username"].clone(),
         expires: row["expires_at"].clone(),

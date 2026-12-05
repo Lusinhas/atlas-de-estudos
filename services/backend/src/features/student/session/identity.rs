@@ -1,0 +1,72 @@
+use axum::extract::Request;
+use serde_json::json;
+
+use crate::{
+    features::account::signin::password,
+    platform::store::Db,
+    transport::response::{Failure, Result},
+};
+
+pub(crate) struct Identity {
+    pub id: String,
+    pub token_hash: String,
+    pub email: String,
+    pub level: String,
+    pub role: String,
+    pub expires_at: String,
+}
+
+pub(in crate::features::student) async fn lookup(
+    db: &Db,
+    req: &Request,
+) -> Result<Option<Identity>> {
+    let Some(token_hash) = super::token(req) else {
+        return Ok(None);
+    };
+    let row = db
+        .one(
+            "SELECT u.id,u.email,u.role,s.level,strftime('%Y-%m-%dT%H:%M:%fZ',s.expires_at,'unixepoch') AS expires
+        FROM student_sessions s
+        JOIN student_users u ON u.id=s.student_id CROSS JOIN student_settings p
+        WHERE s.token_hash=? AND s.expires_at>unixepoch() AND u.disabled=0
+          AND p.id=1 AND (p.email_verification_required=0 OR u.email_verified=1)",
+            &[json!(token_hash)],
+        )
+        .await?;
+
+    Ok(row.map(|data| Identity {
+        id: data["id"].as_str().unwrap_or_default().to_owned(),
+        email: data["email"].as_str().unwrap_or_default().to_owned(),
+        level: data["level"].as_str().unwrap_or_default().to_owned(),
+        role: data["role"].as_str().unwrap_or("student").to_owned(),
+        expires_at: data["expires"].as_str().unwrap_or_default().to_owned(),
+        token_hash,
+    }))
+}
+
+pub(crate) async fn identify(db: &Db, req: &Request, level: &str) -> Result<Identity> {
+    lookup(db, req)
+        .await?
+        .filter(|user| user.level == level)
+        .ok_or_else(Failure::denied)
+}
+
+pub(crate) async fn check_password(
+    db: &Db,
+    user: &Identity,
+    guess: &str,
+) -> Result<()> {
+    let row = db
+        .one(
+            "SELECT password_hash FROM student_users WHERE id=? AND disabled=0",
+            &[json!(user.id)],
+        )
+        .await?
+        .ok_or_else(Failure::denied)?;
+
+    if !password::verify(guess, row["password_hash"].as_str().unwrap_or_default()) {
+        return Err(Failure::denied());
+    }
+
+    Ok(())
+}

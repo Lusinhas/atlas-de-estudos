@@ -7,12 +7,16 @@ const AUDIT: &str = "INSERT INTO admin_audit_log
     VALUES (lower(hex(randomblob(16))),?1,CASE WHEN EXISTS (
     SELECT 1 FROM admin_sessions s JOIN admin_users u ON s.admin_id=u.id
     WHERE s.id=?5 AND u.id=?1 AND u.disabled=0 AND s.revoked_at IS NULL
-    AND julianday(s.expires_at)>julianday('now')) THEN ?2 ELSE NULL END,
+    AND julianday(s.expires_at)>julianday('now')
+    AND EXISTS(SELECT 1 FROM student_settings WHERE id=1 AND access_required=0)) THEN ?2 ELSE NULL END,
     ?3,?4,'{}',strftime('%Y-%m-%dT%H:%M:%fZ','now'))";
 
 pub struct Identity {
     pub id: Value,
     pub session: String,
+    pub(super) role: String,
+    pub(crate) student: bool,
+    pub(super) management: bool,
     pub(super) username: Value,
     pub(super) expires: Value,
     pub(super) csrf: String,
@@ -21,7 +25,8 @@ pub struct Identity {
 impl Identity {
     pub fn public(&self) -> Value {
         json!({
-            "admin": { "id": self.id, "username": self.username },
+            "admin": { "id": self.id, "username": self.username, "role": self.role },
+            "studentSession": self.student,
             "expiresAt": self.expires,
             "csrfToken": self.csrf
         })
@@ -34,16 +39,21 @@ impl Identity {
         resource: &str,
         id: &str,
     ) -> Result<worker::D1PreparedStatement> {
-        db.sql(
-            AUDIT,
-            &[
-                self.id.clone(),
-                json!(action),
-                json!(resource),
-                json!(id),
-                json!(self.session),
-            ],
-        )
+        let mut params = vec![
+            self.id.clone(),
+            json!(action),
+            json!(resource),
+            json!(id),
+            json!(self.session),
+        ];
+        let sql = if self.student {
+            params.push(json!(self.management));
+            super::delegated::AUDIT
+        } else {
+            AUDIT
+        };
+
+        db.sql(sql, &params)
     }
 }
 

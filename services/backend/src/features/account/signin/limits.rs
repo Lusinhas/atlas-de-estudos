@@ -24,12 +24,8 @@ const UNAVAILABLE: Failure = Failure(
     "Não foi possível concluir a operação.",
 );
 
-pub(super) async fn check(db: &Db, ip: &str, username: &str) -> Result<()> {
-    let window = db
-        .one(WINDOW, &[])
-        .await?
-        .and_then(|row| row["current_window"].as_i64())
-        .ok_or(UNAVAILABLE)?;
+pub(crate) async fn check(db: &Db, ip: &str, username: &str) -> Result<()> {
+    let window = current_window(db).await?;
     let user = username.to_lowercase();
     bump(db, window, "ip", ip, &hash(ip.as_bytes())).await?;
     bump(
@@ -40,6 +36,18 @@ pub(super) async fn check(db: &Db, ip: &str, username: &str) -> Result<()> {
         &format!("user:{}", hash(user.as_bytes())),
     )
     .await
+}
+
+pub(crate) async fn network(db: &Db, ip: &str) -> Result<()> {
+    let window = current_window(db).await?;
+    bump(db, window, "ip", ip, &hash(ip.as_bytes())).await
+}
+
+async fn current_window(db: &Db) -> Result<i64> {
+    db.one(WINDOW, &[])
+        .await?
+        .and_then(|row| row["current_window"].as_i64())
+        .ok_or(UNAVAILABLE)
 }
 
 pub(crate) async fn cleanup(db: &Db) -> Result<()> {

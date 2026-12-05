@@ -3,7 +3,7 @@ pub(crate) mod signin;
 
 use signin::{login, session};
 
-pub(crate) use access::authorize;
+pub(crate) use access::{authorize, authorize_admin};
 use axum::extract::{Request, State};
 use axum::response::Response;
 use axum::routing::{get, post};
@@ -31,6 +31,10 @@ async fn me(State(env): State<Env>, req: Request) -> Result<Response> {
 async fn logout(State(env): State<Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
     let user = authorize(&db, &req, &env).await?;
+    if user.student {
+        return crate::features::student::logout(State(env), req).await;
+    }
+
     db.run(
         "UPDATE admin_sessions SET revoked_at=strftime('%Y-%m-%dT%H:%M:%fZ','now')
             WHERE id=?",

@@ -4,6 +4,10 @@ fn account() -> Connection {
     let db = Connection::open_in_memory().unwrap();
     db.execute_batch(include_str!("../../migrations/0101_operations.sql"))
         .unwrap();
+    db.execute_batch(include_str!("../../migrations/0115_students.sql"))
+        .unwrap();
+    db.execute("UPDATE student_settings SET access_required=0", [])
+        .unwrap();
     db.execute_batch(
         "INSERT INTO admin_users(id,username,created_at)
          VALUES ('owner','editor',CURRENT_TIMESTAMP),('other','peer',CURRENT_TIMESTAMP);

@@ -14,6 +14,15 @@ pub async fn login(State(env): State<Env>, req: Request) -> Result<Response> {
     access::origin::require(&req, &env)?;
 
     let db = Db::open(&env)?;
+    if crate::features::student::policy::settings(&db).await?["accessRequired"] == true
+    {
+        return Err(Failure(
+            403,
+            "STUDENT_SIGNIN_REQUIRED",
+            "Entre pela página inicial.",
+        ));
+    }
+
     let (parts, body) = req.into_parts();
     let data = json_body(Request::new(body), 4096).await?;
     let username = field(&data, "username", 128)?;
@@ -42,6 +51,10 @@ pub async fn login(State(env): State<Env>, req: Request) -> Result<Response> {
 pub async fn password(State(env): State<Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
     let identity = authorize(&db, &req, &env).await?;
+    if identity.student {
+        return crate::features::student::rotate(&db, req, true).await;
+    }
+
     let (parts, body) = req.into_parts();
     let data = json_body(Request::new(body), 4096).await?;
     let user = db
