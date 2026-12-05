@@ -1,0 +1,37 @@
+# Trabalhar com um acervo local
+
+O desenvolvimento usa dois Cloudflare Workers ligados entre si. O endereço do frontend aceita as mesmas rotas que o site público e encaminha os pedidos de `/api/` para o backend Rust. O D1 e o R2 locais ficam em `.atlas/state`.
+
+## Primeira execução
+
+| Comando | Resultado |
+| --- | --- |
+| `make setup` | Instala as dependências com os lockfiles do Bun e prepara o esquema local. |
+| `make dev` | Compila os serviços e inicia o site em `127.0.0.1:8787`. |
+| `make admin` | Cria uma conta editorial no banco local e mostra uma senha gerada para ela. |
+| `make serve` | Usa a compilação existente e inicia os Workers. |
+| `make help` | Lista os comandos da raiz. |
+
+Para mudar a porta, use `make dev PORT=8800`. O caderno pertence à origem do site no navegador. Use a mesma combinação de protocolo, domínio e porta para reabri-lo.
+
+## Separar uma experiência dos seus estudos
+
+Use um caminho de estado exclusivo para manter a conta, o catálogo e os arquivos de um ensaio separados.
+
+```sh
+export STATE="$PWD/.atlas/ensaio"
+make migrate
+ATLAS_ADMIN_USER=editora make admin
+make dev PORT=8801
+```
+
+Abra `http://127.0.0.1:8801/admin` e use a senha fornecida. O nome de conta é único dentro do estado escolhido. Feche o servidor com **Ctrl+C** antes de mover o diretório de persistência.
+
+## Conferir o serviço
+
+```sh
+curl -fsS http://127.0.0.1:8787/api/health
+curl -fsS 'http://127.0.0.1:8787/api/questions?page=1&pageSize=10'
+```
+
+Em uma instalação nova, uma listagem vazia é o resultado esperado. As questões criadas pelos testes existem apenas durante a execução da suíte, em diretórios temporários.

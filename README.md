@@ -1,0 +1,37 @@
+<p align="center">
+  <a href="https://atlas.lucinhas.workers.dev/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/images/dark.webp">
+      <img src="docs/images/light.webp" width="100%" alt="Atlas de Estudos">
+    </picture>
+  </a>
+</p>
+
+<p align="center">Um exemplo de plataforma educacional.</p>
+
+## Começar
+
+Instale o [Bun 1.4.5](https://bun.sh/docs/installation), o [Rust com rustup](https://www.rust-lang.org/tools/install), o GNU Make e um compilador C. No Windows, use o WSL. No primeiro uso, execute estes comandos na raiz do projeto.
+
+```sh
+make setup
+make dev
+```
+
+Abra **[o Atlas local](http://127.0.0.1:8787)**. O catálogo começa vazio. Execute `make admin` em outro terminal para criar um editor. O comando mostra a senha uma vez. Entre pelo painel para cadastrar o primeiro material ou importar um acervo.
+
+## Explorar
+
+| | |
+| --- | --- |
+| **Estudar** | [Abrir o site público](https://atlas.lucinhas.workers.dev/) |
+| **Rodar em casa** | [Instalação, contas e dados locais](docs/local.md) |
+| **Conhecer o código** | [Arquitetura dos Workers](SPEC.md) |
+| **Verificar uma mudança** | [Testes, origem do código e comparação visual](docs/verification.md) |
+| **Publicar** | [Cloudflare, D1, R2 e recuperação](docs/operations.md) |
+
+## Licença
+
+O código é distribuído sob a licença MIT. As fontes e ilustrações têm licenças próprias. A ilustração da capa é de Stickers, no Flaticon.
+
+[Licença do código](LICENSE) · [Créditos das ilustrações](services/frontend/public/art/credits.txt) · [Licenças das fontes](services/frontend/public/fonts)
