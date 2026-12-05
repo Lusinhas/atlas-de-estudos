@@ -1,11 +1,9 @@
-import { renderSVG } from "uqr";
-
 export interface Setup {
   secret: string;
   uri: string;
 }
 
-export function prepare(setup: Setup) {
+export async function prepare(setup: Setup) {
   const url = URL.parse(setup.uri);
   if (
     url?.protocol !== "otpauth:" ||
@@ -19,13 +17,14 @@ export function prepare(setup: Setup) {
     throw new Error("Não foi possível preparar a chave do aplicativo autenticador.");
   }
 
+  const { renderSVG } = await import("uqr");
   return {
     ...setup,
     image: `data:image/svg+xml,${encodeURIComponent(renderSVG(url.href, { border: 4 }))}`,
   };
 }
 
-export function Provision({ setup }: { setup: ReturnType<typeof prepare> }) {
+export function Provision({ setup }: { setup: Awaited<ReturnType<typeof prepare>> }) {
   return (
     <>
       <p>Escaneie o código QR com seu aplicativo autenticador.</p>

@@ -2,16 +2,12 @@ import { useState } from "react";
 import { Action, Dialog } from "~/features/identity/controls";
 import { type StudentSession, submit } from "~/features/identity/session";
 import { Provision, prepare, type Setup } from "~/features/identity/totp";
-import {
-  type Assertion,
-  confirmPasskey,
-  enrollPasskey,
-} from "~/features/identity/webauthn";
+import type { Assertion } from "~/features/identity/webauthn";
 
 export type Method = StudentSession["methods"][number];
 
 type Pending =
-  | { method: "totp"; setup: ReturnType<typeof prepare> }
+  | { method: "totp"; setup: Awaited<ReturnType<typeof prepare>> }
   | { method: "passkey"; challenge: Assertion };
 
 export interface Selection {
@@ -38,24 +34,20 @@ export function Enrollment({
     if (remove) {
       await submit("mfa/remove", { method, id: remove.id, password });
     } else if (pending?.method === "passkey") {
+      const { confirmPasskey } = await import("~/features/identity/webauthn");
       await confirmPasskey(pending.challenge, signal);
     } else if (pending?.method === "totp") {
       await submit("mfa/totp/finish", { code: data.get("code") });
     } else {
-      const next: Pending =
-        method === "passkey"
-          ? {
-              method,
-              challenge: await enrollPasskey(
-                password,
-                String(data.get("label") ?? "").trim(),
-                signal,
-              ),
-            }
-          : {
-              method,
-              setup: prepare(await submit<Setup>("mfa/totp/start", { password })),
-            };
+      let next: Pending;
+      if (method === "passkey") {
+        const { enrollPasskey } = await import("~/features/identity/webauthn");
+        const label = String(data.get("label") ?? "").trim();
+        next = { method, challenge: await enrollPasskey(password, label, signal) };
+      } else {
+        const setup = await submit<Setup>("mfa/totp/start", { password });
+        next = { method, setup: await prepare(setup) };
+      }
 
       if (!signal.aborted) {
         setPending(next);

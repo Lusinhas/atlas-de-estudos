@@ -2,7 +2,6 @@ import { useState } from "react";
 import { Action } from "~/features/identity/controls";
 import { submit } from "~/features/identity/session";
 import { Code } from "~/features/identity/totp";
-import { verifyPasskey } from "~/features/identity/webauthn";
 import type { Method } from "./enrollment";
 
 export function MfaChallenge({
@@ -17,6 +16,7 @@ export function MfaChallenge({
   const method = choice && methods.includes(choice) ? choice : methods[0];
   async function verify(data: FormData, signal: AbortSignal) {
     if (method === "passkey") {
+      const { verifyPasskey } = await import("~/features/identity/webauthn");
       await verifyPasskey(signal);
     } else {
       await submit("mfa/login/totp", { code: data.get("code") });
