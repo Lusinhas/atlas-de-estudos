@@ -77,6 +77,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[application/documentation/](../../services/frontend/src/application/documentation/)**
 
 - [index.ts](../../services/frontend/src/application/documentation/index.ts) — Expõe a resposta da documentação da API para o Worker do frontend.
+- [layout.tsx](../../services/frontend/src/application/documentation/layout.tsx) — Aplica a marca, a navegação e o cabeçalho de página do Atlas ao Swagger local.
 - [page.ts](../../services/frontend/src/application/documentation/page.ts) — Serve a página do Swagger e seus arquivos locais em `/api/docs`, com política de conteúdo própria.
 - [viewer.ts](../../services/frontend/src/application/documentation/viewer.ts) — Inicializa o leitor Swagger com o contrato de mesma origem, execução desabilitada e consulta sem credenciais.
 
@@ -264,6 +265,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [action.tsx](../../services/frontend/src/features/identity/controls/action.tsx) — Controla o envio do formulário, evita submissões simultâneas e anuncia erros de confirmação.
 - [dialog.tsx](../../services/frontend/src/features/identity/controls/dialog.tsx) — Abre uma janela modal nativa e devolve o foco ao controle de origem ao fechar.
 
+- [notice.tsx](../../services/frontend/src/features/identity/controls/notice.tsx) — Consome a confirmação de troca de senha da URL e a anuncia uma vez.
 - [secret.tsx](../../services/frontend/src/features/identity/controls/secret.tsx) — Permite revelar e ocultar a senha informada com um botão associado ao campo.
 
 **[features/identity/factors/](../../services/frontend/src/features/identity/factors/)**
@@ -872,6 +874,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Seleciona o desenho ou ícone Lucide correspondente ao nome pedido pela tela.
 - [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página e o seletor de ícones compartilhados.
 - [symbols.tsx](../../services/frontend/src/ui/elements/symbols.tsx) — Define os traços dos pictogramas próprios do Atlas e os apresenta como SVG.
+- [toast.tsx](../../services/frontend/src/ui/elements/toast.tsx) — Anuncia confirmações transitórias e permite fechar pelo botão ou pelo teclado.
 
 **[ui/header/](../../services/frontend/src/ui/header/)**
 

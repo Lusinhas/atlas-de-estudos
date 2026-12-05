@@ -27,6 +27,13 @@ test("o Swagger apresenta o contrato real em modo de leitura usando apenas o Atl
   await page.goto("/api/docs?url=https://ignored.invalid/schema.json");
   const contract = await response;
   expect(contract.ok()).toBe(true);
+  await expect(
+    page.getByRole("link", { name: "Atlas de Estudos, início" }),
+  ).toBeVisible();
+  await expect(page.getByRole("link", { name: "OpenAPI em JSON" })).toHaveAttribute(
+    "href",
+    "/api/openapi.json",
+  );
   expect((await contract.request().allHeaders()).cookie).toBeUndefined();
 
   const spec = await contract.json();
@@ -38,17 +45,29 @@ test("o Swagger apresenta o contrato real em modo de leitura usando apenas o Atl
     Object.keys(spec.paths).filter((path) => /\/(admin|sync|student)(\/|$)/.test(path)),
   ).toEqual([]);
   const simulation = spec.paths["/api/simulations"].post;
-  await page.locator(".opblock-tag").filter({ hasText: simulation.tags[0] }).click();
+  const filter = page.getByPlaceholder("Filter by tag or path");
+  await filter.fill(simulation.tags[0]);
+  await expect(page.locator(".opblock-tag")).toHaveCount(1);
+  await page.locator(".opblock-tag button").press("Enter");
 
   const operation = page.locator(".opblock-post").filter({
     has: page.locator('[data-path="/api/simulations"]'),
   });
-  await operation.locator(".opblock-summary-control").click();
+  await operation.locator(".opblock-summary-control").press("Enter");
   await expect(operation.locator(".opblock-summary-method")).toHaveText("POST");
   await expect(operation.getByRole("heading", { name: "Responses" })).toBeVisible();
   await expect(
     page.getByRole("button", { name: /try it out|execute|authorize/i }),
   ).toHaveCount(0);
+  const links = operation.locator(".response-col_links");
+  await expect(links.first()).toBeVisible();
+  const bounds = await links.first().evaluate((cell) => ({
+    right: Math.ceil(cell.getBoundingClientRect().right),
+    viewport: window.innerWidth,
+    document: document.documentElement.scrollWidth,
+  }));
+  expect(bounds.right).toBeLessThanOrEqual(bounds.viewport);
+  expect(bounds.document).toBeLessThanOrEqual(bounds.viewport);
   expect(rejected).toEqual([]);
 });
 

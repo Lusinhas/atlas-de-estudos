@@ -1,4 +1,7 @@
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server.edge";
 import { documentHeaders, type WorkerRuntime } from "~/application/worker";
+import { Layout } from "./layout";
 
 const policy = [
   "default-src 'none'",
@@ -11,23 +14,6 @@ const policy = [
   "frame-ancestors 'none'",
   "form-action 'none'",
 ].join("; ");
-
-const page = `<!doctype html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Documentação da API · Atlas de Estudos</title>
-  <link rel="icon" href="/favicon.svg">
-  <link rel="stylesheet" href="/api/docs/swagger-ui.css">
-  <script defer src="/api/docs/swagger-ui-bundle.js"></script>
-  <script defer src="/api/docs/viewer.js"></script>
-</head>
-<body>
-  <main id="swagger-ui"></main>
-  <noscript>Consulte o <a href="/api/openapi.json">contrato OpenAPI em JSON</a>.</noscript>
-</body>
-</html>`;
 
 export function documentation(
   request: Request,
@@ -43,11 +29,12 @@ export function documentation(
     return runtime.forward("ASSETS", request);
   }
 
-  const html = restricted
-    ? page.replace('<html lang="pt-BR">', '<html lang="pt-BR" data-session>')
-    : page;
+  const body =
+    request.method === "HEAD"
+      ? null
+      : `<!doctype html>${renderToStaticMarkup(createElement(Layout, { restricted }))}`;
 
-  return new Response(request.method === "HEAD" ? null : html, {
+  return new Response(body, {
     headers: { ...documentHeaders, "content-security-policy": policy },
   });
 }

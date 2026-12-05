@@ -5,6 +5,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [Arquivos na raiz](#raiz)
 - [Painel editorial](#editor)
 - [Acesso de estudantes](#identity)
+- [Documentação da API](#documentation)
 - [Página inicial](#home)
 - [Caderno e leitor offline](#notebook)
 - [Provas, questões e redação](#practice)
@@ -15,6 +16,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ## Raiz
 
 - [index.ts](../../services/frontend/src/styles/index.ts) — Reúne as folhas do caderno, prática, estudo, interface compartilhada, início, busca e painel editorial para o build do site.
+
+## [documentation/](../../services/frontend/src/styles/documentation/)
+
+- [index.ts](../../services/frontend/src/styles/documentation/index.ts) — Reúne os estilos do documento técnico e da interface Swagger.
+- [layout.css](../../services/frontend/src/styles/documentation/layout.css) — Adapta as faixas de navegação do Atlas e o espaço da página ao modo de consulta da API.
+- [viewer.css](../../services/frontend/src/styles/documentation/viewer.css) — Ajusta controles, foco e colunas do Swagger às dimensões do conteúdo e da tela.
 
 ## [identity/](../../services/frontend/src/styles/identity/)
 
@@ -254,3 +261,4 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Aplica os estados interativos após a composição das faixas de navegação em `ui/index.ts`.
 - [controls.css](../../services/frontend/src/styles/ui/interaction/controls.css) — Desenha as faces dos controles do cabeçalho nos estados de seleção, passagem do ponteiro e pressão.
+- [toast.css](../../services/frontend/src/styles/ui/interaction/toast.css) — Posiciona o aviso transitório, indica o foco e respeita áreas seguras e movimento reduzido.

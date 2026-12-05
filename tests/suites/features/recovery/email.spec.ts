@@ -17,6 +17,7 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
 
   try {
     const { origin } = site;
+    await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto(origin);
     await page.getByRole("link", { name: "Entrar", exact: true }).click();
     await page.getByRole("link", { name: "Esqueci minha senha" }).click();
@@ -41,6 +42,24 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     await page.getByRole("button", { name: "Redefinir senha" }).click();
     expect((await completed).status()).toBe(200);
     await expect(page.getByRole("status")).toContainText("Senha alterada");
+    await expect(page).toHaveURL(`${origin}/?conta=entrar`);
+    const toast = page.locator(".toast");
+    await expect(toast).toHaveCSS("position", "fixed");
+    await expect(toast).toHaveCSS("animation-name", "none");
+
+    const close = page.getByRole("button", { name: "Fechar aviso" });
+    const emailField = page.getByLabel("E-mail", { exact: true });
+    await emailField.focus();
+    await close.focus();
+    await close.press("Escape");
+    await expect(emailField).toBeFocused();
+    await expect(toast).toHaveCount(0);
+
+    await page.reload();
+    await expect(
+      page.getByRole("button", { name: "Entrar", exact: true }),
+    ).toBeEnabled();
+    await expect(toast).toHaveCount(0);
     await page.getByLabel("E-mail", { exact: true }).fill(email);
     await page.getByLabel("Senha", { exact: true }).fill(replacement);
     const remember = page.getByRole("checkbox", { name: "Lembrar de mim" });
