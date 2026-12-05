@@ -36,8 +36,18 @@ pub async fn import(
         }
         Err(_) => return problem(400, "INVALID_INPUT", "O volume TAR.GZ é inválido."),
     };
-    let Some(mut sections) = package::sections(&entries) else {
-        return problem(400, "INVALID_INPUT", "O manifesto do volume é inválido.");
+    let mut sections = match package::sections(&entries) {
+        Ok(sections) => sections,
+        Err(package::ManifestError::Invalid) => {
+            return problem(400, "INVALID_INPUT", "O manifesto do volume é inválido.");
+        }
+        Err(package::ManifestError::LegacyLessonEdits) => {
+            return problem(
+                400,
+                "LEGACY_LESSON_EDITS",
+                "Este volume contém revisões de aulas de um formato anterior.",
+            );
+        }
     };
 
     if let Err(error) = media::stage(env, &mut sections, &entries).await {

@@ -31,8 +31,10 @@ Na edição de uma questão, use **Pista 1** para uma orientação inicial e **P
 Em **Enviar imagem**, selecione o arquivo, escreva a descrição e confirme o envio. A API aceita até 8 MiB por requisição de mídia, contando o formulário. [Envio de mídia](../services/backend/src/features/media/writing/source.rs)
 
 1. Em **Exportar acervo**, selecione **Preparar exportação**. Guarde os volumes da mesma revisão com seus nomes originais. Para transferir para um acervo vazio, inclua as coleções vinculadas e os volumes de mídia.
-2. Em **Importar pacote**, selecione o pacote ou as partes da mesma revisão e clique em **Importar acervo**. O painel também aceita um ZIP de volumes. A API recebe um volume por vez e verifica seu manifesto. Uma importação sobre um acervo preenchido pode atualizar registros existentes.
+2. Em **Importar pacote**, selecione o pacote ou as partes da mesma revisão e clique em **Importar acervo**. O painel também aceita um ZIP de volumes ou um ZIP legado de acervo completo com manifesto `atlas-package` v1. O navegador converte esse pacote completo para TAR.GZ antes do envio. A API recebe um volume por vez e verifica seu manifesto. Uma importação sobre um acervo preenchido pode atualizar registros existentes.
 3. Quando a operação parar entre volumes, confira o progresso e selecione **Continuar importação**. Se o acervo de origem mudar durante a exportação, prepare os volumes novamente.
+
+Arquivos legados com `lessonEdits` descrevem alterações que dependem de uma versão anterior de cada aula. O importador recusa esse formato. Para transferir essas aulas, exporte os registros completos da instalação de origem.
 
 [Importador do painel](../services/frontend/src/features/editor/archives/importing) · [Validação dos volumes](../services/backend/src/features/editor/archive/writing) · [Teste de ida e volta](../tests/http/editor/transfer.ts)
 

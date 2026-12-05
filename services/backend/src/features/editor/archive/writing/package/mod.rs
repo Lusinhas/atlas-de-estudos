@@ -1,3 +1,3 @@
-pub use manifest::{SectionRows, sections};
+pub use manifest::{ManifestError, SectionRows, sections};
 
 mod manifest;

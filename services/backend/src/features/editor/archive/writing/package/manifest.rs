@@ -4,8 +4,24 @@ use super::super::super::format::{Entries, SECTIONS, Section};
 
 pub type SectionRows = Vec<(Section, Vec<Map<String, Value>>)>;
 
-pub fn sections(entries: &Entries) -> Option<SectionRows> {
-    let manifest: Value = from_slice(entries.get("manifest.json")?).ok()?;
+pub enum ManifestError {
+    Invalid,
+    LegacyLessonEdits,
+}
+
+pub fn sections(entries: &Entries) -> Result<SectionRows, ManifestError> {
+    let manifest: Value = entries
+        .get("manifest.json")
+        .and_then(|bytes| from_slice(bytes).ok())
+        .ok_or(ManifestError::Invalid)?;
+    if manifest.get("lessonEdits").is_some() {
+        return Err(ManifestError::LegacyLessonEdits);
+    }
+
+    read_sections(&manifest, entries).ok_or(ManifestError::Invalid)
+}
+
+fn read_sections(manifest: &Value, entries: &Entries) -> Option<SectionRows> {
     if manifest["format"].as_str() != Some("atlas-package")
         || manifest["version"].as_u64() != Some(1)
     {

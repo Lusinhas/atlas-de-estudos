@@ -1,4 +1,5 @@
 import { archiveSections, orderedArchiveFiles } from "@atlas/authoring";
+import { type LegacyEntry, legacyArchive } from "../legacy";
 import { directory } from "./directory";
 import { identify } from "./identity";
 import { member } from "./local";
@@ -25,6 +26,7 @@ export async function archiveSelection(files: File[], signal: AbortSignal) {
   );
   const seen = new Set<string>();
   const volumes: File[] = [];
+  const originals: LegacyEntry[] = [];
 
   if (!legacy && sorted[0]?.local !== 0) {
     malformed();
@@ -35,13 +37,23 @@ export async function archiveSelection(files: File[], signal: AbortSignal) {
     const limit = sorted[index + 1]?.local ?? start;
     const payload = await member(file, entry, limit, signal, legacy);
 
-    if (!legacy && entry.name !== "LEIA-ME.txt") {
+    if (legacy) {
+      originals.push({
+        name: entry.name.replace(/^\.\//, ""),
+        size: entry.size,
+        method: entry.method,
+        checksum: entry.checksum,
+        compressed: payload,
+      });
+    } else if (entry.name !== "LEIA-ME.txt") {
       const volume = new File([payload], entry.name, { type: "application/gzip" });
       volumes.push(identify(volume, entry));
     }
   }
 
-  return orderedArchiveFiles(legacy ? files : volumes);
+  const selected = legacy ? [await legacyArchive(file, originals, signal)] : volumes;
+
+  return orderedArchiveFiles(selected);
 }
 
 function checkName(raw: string, legacy: boolean, seen: Set<string>) {
