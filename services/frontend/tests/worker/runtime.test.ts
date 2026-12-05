@@ -80,6 +80,7 @@ test("o SSR distingue conexão, leitura e renderização sem registrar a exceç�
 
     expect(response.status).toBe(503);
     expect(response.headers.get("referrer-policy")).toBe("no-referrer");
+    expect(response.headers.get("cross-origin-embedder-policy")).toBe("credentialless");
     expect(response.headers.get("content-security-policy")).toContain("object-src");
     expect(response.headers.get("cache-control")).toBe("no-store");
   }

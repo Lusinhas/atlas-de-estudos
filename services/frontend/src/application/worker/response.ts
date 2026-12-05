@@ -3,6 +3,7 @@ export const documentHeaders = {
   "cache-control": "no-store",
   "x-content-type-options": "nosniff",
   "referrer-policy": "no-referrer",
+  "cross-origin-embedder-policy": "credentialless",
   "x-frame-options": "DENY",
   "content-security-policy": [
     "default-src 'self'",
