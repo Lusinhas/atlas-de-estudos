@@ -43,7 +43,7 @@
   align-items: center;
   gap: 0.7rem;
 }
-.nb-reader .st-example header > svg {
+.nb-reader .st-example h2 > svg {
   display: none;
 }
 .nb-reader .nb-passage .rich p + p {

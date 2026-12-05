@@ -26,9 +26,9 @@ export function Exercises({
               {task.category ? (
                 <small>{task.category}</small>
               ) : (
-                <Icon name="essay" size={21} />
+                <Icon name="edit" size={21} />
               )}
-              {task.title}
+              <span>{task.title}</span>
             </h2>
           </header>
           <div>

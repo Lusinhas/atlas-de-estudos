@@ -1,0 +1,33 @@
+.st-notes {
+  margin: 20px 0;
+}
+.st-notes .st-btn {
+  margin-top: 9px;
+}
+.st-notes span {
+  margin-left: 12px;
+}
+.st-exercise .st-notes {
+  margin: 16px 0;
+}
+.st-exercise .st-notes label {
+  font:
+    650 14.4px / 1.7 Inter,
+    sans-serif;
+}
+.st-exercise .st-notes textarea {
+  height: 96px;
+  min-height: 96px;
+  margin-top: 6.4px;
+  resize: vertical;
+}
+.st-exercise .st-notes button {
+  gap: 8.8px;
+  min-height: 38px;
+  font-size: 15.68px;
+}
+.st-exercise .st-notes button:disabled {
+  opacity: 1;
+  background: #dce4ee;
+  color: #546478;
+}

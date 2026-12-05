@@ -40,11 +40,13 @@ export function Examples({ data }: Props) {
       {choices[index] && (
         <section id="exemplo" className="st-example st-box">
           <header>
-            <Icon name="lesson" />
-            <h2>Exemplo adaptado de vestibular</h2>
+            <h2>
+              <Icon name="lesson" size={30} />
+              Exemplo adaptado de vestibular
+            </h2>
             {choices.length > 1 && (
               <button type="button" className="st-btn" onClick={draw}>
-                <Shuffle size={15} aria-hidden="true" /> Sortear outro exemplo
+                <Shuffle size={16} aria-hidden="true" /> Sortear outro exemplo
               </button>
             )}
           </header>

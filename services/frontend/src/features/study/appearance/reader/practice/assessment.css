@@ -2,28 +2,25 @@
   overflow: hidden;
 }
 .st-assessment > header {
-  display: flex;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
   gap: 12px;
-  padding: 16px 24px;
+  padding: 16px 23.2px;
 }
 .st-assessment h2 {
   font:
-    700 20px / 1.3 Inter,
+    710 19.84px / 1.3 Inter,
     sans-serif;
+  color: #203b63;
+  letter-spacing: -0.025em;
   margin: 0;
 }
 .st-assessment form {
   padding: 18px 24px;
 }
 .st-assessment :where(header) .st-btn {
-  margin-left: auto;
-}
-.st-assessment footer {
-  padding: 12px 24px;
-  border-top: 1px solid #c3d6ed;
-  background: #f3f6fc;
-  font-size: 14px;
+  justify-self: start;
 }
 .st-assessment fieldset {
   border: 0;
@@ -47,36 +44,14 @@
 .st-assessment :where(form .rich) p {
   margin: 4px 0;
 }
-@media (max-width: 720px) {
-  .st-assessment > header {
-    flex-wrap: wrap;
-  }
-  .st-assessment > header,
-  .st-assessment form {
-    padding: 16px;
-  }
-}
 .st-assessment header > .st-book {
-  width: 42px;
-  height: 42px;
-}
-.st-assessment :where(header) h2 {
-  font-size: 20px;
-}
-.st-assessment header {
-  min-height: 82px;
-}
-@media (max-width: 720px) {
-  .st-assessment header {
-    padding: 16px;
-  }
-  .st-assessment :where(header) .st-btn {
-    margin-left: 0;
-    width: max-content;
-  }
+  width: 43.2px;
+  height: 43.2px;
 }
 .st-assessment footer {
   display: flex;
+  border-top: 1px solid #c3d6ed;
+  background: #f3f6fc;
   align-items: flex-start;
   gap: 8px;
   padding: 10.24px 16px;
@@ -104,4 +79,16 @@
   font:
     500 14.88px / 1.4 Inter,
     sans-serif;
+}
+@media (max-width: 720px) {
+  .st-assessment > header {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .st-assessment > header,
+  .st-assessment form {
+    padding: 16px;
+  }
+  .st-assessment :where(header) .st-btn {
+    grid-column: 1 / -1;
+  }
 }

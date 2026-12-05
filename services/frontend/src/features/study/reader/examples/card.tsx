@@ -1,3 +1,4 @@
+import { Compass } from "lucide-react";
 import type { Example } from "~/features/study/reader/publication";
 import { RichText } from "~/ui/content";
 import { Icon } from "~/ui/elements";
@@ -34,14 +35,14 @@ export function ExampleCard({ example }: { example: Example }) {
           <RichText value={example.support} />
         </blockquote>
       )}
-      <RichText value={example.situation} />
+      {example.situation && <RichText value={example.situation} />}
       <div className="st-prompt">
         <RichText value={example.prompt} />
       </div>
       {example.method && (
         <aside>
           <h3>
-            <Icon name="track" size={16} />
+            <Compass size={30} strokeWidth={1.7} aria-hidden="true" />
             {example.board ? "Ponto de partida" : "Por onde começar"}
           </h3>
           <RichText value={example.method} />

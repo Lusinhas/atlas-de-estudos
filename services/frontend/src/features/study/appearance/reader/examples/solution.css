@@ -1,0 +1,30 @@
+.st-examplebody .st-summary {
+  border-top: 1px solid #c8d7e9;
+  padding: 0;
+  margin: 2.4px calc(-1 * var(--example-inset)) -20px;
+}
+.st-examplebody summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7.04px;
+  min-height: 48px;
+  padding: 11.2px var(--example-inset);
+  list-style: none;
+  color: #29517b;
+  background: #f3f7fc;
+  font:
+    645 14.88px / 1.4 Inter,
+    sans-serif;
+}
+.st-examplebody .st-summary > .rich,
+.st-examplebody .st-summary > h3 {
+  padding: 8px var(--example-inset);
+}
+.st-examplebody details[open] summary span:first-child,
+.st-examplebody details:not([open]) summary span:nth-child(2) {
+  display: none;
+}
+.st-examplebody details[open] summary svg {
+  transform: rotate(180deg);
+}

@@ -1,0 +1,31 @@
+.st-exercise .st-summary {
+  padding: 10.4px 13.6px;
+  background: #f5f8fd;
+  border: 1px solid #bdcde2;
+  border-radius: 8px;
+}
+.st-exercise .st-summary summary {
+  display: flex;
+  align-items: center;
+  gap: 8.8px;
+  list-style: none;
+  color: #315583;
+  font:
+    645 14.88px / 1.4 Inter,
+    sans-serif;
+}
+.st-exercise .st-summary summary > svg:last-child {
+  margin-left: auto;
+}
+.st-exercise details[open] summary svg:last-child {
+  transform: rotate(180deg);
+}
+.st-exercise details:not([open]) summary span:nth-child(3),
+.st-exercise details[open] summary span:nth-child(2) {
+  display: none;
+}
+.st-exercise .st-review {
+  margin-bottom: 12.8px;
+  gap: 6px;
+  background: #edf3ff;
+}
