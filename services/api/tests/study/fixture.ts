@@ -1,12 +1,18 @@
 import type { Client } from "../fixtures";
 import { courses, exams } from "../public/seed";
-import { document, source } from "./material";
+import { document, figureKey, source } from "./material";
 
 export async function seed(client: Client) {
   await courses(client);
   const ids = await exams(client);
   const db = client.env.DB;
   const order = ["orbita", "rascunho", "ondas"];
+  const picture = Uint8Array.fromBase64(
+    "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aVksAAAAASUVORK5CYII=",
+  );
+  await client.env.R2.put(figureKey, picture, {
+    httpMetadata: { contentType: "image/png" },
+  });
 
   await db.batch([
     db
@@ -31,6 +37,10 @@ export async function seed(client: Client) {
     db
       .prepare("INSERT INTO lesson_studies(source_key,document) VALUES('orbita',?)")
       .bind(JSON.stringify(document)),
+    db
+      .prepare(`INSERT INTO assets(id,key,bucket,mime,bytes,created_at)
+      VALUES(?,?,'atlas-assets','image/png',?,'2025-01-01T00:00:00.000Z')`)
+      .bind(crypto.randomUUID(), figureKey, picture.length),
   ]);
 
   return ids.question;

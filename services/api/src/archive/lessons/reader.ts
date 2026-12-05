@@ -31,14 +31,15 @@ export async function reader(db: D1Database, parts: string[]) {
 
   const { sourceKey, ...row } = entry;
   const detail = lesson(row);
+  const material = readStudy(db, entry.id, sourceKey, detail).then((result) =>
+    publicNotes(sourceKey, result),
+  );
   const [adjacent, attached, reading] = await Promise.all([
     courseNavigation(db, detail.course, entry.id).then((curriculum) =>
       neighbors(db, entry.id, detail.course, curriculum),
     ),
-    assets(db, detail),
-    readStudy(db, entry.id, sourceKey, detail).then((result) =>
-      publicNotes(sourceKey, result),
-    ),
+    material.then(({ content, study }) => assets(db, study, content, detail)),
+    material,
   ]);
   const { previous, next } = adjacent;
   const courseSlug = detail.course.slug;
