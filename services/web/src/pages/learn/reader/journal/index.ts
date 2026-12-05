@@ -1,1 +1,0 @@
-export { ReadingJournal } from "./journal";

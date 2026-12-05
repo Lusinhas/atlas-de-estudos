@@ -1,1 +1,0 @@
-export { printedLines } from "./lines";

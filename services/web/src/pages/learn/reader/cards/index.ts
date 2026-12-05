@@ -1,1 +1,0 @@
-export { readingCards } from "./group";

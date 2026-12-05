@@ -1,1 +1,0 @@
-export { EssayDraft } from "./view";

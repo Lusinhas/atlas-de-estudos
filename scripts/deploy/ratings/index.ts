@@ -1,1 +1,0 @@
-export { ratingStatements } from "./questions";

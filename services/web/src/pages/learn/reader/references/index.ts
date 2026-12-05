@@ -1,1 +1,0 @@
-export { Bibliography } from "./details";

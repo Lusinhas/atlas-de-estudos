@@ -1,1 +1,0 @@
-export { renderRoute } from "../render";
