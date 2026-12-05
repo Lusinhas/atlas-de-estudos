@@ -23,18 +23,24 @@
   position: relative;
   display: flex;
   align-items: flex-start;
-  gap: 15px;
+  gap: 15.2px;
   border: 1px solid #b9cdee;
   border-radius: 8px;
   margin-bottom: 8px;
-  padding: 12px 18px;
+  padding: 12.48px 18.4px;
   cursor: pointer;
   color: #263f67;
 }
 .pr-choice > strong {
-  padding: 3px 6px;
-  border: 1px solid #a2bce7;
-  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 clamp(28.8px, 2.3vw, 32.8px);
+  min-height: 28.8px;
+  font:
+    735 14.4px / 1 Inter,
+    sans-serif;
+  border: 1px solid #91a9cc;
+  border-radius: 6px;
   background: white;
   box-shadow: 0 2px 0 #ccd9ed;
   color: #33578b;
@@ -43,20 +49,27 @@
 .pr-choice input {
   position: absolute;
   opacity: 0;
-  width: 1px;
-  height: 1px;
+  z-index: 1;
+  margin: 0;
+  width: 28.8px;
+  height: 28.8px;
+  cursor: pointer;
 }
 .pr-sum {
-  border: 1px solid #b2c8ec;
+  border: 1px solid var(--pr-line);
+  box-shadow: 0 2px 0 var(--pr-shadow);
   border-radius: 10px;
   overflow: clip;
 }
 .pr-sum legend {
   float: left;
   width: 100%;
-  padding: 12px 18px;
-  background: #f8fbfe;
-  color: #233c60;
+  padding: 10.56px clamp(8.8px, 1.4vw, 18.4px);
+  font:
+    690 15.52px / 1.4 Inter,
+    sans-serif;
+  background: #f8fbff;
+  color: #203652;
 }
 .pr-sum .pr-choice {
   clear: both;
@@ -71,4 +84,15 @@
 }
 .pr-choice:has(input:focus-visible) {
   outline: 3px solid #456ae4;
+}
+.pr-sum legend {
+  border-bottom: 1px solid #bed0e8;
+}
+.pr-sum .pr-choice:first-of-type {
+  border-top: 0;
+}
+.pr-sum output strong {
+  display: inline-flex;
+  align-items: center;
+  min-height: 22px;
 }

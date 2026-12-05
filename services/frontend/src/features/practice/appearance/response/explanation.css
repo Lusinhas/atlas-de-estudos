@@ -1,0 +1,91 @@
+.pr-explanation {
+  padding: 16.8px clamp(16.8px, 2vw, 26.4px) 18.4px;
+  color: #243750;
+  font:
+    430 clamp(16px, 1.2vw, 16.56px) / 1.65 Inter,
+    sans-serif;
+}
+.pr-explanation .pr-reading {
+  color: inherit;
+  font: inherit;
+}
+.pr-explanation .pr-reading > * + * {
+  margin-top: 11.52px;
+}
+.pr-explanation h3 {
+  font:
+    720 clamp(18.4px, 1.5vw, 20.96px) / 1.35 Inter,
+    sans-serif;
+  letter-spacing: -0.023em;
+  color: #233e66;
+  margin: 0 0 10.88px;
+}
+.pr-key,
+.pr-key > span {
+  display: flex;
+  align-items: center;
+  gap: 6.88px;
+}
+.pr-key {
+  justify-content: space-between;
+  border: 1px solid #b8d4cc;
+  border-radius: 9px;
+  background: #eaf5f1;
+  color: #215447;
+  padding: 9.28px 13.76px;
+  margin-bottom: clamp(15.2px, 1.35vw, 17.92px);
+  font:
+    610 14.72px / 1.4 Inter,
+    sans-serif;
+}
+.pr-key svg {
+  background: #2d6e59;
+  border-radius: 5px;
+  padding: 5px;
+  width: 29.6px;
+  height: 29.6px;
+  color: white;
+}
+.pr-key > span:last-child {
+  font-size: 13.76px;
+  font-weight: 500;
+}
+.pr-key b {
+  background: white;
+  border: 1px solid #9dc4b5;
+  color: #165a45;
+  border-radius: 8px;
+  padding: 4px 7.2px;
+  font-size: 16px;
+}
+.practice .pr-explanation footer {
+  background: none;
+  border-top: 1px solid #d5dfe9;
+  padding: 12.8px 0 0;
+  margin-top: 16px;
+}
+.pr-explanation footer .pr-button {
+  justify-content: flex-start;
+  text-align: start;
+  padding: 7.2px 11.2px 7.2px 8px;
+  gap: 10.4px;
+  background: #f8fbff;
+  font:
+    650 14.56px / 1.35 Inter,
+    sans-serif;
+}
+.pr-explanation footer small {
+  display: block;
+  color: #47577a;
+  font-size: 12.16px;
+  font-weight: 550;
+}
+.pr-explanation footer svg {
+  flex: none;
+}
+.pr-explanation footer svg:first-child {
+  box-sizing: content-box;
+  padding: 6px;
+  border-radius: 6px;
+  background: #e5eefb;
+}

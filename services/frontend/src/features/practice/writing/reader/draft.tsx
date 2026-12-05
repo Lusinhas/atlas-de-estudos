@@ -7,7 +7,7 @@ export function WritingTitle() {
     <div className="pr-writing-title">
       <h2>Proposta de escrita</h2>
       <a className="pr-button" href="#rascunho">
-        <Icon name="edit" size={15} />
+        <Icon name="edit" size={16} />
         Ir ao rascunho
       </a>
     </div>
@@ -46,21 +46,23 @@ export function Draft({ id, title }: { id: string; title: string }) {
   }
 
   return (
-    <section className="pr-card pr-pad pr-draft" id="rascunho">
+    <section className="pr-draft" id="rascunho">
       <h2>Seu rascunho</h2>
-      <label>
-        Texto da redação
-        <textarea rows={14} value={text} onChange={(e) => set(e.target.value)} />
-      </label>
-      <button
-        type="button"
-        className="pr-button primary"
-        disabled={saved === text}
-        onClick={save}
-      >
-        Salvar rascunho
-      </button>
-      <span role="status">{message}</span>
+      <div className="pr-card">
+        <label>
+          Texto da redação
+          <textarea rows={14} value={text} onChange={(e) => set(e.target.value)} />
+        </label>
+        <button
+          type="button"
+          className="pr-button primary"
+          disabled={saved === text}
+          onClick={save}
+        >
+          Salvar rascunho
+        </button>
+        <span role="status">{message}</span>
+      </div>
     </section>
   );
 }

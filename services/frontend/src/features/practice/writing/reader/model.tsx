@@ -1,5 +1,6 @@
 import { Banner, Frame, Outside, ToolTitle } from "~/features/practice/ui";
 import { Reading } from "~/features/practice/ui/layout/blocks";
+import { Icon } from "~/ui/elements";
 import type { Model } from "./material";
 
 export function ModelPage({ model: m }: { model: Model }) {
@@ -32,8 +33,14 @@ export function ModelPage({ model: m }: { model: Model }) {
           <section className="pr-card" aria-label="Fontes do modelo">
             <h2>Fontes</h2>
             <div className="pr-pad">
-              <Outside href={m.sourceUrl}>Abrir texto original</Outside>
-              <Outside href={m.criteriaUrl}>Ver critérios da banca</Outside>
+              <Outside href={m.sourceUrl}>
+                <Icon name="exam" size={16} />
+                Abrir texto original
+              </Outside>
+              <Outside href={m.criteriaUrl}>
+                <Icon name="lesson" size={16} />
+                Ver critérios da banca
+              </Outside>
             </div>
           </section>
         </aside>

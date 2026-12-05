@@ -1,74 +1,49 @@
-@media (min-width: 721px) {
-  .wrap.page.pr-wide {
-    width: min(1224px, calc(100% - 80px));
-    --pr-gap: clamp(21.6px, 2.7vw, 36px);
-  }
-  .pr-wide .pr-banner {
+@media (min-width: 681px) {
+  .practice .pr-banner {
     margin-bottom: var(--pr-gap);
     box-shadow: 3px 5px 0 #29417d;
   }
-  .pr-wide .pr-banner > div {
-    padding: clamp(21px, 3.3vw, 48px);
+  .practice .pr-banner > div {
+    padding: clamp(25px, 3.3vw, 48px);
   }
-  .pr-wide .pr-banner h1 {
+  .practice .pr-banner h1 {
     font-size: clamp(43.2px, 5vw, 76px);
   }
-  .pr-wide .pr-banner.compact h1 {
+  .practice .pr-banner.compact h1 {
     font-size: clamp(32px, 3.8vw, 56px);
   }
-  .pr-wide .pr-banner p {
+  .practice .pr-banner p {
     margin-top: 12.8px;
     font-size: clamp(16px, 1.25vw, 17.92px);
     max-width: 41em;
     line-height: 1.6;
   }
-  .pr-wide .pr-banner figure {
+  .practice .pr-banner figure {
     width: 27.54%;
   }
-  .pr-wide .pr-banner figure img {
-    width: 90%;
-    height: 212px;
-    padding: 10px;
-  }
-  .pr-wide .pr-section {
-    margin-block: var(--pr-gap) 14.4px;
-    padding-bottom: 9.6px;
+  .practice .pr-section {
     font-size: clamp(26.4px, 2.55vw, 38px);
   }
-  .pr-wide .pr-form {
+  .practice .pr-form {
     padding: clamp(15px, 1.8vw, 23.2px);
-    gap: 13.6px;
+    column-gap: 13.6px;
   }
-  .pr-wide .pr-fields label {
+  .practice .pr-fields label {
     flex: 1 1 0;
   }
-  .pr-wide .pr-fields label:has(input[type="search"]) {
+  .practice .pr-fields label:has(input[type="search"]) {
     flex: 1.84 1 0;
   }
-  .pr-wide .pr-boards + .pr-fields label:has(input[type="search"]) {
+  .practice .pr-filter .pr-fields {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+  .practice .pr-boards + .pr-fields label:has(input[type="search"]) {
     flex-grow: 2.09;
   }
-  .pr-wide .pr-fields input,
-  .pr-wide .pr-fields select {
+  .practice .pr-fields input,
+  .practice .pr-fields select {
     border-radius: 9px;
     font-weight: 460;
-  }
-  .pr-wide .pr-form .pr-button.primary {
-    padding: 6.4px 17.6px;
-    font:
-      670 16px / 1.2 Inter,
-      sans-serif;
-    margin-bottom: 2px;
-    border-radius: 11px;
-    border-color: #264389;
-    background: #2648cc;
-    box-shadow: 0 2px 0 #1a367d;
-  }
-  .pr-wide .pr-row {
-    border-radius: 13px;
-    padding: 14.4px 22.4px;
-  }
-  .pr-wide .pr-row h3 {
-    font-size: clamp(17.6px, 1.4vw, 19.2px);
   }
 }

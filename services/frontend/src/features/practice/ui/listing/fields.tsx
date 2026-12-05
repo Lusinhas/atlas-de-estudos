@@ -1,4 +1,5 @@
 import type { FormEvent } from "react";
+import { Icon } from "~/ui/elements";
 
 export interface Option {
   value: string;
@@ -21,14 +22,17 @@ export function Select({
   return (
     <label>
       {label}
-      <select name={name} defaultValue={initial ?? ""}>
-        <option value="">{empty ?? "Todas as opções"}</option>
-        {options.map((o) => (
-          <option value={o.value} key={o.value}>
-            {o.label}
-          </option>
-        ))}
-      </select>
+      <span className="pr-select">
+        <select name={name} defaultValue={initial ?? ""}>
+          <option value="">{empty ?? "Todas as opções"}</option>
+          {options.map((o) => (
+            <option value={o.value} key={o.value}>
+              {o.label}
+            </option>
+          ))}
+        </select>
+        <Icon name="down" size={16} />
+      </span>
     </label>
   );
 }

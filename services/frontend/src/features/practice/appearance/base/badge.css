@@ -1,14 +1,14 @@
 .pr-badge {
   display: inline-flex;
   align-items: center;
-  border: 1px solid #e6c884;
+  border: 1px solid #dcca99;
   border-radius: 6px;
-  background: #fff5df;
-  color: #88570c;
+  background: #fff5dc;
+  color: #785514;
   font:
-    700 12.6px / 18px Inter,
+    660 12.48px / 1.4 Inter,
     sans-serif;
-  padding: 1px 7px;
+  padding: 1.6px 6.72px;
 }
 .pr-badge.dificil {
   background: #fff1ed;

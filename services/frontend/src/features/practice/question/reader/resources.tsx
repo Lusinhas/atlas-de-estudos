@@ -67,16 +67,27 @@ export function Resources({ q }: { q: Question }) {
         </div>
       </section>
       <section className="pr-card pr-exam-note" aria-label="Caderno da prova">
-        <strong>
-          {q.exam.institution.shortName} {q.exam.year}
-        </strong>
-        <p>
-          {q.exam.phase} · {caption(q.exam.booklet)}
-        </p>
+        <div className="pr-exam-heading">
+          <i>
+            <Icon name="exam" size={22} />
+          </i>
+          <div>
+            <strong>
+              {q.exam.institution.shortName} {q.exam.year}
+            </strong>
+            <p>
+              {q.exam.phase} · {caption(q.exam.booklet)}
+            </p>
+          </div>
+        </div>
         <a className="pr-button" href={examLink(q.exam)}>
+          <Icon name="lesson" size={16} />
           Abrir caderno da prova
         </a>
-        <Outside href={q.sourceUrl}>Abrir PDF da prova</Outside>
+        <Outside href={q.sourceUrl}>
+          <Icon name="exam" size={16} />
+          Abrir PDF da prova
+        </Outside>
       </section>
     </aside>
   );

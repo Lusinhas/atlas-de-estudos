@@ -50,6 +50,7 @@ export function Book({
           {total} de {original} questões disponíveis.
         </p>
       )}
+      {!total && <p>As questões deste caderno ainda não foram individualizadas.</p>}
       <ul className="pr-list" aria-label="Questões do caderno">
         {questions.items.map((q) => (
           <Row

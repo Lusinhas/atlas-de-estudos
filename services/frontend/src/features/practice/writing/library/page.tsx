@@ -40,7 +40,6 @@ export function Workshop({ url, listing, boards, library }: Props) {
 
   return (
     <Frame
-      wide={first}
       back={first ? undefined : "/redacoes"}
       label={first ? "Redações" : "Oficina de redação"}
     >

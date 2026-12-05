@@ -1,32 +1,34 @@
 .wrap.page.practice {
-  --pr-line: #b2c7ec;
-  --pr-shadow: #c4d3e8;
-  width: min(1200px, calc(100% - 64px));
+  --pr-line: #b5c7de;
+  --pr-indent: 1.65em;
+  --pr-gap: clamp(21.6px, 2.7vw, 36px);
+  --pr-shadow: #c5d4e9;
+  width: min(1224px, calc(100% - 80px));
   margin-inline: auto;
   color: #19275a;
-  padding-block: 24px 64px;
+  padding-block: 24px 16px;
 }
 .practice .pr-breadcrumb {
   display: flex;
-  gap: 12px;
+  gap: 8.8px;
   align-items: center;
   font-size: 13.76px;
   line-height: 16px;
   color: #47577a;
-  margin: 0 0 21px;
+  margin: 0 0 20.8px;
 }
 .pr-breadcrumb a {
-  font-weight: 600;
-  color: #18358b;
+  font-weight: 650;
+  color: #152d90;
   text-decoration: none;
 }
 .practice .pr-section {
   color: #203652;
-  font: 730 32.64px / 1.13 var(--display);
+  font: 730 clamp(26.4px, 2.55vw, 38px) / 1.13 var(--display);
   letter-spacing: -0.022em;
-  margin: 34px 0 14px;
-  padding-bottom: 11px;
-  border-bottom: 1px solid #cbd8ec;
+  margin: var(--pr-gap) 0 14.4px;
+  padding-bottom: 9.6px;
+  border-bottom: 1px solid #c9d6e7;
 }
 .pr-card,
 .pr-form,
@@ -69,10 +71,20 @@
 .pr-between {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 11.2px;
   flex-wrap: wrap;
 }
 .pr-between {
   justify-content: space-between;
-  margin-block: 22px;
+  margin: 20px 0 0;
+}
+.practice .pr-between .pr-button {
+  min-height: 44px;
+  border-radius: 9px;
+  font-weight: 660;
+}
+@media (max-width: 680px) {
+  .pr-between .pr-button {
+    flex: 1;
+  }
 }

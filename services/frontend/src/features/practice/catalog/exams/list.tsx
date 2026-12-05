@@ -25,7 +25,7 @@ export function Exams({
   const selected = url.searchParams.get("instituicoes");
 
   return (
-    <Frame wide label="Provas">
+    <Frame label="Provas">
       <Banner
         title="Arquivo de provas"
         art="exams.webp"
@@ -36,14 +36,17 @@ export function Exams({
           <i>
             <Icon name="exam" size={20} />
           </i>
-          <h2>Escolha uma instituição</h2>
-          <small>{boards.items.length} bancas no acervo</small>
+          <div>
+            <h2>Escolha uma instituição</h2>
+            <p>{boards.items.length} bancas no acervo</p>
+          </div>
         </div>
         <nav aria-label="Escolha uma instituição">
           {boards.items.map((item) => (
             <a
               className={`pr-button${selected === item.slug ? " primary" : ""}`}
               key={item.slug}
+              aria-current={selected === item.slug ? "true" : undefined}
               href={
                 selected === item.slug ? "/provas" : `/provas?instituicoes=${item.slug}`
               }

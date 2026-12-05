@@ -1,0 +1,44 @@
+.pr-reference {
+  background: #f9fbff;
+  overflow: hidden;
+}
+.pr-list:has(.pr-reference) {
+  gap: 14.4px;
+}
+.practice .pr-reference summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: white;
+  padding: 16px clamp(16px, 1.75vw, 24.8px);
+  border-bottom: 1px solid transparent;
+}
+.practice .pr-reference summary::after {
+  content: none;
+}
+.pr-reference summary svg {
+  flex: none;
+}
+.pr-reference[open] summary {
+  border-bottom-color: var(--pr-line);
+}
+.pr-reference[open] summary svg {
+  transform: rotate(180deg);
+}
+.pr-reference small {
+  display: block;
+  color: #465f86;
+  font:
+    600 13.6px / 1.45 Inter,
+    sans-serif;
+  margin-bottom: 3.2px;
+}
+.pr-reference summary strong {
+  display: block;
+  font: 720 clamp(22.4px, 2vw, 28.8px) / 1.18 var(--display);
+  color: #19275a;
+}
+.pr-reference .pr-pad {
+  padding: 17.6px clamp(16px, 1.75vw, 24.8px) 20.8px;
+}

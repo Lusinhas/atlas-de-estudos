@@ -1,4 +1,6 @@
+import { SlidersHorizontal } from "lucide-react";
 import { caption, Field, Select, search } from "~/features/practice/ui";
+import { Icon } from "~/ui/elements";
 import type { Label } from "./facets";
 
 const fields = [
@@ -59,7 +61,11 @@ export function Filters({
           !!get("comResolucao")
         }
       >
-        <summary>Mais filtros</summary>
+        <summary>
+          <SlidersHorizontal size={18} aria-hidden="true" />
+          Mais filtros
+          <Icon name="down" size={16} />
+        </summary>
         <div className="pr-filter-grid">
           {selects.slice(2)}
           <Select

@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { formatCount } from "~/features/practice/ui/layout";
 import { Icon } from "~/ui/elements";
 
@@ -19,6 +20,7 @@ export function Pages({ url, total, page, pageSize }: Props) {
     query.set("pagina", String(number));
     return `${url.pathname}?${query}`;
   }
+
   const numbers = [...new Set([1, page - 1, page, page + 1, last])]
     .filter((n) => n > 0 && n <= last)
     .sort((a, b) => a - b);
@@ -28,34 +30,39 @@ export function Pages({ url, total, page, pageSize }: Props) {
       <p>
         <strong>{formatCount(total)}</strong> resultados
       </p>
-      {page > 1 ? (
-        <a aria-label="Página anterior" href={href(page - 1)}>
-          ‹
-        </a>
-      ) : (
-        <button type="button" disabled aria-label="Página anterior">
-          ‹
-        </button>
-      )}
-      {numbers.map((n) => (
-        <a
-          key={n}
-          href={href(n)}
-          aria-current={page === n ? "page" : undefined}
-          aria-label={`Página ${n} de ${last}`}
-        >
-          {n}
-        </a>
-      ))}
-      {page < last ? (
-        <a aria-label="Próxima página" href={href(page + 1)}>
-          <Icon name="next" size={17} />
-        </a>
-      ) : (
-        <button type="button" disabled aria-label="Próxima página">
-          ›
-        </button>
-      )}
+      <div>
+        <Direction previous href={page > 1 ? href(page - 1) : undefined} />
+        {numbers.map((number, index) => (
+          <Fragment key={number}>
+            {index > 0 && number > numbers[index - 1] + 1 && (
+              <span aria-hidden="true">…</span>
+            )}
+            <a
+              href={href(number)}
+              aria-current={page === number ? "page" : undefined}
+              aria-label={`Página ${number} de ${last}`}
+            >
+              {number}
+            </a>
+          </Fragment>
+        ))}
+        <Direction href={page < last ? href(page + 1) : undefined} />
+      </div>
     </nav>
+  );
+}
+
+function Direction({ previous, href }: { previous?: boolean; href?: string }) {
+  const label = previous ? "Página anterior" : "Próxima página";
+  const icon = <Icon name="next" size={16} />;
+
+  return href ? (
+    <a aria-label={label} href={href} rel={previous ? "prev" : "next"}>
+      {icon}
+    </a>
+  ) : (
+    <button type="button" disabled aria-label={label} data-previous={previous}>
+      {icon}
+    </button>
   );
 }

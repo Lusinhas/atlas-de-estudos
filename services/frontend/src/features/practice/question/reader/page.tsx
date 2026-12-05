@@ -1,11 +1,11 @@
 import { Fragment } from "react";
 import { Answer, propositions } from "~/features/practice/question/answer";
+import { Guidance } from "~/features/practice/question/solution";
 import { Badge, caption, Frame, Meta, ToolTitle } from "~/features/practice/ui";
 import { Reading } from "~/features/practice/ui/layout/blocks";
 import { Icon } from "~/ui/elements";
 import type { Question } from "./question";
 import { Resources } from "./resources";
-import { Guidance } from "./solution";
 
 export function QuestionPage({ q, url }: { q: Question; url: URL }) {
   const numeric = propositions(q).length > 0;
@@ -18,7 +18,8 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
     <Frame label="Banco de questões" back="/questoes">
       <header className="pr-question-head">
         <h1>
-          Questão <strong>{q.code ?? q.number}</strong>
+          <span>Questão</span>
+          <strong>{q.code ?? q.number}</strong>
         </h1>
         <div>
           <p>
@@ -55,11 +56,12 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
           <Guidance q={q} />
           <nav className="pr-between" aria-label="Navegação entre questões">
             <a className="pr-button" href="/questoes">
+              <Icon name="back" size={17} />
               Voltar ao banco
             </a>
             {q.nextQuestionId && (
               <a
-                className="pr-button"
+                className="pr-button primary"
                 href={
                   "/questoes/" +
                   q.nextQuestionId +
@@ -70,6 +72,7 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
                 }
               >
                 Próxima questão
+                <Icon name="arrow" size={17} />
               </a>
             )}
           </nav>

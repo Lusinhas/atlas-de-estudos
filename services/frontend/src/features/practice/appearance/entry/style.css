@@ -2,13 +2,15 @@
 @import "~/features/practice/appearance/base/banner.css";
 @import "~/features/practice/appearance/controls/buttons.css";
 @import "~/features/practice/appearance/controls/forms.css";
+@import "~/features/practice/appearance/controls/filters.css";
 @import "~/features/practice/appearance/controls/boards.css";
 @import "~/features/practice/appearance/base/lists.css";
 @import "~/features/practice/appearance/base/badge.css";
+@import "~/features/practice/appearance/question/identity.css";
 @import "~/features/practice/appearance/question/reader.css";
 @import "~/features/practice/appearance/question/sidebar.css";
 @import "~/features/practice/appearance/question/choices.css";
-@import "~/features/practice/appearance/question/answer.css";
+@import "~/features/practice/appearance/response/controls.css";
 @import "~/features/practice/appearance/writing/reading.css";
 @import "~/features/practice/appearance/writing/sections.css";
 @import "~/features/practice/appearance/writing/essay.css";
@@ -19,3 +21,10 @@
 @import "~/features/practice/appearance/desktop/frame.css";
 @import "~/features/practice/appearance/desktop/writing.css";
 @import "~/features/practice/appearance/desktop/archive.css";
+@import "~/features/practice/appearance/material/activity.css";
+@import "~/features/practice/appearance/material/reference.css";
+@import "~/features/practice/appearance/material/examples.css";
+@import "~/features/practice/appearance/material/draft.css";
+@import "~/features/practice/appearance/response/solution.css";
+@import "~/features/practice/appearance/response/explanation.css";
+@import "~/features/practice/appearance/response/grade.css";

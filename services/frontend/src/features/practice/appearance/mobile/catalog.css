@@ -1,33 +1,40 @@
-@media (max-width: 720px) {
-  .pr-form {
-    padding: 15px;
+@media (max-width: 680px) {
+  .pr-fields {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
   }
-  .pr-fields,
-  .pr-fields > label {
-    display: grid;
+  .pr-fields > label,
+  .pr-fields > label:has(input[type="search"]) {
+    flex: none;
     width: 100%;
-    gap: 14px;
   }
-  .pr-filter-grid,
-  .pr-boards,
+  .pr-fields > .pr-button {
+    align-self: flex-start;
+  }
+  .pr-filter-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 800px) {
   .pr-question-grid,
   .pr-model-grid {
     grid-template-columns: 1fr;
   }
-  .pr-boards {
-    padding: 18px;
-    gap: 18px;
-  }
-  .pr-boards nav {
-    gap: 8px;
-  }
-  .pr-boards nav a {
-    min-width: 0;
-  }
+}
+@media (max-width: 680px) {
   .practice .pr-row {
-    padding: 14px 15px;
+    padding: 14.4px 16px;
     align-items: flex-start;
     flex-direction: column;
-    gap: 10px;
+    gap: 10.4px;
+  }
+}
+@media (max-width: 680px) {
+  .pr-fields > .pr-button.primary {
+    margin-bottom: 2px;
+  }
+  .pr-fields[action="/redacoes/repertorios"] > .pr-button {
+    align-self: stretch;
   }
 }

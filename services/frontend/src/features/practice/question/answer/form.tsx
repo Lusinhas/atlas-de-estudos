@@ -1,5 +1,6 @@
 import type { Question } from "~/features/practice/question/reader";
 import { Feedback, useAttempt, Written } from "~/features/practice/question/record";
+import { Icon } from "~/ui/elements";
 import { Alternatives, SumChoices } from "./choices";
 import { acceptedLetters } from "./grading";
 import { Reason } from "./reason";
@@ -29,6 +30,7 @@ export function Answer({ question: q }: { question: Question }) {
           onClick={attempt.submit}
           disabled={attempt.saving || blocked}
         >
+          <Icon name="check" size={17} />
           {attempt.numeric
             ? "Conferir soma"
             : attempt.result
@@ -41,6 +43,7 @@ export function Answer({ question: q }: { question: Question }) {
             checked={attempt.review}
             onChange={(event) => attempt.toggle(event.target.checked)}
           />
+          <Icon name="bookmark" size={16} />
           Revisar depois
         </label>
       </div>

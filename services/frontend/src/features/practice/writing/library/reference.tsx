@@ -1,3 +1,4 @@
+import { ChevronDown } from "lucide-react";
 import { Outside } from "~/features/practice/ui";
 import type { Reference } from "~/features/practice/writing/reader";
 
@@ -15,8 +16,11 @@ export function ReferenceCard({ item, open }: { item: Reference; open?: boolean 
   return (
     <details className="pr-card pr-reference">
       <summary>
-        <small>{item.author}</small>
-        <strong>{item.name}</strong>
+        <div>
+          <small>{item.author}</small>
+          <strong>{item.name}</strong>
+        </div>
+        <ChevronDown size={16} aria-hidden="true" />
       </summary>
       <div className="pr-pad">
         <Content item={item} />
@@ -33,10 +37,10 @@ function Content({ item }: { item: Reference }) {
     uses.length === 2 ? "Dois usos na dissertação" : "Usos na dissertação";
 
   return (
-    <article aria-label={item.name}>
+    <article aria-label={item.name} className="pr-reference-body">
       <p>{item.idea}</p>
       {uses.length > 0 && (
-        <>
+        <section className="pr-examples">
           <h3>{heading}</h3>
           <ul>
             {uses.map((use) => (
@@ -47,22 +51,24 @@ function Content({ item }: { item: Reference }) {
               </li>
             ))}
           </ul>
-        </>
+        </section>
       )}
-      {item.limits && (
-        <>
-          <h3>Alcance da referência</h3>
-          <p>{item.limits}</p>
-        </>
-      )}
-      {source && /^https?:$/.test(source.protocol) && (
-        <div className="pr-actions">
-          <small>{source.hostname}</small>
-          <Outside href={source.href} label="Consultar fonte (abre em nova aba)">
-            Consultar fonte
-          </Outside>
-        </div>
-      )}
+      <footer>
+        {item.limits && (
+          <>
+            <h3>Alcance da referência</h3>
+            <p>{item.limits}</p>
+          </>
+        )}
+        {source && /^https?:$/.test(source.protocol) && (
+          <div className="pr-actions">
+            <small>{source.hostname}</small>
+            <Outside href={source.href} label="Consultar fonte (abre em nova aba)">
+              Consultar fonte
+            </Outside>
+          </div>
+        )}
+      </footer>
     </article>
   );
 }

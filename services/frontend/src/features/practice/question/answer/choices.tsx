@@ -54,29 +54,27 @@ export function SumChoices({
   change: (v: string[]) => void;
 }) {
   return (
-    <>
-      <fieldset className="pr-options pr-sum">
-        <legend>Selecione as proposições corretas</legend>
-        {propositions(question).map((item) => (
-          <label key={item.label} className="pr-choice">
-            <input
-              type="checkbox"
-              checked={selected.includes(item.label)}
-              onChange={(e) =>
-                change(
-                  e.target.checked
-                    ? [...selected, item.label].sort()
-                    : selected.filter((v) => v !== item.label),
-                )
-              }
-            />
-            <strong>{item.label}</strong>
-            <Reading blocks={item.blocks} />
-          </label>
-        ))}
-      </fieldset>
+    <fieldset className="pr-options pr-sum">
+      <legend>Selecione as proposições corretas</legend>
+      {propositions(question).map((item) => (
+        <label key={item.label} className="pr-choice">
+          <input
+            type="checkbox"
+            checked={selected.includes(item.label)}
+            onChange={(e) =>
+              change(
+                e.target.checked
+                  ? [...selected, item.label].sort()
+                  : selected.filter((v) => v !== item.label),
+              )
+            }
+          />
+          <strong>{item.label}</strong>
+          <Reading blocks={item.blocks} />
+        </label>
+      ))}
       <div className="pr-selection">
-        Sua seleção{" "}
+        <b>Sua seleção</b>
         <output aria-label="Sua seleção">
           {selected.length > 1 && `${selected.join(" + ")} = `}
           <strong>
@@ -84,6 +82,6 @@ export function SumChoices({
           </strong>
         </output>
       </div>
-    </>
+    </fieldset>
   );
 }

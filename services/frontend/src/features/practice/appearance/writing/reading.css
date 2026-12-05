@@ -58,6 +58,8 @@
 }
 .pr-choice > .pr-reading {
   font-size: 16px;
+  line-height: 1.65;
+  color: #203652;
 }
 .pr-context .pr-reading > figure blockquote {
   background: white;

@@ -1,6 +1,7 @@
 import { Banner, Frame, Outside } from "~/features/practice/ui";
 import type { Block } from "~/features/practice/ui/layout";
 import { Reading } from "~/features/practice/ui/layout/blocks";
+import { Icon } from "~/ui/elements";
 import { Draft, WritingTitle } from "./draft";
 import type { Essay } from "./material";
 
@@ -18,12 +19,17 @@ export function EssayPage({ essay }: { essay: Essay }) {
       <section aria-label="Proposta de escrita">
         <WritingTitle />
         {sections(essay.context ?? []).map((s) => (
-          <article className="pr-card pr-source" key={s.title}>
+          <article
+            className={`pr-card ${s.title === "Orientação de escrita" ? "pr-activity" : "pr-source"}`}
+            key={s.title}
+          >
             <h3>{s.title}</h3>
             <Reading blocks={s.blocks} />
           </article>
         ))}
-        <Outside href={essay.sourceUrl}>Abrir proposta original</Outside>
+        <Outside href={essay.sourceUrl}>
+          <Icon name="exam" size={17} /> Abrir proposta original
+        </Outside>
       </section>
       <Draft id={essay.slug ?? essay.id} title={essay.title} />
     </Frame>

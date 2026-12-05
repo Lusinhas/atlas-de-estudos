@@ -1,24 +1,3 @@
-.pr-reference {
-  margin: 0 0 4px;
-}
-.pr-reference summary {
-  padding: 16px 23px;
-  position: relative;
-}
-.pr-reference summary::after {
-  position: absolute;
-  right: 24px;
-  top: 36px;
-}
-.pr-reference small {
-  display: block;
-  color: #405772;
-  margin-bottom: 4px;
-}
-.pr-reference summary strong {
-  font: 700 25px / 1.2 var(--display);
-  color: #19275a;
-}
 .pr-tabs {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
