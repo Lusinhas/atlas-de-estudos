@@ -23,6 +23,7 @@ export function Notes({ id, title, url, exercise }: Props) {
         }
       })
       .catch(() => setMessage("Não foi possível abrir este registro."));
+
     return () => {
       active = false;
     };
@@ -56,6 +57,7 @@ export function Notes({ id, title, url, exercise }: Props) {
       <span role="status">{message}</span>
     </div>
   );
+
   return exercise ? (
     form
   ) : (

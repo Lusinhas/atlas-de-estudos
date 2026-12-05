@@ -20,10 +20,12 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
   const [error, setError] = useState("");
   useEffect(() => {
     const value = localStorage.getItem("atlas.reader.size");
+
     if (value !== null && ["0", "1", "2"].includes(value)) {
       setSize(Number(value));
     }
   }, []);
+
   return (
     <div className="st-reader" data-size={size} data-reader-mode={mode}>
       <ReaderHeader data={data} strategy={strategy} />

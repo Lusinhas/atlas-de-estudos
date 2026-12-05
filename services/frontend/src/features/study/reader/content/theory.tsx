@@ -15,6 +15,7 @@ export function Theory({ data }: { data: Reading }) {
   const division = chapters.find((c) =>
     c.blocks.some((b) => typeof b.text === "string" && b.text.includes("quociente")),
   );
+
   return (
     <>
       {!chapters.length && (

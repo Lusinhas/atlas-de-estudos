@@ -43,12 +43,16 @@ export function Quick({
           Conclua a leitura e acerte pelo menos duas das três questões da verificação
           desta aula.
         </p>
-        <p>
-          <small>
-            ♧  {progress.complete ? "Leitura concluída" : "Leitura a concluir"}   ☑ {" "}
+        <ul className="st-milestones">
+          <li>
+            <Icon name="lesson" size={16} />
+            {progress.complete ? "Leitura concluída" : "Leitura a concluir"}
+          </li>
+          <li>
+            <Icon name="exam" size={16} />
             {progress.approved ? "Verificação concluída" : "Verificação a concluir"}
-          </small>
-        </p>
+          </li>
+        </ul>
         <div className="st-actions">
           <Link href={path} primary>
             Ler a aula

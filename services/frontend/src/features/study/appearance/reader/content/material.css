@@ -31,21 +31,64 @@
   display: block;
   margin: 8px 0;
 }
-.st-quick {
+.st-paper.st-quick {
   display: flex;
-  gap: 15px;
+  align-items: flex-start;
+  gap: 13.6px;
+  padding: 26.4px;
+}
+.st-quick > .st-book {
+  flex: none;
+  width: 39.6px;
+  height: 39.6px;
 }
 .st-quick h2 {
   font:
-    710 20px / 1.3 Inter,
+    720 19.84px / 1.3 Inter,
+    sans-serif;
+  color: #1e365e;
+}
+.st-quick p {
+  margin: 9.6px 0;
+  font:
+    400 16px / 1.55 Inter,
     sans-serif;
 }
 .st-quick .st-actions {
   margin-top: 16px;
+  gap: 11.2px;
+}
+.st-study .st-quick .st-btn {
+  min-height: 43px;
+  border-width: 2px;
+  padding: 9.92px 17.6px;
+  font:
+    760 16px / 1.2 Inter,
+    sans-serif;
+  border-color: #263a76;
+  box-shadow: 0 3px 0 #1c2c66;
+}
+.st-milestones {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: 12.8px 0;
+  gap: 6.4px 20px;
+}
+.st-milestones li {
+  display: flex;
+  gap: 6.4px;
+  align-items: center;
+  font:
+    400 14.72px Inter,
+    sans-serif;
+  color: #365580;
 }
 @media (max-width: 720px) {
-  .st-quick {
-    gap: 12px;
+  .st-paper.st-quick {
+    padding: 16px;
+    gap: 9.6px;
   }
 }
 .st-readingpanel {

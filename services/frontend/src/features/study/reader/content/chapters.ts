@@ -27,13 +27,13 @@ export function partition(blocks: Block[]) {
     if (block.activity) {
       const mark = block.activity;
       const key = mark.appendTo ?? mark.id;
-      let group = activities.get(key);
-      if (!group) {
-        group = { id: key, title: mark.title ?? chapter.title, blocks: [] };
-        activities.set(key, group);
-        (mark.kind === "exercise" ? exercises : examples).push(group);
+      let activity = activities.get(key);
+      if (!activity) {
+        activity = { id: key, title: mark.title ?? chapter.title, blocks: [] };
+        activities.set(key, activity);
+        (mark.kind === "exercise" ? exercises : examples).push(activity);
       }
-      group.blocks.push(block);
+      activity.blocks.push(block);
       if (!block.retain) {
         continue;
       }

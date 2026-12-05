@@ -16,6 +16,7 @@ export function Sequence({
   const { lesson, previous, next, study } = data;
   const base = strategy ? "/treinos/estrategias" : `/aulas/${lesson.course?.slug}`;
   const start = study.unit?.lessons?.[0];
+
   return (
     <aside className="st-sequence st-box">
       <header>

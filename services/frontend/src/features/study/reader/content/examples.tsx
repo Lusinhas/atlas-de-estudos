@@ -1,5 +1,7 @@
+import { Shuffle } from "lucide-react";
 import { useState } from "react";
-import type { Example, Reading } from "~/features/study/reader/publication";
+import { availableExamples, ExampleCard } from "~/features/study/reader/examples";
+import type { Reading } from "~/features/study/reader/publication";
 import { RichText } from "~/ui/content";
 import { Icon } from "~/ui/elements";
 import { partition } from "./chapters";
@@ -14,9 +16,7 @@ interface Props {
 
 export function Examples({ data }: Props) {
   const { study, lesson } = data;
-  const choices = [...(study.examples ?? []), ...(study.bankExamples ?? [])].filter(
-    (entry) => entry.prompt && entry.answer && entry.steps,
-  );
+  const choices = availableExamples(study);
   const [order, setOrder] = useState<number[]>([]);
   const index = order.at(-1) ?? 0;
 
@@ -42,7 +42,7 @@ export function Examples({ data }: Props) {
             <h2>Exemplo adaptado de vestibular</h2>
             {choices.length > 1 && (
               <button type="button" className="st-btn" onClick={draw}>
-                Sortear outro exemplo
+                <Shuffle size={15} aria-hidden="true" /> Sortear outro exemplo
               </button>
             )}
           </header>
@@ -65,52 +65,5 @@ export function Examples({ data }: Props) {
         </section>
       ))}
     </>
-  );
-}
-
-function ExampleCard({ example }: { example: Example }) {
-  const source = example.questionId
-    ? `/questoes/${example.questionId}`
-    : example.sourceUrl;
-  return (
-    <div className="st-examplebody">
-      {example.board && (
-        <a
-          className="st-btn"
-          href={source}
-          target={example.questionId ? undefined : "_blank"}
-          rel="noreferrer"
-        >
-          <span>
-            <small>
-              Questão de origem ·{" "}
-              {example.questionId ? "Banco de questões" : "PDF da prova"}
-            </small>
-            {example.board} {example.year} · Questão {example.number}
-          </span>
-            ↗
-        </a>
-      )}
-      {example.support && (
-        <blockquote>
-          <RichText value={example.support} />
-        </blockquote>
-      )}
-      <RichText value={example.situation} />
-      <div className="st-prompt">
-        <RichText value={example.prompt} />
-      </div>
-      {example.method && (
-        <aside>
-          <h3>Ponto de partida</h3>
-          <RichText value={example.method} />
-        </aside>
-      )}
-      <details className="st-summary">
-        <summary>Ver resolução e resposta</summary>
-        <RichText value={[{ type: "list", items: example.steps, ordered: true }]} />
-        <RichText value={example.answer} />
-      </details>
-    </div>
   );
 }

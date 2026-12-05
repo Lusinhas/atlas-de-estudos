@@ -2,6 +2,7 @@ import type { Progress } from "~/features/study/reader/actions/progress";
 import { Icon } from "~/ui/elements";
 import { useQuiz } from "./controller";
 import { QuizForm } from "./form";
+
 export function Assessment({
   id,
   progress,
@@ -21,7 +22,11 @@ export function Assessment({
         </span>
         <div>
           <h2>Verificação da aula</h2>
-          <small>3 questões  ·  Mínimo de 2 acertos</small>
+          <small>
+            <span>3 questões</span>
+            <span aria-hidden="true">·</span>
+            <span>Mínimo de 2 acertos</span>
+          </small>
         </div>
         {(!quiz || score) && (
           <button

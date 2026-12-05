@@ -1,6 +1,7 @@
 import { useId, useMemo, useRef } from "react";
 import { prompts } from "~/features/study/reader/actions/prompts";
 import { partition } from "~/features/study/reader/content/chapters";
+import { availableExamples } from "~/features/study/reader/examples";
 import type { Reading } from "~/features/study/reader/publication";
 import { Icon } from "~/ui/elements";
 import type { Mode } from "./tabs";
@@ -21,11 +22,7 @@ function entries(
 
   if (mode === "exemplos") {
     const links = [];
-    if (
-      [...(study.examples ?? []), ...(study.bankExamples ?? [])].some(
-        (example) => example.prompt && example.answer && example.steps,
-      )
-    ) {
+    if (availableExamples(study).length) {
       links.push({ id: "exemplo", title: "Exemplo adaptado de vestibular" });
     }
 

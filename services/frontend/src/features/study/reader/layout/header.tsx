@@ -7,6 +7,7 @@ export function ReaderHeader({ data, strategy }: { data: Reading; strategy: bool
   const { lesson, stage } = data;
   const course = lesson.course;
   const base = `/aulas/${course?.slug}`;
+
   return (
     <header className="st-readerhead">
       <Trail

@@ -7,6 +7,7 @@ export function Fractions({ model }: { model: NonNullable<Study["fractionModel"]
   const equivalent =
     model.equivalent &&
     model.selected * model.equivalent.total === model.total * model.equivalent.selected;
+
   return (
     <figure id="representacao-fracoes" className="st-fractions">
       <strong>{equivalent ? "Frações equivalentes" : "Representação da fração"}</strong>
@@ -40,6 +41,7 @@ export function Fractions({ model }: { model: NonNullable<Study["fractionModel"]
 export function Guided({ model }: { model: NonNullable<Study["guided"]> }) {
   const [index, select] = useState(0);
   const step = model.steps[index];
+
   return (
     <section id="exemplo-guiado" className="st-paper st-guided">
       <h2>Outro exemplo guiado</h2>

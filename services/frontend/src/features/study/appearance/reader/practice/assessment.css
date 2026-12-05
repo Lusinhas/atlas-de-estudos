@@ -94,3 +94,14 @@
   min-height: 43px;
   font-size: 16px;
 }
+
+.st-assessment header small {
+  display: flex;
+  gap: 9.6px;
+  flex-wrap: wrap;
+  margin-top: 4.16px;
+  color: #486180;
+  font:
+    500 14.88px / 1.4 Inter,
+    sans-serif;
+}

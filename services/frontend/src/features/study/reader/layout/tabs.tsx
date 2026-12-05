@@ -30,6 +30,7 @@ export function Tabs(p: Props) {
   useEffect(() => {
     const container = rail.current;
     const current = container?.querySelector<HTMLElement>(`[data-mode="${p.mode}"]`);
+
     if (!container || !current) {
       return;
     }
@@ -44,8 +45,10 @@ export function Tabs(p: Props) {
     observation.observe(container);
     observation.observe(current);
     measure();
+
     return () => observation.disconnect();
   }, [p.mode]);
+
   return (
     <nav aria-label="Abas da aula" className="st-tabs st-box">
       <div className="st-modes" ref={rail}>
@@ -65,6 +68,7 @@ export function Tabs(p: Props) {
               ) {
                 return;
               }
+
               event.preventDefault();
               p.change(key as Mode);
             }}
