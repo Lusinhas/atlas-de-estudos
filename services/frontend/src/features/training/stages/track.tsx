@@ -83,7 +83,10 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
                   const complete = done.includes(item.id);
 
                   return (
-                    <li key={item.id}>
+                    <li
+                      key={item.id}
+                      className={item.question ? "st-question-row" : undefined}
+                    >
                       <div
                         className="st-activity-name"
                         data-lesson={item.lesson ? true : undefined}
@@ -108,13 +111,13 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
                         )}
                       </div>
                       <div className="st-activity-actions">
-                        <Link href={v.href}>
+                        <Link href={v.href} primary={!!item.question}>
                           {v.label}
                           <Icon name="arrow" size={15} />
                         </Link>
                         <button
                           type="button"
-                          className="st-btn st-primary"
+                          className={item.question ? "st-btn" : "st-btn st-primary"}
                           aria-pressed={complete}
                           aria-label={
                             (complete ? "Reabrir" : "Concluir") +
