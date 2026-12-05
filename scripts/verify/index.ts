@@ -1,5 +1,3 @@
-import { existsSync, readdirSync } from "node:fs";
-
 import { currentSources } from "../origin/repository";
 import { layout } from "./layout";
 import { separation } from "./spacing";
@@ -8,16 +6,9 @@ export async function verify(part?: string) {
   const errors: string[] = [];
 
   if (part !== "space") {
-    const packages = readdirSync("packages", { withFileTypes: true })
-      .filter((entry) => entry.isDirectory() && entry.name !== "node_modules")
-      .map((entry) => `packages/${entry.name}`);
-    for (const path of [...packages, "services/backend", "services/frontend"]) {
-      for (const name of ["src", "tests"]) {
-        const directory = `${path}/${name}`;
-        if (existsSync(directory)) {
-          layout(directory, errors, name === "tests");
-        }
-      }
+    for (const service of ["backend", "frontend"]) {
+      layout(`services/${service}/src`, errors);
+      layout(`services/${service}/tests`, errors, true);
     }
     layout("services/frontend/scripts", errors);
     for (const group of ["local", "release", "verify", "origin"]) {

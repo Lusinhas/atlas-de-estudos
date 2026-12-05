@@ -1,11 +1,11 @@
 # Atlas de Estudos
 
-## Responsabilidade dos pacotes
+## Responsabilidade dos serviços
 
-- Atribua cada biblioteca de `packages/` e cada serviço de `services/` a um subagente exclusivo. Se houver limite de execução simultânea, trabalhe em lotes e mantenha o responsável de cada pacote.
+- Atribua cada serviço de `services/` a um subagente responsável. Quando dividir o trabalho entre domínios do mesmo serviço, mantenha um responsável por domínio e coordene a integração com o responsável pelo serviço.
 - Comece uma reescrita integral com fontes e testes novos. Consulte contratos públicos, formatos persistidos, migrações e comportamento esperado para manter compatibilidade. Não restaure implementações e suítes descartadas.
-- Antes de entregar cada pacote, execute a verificação estrutural, a checagem de tipos e os testes próprios. Registre o que foi executado e seus resultados. A integração testa os pacotes em conjunto.
-- A regra de diretórios cobre fontes, testes e scripts escritos pela equipe. Manifestos de workspace, configuração de ferramenta na raiz do pacote, dados, ativos estáticos e artefatos gerados conservam a organização exigida por suas ferramentas.
+- Antes de entregar cada serviço, execute a verificação estrutural, a checagem de tipos e os testes próprios. Registre o que foi executado e seus resultados. A integração testa os serviços em conjunto.
+- A regra de diretórios cobre fontes, testes e scripts escritos pela equipe. Manifestos de workspace, configuração de ferramenta na raiz do serviço, dados, ativos estáticos e artefatos gerados conservam a organização exigida por suas ferramentas.
 
 ## Organização do código
 
@@ -21,9 +21,9 @@
 - Dedique cada arquivo a uma responsabilidade. Separe persistência, transporte, validação e apresentação quando tiverem motivos independentes para mudar. Mantenha um pequeno grupo de módulos relacionados por diretório.
 - Organize as declarações para que seja possível seguir o fluxo do arquivo. Agrupe os imports por origem, apresente os contratos e constantes necessários, e deixe a operação pública principal seguida de seus auxiliares em ordem de uso. Respeite dependências de inicialização.
 - Em classes, apresente o estado e o construtor, os métodos públicos na sequência em que o consumidor os usa e os auxiliares privados relacionados. Em testes, ordene os cenários para apresentar o fluxo principal e depois as variações.
-- Antes de prosseguir com novas funcionalidades, revise todo o código já existente do pacote. Corrija primeiro o respiro, a organização das funções e os casos concretos de encapsulamento em classes. Registre as verificações e aplique os mesmos critérios aos novos arquivos.
+- Antes de prosseguir com novas funcionalidades, revise todo o código já existente do domínio. Corrija primeiro o respiro, a organização das funções e os casos concretos de encapsulamento em classes. Registre as verificações e aplique os mesmos critérios aos novos arquivos.
 - Priorize segurança, velocidade e facilidade de manutenção. Centralize regras repetidas e valide entradas nas fronteiras do sistema. Verifique autorização, persistência, concorrência e desempenho pelos fluxos que as pessoas usam.
-- Escreva os testes de cada pacote em `tests/`, ao lado de `src/`. Na suíte de sistema em `tests/` da raiz, deixe o Bun e o Playwright descobrirem os arquivos `.test.ts` e `.spec.ts`. Agrupe os cenários e seus auxiliares por funcionalidade, com até quatro arquivos de código por pasta. Essas pastas podem conter subdiretórios e dispensam índices de agrupamento. Rode `make check-tree` e `make check-space` antes de encerrar uma entrega.
+- Escreva os testes de cada serviço em `tests/`, ao lado de `src/`. Na suíte de sistema em `tests/` da raiz, deixe o Bun e o Playwright descobrirem os arquivos `.test.ts` e `.spec.ts`. Agrupe os cenários e seus auxiliares por funcionalidade, com até quatro arquivos de código por pasta. Essas pastas podem conter subdiretórios e dispensam índices de agrupamento. Rode `make check-tree` e `make check-space` antes de encerrar uma entrega.
 - Depois da implementação e da integração, faça uma revisão independente de todo o repositório. Verifique estrutura, responsabilidades, ordem, legibilidade, segurança, consultas, compatibilidade e fluxos de uso. Corrija os problemas encontrados e repita as verificações relevantes.
 
 ## Plataforma

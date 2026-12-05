@@ -15,13 +15,13 @@ Navegador ── HTTPS ── Frontend ── binding API ── Backend Rust / 
 | Necessidade | Código responsável |
 | --- | --- |
 | Navegação, página inicial, busca ou painel editorial | [Frontend](services/frontend/src) |
-| Markdown, matemática ou componentes compartilhados | [Apresentação](packages/view/src) |
-| Curso, leitura, exercícios e treino | [Estudo](packages/study/src) |
-| Provas, questões, correção e redação | [Prática](packages/practice/src) |
-| Anotações, revisão, leituras sem rede e aparelhos | [Caderno](packages/notebook/src) |
+| Markdown, matemática ou componentes compartilhados | [Conteúdo rico](services/frontend/src/ui/content) e [componentes](services/frontend/src/ui/elements) |
+| Curso, leitura, exercícios e treino | [Estudo](services/frontend/src/features/study) |
+| Provas, questões, correção e redação | [Prática](services/frontend/src/features/practice) |
+| Anotações, revisão, leituras sem rede e aparelhos | [Caderno](services/frontend/src/features/notebook) |
 | Consultas públicas e validação das respostas de simulado | [Funcionalidades do backend](services/backend/src/features) |
 | HTTP, persistência e respostas de erro | [Infraestrutura do backend](services/backend/src/platform) |
-| Sessões editoriais, importação, arquivos e sincronização | [Operações privadas](packages/private/src) |
+| Sessões editoriais, importação e sincronização | [Contas](services/backend/src/features/account), [editor](services/backend/src/features/editor), [arquivo](services/backend/src/features/archive) e [cofres](services/backend/src/features/vault) |
 | Desenvolvimento local e publicação dos Workers | [Comandos do Bun](scripts) |
 
 ## Interface HTTP

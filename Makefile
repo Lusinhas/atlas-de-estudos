@@ -3,10 +3,9 @@ SHELL := /bin/bash
 BUN ?= bun
 WEB := services/frontend
 API := services/backend
-LIB := packages/private
 TARGET := wasm32-unknown-unknown
-LINT := $(abspath tests/node_modules/.bin/biome)
-TSC := $(abspath packages/node_modules/.bin/tsc)
+LINT := ./node_modules/@biomejs/biome/bin/biome
+INSTALL := $(BUN) run --bun bun install
 export STATE ?= $(CURDIR)/.atlas/state
 export PORT ?= 8787
 export WRANGLER_SEND_METRICS := false
@@ -21,14 +20,13 @@ help:
 	@echo 'make admin        Criar um acesso editorial no banco local'
 	@echo 'make check        Verificar organização, formatação, tipos e Clippy'
 	@echo 'make check-origin Comparar os fontes com as versões anteriores'
-	@echo 'make test         Validar as bibliotecas, a API e o site no Chromium'
+	@echo 'make test         Validar o backend, o frontend e os fluxos no Chromium'
 	@echo 'make plan         Simular a publicação dos dois Workers'
 
 install:
-	$(BUN) install --cwd packages --frozen-lockfile
-	$(BUN) install --cwd $(WEB) --frozen-lockfile
-	$(BUN) install --cwd scripts --frozen-lockfile
-	$(BUN) install --cwd tests --frozen-lockfile
+	$(INSTALL) --cwd $(WEB) --frozen-lockfile
+	$(INSTALL) --cwd scripts --frozen-lockfile
+	$(INSTALL) --cwd tests --frozen-lockfile
 	cd $(API) && rustup target add $(TARGET)
 	cd $(API) && rustup component add rustfmt clippy
 	cd $(API) && cargo install --locked --version 0.9.0 worker-build
@@ -62,22 +60,20 @@ check-origin:
 
 check-rust:
 	cd $(API) && cargo fmt --check && cargo clippy --locked --target $(TARGET) --all-targets -- -D warnings
-	cd $(LIB) && cargo fmt --check && cargo clippy --locked --target $(TARGET) --all-targets -- -D warnings
 
 check-ts:
-	cd $(WEB) && $(BUN) "$(LINT)" check biome.json src scripts tests ../../packages
+	cd $(WEB) && $(BUN) "$(LINT)" check .
 	cd tests && $(BUN) "$(LINT)" check . ../scripts
-	$(BUN) "$(TSC)" -p packages/tsconfig.json
-	$(BUN) "$(TSC)" -p $(WEB)/tsconfig.json
-	$(BUN) "$(TSC)" -p tests/tsconfig.json
+	cd $(WEB) && $(BUN) ./node_modules/typescript/bin/tsc --noEmit
+	cd tests && $(BUN) ./node_modules/typescript/bin/tsc --noEmit
 
 test: build test-unit
 	$(MAKE) test-http test-browser
 
 test-unit:
 	cd $(API) && cargo test --locked
-	cd $(LIB) && cargo test --locked
-	$(BUN) test ./$(API)/tests ./packages/view/tests ./packages/study/tests ./packages/practice/tests ./packages/notebook/tests ./$(WEB)/tests
+	$(BUN) test ./$(API)/tests/database
+	cd $(WEB) && $(BUN) test ./tests
 
 test-http:
 	$(BUN) test --timeout 90000 ./tests/http
@@ -87,8 +83,6 @@ test-browser:
 
 audit:
 	cd $(API) && cargo audit
-	cd $(LIB) && cargo audit
-	$(BUN) audit --cwd packages
 	$(BUN) audit --cwd $(WEB)
 	$(BUN) audit --cwd scripts
 	$(BUN) audit --cwd tests

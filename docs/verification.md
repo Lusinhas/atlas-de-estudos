@@ -15,7 +15,7 @@ O primeiro comando prepara o Chromium do Playwright. Em Linux sem as bibliotecas
 | Conferir a árvore de módulos ou o espaçamento | `make check-tree`, `make check-space` |
 | Verificar formatação e Clippy para WebAssembly | `make check-rust` |
 | Verificar Biome e tipos | `make check-ts` |
-| Rodar testes Rust e das bibliotecas de interface | `make test-unit` |
+| Rodar testes Rust, das migrações e dos módulos do frontend | `make test-unit` |
 | Testar a comunicação de ponta a ponta após compilar | `make test-http`, `make test-browser` |
 | Consultar avisos das dependências | `make audit`, com cargo-audit instalado |
 
