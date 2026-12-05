@@ -4,7 +4,7 @@ use worker::{D1Database, Result};
 use super::projection::{JOINS, summary};
 use crate::features::catalog::{
     directory::question_facets,
-    support::{Filter, Query},
+    support::{Filter, Query, projection::EXAM_PHASE},
 };
 use crate::platform::database::{int, page, rows};
 
@@ -13,7 +13,7 @@ fn selection(query: &Query) -> Filter {
     filter.add("q.kind <> 'redacao'");
     filter.list(query, "institutions", "i.slug");
     filter.list(query, "years", "e.year");
-    filter.list(query, "phases", "e.phase");
+    filter.list(query, "phases", EXAM_PHASE);
     filter.list(query, "difficulties", "q.difficulty");
     filter.list(query, "kinds", "q.kind");
     filter.list(query, "areas", "subject.area");

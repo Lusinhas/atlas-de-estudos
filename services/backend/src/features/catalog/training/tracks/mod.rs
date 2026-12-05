@@ -4,10 +4,15 @@ use serde_json::{Value, json};
 use worker::{D1Database, Result};
 
 use crate::features::catalog::support::{
-    PUBLISHED,
+    LESSON_URL_SLUG, PUBLISHED,
     projection::{INSTITUTION, cover},
 };
 use crate::platform::database::{one, rows, text};
+
+pub use listing::tracks;
+
+mod curriculum;
+mod listing;
 
 const AVAILABLE: &str =
     "((x.lesson_id IS NOT NULL AND l.id IS NOT NULL AND l.published_at IS NOT NULL
@@ -20,25 +25,12 @@ const AVAILABLE: &str =
 const ITEMS: &str = "training_items x LEFT JOIN lessons l ON l.id=x.lesson_id
     LEFT JOIN student_questions q ON q.id=x.question_id LEFT JOIN student_essay_prompts p ON p.id=x.essay_prompt_id";
 
-fn summary() -> String {
+fn summary(count: &str) -> String {
     format!("json_object('id',t.id,'slug',t.slug,'title',t.title,'description',t.description,
         'area',t.area,'cover',{},'position',t.position,
         'stageCount',(SELECT count(*) FROM training_stages s WHERE s.track_id=t.id),
-        'itemCount',(SELECT count(*) FROM {ITEMS}
-          WHERE x.stage_id IN (SELECT id FROM training_stages s WHERE s.track_id=t.id) AND {AVAILABLE}))",
+        'itemCount',{count})",
         cover("t.cover_asset_id"))
-}
-
-pub async fn tracks(db: &D1Database) -> Result<Vec<Value>> {
-    rows(
-        db,
-        &format!(
-            "SELECT {} AS data FROM training_tracks t ORDER BY t.position,t.slug,t.id",
-            summary()
-        ),
-        &[],
-    )
-    .await
 }
 
 pub async fn detail(db: &D1Database, slug: &str) -> Result<Option<Value>> {
@@ -46,12 +38,12 @@ pub async fn detail(db: &D1Database, slug: &str) -> Result<Option<Value>> {
         db,
         &format!(
             "SELECT {} AS data FROM training_tracks t WHERE t.slug=? OR t.id=? LIMIT 1",
-            summary()
+            summary("0")
         ),
         &[text(slug), text(slug)],
     )
     .await?;
-    let Some(track) = track else {
+    let Some(mut track) = track else {
         return Ok(None);
     };
     let id = track["id"].as_str().unwrap_or_default();
@@ -69,8 +61,7 @@ pub async fn detail(db: &D1Database, slug: &str) -> Result<Option<Value>> {
             "SELECT json_object('stageId',x.stage_id,'id',x.id,'kind',x.kind,
         'position',x.position,'note',x.note,
         'lesson',CASE WHEN {PUBLISHED} THEN json_object('id',l.id,'title',l.title,'slug',l.slug,
-           'urlSlug',CASE WHEN substr(l.slug,1,length(c.slug)+2)=c.slug||'--'
-               THEN substr(l.slug,length(c.slug)+3) ELSE l.slug END,'courseSlug',c.slug,
+           'urlSlug',{LESSON_URL_SLUG},'courseSlug',c.slug,
            'readingMinutes',l.reading_minutes,'kind',l.kind) END,
         'question',CASE WHEN q.id IS NOT NULL THEN json_object('id',q.id,'number',q.number,
            'kind',q.kind,'title',substr(q.statement_text,1,200),'exam',json_object('id',e.id,
@@ -96,5 +87,13 @@ pub async fn detail(db: &D1Database, slug: &str) -> Result<Option<Value>> {
         let id = stage["id"].as_str().unwrap_or_default();
         stage["items"] = json!(by_stage.remove(id).unwrap_or_default());
     }
+    curriculum::apply(db, &track, &mut stages).await?;
+    let count: usize = stages
+        .iter()
+        .filter_map(|stage| stage["items"].as_array())
+        .map(Vec::len)
+        .sum();
+    track["itemCount"] = json!(count);
+
     Ok(Some(json!({"track":track,"stages":stages})))
 }

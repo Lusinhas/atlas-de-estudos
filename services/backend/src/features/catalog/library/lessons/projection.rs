@@ -1,15 +1,12 @@
-use crate::features::catalog::support::projection::cover;
+use crate::features::catalog::support::{LESSON_URL_SLUG, projection::cover};
 
 pub(crate) const JOINS: &str =
     "lessons l JOIN modules m ON m.id=l.module_id JOIN courses c ON c.id=m.course_id";
-pub(super) const PUBLIC_SLUG: &str =
-    "CASE WHEN substr(l.slug,1,length(c.slug)+2)=c.slug||'--'
-    THEN substr(l.slug,length(c.slug)+3) ELSE l.slug END";
 pub(super) const ORDER: &str = "c.position,m.position,l.position,l.id";
 
 pub fn summary() -> String {
     format!(
-        "json_object('id',l.id,'slug',l.slug,'urlSlug',{PUBLIC_SLUG},'title',l.title,'subtitle',l.subtitle,
+        "json_object('id',l.id,'slug',l.slug,'urlSlug',{LESSON_URL_SLUG},'title',l.title,'subtitle',l.subtitle,
         'kind',l.kind,'readingMinutes',l.reading_minutes,'publishedAt',l.published_at,'position',l.position,
         'excerpt',substr(l.search_text,1,240),'cover',{},'coverAssetId',l.cover_asset_id,
         'courseSlug',c.slug,'course',json_object('id',c.id,'slug',c.slug,'title',c.title,'area',c.area),

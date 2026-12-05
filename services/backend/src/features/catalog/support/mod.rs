@@ -1,4 +1,4 @@
-pub use filter::{Filter, PUBLISHED, STRATEGIES};
+pub use filter::{Filter, LESSON_URL_SLUG, PUBLISHED, STRATEGIES};
 pub use query::Query;
 
 mod filter;

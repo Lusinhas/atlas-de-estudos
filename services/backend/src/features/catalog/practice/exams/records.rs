@@ -3,7 +3,7 @@ use worker::{D1Database, Result};
 
 use crate::features::catalog::{
     questions::{exam_summary, in_exam},
-    support::{Filter, Query},
+    support::{Filter, Query, projection::EXAM_PHASE},
 };
 use crate::platform::database::{one, page, rows, text};
 
@@ -19,7 +19,7 @@ pub async fn list(
     filter.list(query, "institutions", "i.slug");
     filter.list(query, "years", "e.year");
     filter.list(query, "kinds", "e.kind");
-    filter.list(query, "phases", "e.phase");
+    filter.list(query, "phases", EXAM_PHASE);
     if !query.search().is_empty() {
         filter.equal(
             "instr(lower(e.title||' '||i.name||' '||i.short_name||' '||e.year),lower(?))>0",

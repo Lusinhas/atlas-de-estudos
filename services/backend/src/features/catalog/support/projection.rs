@@ -67,3 +67,13 @@ fn encode(keys: &[String]) -> Result<JsValue> {
 
     Ok(text(&serialized))
 }
+
+pub const EXAM_PHASE: &str = "CASE
+    WHEN e.phase IN ('Etapa única','Exame único','Prova única') THEN 'Fase única'
+    WHEN lower(e.phase) LIKE '1º dia%' OR lower(e.booklet) LIKE '1º dia%' THEN '1º dia'
+    WHEN lower(e.phase) LIKE '2º dia%' OR lower(e.booklet) LIKE '2º dia%' THEN '2º dia'
+    WHEN e.phase IN ('Aplicação digital','Aplicação regular','Belém, Ananindeua e Marituba',
+                    'Inverno','Reaplicação/PPL','Reaplicação/PPL/Segunda oportunidade',
+                    'Regular','Segunda aplicação','Terceira aplicação',
+                    'Vagas Remanescentes','Vestibular Indígena') THEN ''
+    ELSE e.phase END";

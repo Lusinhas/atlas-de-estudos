@@ -1,3 +1,6 @@
+#[cfg(test)]
+pub(crate) use library::assign;
+
 pub(crate) use library::{lessons, writing};
 pub(crate) use practice::{exams, questions};
 

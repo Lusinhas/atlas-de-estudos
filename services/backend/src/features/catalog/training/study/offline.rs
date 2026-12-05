@@ -3,7 +3,9 @@ use worker::{D1Database, Result};
 
 use super::selection::{PROTECTED, REVIEWABLE};
 use crate::features::catalog::{
-    assessment::ELIGIBLE, lessons, questions, support::PUBLISHED,
+    assessment::ELIGIBLE,
+    lessons, questions,
+    support::{LESSON_URL_SLUG, PUBLISHED},
 };
 use crate::platform::database::{rows, text};
 
@@ -13,8 +15,7 @@ async fn packets(db: &D1Database, id: Option<&str>) -> Result<Vec<Value>> {
         "WITH configured AS MATERIALIZED (
       SELECT l.id,l.slug,l.title,l.reading_minutes,c.slug AS course,c.position AS coursePosition,
         m.position AS modulePosition,l.position,
-        CASE WHEN substr(l.slug,1,length(c.slug)+2)=c.slug||'--'
-          THEN substr(l.slug,length(c.slug)+3) ELSE l.slug END AS url,
+        {LESSON_URL_SLUG} AS url,
         s.document->'$.bankExamples' AS picks
       FROM lessons l JOIN lesson_studies s ON s.source_key=l.source_key
       JOIN modules m ON m.id=l.module_id JOIN courses c ON c.id=m.course_id

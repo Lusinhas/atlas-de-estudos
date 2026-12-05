@@ -5,6 +5,8 @@ use crate::platform::database::{Params, text};
 
 pub const PUBLISHED: &str =
     "l.published_at IS NOT NULL AND julianday(l.published_at) <= julianday('now')";
+pub const LESSON_URL_SLUG: &str =
+    "json_extract('[' || replace(json_quote(l.slug), '--', '\",\"') || ']', '$[#-1]')";
 pub const STRATEGIES: &str =
     "(l.kind='estrategia' OR c.slug IN ('estrategias','estrategias-de-prova'))";
 

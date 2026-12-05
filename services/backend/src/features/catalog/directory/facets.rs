@@ -3,12 +3,13 @@ use worker::{D1Database, Result};
 
 use crate::features::catalog::{
     lessons::TABLES as JOINS,
-    support::{PUBLISHED, STRATEGIES},
+    support::{PUBLISHED, STRATEGIES, projection::EXAM_PHASE},
 };
 use crate::platform::database::rows;
 
 pub async fn question_facets(db: &D1Database) -> Result<Value> {
     let scope = "student_questions q JOIN exams e ON e.id=q.exam_id JOIN institutions i ON i.id=e.institution_id LEFT JOIN subjects s ON s.id=q.subject_id";
+    let phase = format!("'value',{EXAM_PHASE}");
     let fields = [
         (
             "institutions",
@@ -22,7 +23,7 @@ pub async fn question_facets(db: &D1Database) -> Result<Value> {
             "e.year",
             "e.year DESC",
         ),
-        ("phases", "'value',e.phase", "e.phase", "e.phase"),
+        ("phases", phase.as_str(), EXAM_PHASE, EXAM_PHASE),
         (
             "subjects",
             "'id',s.id,'slug',s.slug,'name',s.name,'area',s.area",
@@ -40,9 +41,15 @@ pub async fn question_facets(db: &D1Database) -> Result<Value> {
     ];
     let mut result = json!({});
     for (key, selection, group, order) in fields {
+        let nonempty = if key == "phases" {
+            format!(" AND ({EXAM_PHASE})<>''")
+        } else {
+            String::new()
+        };
+
         let sql = format!(
             "SELECT json_object({selection},'count',count(*)) AS data FROM {scope}
-            WHERE q.kind<>'redacao' AND {group} IS NOT NULL GROUP BY {group} ORDER BY {order}"
+            WHERE q.kind<>'redacao' AND {group} IS NOT NULL{nonempty} GROUP BY {group} ORDER BY {order}"
         );
         result[key] = json!(rows(db, &sql, &[]).await?);
     }
