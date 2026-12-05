@@ -7,6 +7,8 @@ const executablePath = Bun.env.ATLAS_CHROMIUM;
 export default defineConfig({
   testDir: "browser",
   forbidOnly: Boolean(Bun.env.CI),
+  snapshotPathTemplate: "{testDir}/../visual/snapshots/{projectName}/{arg}{ext}",
+  updateSnapshots: "none",
   workers: 2,
   use: {
     baseURL,

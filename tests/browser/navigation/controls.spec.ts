@@ -10,6 +10,12 @@ test("o atalho de sincronização usa um símbolo no celular e um rótulo no des
   const name = "Sincronizar aparelhos";
   const shortcut = page.getByRole("banner").getByRole("link", { name, exact: true });
   await page.goto("/");
+  await page.evaluate(() => document.fonts.ready);
+  await expect(shortcut).toHaveScreenshot("sincronizar.png", {
+    animations: "disabled",
+    maxDiffPixelRatio: 0.015,
+    scale: "css",
+  });
 
   for (const width of widths) {
     await page.setViewportSize({ width, height: 844 });
