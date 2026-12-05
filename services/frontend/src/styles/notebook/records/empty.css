@@ -11,7 +11,7 @@
   align-self: center;
   padding: clamp(20px, 3vw, 44px);
 }
-.nb-empty h3 {
+.nb-empty :is(h2, h3) {
   color: var(--text);
   font:
     730 clamp(20.8px, 2.1vw, 28.8px) / 1.2 Inter,

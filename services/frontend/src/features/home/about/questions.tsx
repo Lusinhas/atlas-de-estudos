@@ -1,3 +1,4 @@
+import type { StudentSession } from "~/features/identity/session";
 import { ButtonLink, Icon } from "~/ui/elements";
 
 const faqs = [
@@ -24,20 +25,39 @@ const faqs = [
   ],
 ];
 
-export function Questions({ restricted = false }: { restricted?: boolean }) {
-  const items = restricted
-    ? faqs.map((row) =>
-        row[0] === "notebook"
-          ? [
-              row[0],
-              row[1],
-              "Para abrir o acervo desta plataforma, entre com uma conta de estudante. Se o cadastro estiver fechado, peça acesso à equipe responsável.",
-              "Acessar minha conta",
-              "/conta",
-            ]
-          : row,
-      )
-    : faqs;
+type Access = Partial<Pick<StudentSession, "authenticated" | "registrationOpen">>;
+
+function accountGuide(access: Access) {
+  const question = "Preciso criar uma conta para estudar?";
+
+  if (access.authenticated) {
+    return [
+      "account",
+      question,
+      "Sua conta já dá acesso às aulas, às questões e às provas desta plataforma.",
+      "Abrir minha conta",
+      "/conta",
+    ];
+  }
+
+  const info =
+    access.registrationOpen === false
+      ? "O cadastro está fechado. Se ainda não tem conta, peça acesso à equipe responsável."
+      : access.registrationOpen
+        ? "O cadastro está aberto para novos estudantes."
+        : "Use a conta de estudante fornecida pela equipe responsável.";
+
+  return [
+    "lock",
+    question,
+    `Para abrir o acervo, entre com sua conta de estudante. ${info}`,
+    access.registrationOpen ? "Criar conta de estudante" : "Entrar na plataforma",
+    access.registrationOpen ? "/?conta=cadastro" : "/?conta=entrar",
+  ];
+}
+
+export function Questions({ access }: { access?: Access }) {
+  const items = access ? [faqs[0], accountGuide(access), faqs[2]] : faqs;
 
   return (
     <section className="wrap faqs">

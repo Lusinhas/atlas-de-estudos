@@ -59,7 +59,11 @@ export async function load(request: Request, runtime: WorkerRuntime) {
     if (offline && (student?.accessRequired || student?.authenticated)) {
       state.data = { offlineDisabled: true };
     } else if (url.pathname === "/" && !landing && student?.accessRequired) {
-      state.data = { accessRequired: true };
+      state.data = {
+        accessRequired: true,
+        authenticated: student.authenticated,
+        registrationOpen: student.registrationOpen,
+      };
     } else if (student && (landing || identityPath(url.pathname))) {
       state.data = student;
       const screen = accountScreen(url, student.authenticated);

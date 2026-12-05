@@ -5,6 +5,7 @@ import { type Choice, Offline, readCatalog } from "~/features/offline/library";
 import { Reader } from "~/features/offline/reader";
 import { Sync } from "~/features/vault/connection";
 import { PageHeader } from "~/ui/elements";
+import { Connection } from "./connection";
 
 const pages = {
   "/caderno": [
@@ -50,23 +51,14 @@ export async function loadPage(
 export function Page({ url: input, data }: { url: string | URL; data: unknown }) {
   const url = new URL(input, "https://atlas.local");
 
-  if (data && typeof data === "object" && "offlineDisabled" in data) {
-    return (
-      <div className="wrap page notebook">
-        <PageHeader title="Estudar sem rede" />
-        <section className="panel">
-          <p>A leitura sem rede está disponível apenas no acesso público sem conta.</p>
-          <a href="/aulas">Abrir biblioteca de aulas</a>
-        </section>
-      </div>
-    );
-  }
+  const offlineDisabled = data && typeof data === "object" && "offlineDisabled" in data;
 
-  if (url.pathname === readerPath) {
+  if (url.pathname === readerPath && !offlineDisabled) {
     return <Reader key={url.search} id={url.searchParams.get("aula") ?? ""} />;
   }
 
-  const [title, description, image] = pages[url.pathname as keyof typeof pages];
+  const path = offlineDisabled ? "/caderno/sem-rede" : url.pathname;
+  const [title, description, image] = pages[path as keyof typeof pages];
 
   return (
     <div className="wrap page notebook">
@@ -81,7 +73,7 @@ export function Page({ url: input, data }: { url: string | URL; data: unknown })
       </nav>
       <PageHeader
         title={title}
-        description={description}
+        description={offlineDisabled ? undefined : description}
         image={image ? `/art/sections/${image}` : undefined}
       />
       {url.pathname === "/caderno" && (
@@ -90,9 +82,11 @@ export function Page({ url: input, data }: { url: string | URL; data: unknown })
       {url.pathname === "/caderno/erros" && <Errors />}
       {url.pathname === "/caderno/revisao" && <Calendar />}
       {url.pathname === "/sincronizar" && <Sync />}
-      {url.pathname === "/caderno/sem-rede" && (
+      {offlineDisabled ? (
+        <Connection />
+      ) : url.pathname === "/caderno/sem-rede" ? (
         <Offline initial={(data as { items?: Choice[] | null })?.items ?? null} />
-      )}
+      ) : null}
     </div>
   );
 }

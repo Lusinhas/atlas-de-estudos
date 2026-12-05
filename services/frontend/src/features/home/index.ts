@@ -1,16 +1,22 @@
 import { createElement, Fragment } from "react";
+import type { StudentSession } from "~/features/identity/session";
 import { Notebook, Questions } from "./about";
 import { Paths, Welcome } from "./landing";
 
+type HomeAccess = Partial<
+  Pick<StudentSession, "accessRequired" | "authenticated" | "registrationOpen">
+>;
+
 export function Home({ data }: { data?: unknown } = {}) {
-  const restricted = !!data && typeof data === "object" && "accessRequired" in data;
+  const state = data as HomeAccess | null;
+  const access = state?.accessRequired ? state : undefined;
 
   return createElement(
     Fragment,
     null,
-    createElement(Welcome),
+    createElement(Welcome, { guest: !!access && !access.authenticated }),
     createElement(Paths),
     createElement(Notebook),
-    createElement(Questions, { restricted }),
+    createElement(Questions, { access }),
   );
 }
