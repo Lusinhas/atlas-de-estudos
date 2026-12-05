@@ -1,6 +1,14 @@
 {
   "files": {
-    "includes": ["**", "!**/target", "!**/build", "!**/dist"]
+    "includes": [
+      "**",
+      "!**/target",
+      "!**/build",
+      "!**/dist",
+      "!**/.atlas",
+      "!**/test-results",
+      "!**/playwright-report"
+    ]
   },
   "formatter": {
     "enabled": true,
