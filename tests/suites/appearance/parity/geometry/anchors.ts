@@ -3,7 +3,7 @@ import type { Page } from "@playwright/test";
 export function observeAnchors(page: Page) {
   return page.evaluate(() => {
     const selector =
-      "main,header,footer,nav,aside,section,article,figure,form,details,summary,h1,h2,h3,h4,h5,h6,p,ul,ol,li,button,a,input,select,textarea,progress,[role]";
+      "main,header,footer,nav,aside,section,article,figure,form,details,summary,h1,h2,h3,h4,h5,h6,p,ul,ol,li,button,a,input,select,textarea,progress,img[alt],[role]";
     const clean = (value: string | null | undefined) =>
       value?.normalize("NFC").replace(/\s+/g, " ").trim() ?? "";
     const visible = (element: Element) =>
@@ -47,6 +47,7 @@ export function observeAnchors(page: Page) {
       top: number;
       bottom: number;
       focus: boolean;
+      control: boolean;
       previous?: string;
     }[] = [];
 
@@ -56,8 +57,11 @@ export function observeAnchors(page: Page) {
       }
 
       const role = element.getAttribute("role") ?? element.tagName.toLowerCase();
-      const label = name(element);
-      if (!label && !element.matches("main,header,footer,nav,aside")) {
+      const label = name(element) || clean(element.getAttribute("alt"));
+      const control = element.matches(
+        "a,button,input,select,textarea,summary,img,[role]",
+      );
+      if (!label && !control && !element.matches("main,header,footer,nav,aside")) {
         continue;
       }
 
@@ -82,6 +86,7 @@ export function observeAnchors(page: Page) {
         top,
         bottom,
         focus: document.activeElement === element,
+        control,
         previous: element.previousElementSibling
           ? found.get(element.previousElementSibling)
           : undefined,

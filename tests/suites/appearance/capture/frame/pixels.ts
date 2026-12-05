@@ -61,3 +61,31 @@ export function painted({ data }: PNG) {
 
   return false;
 }
+
+export function cropPixels(
+  image: PNG,
+  x: number,
+  y: number,
+  width: number,
+  height: number,
+) {
+  if (
+    width < 1 ||
+    height < 1 ||
+    x < 0 ||
+    y < 0 ||
+    x + width > image.width ||
+    y + height > image.height
+  ) {
+    return;
+  }
+
+  const data = Buffer.alloc(width * height * 4);
+  for (let row = 0; row < height; row++) {
+    const start = ((y + row) * image.width + x) * 4;
+    const end = start + width * 4;
+    image.data.copy(data, row * width * 4, start, end);
+  }
+
+  return data;
+}

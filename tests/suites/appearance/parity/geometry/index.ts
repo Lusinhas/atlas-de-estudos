@@ -4,7 +4,7 @@ import type { Page } from "@playwright/test";
 import { PNG } from "pngjs";
 import { comparePixels } from "~/appearance/capture/frame";
 import { observeAnchors } from "./anchors";
-import { compareAnchors } from "./compare";
+import { compareAnchors, compareControls } from "./compare";
 import { compareGaps } from "./gaps";
 
 export async function compareAutoLayout(
@@ -19,7 +19,7 @@ export async function compareAutoLayout(
   ]);
   const issues = compareAnchors(left, right);
   const spacing = compareGaps(left, right, first, second);
-  issues.push(...spacing.issues);
+  issues.push(...spacing.issues, ...compareControls(left, right, first, second));
   const sameViewport = first.width === second.width && first.height === second.height;
   const pixels = sameViewport
     ? await comparePixels(first, second, `${prefix}-diff.png`, false)

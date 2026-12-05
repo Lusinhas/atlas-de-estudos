@@ -26,3 +26,29 @@ test("sinaliza um risco ausente mesmo com as mesmas caixas e texto", async ({
   const moved = await compareAutoLayout(page, other, prefix);
   expect(moved.issues).toContainEqual(expect.stringContaining("24.00 → 28.00 px"));
 });
+
+test("compara a pintura do controle mesmo quando o ícone é decorativo", async ({
+  context,
+  page,
+}, info) => {
+  const other = await context.newPage();
+  const control =
+    '<button class="control">Buscar<span aria-hidden="true"></span></button>';
+  const icon =
+    ".control{display:flex;gap:12px;justify-content:center}.control span{width:16px;height:16px;background:#345696}";
+  await Promise.all([
+    surface(page, "referencia", control, icon),
+    surface(
+      other,
+      "candidata",
+      control,
+      `${icon}.control span{background:transparent}`,
+    ),
+  ]);
+
+  const changed = await compareAutoLayout(page, other, info.outputPath("icone"));
+  expect(changed.pixels?.ratio).toBeLessThan(0.01);
+  expect(changed.issues).toEqual([
+    expect.stringContaining("aparência de /button:Buscar"),
+  ]);
+});
