@@ -58,9 +58,7 @@ for (const scenario of scenarios) {
         await page.getByLabel("Código de seis dígitos").fill(await code(totp.uri));
       }
 
-      const action = totp
-        ? "Redefinir senha"
-        : "Confirmar com passkey e redefinir senha";
+      const action = totp ? "Redefinir senha" : "Redefinir com passkey";
       expect((await complete(page, action)).status()).toBe(200);
       await expect(page.getByRole("status")).toContainText("Senha alterada");
       expect(await sessionCookie(page)).toBeUndefined();
