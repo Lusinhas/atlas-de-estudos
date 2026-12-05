@@ -50,6 +50,8 @@ A conta editorial usa um hash de senha e uma sessão com expiração. As gravaç
 
 A instalação guarda as imagens e fontes preparadas pelo build no diretório de saída do frontend. O código do serviço conserva os endereços públicos das ilustrações, dos créditos e das fontes.
 
+O Bun separa o JavaScript por seção. O HTML indica ao navegador quais módulos antecipar com `modulepreload`. Módulos com hash no nome aceitam cache imutável. A página pode mostrar fórmulas já renderizadas pelo Worker enquanto o navegador carrega a formatação necessária à interação. Ao baixar uma aula, o leitor prepara também os módulos de que precisará sem conexão.
+
 O navegador guarda o caderno no IndexedDB da origem. A frase de sincronização permite derivar a chave AES-GCM e a credencial de acesso ao cofre. Uma tela pode revelar a frase ao titular. Guarde-a em lugar privado. O leitor sem rede usa um Service Worker restrito ao seu caminho e armazena os recursos de leitura no aparelho.
 
 ## Verificação e limites
