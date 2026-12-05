@@ -1,5 +1,6 @@
 import type { Fields } from "~/features/notebook/database";
 import type { Study } from "~/features/reading/publication";
+import { assetPath } from "~/ui/media";
 
 export interface Asset {
   id: string;
@@ -54,20 +55,17 @@ export interface Packet {
 }
 
 export function media(packet: Packet) {
-  const found = new Map<string, Asset>();
+  const found = new Map<string, Asset & { localUrl: string }>();
   function visit(node: unknown) {
     if (!node || typeof node !== "object") {
       return;
     }
 
     const value = node as Asset;
+    const localUrl = typeof value.url === "string" ? assetPath(value.url) : undefined;
 
-    if (
-      typeof value.url === "string" &&
-      typeof value.id === "string" &&
-      /^\/api\/(assets|midias)\//.test(value.url)
-    ) {
-      found.set(value.id, value);
+    if (localUrl && typeof value.id === "string") {
+      found.set(value.id, { ...value, localUrl });
     }
 
     for (const child of Object.values(node)) {

@@ -43,7 +43,12 @@ export async function savePacket(packet: Packet) {
   const images = new Map<string, Blob>();
 
   for (const asset of media(packet)) {
-    const response = await fetch(asset.url);
+    const response = await fetch(asset.localUrl, {
+      mode: "same-origin",
+      credentials: "omit",
+      redirect: "error",
+      referrerPolicy: "no-referrer",
+    });
 
     if (!response.ok) {
       throw new Error("Uma figura não foi baixada. Tente novamente.");

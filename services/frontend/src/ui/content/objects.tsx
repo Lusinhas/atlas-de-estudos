@@ -1,4 +1,5 @@
 import { keyed } from "~/ui/common/keys";
+import { imageSource } from "~/ui/media";
 import { Prose } from "./prose";
 
 type Props = { item: Record<string, unknown> };
@@ -50,18 +51,21 @@ export function Media({ item }: Props) {
     typeof asset.key === "string"
       ? asset.key.split("/").map(encodeURIComponent).join("/")
       : "";
-  const url = asset.url ?? item.src ?? (key ? `/api/assets/${key}` : undefined);
-  const safe =
-    typeof url === "string" &&
-    (/^\/api\/assets\//.test(url) || /^https:\/\//i.test(url));
+  const url = imageSource(
+    asset.url ?? item.src ?? (key ? `/api/assets/${key}` : undefined),
+  );
 
-  if (!safe) {
+  if (!url) {
     return null;
   }
 
   return (
     <figure>
-      <img src={url} alt={String(asset.alt ?? item.alt ?? "")} />
+      <img
+        src={url}
+        alt={String(asset.alt ?? item.alt ?? "")}
+        referrerPolicy="no-referrer"
+      />
       {typeof item.caption === "string" && (
         <figcaption>
           <Prose text={item.caption} compact />
