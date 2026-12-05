@@ -27,6 +27,16 @@ Antes da primeira publicação, confirme que o ID do D1 e o nome do R2 apontam p
 
 ## Preparar e publicar manualmente
 
+Na raiz do repositório, crie o arquivo local se ele ainda não existir.
+
+```sh
+cp -n .env.example .env
+```
+
+Preencha `.env` com os destinos da sua instalação. O Bun lê esse arquivo ao executar os comandos de publicação do Makefile. Com uma sessão interativa do Wrangler, o campo de token pode ficar em branco. Para autenticação por token, preencha `CLOUDFLARE_API_TOKEN`. O Git ignora o arquivo local.
+
+[Modelo de configuração](../.env.example)
+
 1. Autentique o Wrangler na conta de destino. Anote as versões ativas dos Workers e confirme a janela de recuperação do D1. Preserve uma cópia dos objetos de mídia do R2 correspondente ao catálogo.
 2. Aplique as migrações em uma cópia local do banco existente. Abra uma aula, uma prova e uma imagem conhecida nessa cópia. Use o mesmo domínio público ao atualizar a instalação para conservar o acesso ao armazenamento do navegador.
 3. Execute `make plan`. O Wrangler empacota os Workers em modo de simulação. Confira os bindings e os nomes dos recursos.

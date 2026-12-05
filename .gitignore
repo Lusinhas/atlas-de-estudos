@@ -10,6 +10,7 @@ target/
 *.tsbuildinfo
 .env
 .env.*
+!.env.example
 .dev.vars*
 /tests/test-results/
 /tests/playwright-report/
