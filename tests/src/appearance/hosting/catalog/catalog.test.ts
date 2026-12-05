@@ -50,6 +50,7 @@ test("métodos mutantes, recursos privados e consultas alheias não geram tráfe
 
   for (const path of [
     "/api/admin/session",
+    "/api/student/session?account=someone",
     "/api/sync/pull",
     "/api/courses/matematica?token=local",
     "/api/lessons/%2Fadmin",
@@ -59,6 +60,12 @@ test("métodos mutantes, recursos privados e consultas alheias não geram tráfe
   }
 
   expect((await catalog.read(request("/api/lessons", "POST"))).status).toBe(405);
+  const anonymous = await catalog.read(request("/api/student/session"));
+  expect(await anonymous.json()).toMatchObject({
+    authenticated: false,
+    accessRequired: false,
+    registrationOpen: false,
+  });
   expect(calls).toEqual([]);
 });
 

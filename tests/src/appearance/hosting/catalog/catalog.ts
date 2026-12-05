@@ -20,6 +20,17 @@ export class PublicCatalog {
     }
 
     const local = new URL(request.url);
+    if (local.pathname === "/api/student/session" && !local.search) {
+      return WorkerResponse.json({
+        authenticated: false,
+        pendingMfa: false,
+        methods: [],
+        accessRequired: false,
+        registrationOpen: false,
+        emailVerificationRequired: false,
+      });
+    }
+
     const image = this.files.images.find(local);
 
     try {
