@@ -10,7 +10,7 @@ pub(super) use email::verify as email;
 
 pub(super) fn restricted(site: &Site) {
     session::restricted(site);
-    let administrator = crate::contracts::login(site);
+    let administrator = crate::roles::verify(site);
     let headers = [
         ("cookie", administrator.cookies.as_str()),
         ("x-csrf-token", administrator.csrf.as_str()),
@@ -24,7 +24,7 @@ fn credentials(site: &Site, email: &str) -> Value {
     json!({"email":email, "password":site.settings.password})
 }
 
-fn login(site: &Site, email: &str, pending: bool) -> String {
+pub(crate) fn login(site: &Site, email: &str, pending: bool) -> String {
     let response =
         site.write("POST", "/api/student/login", &[], credentials(site, email));
     assert_eq!(response.status(), 200);

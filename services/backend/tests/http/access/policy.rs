@@ -30,12 +30,25 @@ pub(super) fn configure(site: &Site, editor: &[(&str, &str)]) {
     assert_eq!(json_body(created), json!({"ok":true}));
     super::login(site, email, false);
 
-    for required in [false, true] {
-        let changed =
-            site.write("PATCH", path, editor, json!({"accessRequired":required}));
-        assert_eq!(changed.status(), 200);
-        let status = if required { 401 } else { 200 };
-        assert_eq!(site.get("/api/catalog", &[]).status(), status);
-        assert_eq!(site.get("/api/openapi.json", &[]).status(), status);
-    }
+    let public = site.write("PATCH", path, editor, json!({"accessRequired":false}));
+    assert_eq!(public.status(), 200);
+    assert_eq!(site.get("/api/catalog", &[]).status(), 200);
+    assert_eq!(site.get("/api/openapi.json", &[]).status(), 200);
+    assert_eq!(site.get(path, editor).status(), 401);
+
+    let legacy = crate::contracts::login(site);
+    let legacy_headers = [
+        ("cookie", legacy.cookies.as_str()),
+        ("x-csrf-token", legacy.csrf.as_str()),
+    ];
+    let private = site.write(
+        "PATCH",
+        path,
+        &legacy_headers,
+        json!({"accessRequired":true}),
+    );
+    assert_eq!(private.status(), 200);
+    assert_eq!(site.get("/api/catalog", &[]).status(), 401);
+    assert_eq!(site.get("/api/openapi.json", &[]).status(), 401);
+    assert_eq!(site.get(path, &legacy_headers).status(), 401);
 }

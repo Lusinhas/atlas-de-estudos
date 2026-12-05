@@ -4,6 +4,7 @@ mod access;
 mod contracts;
 mod host;
 mod openapi;
+mod roles;
 
 #[test]
 fn local_workers_serve_the_public_catalog_and_protect_editorial_updates() {
@@ -13,7 +14,7 @@ fn local_workers_serve_the_public_catalog_and_protect_editorial_updates() {
     contracts::request_ids(&site);
 
     let session = contracts::login(&site);
-    contracts::edit(&site, &session);
+    contracts::edit(&site, &session, &[]);
     contracts::unpublished_subject(&site, &session);
     contracts::rotate(&site, &session);
     fixture.finish();

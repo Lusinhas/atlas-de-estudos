@@ -3,7 +3,7 @@ use serde_json::json;
 use super::session::Session;
 use crate::host::{Site, json_body};
 
-pub fn edit(site: &Site, session: &Session) {
+pub fn edit(site: &Site, session: &Session, reader: &[(&str, &str)]) {
     let question = &site.settings.question;
     let resource = format!("/api/admin/questions/{question}");
     let headers = [("cookie", session.cookies.as_str())];
@@ -26,7 +26,7 @@ pub fn edit(site: &Site, session: &Session) {
     assert_eq!(sorted, [200, 409]);
 
     let winner = outcomes.iter().position(|status| *status == 200).unwrap();
-    let current = site.get(&format!("/api/questions/{question}"), &[]);
+    let current = site.get(&format!("/api/questions/{question}"), reader);
 
     assert_eq!(current.status(), 200);
     assert_eq!(json_body(current)["hints"], json!([hints[winner]]));

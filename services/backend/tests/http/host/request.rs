@@ -20,6 +20,8 @@ pub struct Settings {
 #[derive(serde::Deserialize)]
 pub struct Student {
     pub email: String,
+    pub admin: String,
+    pub publisher: String,
     pub expired: String,
     pub session: String,
     pub verification: String,
