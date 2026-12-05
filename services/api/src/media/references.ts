@@ -1,4 +1,11 @@
-const referenceFields = new Set(["key", "assetId", "coverAssetId", "assetRef"]);
+export const assetReferenceFields = [
+  "key",
+  "assetKey",
+  "assetId",
+  "coverAssetId",
+  "assetRef",
+] as const;
+const referenceFields = new Set<string>(assetReferenceFields);
 
 export function references(documents: unknown[]) {
   const pending = [...documents];

@@ -1,4 +1,5 @@
 export const source = "questao-das-ondas";
+export const figureKey = "media/periodo.png";
 export const document = {
   examples: [
     {
@@ -34,6 +35,19 @@ export const document = {
       steps: ["8/2=4"],
       notes: ["Cada metade dura quatro segundos."],
       answer: "Quatro segundos.",
+      figure: {
+        file: "periodo.png",
+        assetKey: figureKey,
+        width: 1,
+        height: 1,
+        alt: "Um período.",
+        caption: "Figura do exemplo.",
+        author: "Atlas",
+        source: ["Atlas", "https://example.org/periodo"],
+        license: "CC0",
+        licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+        edition: "Atlas",
+      },
     },
   },
   guided: {

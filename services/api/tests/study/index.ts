@@ -3,6 +3,7 @@ import { lessonDetailDtoSchema } from "@atlas/core";
 import { provenance } from "../adaptations/provenance";
 import { type Client, confirm } from "../fixtures";
 import { seed } from "./fixture";
+import { figureKey } from "./material";
 import { opening } from "./opening";
 import { transition } from "./transition";
 
@@ -12,6 +13,16 @@ export async function study(client: Client) {
   const detail = await read();
   const guide = detail.study;
   confirm(guide?.unit, "Conteúdo da aula aberta");
+  const figure = detail.assets.find((asset) => asset.key === figureKey);
+  confirm(
+    figure && guide.formulaGuide?.example?.figure?.assetKey === figureKey,
+    "A figura exclusiva do suplemento acompanha a aula",
+  );
+  const response = await client.call(figure.url.slice("/api/".length));
+  confirm(
+    response.ok && response.headers.get("Content-Type") === "image/png",
+    "A figura da fórmula pode ser baixada",
+  );
   const adapted = guide.examples[0];
   confirm(
     adapted?.prompt === "Compare os movimentos." && adapted.questionId === id,

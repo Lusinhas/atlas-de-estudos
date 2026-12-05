@@ -1,3 +1,4 @@
+import { assetReferenceFields } from "../../media/references";
 import { type Context, Failure, missing } from "../../runtime";
 import { cleanRetired } from "../objects";
 import { audit } from "../session";
@@ -12,6 +13,7 @@ const links = [
 
 const documents = [
   ["lessons", "content"],
+  ["lesson_studies", "document"],
   ["questions", "statement"],
   ["questions", "context"],
   ["question_choices", "content"],
@@ -29,10 +31,10 @@ export async function removeAsset(ctx: Context, user: string, id: string, key: s
   const embedded = documents.map(
     ([table, column]) => `
     SELECT 1 FROM ${table}
-    WHERE (instr(${column},?1)>0 OR instr(${column},?2)>0)
+    WHERE (instr(${column},?1)>0 OR instr(${column},?2)>0 OR instr(${column},char(92))>0)
     AND EXISTS (
       SELECT 1 FROM json_tree(${column})
-      WHERE (key='assetId' AND value=?1) OR (key='key' AND value=?2)
+      WHERE value IN (?1,?2) AND key IN (SELECT value FROM json_each(?4))
     )
   `,
   );
@@ -45,7 +47,7 @@ export async function removeAsset(ctx: Context, user: string, id: string, key: s
     .prepare(`INSERT INTO asset_generations(key,location,retired,asset_id)
     SELECT key,?3,coalesce(object_key,key),id FROM assets
     WHERE id=?1 AND key=?2 AND ${unused}`)
-    .bind(id, key, next);
+    .bind(id, key, next, JSON.stringify(assetReferenceFields));
   const deletion = db
     .prepare(`DELETE FROM assets WHERE id=? AND key=?
     AND EXISTS(SELECT 1 FROM asset_generations WHERE location=?)`)
