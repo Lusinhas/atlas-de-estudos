@@ -6,7 +6,7 @@ export const study: Domain[] = [
   {
     screens: ["biblioteca"],
     source:
-      /^frontend:study\/(catalog\/(library|filter)\.tsx|appearance\/catalog\/library\.css)$/,
+      /^frontend:study\/catalog\/(library|filter)\.tsx$|^styles:study\/catalog\/library\.css$/,
   },
   {
     screens: ["biblioteca", "estrategias"],
@@ -16,40 +16,40 @@ export const study: Domain[] = [
   {
     screens: ["curso"],
     source:
-      /^frontend:study\/(course\/|appearance\/catalog\/course\.css$)|^backend:study\/reading\/(courses|stages)\.rs$/,
+      /^frontend:study\/course\/|^styles:study\/catalog\/course\.css$|^backend:study\/reading\/(courses|stages)\.rs$/,
   },
   { screens: ["estrategias"], source: /^frontend:study\/catalog\/strategies\.tsx$/ },
   {
     screens: ["estrategia"],
-    source: /^frontend:study\/reader\/content\/theory\.tsx$/,
+    source: /^frontend:reading\/content\/theory\.tsx$/,
     regions: ["titulo-capitulo"],
   },
   {
     screens: ["exemplos"],
-    source: /^frontend:study\/reader\/(examples\/|content\/examples\.tsx$)/,
+    source: /^frontend:reading\/(examples\/|content\/examples\.tsx$)/,
   },
   {
     screens: ["exercicios"],
-    source: /^frontend:study\/reader\/(actions\/exercises\.tsx$|verification\/)/,
+    source: /^frontend:reading\/(actions\/exercises\.tsx$|verification\/)/,
   },
-  { screens: ["rapida"], source: /^frontend:study\/reader\/screen\/quick\.tsx$/ },
+  { screens: ["rapida"], source: /^frontend:reading\/screen\/quick\.tsx$/ },
   {
     screens: ["leitura", "estrategia"],
-    source: /^frontend:study\/reader\/layout\/header\.tsx$/,
+    source: /^frontend:reading\/layout\/header\.tsx$/,
     regions: ["titulo"],
   },
   {
     screens: readers,
     source:
-      /^frontend:study\/reader\/(publication\/|screen\/(page\.tsx|mode\.ts)$)|^backend:study\/reading\/lessons\.rs$/,
+      /^frontend:reading\/(publication\/|screen\/(page\.tsx|mode\.ts)$)|^backend:study\/reading\/lessons\.rs$/,
   },
   {
     screens: ["treinos"],
-    source: /^frontend:study\/tracks\/directory\//,
+    source: /^frontend:training\/directory\//,
   },
   {
     screens: ["matematica", "etapa"],
-    source: /^frontend:study\/(tracks\/(progress|stages)|challenge)\//,
+    source: /^frontend:training\/(stages|attempt|challenge)\//,
   },
   {
     screens: ["treinos", "matematica", "etapa"],

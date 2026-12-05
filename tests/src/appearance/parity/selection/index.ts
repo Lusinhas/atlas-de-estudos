@@ -22,8 +22,15 @@ export function casesFor(paths: string[], complete: boolean) {
 
 function affected(paths: string[]) {
   const sources = paths.flatMap((path) => {
-    const match = /^services\/(frontend|backend)\/src\/features\/(.+)$/.exec(path);
-    return match ? [`${match[1]}:${match[2]}`] : [];
+    const match = /^services\/(frontend|backend)\/src\/(features|styles)\/(.+)$/.exec(
+      path,
+    );
+    if (!match) {
+      return [];
+    }
+
+    const [, service, group, file] = match;
+    return [`${group === "styles" ? "styles" : service}:${file}`];
   });
 
   const matches = domains.filter(({ source }) =>
