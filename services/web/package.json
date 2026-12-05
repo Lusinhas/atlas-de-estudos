@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=24"
+    "node": ">=24",
+    "bun": "1.4.5"
   },
   "scripts": {
     "build": "vite build && vite build --mode offline && vite build --ssr worker/index.ts --outDir build",
@@ -24,8 +25,9 @@
     "vite": "8.4.1",
     "wrangler": "4.171.0"
   },
-  "allowScripts": {
-    "esbuild": true,
-    "workerd": true
-  }
+  "packageManager": "bun@1.4.5",
+  "trustedDependencies": [
+    "esbuild",
+    "workerd"
+  ]
 }

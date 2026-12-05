@@ -3,7 +3,7 @@ import { basename, extname, join, relative } from "node:path";
 
 const manifests = new Set([
   "package.json",
-  "package-lock.json",
+  "bun.lock",
   "playwright.config.ts",
   "tsconfig.json",
 ]);

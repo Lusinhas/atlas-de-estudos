@@ -19,7 +19,7 @@ export default defineConfig({
   webServer: process.env.ATLAS_TEST_URL
     ? undefined
     : {
-        command: "node --experimental-strip-types browser/host/index.ts",
+        command: "bun browser/host/index.ts",
         url: `${baseURL}/api/health`,
         reuseExistingServer: false,
         timeout: 90_000,

@@ -5,12 +5,13 @@ WRANGLER := $(WEB)/node_modules/.bin/wrangler
 BIOME := $(WEB)/node_modules/.bin/biome
 STATE ?= $(CURDIR)/.atlas/local
 PORT ?= 8787
-NODE_TEST := node --experimental-strip-types
+BUN ?= bun
 TARGET := wasm32-unknown-unknown
 RUST := cd $(API) &&
 
 .PHONY: help install setup migrate admin build build-api build-web serve dev check \
-        check-tree check-space check-rust check-web check-node audit test test-api test-browser
+        check-tree check-space check-rust check-web check-scripts check-node \
+        audit test test-api test-browser
 
 help:
 	@echo 'make setup        Instalar ferramentas e preparar o banco local'
@@ -21,8 +22,8 @@ help:
 	@echo 'make audit        Verificar os lockfiles contra avisos de segurança'
 
 install:
-	npm --prefix $(WEB) ci
-	npm --prefix tests ci
+	$(BUN) install --cwd $(WEB) --frozen-lockfile
+	$(BUN) install --cwd tests --frozen-lockfile
 	$(RUST) rustup target add $(TARGET)
 	$(RUST) rustup component add rustfmt clippy
 	$(RUST) cargo install --locked --version 0.9.0 worker-build
@@ -30,11 +31,11 @@ install:
 setup: install migrate
 
 migrate:
-	$(WRANGLER) d1 migrations apply DB --config $(API)/wrangler.jsonc \
+	$(BUN) $(WRANGLER) d1 migrations apply DB --config $(API)/wrangler.jsonc \
 		--local --persist-to "$(STATE)"
 
 admin:
-	$(NODE_TEST) scripts/editor/index.ts "$(STATE)"
+	$(BUN) scripts/editor/index.ts "$(STATE)"
 
 build: build-api build-web
 
@@ -42,7 +43,7 @@ build-api:
 	$(RUST) worker-build --release --locked
 
 build-web:
-	npm --prefix $(WEB) run build
+	$(BUN) run --bun --cwd $(WEB) build
 
 serve:
 	$(WRANGLER) dev --config $(WEB)/wrangler.jsonc --config $(API)/wrangler.jsonc \
@@ -51,49 +52,52 @@ serve:
 dev: build migrate
 	$(MAKE) serve
 
-check: check-tree check-space check-rust check-web check-node
+check: check-tree check-space check-rust check-web check-scripts
 
 check-tree:
-	$(NODE_TEST) scripts/structure/index.ts
+	$(BUN) scripts/structure/index.ts
 
 check-space:
-	$(NODE_TEST) scripts/spacing/index.ts
-	$(NODE_TEST) --test tests/spacing/index.ts
+	$(BUN) scripts/spacing/index.ts
+	$(BUN) test ./tests/spacing/index.ts
 
 check-rust:
-	$(NODE_TEST) scripts/imports/index.ts
+	$(BUN) scripts/imports/index.ts
 	$(RUST) cargo fmt --all --check
 	$(RUST) cargo clippy --locked --target $(TARGET) --all-targets -- -D warnings
 
 check-web:
-	$(BIOME) check scripts $(WEB)/src $(WEB)/worker $(WEB)/offline $(WEB)/vite.config.ts tests
-	npm --prefix $(WEB) run check
+	$(BUN) $(BIOME) check scripts $(WEB)/src $(WEB)/worker $(WEB)/offline \
+		$(WEB)/vite.config.ts tests
+	$(BUN) run --bun --cwd $(WEB) check
 
-check-node:
-	$(WEB)/node_modules/.bin/tsc --project tests/tsconfig.json
+check-node: check-scripts
+
+check-scripts:
+	$(BUN) $(WEB)/node_modules/.bin/tsc --project tests/tsconfig.json
 
 audit:
 	$(RUST) cargo audit
-	npm --prefix $(WEB) audit --audit-level=high
-	npm --prefix tests audit --audit-level=high
+	$(BUN) audit --cwd $(WEB) --audit-level=high
+	$(BUN) audit --cwd tests --audit-level=high
 
 test: build
 	$(RUST) cargo test --locked --lib
 	$(MAKE) test-api test-browser
 
 test-api:
-	$(NODE_TEST) --test tests/http/index.ts
+	$(BUN) run --cwd tests http
 
 test-browser:
-	npm --prefix tests run browser
+	$(BUN) run --cwd tests browser
 
 .PHONY: deploy plan
 deploy: build
-	$(NODE_TEST) scripts/release/index.ts
+	$(BUN) scripts/release/index.ts
 
 plan: build
-	$(NODE_TEST) scripts/release/index.ts --dry-run
+	$(BUN) scripts/release/index.ts --dry-run
 
 .PHONY: migrate-remote
 migrate-remote:
-	$(NODE_TEST) scripts/release/index.ts --migrate
+	$(BUN) scripts/release/index.ts --migrate

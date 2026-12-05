@@ -18,7 +18,7 @@
       "!**/build",
       "!**/target",
       "!**/test-results",
-      "!**/package-lock.json"
+      "!**/bun.lock"
     ]
   },
   "linter": {
