@@ -3,6 +3,7 @@ import { type Client, confirm } from "../fixtures";
 import { login } from "../fixtures/credentials";
 
 import { links } from "./links";
+import { taxonomy } from "./taxonomy";
 import { filters, restore } from "./transfer";
 import { updates } from "./updates";
 
@@ -52,4 +53,5 @@ export async function registration(client: Client) {
   const restored = await restore(client);
   await updates(client, first.id, restored, records);
   await filters(client);
+  await taxonomy(client);
 }

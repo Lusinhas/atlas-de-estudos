@@ -3,7 +3,7 @@ import { type Client, confirm } from "../fixtures";
 import { login } from "../fixtures/credentials";
 import { clear, seed } from "./fixture";
 import { legacyEssay, verifyEssays, wideQuestion } from "./legacy";
-import { parts, planSchema } from "./parts";
+import { parts, planSchema, subjectHierarchy } from "./parts";
 
 export async function volumes(client: Client) {
   const path = "admin/export/plan";
@@ -72,6 +72,7 @@ export async function volumes(client: Client) {
   const bank = list.find((entry) => entry.part.section === "questions");
   confirm(bank, "Volume de questões");
   await wideQuestion(client, bank.blob);
+  await subjectHierarchy(client);
 }
 
 function upload(client: Client, archive: { part: { filename: string }; blob: Blob }) {

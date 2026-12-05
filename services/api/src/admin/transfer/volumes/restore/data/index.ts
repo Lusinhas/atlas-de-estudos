@@ -1,6 +1,7 @@
 import { type Context, Failure, type Row } from "../../../../../runtime";
 import { audit } from "../../../../session";
 import { resources } from "../../catalog";
+import { subjectTreeGuard } from "../validation";
 import { questionChildren } from "./questions";
 import { writeRows } from "./statements";
 
@@ -28,6 +29,10 @@ export async function saveRows(
 
   if (name === "questions") {
     statements.push(...questionChildren(db, rows));
+  }
+
+  if (name === "subjects") {
+    statements.push(subjectTreeGuard(db, keys));
   }
 
   statements.push(audit(ctx, user, "import", "package", `atlas:${name}`));
