@@ -10,11 +10,24 @@ O Worker público atende o domínio do Atlas. Seu binding `API` chama o backend.
 | `ATLAS_R2_BUCKET` | Nome do bucket. Também aceita `R2_BUCKET`. |
 | `WEB_DOMAIN` | Domínio HTTPS do frontend para as verificações de origem. |
 
-Autentique o Wrangler na conta Cloudflare correspondente. Em automação, guarde o token de API e demais credenciais no mecanismo de segredos do ambiente.
+## Publicação automática pelo GitHub
 
-## Preparar a publicação
+Um push na `master`, inclusive o merge de uma pull request, executa a verificação completa. Quando o job **verify** aprova os pacotes, o workflow de publicação baixa os mesmos arquivos, aplica as migrações pendentes ao D1 e publica o backend seguido do frontend. Pull requests chegam até a simulação do Wrangler. O GitHub guarda os pacotes por sete dias.
 
-1. Anote as versões ativas dos Workers e confirme a janela de recuperação do D1. Preserve uma cópia dos objetos de mídia do R2 correspondente ao catálogo.
+Configure o ambiente **production** em *Settings → Environments* do repositório. Os valores definidos no Codex Cloud pertencem a outro ambiente.
+
+| Em `production` | O que cadastrar |
+| --- | --- |
+| Environment secrets | `CLOUDFLARE_API_TOKEN` com acesso para publicar os Workers e aplicar as migrações no D1 da instalação |
+| Environment variables | `CLOUDFLARE_ACCOUNT_ID` e as cinco variáveis da tabela acima, com os nomes `ATLAS_*` e `WEB_DOMAIN` |
+
+Antes da primeira publicação, confirme que o ID do D1 e o nome do R2 apontam para o acervo existente. Se o ambiente exigir aprovação, o GitHub aguarda a liberação antes de entregar o token ao job. Uma revisão que já saiu da ponta da `master` é recusada antes da migração.
+
+[Verificação no GitHub](../.github/workflows/verify.yml) · [Publicação com Wrangler](../.github/workflows/deploy.yml)
+
+## Preparar e publicar manualmente
+
+1. Autentique o Wrangler na conta de destino. Anote as versões ativas dos Workers e confirme a janela de recuperação do D1. Preserve uma cópia dos objetos de mídia do R2 correspondente ao catálogo.
 2. Aplique as migrações em uma cópia local do banco existente. Abra uma aula, uma prova e uma imagem conhecida nessa cópia. Use o mesmo domínio público ao atualizar a instalação para conservar o acesso ao armazenamento do navegador.
 3. Execute `make plan`. O Wrangler empacota os Workers em modo de simulação. Confira os bindings e os nomes dos recursos.
 4. Com o destino confirmado, `make migrate-remote` aplica o esquema e `make deploy` publica os serviços na ordem backend, frontend. O domínio personalizado aponta para o frontend.

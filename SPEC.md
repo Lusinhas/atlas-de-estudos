@@ -56,6 +56,8 @@ O navegador guarda o caderno no IndexedDB da origem. A frase de sincronização 
 
 ## Verificação e limites
 
+Cada pull request e cada push na `master` passam pela análise estática, pela auditoria de dependências, pelos testes e pelo empacotamento com Wrangler. A publicação da `master` usa os artefatos aprovados por essa execução.
+
 Os testes executam uma instalação local com Workers, D1 e R2 e abrem o frontend em Chromium. O comparador visual usa duas origens e registra a imagem de cada janela junto com o estado HTTP, as imagens carregadas e os erros do navegador. Mudanças no acervo, na largura da janela ou na preferência de movimento alteram o resultado. A evidência de uma execução vale para os dados, páginas e estados verificados.
 
 [Comandos e método de comparação](docs/verification.md) · [Publicação e recuperação](docs/operations.md)

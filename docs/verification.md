@@ -1,5 +1,21 @@
 # Verificar código, comportamento e aparência
 
+## O que bloqueia a publicação
+
+O workflow **Atlas** roda em cada pull request e em cada push na `master`. Duas etapas começam em paralelo.
+
+| Etapa | O que precisa passar |
+| --- | --- |
+| Código e dependências | Validação dos workflows com actionlint, estrutura e espaçamento, rustfmt, Clippy nativo e WebAssembly, Biome, TypeScript, comparação de origem, auditorias de Cargo e dos três lockfiles Bun. |
+| Workers e navegador | Build de produção dos Workers, testes descobertos pelo Cargo e pelo Bun, contratos HTTP com D1 e R2 locais, testes dos comandos de publicação e fluxos Playwright em desktop e celular. Um teste Playwright marcado com `.only` faz o CI falhar. |
+| `verify` | Exige o sucesso das duas etapas, baixa os arquivos compilados em um runner limpo e executa `wrangler deploy --dry-run` para os dois Workers com bindings de teste. |
+
+Os testes de renderização percorrem 33 telas e estados com um acervo temporário, incluindo as quatro abas da aula. Durante a rolagem, verificam o título, os erros de JavaScript, as requisições, as imagens e a largura da página. O botão de sincronização tem uma imagem de referência para cada tamanho de tela. Em caso de falha visual, o GitHub guarda as capturas para inspeção por sete dias.
+
+O cache guarda dependências Rust e o executável de `worker-build`. Cada revisão compila o código do Atlas. As auditorias consultam os avisos disponíveis a cada execução. O pacote aprovado é o que segue para a publicação na `master`.
+
+[Workflow de verificação](../.github/workflows/verify.yml) · [Configuração da produção](operations.md)
+
 ## Verificações de desenvolvimento
 
 ```sh
@@ -17,6 +33,8 @@ O primeiro comando prepara o Chromium do Playwright. Em Linux sem as bibliotecas
 | Verificar Biome e tipos | `make check-ts` |
 | Executar testes Rust de domínio e migrações e testes Bun do frontend | `make test-unit` |
 | Testar a API via HTTP em Rust e a interface em Chromium após compilar | `make test-http`, `make test-browser` |
+| Conferir a sintaxe e as expressões do GitHub Actions | `make check-workflows`, com actionlint instalado |
+| Testar a ordem de publicação, os bindings e a interrupção após falha | `make test-operations` |
 | Consultar avisos das dependências | `make audit`, com cargo-audit instalado |
 
 ## Origem da implementação
