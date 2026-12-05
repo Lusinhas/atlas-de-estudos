@@ -1,5 +1,6 @@
 import { defineConfig, devices } from "@playwright/test";
 
+import { hasDatabase } from "./tests/inputs";
 import { origin as baseURL } from "./tests";
 
 export default defineConfig({
@@ -15,11 +16,13 @@ export default defineConfig({
     { name: "desktop", use: { ...devices["Desktop Chrome"] } },
     { name: "mobile", use: { ...devices["Pixel 7"] } },
   ],
-  webServer: {
-    command: "bun tests/runtime/launch/index.ts --serve",
-    url: baseURL + "/api/saude",
-    reuseExistingServer: false,
-    gracefulShutdown: { signal: "SIGTERM", timeout: 5_000 },
-    timeout: 60_000,
-  },
+  webServer: hasDatabase
+    ? {
+        command: "bun tests/runtime/launch/index.ts --serve",
+        url: baseURL + "/api/saude",
+        reuseExistingServer: false,
+        gracefulShutdown: { signal: "SIGTERM", timeout: 5_000 },
+        timeout: 60_000,
+      }
+    : undefined,
 });

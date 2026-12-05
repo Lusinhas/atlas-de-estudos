@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "../../inputs/browser";
 
 import { headerGeometry } from "./geometry";
 
@@ -48,8 +48,8 @@ test("as abas mantêm texto e ícones centrados e a busca alinha as ações", as
 test("as abas e o botão de sincronização levantam e cedem à pressão", async ({
   page,
   isMobile,
-}) => {
-  test.skip(isMobile, "Este gesto usa passagem do mouse.");
+}, info) => {
+  info.skip(isMobile, "Este gesto usa passagem do mouse.");
   await page.goto("/");
   const banner = page.getByRole("banner");
   await banner.locator(".tabRail[data-painted]").waitFor();

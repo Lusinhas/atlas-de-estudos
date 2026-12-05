@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "../../inputs/browser";
 import { download, questionId } from "./index";
 
 test("a questão respondida sem rede abre com a mesma resposta no caderno", async ({

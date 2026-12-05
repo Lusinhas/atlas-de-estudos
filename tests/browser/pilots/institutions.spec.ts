@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "../../inputs/browser";
 
 test("o filtro de instituição e ano conduz à proposta da edição escolhida", async ({
   page,

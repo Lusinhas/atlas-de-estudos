@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { artworkTest, expect, test } from "../../inputs/browser";
 
 import { notebook } from "./index";
 
@@ -83,13 +83,14 @@ test("a oficina salva o rascunho e abre os comentários do modelo", async ({ pag
   await expect(observation).toBeVisible();
 });
 
-test("a proposta tem uma capa local quando a banca não fornece imagem", async ({
-  page,
-}) => {
-  await page.goto("/redacoes/211523d0-8587-47fc-ab9a-d312d4f69a0b");
-  const cover = page.locator(".mastArt img");
-  await expect(cover).toHaveAttribute("src", "/art/sections/proposal.png");
-  await expect
-    .poll(() => cover.evaluate((node) => (node as HTMLImageElement).naturalWidth))
-    .toBeGreaterThan(0);
-});
+artworkTest(
+  "a proposta tem uma capa local quando a banca não fornece imagem",
+  async ({ page }) => {
+    await page.goto("/redacoes/211523d0-8587-47fc-ab9a-d312d4f69a0b");
+    const cover = page.locator(".mastArt img");
+    await expect(cover).toHaveAttribute("src", "/art/sections/proposal.png");
+    await expect
+      .poll(() => cover.evaluate((node) => (node as HTMLImageElement).naturalWidth))
+      .toBeGreaterThan(0);
+  },
+);

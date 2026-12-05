@@ -3,10 +3,19 @@ import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
+import { hasDatabase } from "../../inputs";
 import { workerd } from "./paths";
 import { prepare } from "./prepare";
 
 export async function run(serve: boolean) {
+  if (!hasDatabase) {
+    console.log(
+      "Testes de sistema ignorados. A pasta packages/database/data está ausente.",
+    );
+
+    return;
+  }
+
   const directory = mkdtempSync(join(tmpdir(), "atlas-system-"));
 
   try {

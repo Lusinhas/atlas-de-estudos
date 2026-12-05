@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { artworkTest, expect, test } from "../../inputs/browser";
 
 import { layout, luminance, photograph } from "./index";
 
@@ -23,11 +23,6 @@ test("a navegação tem foco visível, abas contrastantes e busca por teclado", 
     .evaluate((label) => getComputedStyle(label).color);
   expect(1.05 / (luminance(color) + 0.05)).toBeGreaterThanOrEqual(4.5);
   await layout(page);
-  const poster = page.locator(".posterSheet img.art");
-  await expect(poster).toBeVisible();
-  await expect
-    .poll(() => poster.evaluate((image) => (image as HTMLImageElement).naturalWidth))
-    .toBeGreaterThan(0);
   await photograph(page, info, "Página inicial");
 
   await page.keyboard.press("Tab");
@@ -51,6 +46,15 @@ test("a navegação tem foco visível, abas contrastantes e busca por teclado", 
 
   await layout(page);
   await photograph(page, info, "Leitura");
+});
+
+artworkTest("a página inicial carrega a ilustração principal", async ({ page }) => {
+  await page.goto("/");
+  const poster = page.locator(".posterSheet img.art");
+  await expect(poster).toBeVisible();
+  await expect
+    .poll(() => poster.evaluate((image) => (image as HTMLImageElement).naturalWidth))
+    .toBeGreaterThan(0);
 });
 
 test("as perguntas frequentes abrem e fecham pelo teclado", async ({ page }) => {

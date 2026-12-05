@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "../../inputs/browser";
 
 test("filtrar por banca mantém a capa e o formulário da página de provas", async ({
   page,

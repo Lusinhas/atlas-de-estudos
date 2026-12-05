@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "../../inputs/browser";
 import { questionId } from "./packet";
 
 test("um erro oferece revisão no caderno para o segundo, sétimo e décimo quarto dias", async ({

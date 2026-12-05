@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "../../inputs/browser";
 
 test("os cartões da prova se alinham com enunciados de tamanhos diferentes", async ({
   page,

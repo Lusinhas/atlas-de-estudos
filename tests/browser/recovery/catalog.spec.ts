@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "../../inputs/browser";
 
 import { courseApi, courseTitle, enterCourse, library } from "./index";
 
