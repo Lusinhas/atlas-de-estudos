@@ -1,7 +1,7 @@
 import { type AssetRow, assetFields, presentAsset } from "../../media";
 import { body, type Context, first, invalid, json, missing, page } from "../../runtime";
 import { searchFilter } from "../lookup";
-import { cleanRetired } from "../objects";
+import { cleanRetired, removedAsset } from "../objects";
 import { audit } from "../session";
 import { removeAsset } from "./removal";
 import { upload } from "./upload";
@@ -44,6 +44,10 @@ export async function media(ctx: Context, user: string) {
   );
 
   if (!row) {
+    if (method === "DELETE" && (await removedAsset(db, id))) {
+      return json({ id, deleted: true });
+    }
+
     missing();
   }
 

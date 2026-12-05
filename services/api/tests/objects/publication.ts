@@ -1,8 +1,8 @@
 import { type Client, confirm } from "../fixtures";
-import { apply, archive, key, pause, write } from "./fixture";
+import { apply, archive, key, pause, writeLegacy } from "./fixture";
 
 export async function publication(client: Client) {
-  const { asset } = await write(client);
+  const { asset } = await writeLegacy(client);
   const blob = await archive(client);
   const deletion = pause(client, "delete");
   const first = deletion.route.json(`admin/assets/${asset.id}`, "DELETE");

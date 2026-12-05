@@ -21,13 +21,40 @@ export async function mediaPackage(key: string | null, volume: boolean) {
     files.set("content/assets.json", utf8.encode(JSON.stringify(records)));
   }
 
+  return uploadPackage(files);
+}
+
+export function incompletePackage(key: string, volume: boolean) {
+  const draft = utf8.encode("%PDF-1.7 rascunho");
+  const asset = { ...record(key), bytes: draft.length };
+  const other = { ...record("media/segunda.pdf"), path: "midia/segunda.pdf" };
+  const manifest = { format: "atlas-package", version: 1 };
+  const files: Entries = new Map([[filename, draft]]);
+
+  if (volume) {
+    const part = { section: "assets", number: 1, revision: `${"0".repeat(32)}-1` };
+    files.set(
+      "manifest.json",
+      utf8.encode(JSON.stringify({ ...manifest, volume: part })),
+    );
+    files.set("content/assets.json", utf8.encode(JSON.stringify([asset, other])));
+    files.set(other.path, draft);
+  } else {
+    const invalid = { ...manifest, assets: [asset], lessons: [{}] };
+    files.set("manifest.json", utf8.encode(JSON.stringify(invalid)));
+  }
+
+  return uploadPackage(files);
+}
+
+async function uploadPackage(files: Entries) {
   const form = new FormData();
   form.set("file", await new Response(tar(files)).blob(), "aulas.tar.gz");
 
   return form;
 }
 
-function record(key: string | null) {
+export function record(key: string | null) {
   return {
     id: crypto.randomUUID(),
     ...(key !== null && { key }),

@@ -14,7 +14,7 @@ export async function packageLimit(client: Client) {
   const writes = [first, ...Array<D1PreparedStatement>(46).fill(entry)];
 
   try {
-    await commit(db, writes);
+    await commit(client.env, [], writes);
     throw new Error("O D1 aceitou um lote acima do limite.");
   } catch (error) {
     confirm(

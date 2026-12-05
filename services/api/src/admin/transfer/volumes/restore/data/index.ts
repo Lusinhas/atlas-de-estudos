@@ -1,4 +1,5 @@
 import { type Context, Failure, type Row } from "../../../../../runtime";
+import { type ObjectUpload, publishObjects } from "../../../../objects";
 import { audit } from "../../../../session";
 import { resources } from "../../catalog";
 import { subjectTreeGuard } from "../validation";
@@ -10,6 +11,7 @@ export async function saveRows(
   user: string,
   name: keyof typeof resources,
   rows: Row[],
+  uploads: ObjectUpload[] = [],
 ) {
   const db = ctx.env.DB;
   const { table, columns } = resources[name];
@@ -38,7 +40,7 @@ export async function saveRows(
   statements.push(audit(ctx, user, "import", "package", `atlas:${name}`));
 
   try {
-    const result = await db.batch<{ n: number }>(statements);
+    const result = await publishObjects<{ n: number }>(ctx.env, uploads, statements);
     const updated = result[0]?.results[0]?.n ?? 0;
 
     return { created: rows.length - updated, updated };

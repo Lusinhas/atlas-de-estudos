@@ -1,4 +1,4 @@
-import { Failure, type Row } from "../../runtime";
+import { Failure, type Row } from "../../../runtime";
 import { currentGeneration } from "./generation";
 
 export function register(db: D1Database, record: Row) {

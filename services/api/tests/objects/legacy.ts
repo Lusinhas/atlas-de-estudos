@@ -1,9 +1,9 @@
 import { type Client, confirm } from "../fixtures";
-import { write } from "./fixture";
+import { writeLegacy } from "./fixture";
 
 export async function legacyObject(client: Client) {
   const key = "arquivos/legado.pdf";
-  await write(client, key);
+  await writeLegacy(client, key);
   const db = client.env.DB;
 
   await db.prepare("ALTER TABLE assets RENAME COLUMN object_key TO physical").run();

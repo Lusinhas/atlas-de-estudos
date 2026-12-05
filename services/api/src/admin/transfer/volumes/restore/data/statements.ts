@@ -15,7 +15,7 @@ export function* writeRows(
   const properties = entries.map(property);
 
   if (table === "assets") {
-    properties.push("epoch");
+    properties.push("epoch", "previousId", "previousLocation");
   }
 
   const select = entries.map((column) => {
