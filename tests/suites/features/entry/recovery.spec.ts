@@ -1,4 +1,5 @@
 import { expect } from "@playwright/test";
+import { sessionCookie } from "~/features/identity/fixture";
 import { editor } from "~/platform/fixtures";
 import { test } from "~/platform/tls";
 import { recoveryLink } from "./mailbox";
@@ -57,6 +58,9 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     await expect(page.getByRole("status")).toContainText("Senha alterada");
     await page.getByLabel("E-mail", { exact: true }).fill(email);
     await page.getByLabel("Senha", { exact: true }).fill(replacement);
+    const remember = page.getByRole("checkbox", { name: "Lembrar de mim" });
+    await expect(remember).not.toBeChecked();
+    await remember.check();
 
     const factors = page.waitForResponse(
       (res) => new URL(res.url()).pathname === "/api/student/mfa",
@@ -67,6 +71,22 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     expect(await response.json()).toEqual({ totp: false, passkeys: [] });
     await expect(page.getByText(/ainda não cadastrou um segundo método/)).toBeVisible();
 
+    const cookie = await sessionCookie(page);
+    expect(cookie).toMatchObject({
+      secure: true,
+      httpOnly: true,
+      path: "/",
+      sameSite: "Lax",
+    });
+    expect(cookie?.expires).toBeGreaterThan(Date.now() / 1000);
+    await page.getByRole("button", { name: "Sair da conta" }).click();
+    await expect(
+      page.getByRole("button", { name: "Entrar", exact: true }),
+    ).toBeVisible();
+    expect(await sessionCookie(page)).toBeUndefined();
+    expect(await page.evaluate(async () => (await fetch("/api/catalog")).status)).toBe(
+      401,
+    );
     expect(disclosed).toBe(false);
   } finally {
     await page.close();

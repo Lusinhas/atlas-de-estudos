@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
 import { expect, test } from "@playwright/test";
+import { sessionCookie } from "~/features/identity/fixture";
 import { editor, exam, question } from "~/platform/fixtures";
 import { fixture } from "~/platform/hosting";
 
@@ -30,6 +31,7 @@ test("o acesso protegido retorna à questão da prova após autenticar o estudan
     await page.getByRole("button", { name: "Entrar", exact: true }).click();
     await expect(page).toHaveURL(site.origin + path);
     await expect(page.getByRole("heading", { name: /questão/i }).first()).toBeVisible();
+    expect((await sessionCookie(page))?.expires).toBe(-1);
     expect((await page.goto(`${site.origin}/admin`))?.status()).toBe(403);
   } finally {
     await site.close();
@@ -45,8 +47,17 @@ test("a administração abre o cadastro e a confirmação de e-mail usa o fragme
   const email = `${crypto.randomUUID()}@example.test`;
 
   try {
-    await signInManager(page, site);
+    await signInManager(page, site, true);
     await page.goto(`${site.origin}/admin/estudantes`);
+    const refused = await page.evaluate(async () => {
+      const result = await fetch("/api/admin/student-settings", {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ registrationOpen: false }),
+      });
+      return { status: result.status, code: (await result.json()).error.code };
+    });
+    expect(refused).toEqual({ status: 403, code: "CSRF_INVALID" });
     await page.getByLabel("Permitir que estudantes criem contas").check();
     await Promise.all([
       page.waitForNavigation(),

@@ -5,6 +5,7 @@ import type { fixture } from "~/platform/hosting";
 export async function signInManager(
   page: Page,
   site: Awaited<ReturnType<typeof fixture>>,
+  remember = false,
 ) {
   const db = await site.host.getD1Database("DB", "atlas-backend");
   const email = `${crypto.randomUUID()}@example.test`;
@@ -18,6 +19,9 @@ export async function signInManager(
   await page.getByRole("link", { name: "Entrar", exact: true }).click();
   await page.getByLabel("E-mail", { exact: true }).fill(email);
   await page.getByLabel("Senha", { exact: true }).fill(site.password);
+  if (remember) {
+    await page.getByRole("checkbox", { name: "Lembrar de mim" }).check();
+  }
   await page.getByRole("button", { name: "Entrar", exact: true }).click();
   await expect(page.getByRole("button", { name: "Sair da conta" })).toBeVisible();
 }

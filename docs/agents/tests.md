@@ -131,7 +131,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [swagger.spec.ts](../../tests/suites/features/documentation/swagger.spec.ts) — Abre a documentação OpenAPI real, confere a leitura sem cookies ou tráfego externo e verifica os métodos HTTP aceitos pela página.
     - **enrollment/**
 
-      - [access.spec.ts](../../tests/suites/features/enrollment/access.spec.ts) — Autentica em uma questão de prova e verifica a administração do cadastro e a confirmação por fragmento no navegador.
+      - [access.spec.ts](../../tests/suites/features/enrollment/access.spec.ts) — Abre uma questão com cookie de sessão e confere o controle CSRF do cadastro com sessão persistente, além da confirmação por fragmento.
 
       - [manager.ts](../../tests/suites/features/enrollment/manager.ts) — Prepara um administrador no D1 da suíte e autentica sua sessão pela página inicial.
       - [roles.spec.ts](../../tests/suites/features/enrollment/roles.spec.ts) — Cria um editor pela interface, usa a mesma sessão no painel e verifica o bloqueio da gestão de contas.
@@ -139,14 +139,14 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
     - **entry/**
       - [home.spec.ts](../../tests/suites/features/entry/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público e segue os caminhos voluntário e protegido de entrada.
       - [mailbox.ts](../../tests/suites/features/entry/mailbox.ts) — Lê a mensagem da caixa de saída do Miniflare por HTTPS e valida o certificado e a origem do link.
-      - [recovery.spec.ts](../../tests/suites/features/entry/recovery.spec.ts) — Redefine a senha por e-mail e aguarda a leitura dos fatores da conta antes de encerrar a jornada em HTTPS.
+      - [recovery.spec.ts](../../tests/suites/features/entry/recovery.spec.ts) — Redefine a senha por e-mail, valida a leitura dos fatores e as proteções do cookie persistente por HTTPS e encerra a sessão.
       - [workers.ts](../../tests/suites/features/entry/workers.ts) — Prepara os Workers com envio local de e-mail e aguarda a conclusão das requisições HTTPS antes de encerrar o Miniflare.
 
     - **identity/**
 
       - [authenticator.ts](../../tests/suites/features/identity/authenticator.ts) — Instala um autenticador CTAP2 virtual no Chromium e gera códigos TOTP a partir da chave temporária do teste.
       - [fixture.ts](../../tests/suites/features/identity/fixture.ts) — Prepara estudantes sintéticos em um D1 isolado e facilita o login e o encerramento de sessão pela interface.
-      - [mfa.spec.ts](../../tests/suites/features/identity/mfa.spec.ts) — Confere as duas cerimônias de cadastro de passkey, a provisão TOTP, a rejeição de código reutilizado e o acesso pelos dois métodos.
+      - [mfa.spec.ts](../../tests/suites/features/identity/mfa.spec.ts) — Confere as duas cerimônias de cadastro de passkey, a provisão TOTP, a rejeição de código reutilizado e a duração do cookie antes e depois da segunda etapa.
       - [privacy.spec.ts](../../tests/suites/features/identity/privacy.spec.ts) — Alterna dois estudantes no mesmo navegador e verifica a separação e recuperação das anotações pessoais.
     - **navigation/**
 

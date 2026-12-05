@@ -39,10 +39,14 @@ export async function signIn(
   page: Page,
   origin: string,
   user: Awaited<ReturnType<typeof learner>>,
+  remember = false,
 ) {
   await page.goto(`${origin}/?conta=entrar`);
   await page.getByRole("textbox", { name: "E-mail", exact: true }).fill(user.email);
   await page.getByLabel("Senha", { exact: true }).fill(user.password);
+  if (remember) {
+    await page.getByRole("checkbox", { name: "Lembrar de mim" }).check();
+  }
   await page.getByRole("button", { name: "Entrar", exact: true }).click();
 }
 
@@ -50,4 +54,15 @@ export async function signOut(page: Page, origin: string) {
   await page.goto(`${origin}/conta`);
   await page.getByRole("button", { name: "Sair da conta" }).click();
   await page.getByRole("button", { name: "Entrar", exact: true }).waitFor();
+}
+
+export async function sessionCookie(page: Page) {
+  const cookies = await page.context().cookies(page.url());
+  const cookie = cookies.find((item) => item.name === "atlas_student_session");
+  if (!cookie) {
+    return undefined;
+  }
+
+  const { expires, httpOnly, path, sameSite, secure } = cookie;
+  return { expires, httpOnly, path, sameSite, secure };
 }

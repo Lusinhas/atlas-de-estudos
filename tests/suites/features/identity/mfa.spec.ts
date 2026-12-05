@@ -1,6 +1,6 @@
 import { expect, type Page, test } from "@playwright/test";
 import { code, enrollTotp, passkeys } from "./authenticator";
-import { signIn, signOut, studentSite } from "./fixture";
+import { sessionCookie, signIn, signOut, studentSite } from "./fixture";
 
 test.use({ trace: "off", screenshot: "off", video: "off" });
 
@@ -17,11 +17,16 @@ test("o estudante cadastra os dois fatores e escolhe um a cada acesso", async ({
     await enrollPasskey(page, site.first.password);
 
     await signOut(page, site.origin);
-    await signIn(page, site.origin, site.first);
+    await signIn(page, site.origin, site.first, true);
     const factors = page.getByRole("region", { name: "Verificação em duas etapas" });
+    await expect(factors).toBeVisible();
+    expect((await sessionCookie(page))?.expires).toBe(-1);
+    expect((await page.request.get(`${site.origin}/api/catalog`)).status()).toBe(401);
     await factors.getByRole("radio", { name: "Passkey" }).check();
     await factors.getByRole("button", { name: "Usar passkey" }).click();
     await expect(page.getByRole("button", { name: "Sair da conta" })).toBeVisible();
+
+    expect((await sessionCookie(page))?.expires).toBeGreaterThan(Date.now() / 1000);
 
     await signOut(page, site.origin);
     await signIn(page, site.origin, site.first);
@@ -39,6 +44,7 @@ test("o estudante cadastra os dois fatores e escolhe um a cada acesso", async ({
     await expect(
       page.getByRole("button", { name: "Remover Chave local" }),
     ).toBeVisible();
+    expect((await sessionCookie(page))?.expires).toBe(-1);
     await detach();
   } finally {
     await site.close();
