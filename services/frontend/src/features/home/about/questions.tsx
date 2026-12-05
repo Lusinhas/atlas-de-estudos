@@ -29,17 +29,19 @@ export function Questions() {
     <section className="wrap faqs">
       <div className="faq-art">
         <h2>Sobre o Atlas</h2>
-        <img src="/art/sections/home-faq.png" alt="" />
+        <img loading="lazy" decoding="async" src="/art/sections/home-faq.png" alt="" />
       </div>
       <div className="faq-items">
         <h3>Dúvidas frequentes</h3>
         {faqs.map(([icon, title, text, link, href]) => (
           <details key={icon}>
             <summary>
-              <span>
-                <Icon name={icon} size={18} />
+              <span className="faq-label">
+                <span className="faq-icon">
+                  <Icon name={icon} size={19} />
+                </span>
+                {title}
               </span>
-              {title}
               <Icon name="down" size={16} />
             </summary>
             <div>

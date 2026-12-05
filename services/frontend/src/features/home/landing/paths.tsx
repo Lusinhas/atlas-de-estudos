@@ -32,14 +32,19 @@ export function Paths() {
         {cards.map(([title, text, action, href, image]) => (
           <article key={href}>
             <div className="card-art">
-              <img src={`/art/sections/${image}`} alt="" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src={`/art/sections/${image}`}
+                alt=""
+              />
             </div>
             <div className="card-copy">
               <h3>{title}</h3>
               <p>{text}</p>
               <ButtonLink href={href}>
                 {action}
-                <Icon name="arrow" size={15} />
+                <Icon name="arrow" size={16} />
               </ButtonLink>
             </div>
           </article>

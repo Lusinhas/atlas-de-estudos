@@ -1,32 +1,69 @@
 .faqs {
   display: grid;
-  grid-template-columns: 29.4% 1fr;
-  margin-block: 81px 64px;
+  grid-template-columns: minmax(0, 0.59fr) minmax(0, 1.41fr);
+  margin-top: clamp(48px, 6vw, 80px);
   border-radius: 20px;
-  border: 1px solid #aec5e6;
-  box-shadow: 0 2px #bccce4;
+  border: 1px solid #b5c7de;
+  box-shadow: 0 2px #c5d4e9;
   background: #fbfdff;
   overflow: hidden;
 }
+main:has(> .faqs) + .foot {
+  margin-top: clamp(40px, 5vw, 64px);
+}
 .faq-art {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  display: grid;
+  place-content: center;
+  justify-items: center;
   gap: 16px;
   border-right: 1px solid #b7c9e3;
-  padding: 22px;
+  padding: clamp(20px, 3vw, 2.6rem);
   background:
-    linear-gradient(#c5d4fa 1px, transparent 1px) 0 0 / 20px 20px,
-    linear-gradient(90deg, #c5d4fa 1px, transparent 1px) 0 0 / 20px 20px,
-    #d8e2fd;
+    linear-gradient(#bcccf282 1px, transparent 1px) 0 0 / 20px 20px,
+    linear-gradient(90deg, #bcccf282 1px, transparent 1px) 0 0 / 20px 20px,
+    #d7e2ff;
 }
 .faq-art h2 {
   font: 720 clamp(2rem, 3.5vw, 3.15rem) / 1.04 var(--display);
   letter-spacing: -0.035em;
 }
 .faq-art img {
-  width: 202px;
-  height: 134px;
+  width: clamp(112px, 14vw, 208px);
+  aspect-ratio: 1.5;
   object-fit: contain;
+}
+@media (max-width: 690px) {
+  .faqs {
+    grid-template-columns: 1fr;
+  }
+  .faq-art {
+    grid-template-columns: 1fr auto;
+    justify-items: start;
+    align-items: center;
+    border-right: 0;
+    border-bottom: 1px solid #b7c9e3;
+  }
+  .faq-art img {
+    width: 104px;
+  }
+}
+
+@supports (interpolate-size: allow-keywords) and selector(details::details-content) {
+  @media (prefers-reduced-motion: no-preference) {
+    .faq-items details::details-content {
+      interpolate-size: allow-keywords;
+      overflow: clip;
+      height: 0;
+      opacity: 0;
+      --expand: 330ms cubic-bezier(0.22, 0.68, 0.22, 1);
+      transition:
+        height var(--expand),
+        opacity var(--expand),
+        content-visibility 330ms allow-discrete;
+    }
+    .faq-items details[open]::details-content {
+      height: auto;
+      opacity: 1;
+    }
+  }
 }

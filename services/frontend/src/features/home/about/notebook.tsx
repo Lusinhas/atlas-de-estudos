@@ -11,7 +11,7 @@ export function Notebook() {
     <section className="wrap note-feature">
       <div className="note-intro">
         <span className="note-icon">
-          <Icon name="notebook" size={25} />
+          <Icon name="notebook" size={30} />
         </span>
         <h2>Um caderno que acompanha você.</h2>
         <p>
@@ -19,14 +19,14 @@ export function Notebook() {
           progresso com a frase de sincronização.
         </p>
         <ButtonLink href="/caderno">
-          Conhecer o caderno <Icon name="arrow" size={17} />
+          Conhecer o caderno <Icon name="arrow" size={19} />
         </ButtonLink>
       </div>
       <div className="note-sheet">
         <h3>No seu caderno</h3>
         {items.map(([icon, name, text]) => (
           <div key={icon}>
-            <Icon name={icon} size={25} />
+            <Icon name={icon} size={29} />
             <span>
               <strong>{name}</strong>
               <small>{text}</small>

@@ -16,16 +16,21 @@ export function Welcome() {
           </p>
           <div className="actions">
             <ButtonLink href="#plataforma" primary>
-              Conhecer o Atlas <Icon name="arrow" />
+              Conhecer o Atlas <Icon name="arrow" size={19} />
             </ButtonLink>
             <ButtonLink href="/aulas">
-              <Icon name="lesson" /> Explorar aulas
+              <Icon name="lesson" size={19} /> Explorar aulas
             </ButtonLink>
           </div>
         </div>
         <div className="poster">
           <div>
-            <img src="/art/sections/student.png" alt="" />
+            <img
+              fetchPriority="high"
+              decoding="async"
+              src="/art/sections/student.png"
+              alt=""
+            />
           </div>
         </div>
       </div>
