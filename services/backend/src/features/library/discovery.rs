@@ -83,12 +83,13 @@ pub async fn dashboard(State(env): State<Env>) -> Reply {
     let essays = Collection::Essays.list(&db, &p, (1, 6)).await?;
     let lessons = lessons::list(&db, &p, (1, 6), false).await?;
     let tracks = tracks::all(&db).await?;
+    let (counts, areas) = catalog::summary(&db).await?;
     let first = |v: &serde_json::Value| v["items"].get(0).cloned();
 
     Ok(Json(json!({
-        "counts": catalog::totals(&db).await?,
+        "counts": counts,
         "generatedAt": now(),
-        "areas": catalog::areas(&db).await?,
+        "areas": areas,
         "recentEssays": essays["items"],
         "recentLessons": lessons["items"],
         "recentQuestions": questions["items"],
