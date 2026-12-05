@@ -1,9 +1,0 @@
-{
-  "name": "@atlas/backend",
-  "private": true,
-  "type": "module",
-  "dependencies": {
-    "@simplewebauthn/server": "14.1.0"
-  },
-  "packageManager": "bun@1.4.5"
-}
