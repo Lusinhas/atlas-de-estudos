@@ -4,7 +4,7 @@ import { Icon } from "@/ui/symbols";
 import { useCredits } from "./dialog";
 
 export function Credits() {
-  const { anchor, trigger, open, toggle, close } = useCredits();
+  const { anchor, trigger, dismiss, open, toggle, close } = useCredits();
   const panel = useId();
   const title = useId();
 
@@ -33,7 +33,12 @@ export function Credits() {
       >
         <div className="creditCap">
           <h2 id={title}>Créditos das ilustrações</h2>
-          <button type="button" onClick={close} aria-label="Fechar créditos">
+          <button
+            ref={dismiss}
+            type="button"
+            onClick={close}
+            aria-label="Fechar créditos"
+          >
             <Icon name="close" size={16} />
           </button>
         </div>

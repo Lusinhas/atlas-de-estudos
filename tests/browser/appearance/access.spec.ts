@@ -6,19 +6,25 @@ test("o teclado percorre as perguntas e abre cada resposta", async ({ page }) =>
     .locator("main details")
     .filter({ has: page.locator("summary") });
   expect(await questions.count()).toBeGreaterThanOrEqual(3);
+  await expect(questions.getByText("De onde vêm as questões?")).toHaveCount(1);
+  await expect(
+    questions.getByText(/O acervo reúne cadernos de vestibulares/),
+  ).toHaveCount(1);
   const first = questions.first().locator("summary");
   await first.focus();
   await page.keyboard.press("Shift+Tab");
 
   for (const question of await questions.all()) {
     const control = question.locator("summary");
+    const answer = question.getByRole("paragraph", { includeHidden: true });
+    await expect(answer).toBeHidden();
     await page.keyboard.press("Tab");
     await visibleFocus(control);
     await page.keyboard.press("Enter");
-    await expect(question).toHaveAttribute("open", "");
+    await expect(answer).toBeVisible();
     await expect(control).toBeFocused();
     await page.keyboard.press("Space");
-    await expect(question).not.toHaveAttribute("open", "");
+    await expect(answer).toBeHidden();
   }
 });
 
@@ -54,6 +60,7 @@ test("todos os links do rodapé recebem foco e os destinos locais abrem", async 
 
   const dialog = page.getByRole("dialog", { name: "Créditos das ilustrações" });
   await expect(dialog).toBeVisible();
+  await expect(dialog.getByRole("button", { name: "Fechar créditos" })).toBeFocused();
   await expect(
     dialog.getByRole("link", { name: /Ver coleção de Stickers/ }),
   ).toHaveAttribute("href", /flaticon\.com\/authors\/stickers/);
