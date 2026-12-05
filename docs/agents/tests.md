@@ -23,6 +23,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - **frame/**
 
         - [index.ts](../../tests/src/appearance/capture/frame/index.ts) — Reúne as operações de preparar a região, capturar o recorte e comparar sua estrutura e seus pixels.
+        - [alignment.ts](../../tests/src/appearance/capture/frame/alignment.ts) — Alinha o documento à grade de pixels durante a captura e verifica a geometria da região antes e depois de restaurá-lo.
         - [pixels.ts](../../tests/src/appearance/capture/frame/pixels.ts) — Compara as cores dos recortes em PNG e trata a suavização de bordas em coordenadas fracionárias.
         - [region.ts](../../tests/src/appearance/capture/frame/region.ts) — Localiza uma única região visível, valida seu conteúdo, calcula o retângulo de captura e rejeita imagens vazias ou cortadas.
         - [semantics.ts](../../tests/src/appearance/capture/frame/semantics.ts) — Compara os papéis de acessibilidade, seus estados, o texto, as dimensões e, quando exigida, a posição horizontal.

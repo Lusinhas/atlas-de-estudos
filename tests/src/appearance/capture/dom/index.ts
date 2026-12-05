@@ -2,6 +2,8 @@ import type { Locator } from "@playwright/test";
 
 export { visibleText } from "./text";
 
+export class RegionError extends Error {}
+
 export function inspect(region: Locator) {
   return region.evaluate(
     async (root) => {

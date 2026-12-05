@@ -14,7 +14,24 @@ test("o antialiasing entre posições fracionárias preserva a comparação de c
   const prefix = info.outputPath("fracionaria");
   const compare = () => compareRegion(left, right, prefix);
 
-  expect((await compare()).issues).toEqual([]);
+  const geometry = () =>
+    right.evaluate((node) => {
+      const box = node.getBoundingClientRect();
+      return [
+        box.left + scrollX,
+        box.top + scrollY,
+        box.width,
+        box.height,
+        document.adoptedStyleSheets.length,
+      ];
+    });
+  const original = await geometry();
+
+  expect(await compare()).toEqual({
+    issues: [],
+    pixels: { total: 7680, different: 0, ratio: 0 },
+  });
+  expect(await geometry()).toEqual(original);
 
   await right.evaluate((node) => {
     node.style.backgroundColor = "rgb(202, 238, 255)";
@@ -47,4 +64,33 @@ test("a posição horizontal do elemento independe da rolagem e a altura da pág
   const moved = await compare();
   expect(moved.issues).toEqual(["posição horizontal da região: 80px e 92px"]);
   expect(moved.pixels?.different).toBe(0);
+});
+
+test("alinhar subpixels preserva as diferenças de desenho do ícone", async ({
+  page,
+  context,
+}, info) => {
+  const other = await context.newPage();
+  const icon = `<button class="control" aria-label="Continuar">
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+      <path d="M2 2h20v20H2z"/></svg></button>`;
+  const [left, right] = await Promise.all([
+    surface(page, "referencia", icon, "body{padding:8.25px}"),
+    surface(other, "candidata", icon, "body{padding:42.75px}"),
+  ]);
+  const compare = () => compareRegion(left, right, info.outputPath("icone"));
+
+  const prefix = info.outputPath("eixo-fracionario");
+
+  expect((await compare()).pixels?.different).toBe(0);
+  const moved = await compareRegion(left, right, prefix, { horizontal: true });
+  expect(moved.issues).toEqual(["posição horizontal da região: 8.25px e 42.75px"]);
+
+  await right.locator("path").evaluate((path) => {
+    path.setAttribute("d", "M2 2h20L2 22z");
+  });
+  const changed = await compare();
+
+  expect(changed.pixels?.ratio).toBeGreaterThan(0.01);
+  expect(changed.issues.join(" ")).toContain("dos pixels diferem");
 });

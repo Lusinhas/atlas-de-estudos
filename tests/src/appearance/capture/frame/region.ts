@@ -1,12 +1,11 @@
 import { expect, type Locator } from "@playwright/test";
 import { PNG } from "pngjs";
-import { inspect, visibleText } from "~/appearance/capture/dom";
+import { inspect, RegionError, visibleText } from "~/appearance/capture/dom";
 import { pending } from "~/appearance/visual/capture";
+import { aligned } from "./alignment";
 import { semantics } from "./semantics";
 
 const timeout = 12_000;
-
-export class RegionError extends Error {}
 
 export async function prepare(region: Locator, expected?: string) {
   await region.first().waitFor({ state: "visible", timeout });
@@ -49,28 +48,30 @@ export async function prepare(region: Locator, expected?: string) {
     throw new RegionError("região vazia ou invisível");
   }
 
-  return { dom, roles, text, page };
+  return { dom, roles, text, region };
 }
 
 export type Region = Awaited<ReturnType<typeof prepare>>;
 
 export async function capture(shot: Region, other: Region, file: string) {
-  const { dom, page } = shot;
+  const { dom, region } = shot;
   const clip = {
     x: dom.x,
     y: dom.y,
     width: edge(dom.width, other.dom.width),
     height: edge(dom.height, other.dom.height),
   };
-  const bytes = await page.screenshot({
-    path: file,
-    clip,
-    fullPage: true,
-    scale: "css",
-    animations: "disabled",
-    caret: "hide",
-    timeout,
-  });
+  const bytes = await aligned(shot, () =>
+    region.page().screenshot({
+      path: file,
+      clip,
+      fullPage: true,
+      scale: "css",
+      animations: "disabled",
+      caret: "hide",
+      timeout,
+    }),
+  );
   const image = PNG.sync.read(bytes);
 
   if (image.width !== clip.width || image.height !== clip.height || !painted(image)) {
