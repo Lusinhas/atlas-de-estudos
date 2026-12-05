@@ -1,0 +1,18 @@
+export function localOrigin(address: string) {
+  const url = URL.parse(address);
+  const loopback =
+    url &&
+    (["localhost", "[::1]"].includes(url.hostname) ||
+      /^127(?:\.\d{1,3}){3}$/.test(url.hostname));
+
+  if (
+    !url ||
+    !loopback ||
+    !["http:", "https:"].includes(url.protocol) ||
+    url.href !== `${url.origin}/`
+  ) {
+    throw new Error("Os testes que gravam dados precisam de uma origem de loopback.");
+  }
+
+  return url.origin;
+}
