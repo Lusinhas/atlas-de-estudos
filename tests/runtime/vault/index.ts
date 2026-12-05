@@ -4,7 +4,6 @@ import {
   decryptSyncRecord,
   encryptSyncRecord,
   syncPullResponseDtoSchema,
-  syncPushResponseDtoSchema,
 } from "@atlas/core";
 import type { Service } from "../checks";
 import { Device } from "./client";
@@ -17,18 +16,12 @@ export async function transfer(site: Service) {
     collection: "note",
     recordId: "mapa",
     deviceId: sender.id,
-    version: 1,
+    version: 2,
     updatedAt: new Date().toISOString(),
     deletedAt: null,
     value: { body: text },
   });
-  const upload = await sender.request("sincronizacao/enviar", {
-    vaultId: sender.access.vaultId,
-    deviceId: sender.id,
-    records: [record],
-  });
-  assert.equal(upload.status, 200);
-  const receipt = syncPushResponseDtoSchema.parse(await upload.json());
+  const receipt = await sender.push([record]);
   assert.equal(receipt.applied[0]?.recordId, "mapa");
 
   const receiver = await Device.join(site, phrase);
@@ -40,4 +33,18 @@ export async function transfer(site: Service) {
   assert.ok(saved);
   const restored = await decryptSyncRecord({ ...receiver.access, record: saved });
   assert.deepEqual(restored, { body: text });
+
+  const stale = await encryptSyncRecord({
+    ...receiver.access,
+    collection: "note",
+    recordId: record.recordId,
+    deviceId: receiver.id,
+    version: 1,
+    updatedAt: "2020-01-01T00:00:00.000Z",
+    deletedAt: null,
+    value: { body: "Primeiro rascunho." },
+  });
+  const { conflicts } = await receiver.push([stale]);
+  assert.equal(conflicts.length, 1);
+  assert.deepEqual(conflicts[0]?.server, saved);
 }

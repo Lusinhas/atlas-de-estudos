@@ -1,4 +1,4 @@
-import { body, type Context, invalid } from "../../runtime";
+import { body, type Context, invalid } from "../../../runtime";
 
 export async function pullParams(ctx: Context) {
   if (ctx.request.method === "GET") {

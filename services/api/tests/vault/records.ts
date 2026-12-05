@@ -1,5 +1,5 @@
 import { apiErrorDtoSchema, syncPushResponseDtoSchema } from "@atlas/core";
-import type { Client } from "../fixtures";
+import { type Client, confirm } from "../fixtures";
 
 export const id = "01C2R5CCAS092ZG1BS2YX2FW91";
 export const device = "tablet-sala";
@@ -27,14 +27,43 @@ export async function rejected(client: Client, records: ReturnType<typeof sealed
 }
 
 function submit(client: Client, records: ReturnType<typeof sealed>[], status: number) {
-  return client.json(
-    "sincronizacao/enviar",
-    "POST",
-    {
-      cofreId: id,
-      aparelhoId: device,
-      registros: records,
-    },
-    status,
+  return client.json("sincronizacao/enviar", "POST", payload(records), status);
+}
+
+export async function streamed(client: Client, records: ReturnType<typeof sealed>[]) {
+  const response = await client.call("sincronizacao/enviar", "POST", payload(records));
+  const reader = response.body?.getReader();
+  confirm(response.ok && reader, "Envio com resposta progressiva");
+  confirm(
+    response.headers.get("content-type") === "application/json" &&
+      response.headers.get("cache-control") === "no-store" &&
+      response.headers.get("x-content-type-options") === "nosniff" &&
+      response.headers.has("x-request-id"),
+    "O fluxo mantém os cabeçalhos da resposta JSON privada",
   );
+  const head = await textChunk(reader);
+  const suffix = ',"conflicts":[';
+  confirm(head.endsWith(suffix), "Cabeçalho da resposta JSON");
+  const summary = syncPushResponseDtoSchema.parse(
+    JSON.parse(`${head.slice(0, -suffix.length)},"conflicts":[]}`),
+  );
+
+  return { reader, summary };
+}
+
+export async function textChunk(reader: ReadableStreamDefaultReader<Uint8Array>) {
+  const chunk = await reader.read();
+  confirm(!chunk.done, "Resposta JSON chegou completa até o trecho esperado");
+
+  return new TextDecoder().decode(chunk.value);
+}
+
+export async function conflictChunk(reader: ReadableStreamDefaultReader<Uint8Array>) {
+  const chunk = (await textChunk(reader)).replace(/^,/, "");
+
+  return syncPushResponseDtoSchema.shape.conflicts.element.parse(JSON.parse(chunk));
+}
+
+function payload(records: ReturnType<typeof sealed>[]) {
+  return { cofreId: id, aparelhoId: device, registros: records };
 }
