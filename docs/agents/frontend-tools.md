@@ -134,7 +134,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/study/training/](../../services/frontend/tests/study/training/)
 
-- [state.test.ts](../../services/frontend/tests/study/training/state.test.ts) — Confere o limite de chances, o efeito de uma conclusão inédita e a abertura da leitura e da prática nas abas corretas.
+- [state.test.ts](../../services/frontend/tests/study/training/state.test.ts) — Confere o limite de chances, o efeito de uma conclusão inédita e a preservação dos números e destinos das atividades agrupadas na etapa.
 
 ### [tests/identity/](../../services/frontend/tests/identity/)
 

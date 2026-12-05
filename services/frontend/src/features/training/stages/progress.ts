@@ -1,10 +1,9 @@
 import { useEffect, useState } from "react";
 import { listRecords, setComplete } from "~/features/notebook/local";
-import { target } from "./activity";
-import type { Activity, Stage } from "./outline";
+import type { Stage } from "./outline";
 
 export function useCourseProgress(stages: Stage[], path: string) {
-  const [done, setDone] = useState<string[]>([]);
+  const [done, setDone] = useState(() => new Set<string>());
   const [error, setError] = useState("");
 
   useEffect(() => {
@@ -20,7 +19,7 @@ export function useCourseProgress(stages: Stage[], path: string) {
         .filter((key) => ids.has(key));
 
       if (active) {
-        setDone(selected);
+        setDone(new Set(selected));
       }
     };
     const check = () => {
@@ -35,15 +34,9 @@ export function useCourseProgress(stages: Stage[], path: string) {
     };
   }, [stages]);
 
-  async function toggle(item: Activity) {
+  async function toggle(id: string, title: string) {
     try {
-      await setComplete(
-        "training",
-        item.id,
-        !done.includes(item.id),
-        target(item).title,
-        path,
-      );
+      await setComplete("training", id, !done.has(id), title, path);
     } catch {
       setError("Não foi possível salvar o progresso.");
     }

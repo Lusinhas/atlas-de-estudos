@@ -1,7 +1,18 @@
+import { groups } from "~/features/study/course";
 import { lessonLink } from "~/features/study/routing";
 import type { Activity } from "./outline";
 
-export function target(item: Activity) {
+export function groupedActivities(items: Activity[] = []) {
+  const rows = items.map((item, index) => ({
+    item,
+    number: index + 1,
+    destination: target(item),
+  }));
+
+  return groups(rows, ({ destination }) => destination.group);
+}
+
+function target(item: Activity) {
   if (item.lesson) {
     const exercise = !!item.note;
     return {

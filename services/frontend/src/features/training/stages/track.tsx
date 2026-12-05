@@ -1,8 +1,9 @@
-import { type Course, groups } from "~/features/study/course";
+import { useMemo } from "react";
+import type { Course } from "~/features/study/course";
 import { Banner, Link, Trail } from "~/features/study/layout";
 import { descriptions } from "~/features/training/directory/copy";
 import { Icon } from "~/ui/elements";
-import { target } from "./activity";
+import { groupedActivities } from "./activity";
 import type { Stage } from "./outline";
 import { useCourseProgress } from "./progress";
 
@@ -15,6 +16,7 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
   const { track, stages } = data;
   const stage =
     stages.find((s) => s.slug === url.searchParams.get("etapa")) ?? stages[0];
+  const sections = useMemo(() => groupedActivities(stage?.items), [stage]);
   const { done, error, toggle } = useCourseProgress(stages, url.pathname);
 
   return (
@@ -38,12 +40,12 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
         <div>
           <strong>Seu progresso</strong>
           <small>
-            {done.length} de {track.itemCount} atividades
+            {done.size} de {track.itemCount} atividades
           </small>
           <progress
             aria-label="Seu progresso"
             max={track.itemCount || 1}
-            value={done.length}
+            value={done.size}
           />
         </div>
         <label>
@@ -74,13 +76,12 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
               <b>{stage.items?.length}</b> atividades
             </small>
           </header>
-          {groups(stage.items ?? [], (i) => target(i).group).map(([title, items]) => (
+          {sections.map(([title, items]) => (
             <section key={title}>
               <h3>{title}</h3>
               <ol className="st-box">
-                {items.map((item) => {
-                  const v = target(item);
-                  const complete = done.includes(item.id);
+                {items.map(({ item, number, destination }) => {
+                  const complete = done.has(item.id);
 
                   return (
                     <li
@@ -91,28 +92,30 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
                         className="st-activity-name"
                         data-lesson={item.lesson ? true : undefined}
                       >
-                        <b className="st-number">
-                          {(stage.items?.indexOf(item) ?? 0) + 1}
-                        </b>
+                        <b className="st-number">{number}</b>
                         {item.lesson ? (
-                          <a className="st-lesson-title" href={v.href} title={v.title}>
-                            {v.title}
+                          <a
+                            className="st-lesson-title"
+                            href={destination.href}
+                            title={destination.title}
+                          >
+                            {destination.title}
                           </a>
                         ) : (
                           <div>
-                            <strong>{v.title}</strong>
-                            <small>{v.detail}</small>
+                            <strong>{destination.title}</strong>
+                            <small>{destination.detail}</small>
                           </div>
                         )}
-                        {v.minutes !== undefined && (
-                          <time dateTime={`PT${v.minutes}M`}>
-                            {v.minutes} min<span> de leitura</span>
+                        {destination.minutes !== undefined && (
+                          <time dateTime={`PT${destination.minutes}M`}>
+                            {destination.minutes} min<span> de leitura</span>
                           </time>
                         )}
                       </div>
                       <div className="st-activity-actions">
-                        <Link href={v.href} primary={!!item.question}>
-                          {v.label}
+                        <Link href={destination.href} primary={!!item.question}>
+                          {destination.label}
                           <Icon name="arrow" size={15} />
                         </Link>
                         <button
@@ -122,11 +125,11 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
                           aria-label={
                             (complete ? "Reabrir" : "Concluir") +
                             ": " +
-                            v.label +
+                            destination.label +
                             " · " +
-                            v.title
+                            destination.title
                           }
-                          onClick={() => toggle(item)}
+                          onClick={() => toggle(item.id, destination.title)}
                         >
                           <Icon name="check" size={15} />
                           {complete ? "Concluída" : "Concluir"}

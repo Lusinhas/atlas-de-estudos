@@ -768,7 +768,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/training/stages/](../../services/frontend/src/features/training/stages/)**
 
-- [activity.ts](../../services/frontend/src/features/training/stages/activity.ts) — Converte cada aula ou questão de uma etapa em um destino com título e ação apropriados.
+- [activity.ts](../../services/frontend/src/features/training/stages/activity.ts) — Numera as atividades na ordem da etapa e reúne seus destinos por grupo, com título, duração da aula e ação de estudo.
 - [index.ts](../../services/frontend/src/features/training/stages/index.ts) — Expõe a tela da trilha e os contratos que descrevem suas etapas e atividades.
 - [outline.ts](../../services/frontend/src/features/training/stages/outline.ts) — Define os dados de cada etapa e os tipos de atividade que podem compor uma trilha.
 - [progress.ts](../../services/frontend/src/features/training/stages/progress.ts) — Consulta o avanço registrado no aparelho para as etapas do curso.
