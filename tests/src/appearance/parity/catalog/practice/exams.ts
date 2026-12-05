@@ -68,7 +68,7 @@ export async function book(
       { name: "edicao", selector: "main h1:visible + p", expected: label },
       {
         name: "questao-do-caderno",
-        selector: `main a[href^="${first.path}?"] h3`,
+        selector: `main a:is([href="${first.path}"], [href^="${first.path}?"]) h3`,
         expected: first.regions[0].expected,
       },
     ],
