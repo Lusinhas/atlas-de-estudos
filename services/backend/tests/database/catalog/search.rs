@@ -1,6 +1,6 @@
 use rusqlite::Result;
 
-use super::super::fixture::catalog;
+use super::super::storage::catalog;
 
 #[test]
 fn search_tracks_edits_and_deletions_and_ignores_accents() -> Result<()> {

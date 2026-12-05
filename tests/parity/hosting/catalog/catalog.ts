@@ -1,6 +1,5 @@
-import { Response as WorkerResponse } from "../../../scripts/node_modules/miniflare";
-import { production, publicUrl } from "./resources/contract";
-import { PublicFiles, type Transfer } from "./resources/transport";
+import { Response as WorkerResponse } from "../../../../scripts/node_modules/miniflare";
+import { PublicFiles, production, publicUrl, type Transfer } from "../resources";
 
 export class PublicCatalog {
   private legacy?: Promise<boolean>;

@@ -3,10 +3,9 @@ import { resolve } from "node:path";
 
 import { chromium } from "@playwright/test";
 
+import { difference, problems, selection } from "./analysis";
 import { photograph, session } from "./capture";
 import { screens, viewports } from "./cases";
-import { difference } from "./pixels";
-import { problems, selection } from "./review";
 
 const [before, after, ...options] = Bun.argv.slice(2);
 const { pages, position, scrollRatio } = selection(options, screens);

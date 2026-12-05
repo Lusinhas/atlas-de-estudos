@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-import { question } from "../support/catalog";
+import { question } from "../../support/catalog";
 
 test("o formulário mantém a fase de um link mesmo sem ela no catálogo", async ({
   page,

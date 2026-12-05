@@ -1,4 +1,4 @@
-import type { photograph } from "./capture";
+import type { photograph } from "../capture";
 
 const positions = { top: 0, middle: 0.5, bottom: 1 } as const;
 type Position = keyof typeof positions;

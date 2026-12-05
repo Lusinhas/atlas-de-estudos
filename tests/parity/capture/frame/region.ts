@@ -1,8 +1,8 @@
 import type { Locator } from "@playwright/test";
 import { PNG } from "pngjs";
 
-import { pending } from "../../visual/capture";
-import { inspect, visibleText } from "./dom";
+import { pending } from "../../../visual/capture";
+import { inspect, visibleText } from "../dom";
 import { semantics } from "./semantics";
 
 const timeout = 12_000;

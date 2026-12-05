@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
+import { isPublicRead, production } from "../resources";
 import { PublicCatalog } from "./catalog";
-import { isPublicRead, production } from "./resources/contract";
 
 function request(path: string, method = "GET") {
   const session = crypto.randomUUID();

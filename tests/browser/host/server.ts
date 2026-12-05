@@ -1,4 +1,4 @@
-import { fixture } from "../support";
+import { fixture } from "../../support";
 
 const server = await fixture(Number(Bun.env.PORT || 8791));
 console.log(server.origin);

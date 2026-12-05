@@ -1,6 +1,6 @@
 import type { Page } from "@playwright/test";
+import { problems } from "../../visual/analysis";
 import { pending, viewport } from "../../visual/capture";
-import { problems } from "../../visual/review";
 
 export async function watch(page: Page, origin: string) {
   const errors: string[] = [];

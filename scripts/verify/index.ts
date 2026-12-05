@@ -2,6 +2,12 @@ import { currentSources } from "../origin/repository";
 import { layout } from "./layout";
 import { separation } from "./spacing";
 
+const independentSuites = new Set([
+  "tests/browser",
+  "tests/release",
+  "tests/structure",
+]);
+
 export async function verify(part?: string) {
   const errors: string[] = [];
   const sources = currentSources();
@@ -9,7 +15,7 @@ export async function verify(part?: string) {
   if (part !== "space") {
     for (const service of ["backend", "frontend"]) {
       layout(`services/${service}/src`, errors);
-      layout(`services/${service}/tests`, errors, true);
+      layout(`services/${service}/tests`, errors, false);
     }
 
     layout("services/frontend/scripts", errors);
@@ -25,7 +31,7 @@ export async function verify(part?: string) {
     }
 
     for (const group of groups) {
-      layout(group, errors, group.startsWith("tests/"));
+      layout(group, errors, !independentSuites.has(group));
     }
   }
 

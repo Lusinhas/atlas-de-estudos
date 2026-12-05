@@ -1,6 +1,6 @@
 use rusqlite::Result;
 
-use super::super::fixture::catalog;
+use super::super::storage::catalog;
 
 #[test]
 fn exam_memberships_retain_their_own_number_and_answer() -> Result<()> {

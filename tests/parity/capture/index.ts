@@ -1,9 +1,7 @@
 import { mkdir, rm } from "node:fs/promises";
 import { dirname } from "node:path";
 import type { Locator } from "@playwright/test";
-import { comparePixels } from "./pixels";
-import { capture, prepare, RegionError } from "./region";
-import { structure } from "./semantics";
+import { capture, comparePixels, prepare, RegionError, structure } from "./frame";
 
 export interface Comparison {
   issues: string[];

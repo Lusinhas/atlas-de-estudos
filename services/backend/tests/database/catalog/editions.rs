@@ -1,6 +1,6 @@
 use rusqlite::{Connection, Result};
 
-use super::super::fixture::catalog;
+use super::super::storage::catalog;
 
 #[test]
 fn shared_boards_include_the_owner_once_and_filter_empty_catalogs() -> Result<()> {

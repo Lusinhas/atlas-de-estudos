@@ -24,7 +24,7 @@ export default defineConfig({
   webServer: Bun.env.ATLAS_TEST_URL
     ? undefined
     : {
-        command: "bun browser/host.ts",
+        command: "bun browser/host/server.ts",
         url: `${baseURL}/api/health`,
         timeout: 90_000,
         env: { PORT: port },

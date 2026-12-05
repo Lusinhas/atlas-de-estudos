@@ -1,7 +1,7 @@
 use atlas_api::{features::bank::cards, platform::http::params::Params};
 use rusqlite::{Connection, Result};
 
-use super::super::fixture::catalog;
+use super::super::storage::catalog;
 
 #[test]
 fn question_filters_use_exam_phases_and_keep_booklet_days_on_cards() -> Result<()> {

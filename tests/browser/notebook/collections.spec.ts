@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { question } from "../support";
+import { question } from "../../support";
 
 test("o caderno conserva uma anotação e permite encontrá-la e removê-la", async ({
   page,

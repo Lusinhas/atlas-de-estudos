@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-import { question } from "../support/catalog";
+import { question } from "../../support/catalog";
 
 test("a página inicial mantém o cabeçalho operável pelo teclado", async ({ page }) => {
   const errors: string[] = [];
