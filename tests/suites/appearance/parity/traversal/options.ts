@@ -1,4 +1,4 @@
-import { resolve } from "node:path";
+import { join, resolve } from "node:path";
 import type { ReplicaScenario } from "~/appearance/hosting/replicas";
 
 export type Stage = {
@@ -34,7 +34,7 @@ const writable: Stage[] = [
   { id: "simulation", paths: ["/simulados"] },
 ];
 
-export function settings(accessRequired: boolean) {
+export async function settings(accessRequired: boolean) {
   const root = Bun.env.ATLAS_LEGACY_ROOT;
   const revision = Bun.env.ATLAS_LEGACY_REVISION;
   const output = resolve(Bun.env.ATLAS_TRAVERSAL_OUT || ".atlas/traversal");
@@ -55,8 +55,23 @@ export function settings(accessRequired: boolean) {
     throw new Error("Etapa de travessia desconhecida.");
   }
 
+  const builds = {
+    candidate: await hashFiles([
+      "services/frontend/build/index.js",
+      "services/frontend/dist/app.css",
+      "services/backend/build/index_bg.wasm",
+    ]),
+    reference: root
+      ? await hashFiles([
+          join(root, "services/web/build/server/index.js"),
+          join(root, "services/api/dist/worker.js"),
+        ])
+      : undefined,
+  };
+
   return {
     output,
+    builds,
     budget,
     stages,
     before,
@@ -75,4 +90,15 @@ function positive(value: string | undefined) {
   }
 
   return amount;
+}
+
+async function hashFiles(paths: string[]) {
+  return Promise.all(
+    paths.map(async (path) => {
+      const file = Bun.file(path);
+      return (await file.exists())
+        ? new Bun.CryptoHasher("sha256").update(await file.arrayBuffer()).digest("hex")
+        : null;
+    }),
+  );
 }

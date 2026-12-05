@@ -15,7 +15,7 @@ const policy =
   !mode || mode === "published"
     ? await publishedPolicy().catch(() => undefined)
     : undefined;
-const config = settings(policy?.accessRequired ?? true);
+const config = await settings(policy?.accessRequired ?? true);
 const interruptions = new AbortController();
 const stop = () => interruptions.abort();
 
@@ -35,6 +35,7 @@ async function run(browser: Browser, stage: Stage, environment: Environment) {
   const fingerprint = JSON.stringify([
     config.revision,
     config.before?.legacyRevision,
+    config.builds,
     policy,
     stage,
     environment,
@@ -187,6 +188,7 @@ try {
       segments.push(segment);
       await save(join(config.output, "report.json"), {
         revision: config.revision,
+        builds: config.builds,
         legacyRevision: config.before?.legacyRevision,
         complete:
           !segments.some(failures) &&
