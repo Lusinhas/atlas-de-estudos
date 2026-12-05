@@ -16,7 +16,7 @@ export function deferred(control: Control, mode: "public" | "disposable") {
     mode === "public" &&
     ((control.formMethod && !/^get$/i.test(control.formMethod)) ||
       mutation.test(control.name) ||
-      /\/(?:admin|api|conta|cadastro|entrar|verificar-email)(?:[/?#]|$)/.test(
+      /\/(?:api|conta|cadastro|entrar|verificar-email)(?:[/?#]|$)/.test(
         control.destination,
       ))
   ) {
