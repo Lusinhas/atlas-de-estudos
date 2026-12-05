@@ -1,19 +1,7 @@
-import type { z } from "zod";
-import type {
-  exam,
-  institution,
-  question,
-  subject,
-} from "../../../../packages/database/src/source/contracts";
+import type { Bank } from "../../../../packages/database/src/source";
 import { Institution, identity } from "./fields";
 
-export interface Bank {
-  manifest: { createdAt: string };
-  institutions: z.infer<typeof institution>[];
-  subjects: z.infer<typeof subject>[];
-  exams: z.infer<typeof exam>[];
-  questions: z.infer<typeof question>[];
-}
+export type { Bank } from "../../../../packages/database/src/source";
 
 export class References {
   private readonly keys: Record<string, Set<string>>;
