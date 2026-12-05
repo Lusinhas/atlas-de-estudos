@@ -1,5 +1,6 @@
 import type { NotebookEntry } from "../../../local";
 import { identifier, object, updateStudy } from "../../shared";
+import { reviewAttempts, withReviewAttempts } from "./attempts";
 import type { ReviewDay, ReviewSchedule, ReviewSkill } from "./types";
 
 const days: readonly ReviewDay[] = [2, 7, 14];
@@ -36,6 +37,8 @@ export async function scheduleReview(skill: ReviewSkill, sourceId: string) {
 }
 
 export function reviewsFor(entries: readonly NotebookEntry[]): ReviewSchedule[] {
+  const attempts = reviewAttempts(entries);
+
   return entries
     .flatMap((entry) => {
       if (entry.collection !== "setting" || !entry.recordId.startsWith("review:")) {
@@ -45,7 +48,7 @@ export function reviewsFor(entries: readonly NotebookEntry[]): ReviewSchedule[] 
       const schedule = parseSchedule(entry.value);
 
       return schedule && entry.recordId === reviewKey(schedule.skill, schedule.sourceId)
-        ? [schedule]
+        ? [withReviewAttempts(schedule, attempts.get(entry.recordId))]
         : [];
     })
     .sort((a, b) => a.scheduledAt.localeCompare(b.scheduledAt));
@@ -56,8 +59,9 @@ export function parseSchedule(raw: unknown): ReviewSchedule | undefined {
 
   if (
     !identifier(plan.sourceId) ||
-    !["fracoes", "porcentagem"].includes(String(plan.skill)) ||
+    (plan.skill !== "fracoes" && plan.skill !== "porcentagem") ||
     typeof plan.scheduledAt !== "string" ||
+    !Number.isFinite(Date.parse(plan.scheduledAt)) ||
     !Array.isArray(plan.stages) ||
     plan.stages.length !== days.length
   ) {
@@ -72,6 +76,7 @@ export function parseSchedule(raw: unknown): ReviewSchedule | undefined {
       stage.day === days[index] &&
       typeof stage.dueAt === "string" &&
       Number.isFinite(Date.parse(stage.dueAt)) &&
+      (stage.assignmentId === undefined || typeof stage.assignmentId === "string") &&
       (stage.questionId === null || identifier(stage.questionId)) &&
       (stage.attempt === null ||
         (typeof attempt.choice === "string" &&
