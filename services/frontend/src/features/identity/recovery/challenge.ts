@@ -1,4 +1,4 @@
-import { submit } from "~/features/identity/session";
+import { IdentityError, submit } from "~/features/identity/session";
 import type { Assertion } from "~/features/identity/webauthn";
 
 type Options =
@@ -8,14 +8,11 @@ type Options =
 async function options(token: string, signal: AbortSignal) {
   const result = await submit<Options>("password/reset/options", { token }, signal);
 
-  if (result?.method === "none" || result?.method === "totp") {
-    return result;
-  }
-
+  const challenge = result?.method === "passkey" && result.publicKey?.challenge;
   if (
-    result?.method === "passkey" &&
-    typeof result.publicKey?.challenge === "string" &&
-    result.publicKey.challenge
+    result?.method === "none" ||
+    result?.method === "totp" ||
+    (typeof challenge === "string" && challenge)
   ) {
     return result;
   }
@@ -43,21 +40,32 @@ export class RecoveryChallenge {
 
   async complete(form: FormData, signal: AbortSignal) {
     const payload = { token: this.token, password: form.get("password") };
+    const proof =
+      this.method === "passkey"
+        ? { credential: await this.assert(signal) }
+        : this.method === "totp"
+          ? { code: form.get("code") }
+          : {};
 
-    if (this.method === "passkey") {
-      const credential = await this.assert(signal);
-      return submit("password/reset/complete", { ...payload, credential }, signal);
-    }
+    try {
+      await submit("password/reset/complete", { ...payload, ...proof }, signal);
+    } catch (error) {
+      if (!invalidLink(error) || this.method === "none") {
+        throw error;
+      }
 
-    if (this.method === "totp") {
-      return submit(
-        "password/reset/complete",
-        { ...payload, code: form.get("code") },
-        signal,
+      const next = await options(this.token, signal);
+      if (next.method !== this.method) {
+        throw error;
+      }
+
+      this.first = next.method === "passkey" ? next.publicKey : undefined;
+      throw new Error(
+        this.method === "totp"
+          ? "Confira o código atual no aplicativo e tente novamente."
+          : "Tente novamente com a passkey cadastrada.",
       );
     }
-
-    return submit("password/reset/complete", payload, signal);
   }
 
   private async assert(signal: AbortSignal) {
@@ -79,4 +87,12 @@ export class RecoveryChallenge {
 
     return assertPasskey(challenge, signal);
   }
+}
+
+export function invalidLink(error: unknown) {
+  return (
+    error instanceof IdentityError &&
+    error.status === 400 &&
+    error.code === "RESET_INVALID"
+  );
 }

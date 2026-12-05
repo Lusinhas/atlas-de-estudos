@@ -1,7 +1,8 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 import { Action } from "~/features/identity/controls";
 import { submit } from "~/features/identity/session";
 import { Code } from "~/features/identity/totp";
+import { MethodOptions, methodLabels } from "~/features/identity/verification";
 import type { Method } from "./enrollment";
 
 export function MfaChallenge({
@@ -11,15 +12,17 @@ export function MfaChallenge({
   methods: readonly Method[];
   onComplete: () => void;
 }) {
+  const id = useId();
   const [busy, setBusy] = useState(false);
-  const [choice, setChoice] = useState<Method | undefined>(methods[0]);
+  const [choice, setChoice] = useState<Method>();
   const method = choice && methods.includes(choice) ? choice : methods[0];
+
   async function verify(data: FormData, signal: AbortSignal) {
     if (method === "passkey") {
       const { verifyPasskey } = await import("~/features/identity/webauthn");
       await verifyPasskey(signal);
     } else {
-      await submit("mfa/login/totp", { code: data.get("code") });
+      await submit("mfa/login/totp", { code: data.get("code") }, signal);
     }
 
     if (!signal.aborted) {
@@ -28,29 +31,19 @@ export function MfaChallenge({
   }
 
   return (
-    <section className="panel" aria-label="Verificação em duas etapas">
-      <h2>Verificação em duas etapas</h2>
-      {methods.length > 1 && (
-        <fieldset disabled={busy}>
-          <legend>Como você quer confirmar o acesso?</legend>
-          {methods.map((value) => (
-            <label key={value}>
-              <input
-                type="radio"
-                name="factor"
-                value={value}
-                checked={value === method}
-                onChange={() => setChoice(value)}
-              />
-              {value === "passkey" ? "Passkey" : "Aplicativo autenticador"}
-            </label>
-          ))}
-        </fieldset>
-      )}
+    <section className="panel verification-panel" aria-labelledby={`${id}-title`}>
+      <h2 id={`${id}-title`}>Verificação em duas etapas</h2>
+      <MethodOptions
+        methods={methods}
+        selected={method}
+        id={id}
+        busy={busy}
+        select={setChoice}
+      />
       {method ? (
         <Action
           key={method}
-          label={method === "passkey" ? "Usar passkey" : "Confirmar código"}
+          label={methodLabels[method].action}
           perform={verify}
           onBusy={setBusy}
         >

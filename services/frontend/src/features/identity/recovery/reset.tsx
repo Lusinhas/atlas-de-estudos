@@ -1,35 +1,33 @@
 import { useEffect, useState } from "react";
 import { navigate } from "~/features/identity/access";
-import { Action, Secret } from "~/features/identity/controls";
-import { Code } from "~/features/identity/totp";
-import { RecoveryChallenge } from "./challenge";
+import { Action } from "~/features/identity/controls";
+import {
+  RecoveryFields,
+  RecoveryPending,
+  RecoveryProblem,
+} from "~/features/identity/verification";
+import { invalidLink, RecoveryChallenge } from "./challenge";
+import { recoveryLink } from "./request";
 import { useFragment } from "./token";
 
 export function Reset() {
   const [token, clear] = useFragment();
 
   return (
-    <section className="panel">
+    <section className="panel verification-panel recovery-reset">
       {token === undefined ? (
-        <p role="status">Verificando o link…</p>
+        <RecoveryPending />
       ) : token ? (
-        <ResetForm
-          token={token}
-          onComplete={() => {
-            clear();
-            navigate("/?conta=entrar&senha=alterada");
-          }}
-        />
+        <ResetForm key={token} token={token} clear={clear} />
       ) : (
-        <p>Abra o link de recuperação que você recebeu por e-mail.</p>
+        <RecoveryProblem />
       )}
-      <a href="/?conta=recuperar">Solicitar outro link</a>
     </section>
   );
 }
 
-function ResetForm({ token, onComplete }: { token: string; onComplete: () => void }) {
-  const [challenge, setChallenge] = useState<RecoveryChallenge | Error>();
+function ResetForm({ token, clear }: { token: string; clear: () => void }) {
+  const [challenge, setChallenge] = useState<RecoveryChallenge | "temporary">();
 
   useEffect(() => {
     if (challenge) {
@@ -37,61 +35,68 @@ function ResetForm({ token, onComplete }: { token: string; onComplete: () => voi
     }
 
     const controller = new AbortController();
-    const ready = (value: RecoveryChallenge | Error) => {
-      if (!controller.signal.aborted) {
-        setChallenge(value);
-      }
-    };
+    const { signal } = controller;
+    RecoveryChallenge.open(token, signal).then(
+      (value) => {
+        if (!signal.aborted) {
+          setChallenge(value);
+        }
+      },
+      (error: unknown) => {
+        if (signal.aborted) {
+          return;
+        }
 
-    RecoveryChallenge.open(token, controller.signal).then(ready, (error: unknown) =>
-      ready(
-        error instanceof Error
-          ? error
-          : new Error("Não foi possível verificar o link."),
-      ),
+        if (invalidLink(error)) {
+          clear();
+        } else {
+          setChallenge("temporary");
+        }
+      },
     );
     return () => controller.abort();
-  }, [token, challenge]);
+  }, [token, challenge, clear]);
 
-  if (challenge instanceof Error) {
-    return (
-      <>
-        <p role="alert">{challenge.message}</p>
-        <button
-          type="button"
-          className="button"
-          onClick={() => setChallenge(undefined)}
-        >
-          Tentar novamente
-        </button>
-      </>
+  if (!challenge || challenge === "temporary") {
+    return challenge ? (
+      <RecoveryProblem retry={() => setChallenge(undefined)} />
+    ) : (
+      <RecoveryPending />
     );
   }
 
-  if (!challenge) {
-    return <p role="status">Verificando o link…</p>;
-  }
+  const complete = async (form: FormData, signal: AbortSignal) => {
+    try {
+      await challenge.complete(form, signal);
 
-  const passkey = challenge.method === "passkey";
+      if (!signal.aborted) {
+        clear();
+        navigate("/?conta=entrar&senha=alterada");
+      }
+    } catch (error) {
+      if (!invalidLink(error)) {
+        throw error;
+      }
+
+      if (!signal.aborted) {
+        clear();
+      }
+    }
+  };
 
   return (
-    <Action
-      label={passkey ? "Confirmar com passkey e redefinir senha" : "Redefinir senha"}
-      perform={async (form, signal) => {
-        await challenge.complete(form, signal);
-        if (!signal.aborted) {
-          onComplete();
+    <>
+      <Action
+        label={
+          challenge.method === "passkey" ? "Redefinir com passkey" : "Redefinir senha"
         }
-      }}
-    >
-      <Secret label="Nova senha" creating />
-      <p>Use pelo menos 12 caracteres.</p>
-      {challenge.method === "totp" && (
-        <>
-          <p>Confirme a troca com o código do seu aplicativo autenticador.</p>
-          <Code />
-        </>
-      )}
-    </Action>
+        perform={complete}
+      >
+        <RecoveryFields method={challenge.method} />
+      </Action>
+      <a className="recovery-other" href={recoveryLink}>
+        Solicitar outro link
+      </a>
+    </>
   );
 }

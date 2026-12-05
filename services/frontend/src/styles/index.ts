@@ -6,4 +6,6 @@ import "./home";
 import "./search";
 import "./editor";
 import "./identity";
+import "./account";
+import "./verification";
 import "./documentation";

@@ -23,6 +23,13 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [layout.css](../../services/frontend/src/styles/documentation/layout.css) — Adapta as faixas de navegação do Atlas e o espaço da página ao modo de consulta da API.
 - [viewer.css](../../services/frontend/src/styles/documentation/viewer.css) — Ajusta controles, foco e colunas do Swagger às dimensões do conteúdo e da tela.
 
+## [verification/](../../services/frontend/src/styles/verification/)
+
+- [index.ts](../../services/frontend/src/styles/verification/index.ts) — Reúne a apresentação do segundo fator, da recuperação de senha e do vínculo com autenticador.
+- [methods.css](../../services/frontend/src/styles/verification/methods.css) — Organiza as opções de segundo fator e sinaliza a seleção e o foco do rádio nativo.
+- [recovery.css](../../services/frontend/src/styles/verification/recovery.css) — Agrupa campos, estados da recuperação e ações principais ou secundárias de cada estado.
+- [provision.css](../../services/frontend/src/styles/verification/provision.css) — Estiliza o QR do autenticador, o guia de vínculo e a chave exibida apenas na seção manual.
+
 ## [identity/](../../services/frontend/src/styles/identity/)
 
 - [index.ts](../../services/frontend/src/styles/identity/index.ts) — Carrega o cartão de acesso e os controles de conta.

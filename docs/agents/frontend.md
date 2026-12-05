@@ -281,6 +281,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/identity/totp/index.ts) — Expõe a preparação do autenticador e o campo de código numérico.
 - [provision.tsx](../../services/frontend/src/features/identity/totp/provision.tsx) — Valida o endereço otpauth, gera o QR no navegador e oferece a chave de configuração manual.
 
+**[features/identity/verification/](../../services/frontend/src/features/identity/verification/)**
+
+- [index.ts](../../services/frontend/src/features/identity/verification/index.ts) — Expõe a apresentação dos métodos e estados de verificação da conta.
+- [methods.tsx](../../services/frontend/src/features/identity/verification/methods.tsx) — Exibe o método disponível ou um grupo acessível de opções de segundo fator.
+- [recovery.tsx](../../services/frontend/src/features/identity/verification/recovery.tsx) — Apresenta a prova exigida na redefinição e os estados de andamento, confirmação e falha da recuperação.
+
 **[features/identity/webauthn/](../../services/frontend/src/features/identity/webauthn/)**
 
 - [index.ts](../../services/frontend/src/features/identity/webauthn/index.ts) — Expõe criação, prova de posse, autenticação e assinatura de um desafio de recuperação com passkey.

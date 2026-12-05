@@ -26,21 +26,28 @@ export async function prepare(setup: Setup) {
 
 export function Provision({ setup }: { setup: Awaited<ReturnType<typeof prepare>> }) {
   return (
-    <>
-      <p>Escaneie o código QR com seu aplicativo autenticador.</p>
-      <img
-        src={setup.image}
-        width={196}
-        height={196}
-        alt="Código QR para configurar este autenticador"
-      />
-      <a href={setup.uri}>Abrir no aplicativo autenticador</a>
-      <details>
-        <summary>Ver chave para digitação manual</summary>
-        <code>{setup.secret}</code>
-      </details>
-      <Code />
-    </>
+    <section className="totp-provision" aria-label="Vincular o autenticador">
+      <div className="totp-key">
+        <img
+          src={setup.image}
+          width={196}
+          height={196}
+          alt="Código QR para configurar este autenticador"
+        />
+      </div>
+      <div className="totp-instructions">
+        <p>Escaneie o código QR com seu aplicativo autenticador.</p>
+        <a href={setup.uri}>Abrir no aplicativo autenticador</a>
+        <details>
+          <summary>Ver chave para digitação manual</summary>
+          <code>{setup.secret}</code>
+        </details>
+      </div>
+      <fieldset className="recovery-factor">
+        <legend>Confirme o vínculo</legend>
+        <Code />
+      </fieldset>
+    </section>
   );
 }
 

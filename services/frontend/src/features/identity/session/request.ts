@@ -1,3 +1,15 @@
+const unavailable = "Não foi possível concluir esta ação.";
+
+export class IdentityError extends Error {
+  constructor(
+    readonly status: number,
+    readonly code: string | undefined,
+    message: string,
+  ) {
+    super(message);
+  }
+}
+
 export function read<T>(path: string): Promise<T> {
   return request(path, "GET");
 }
@@ -31,10 +43,21 @@ async function request<T>(
     headers: body === undefined ? undefined : { "content-type": "application/json" },
     body: body === undefined ? undefined : JSON.stringify(body),
   });
-  const result = await response.json();
+  const result = await response.json().catch((error: unknown) => {
+    if (signal?.aborted) {
+      throw error;
+    }
+
+    throw new IdentityError(response.status, undefined, unavailable);
+  });
 
   if (!response.ok) {
-    throw new Error(result.error?.message || "Não foi possível concluir esta ação.");
+    const error = result?.error;
+    const code = typeof error?.code === "string" ? error.code : undefined;
+    const message =
+      typeof error?.message === "string" && error.message ? error.message : unavailable;
+
+    throw new IdentityError(response.status, code, message);
   }
 
   return result;
