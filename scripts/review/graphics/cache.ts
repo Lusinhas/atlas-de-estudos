@@ -3,8 +3,9 @@ import { mkdir, rename, rm } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import mupdf, { type Document, type Page, type Rect } from "mupdf";
 import sharp from "sharp";
-import { atomic } from "../../extract/archive/cache";
+import { absent, atomic } from "../../extract/archive/cache";
 import { extract } from "../../extract/pdf/reading";
+import { pageGeometry } from "../archive/schema";
 
 sharp.concurrency(1);
 
@@ -28,8 +29,18 @@ export class PageCache {
     const picture = base + ".webp";
     const stored = Bun.file(base + ".json");
 
-    if ((await stored.exists()) && (await Bun.file(picture).exists())) {
-      return { picture, geometry: (await stored.json()) as Geometry };
+    if (await Bun.file(picture).exists()) {
+      try {
+        const cached = pageGeometry.safeParse(await stored.json());
+
+        if (cached.success) {
+          return { picture, geometry: cached.data };
+        }
+      } catch (error) {
+        if (!(absent(error) || error instanceof SyntaxError)) {
+          throw error;
+        }
+      }
     }
 
     this.document ??= mupdf.Document.openDocument(this.data, "application/pdf");

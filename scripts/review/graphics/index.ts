@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { join } from "node:path";
 import { fingerprint } from "../../extract/archive/cache";
 import { online } from "../../extract/archive/source";
-import type { Book } from "../archive";
+import type { Book, Graphic } from "../archive";
 import { html } from "../output/html";
 import { PageCache } from "./cache";
 import { sheet } from "./sheet";
@@ -30,15 +30,24 @@ export async function graphics(book: Book, runs: string, out: string, version: s
     throw new Error(`O PDF mudou desde a extração: ${book.job.id}`);
   }
 
-  const pages = new Set(book.questions.flatMap((q) => q.pages));
+  const pages = new Map<number, Graphic[]>();
+
+  for (const { pages: numbers } of book.questions) {
+    for (const number of numbers) {
+      pages.set(number, []);
+    }
+  }
+
+  for (const graphic of book.proof.images) {
+    pages.get(graphic.page)?.push(graphic);
+  }
+
   const cache = new PageCache(bytes, out, book.pdfSha256);
   const drawings = [];
   const warnings = [];
 
   try {
-    for (const n of [...pages].sort((a, b) => a - b)) {
-      const regions = book.proof.images.filter((graphic) => graphic.page === n);
-
+    for (const [n, regions] of [...pages].sort(([a], [b]) => a - b)) {
       if (!regions.length) {
         continue;
       }

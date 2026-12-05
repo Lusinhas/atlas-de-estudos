@@ -1,11 +1,11 @@
-import { mkdir, mkdtemp, rm } from "node:fs/promises";
+import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
 import { basename, join } from "node:path";
 import { atomic } from "../../extract/archive/cache";
 import type { Job } from "../../extract/command";
 import { catalogs, readBook } from "../archive";
 import { Passages } from "../content";
 import { graphics } from "../graphics";
-import { escapeHtml, html } from "./html";
+import { html } from "./html";
 import { entry } from "./queue";
 
 export async function review(jobs: Job[], runs: string, out: string) {
@@ -78,14 +78,13 @@ async function finish(dir: string, books: Report[], texts: Passages) {
   const links = books
     .map(
       (b) =>
-        `<li><a href="${escapeHtml(b.name)}">${escapeHtml(b.id)}</a> · ${b.questions} questões</li>`,
+        `<li><a href="${Bun.escapeHTML(b.name)}">${Bun.escapeHTML(b.id)}</a> · ${b.questions} questões</li>`,
     )
     .join("");
-  const all = Array.from(texts.rows(), (r) => JSON.stringify(r) + "\n");
 
   await Promise.all([
     Bun.write(join(dir, "books.json"), JSON.stringify(books)),
-    Bun.write(join(dir, "passages.ndjson"), all.join("")),
+    writeFile(join(dir, "passages.ndjson"), texts.lines()),
     Bun.write(
       join(dir, "index.html"),
       html("Conferência dos cadernos", `<ul>${links}</ul>`),

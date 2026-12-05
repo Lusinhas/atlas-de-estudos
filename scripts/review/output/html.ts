@@ -1,13 +1,5 @@
 import { relative, sep } from "node:path";
 
-export function escapeHtml(text: string) {
-  return text
-    .replaceAll("&", "&amp;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;")
-    .replaceAll('"', "&quot;");
-}
-
 export function href(directory: string, path: string) {
   return relative(directory, path).split(sep).map(encodeURIComponent).join("/");
 }
@@ -25,5 +17,5 @@ export function html(title: string, body: string) {
     "a:focus-visible{outline:3px solid #214a98;outline-offset:2px}",
   ].join("");
 
-  return `<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escapeHtml(title)}</title><style>${style}</style><main><h1>${escapeHtml(title)}</h1>${body}</main></html>`;
+  return `<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${Bun.escapeHTML(title)}</title><style>${style}</style><main><h1>${Bun.escapeHTML(title)}</h1>${body}</main></html>`;
 }
