@@ -1,4 +1,4 @@
-import { ButtonLink, Icon } from "@atlas/view";
+import { ButtonLink, Icon } from "~/ui/elements";
 
 export function Welcome() {
   return (

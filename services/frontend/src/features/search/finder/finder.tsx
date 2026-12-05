@@ -1,5 +1,5 @@
-import { Icon } from "@atlas/view";
 import { type KeyboardEvent, useEffect, useRef, useState } from "react";
+import { Icon } from "~/ui/elements";
 import { useMatches } from "./control";
 import { Options } from "./options";
 

@@ -1,0 +1,53 @@
+import { Icon } from "~/ui/elements";
+import { type Lesson, lessonLink } from "../data";
+import { Link } from "../layout";
+
+interface Props {
+  title: string;
+  lessons: Lesson[];
+  slug: string;
+  course: string;
+  open?: boolean;
+  train?: string;
+}
+
+export function Directory({ title, lessons, slug, course, open, train }: Props) {
+  const base = lessons.every((l) => l.kind === "base");
+  return (
+    <details
+      className="st-directory"
+      open={open}
+      id={`etapa-${slug}`}
+      name={train ? "course-stages" : "course-units"}
+    >
+      <summary>
+        <span className="st-book" aria-hidden="true">
+          <Icon name="lesson" size={16} />
+        </span>
+        <strong>{title}</strong>
+        <small>
+          {lessons.length} aulas{base ? " base" : ""}
+        </small>
+      </summary>
+      <ol>
+        {lessons.map((lesson, i) => (
+          <li key={lesson.id}>
+            <a href={lessonLink(lesson, course)}>
+              <b className="st-number">{i + 1}</b>
+              <strong>{lesson.title}</strong>
+              <small className="st-time">{lesson.readingMinutes} min</small>
+              <span className="st-open">Ler aula →</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+      {train && (
+        <footer>
+          <Link href={`/treinos/${train}?etapa=${slug}`}>
+            <Icon name="track" size={15} />  Abrir treino da etapa  →
+          </Link>
+        </footer>
+      )}
+    </details>
+  );
+}

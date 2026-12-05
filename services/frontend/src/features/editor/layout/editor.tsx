@@ -1,4 +1,4 @@
-import { PageHeader } from "@atlas/view";
+import { PageHeader } from "~/ui/elements";
 import type { PageProps } from "../../../application/routing";
 import { Catalog, Hints, RecordForm } from "../records";
 import { Account, type EditorState, Login, resources } from "../session";

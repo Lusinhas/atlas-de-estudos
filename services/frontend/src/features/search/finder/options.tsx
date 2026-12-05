@@ -1,4 +1,4 @@
-import { Icon } from "@atlas/view";
+import { Icon } from "~/ui/elements";
 import type { Result } from "../query/model";
 
 interface Options {

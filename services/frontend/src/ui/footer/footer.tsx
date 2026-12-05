@@ -1,5 +1,5 @@
-import { Icon } from "@atlas/view";
 import { useEffect, useRef, useState } from "react";
+import { Icon } from "~/ui/elements";
 import { Brand } from "../common";
 
 export function Footer() {

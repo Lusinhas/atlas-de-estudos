@@ -1,5 +1,5 @@
-import { ButtonLink } from "@atlas/view";
 import { type FormEvent, useRef } from "react";
+import { ButtonLink } from "~/ui/elements";
 import { fieldSets, Input, values } from "../fields";
 import { Conflict, Review, useDraft } from "../revision";
 import { type EditorState, request, resources, useAction } from "../session";

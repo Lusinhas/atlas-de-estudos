@@ -3,26 +3,18 @@
     "target": "ES2022",
     "module": "Preserve",
     "moduleResolution": "Bundler",
-    "lib": [
-      "ES2022",
-      "DOM",
-      "DOM.Iterable"
-    ],
-    "types": [
-      "bun",
-      "react",
-      "react-dom"
-    ],
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": ["bun", "react", "react-dom"],
     "jsx": "react-jsx",
     "allowImportingTsExtensions": true,
     "strict": true,
     "skipLibCheck": true,
-    "noEmit": true
+    "noEmit": true,
+    "paths": {
+      "~/*": ["./src/*"]
+    },
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true
   },
-  "include": [
-    "src",
-    "scripts",
-    "tests",
-    "styles.d.ts"
-  ]
+  "include": ["src", "scripts", "tests", "styles.d.ts"]
 }

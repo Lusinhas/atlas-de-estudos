@@ -1,4 +1,4 @@
-import { ButtonLink } from "@atlas/view";
+import { ButtonLink } from "~/ui/elements";
 
 export function Crumb({ label }: { label: string }) {
   return (

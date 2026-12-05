@@ -1,5 +1,5 @@
-import { ButtonLink } from "@atlas/view";
 import { type FormEvent, useState } from "react";
+import { ButtonLink } from "~/ui/elements";
 import { type EditorState, type Row, request, useAction } from "../session";
 
 export function Hints({ state }: { state: EditorState }) {

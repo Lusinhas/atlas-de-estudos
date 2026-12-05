@@ -13,18 +13,6 @@ export async function compile(
     outdir,
     define,
     external: ["/fonts/*", "/art/*", "/math/*"],
-    plugins: [
-      {
-        name: "renderer",
-        setup(builder) {
-          builder.onResolve({ filter: /^react(?:-dom)?(?:\/.*)?$/ }, (args) => {
-            const specifier =
-              args.path === "react-dom/server" ? "react-dom/server.edge" : args.path;
-            return { path: Bun.resolveSync(specifier, process.cwd()) };
-          });
-        },
-      },
-    ],
     naming: { entry: name, asset: "[name]-[hash].[ext]" },
     conditions: server ? ["worker", "workerd", "browser"] : ["browser"],
     drop: ["debugger"],

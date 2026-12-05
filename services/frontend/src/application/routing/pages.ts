@@ -1,7 +1,7 @@
-import * as notebook from "@atlas/notebook";
-import * as practice from "@atlas/practice";
-import * as study from "@atlas/study";
 import type { ReactElement } from "react";
+import * as notebook from "~/features/notebook";
+import * as practice from "~/features/practice";
+import * as study from "~/features/study";
 import { Editor, loadEditor } from "../../features/editor";
 import { Home } from "../../features/home";
 import { loadSearch, SearchPage } from "../../features/search";

@@ -1,4 +1,4 @@
-import { Icon } from "@atlas/view";
+import { Icon } from "~/ui/elements";
 
 const sections = [
   ["/", "Início", "home"],

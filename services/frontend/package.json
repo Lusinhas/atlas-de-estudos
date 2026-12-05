@@ -8,19 +8,26 @@
     "test": "bun test tests"
   },
   "dependencies": {
-    "@atlas/study": "link:../../packages/study",
-    "@atlas/practice": "link:../../packages/practice",
-    "@atlas/notebook": "link:../../packages/notebook",
-    "@atlas/view": "link:../../packages/view",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "lucide-react": "^0.468.0",
-    "fflate": "^0.8.2"
+    "fflate": "^0.8.2",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "remark-math": "^6.0.0",
+    "rehype-katex": "^7.0.1",
+    "katex": "^0.18.2"
   },
   "devDependencies": {
-    "@types/bun": "^1.3.0",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "typescript": "^5.9.0"
+    "@types/bun": "1.4.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.0.2",
+    "@biomejs/biome": "2.6.10",
+    "fake-indexeddb": "^6.2.9"
+  },
+  "packageManager": "bun@1.4.5",
+  "overrides": {
+    "katex": "^0.18.2"
   }
 }

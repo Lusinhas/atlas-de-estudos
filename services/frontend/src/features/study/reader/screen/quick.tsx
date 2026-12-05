@@ -1,0 +1,60 @@
+import { RichText } from "~/ui/content";
+import { Icon } from "~/ui/elements";
+import type { Reading } from "../../data";
+import { Link } from "../../layout";
+import type { Progress } from "../actions";
+import { Formulas } from "../materials";
+
+export function Quick({
+  path,
+  progress,
+  data,
+}: {
+  path: string;
+  progress: Progress;
+  data: Reading;
+}) {
+  if (progress.complete && progress.approved) {
+    return (
+      <>
+        <section className="st-paper">
+          <h2>Aula rápida</h2>
+          <RichText value={data.study.concept?.definition || data.lesson.excerpt} />
+          {data.study.unit?.terms.map(([key, text]) => (
+            <section key={key}>
+              <h3>{key}</h3>
+              <RichText value={text} />
+            </section>
+          ))}
+        </section>
+        <Formulas study={data.study} />
+      </>
+    );
+  }
+  return (
+    <section className="st-paper st-quick">
+      <span className="st-book">
+        <Icon name="lock" size={18} />
+      </span>
+      <div>
+        <h2>Liberar a Aula rápida</h2>
+        <p>
+          Conclua a leitura e acerte pelo menos duas das três questões da verificação
+          desta aula.
+        </p>
+        <p>
+          <small>
+            ♧  {progress.complete ? "Leitura concluída" : "Leitura a concluir"}   ☑ {" "}
+            {progress.approved ? "Verificação concluída" : "Verificação a concluir"}
+          </small>
+        </p>
+        <div className="st-actions">
+          <Link href={path} primary>
+            Ler a aula
+          </Link>
+          <Link href={`${path}?modo=exercicios`}>Fazer a verificação</Link>
+        </div>
+      </div>
+    </section>
+  );
+}

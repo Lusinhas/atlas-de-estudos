@@ -1,4 +1,4 @@
-import { Icon, PageHeader } from "@atlas/view";
+import { Icon, PageHeader } from "~/ui/elements";
 import type { Api, PageProps } from "../../../application/routing";
 import { Crumb } from "../../../ui/common";
 import { type Result, search } from "./model";
