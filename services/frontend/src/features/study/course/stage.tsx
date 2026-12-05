@@ -1,3 +1,4 @@
+import { Clock } from "lucide-react";
 import type { Lesson } from "~/features/reading/publication";
 import { Link } from "~/features/study/layout";
 import { lessonLink } from "~/features/study/routing";
@@ -13,7 +14,7 @@ interface Props {
 }
 
 export function Directory({ title, lessons, slug, course, open, train }: Props) {
-  const base = lessons.every((l) => l.kind === "base");
+  const base = lessons.length > 0 && lessons.every((l) => l.kind === "base");
   return (
     <details
       className="st-directory"
@@ -34,14 +35,22 @@ export function Directory({ title, lessons, slug, course, open, train }: Props) 
           <Icon name="down" size={16} />
         </span>
       </summary>
-      <ol>
+      <ol aria-label={train ? "Aulas da sequência" : "Aulas da unidade"}>
         {lessons.map((lesson, i) => (
           <li key={lesson.id}>
             <a href={lessonLink(lesson, course)}>
-              <b className="st-number">{i + 1}</b>
+              <b className="st-number" aria-hidden="true">
+                {i + 1}
+              </b>
               <strong>{lesson.title}</strong>
-              <small className="st-time">{lesson.readingMinutes} min</small>
-              <span className="st-open">Ler aula →</span>
+              <small className="st-time">
+                <Clock size={14} strokeWidth={1.5} aria-hidden="true" />
+                {lesson.readingMinutes} min
+              </small>
+              <span className="st-open">
+                <span>Ler aula</span>
+                <Icon name="arrow" size={15} />
+              </span>
             </a>
           </li>
         ))}
@@ -49,7 +58,9 @@ export function Directory({ title, lessons, slug, course, open, train }: Props) 
       {train && (
         <footer>
           <Link href={`/treinos/${train}?etapa=${slug}`}>
-            <Icon name="track" size={15} />  Abrir treino da etapa  →
+            <Icon name="track" size={17} />
+            Abrir treino da etapa
+            <Icon name="arrow" size={15} />
           </Link>
         </footer>
       )}

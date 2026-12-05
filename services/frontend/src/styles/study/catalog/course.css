@@ -1,4 +1,5 @@
 .st-directory {
+  color: #19275a;
   border: 1px solid #b8cae1;
   background: white;
   border-radius: 14px;
@@ -18,7 +19,7 @@
   gap: 8.8px;
   padding: 12.8px 20px;
   min-height: 60px;
-  color: #213c68;
+  color: #183a76;
 }
 .st-directory summary strong {
   font:
@@ -78,32 +79,42 @@
   border-top: 1px solid #dbe5f3;
 }
 .st-directory li a {
-  display: flex;
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) auto auto;
   align-items: center;
-  gap: 14px;
+  gap: 3.2px 12.8px;
+  color: #213b63;
   min-height: 52px;
   padding: 11.2px 6.4px;
 }
 .st-directory li a:hover {
   background: #eff5ff;
 }
-.st-directory .st-time {
-  margin-left: auto;
-  white-space: nowrap;
+.st-directory .st-number {
+  justify-self: center;
+  color: #395879;
+  border-color: #a0b4cb;
+  box-shadow: 0 1px #dce6f0;
 }
 .st-directory .st-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 3.84px;
+  color: #526680;
+  white-space: nowrap;
   font:
     480 13.28px / 1.4 Inter,
     sans-serif;
 }
-.st-time::before {
-  content: "◷ ";
-}
 .st-open {
-  margin: 0 8px;
-  color: #315891;
+  display: inline-flex;
+  align-items: center;
+  gap: 5.6px;
+  padding: 3.52px 7.2px;
+  border: 1px solid transparent;
+  color: #345698;
   font:
-    630 14px Inter,
+    630 13.44px / 1.4 Inter,
     sans-serif;
 }
 .st-directory footer {
@@ -127,12 +138,22 @@
     padding: 3.2px 8.8px;
   }
   .st-directory li a {
-    gap: 6.4px;
+    grid-template-columns: 22px minmax(0, 1fr) auto;
+    gap: 3.2px 6.4px;
     padding: 11.2px 0;
   }
-  .st-time::before,
-  .st-open {
+  .st-time svg {
     display: none;
+  }
+  .st-open {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
   .st-directory footer {
     padding: 10.2px 12px 12.2px;
@@ -142,7 +163,7 @@
   flex: 1;
   font-weight: 650;
   line-height: 1.4;
-  color: #233f70;
+  color: #213b63;
 }
 .st-directory[open] {
   border-color: #94abd0;
@@ -185,7 +206,12 @@
   border-top: 1px solid #d3dfef;
 }
 .st-directory footer .st-btn {
+  gap: 8px;
   min-height: 38px;
+  padding: 6.08px 12px;
+  color: #2a4784;
+  border-color: #a4bcdf;
+  box-shadow: 0 2px #b5c8e4;
 }
 .st-directory:last-child {
   margin-bottom: 0;
