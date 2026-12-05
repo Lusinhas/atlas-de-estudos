@@ -1,4 +1,4 @@
-import { openStore, read, transaction } from "../../local/database";
+import { openStore, read, transaction } from "~/features/notebook/local/database";
 import { names, store } from "./commit";
 import { importOld, removeOld } from "./legacy";
 import type { Item, Packet } from "./types";

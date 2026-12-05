@@ -1,5 +1,5 @@
-import { display, labels } from "../fields";
-import type { Row } from "../session";
+import { display, labels } from "~/features/editor/fields";
+import type { Row } from "~/features/editor/session";
 
 export function Conflict({
   remote,

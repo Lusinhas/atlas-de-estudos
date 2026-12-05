@@ -1,5 +1,5 @@
-import { Banner, Frame } from "../../ui";
-import { Draft, WritingTitle } from "../reader/draft";
+import { Banner, Frame } from "~/features/practice/ui";
+import { Draft, WritingTitle } from "~/features/practice/writing/reader/draft";
 import content from "./content.json";
 
 export const activityPath = "/redacoes/atividades/convocacao-comunitaria";

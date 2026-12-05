@@ -1,9 +1,9 @@
 import { Fragment } from "react";
+import type { Question } from "~/features/practice/data";
+import { Answer, propositions } from "~/features/practice/question/answer";
+import { Badge, caption, Frame, Meta, ToolTitle } from "~/features/practice/ui";
+import { Reading } from "~/features/practice/ui/layout/blocks";
 import { Icon } from "~/ui/elements";
-import type { Question } from "../../data";
-import { Badge, caption, Frame, Meta, ToolTitle } from "../../ui";
-import { Reading } from "../../ui/layout/blocks";
-import { Answer, propositions } from "../answer";
 import { Resources } from "./resources";
 import { Guidance } from "./solution";
 

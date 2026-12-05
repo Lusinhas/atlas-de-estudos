@@ -1,6 +1,6 @@
-import type { Block, Essay } from "../../data";
-import { Banner, Frame, Outside } from "../../ui";
-import { Reading } from "../../ui/layout/blocks";
+import type { Block, Essay } from "~/features/practice/data";
+import { Banner, Frame, Outside } from "~/features/practice/ui";
+import { Reading } from "~/features/practice/ui/layout/blocks";
 import { Draft, WritingTitle } from "./draft";
 
 export function EssayPage({ essay }: { essay: Essay }) {

@@ -1,9 +1,8 @@
 import { useState } from "react";
-import type { Profile } from "../../local/database";
-import type { RemoteState } from "../../vault";
-import { remove } from "../../vault/account/manage";
-
-import { DeviceCard } from "../shared/device";
+import type { Profile } from "~/features/notebook/local/database";
+import { DeviceCard } from "~/features/notebook/screens/shared/device";
+import type { RemoteState } from "~/features/notebook/vault";
+import { remove } from "~/features/notebook/vault/account/manage";
 
 type Execute = (operation: () => Promise<void>, message: string) => void;
 

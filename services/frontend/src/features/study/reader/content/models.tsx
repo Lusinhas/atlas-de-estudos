@@ -1,6 +1,6 @@
 import { useState } from "react";
+import type { Study } from "~/features/study/data";
 import { RichText } from "~/ui/content";
-import type { Study } from "../../data";
 
 export function Fractions({ model }: { model: NonNullable<Study["fractionModel"]> }) {
   const rows = model.equivalent ? [model, model.equivalent] : [model];

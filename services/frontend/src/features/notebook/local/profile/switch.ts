@@ -1,5 +1,5 @@
-import type { Device, Entry, Vault } from "../database";
-import { read, transaction } from "../database";
+import type { Device, Entry, Vault } from "~/features/notebook/local/database";
+import { read, transaction } from "~/features/notebook/local/database";
 import { announceOwner } from "./events";
 import { adoptOwner, database, ensureOwner } from "./state";
 

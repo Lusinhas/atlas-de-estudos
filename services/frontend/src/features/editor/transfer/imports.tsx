@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { useAction } from "../session";
+import { useAction } from "~/features/editor/session";
 import { ImportBatch, sendVolume } from "./upload";
 
 export function Imports({ token }: { token: string }) {

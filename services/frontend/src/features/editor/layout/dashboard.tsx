@@ -1,5 +1,10 @@
+import {
+  type EditorState,
+  request,
+  resources,
+  useAction,
+} from "~/features/editor/session";
 import { ButtonLink } from "~/ui/elements";
-import { type EditorState, request, resources, useAction } from "../session";
 
 export const descriptions: Record<string, string> = {
   aulas: "Consulte os materiais da Biblioteca.",

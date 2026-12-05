@@ -1,8 +1,8 @@
 import { useState } from "react";
+import type { Step } from "~/features/notebook/local";
+import { entries } from "~/features/notebook/local";
+import { Notice, useLoad } from "~/features/notebook/screens/shared";
 import { ButtonLink } from "~/ui/elements";
-import type { Step } from "../../local";
-import { entries } from "../../local";
-import { Notice, useLoad } from "../shared";
 
 export function Calendar() {
   const { value, error } = useLoad(entries, []);

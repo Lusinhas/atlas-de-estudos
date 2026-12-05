@@ -1,4 +1,4 @@
-import type { Row } from "../session";
+import type { Row } from "~/features/editor/session";
 
 import { structured } from "./schema";
 

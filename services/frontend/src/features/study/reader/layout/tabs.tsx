@@ -1,6 +1,6 @@
+import type { Reading } from "~/features/study/data";
+import { partition } from "~/features/study/reader/content/chapters";
 import { Icon } from "~/ui/elements";
-import type { Reading } from "../../data";
-import { partition } from "../content/chapters";
 
 export const labels = {
   teoria: "Teoria",

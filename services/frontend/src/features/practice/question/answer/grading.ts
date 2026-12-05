@@ -1,4 +1,4 @@
-import type { Question } from "../../data";
+import type { Question } from "~/features/practice/data";
 
 export function propositions(q: Question) {
   const items = q.statement?.find((b) => b.type === "subitems")?.items;

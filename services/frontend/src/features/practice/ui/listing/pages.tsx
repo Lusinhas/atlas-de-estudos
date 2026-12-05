@@ -1,5 +1,5 @@
+import { formatCount } from "~/features/practice/ui/layout";
 import { Icon } from "~/ui/elements";
-import { formatCount } from "../layout";
 
 interface Props {
   url: URL;

@@ -1,4 +1,4 @@
-import { isComplete, readRecord } from "../../local";
+import { isComplete, readRecord } from "~/features/notebook/local";
 
 export async function restriction(course?: string) {
   if (!course) {

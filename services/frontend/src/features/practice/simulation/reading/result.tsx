@@ -1,5 +1,5 @@
-import { Reason } from "../../question";
-import { clock, type Session } from "../session";
+import { Reason } from "~/features/practice/question";
+import { clock, type Session } from "~/features/practice/simulation/session";
 
 const status: Record<string, string> = {
   correct: "Correta",

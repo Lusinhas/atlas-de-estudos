@@ -1,10 +1,9 @@
 import { useState } from "react";
+import { saveAttempt } from "~/features/notebook/local";
+import type { Question } from "~/features/notebook/offline";
+import { Notice, useTask } from "~/features/notebook/screens/shared";
+import { Figures } from "~/features/notebook/screens/shared/figures";
 import { RichText } from "~/ui/content";
-import { saveAttempt } from "../../local";
-import type { Question } from "../../offline";
-import { Notice, useTask } from "../shared";
-
-import { Figures } from "../shared/figures";
 
 export function Exercise({
   item,

@@ -1,7 +1,7 @@
-import type { Entry } from "../../local/database";
-import { read, transaction } from "../../local/database";
-import { database, ensureOwner } from "../../local/profile";
-import { connected, type VaultClient } from "../account";
+import type { Entry } from "~/features/notebook/local/database";
+import { read, transaction } from "~/features/notebook/local/database";
+import { database, ensureOwner } from "~/features/notebook/local/profile";
+import { connected, type VaultClient } from "~/features/notebook/vault/account";
 import { pull } from "./incoming";
 import { batches, Sender } from "./outgoing";
 

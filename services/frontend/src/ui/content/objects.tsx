@@ -1,4 +1,4 @@
-import { keyed } from "../common/keys";
+import { keyed } from "~/ui/common/keys";
 import { Prose } from "./prose";
 
 type Props = { item: Record<string, unknown> };

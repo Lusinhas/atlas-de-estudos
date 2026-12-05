@@ -1,5 +1,5 @@
+import type { Progress } from "~/features/study/reader/actions/progress";
 import { Icon } from "~/ui/elements";
-import type { Progress } from "../actions/progress";
 import { useQuiz } from "./controller";
 import { QuizForm } from "./form";
 export function Assessment({

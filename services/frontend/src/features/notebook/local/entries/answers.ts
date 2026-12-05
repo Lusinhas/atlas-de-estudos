@@ -1,4 +1,4 @@
-import type { Fields } from "../database";
+import type { Fields } from "~/features/notebook/local/database";
 import { entries, update } from "./records";
 
 export interface Attempt extends Fields {

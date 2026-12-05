@@ -1,5 +1,5 @@
-import { Finder } from "../../features/search";
-import { Brand } from "../common";
+import { Finder } from "~/features/search";
+import { Brand } from "~/ui/common";
 import { Links } from "./links";
 
 export function Header({ url }: { url: URL }) {

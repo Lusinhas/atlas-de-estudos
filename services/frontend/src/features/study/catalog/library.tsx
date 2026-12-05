@@ -1,5 +1,5 @@
-import { areas, type Collection, updated } from "../data";
-import { Banner, Section, Trail } from "../layout";
+import { areas, type Collection, updated } from "~/features/study/data";
+import { Banner, Section, Trail } from "~/features/study/layout";
 import { Filter } from "./filter";
 import { Results } from "./results";
 

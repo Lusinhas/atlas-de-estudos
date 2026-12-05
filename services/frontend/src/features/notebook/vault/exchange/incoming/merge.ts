@@ -1,5 +1,5 @@
-import type { Entry } from "../../../local/database";
-import { read } from "../../../local/database";
+import type { Entry } from "~/features/notebook/local/database";
+import { read } from "~/features/notebook/local/database";
 
 export async function receive(tx: IDBTransaction, incoming: Entry, deviceId: string) {
   const table = tx.objectStore("records");

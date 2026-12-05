@@ -1,5 +1,5 @@
-import { type Collection, groups } from "../data";
-import { Banner, Section, Trail } from "../layout";
+import { type Collection, groups } from "~/features/study/data";
+import { Banner, Section, Trail } from "~/features/study/layout";
 import { Listing } from "./results";
 
 export function Strategies({ data }: { data: Collection }) {

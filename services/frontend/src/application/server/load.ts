@@ -1,4 +1,4 @@
-import { pageTitle, route, type Snapshot, UnknownPage } from "../routing";
+import { pageTitle, route, type Snapshot, UnknownPage } from "~/application/routing";
 
 export function redirect(url: URL) {
   const prefix = "/aulas/estrategias-de-prova";

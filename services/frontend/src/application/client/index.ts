@@ -1,11 +1,11 @@
 import { createElement } from "react";
 import { hydrateRoot } from "react-dom/client";
-import type { Snapshot } from "../routing";
+import type { Snapshot } from "~/application/routing";
 import { Atlas } from "./app";
-import "../../ui/styles";
-import "../../features/home/styles";
-import "../../features/search/styles";
-import "../../features/editor/styles";
+import "~/ui/styles";
+import "~/features/home/styles";
+import "~/features/search/styles";
+import "~/features/editor/styles";
 
 const payload = document.getElementById("atlas-state");
 const root = document.getElementById("atlas");

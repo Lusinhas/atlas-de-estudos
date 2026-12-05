@@ -1,6 +1,11 @@
 import { type FormEvent, useState } from "react";
+import {
+  type EditorState,
+  type Row,
+  request,
+  useAction,
+} from "~/features/editor/session";
 import { ButtonLink } from "~/ui/elements";
-import { type EditorState, type Row, request, useAction } from "../session";
 
 export function Hints({ state }: { state: EditorState }) {
   const action = useAction();

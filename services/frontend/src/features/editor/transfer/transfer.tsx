@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { request, useAction } from "../session";
+import { request, useAction } from "~/features/editor/session";
 import { Imports } from "./imports";
 
 interface Part {

@@ -1,6 +1,6 @@
-import type { Device } from "../../local/database";
-import { changeOwner, legacyLink, profile } from "../../local/profile";
-import { createPhrase, derive } from "../identity";
+import type { Device } from "~/features/notebook/local/database";
+import { changeOwner, legacyLink, profile } from "~/features/notebook/local/profile";
+import { createPhrase, derive } from "~/features/notebook/vault/identity";
 import { VaultClient } from "./client";
 
 export async function connect(name: string, supplied?: string) {

@@ -1,4 +1,4 @@
-import { type Activity, lessonLink } from "../../data";
+import { type Activity, lessonLink } from "~/features/study/data";
 
 export function target(item: Activity) {
   if (item.lesson) {

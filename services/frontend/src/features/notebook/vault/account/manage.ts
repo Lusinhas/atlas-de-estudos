@@ -1,6 +1,6 @@
-import type { Device, Profile } from "../../local/database";
-import { transaction } from "../../local/database";
-import { changeOwner, database, ensureOwner } from "../../local/profile";
+import type { Device, Profile } from "~/features/notebook/local/database";
+import { transaction } from "~/features/notebook/local/database";
+import { changeOwner, database, ensureOwner } from "~/features/notebook/local/profile";
 import { connected } from "./links";
 
 export async function rename(local: Profile, target: Device, name: string) {

@@ -1,7 +1,7 @@
 import { useState } from "react";
-import type { Attempt } from "../../local";
-import { saveReason } from "../../local";
-import { Notice, useTask } from "../shared";
+import type { Attempt } from "~/features/notebook/local";
+import { saveReason } from "~/features/notebook/local";
+import { Notice, useTask } from "~/features/notebook/screens/shared";
 
 const choices = {
   conceito: "Conceito",

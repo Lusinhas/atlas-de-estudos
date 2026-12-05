@@ -1,4 +1,4 @@
-import { read, transaction } from "../../local/database";
+import { read, transaction } from "~/features/notebook/local/database";
 import type { Packet } from "./types";
 export const names = ["items", "packets", "figures"];
 

@@ -1,6 +1,6 @@
+import { readerUrl, removePacket } from "~/features/notebook/offline";
+import { Notice } from "~/features/notebook/screens/shared";
 import { ButtonLink } from "~/ui/elements";
-import { readerUrl, removePacket } from "../../offline";
-import { Notice } from "../shared";
 import { type Choice, size, useDownloads } from "./state";
 
 export type { Choice };

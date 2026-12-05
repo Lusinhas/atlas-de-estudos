@@ -1,4 +1,4 @@
-import type { Asset } from "../../offline";
+import type { Asset } from "~/features/notebook/offline";
 
 export function Figures({
   assets,

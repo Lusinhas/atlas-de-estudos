@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { activeOwner, onOwnerChange } from "~/features/notebook/local";
-import type { Catalog } from "../../data";
-import { Banner, Frame } from "../../ui";
+import type { Catalog } from "~/features/practice/data";
+import { Banner, Frame } from "~/features/practice/ui";
 import { Runner } from "./session";
 
 export function Simulation({ catalog }: { catalog: Catalog }) {

@@ -1,5 +1,5 @@
-import type { Device } from "../../local/database";
-import type { Identity } from "../identity";
+import type { Device } from "~/features/notebook/local/database";
+import type { Identity } from "~/features/notebook/vault/identity";
 
 export interface RemoteState {
   vaultId: string;

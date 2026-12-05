@@ -1,6 +1,6 @@
-import type { Model } from "../../data";
-import { Banner, Frame, Outside, ToolTitle } from "../../ui";
-import { Reading } from "../../ui/layout/blocks";
+import type { Model } from "~/features/practice/data";
+import { Banner, Frame, Outside, ToolTitle } from "~/features/practice/ui";
+import { Reading } from "~/features/practice/ui/layout/blocks";
 
 export function ModelPage({ model: m }: { model: Model }) {
   return (

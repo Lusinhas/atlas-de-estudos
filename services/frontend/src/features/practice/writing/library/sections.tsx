@@ -1,5 +1,5 @@
+import type { Counts } from "~/features/practice/data";
 import { Icon } from "~/ui/elements";
-import type { Counts } from "../../data";
 
 export const sections = [
   {

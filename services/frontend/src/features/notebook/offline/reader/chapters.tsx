@@ -1,6 +1,6 @@
+import type { Fields } from "~/features/notebook/local/database";
+import type { Question } from "~/features/notebook/offline/storage";
 import { RichText } from "~/ui/content";
-import type { Fields } from "../../local/database";
-import type { Question } from "../storage";
 
 export function Chapters({
   study,

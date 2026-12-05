@@ -1,8 +1,8 @@
 import { useState } from "react";
+import type { Attempt } from "~/features/notebook/local";
+import { listAttempts, scheduleReview } from "~/features/notebook/local";
+import { href, Notice, useLoad, useTask } from "~/features/notebook/screens/shared";
 import { ButtonLink } from "~/ui/elements";
-import type { Attempt } from "../../local";
-import { listAttempts, scheduleReview } from "../../local";
-import { href, Notice, useLoad, useTask } from "../shared";
 
 import { Classify, Counts } from "./reasons";
 

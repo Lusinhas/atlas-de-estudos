@@ -1,6 +1,6 @@
 import { useState } from "react";
-import type { Device, Profile } from "../../local/database";
-import { rename } from "../../vault/account/manage";
+import type { Device, Profile } from "~/features/notebook/local/database";
+import { rename } from "~/features/notebook/vault/account/manage";
 
 type Props = {
   device: Device;

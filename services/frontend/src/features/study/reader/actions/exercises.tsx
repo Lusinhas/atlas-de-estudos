@@ -1,7 +1,7 @@
+import type { Reading } from "~/features/study/data";
+import { type Chapter, partition } from "~/features/study/reader/content";
+import { Assessment } from "~/features/study/reader/verification";
 import { RichText } from "~/ui/content";
-import type { Reading } from "../../data";
-import { type Chapter, partition } from "../content";
-import { Assessment } from "../verification";
 import { Notes } from "./notes";
 import type { Progress } from "./progress";
 

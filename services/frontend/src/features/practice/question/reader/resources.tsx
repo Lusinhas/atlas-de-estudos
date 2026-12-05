@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { getNote, saveNote } from "~/features/notebook/local";
+import type { Question } from "~/features/practice/data";
+import { caption, examLink, Outside, ToolTitle } from "~/features/practice/ui";
 import { Icon } from "~/ui/elements";
-import type { Question } from "../../data";
-import { caption, examLink, Outside, ToolTitle } from "../../ui";
 
 export function Resources({ q }: { q: Question }) {
   const [text, set] = useState("");

@@ -1,5 +1,5 @@
-import type { Choice, Question } from "../../data";
-import { Reading } from "../../ui/layout/blocks";
+import type { Choice, Question } from "~/features/practice/data";
+import { Reading } from "~/features/practice/ui/layout/blocks";
 import { propositions, sum } from "./grading";
 
 export function Alternatives({

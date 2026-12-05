@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import type { Catalog } from "../../data";
-import { Result } from "../reading";
+import type { Catalog } from "~/features/practice/data";
+import { Result } from "~/features/practice/simulation/reading";
 import {
   gradeSession,
   move,
@@ -8,7 +8,7 @@ import {
   recordScore,
   restore,
   type Session,
-} from "../session";
+} from "~/features/practice/simulation/session";
 import { Active } from "./active";
 import { Setup } from "./setup";
 

@@ -1,6 +1,6 @@
-import type { Question } from "../../data";
+import type { Question } from "~/features/practice/data";
 
-import { answerKey } from "../answer/grading";
+import { answerKey } from "~/features/practice/question/answer/grading";
 
 export function Feedback({
   question: q,

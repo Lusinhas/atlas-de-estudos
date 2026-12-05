@@ -1,6 +1,6 @@
+import { type Lesson, lessonLink } from "~/features/study/data";
+import { Link } from "~/features/study/layout";
 import { Icon } from "~/ui/elements";
-import { type Lesson, lessonLink } from "../data";
-import { Link } from "../layout";
 
 interface Props {
   title: string;

@@ -1,5 +1,5 @@
 import type { ReactElement } from "react";
-import { Bank, Book, Exams } from "../catalog";
+import { Bank, Book, Exams } from "~/features/practice/catalog";
 import type {
   Catalog,
   Counts,
@@ -10,10 +10,10 @@ import type {
   Model,
   Question,
   Reference,
-} from "../data";
-import { QuestionPage } from "../question";
-import { Simulation } from "../simulation";
-import { Frame } from "../ui";
+} from "~/features/practice/data";
+import { QuestionPage } from "~/features/practice/question";
+import { Simulation } from "~/features/practice/simulation";
+import { Frame } from "~/features/practice/ui";
 import {
   Activity,
   activityPath,
@@ -21,7 +21,7 @@ import {
   ModelPage,
   ReferenceCard,
   Workshop,
-} from "../writing";
+} from "~/features/practice/writing";
 
 interface Results<T> {
   listing: Listing<T>;

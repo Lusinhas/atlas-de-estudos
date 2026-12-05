@@ -1,11 +1,11 @@
 import type { ReactElement } from "react";
+import { Editor, loadEditor } from "~/features/editor";
+import { Home } from "~/features/home";
 import * as notebook from "~/features/notebook";
 import * as practice from "~/features/practice";
+import { loadSearch, SearchPage } from "~/features/search";
 import * as study from "~/features/study";
-import { Editor, loadEditor } from "../../features/editor";
-import { Home } from "../../features/home";
-import { loadSearch, SearchPage } from "../../features/search";
-import { Missing } from "../../ui";
+import { Missing } from "~/ui";
 
 export type Api = (path: string, init?: RequestInit) => Promise<Response>;
 export type PageProps = { url: string; data: unknown };

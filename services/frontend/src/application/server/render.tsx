@@ -1,6 +1,6 @@
 import { renderToString } from "react-dom/server.edge";
-import { Atlas } from "../client/app";
-import type { Snapshot } from "../routing";
+import { Atlas } from "~/application/client/app";
+import type { Snapshot } from "~/application/routing";
 
 export function documentResponse(page: Snapshot, method: string) {
   const headers = {

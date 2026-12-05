@@ -1,7 +1,7 @@
+import type { Reading } from "~/features/study/data";
+import { Formulas, Terms } from "~/features/study/reader/materials";
+import { Polynomial } from "~/features/study/reader/pilots/polynomial";
 import { RichText } from "~/ui/content";
-import type { Reading } from "../../data";
-import { Formulas, Terms } from "../materials";
-import { Polynomial } from "../pilots/polynomial";
 import { partition } from "./chapters";
 import { Fractions, Guided } from "./models";
 

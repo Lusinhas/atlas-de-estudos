@@ -1,8 +1,13 @@
 import { type FormEvent, useRef } from "react";
+import { fieldSets, Input, values } from "~/features/editor/fields";
+import { Conflict, Review, useDraft } from "~/features/editor/revision";
+import {
+  type EditorState,
+  request,
+  resources,
+  useAction,
+} from "~/features/editor/session";
 import { ButtonLink } from "~/ui/elements";
-import { fieldSets, Input, values } from "../fields";
-import { Conflict, Review, useDraft } from "../revision";
-import { type EditorState, request, resources, useAction } from "../session";
 
 export function RecordForm({ state }: { state: EditorState }) {
   const { section, token = "", item } = state;

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-import { Alternatives } from "../../question";
-import { Reading } from "../../ui/layout/blocks";
-import { type Detail, detail } from "../session";
+import { Alternatives } from "~/features/practice/question";
+import { type Detail, detail } from "~/features/practice/simulation/session";
+import { Reading } from "~/features/practice/ui/layout/blocks";
 
 export function ItemReader({
   id,

@@ -1,6 +1,6 @@
+import type { Entry } from "~/features/notebook/local/database";
+import { href } from "~/features/notebook/screens/shared";
 import { ButtonLink, Icon } from "~/ui/elements";
-import type { Entry } from "../../local/database";
-import { href } from "../shared";
 
 const labels: Record<string, string> = {
   note: "Anotação",

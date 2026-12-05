@@ -1,4 +1,4 @@
-import { readerUrl } from "../../worker/policy";
+import { readerUrl } from "~/features/notebook/worker/policy";
 
 export { readerUrl };
 

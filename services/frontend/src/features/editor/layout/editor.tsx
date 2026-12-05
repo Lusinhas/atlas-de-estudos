@@ -1,8 +1,8 @@
+import type { PageProps } from "~/application/routing";
+import { Catalog, Hints, RecordForm } from "~/features/editor/records";
+import { Account, type EditorState, Login, resources } from "~/features/editor/session";
+import { Transfer } from "~/features/editor/transfer";
 import { PageHeader } from "~/ui/elements";
-import type { PageProps } from "../../../application/routing";
-import { Catalog, Hints, RecordForm } from "../records";
-import { Account, type EditorState, Login, resources } from "../session";
-import { Transfer } from "../transfer";
 import { Dashboard, descriptions } from "./dashboard";
 import { Utilities } from "./utilities";
 

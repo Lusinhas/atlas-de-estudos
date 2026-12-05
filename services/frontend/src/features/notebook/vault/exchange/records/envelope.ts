@@ -1,6 +1,6 @@
-import type { Entry, Fields } from "../../../local/database";
-import type { Identity } from "../../identity";
-import { base64, from64, utf8 } from "../../identity";
+import type { Entry, Fields } from "~/features/notebook/local/database";
+import type { Identity } from "~/features/notebook/vault/identity";
+import { base64, from64, utf8 } from "~/features/notebook/vault/identity";
 
 export type Envelope = Pick<
   Entry,

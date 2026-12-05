@@ -1,4 +1,4 @@
-import type { Api } from "../../../application/routing";
+import type { Api } from "~/application/routing";
 
 export const resources: Record<string, [string, string]> = {
   aulas: ["lessons", "Aulas"],

@@ -1,10 +1,10 @@
+import { Book } from "~/features/notebook/screens/book";
+import type { Choice } from "~/features/notebook/screens/offline";
+import { Offline, Reader } from "~/features/notebook/screens/offline";
+import { Calendar, Errors } from "~/features/notebook/screens/review";
+import { Sync } from "~/features/notebook/screens/sync";
+import { readerPath } from "~/features/notebook/worker/policy";
 import { PageHeader } from "~/ui/elements";
-import { readerPath } from "../../worker/policy";
-import { Book } from "../book";
-import type { Choice } from "../offline";
-import { Offline, Reader } from "../offline";
-import { Calendar, Errors } from "../review";
-import { Sync } from "../sync";
 
 const pages = {
   "/caderno": [

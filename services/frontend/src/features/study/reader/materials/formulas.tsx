@@ -1,5 +1,5 @@
+import type { Study } from "~/features/study/data";
 import { RichText } from "~/ui/content";
-import type { Study } from "../../data";
 export function Formulas({ study }: { study: Study }) {
   const guide = study.formulaGuide;
   const relation = study.formulaRelation;

@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
+import type { Packet } from "~/features/notebook/offline";
+import { loadPacket } from "~/features/notebook/offline";
+import { Chapters } from "~/features/notebook/offline/reader/chapters";
+import { restriction } from "~/features/notebook/offline/reader/restriction";
+import { Figures } from "~/features/notebook/screens/shared/figures";
 import { RichText } from "~/ui/content";
 import { ButtonLink } from "~/ui/elements";
-import type { Packet } from "../../offline";
-import { loadPacket } from "../../offline";
-import { Chapters } from "../../offline/reader/chapters";
-import { restriction } from "../../offline/reader/restriction";
-import { Figures } from "../shared/figures";
 import { Exercise } from "./question";
 
 export function Reader({ id }: { id: string }) {

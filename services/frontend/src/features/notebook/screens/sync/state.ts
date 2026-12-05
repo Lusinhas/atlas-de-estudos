@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
-import type { Profile } from "../../local/database";
-import { legacyLink, profile } from "../../local/profile";
-import type { RemoteState } from "../../vault";
-import { connect, connected, synchronize } from "../../vault";
-import { useLoad, useTask } from "../shared";
+import type { Profile } from "~/features/notebook/local/database";
+import { legacyLink, profile } from "~/features/notebook/local/profile";
+import { useLoad, useTask } from "~/features/notebook/screens/shared";
+import type { RemoteState } from "~/features/notebook/vault";
+import { connect, connected, synchronize } from "~/features/notebook/vault";
 export function useSync() {
   const local = useLoad<Profile | undefined>(profile, undefined);
   const [remote, setRemote] = useState<RemoteState>();

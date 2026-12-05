@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { type Result, search, starters } from "../query/model";
+import { type Result, search, starters } from "~/features/search/query/model";
 
 export function useMatches(text: string, visible: boolean) {
   const [items, setItems] = useState<Result[]>([]);

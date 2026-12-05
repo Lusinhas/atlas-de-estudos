@@ -1,6 +1,6 @@
+import { Notice } from "~/features/notebook/screens/shared";
+import { restoreLink, synchronize } from "~/features/notebook/vault";
 import { Icon } from "~/ui/elements";
-import { restoreLink, synchronize } from "../../vault";
-import { Notice } from "../shared";
 import { ConnectForm } from "./forms";
 import { Manage } from "./manage";
 import { useSync } from "./state";

@@ -1,9 +1,9 @@
-import { Library, Strategies } from "../catalog";
-import { Guard } from "../challenge";
-import { type CourseData, Curriculum } from "../course";
-import type { Collection, Course, Reading } from "../data";
-import { Reader } from "../reader";
-import { Track, type TrackData, Training } from "../tracks";
+import { Library, Strategies } from "~/features/study/catalog";
+import { Guard } from "~/features/study/challenge";
+import { type CourseData, Curriculum } from "~/features/study/course";
+import type { Collection, Course, Reading } from "~/features/study/data";
+import { Reader } from "~/features/study/reader";
+import { Track, type TrackData, Training } from "~/features/study/tracks";
 
 export function Page({ url, data }: { url: string; data: unknown }) {
   const current = new URL(url, "https://atlas.invalid");

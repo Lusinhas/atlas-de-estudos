@@ -1,6 +1,6 @@
 import { type FormEvent, useState } from "react";
+import { type EditorState, request, useAction } from "~/features/editor/session";
 import { ButtonLink } from "~/ui/elements";
-import { type EditorState, request, useAction } from "../session";
 
 export function Utilities({ state }: { state: EditorState }) {
   const upload = state.section === "arquivos";

@@ -1,6 +1,15 @@
+import type { Exam, Listing, Question } from "~/features/practice/data";
+import {
+  Badge,
+  Banner,
+  caption,
+  Frame,
+  Outside,
+  Pages,
+  Row,
+  snippet,
+} from "~/features/practice/ui";
 import { RichText } from "~/ui/content";
-import type { Exam, Listing, Question } from "../../data";
-import { Badge, Banner, caption, Frame, Outside, Pages, Row, snippet } from "../../ui";
 
 export function Book({
   url,

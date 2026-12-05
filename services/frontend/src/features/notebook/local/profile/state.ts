@@ -1,5 +1,5 @@
-import type { Device, Profile } from "../database";
-import { notebook, read, transaction } from "../database";
+import type { Device, Profile } from "~/features/notebook/local/database";
+import { notebook, read, transaction } from "~/features/notebook/local/database";
 import { legacyRows, migrate } from "./legacy";
 
 let expectedOwner = "offline";

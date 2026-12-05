@@ -1,4 +1,4 @@
-import { existing, read, transaction } from "../../local/database";
+import { existing, read, transaction } from "~/features/notebook/local/database";
 import type { Packet } from "./types";
 import { media } from "./types";
 

@@ -1,6 +1,6 @@
 import { Children, type ReactNode } from "react";
+import { caption } from "~/features/practice/ui/layout";
 import { Icon } from "~/ui/elements";
-import { caption } from "../layout";
 
 export function Badge({ value }: { value: string }) {
   if (!value) {

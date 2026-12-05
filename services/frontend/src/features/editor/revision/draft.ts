@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { type Row, request } from "../session";
+import { type Row, request } from "~/features/editor/session";
 
 export function useDraft(initial?: Row) {
   const [baseline, setBaseline] = useState(initial);

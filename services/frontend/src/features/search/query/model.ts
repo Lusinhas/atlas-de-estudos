@@ -1,4 +1,4 @@
-import type { Api } from "../../../application/routing";
+import type { Api } from "~/application/routing";
 
 import { type Item, type Result, result } from "./result";
 

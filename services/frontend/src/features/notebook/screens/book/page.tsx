@@ -1,7 +1,7 @@
 import { useState } from "react";
+import { entries, saveNote } from "~/features/notebook/local";
+import { Notice, useLoad, useTask } from "~/features/notebook/screens/shared";
 import { ButtonLink, Icon } from "~/ui/elements";
-import { entries, saveNote } from "../../local";
-import { Notice, useLoad, useTask } from "../shared";
 import { Records } from "./list";
 
 export function Book({ manual }: { manual: boolean }) {

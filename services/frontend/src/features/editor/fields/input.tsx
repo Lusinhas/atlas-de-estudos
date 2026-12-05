@@ -1,5 +1,5 @@
 import { useId } from "react";
-import type { Row } from "../session";
+import type { Row } from "~/features/editor/session";
 import { labels, structured } from "./schema";
 import { display } from "./values";
 

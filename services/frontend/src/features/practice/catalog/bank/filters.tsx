@@ -1,5 +1,5 @@
-import type { Label } from "../../data";
-import { caption, Field, Select, search } from "../../ui";
+import type { Label } from "~/features/practice/data";
+import { caption, Field, Select, search } from "~/features/practice/ui";
 
 const fields = [
   ["Instituição", "instituicoes", "institutions"],

@@ -1,7 +1,7 @@
 import { useState } from "react";
+import type { Example, Reading } from "~/features/study/data";
 import { RichText } from "~/ui/content";
 import { Icon } from "~/ui/elements";
-import type { Example, Reading } from "../../data";
 import { partition } from "./chapters";
 
 export function Examples({ data }: { data: Reading }) {

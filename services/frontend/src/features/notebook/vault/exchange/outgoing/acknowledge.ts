@@ -1,10 +1,10 @@
-import type { Entry } from "../../../local/database";
-import { read, transaction } from "../../../local/database";
-import { database, ensureOwner } from "../../../local/profile";
-import type { Identity } from "../../identity";
-import { receive } from "../incoming";
-import type { Envelope } from "../records";
-import { unseal } from "../records";
+import type { Entry } from "~/features/notebook/local/database";
+import { read, transaction } from "~/features/notebook/local/database";
+import { database, ensureOwner } from "~/features/notebook/local/profile";
+import { receive } from "~/features/notebook/vault/exchange/incoming";
+import type { Envelope } from "~/features/notebook/vault/exchange/records";
+import { unseal } from "~/features/notebook/vault/exchange/records";
+import type { Identity } from "~/features/notebook/vault/identity";
 import type { Prepared } from "./queue";
 
 type Key = { collection: string; recordId: string };

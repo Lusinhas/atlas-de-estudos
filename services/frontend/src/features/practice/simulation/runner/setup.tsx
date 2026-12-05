@@ -1,7 +1,7 @@
 import { type FormEvent, useState } from "react";
-import type { Catalog } from "../../data";
-import { Select } from "../../ui";
-import { begin, draw, type Session } from "../session";
+import type { Catalog } from "~/features/practice/data";
+import { begin, draw, type Session } from "~/features/practice/simulation/session";
+import { Select } from "~/features/practice/ui";
 
 export function Setup({
   catalog,

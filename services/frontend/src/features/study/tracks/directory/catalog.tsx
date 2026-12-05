@@ -1,5 +1,5 @@
-import type { Course } from "../../data";
-import { Banner, Link, Section, Trail } from "../../layout";
+import type { Course } from "~/features/study/data";
+import { Banner, Link, Section, Trail } from "~/features/study/layout";
 import { descriptions } from "./copy";
 
 export function Training({ items }: { items: Course[] }) {

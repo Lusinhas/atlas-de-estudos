@@ -1,5 +1,5 @@
-import type { Entry } from "../database";
-import { existing, read, transaction } from "../database";
+import type { Entry } from "~/features/notebook/local/database";
+import { existing, read, transaction } from "~/features/notebook/local/database";
 
 type Legacy = Entry & { owner: string; pending: boolean; remoteVersion: number };
 

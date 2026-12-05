@@ -1,5 +1,5 @@
+import type { EditorState, Row } from "~/features/editor/session";
 import { ButtonLink } from "~/ui/elements";
-import type { EditorState, Row } from "../session";
 
 export function titleOf(item: Row) {
   return String(

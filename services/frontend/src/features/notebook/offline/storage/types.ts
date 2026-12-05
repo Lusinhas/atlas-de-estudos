@@ -1,4 +1,4 @@
-import type { Fields } from "../../local/database";
+import type { Fields } from "~/features/notebook/local/database";
 
 export interface Asset {
   id: string;

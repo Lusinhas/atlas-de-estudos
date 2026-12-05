@@ -1,4 +1,4 @@
-import type { Exam, Listing } from "../schema";
+import type { Exam, Listing } from "~/features/practice/data/schema";
 import { parameters } from "./query";
 import { type Api, PracticeApi } from "./service";
 

@@ -1,5 +1,5 @@
-import { Footer, Header, Missing } from "../../ui";
-import { route, type Snapshot } from "../routing";
+import { route, type Snapshot } from "~/application/routing";
+import { Footer, Header, Missing } from "~/ui";
 
 export function Atlas({ page }: { page: Snapshot }) {
   const url = new URL(page.url);

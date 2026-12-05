@@ -1,8 +1,8 @@
-import { transaction } from "../../../local/database";
-import { database, ensureOwner } from "../../../local/profile";
-import type { VaultClient } from "../../account";
-import type { Envelope } from "../records";
-import { unseal } from "../records";
+import { transaction } from "~/features/notebook/local/database";
+import { database, ensureOwner } from "~/features/notebook/local/profile";
+import type { VaultClient } from "~/features/notebook/vault/account";
+import type { Envelope } from "~/features/notebook/vault/exchange/records";
+import { unseal } from "~/features/notebook/vault/exchange/records";
 import { receive } from "./merge";
 
 interface Batch {

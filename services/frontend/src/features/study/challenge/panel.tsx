@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { QuestionGroup } from "../questions";
+import { QuestionGroup } from "~/features/study/questions";
 import type { Challenge, CourseState } from "./model";
 import type { TrainingSession } from "./session";
 

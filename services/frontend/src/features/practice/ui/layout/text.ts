@@ -1,4 +1,4 @@
-import type { Exam } from "../../data/schema";
+import type { Exam } from "~/features/practice/data/schema";
 
 const words: Record<string, string> = {
   linguagens: "Linguagens",

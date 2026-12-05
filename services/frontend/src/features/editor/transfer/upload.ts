@@ -1,4 +1,4 @@
-import { request } from "../session";
+import { request } from "~/features/editor/session";
 import { convert, unpack } from "./archive";
 
 export class ImportBatch {

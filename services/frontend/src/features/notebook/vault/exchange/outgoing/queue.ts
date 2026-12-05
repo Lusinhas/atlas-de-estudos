@@ -1,8 +1,8 @@
-import type { Entry } from "../../../local/database";
-import type { Identity } from "../../identity";
-import { utf8 } from "../../identity";
-import type { Envelope } from "../records";
-import { seal } from "../records";
+import type { Entry } from "~/features/notebook/local/database";
+import type { Envelope } from "~/features/notebook/vault/exchange/records";
+import { seal } from "~/features/notebook/vault/exchange/records";
+import type { Identity } from "~/features/notebook/vault/identity";
+import { utf8 } from "~/features/notebook/vault/identity";
 
 export interface Prepared {
   entry: Entry;

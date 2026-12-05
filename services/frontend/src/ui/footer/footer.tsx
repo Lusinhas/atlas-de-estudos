@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
+import { Brand } from "~/ui/common";
 import { Icon } from "~/ui/elements";
-import { Brand } from "../common";
 
 export function Footer() {
   return (

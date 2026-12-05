@@ -1,5 +1,5 @@
-import type { VaultClient } from "../../account";
-import { RemoteError } from "../../account";
+import type { VaultClient } from "~/features/notebook/vault/account";
+import { RemoteError } from "~/features/notebook/vault/account";
 import { acknowledge, type Receipt } from "./acknowledge";
 import type { Prepared } from "./queue";
 

@@ -1,8 +1,13 @@
 import { useState } from "react";
-import type { Packet } from "../../offline";
-import { downloads, media, prepareReader, savePacket } from "../../offline";
-import { useCached } from "../../offline/reader/cache";
-import { useLoad, useTask } from "../shared";
+import type { Packet } from "~/features/notebook/offline";
+import {
+  downloads,
+  media,
+  prepareReader,
+  savePacket,
+} from "~/features/notebook/offline";
+import { useCached } from "~/features/notebook/offline/reader/cache";
+import { useLoad, useTask } from "~/features/notebook/screens/shared";
 
 export interface Choice {
   id: string;

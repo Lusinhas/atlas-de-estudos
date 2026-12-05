@@ -1,7 +1,7 @@
-import { type Course, groups, type Stage } from "../../data";
-import { Banner, Link, Trail } from "../../layout";
-import { descriptions } from "../directory/copy";
-import { useCourseProgress } from "../progress";
+import { type Course, groups, type Stage } from "~/features/study/data";
+import { Banner, Link, Trail } from "~/features/study/layout";
+import { descriptions } from "~/features/study/tracks/directory/copy";
+import { useCourseProgress } from "~/features/study/tracks/progress";
 import { target } from "./activity";
 
 export interface TrackData {

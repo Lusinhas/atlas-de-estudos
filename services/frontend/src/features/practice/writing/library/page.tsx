@@ -1,6 +1,21 @@
-import type { Counts, Essay, Label, Listing, Model, Reference } from "../../data";
-import { Banner, Field, Frame, Pages, Row, Select, search } from "../../ui";
-import { activityPath, activityTitle } from "../activity";
+import type {
+  Counts,
+  Essay,
+  Label,
+  Listing,
+  Model,
+  Reference,
+} from "~/features/practice/data";
+import {
+  Banner,
+  Field,
+  Frame,
+  Pages,
+  Row,
+  Select,
+  search,
+} from "~/features/practice/ui";
+import { activityPath, activityTitle } from "~/features/practice/writing/activity";
 import { writingRow } from "./rows";
 import { sections, Tabs } from "./sections";
 

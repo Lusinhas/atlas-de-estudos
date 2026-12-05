@@ -1,3 +1,3 @@
-export * from "../circuit";
-export * from "../diagnostic";
+export * from "~/features/study/reader/circuit";
+export * from "~/features/study/reader/diagnostic";
 export * from "./polynomial";

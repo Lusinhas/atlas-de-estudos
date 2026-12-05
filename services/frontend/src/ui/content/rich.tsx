@@ -1,4 +1,4 @@
-import { keyed } from "../common/keys";
+import { keyed } from "~/ui/common/keys";
 import { Media, Table } from "./objects";
 import { Prose } from "./prose";
 

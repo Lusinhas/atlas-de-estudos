@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import type { Item } from "../storage";
+import type { Item } from "~/features/notebook/offline/storage";
 import { prepareReader, readerUrl } from "./prepare";
 
 async function ready(id: string) {

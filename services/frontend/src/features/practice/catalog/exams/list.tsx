@@ -1,5 +1,4 @@
-import { Icon } from "~/ui/elements";
-import type { Exam, Label, Listing } from "../../data";
+import type { Exam, Label, Listing } from "~/features/practice/data";
 import {
   Banner,
   caption,
@@ -10,7 +9,8 @@ import {
   Pages,
   Row,
   search,
-} from "../../ui";
+} from "~/features/practice/ui";
+import { Icon } from "~/ui/elements";
 
 export function Exams({
   url,

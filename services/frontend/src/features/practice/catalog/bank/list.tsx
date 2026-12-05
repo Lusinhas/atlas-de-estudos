@@ -1,5 +1,14 @@
-import type { Listing, Question } from "../../data";
-import { Badge, Banner, caption, Frame, formatCount, Meta, Pages, Row } from "../../ui";
+import type { Listing, Question } from "~/features/practice/data";
+import {
+  Badge,
+  Banner,
+  caption,
+  Frame,
+  formatCount,
+  Meta,
+  Pages,
+  Row,
+} from "~/features/practice/ui";
 import { Filters } from "./filters";
 
 export function Bank({ url, listing }: { url: URL; listing: Listing<Question> }) {

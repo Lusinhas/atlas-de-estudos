@@ -1,5 +1,5 @@
+import type { Result } from "~/features/search/query/model";
 import { Icon } from "~/ui/elements";
-import type { Result } from "../query/model";
 
 interface Options {
   items: Result[];

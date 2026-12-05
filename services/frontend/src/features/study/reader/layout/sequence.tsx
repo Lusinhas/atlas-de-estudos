@@ -1,5 +1,5 @@
-import { type Lesson, lessonLink, type Reading } from "../../data";
-import { Link } from "../../layout";
+import { type Lesson, lessonLink, type Reading } from "~/features/study/data";
+import { Link } from "~/features/study/layout";
 
 export function Sequence({
   data,

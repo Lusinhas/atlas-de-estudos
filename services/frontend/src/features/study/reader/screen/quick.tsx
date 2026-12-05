@@ -1,9 +1,9 @@
+import type { Reading } from "~/features/study/data";
+import { Link } from "~/features/study/layout";
+import type { Progress } from "~/features/study/reader/actions";
+import { Formulas } from "~/features/study/reader/materials";
 import { RichText } from "~/ui/content";
 import { Icon } from "~/ui/elements";
-import type { Reading } from "../../data";
-import { Link } from "../../layout";
-import type { Progress } from "../actions";
-import { Formulas } from "../materials";
 
 export function Quick({
   path,

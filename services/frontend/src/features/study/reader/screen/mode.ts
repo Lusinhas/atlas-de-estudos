@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { labels, type Mode, modeLink } from "../layout";
+import { labels, type Mode, modeLink } from "~/features/study/reader/layout";
 
 function selected(url: URL): Mode {
   const value = url.searchParams.get("modo") ?? "teoria";

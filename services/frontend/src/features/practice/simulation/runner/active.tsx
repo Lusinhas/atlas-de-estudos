@@ -1,5 +1,5 @@
-import { ItemReader } from "../reading";
-import { clock, move, type Session } from "../session";
+import { ItemReader } from "~/features/practice/simulation/reading";
+import { clock, move, type Session } from "~/features/practice/simulation/session";
 
 interface Props {
   session: Session;

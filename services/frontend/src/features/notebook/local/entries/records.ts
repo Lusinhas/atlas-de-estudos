@@ -1,6 +1,6 @@
-import type { Entry, Fields } from "../database";
-import { read, transaction } from "../database";
-import { active, database } from "../profile";
+import type { Entry, Fields } from "~/features/notebook/local/database";
+import { read, transaction } from "~/features/notebook/local/database";
+import { active, database } from "~/features/notebook/local/profile";
 
 export async function entries(): Promise<Entry[]> {
   const db = await database();
