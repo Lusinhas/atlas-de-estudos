@@ -1,6 +1,6 @@
 import { literal } from "../database/sql/value";
 import { matches } from "../transcripts/sql/compare";
-import { type ModelRevision } from "./catalog";
+import type { ModelRevision } from "./catalog";
 
 export function modelStatements(catalog: Map<string, ModelRevision>) {
   const current = "json_object('content',json(m.content),'comments',json(m.comments))";

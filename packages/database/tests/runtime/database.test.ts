@@ -1,9 +1,9 @@
 import { expect } from "bun:test";
-import { databaseTest as test } from "../../../../tests/inputs/bun";
 import { spawnSync } from "node:child_process";
 import { cpSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { databaseTest as test } from "../../../../tests/inputs/bun";
 import { createStatement } from "../../src/admin/account";
 import { migrationStatements } from "./migrations";
 

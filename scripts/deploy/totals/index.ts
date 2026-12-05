@@ -1,5 +1,5 @@
 import { batches } from "../revisions";
-import { type Extent } from "./records";
+import type { Extent } from "./records";
 
 export { extents } from "./records";
 

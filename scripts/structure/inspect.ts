@@ -1,5 +1,5 @@
 import { readdirSync } from "node:fs";
-import { basename, join } from "node:path";
+import { join, sep } from "node:path";
 
 export function inspect(root: string, problems: string[]) {
   const entries = readdirSync(root, { withFileTypes: true });
@@ -31,7 +31,7 @@ export function inspect(root: string, problems: string[]) {
     }
 
     if (
-      root.split("/").includes("src") &&
+      root.split(sep).includes("src") &&
       (/\.(test|spec)\./.test(name) || name === "tests" || name === "test")
     ) {
       problems.push(join(root, name) + " belongs in tests/");
@@ -39,6 +39,6 @@ export function inspect(root: string, problems: string[]) {
   }
 
   for (const entry of folders) {
-    inspect(join(root, basename(entry.name)), problems);
+    inspect(join(root, entry.name), problems);
   }
 }
