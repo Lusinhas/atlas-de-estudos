@@ -1,17 +1,20 @@
 .foot {
-  margin-top: auto;
+  margin-top: clamp(4px, 0.9vw, 16px);
+  border-top: 2px solid #7eacfa;
   background: #203977;
-  border-top: 2px solid #557ac0;
   color: white;
 }
 .foot-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 78px;
+  gap: 1rem clamp(1rem, 2.8vw, 2.5rem);
+  padding-block: 1.1rem;
 }
 .foot nav {
+  flex: 1;
   display: flex;
+  justify-content: flex-end;
   gap: 8px;
 }
 .foot nav > a,
@@ -19,13 +22,13 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  padding: 10px 16px;
+  gap: 0.4rem;
+  padding: 0.48rem clamp(0.65rem, 1.2vw, 1rem);
   min-height: 42px;
   border-radius: 9px;
   background: #365591;
-  border: 1px solid #7792c0;
-  box-shadow: 0 2px #192e60;
+  border: 1px solid #7996c9;
+  box-shadow: 0 2px #132b60;
   color: white;
   font:
     630 0.9rem / 1.25 Inter,
@@ -34,4 +37,10 @@
 }
 .foot nav > .devices {
   background: #4265a5;
+  border-color: #99b9ec;
+}
+.foot nav > [aria-current] {
+  color: #203c76;
+  background: #edf4ff;
+  border-color: #d7e5fb;
 }

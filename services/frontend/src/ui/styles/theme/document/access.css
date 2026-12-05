@@ -5,10 +5,12 @@
   left: 8px;
   padding: 12px;
   background: white;
-  transform: translateY(-150%);
+  clip-path: inset(50%);
+  pointer-events: none;
 }
 .skip:focus {
-  transform: none;
+  clip-path: none;
+  pointer-events: auto;
 }
 :focus-visible {
   outline: 3px solid #4366df;
@@ -26,9 +28,6 @@
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
-  }
-  @view-transition {
-    navigation: auto;
   }
 }
 @media (prefers-reduced-motion: reduce) {

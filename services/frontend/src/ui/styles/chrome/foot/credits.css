@@ -4,37 +4,44 @@
 .credits {
   position: absolute;
   z-index: 4;
-  bottom: calc(100% + 8px);
-  right: 0;
+  inset: auto 0 calc(100% + 0.45rem) auto;
   width: min(288px, calc(100vw - 36px));
-  padding: 20px 16px 16px;
-  border: 1px solid #a1bae8;
-  border-radius: 13px;
+  padding: 0.9rem 1rem;
+  border: 1px solid #9bb2d7;
+  border-radius: 12px;
   color: var(--ink);
   background: white;
   box-shadow:
-    0 4px #99afce,
-    0 9px 20px #19346822;
+    0 3px #a8bbd8,
+    0 8px 20px #172e5c20;
 }
-.credits h2 {
+.credit-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+.credit-title h2 {
   font:
-    730 1rem / 1.4 Inter,
+    690 1rem / 1.3 Inter,
     sans-serif;
-  letter-spacing: -0.025em;
+}
+.credit-title button {
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  border: 0;
+  border-radius: 7px;
+  color: #3e578c;
+  background: #ebf1fc;
 }
 .credits p {
-  margin-top: 8px;
-  font-size: 0.9rem;
-}
-.credits button {
-  float: right;
-  border: 0;
-  background: #edf2ff;
-  color: #405a94;
-  border-radius: 6px;
-  padding: 5px;
+  margin: 0.42rem 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
 }
 .credits a {
-  color: #294eac;
-  font-weight: 600;
+  color: #2c4f99;
+  font-weight: 630;
 }

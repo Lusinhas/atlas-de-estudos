@@ -82,14 +82,16 @@
 .all-results svg:last-child {
   margin-left: auto;
 }
+@media (max-width: 940px) {
+  .finder kbd {
+    display: none;
+  }
+}
 @media (max-width: 720px) {
   .finder {
     height: 39px;
   }
-  .finder kbd {
-    display: none;
-  }
   .finder > button {
-    height: 30px;
+    height: 29px;
   }
 }

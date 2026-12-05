@@ -1,17 +1,16 @@
 .finder {
-  flex: 1;
   position: relative;
   display: flex;
   align-items: center;
-  gap: 5px;
+  gap: 0.45rem;
   height: 43px;
-  padding: 3px 4px;
-  border: 1px solid #243a8a;
+  min-width: 0;
+  padding: 3px;
+  border: 2px solid #162c7d;
   border-radius: 11px;
   background: white;
   color: var(--ink);
-  box-shadow: 0 3px #14255a;
-  min-width: 0;
+  box-shadow: 0 3px #142874;
 }
 .finder:focus-within {
   outline: 2px solid #c0ddff;
@@ -20,25 +19,28 @@
 .finder input[type="search"] {
   flex: 1;
   border: 0;
-  padding: 0 9px;
+  padding: 1px 0 1px 0.8rem;
   outline: none;
   background: transparent;
   font-size: 0.92rem;
   font-weight: 500;
 }
 .finder kbd {
-  background: #edf2fb;
-  border: 1px solid #c3ceea;
+  padding: 0 0.37rem;
+  border: 1px solid #c4cee1;
   border-radius: 4px;
-  padding: 1px 5px;
+  background: #edf1fa;
+  font:
+    600 0.8rem Inter,
+    sans-serif;
 }
 .finder > button {
   display: grid;
   place-items: center;
-  width: 36px;
+  width: 35px;
   height: 33px;
   border: 0;
   border-radius: 7px;
-  background: #324dcc;
+  background: #334ec4;
   color: white;
 }

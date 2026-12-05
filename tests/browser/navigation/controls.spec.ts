@@ -1,0 +1,38 @@
+import { expect, test } from "@playwright/test";
+
+test("o atalho de sincronização usa um símbolo no celular e um rótulo no desktop", async ({
+  page,
+}) => {
+  const widths =
+    page.viewportSize()?.width === 390
+      ? [320, 360, 375, 390, 414, 720]
+      : [721, 850, 1024, 1440];
+  const name = "Sincronizar aparelhos";
+  const shortcut = page.getByRole("banner").getByRole("link", { name, exact: true });
+  await page.goto("/");
+
+  for (const width of widths) {
+    await page.setViewportSize({ width, height: 844 });
+    await expect(shortcut).toBeVisible();
+    await expect(shortcut).toHaveAttribute("title", name);
+    await expect(shortcut.locator("path:visible")).toHaveCount(1);
+    await expect(shortcut.locator(".control-label")).toBeVisible({
+      visible: width > 720,
+    });
+    await expect(shortcut.locator(".compact-stroke")).toBeVisible({
+      visible: width <= 720,
+    });
+
+    if (width <= 720) {
+      const bounds = await shortcut.boundingBox();
+      expect(bounds?.width).toBe(39);
+      expect(bounds?.height).toBe(39);
+    }
+  }
+
+  await shortcut.focus();
+  await expect(shortcut).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(page).toHaveURL(/\/sincronizar$/);
+  await expect(shortcut).toHaveAttribute("aria-current", "page");
+});

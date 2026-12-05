@@ -1,10 +1,12 @@
-@media (max-width: 680px) {
+@media (max-width: 720px) {
   .page {
-    padding-block: 16px 40px;
+    padding-block: 0.6rem 1rem;
   }
-  .hero {
+}
+@media (max-width: 680px) {
+  .hero:has(.hero-image) {
     min-height: 0;
-    flex-direction: column;
+    grid-template-columns: 1fr;
   }
   .hero-copy {
     padding: 21px;
@@ -14,10 +16,12 @@
     font-size: 43.2px;
   }
   .hero p {
-    margin-top: 12px;
+    margin-top: 0.8rem;
     font-size: 1rem;
   }
   .hero-image {
+    min-height: 0;
+    padding-block: 2px;
     border: 0;
     border-top: 2px solid #29417d;
   }
@@ -38,4 +42,15 @@
 }
 .missing .actions {
   margin-top: 16px;
+  gap: 0.7rem;
+}
+.missing .button {
+  min-height: 43px;
+  padding: 0.62rem 1.1rem;
+  border: 2px solid #192d76;
+  box-shadow: 0 4px #192d76;
+  font-weight: 760;
+}
+.missing .button:not(.primary) {
+  color: #233d91;
 }

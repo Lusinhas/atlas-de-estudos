@@ -21,26 +21,16 @@
   background: var(--blue);
   box-shadow: 0 4px #1a2d6a;
 }
-.button,
-.sections a,
-.mast-tools a,
-.foot nav > a,
-.credit-wrap > button {
+.button {
   transition:
     transform 135ms,
     box-shadow 135ms,
     background-color 135ms;
 }
-.button:hover,
-.sections a:hover,
-.mast-tools a:hover,
-.foot :where(nav) > a:hover,
-.credit-wrap > button:hover {
+.button:hover {
   transform: translateY(-2px);
 }
-.button:active,
-.mast-tools a:active,
-.sections a:active {
+.button:active {
   transform: translateY(2px);
 }
 :where(

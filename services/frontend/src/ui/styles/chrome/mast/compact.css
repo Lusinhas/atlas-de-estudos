@@ -1,0 +1,32 @@
+@media (max-width: 660px) {
+  .mast-tools .edit {
+    width: 39px;
+    padding: 0;
+  }
+  .mast-tools .edit .control-label {
+    display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .mast-tools {
+    column-gap: 4px;
+  }
+  .mast-tools a.notebook {
+    width: 39px;
+    padding: 0;
+  }
+  .mast-tools .notebook .control-label {
+    display: none;
+  }
+}
+@media (max-width: 390px) {
+  .sections a {
+    column-gap: 4px;
+  }
+}
+@media (max-width: 329px) {
+  .mast-row .brand {
+    max-width: 95px;
+  }
+}

@@ -18,7 +18,7 @@ export function Atlas({ page }: { page: Snapshot }) {
           <Page url={page.url} data={page.data} />
         )}
       </main>
-      <Footer />
+      <Footer path={url.pathname} />
     </>
   );
 }
