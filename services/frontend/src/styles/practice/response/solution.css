@@ -34,7 +34,7 @@
 .pr-solution-toggle {
   flex: none;
   gap: 7.04px;
-  padding: 6.88px 8.8px;
+  padding: 6.88px 12px;
   min-height: 42px;
   border: 1px solid #b6c8df;
   border-radius: 8px;
@@ -51,12 +51,22 @@
 .practice .pr-solution summary::after {
   content: none;
 }
-.pr-solution[open] .pr-solution-toggle svg {
+.pr-solution details[open] .pr-solution-toggle {
+  color: #244574;
+  background: #e8f0fc;
+  border-color: #9bb2d3;
+  box-shadow: 0 1px 0 #afc3df;
+}
+.pr-solution-toggle svg {
+  inline-size: 1em;
+}
+.pr-solution details[open] .pr-solution-toggle svg {
   transform: rotate(180deg);
 }
 @media (max-width: 680px) {
   .pr-solution-toggle {
-    min-width: 106px;
+    min-width: 105.6px;
+    padding-inline: 8.8px;
   }
   .pr-solution-toggle span:first-of-type {
     position: absolute;

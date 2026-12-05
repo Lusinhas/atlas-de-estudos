@@ -22,7 +22,9 @@ export function ModelPage({ model: m }: { model: Model }) {
         </article>
         <aside className="pr-sidebar">
           <details open className="pr-card">
-            <summary>Comentários</summary>
+            <summary>
+              Comentários <Icon name="down" size={16} />
+            </summary>
             <ol>
               {m.comments?.map((c) => (
                 <li key={c.texto ?? c.text}>

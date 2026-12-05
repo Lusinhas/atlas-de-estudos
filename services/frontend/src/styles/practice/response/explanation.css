@@ -10,7 +10,7 @@
   font: inherit;
 }
 .pr-explanation .pr-reading > * + * {
-  margin-top: 11.52px;
+  margin-top: 0.72em;
 }
 .pr-explanation h3 {
   font:
@@ -39,14 +39,16 @@
     sans-serif;
 }
 .pr-key svg {
-  background: #2d6e59;
-  border-radius: 5px;
-  padding: 5px;
+  background: #246c56;
+  border-radius: 8px;
+  padding: 5.92px;
+  stroke-width: 2.1;
   width: 29.6px;
   height: 29.6px;
   color: white;
 }
 .pr-key > span:last-child {
+  gap: 6.4px;
   font-size: 13.76px;
   font-weight: 500;
 }
@@ -55,37 +57,11 @@
   border: 1px solid #9dc4b5;
   color: #165a45;
   border-radius: 8px;
-  padding: 4px 7.2px;
+  display: grid;
+  place-items: center;
+  min-width: 32px;
+  min-height: 32px;
+  padding: 0 7.2px;
+  font-weight: 900;
   font-size: 16px;
-}
-.practice .pr-explanation footer {
-  background: none;
-  border-top: 1px solid #d5dfe9;
-  padding: 12.8px 0 0;
-  margin-top: 16px;
-}
-.pr-explanation footer .pr-button {
-  justify-content: flex-start;
-  text-align: start;
-  padding: 7.2px 11.2px 7.2px 8px;
-  gap: 10.4px;
-  background: #f8fbff;
-  font:
-    650 14.56px / 1.35 Inter,
-    sans-serif;
-}
-.pr-explanation footer small {
-  display: block;
-  color: #47577a;
-  font-size: 12.16px;
-  font-weight: 550;
-}
-.pr-explanation footer svg {
-  flex: none;
-}
-.pr-explanation footer svg:first-child {
-  box-sizing: content-box;
-  padding: 6px;
-  border-radius: 6px;
-  background: #e5eefb;
 }

@@ -12,15 +12,12 @@ export function Guidance({ q }: { q: Question }) {
     <>
       {hints.length > 0 && <Hints items={hints} />}
       {(q.solution || q.hasSolution) && (
-        <section aria-label="Resolução do Atlas">
-          <details
-            className="pr-card pr-solution"
-            onToggle={(event) => expand(event.currentTarget.open)}
-          >
+        <section className="pr-card pr-solution" aria-label="Resolução do Atlas">
+          <details onToggle={(event) => expand(event.currentTarget.open)}>
             <summary>
               <h2>
                 <i>
-                  <Icon name="lesson" size={19} />
+                  <Icon name="lesson" size={21} />
                 </i>{" "}
                 Resolução do Atlas
               </h2>

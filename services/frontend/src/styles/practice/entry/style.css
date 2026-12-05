@@ -9,6 +9,7 @@
 @import "~/styles/practice/question/identity.css";
 @import "~/styles/practice/question/reader.css";
 @import "~/styles/practice/document/context.css";
+@import "~/styles/practice/document/source.css";
 @import "~/styles/practice/question/sidebar.css";
 @import "~/styles/practice/question/choices.css";
 @import "~/styles/practice/response/controls.css";
@@ -16,6 +17,7 @@
 @import "~/styles/practice/writing/sections.css";
 @import "~/styles/practice/writing/essay.css";
 @import "~/styles/practice/writing/model.css";
+@import "~/styles/practice/document/comments.css";
 @import "~/styles/practice/mobile/banner.css";
 @import "~/styles/practice/mobile/catalog.css";
 @import "~/styles/practice/mobile/reader.css";

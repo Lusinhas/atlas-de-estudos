@@ -27,7 +27,7 @@ export function Solution({ q }: { q: Question }) {
             Gabarito
           </span>
           <span>
-            {total && `${terms} = `}
+            {total && <span>{`${terms} = `}</span>}
             <b>{total ?? key}</b>
           </span>
         </div>
@@ -46,12 +46,14 @@ export function Solution({ q }: { q: Question }) {
           href={q.solution?.sourceUrl ?? source?.url}
           label={`Fonte da resolução: ${label} (abre em nova aba)`}
         >
-          <Icon name="exam" size={21} />
+          <i>
+            <Icon name="exam" size={18} />
+          </i>
           <span>
             <small>Fonte da resolução</small>
             <strong>{label}</strong>
           </span>
-          <Icon name="arrow" size={15} />
+          <Icon name="arrow" size={16} />
         </Outside>
       </footer>
     </article>
