@@ -1,4 +1,30 @@
 {
-  "$schema": "../services/frontend/node_modules/@biomejs/biome/configuration_schema.json",
-  "extends": ["../services/frontend/biome.json"]
+  "formatter": {
+    "enabled": true,
+    "lineWidth": 88,
+    "indentStyle": "space",
+    "indentWidth": 2
+  },
+  "javascript": {
+    "formatter": {
+      "quoteStyle": "double"
+    }
+  },
+  "files": {
+    "includes": [
+      "**",
+      "!**/dist",
+      "!**/build",
+      "!**/target",
+      "!**/test-results",
+      "!**/bun.lock"
+    ]
+  },
+  "linter": {
+    "rules": {
+      "style": {
+        "useBlockStatements": "error"
+      }
+    }
+  }
 }
