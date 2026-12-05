@@ -1,4 +1,6 @@
 import { createInterface } from "node:readline";
+import { localKey } from "@scripts/identity";
+import { startLocal } from "@scripts/local/host";
 
 import { editor, question } from "~/platform/fixtures";
 import { recovery } from "~/platform/fixtures/recovery";
@@ -14,7 +16,14 @@ try {
   }
 
   const restricted = Bun.env.ATLAS_TEST_RESTRICTED === "1";
-  const server = await fixture(0, true, restricted);
+  let recoveryKey: string | undefined;
+  const server = await fixture(0, true, restricted, async (options) => {
+    if (Bun.env.ATLAS_TEST_PASSWORD_RESET === "1") {
+      recoveryKey = await localKey(options.state);
+    }
+
+    return startLocal(options);
+  });
 
   try {
     const { origin, password } = server;
@@ -22,8 +31,8 @@ try {
       ? await students(server.host, Bun.env.ATLAS_TEST_VERIFY_EMAIL === "1")
       : undefined;
     const reset =
-      student && Bun.env.ATLAS_TEST_PASSWORD_RESET === "1"
-        ? await recovery(server.host, student.email)
+      student && recoveryKey
+        ? await recovery(server.host, student.email, recoveryKey)
         : undefined;
     const frame = JSON.stringify({
       origin,

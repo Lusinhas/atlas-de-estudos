@@ -1,5 +1,6 @@
 mod http;
 mod passkey;
+pub(crate) mod recovery;
 mod store;
 mod totp;
 

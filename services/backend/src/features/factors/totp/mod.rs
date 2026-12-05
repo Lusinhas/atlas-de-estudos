@@ -10,7 +10,7 @@ use crate::transport::response::{Failure, Result};
 
 use super::store::{activate, attempt, consume, save};
 
-#[cfg(all(test, not(target_arch = "wasm32")))]
+pub(super) use code::valid_input;
 pub(super) use login::CLAIM_TICK;
 pub(super) use login::login;
 
@@ -44,7 +44,7 @@ pub(super) async fn finish(
     attempt(db, &student.id).await?;
     let state = consume(db, student, ENROLL, origin).await?;
     let encrypted = state["secret"].as_str().ok_or_else(Failure::denied)?;
-    let tick = verify(env, db, student, encrypted, code).await?;
+    let tick = verify(env, db, &student.id, encrypted, code).await?;
     let write = db.sql(
         "INSERT INTO student_totp(student_id,encrypted_secret,last_tick) VALUES(?,?,?)",
         &[json!(student.id), json!(encrypted), json!(tick)],
@@ -53,14 +53,14 @@ pub(super) async fn finish(
     activate(db, student, vec![write]).await
 }
 
-async fn verify(
+pub(super) async fn verify(
     env: &worker::Env,
     db: &Db,
-    student: &Identity,
+    student: &str,
     encrypted: &str,
     code: &str,
 ) -> Result<u64> {
-    let secret = secret::open(env, &student.id, encrypted)?;
+    let secret = secret::open(env, student, encrypted)?;
     let now = db
         .one("SELECT unixepoch() AS now", &[])
         .await?

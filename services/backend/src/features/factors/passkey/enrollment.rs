@@ -84,7 +84,14 @@ pub(in crate::features::factors) async fn confirm(
     let mut stored = state["stored"].clone();
 
     stored["counter"] = json!(
-        assertion(student, origin, &state["challenge"], credential, &stored).await?
+        assertion(
+            &student.id,
+            origin,
+            &state["challenge"],
+            credential,
+            &stored
+        )
+        .await?
     );
     let id = stored["id"].as_str().ok_or_else(Failure::denied)?;
     let limit = db.guard(

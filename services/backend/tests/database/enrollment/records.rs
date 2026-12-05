@@ -38,7 +38,7 @@ fn disabling_and_reenabling_does_not_restore_revoked_sessions_or_tokens() {
     assert_eq!(count(&db, "student_verifications", "student"), 0);
 }
 
-fn storage() -> Connection {
+pub(super) fn storage() -> Connection {
     let db = Connection::open_in_memory().unwrap();
     db.execute_batch("PRAGMA foreign_keys=ON;").unwrap();
     db.execute_batch(MIGRATION).unwrap();

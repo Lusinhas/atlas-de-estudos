@@ -15,7 +15,7 @@ use crate::transport::request::{field, json_body};
 use crate::transport::response::{Result, reply};
 
 use super::store::{attempt, descriptors, methods, recent, remove};
-pub(super) use origin::Origin;
+pub(crate) use origin::Origin;
 
 pub(crate) fn routes() -> Router<worker::Env> {
     Router::new().nest(

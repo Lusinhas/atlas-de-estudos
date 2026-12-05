@@ -27,7 +27,7 @@ pub(in crate::features::factors) async fn login(
     let encrypted = row["encrypted_secret"]
         .as_str()
         .ok_or_else(Failure::denied)?;
-    let tick = verify(env, db, student, encrypted, code).await?;
+    let tick = verify(env, db, &student.id, encrypted, code).await?;
 
     let used = db
         .one(

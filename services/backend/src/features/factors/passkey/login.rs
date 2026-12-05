@@ -53,8 +53,14 @@ pub(in crate::features::factors) async fn finish(
         .ok_or_else(Failure::denied)?;
     let raw = row["credential"].as_str().ok_or_else(Failure::denied)?;
     let stored: Value = serde_json::from_str(raw).map_err(|_| Failure::denied())?;
-    let counter =
-        assertion(student, origin, &state["challenge"], credential, &stored).await?;
+    let counter = assertion(
+        &student.id,
+        origin,
+        &state["challenge"],
+        credential,
+        &stored,
+    )
+    .await?;
     let used = db
         .one(
             "UPDATE student_passkeys SET credential=json_set(credential,'$.counter',?)

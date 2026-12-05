@@ -29,10 +29,12 @@ pub struct Student {
 }
 
 #[derive(serde::Deserialize)]
+#[serde(rename_all = "camelCase")]
 pub struct Reset {
     pub active: String,
     pub sibling: String,
     pub expired: String,
+    pub totp_secret: String,
 }
 
 impl Site {

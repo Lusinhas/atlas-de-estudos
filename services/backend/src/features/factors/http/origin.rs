@@ -4,13 +4,13 @@ use url::Url;
 use crate::transport::request::header;
 use crate::transport::response::{Failure, Result};
 
-pub(in crate::features::factors) struct Origin {
+pub(crate) struct Origin {
     pub value: String,
     pub rp: String,
 }
 
 impl Origin {
-    pub(super) fn require(req: &Request, env: &worker::Env) -> Result<Self> {
+    pub(crate) fn require(req: &Request, env: &worker::Env) -> Result<Self> {
         let claim = header(req.headers(), "origin");
         let actual = Url::parse(claim).map_err(|_| denied())?;
         let local = env

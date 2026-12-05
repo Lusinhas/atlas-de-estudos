@@ -4,7 +4,6 @@ mod login;
 
 use serde_json::{Value, json};
 
-use crate::features::student::session::Identity;
 use crate::platform::store::Db;
 use crate::transport::response::{Failure, Result};
 
@@ -16,7 +15,7 @@ pub(super) use login::{finish as verify_login, start as start_login};
 
 const MAX_KEYS: usize = 10;
 
-async fn credentials(db: &Db, student_id: &str) -> Result<Vec<Value>> {
+pub(super) async fn credentials(db: &Db, student_id: &str) -> Result<Vec<Value>> {
     db.rows(
         "SELECT id FROM student_passkeys WHERE student_id=? ORDER BY id",
         &[json!(student_id)],
@@ -24,8 +23,8 @@ async fn credentials(db: &Db, student_id: &str) -> Result<Vec<Value>> {
     .await
 }
 
-async fn assertion(
-    student: &Identity,
+pub(super) async fn assertion(
+    student: &str,
     origin: &Origin,
     challenge: &Value,
     credential: &Value,
@@ -38,7 +37,7 @@ async fn assertion(
     run(
         Ceremony::VerifyAssertion,
         json!({
-            "student": student.id, "rp": origin.rp, "origin": origin.value,
+            "student": student, "rp": origin.rp, "origin": origin.value,
             "challenge": challenge, "credential": credential, "stored": stored,
         }),
     )
@@ -47,7 +46,7 @@ async fn assertion(
     .ok_or_else(Failure::denied)
 }
 
-async fn options(origin: &Origin, credentials: Value) -> Result<Value> {
+pub(super) async fn options(origin: &Origin, credentials: Value) -> Result<Value> {
     run(
         Ceremony::GetOptions,
         json!({

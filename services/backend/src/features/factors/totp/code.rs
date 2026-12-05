@@ -25,7 +25,7 @@ pub(super) fn setup(secret: &[u8], account: &str) -> Result<(String, String)> {
 }
 
 pub(super) fn timestep(secret: &[u8], code: &str, now: u64) -> Result<u64> {
-    if code.len() != 6 || !code.bytes().all(|b| b.is_ascii_digit()) {
+    if !valid_input(code) {
         return Err(Failure::input());
     }
 
@@ -39,6 +39,10 @@ pub(super) fn timestep(secret: &[u8], code: &str, now: u64) -> Result<u64> {
         .into_iter()
         .find(|tick| equal(&totp.generate(tick * STEP).to_string(), code))
         .ok_or_else(Failure::denied)
+}
+
+pub(in crate::features::factors) fn valid_input(code: &str) -> bool {
+    code.len() == 6 && code.bytes().all(|byte| byte.is_ascii_digit())
 }
 
 #[cfg(test)]
