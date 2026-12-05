@@ -12,8 +12,11 @@ pub struct Identity {
 
 impl Identity {
     pub fn public(&self) -> Value {
-        json!({"admin":{"id":self.id,"username":self.username},
-            "expiresAt":self.expires,"csrfToken":self.csrf})
+        json!({
+            "admin": { "id": self.id, "username": self.username },
+            "expiresAt": self.expires,
+            "csrfToken": self.csrf
+        })
     }
 
     pub fn audit(

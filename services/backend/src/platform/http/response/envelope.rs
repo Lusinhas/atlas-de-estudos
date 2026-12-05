@@ -36,11 +36,13 @@ pub async fn finish(
                 _ => "INVALID_INPUT",
             };
             let message = "Não foi possível atender à solicitação.";
-            json!({"error":{"code":code,"message":message}})
+            json!({ "error": { "code": code, "message": message } })
         });
+
         if let Some(error) = value.get_mut("error") {
             error["requestId"] = json!(id);
         }
+
         response =
             Response::from_parts(parts, axum::body::Body::from(value.to_string()));
         response
@@ -48,7 +50,9 @@ pub async fn finish(
             .insert("content-type", HeaderValue::from_static("application/json"));
         response.headers_mut().remove("content-length");
     }
+
     let headers = response.headers_mut();
+
     headers.insert("x-request-id", id.parse().unwrap());
     headers
         .entry("cache-control")
@@ -57,5 +61,6 @@ pub async fn finish(
         "x-content-type-options",
         HeaderValue::from_static("nosniff"),
     );
+
     response
 }

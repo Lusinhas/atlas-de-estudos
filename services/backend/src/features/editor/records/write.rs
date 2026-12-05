@@ -30,6 +30,7 @@ async fn save(env: Env, req: Request, target: Option<String>) -> Result<Response
     let admin = authorize(&db, &req, &env).await?;
     let section = read::resource(&req)?;
     let mut data = json_body(req, 96 * 1024).await?;
+
     if let Some(sol) = data.get("solution").cloned() {
         data["solutions"] = if sol.is_null() {
             json!([])
@@ -37,11 +38,13 @@ async fn save(env: Env, req: Request, target: Option<String>) -> Result<Response
             json!([sol])
         };
     }
+
     let existing = target.is_some();
     let id = target
         .or_else(|| data["id"].as_str().map(str::to_owned))
         .unwrap_or_else(|| random(16));
     identifier(&id)?;
+
     let old = if existing {
         Some(read::detail(&db, section, &id).await?)
     } else {
@@ -49,9 +52,12 @@ async fn save(env: Env, req: Request, target: Option<String>) -> Result<Response
     };
     let mut map = fields::values(section, &data, old.as_ref())?;
     review::transcription(section.name, &data, old.as_ref(), &mut map)?;
+
     let mut writes = fields::check_links(&db, &map)?;
+
     if let Some(old) = old {
         writes.push(review::guard(&db, section.name, &id, &old, &data)?);
+
         if !map.is_empty() {
             let set = map
                 .keys()
@@ -59,6 +65,7 @@ async fn save(env: Env, req: Request, target: Option<String>) -> Result<Response
                 .collect::<Vec<_>>()
                 .join(",");
             let mut args = map.into_values().collect::<Vec<_>>();
+
             args.push(json!(id));
             writes.push(db.sql(
                 &format!("UPDATE {} SET {set} WHERE id=?", section.table),
@@ -67,8 +74,10 @@ async fn save(env: Env, req: Request, target: Option<String>) -> Result<Response
         }
     } else {
         map.insert("id".into(), json!(id));
+
         let cols = map.keys().cloned().collect::<Vec<_>>().join(",");
         let placeholders = vec!["?"; map.len()].join(",");
+
         writes.push(db.sql(
             &format!(
                 "INSERT INTO {} ({cols},created_at)
@@ -78,9 +87,11 @@ async fn save(env: Env, req: Request, target: Option<String>) -> Result<Response
             &map.into_values().collect::<Vec<_>>(),
         )?);
     }
+
     if section.name == "questions" {
         writes.extend(children::replace(&db, &id, &data)?);
     }
+
     writes.push(review::bump(&db, section.name, &id)?);
     writes.push(admin.audit(
         &db,
@@ -107,9 +118,11 @@ pub async fn remove(
         review::guard(&db, s.name, &id, &record, &record)?,
         fields::removable(&db, s.name, &id)?,
     ];
+
     if s.name == "assets" {
         writes.extend(media::retire(&db, &id, &record).await?);
     }
+
     if s.name == "questions" {
         for table in ["question_choices", "question_solutions"] {
             writes.push(
@@ -117,6 +130,7 @@ pub async fn remove(
             );
         }
     }
+
     writes.push(db.sql(&format!("DELETE FROM {} WHERE id=?", s.table), &args)?);
     writes.push(db.sql(
         "DELETE FROM editorial_revisions WHERE resource=? AND id=?",
@@ -124,5 +138,6 @@ pub async fn remove(
     )?);
     writes.push(admin.audit(&db, "delete", s.name, &id)?);
     db.commit(writes).await?;
-    Ok(reply(200, json!({"ok":true,"id":id})))
+
+    Ok(reply(200, json!({ "ok": true, "id": id })))
 }

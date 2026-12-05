@@ -7,6 +7,7 @@ pub async fn collect(
 ) -> Result<Vec<Value>, crate::platform::http::Error> {
     let mut ids = BTreeSet::new();
     inspect(doc, &mut ids);
+
     if ids.is_empty() {
         return Ok(Vec::new());
     }
@@ -34,6 +35,7 @@ fn inspect<'a>(value: &'a Value, keys: &mut BTreeSet<&'a str>) {
                 {
                     keys.insert(value);
                 }
+
                 inspect(v, keys);
             }
         }

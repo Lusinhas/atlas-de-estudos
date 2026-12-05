@@ -21,27 +21,34 @@ pub async fn list(db: &Db, id: &str, table: &str, order: &str) -> Result<Value> 
 
 pub fn replace(db: &Db, id: &str, data: &Value) -> Result<Vec<D1PreparedStatement>> {
     let mut changes = vec![];
+
     if let Some(v) = data.get("choices") {
         let choices = v
             .as_array()
             .filter(|a| a.len() <= 30)
             .ok_or_else(Failure::input)?;
+
         changes.push(db.sql(
             "DELETE FROM question_choices WHERE question_id=?",
             &[json!(id)],
         )?);
+
         let mut letters = HashSet::new();
+
         for (i, c) in choices.iter().enumerate() {
             let letter = field(c, "letter", 8)?;
+
             if !letters.insert(letter) || !c["content"].is_array() {
                 return Err(Failure::input());
             }
+
             if !c["assetId"].is_null() {
                 changes.push(db.guard(
                     "SELECT id FROM assets WHERE id=?",
                     &[c["assetId"].clone()],
                 )?);
             }
+
             changes.push(db.sql(
                 "INSERT INTO question_choices
                 (id,question_id,letter,content,asset_id,position) VALUES (?,?,?,?,?,?)",
@@ -56,19 +63,23 @@ pub fn replace(db: &Db, id: &str, data: &Value) -> Result<Vec<D1PreparedStatemen
             )?);
         }
     }
+
     if let Some(v) = data.get("solutions") {
         let list = v
             .as_array()
             .filter(|a| a.len() <= 30)
             .ok_or_else(Failure::input)?;
+
         changes.push(db.sql(
             "DELETE FROM question_solutions WHERE question_id=?",
             &[json!(id)],
         )?);
+
         for sol in list {
             if !sol["steps"].is_array() {
                 return Err(Failure::input());
             }
+
             changes.push(db.sql("INSERT INTO question_solutions (id,question_id,title,
                 steps,why,parts,source_provider,source_url,source_page,author,kind,created_at)
                 VALUES (?,?,?,?,?,?,?,?,?,?,coalesce(?,'editorial'),strftime('%Y-%m-%dT%H:%M:%fZ','now'))",
@@ -77,10 +88,12 @@ pub fn replace(db: &Db, id: &str, data: &Value) -> Result<Vec<D1PreparedStatemen
                 sol["sourceProvider"].clone(),sol["sourceUrl"].clone(),sol["sourcePage"].clone(),
                 sol["author"].clone(),sol["kind"].clone()])?);
         }
+
         changes.push(db.sql(
             "UPDATE questions SET has_solution=? WHERE id=?",
             &[json!(!list.is_empty()), json!(id)],
         )?);
     }
+
     Ok(changes)
 }

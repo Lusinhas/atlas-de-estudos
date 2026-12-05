@@ -4,9 +4,9 @@ use serde_json::{Value, json};
 #[test]
 fn stages_follow_the_course_order_and_keep_unassigned_lessons() {
     let mut stages = [
-        json!({"id":"start","description":"Etapa até Medidas."}),
-        json!({"id":"split","description":"Etapa até Ângulos e razões."}),
-        json!({"id":"finish","description":"Leituras da etapa final"}),
+        json!({ "id": "start", "description": "Etapa até Medidas." }),
+        json!({ "id": "split", "description": "Etapa até Ângulos e razões." }),
+        json!({ "id": "finish", "description": "Leituras da etapa final" }),
     ];
     let mut rows = vec![
         card("medidas", "Medidas", &["start"]),
@@ -15,6 +15,7 @@ fn stages_follow_the_course_order_and_keep_unassigned_lessons() {
         card("infinito", "Infinito", &["finish"]),
         card("anexo", "Anexo", &[]),
     ];
+
     rows[4]["sequence"] = Value::Null;
 
     let rest = arrange(&mut stages, rows);
@@ -26,6 +27,7 @@ fn stages_follow_the_course_order_and_keep_unassigned_lessons() {
             .map(|lesson| lesson["title"].as_str().unwrap().to_owned())
             .collect()
     };
+
     assert_eq!(titles(&stages[0]), ["Medidas"]);
     assert_eq!(titles(&stages[1]), ["Ângulos no plano", "Razões"]);
     assert_eq!(titles(&stages[2]), ["Infinito"]);
@@ -36,6 +38,11 @@ fn stages_follow_the_course_order_and_keep_unassigned_lessons() {
 }
 
 fn card(slug: &str, title: &str, stages: &[&str]) -> Value {
-    json!({"urlSlug":slug, "title":title, "sequence":0,
-        "module":{"id":"module"}, "stageIds":stages})
+    json!({
+        "urlSlug": slug,
+        "title": title,
+        "sequence": 0,
+        "module": { "id": "module" },
+        "stageIds": stages
+    })
 }

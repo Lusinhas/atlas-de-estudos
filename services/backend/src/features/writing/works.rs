@@ -57,9 +57,11 @@ pub async fn read(
         if crate::platform::store::field(&mut value, "visible") != 1 {
             return Err(crate::platform::http::Error::pending());
         }
+
         let assets = crate::features::media::collect(&db, &value).await?;
-        value = json!({"essay":value,"assets":assets});
+        value = json!({ "essay": value, "assets": assets });
     }
+
     Ok(Json(value))
 }
 
@@ -72,9 +74,14 @@ pub async fn library(State(env): State<Env>) -> Reply {
     let prompts = db
         .one("SELECT count(*) n FROM atlas_essay WHERE _visible", &[])
         .await?;
-    Ok(Json(
-        json!({"counts":{"models":models["total"],"prompts":prompts["n"],
-        "repertoires":reps["total"]},
-        "recentModels":models["items"],"recentRepertoires":reps["items"]}),
-    ))
+
+    Ok(Json(json!({
+        "counts": {
+            "models": models["total"],
+            "prompts": prompts["n"],
+            "repertoires": reps["total"]
+        },
+        "recentModels": models["items"],
+        "recentRepertoires": reps["items"]
+    })))
 }

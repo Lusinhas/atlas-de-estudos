@@ -24,10 +24,13 @@ pub async fn upload(State(env): State<worker::Env>, req: Request) -> Result<Resp
         .get_field("key")
         .unwrap_or_else(|| format!("media/{}.{}", random(16), ext));
     source::public_key(&key)?;
+
     let alt = form.get_field("alt").unwrap_or_default();
+
     if alt.len() > 4000 {
         return Err(Failure::input());
     }
+
     let location = reserve(&db, &key).await?;
     let size = bytes.len();
     let checksum = Sha256::digest(&bytes).to_vec();
@@ -36,6 +39,7 @@ pub async fn upload(State(env): State<worker::Env>, req: Request) -> Result<Resp
         .sha256(checksum)
         .execute()
         .await?;
+
     let id = random(16);
     let args = [
         json!(id),
@@ -59,6 +63,7 @@ pub async fn upload(State(env): State<worker::Env>, req: Request) -> Result<Resp
         "SELECT 1 FROM asset_uploads WHERE location=? AND abandoned=0",
         &[json!(location)],
     )?;
+
     db.commit(vec![
         claim,
         save,
@@ -66,9 +71,19 @@ pub async fn upload(State(env): State<worker::Env>, req: Request) -> Result<Resp
         admin.audit(&db, "upload", "assets", &id)?,
     ])
     .await?;
+
     Ok(reply(
         201,
-        json!({"id":id,"item":{"id":id,"key":key,"mime":mime,"bytes":size,
-        "alt":alt,"url":format!("/api/assets/{key}")}}),
+        json!({
+            "id": id,
+            "item": {
+                "id": id,
+                "key": key,
+                "mime": mime,
+                "bytes": size,
+                "alt": alt,
+                "url": format!("/api/assets/{key}")
+            }
+        }),
     ))
 }

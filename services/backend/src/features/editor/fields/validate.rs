@@ -10,6 +10,7 @@ pub fn values(
 ) -> Result<BTreeMap<String, Value>> {
     let obj = data.as_object().ok_or_else(Failure::input)?;
     let mut map = BTreeMap::new();
+
     for column in s.columns.split_whitespace() {
         let Some(value) = obj.get(&camel(column)) else {
             continue;
@@ -17,24 +18,29 @@ pub fn values(
         validate(column, value, s)?;
         map.insert(column.to_string(), value.clone());
     }
+
     if old.is_none() {
         for column in s.required.split_whitespace() {
             if !map.contains_key(column) {
                 return Err(Failure::input());
             }
         }
+
         for (col, default) in [("metadata", json!({})), ("context", json!([]))] {
             if s.columns.split_whitespace().any(|c| c == col) {
                 map.entry(col.to_string()).or_insert(default);
             }
         }
     }
+
     if let Some(v) = map.get("statement") {
         map.insert("statement_text".into(), json!(flatten(v)));
     }
+
     if let Some(v) = map.get("content") {
         map.insert("search_text".into(), json!(flatten(v)));
     }
+
     Ok(map)
 }
 
@@ -42,6 +48,7 @@ fn validate(col: &str, value: &Value, s: Section) -> Result<()> {
     if value.is_null() && !s.required.split_whitespace().any(|c| c == col) {
         return Ok(());
     }
+
     let valid = match col {
         "year" => value.as_u64().is_some_and(|n| (1800..=2500).contains(&n)),
         "number" => value.as_u64().is_some_and(|n| n > 0 && n <= 100000),
@@ -69,5 +76,6 @@ fn validate(col: &str, value: &Value, s: Section) -> Result<()> {
                     || !v.trim().is_empty())
         }),
     };
+
     if valid { Ok(()) } else { Err(Failure::input()) }
 }

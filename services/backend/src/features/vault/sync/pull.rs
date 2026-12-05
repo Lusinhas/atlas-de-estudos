@@ -13,6 +13,7 @@ pub async fn handle(State(env): State<worker::Env>, req: Request) -> Result<Resp
     let id = query(req.uri(), "vaultId").ok_or_else(Failure::input)?;
     let db = Db::open(&env)?;
     super::super::device::access(&db, req.headers(), &id).await?;
+
     let limit = page(req.uri(), "limit", 100, 1000)?.min(100);
     let [time, record, collection] = cursor(query(req.uri(), "cursor"))?;
     let args = [
@@ -40,14 +41,20 @@ pub async fn handle(State(env): State<worker::Env>, req: Request) -> Result<Resp
         .first()
         .and_then(|r| r["available"].as_u64())
         .unwrap_or(0);
+
     for item in &mut rows {
         item.as_object_mut().unwrap().remove("available");
     }
+
     let next = rows.last().map(encode);
+
     Ok(reply(
         200,
-        json!({"hasMore":available>rows.len() as u64,
-        "nextCursor":next,"records":rows}),
+        json!({
+            "hasMore": available > rows.len() as u64,
+            "nextCursor": next,
+            "records": rows
+        }),
     ))
 }
 
@@ -61,9 +68,11 @@ pub(crate) fn cursor(encoded: Option<String>) -> Result<[String; 3]> {
     let Some(s) = encoded.filter(|s| !s.is_empty()) else {
         return Ok(Default::default());
     };
+
     if s.len() > 2048 {
         return Err(Failure::input());
     }
+
     let raw = URL_SAFE_NO_PAD.decode(s).map_err(|_| Failure::input())?;
     serde_json::from_slice(&raw).map_err(|_| Failure::input())
 }

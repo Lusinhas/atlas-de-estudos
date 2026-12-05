@@ -19,6 +19,7 @@ impl Store {
             .iter()
             .map(|s| worker::wasm_bindgen::JsValue::from_str(s))
             .collect();
+
         Ok(self.0.prepare(sql).bind(&bindings)?)
     }
 
@@ -40,14 +41,18 @@ impl Store {
         commands: [(&str, &[&str]); N],
     ) -> Result<[Vec<Value>; N], Error> {
         let mut statements = Vec::with_capacity(N);
+
         for (sql, bindings) in commands {
             statements.push(self.prepare(sql, bindings)?);
         }
+
         let results = self.0.batch(statements).await?;
         let mut rows: [Vec<Value>; N] = std::array::from_fn(|_| Vec::new());
+
         for (page, result) in rows.iter_mut().zip(results) {
             *page = result.results::<Value>()?.into_iter().map(decode).collect();
         }
+
         Ok(rows)
     }
 
@@ -67,7 +72,12 @@ impl Store {
         let args = filter.bindings();
 
         let [counts, items] = self.batch([(&count, &args), (&sql, &args)]).await?;
-        Ok(serde_json::json!({"items":items,"total":counts[0]["n"],
-            "page":page,"pageSize":size}))
+
+        Ok(serde_json::json!({
+            "items": items,
+            "total": counts[0]["n"],
+            "page": page,
+            "pageSize": size
+        }))
     }
 }

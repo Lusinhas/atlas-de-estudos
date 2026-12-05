@@ -52,6 +52,7 @@ async fn load(
         ])
         .await?;
     let mut q = rows.into_iter().next().ok_or_else(Error::missing)?;
+
     if crate::platform::store::field(&mut q, "visible") != 1 {
         return Err(Error::pending());
     }
@@ -64,7 +65,9 @@ async fn load(
         .cloned()
         .unwrap_or_default()
         .into();
+
     let assets = crate::features::media::collect(db, &q).await?;
+
     for choice in q["choices"].as_array_mut().unwrap() {
         choice["asset"] = assets
             .iter()
@@ -72,6 +75,8 @@ async fn load(
             .cloned()
             .unwrap_or_default();
     }
+
     q["assets"] = assets.into();
+
     Ok(q)
 }

@@ -39,5 +39,6 @@ pub fn statements(db: &Db, id: &str, r: &Value) -> Result<[D1PreparedStatement; 
         "SELECT {FIELDS} FROM vault_records WHERE vault_id=?
         AND collection=? AND record_id=?"
     );
+
     Ok([db.sql(sql, &args)?, db.sql(&query, &args[..3])?])
 }

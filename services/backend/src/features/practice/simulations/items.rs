@@ -24,12 +24,14 @@ pub async fn draw(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
     let mut filter = crate::platform::store::Filter::default();
     filter.options(&p, "institution", "_board");
     filter.options(&p, "subject", "subjectSlug");
+
     let sql = format!(
         "SELECT * FROM atlas_simulation WHERE {} ORDER BY random() LIMIT {count}",
         filter.condition()
     );
+
     Ok(Json(
-        json!({"items":db.rows(&sql,&filter.bindings()).await?}),
+        json!({ "items": db.rows(&sql,&filter.bindings()).await? }),
     ))
 }
 
@@ -41,6 +43,7 @@ pub async fn read(State(env): State<Env>, Path(id): Path<String>) -> Reply {
         .await?;
     let detail = crate::features::bank::questions::graded(&db, &id).await?;
     let mut result = object(&detail, &["id", "statement", "context", "assets"]);
+
     result["revision"] = version["revision"].clone();
     result["choices"] = json!(
         detail["choices"]
@@ -50,5 +53,6 @@ pub async fn read(State(env): State<Env>, Path(id): Path<String>) -> Reply {
             .map(|c| object(c, &["letter", "content", "assetId"]))
             .collect::<Vec<_>>()
     );
+
     Ok(Json(result))
 }

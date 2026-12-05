@@ -53,7 +53,7 @@ impl From<worker::Error> for Failure {
 
 impl IntoResponse for Failure {
     fn into_response(self) -> Response {
-        let body = json!({"error":{"code":self.1,"message":self.2}});
+        let body = json!({ "error": { "code": self.1, "message": self.2 } });
         reply(self.0, body)
     }
 }

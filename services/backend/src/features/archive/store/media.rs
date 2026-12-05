@@ -17,9 +17,11 @@ pub async fn stage(
     bytes: Vec<u8>,
 ) -> Result<Vec<D1PreparedStatement>> {
     let key = public_key(field(row, "key", 512)?)?;
+
     if row["bytes"].as_u64() != Some(bytes.len() as u64) {
         return Err(Failure::input());
     }
+
     let physical = reserve(db, key).await?;
     let digest = Sha256::digest(&bytes).to_vec();
     env.bucket("MEDIA")?
@@ -27,11 +29,13 @@ pub async fn stage(
         .sha256(digest)
         .execute()
         .await?;
+
     let mut writes = vec![db.guard(
         "SELECT 1 FROM asset_uploads WHERE location=?
         AND abandoned=0",
         &[json!(physical)],
     )?];
+
     if let Some(old) = db
         .one(
             "SELECT key,coalesce(object_key,key) AS physical FROM assets WHERE id=?",
@@ -56,10 +60,12 @@ pub async fn stage(
             &[row["id"].clone()],
         )?);
     }
+
     writes.extend(upsert(db, table, row, Some(&physical))?);
     writes.push(db.sql(
         "DELETE FROM asset_uploads WHERE location=?",
         &[json!(physical)],
     )?);
+
     Ok(writes)
 }

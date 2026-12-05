@@ -7,6 +7,7 @@ pub fn decode(row: Value) -> Value {
     for (name, value) in map {
         if let Some(key) = name.strip_prefix('@') {
             let parsed = value.as_str().and_then(|s| serde_json::from_str(s).ok());
+
             result.insert(key.into(), parsed.unwrap_or(Value::Null));
         } else if let Some(key) = name.strip_prefix('#') {
             result.insert(key.into(), Value::Bool(value.as_i64().unwrap_or(0) != 0));
@@ -14,6 +15,7 @@ pub fn decode(row: Value) -> Value {
             result.insert(name, value);
         }
     }
+
     Value::Object(result)
 }
 

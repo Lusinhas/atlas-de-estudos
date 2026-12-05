@@ -10,6 +10,7 @@ pub async fn grade(
 ) -> crate::platform::http::Reply {
     let answers = body["answers"].as_array().ok_or_else(invalid)?;
     validate(answers)?;
+
     let ids: Vec<_> = answers.iter().map(|a| text(a, "id")).collect();
     let db = crate::platform::store::Store::open(&env)?;
     let rows = db
@@ -19,18 +20,22 @@ pub async fn grade(
             &[&json!(ids).to_string()],
         )
         .await?;
+
     Ok(Json(score(answers, &rows)))
 }
 
 fn validate(answers: &[Value]) -> Result<(), Error> {
     let mut ids = std::collections::BTreeSet::new();
+
     if !(1..=60).contains(&answers.len()) {
         return Err(invalid());
     }
+
     for a in answers {
         let id = text(a, "id");
         let rev = text(a, "revision");
         let choice = a.get("choice").ok_or_else(invalid)?;
+
         if id.is_empty()
             || id.len() > 160
             || rev.is_empty()
@@ -44,12 +49,19 @@ fn validate(answers: &[Value]) -> Result<(), Error> {
             return Err(invalid());
         }
     }
+
     Ok(())
 }
 
 pub fn score(answers: &[Value], source: &[Value]) -> Value {
-    let mut result = json!({"correct":0,"incorrect":0,"omitted":0,"changed":0});
+    let mut result = json!({
+        "correct": 0,
+        "incorrect": 0,
+        "omitted": 0,
+        "changed": 0
+    });
     let mut items = Vec::new();
+
     for a in answers {
         let record = source
             .iter()
@@ -61,11 +73,18 @@ pub fn score(answers: &[Value], source: &[Value]) -> Value {
             Some(key) if *key == a["choice"] => "correct",
             Some(_) => "incorrect",
         };
+
         result[status] = json!(result[status].as_u64().unwrap() + 1);
-        items.push(json!({"id":a["id"],"choice":a["choice"],
-             "answer":expected,"status":status}));
+        items.push(json!({
+            "id": a["id"],
+            "choice": a["choice"],
+            "answer": expected,
+            "status": status
+        }));
     }
+
     result["items"] = items.into();
+
     result
 }
 

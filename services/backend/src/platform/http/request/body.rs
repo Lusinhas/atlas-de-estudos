@@ -28,6 +28,7 @@ pub fn identifier(s: &str) -> Result<&str> {
     if s.is_empty() || s.len() > 256 || s.chars().any(char::is_control) {
         return Err(Failure::input());
     }
+
     Ok(s)
 }
 

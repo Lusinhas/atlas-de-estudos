@@ -21,6 +21,7 @@ impl Site {
         let settings: Settings =
             serde_json::from_str(frame).expect("receive the fixture configuration");
         let origin = url::Url::parse(&settings.origin).expect("valid fixture origin");
+
         assert_eq!(origin.scheme(), "http");
         assert_eq!(origin.host_str(), Some("127.0.0.1"));
         let agent = Agent::config_builder()
@@ -36,6 +37,7 @@ impl Site {
 
     pub fn get(&self, path: &str, headers: &[(&str, &str)]) -> Response {
         let request = Request::get(format!("{}{path}", self.settings.origin));
+
         self.send(request, headers, ())
     }
 
@@ -52,6 +54,7 @@ impl Site {
             .header("origin", &self.settings.origin)
             .header("content-type", "application/json");
         let body = serde_json::to_vec(&value).expect("serialize request body");
+
         self.send(request, headers, body)
     }
 
@@ -64,6 +67,7 @@ impl Site {
         for &(name, value) in headers {
             request = request.header(name, value);
         }
+
         let request = request.body(body).expect("valid HTTP request");
         self.agent.run(request).expect("local HTTP transport")
     }

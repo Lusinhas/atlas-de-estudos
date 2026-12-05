@@ -13,6 +13,7 @@ pub fn public_key(key: &str) -> Result<&str> {
     {
         return Err(Failure::input());
     }
+
     Ok(key)
 }
 

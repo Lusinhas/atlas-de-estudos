@@ -20,6 +20,7 @@ impl Package {
         let receipt =
             serde_json::to_vec(&self.manifest).map_err(|_| Failure::input())?;
         member(&mut tar, "manifest.json", &receipt)?;
+
         let path = self
             .manifest
             .files
@@ -27,9 +28,11 @@ impl Package {
             .next()
             .ok_or_else(Failure::input)?;
         member(&mut tar, path, &self.rows)?;
+
         for (path, data) in self.media {
             member(&mut tar, &path, &data)?;
         }
+
         tar.into_inner()
             .and_then(|gz| gz.finish())
             .map_err(|_| Failure::input())

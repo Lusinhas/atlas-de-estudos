@@ -46,7 +46,7 @@ impl axum::response::IntoResponse for Error {
     fn into_response(self) -> axum::response::Response {
         (
             self.0,
-            Json(serde_json::json!({"error":{"code":self.1,"message":self.2}})),
+            Json(serde_json::json!({ "error": { "code": self.1, "message": self.2 } })),
         )
             .into_response()
     }

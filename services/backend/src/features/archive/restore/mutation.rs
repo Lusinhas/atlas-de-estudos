@@ -15,9 +15,11 @@ pub fn upsert(
         .split_whitespace()
         .filter(|c| row.get(c).is_some())
         .collect::<Vec<_>>();
+
     if location.is_some() {
         cols.push("object_key");
     }
+
     let value = |c: &str| {
         if c == "object_key" {
             json!(location)
@@ -37,6 +39,7 @@ pub fn upsert(
         .filter(|c| !keys.contains(c))
         .copied()
         .collect::<Vec<_>>();
+
     if !updates.is_empty() {
         let fields = updates
             .iter()
@@ -48,11 +51,13 @@ pub fn upsert(
             .chain(keys.iter())
             .map(|c| value(c))
             .collect::<Vec<_>>();
+
         writes.push(db.sql(
             &format!("UPDATE {} SET {fields} WHERE {condition}", t.name),
             &args,
         )?);
     }
+
     let args = cols
         .iter()
         .chain(keys.iter())
@@ -60,6 +65,7 @@ pub fn upsert(
         .collect::<Vec<_>>();
     let params = vec!["?"; cols.len()].join(",");
     let names = cols.join(",");
+
     writes.push(db.sql(
         &format!(
             "INSERT INTO {} ({names}) SELECT {params} WHERE NOT
@@ -68,5 +74,6 @@ pub fn upsert(
         ),
         &args,
     )?);
+
     Ok(writes)
 }

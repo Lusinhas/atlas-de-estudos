@@ -17,6 +17,7 @@ pub fn resource(req: &Request) -> Result<Section> {
 pub async fn list(State(env): State<Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
     authorize(&db, &req, &env).await?;
+
     let s = resource(&req)?;
     let page_no = page(req.uri(), "page", 1, 10000)?;
     let limit = page(req.uri(), "pageSize", 25, 100)?;
@@ -41,10 +42,16 @@ pub async fn list(State(env): State<Env>, req: Request) -> Result<Response> {
             &[json!(s.name),json!(search), json!(limit), json!((page_no - 1) * limit)],
         )
         .await?;
+
     Ok(reply(
         200,
-        json!({"items":items.iter().map(decode).collect::<Vec<_>>(),
-        "total":total,"page":page_no,"pageSize":limit,"pageCount":total.div_ceil(limit as u64)}),
+        json!({
+            "items": items.iter().map(decode).collect::<Vec<_>>(),
+            "total": total,
+            "page": page_no,
+            "pageSize": limit,
+            "pageCount": total.div_ceil(limit as u64)
+        }),
     ))
 }
 
@@ -62,7 +69,9 @@ pub async fn item(
 pub async fn respond(db: &Db, s: Section, id: &str, status: u16) -> Result<Response> {
     let item = detail(db, s, id).await?;
     let mut result = item.clone();
+
     result["item"] = item;
+
     Ok(reply(status, result))
 }
 
@@ -77,10 +86,12 @@ pub async fn detail(db: &Db, s: Section, id: &str) -> Result<Value> {
             .await?
             .ok_or_else(Failure::missing)?,
     );
+
     if row["revision"].is_null() {
         row["revision"] =
             json!(crate::platform::crypto::hash(row.to_string().as_bytes()));
     }
+
     if s.name == "questions" {
         row["choices"] =
             super::children::list(db, id, "question_choices", "position,letter")
@@ -93,5 +104,6 @@ pub async fn detail(db: &Db, s: Section, id: &str) -> Result<Value> {
             .as_array()
             .map_or(json!([]), |a| json!(a));
     }
+
     Ok(row)
 }

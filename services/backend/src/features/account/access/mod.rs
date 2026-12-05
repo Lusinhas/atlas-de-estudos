@@ -11,9 +11,11 @@ use serde_json::json;
 
 pub async fn authorize(db: &Db, req: &Request, env: &worker::Env) -> Result<Identity> {
     let token = cookie(req, "atlas_admin_session");
+
     if token.is_empty() {
         return Err(Failure::denied());
     }
+
     let row = db
         .one(
             "SELECT s.id,s.admin_id,s.expires_at,s.csrf_hash,u.username
@@ -27,8 +29,10 @@ pub async fn authorize(db: &Db, req: &Request, env: &worker::Env) -> Result<Iden
     let csrf = cookie(req, "atlas_admin_csrf");
     let digest = row["csrf_hash"].as_str().unwrap_or("");
     let valid = equal(&hash(csrf.as_bytes()), digest);
+
     if req.method() != "GET" && req.method() != "HEAD" {
         origin::require(req, env)?;
+
         if !equal(
             &hash(header(req.headers(), "x-csrf-token").as_bytes()),
             digest,
@@ -40,6 +44,7 @@ pub async fn authorize(db: &Db, req: &Request, env: &worker::Env) -> Result<Iden
             ));
         }
     }
+
     Ok(Identity {
         id: row["admin_id"].clone(),
         session: row["id"].as_str().unwrap().into(),

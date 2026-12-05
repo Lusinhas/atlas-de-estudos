@@ -3,6 +3,7 @@ use serde_json::{Map, Value};
 pub fn camel(s: &str) -> String {
     let mut result = String::new();
     let mut upper = false;
+
     for c in s.chars() {
         if c == '_' {
             upper = true;
@@ -13,16 +14,19 @@ pub fn camel(s: &str) -> String {
             result.push(c);
         }
     }
+
     result
 }
 
 pub fn decode(row: &Value) -> Value {
     let mut map = Map::new();
+
     if let Some(fields) = row.as_object() {
         for (k, v) in fields {
             if ["object_key", "bucket"].contains(&k.as_str()) {
                 continue;
             }
+
             let val = match k.as_str() {
                 "content" | "context" | "statement" | "metadata" | "steps"
                 | "parts" => v
@@ -31,12 +35,15 @@ pub fn decode(row: &Value) -> Value {
                     .unwrap_or_else(|| v.clone()),
                 _ => v.clone(),
             };
+
             map.insert(camel(k), val);
         }
     }
+
     if let Some(key) = map.get("key").and_then(Value::as_str) {
         map.insert("url".into(), Value::String(format!("/api/assets/{key}")));
     }
+
     Value::Object(map)
 }
 

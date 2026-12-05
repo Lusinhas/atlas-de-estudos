@@ -39,11 +39,15 @@ pub async fn health(State(env): State<Env>) -> axum::response::Response {
     };
     (
         status,
-        Json(
-            json!({"status":if ok {"ok"} else {"degraded"},"version":"1","time":now(),
-        "services":{"database":if database {"up"} else {"down"},
-        "storage":if storage {"configured"} else {"missing"}}}),
-        ),
+        Json(json!({
+            "status": if ok {"ok"} else {"degraded"},
+            "version": "1",
+            "time": now(),
+            "services": {
+                "database": if database {"up"} else {"down"},
+                "storage": if storage {"configured"} else {"missing"}
+            }
+        })),
     )
         .into_response()
 }
@@ -53,16 +57,20 @@ pub async fn search(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
     let db = Store::open(&env)?;
     let p = Params::new(raw.as_deref());
     let search = p.one("search").unwrap_or("").trim();
+
     if !(2..=160).contains(&search.chars().count()) {
         return Err(crate::platform::http::Error::input());
     }
+
     let page = (1, p.number("limit", 12, 20).unwrap_or(12));
-    Ok(Json(
-        json!({"query":search,"questions":cards::list(&db,&p,page).await?["items"],
-        "lessons":lessons::list(&db,&p,page,false).await?["items"],
-        "strategies":lessons::list(&db,&p,page,true).await?["items"],
-        "essays":Collection::Essays.list(&db,&p,page).await?["items"]}),
-    ))
+
+    Ok(Json(json!({
+        "query": search,
+        "questions": cards::list(&db,&p,page).await?["items"],
+        "lessons": lessons::list(&db,&p,page,false).await?["items"],
+        "strategies": lessons::list(&db,&p,page,true).await?["items"],
+        "essays": Collection::Essays.list(&db,&p,page).await?["items"]
+    })))
 }
 
 #[send]
@@ -75,13 +83,21 @@ pub async fn dashboard(State(env): State<Env>) -> Reply {
     let lessons = lessons::list(&db, &p, (1, 6), false).await?;
     let tracks = tracks::all(&db).await?;
     let first = |v: &serde_json::Value| v["items"].get(0).cloned();
-    Ok(Json(
-        json!({"counts":catalog::totals(&db).await?,"generatedAt":now(),
-        "areas":catalog::areas(&db).await?,"recentEssays":essays["items"],
-        "recentLessons":lessons["items"],"recentQuestions":questions["items"],
-        "upcomingExams":exams["items"],"trainingTracks":tracks,"dailyPlan":{
-            "essay":first(&essays),"lesson":first(&lessons),
-            "questions":questions["items"],
-            "training":tracks.first()}}),
-    ))
+
+    Ok(Json(json!({
+        "counts": catalog::totals(&db).await?,
+        "generatedAt": now(),
+        "areas": catalog::areas(&db).await?,
+        "recentEssays": essays["items"],
+        "recentLessons": lessons["items"],
+        "recentQuestions": questions["items"],
+        "upcomingExams": exams["items"],
+        "trainingTracks": tracks,
+        "dailyPlan": {
+            "essay": first(&essays),
+            "lesson": first(&lessons),
+            "questions": questions["items"],
+            "training": tracks.first()
+        }
+    })))
 }

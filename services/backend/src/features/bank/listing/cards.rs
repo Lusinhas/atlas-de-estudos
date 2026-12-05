@@ -3,6 +3,7 @@ use crate::platform::{http::params::Params, store::Filter};
 pub fn selection(p: &Params) -> Filter {
     let mut f = Filter::default();
     f.require("_visible");
+
     for (key, column) in [
         ("institutions", "_board"),
         ("years", "CAST(_year AS TEXT)"),
@@ -13,8 +14,11 @@ pub fn selection(p: &Params) -> Filter {
     ] {
         f.options(p, key, column);
     }
+
     let mut subjects = p.values("subjects");
+
     subjects.extend(p.values("subject"));
+
     if !subjects.is_empty() {
         f.bind(
             "EXISTS (SELECT 1 FROM json_each(?) WHERE value IN (_topic,_subject))",
@@ -25,7 +29,9 @@ pub fn selection(p: &Params) -> Filter {
     if p.one("hasSolution") == Some("true") {
         f.require("\"#hasSolution\"");
     }
+
     f.full_text(p, "questions");
+
     f
 }
 

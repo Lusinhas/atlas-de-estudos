@@ -7,6 +7,7 @@ mod host;
 fn local_workers_serve_the_public_catalog_and_protect_editorial_updates() {
     let (fixture, site) = host::Fixture::start();
     contracts::catalog(&site);
+
     let session = contracts::login(&site);
     contracts::edit(&site, &session);
     fixture.finish();

@@ -13,6 +13,7 @@ use crate::platform::store::Db;
 #[worker::send]
 pub async fn login(State(env): State<Env>, req: Request) -> Result<Response> {
     access::origin::require(&req, &env)?;
+
     let db = Db::open(&env)?;
     let ip = hash(header(req.headers(), "cf-connecting-ip").as_bytes());
     let (parts, body) = req.into_parts();
@@ -25,6 +26,7 @@ pub async fn login(State(env): State<Env>, req: Request) -> Result<Response> {
         &format!("user:{}", hash(username.to_lowercase().as_bytes())),
     )
     .await?;
+
     let user = db
         .one(
             "SELECT id,username,password_hash FROM admin_users
@@ -34,9 +36,11 @@ pub async fn login(State(env): State<Env>, req: Request) -> Result<Response> {
         .await?
         .ok_or_else(Failure::denied)?;
     let old = user["password_hash"].as_str().unwrap_or_default();
+
     if !credentials::verify(password, old) {
         return Err(Failure::denied());
     }
+
     let request = Request::from_parts(parts, axum::body::Body::empty());
     session::issue(&db, &request, &user, None).await
 }
@@ -55,9 +59,11 @@ pub async fn password(State(env): State<Env>, req: Request) -> Result<Response> 
         .await?
         .ok_or_else(Failure::denied)?;
     let current = field(&data, "currentPassword", 512)?;
+
     if !credentials::verify(current, user["password_hash"].as_str().unwrap_or("")) {
         return Err(Failure::denied());
     }
+
     let replacement = credentials::encode(field(&data, "newPassword", 512)?)?;
     let request = Request::from_parts(parts, axum::body::Body::empty());
     session::issue(&db, &request, &user, Some(replacement)).await
@@ -68,6 +74,7 @@ async fn rate(db: &Db, actor: &str) -> Result<()> {
         VALUES (?,unixepoch()/600,1) ON CONFLICT(actor) DO UPDATE SET
         attempts=CASE WHEN window_start=excluded.window_start THEN attempts+1 ELSE 1 END,
         window_start=excluded.window_start RETURNING attempts";
+
     if db
         .one(sql, &[json!(actor)])
         .await?
@@ -79,5 +86,6 @@ async fn rate(db: &Db, actor: &str) -> Result<()> {
             "Aguarde antes de tentar novamente.",
         ));
     }
+
     Ok(())
 }

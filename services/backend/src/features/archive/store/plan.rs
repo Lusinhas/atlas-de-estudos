@@ -11,9 +11,11 @@ use serde_json::{Value, json};
 pub async fn plan(State(env): State<worker::Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
     authorize(&db, &req, &env).await?;
+
     let revision = revision(&db).await?;
     let names = query(req.uri(), "types");
     let selected = names.as_deref().map(|s| s.split(',').collect::<Vec<_>>());
+
     if selected.as_ref().is_some_and(|v| {
         v.iter().any(|n| {
             !TABLES
@@ -23,7 +25,9 @@ pub async fn plan(State(env): State<worker::Env>, req: Request) -> Result<Respon
     }) {
         return Err(Failure::input());
     }
+
     let mut parts = vec![];
+
     for &t in TABLES.iter().filter(|t| t.independent()) {
         if selected
             .as_ref()
@@ -32,15 +36,25 @@ pub async fn plan(State(env): State<worker::Env>, req: Request) -> Result<Respon
             parts.extend(partition(&db, t, &revision, parts.len() + 1).await?);
         }
     }
+
     let mut totals = std::collections::BTreeMap::<String, u64>::new();
+
     for part in &parts {
         let section = part["section"].as_str().unwrap().to_string();
         *totals.entry(section).or_default() += part["count"].as_u64().unwrap();
     }
+
     verify(&db, &revision).await?;
+
     Ok(reply(
         200,
-        json!({"format":"atlas-package","version":1,"revision":revision,"parts":parts,"totals":totals}),
+        json!({
+            "format": "atlas-package",
+            "version": 1,
+            "revision": revision,
+            "parts": parts,
+            "totals": totals
+        }),
     ))
 }
 
@@ -61,15 +75,19 @@ async fn partition(
     let mut offset = 0;
     let mut part = Part::new(offset);
     let mut parts = vec![];
+
     loop {
         let rows = db.rows(&sql, &[json!(offset)]).await?;
+
         for row in &rows {
             let size = row["size"].as_u64().unwrap_or_default() as usize;
             let media = row["media"].as_u64().map(|n| n as usize);
             let bytes = size + media.unwrap_or(0);
+
             if bytes > 23 * 1024 * 1024 {
                 return Err(Failure::large());
             }
+
             if part.count > 0
                 && (part.count >= 64
                     || part.json_bytes + part.media_bytes + bytes > 8 * 1024 * 1024)
@@ -77,16 +95,20 @@ async fn partition(
                 parts.push(part.describe(t, revision, number + parts.len()));
                 part = Part::new(offset);
             }
+
             part.add(size, media);
             offset += 1;
         }
+
         if rows.len() < 4096 {
             break;
         }
     }
+
     if part.count > 0 {
         parts.push(part.describe(t, revision, number + parts.len()));
     }
+
     Ok(parts)
 }
 
@@ -98,6 +120,7 @@ pub async fn revision(db: &Db) -> Result<String> {
         )
         .await?
         .ok_or_else(Failure::conflict)?;
+
     Ok(row["rev"].as_str().unwrap_or("").to_owned())
 }
 
@@ -109,5 +132,6 @@ pub async fn verify(db: &Db, expected: &str) -> Result<()> {
             "O acervo mudou. Prepare a exportação novamente.",
         ));
     }
+
     Ok(())
 }

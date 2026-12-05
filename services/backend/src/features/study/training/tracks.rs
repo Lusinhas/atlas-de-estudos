@@ -17,7 +17,7 @@ pub async fn all(db: &Store) -> Result<Vec<Value>, crate::platform::http::Error>
 
 #[send]
 pub async fn browse(State(env): State<Env>) -> Reply {
-    Ok(Json(json!({"items":all(&Store::open(&env)?).await?})))
+    Ok(Json(json!({ "items": all(&Store::open(&env)?).await? })))
 }
 
 #[send]
@@ -65,7 +65,8 @@ pub async fn read(State(env): State<Env>, Path(id): Path<String>) -> Reply {
         )
         .into();
     }
-    Ok(Json(json!({"track":track,"stages":stages})))
+
+    Ok(Json(json!({ "track": track, "stages": stages })))
 }
 
 #[send]
@@ -86,5 +87,6 @@ pub async fn surprise(State(env): State<Env>, Path(course): Path<String>) -> Rep
             &[&course],
         )
         .await?;
-    Ok(Json(json!({"items":items})))
+
+    Ok(Json(json!({ "items": items })))
 }

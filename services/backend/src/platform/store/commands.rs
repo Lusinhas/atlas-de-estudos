@@ -31,14 +31,17 @@ impl Db {
     pub async fn commit(&self, statements: Vec<D1PreparedStatement>) -> Result<()> {
         if let Err(err) = self.0.batch(statements).await {
             let reason = err.to_string().to_ascii_lowercase();
+
             if ["constraint", "malformed json"]
                 .iter()
                 .any(|s| reason.contains(s))
             {
                 return Err(Failure::conflict());
             }
+
             return Err(err.into());
         }
+
         Ok(())
     }
 

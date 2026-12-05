@@ -18,7 +18,8 @@ pub async fn browse(State(env): State<Env>) -> Reply {
             &[],
         )
         .await?;
-    Ok(Json(json!({"items":rows})))
+
+    Ok(Json(json!({ "items": rows })))
 }
 
 #[send]
@@ -28,8 +29,10 @@ pub async fn read(State(env): State<Env>, Path(id): Path<String>) -> Reply {
         FROM atlas_offline WHERE id=?";
     let row = db.one(query, &[&id]).await?;
     let mut lesson = crate::features::study::lessons::detail(&db, &id, None).await?;
+
     if let Some(study) = lesson["study"].as_object_mut() {
         study.insert("bankExamples".into(), json!([]));
+
         if let Some(examples) = study.get_mut("examples").and_then(Value::as_array_mut)
         {
             for example in examples {
@@ -38,13 +41,16 @@ pub async fn read(State(env): State<Env>, Path(id): Path<String>) -> Reply {
                     .into_iter()
                     .flatten()
                     .any(|entry| entry["questionId"] == example["questionId"]);
+
                 if !available {
                     example["questionId"] = Value::Null;
                 }
             }
         }
     }
+
     let mut questions = Vec::new();
+
     for entry in row["items"].as_array().into_iter().flatten() {
         questions.push(
             questions::detail(
@@ -55,7 +61,8 @@ pub async fn read(State(env): State<Env>, Path(id): Path<String>) -> Reply {
             .await?,
         );
     }
-    Ok(Json(json!({"lesson":lesson,"questions":questions})))
+
+    Ok(Json(json!({ "lesson": lesson, "questions": questions })))
 }
 
 #[send]
@@ -74,20 +81,27 @@ pub async fn reviews(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
         )
         .await?;
     let mut items = Vec::new();
+
     for skill in ["fracoes", "porcentagem"] {
         let batch: Vec<_> = candidates
             .iter()
             .filter(|x| x["skill"] == skill)
             .take(12)
             .collect();
+
         if let Some(first) = batch.first() {
             let questions: Vec<_> = batch
                 .iter()
                 .map(|q| crate::platform::store::object(q, &["id", "title"]))
                 .collect();
-            items.push(json!({"skill":skill,"title":first["skillTitle"],
-                "questions":questions}));
+
+            items.push(json!({
+                "skill": skill,
+                "title": first["skillTitle"],
+                "questions": questions
+            }));
         }
     }
-    Ok(Json(json!({"items":items})))
+
+    Ok(Json(json!({ "items": items })))
 }

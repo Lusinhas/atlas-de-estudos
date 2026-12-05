@@ -27,10 +27,12 @@ pub async fn read(
             err
         }
     })?;
+
     for item in form["items"].as_array_mut().unwrap() {
         field(item, "answer");
         field(item, "explanation");
     }
+
     Ok(axum::Json(form))
 }
 
@@ -51,17 +53,25 @@ pub async fn load(db: &Store, id: &str) -> Result<Value, Error> {
         .filter(|v| v.len() == 3)
         .ok_or_else(unavailable)?;
     let mut items = Vec::new();
+
     for (index, source) in input.iter().enumerate() {
         let mut item = if let Some(key) = source["sourceKey"].as_str() {
             from_question(db, key).await?
         } else {
             object(source, &["prompt", "choices", "answer", "explanation"])
         };
+
         item["id"] = json!((index + 1).to_string());
         items.push(item);
     }
+
     let hash = sha2::Sha256::digest(serde_json::to_vec(&items).unwrap());
-    Ok(json!({"lessonId":id,"version":format!("{hash:x}"),"items":items}))
+
+    Ok(json!({
+        "lessonId": id,
+        "version": format!("{hash:x}"),
+        "items": items
+    }))
 }
 
 async fn from_question(db: &Store, key: &str) -> Result<Value, Error> {
@@ -84,9 +94,12 @@ async fn from_question(db: &Store, key: &str) -> Result<Value, Error> {
         }
     })?;
     let mut item = object(&q, &["statement", "context", "choices", "assets", "answer"]);
+
     item["questionId"] = q["id"].clone();
+
     if let Some(explanation) = q["solution"]["why"].as_str() {
         item["explanation"] = json!(explanation);
     }
+
     Ok(item)
 }

@@ -15,9 +15,11 @@ pub fn register(
 ) -> Result<worker::D1PreparedStatement> {
     let device_id = identifier(field(device, "id", 256)?)?;
     let name = field(device, "name", 200)?;
+
     if !device["platform"].is_null() {
         field(device, "platform", 200)?;
     }
+
     db.sql(
         "INSERT INTO vault_devices (vault_id,device_id,name,platform,last_seen_at,
         created_at) SELECT id,?,?,?,strftime('%Y-%m-%dT%H:%M:%fZ','now'),strftime('%Y-%m-%dT%H:%M:%fZ','now')
@@ -41,6 +43,7 @@ pub async fn add(State(env): State<Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
     access(&db, &headers, id).await?;
     db.commit(vec![register(&db, id, &data["device"])?]).await?;
+
     Ok(reply(200, account::status(&db, id).await?))
 }
 
@@ -58,11 +61,13 @@ pub async fn remove(
         &[json!(id), json!(device)],
     )
     .await?;
+
     Ok(reply(200, account::status(&db, &id).await?))
 }
 
 pub async fn linked(db: &Db, vault: &str, device: &str) -> Result<()> {
     let sql = "SELECT 1 FROM vault_devices WHERE vault_id=? AND device_id=?";
+
     if db.one(sql, &[json!(vault), json!(device)]).await?.is_none() {
         return Err(Failure(
             403,
@@ -70,5 +75,6 @@ pub async fn linked(db: &Db, vault: &str, device: &str) -> Result<()> {
             "O aparelho foi desvinculado.",
         ));
     }
+
     Ok(())
 }

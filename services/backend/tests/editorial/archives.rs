@@ -17,11 +17,16 @@ fn roundtrip_preserves_binary_and_reports_tar_length() {
     GzDecoder::new(archive.as_slice())
         .read_to_end(&mut inflated)
         .unwrap();
+
     let mut part = Part::new(0);
+
     part.add(rows.len() - 2, Some(media.len()));
+
     let description = part.describe(section, "revision", 1);
+
     assert_eq!(description["uncompressedBytes"], inflated.len());
     let (_, decoded) = unpack(&archive).unwrap();
+
     assert_eq!(decoded["content/assets.json"], rows);
     assert_eq!(decoded["media/a"], media);
 }
@@ -37,6 +42,7 @@ fn archive_catalog_only_contains_public_material() {
     ] {
         assert!(table(name).is_err());
     }
+
     assert!(!table("assets").unwrap().projection().contains("object_key"));
     assert!(unpack(b"arbitrary file").is_err());
 }
@@ -45,5 +51,6 @@ fn archive_catalog_only_contains_public_material() {
 fn figure_measurements_keep_their_binary_precision() {
     let input = "0.9516682624816895";
     let value: serde_json::Value = serde_json::from_str(input).unwrap();
+
     assert_eq!(value.to_string(), input);
 }

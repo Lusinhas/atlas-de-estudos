@@ -45,16 +45,23 @@ pub async fn detail(
         ORDER BY sequence IS NULL,sequence,l._modulePosition,l.position,l.id";
     let rows = db.rows(query, &[text(&course, "id"), slug]).await?;
     let complements = super::stages::arrange(&mut stages, rows);
-    Ok(json!({"course":course,"stages":stages,"complements":complements}))
+
+    Ok(json!({
+        "course": course,
+        "stages": stages,
+        "complements": complements
+    }))
 }
 
 pub fn sequence(course: &Value) -> Vec<(&Value, Option<&Value>)> {
     let mut entries = Vec::new();
+
     for stage in course["stages"].as_array().into_iter().flatten() {
         for lesson in stage["lessons"].as_array().into_iter().flatten() {
             entries.push((lesson, Some(stage)));
         }
     }
+
     entries.extend(
         course["complements"]
             .as_array()
@@ -62,5 +69,6 @@ pub fn sequence(course: &Value) -> Vec<(&Value, Option<&Value>)> {
             .flatten()
             .map(|v| (v, None)),
     );
+
     entries
 }

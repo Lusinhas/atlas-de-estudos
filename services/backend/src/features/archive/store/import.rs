@@ -27,6 +27,7 @@ pub async fn import(State(env): State<worker::Env>, req: Request) -> Result<Resp
         .to_owned();
     let mut writes = vec![];
     let mut counts = json!({});
+
     for &t in TABLES.iter().filter(|t| t.independent()) {
         let Some(path) = manifest.files.get(t.section()) else {
             continue;
@@ -36,9 +37,12 @@ pub async fn import(State(env): State<worker::Env>, req: Request) -> Result<Resp
             .ok_or_else(Failure::input)?;
         let rows: Vec<Value> =
             serde_json::from_slice(&raw).map_err(|_| Failure::input())?;
+
         counts[t.section()] = json!(rows.len());
+
         for source in &rows {
             let mut row = restore::normalize(t, source, &now)?;
+
             if t.name == "institutions"
                 && source["id"].is_null()
                 && let Some(previous) = db
@@ -49,35 +53,47 @@ pub async fn import(State(env): State<worker::Env>, req: Request) -> Result<Resp
                     .await?
             {
                 row["id"] = previous["id"].clone();
+
                 if source["createdAt"].is_null() {
                     row["created_at"] = previous["created_at"].clone();
                 }
             }
+
             if t.name == "assets" {
                 let key = source["path"].as_str().ok_or_else(Failure::input)?;
                 let bytes = files
                     .remove(key.trim_start_matches("./"))
                     .ok_or_else(Failure::input)?;
+
                 writes.extend(super::media::stage(&env, &db, t, &row, bytes).await?);
             } else {
                 writes.extend(restore::upsert(&db, t, &row, None)?);
             }
+
             if t.name == "questions" {
                 writes.extend(restore::children(&db, &row, source, &now)?);
             }
         }
     }
+
     if !files.is_empty() {
         return Err(Failure::input());
     }
+
     let revision = manifest
         .volume
         .as_ref()
         .map_or("legacy", |v| v.revision.as_str());
+
     writes.push(admin.audit(&db, "import", "archive", revision)?);
     db.commit(writes).await?;
+
     Ok(reply(
         200,
-        json!({"ok":true,"imported":counts,"revision":revision}),
+        json!({
+            "ok": true,
+            "imported": counts,
+            "revision": revision
+        }),
     ))
 }

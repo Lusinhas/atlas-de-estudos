@@ -40,9 +40,11 @@ impl Table {
                 format!("'{}',{val}", camel(col))
             })
             .collect::<Vec<_>>();
+
         if self.name == "questions" {
             let choices = table("question_choices").unwrap().projection();
             let solution = table("question_solutions").unwrap().projection();
+
             fields.push(format!(
                 "'choices',json((SELECT json_group_array(json(item))
                 FROM (SELECT {choices} AS item FROM question_choices
@@ -58,9 +60,11 @@ impl Table {
                 WHERE question_id=questions.id ORDER BY created_at,id)))"
             ));
         }
+
         if self.name == "assets" {
             fields.push("'path','media/'||assets.key".into());
         }
+
         format!("json_object({})", fields.join(","))
     }
 }

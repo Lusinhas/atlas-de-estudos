@@ -18,6 +18,7 @@ impl Filter {
 
     pub fn options(&mut self, params: &Params, key: &str, column: &str) {
         let values = params.values(key);
+
         if !values.is_empty() {
             let list = serde_json::to_string(&values).unwrap();
             self.bind(

@@ -18,6 +18,7 @@ pub async fn list(
 ) -> Result<Value, Error> {
     let mut f = crate::platform::store::Filter::default();
     f.require(scope(strategy));
+
     for (key, col) in [
         ("course", "courseSlug"),
         ("areas", "_area"),
@@ -25,6 +26,7 @@ pub async fn list(
     ] {
         f.options(p, key, col);
     }
+
     f.full_text(p, "lessons");
     db.list(
         "atlas_lesson",
@@ -68,5 +70,9 @@ pub async fn facets(db: &Store, strategy: bool) -> Result<Value, Error> {
         )
         .await?;
 
-    Ok(serde_json::json!({"areas":areas,"kinds":kinds,"courses":courses}))
+    Ok(serde_json::json!({
+        "areas": areas,
+        "kinds": kinds,
+        "courses": courses
+    }))
 }

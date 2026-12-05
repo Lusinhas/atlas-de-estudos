@@ -13,6 +13,7 @@ pub async fn reserve(db: &Db, key: &str) -> Result<String> {
         &[json!(location), json!(key)],
     )
     .await?;
+
     Ok(location)
 }
 
@@ -40,5 +41,6 @@ pub async fn retire(
         SELECT coalesce(object_key,key),key,1,unixepoch()*1000 FROM assets WHERE id=?
         ON CONFLICT(location) DO UPDATE SET abandoned=1,next_check_at=excluded.next_check_at",
         &[json!(id)])?;
+
     Ok(vec![guard, journal])
 }

@@ -36,12 +36,14 @@ pub async fn read(
         .header("cache-control", "public, max-age=3600")
         .header("content-type", text(&row, "mime"))
         .header("content-security-policy", "default-src 'none'; sandbox");
+
     if let Some(status) = conditions.status() {
         return Ok(response.status(status).body(Body::empty()).unwrap());
     }
 
     let range = conditions.range();
     let mut get = bucket.get(key);
+
     if let Some(header) = range {
         let Some((start, end)) = range::interval(header, size) else {
             return Ok(response
@@ -62,11 +64,13 @@ pub async fn read(
     } else {
         response = response.header("content-length", size);
     }
+
     let body = if method == Method::HEAD {
         Body::empty()
     } else {
         let object = get.execute().await?.ok_or_else(Error::missing)?;
         let data = object.body().ok_or_else(Error::missing)?;
+
         match data.response_body()? {
             worker::ResponseBody::Stream(stream) => {
                 Body::new(worker::Body::new(stream))
@@ -74,5 +78,6 @@ pub async fn read(
             _ => Body::empty(),
         }
     };
+
     Ok(response.body(body).unwrap())
 }

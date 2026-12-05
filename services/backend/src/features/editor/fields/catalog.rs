@@ -50,6 +50,7 @@ pub fn section(name: &str) -> Result<Section> {
         "assets" => ("assets", "assets", "alt caption credit", "", "key"),
         _ => return Err(Failure::missing()),
     };
+
     Ok(Section {
         name: config.0,
         table: config.1,

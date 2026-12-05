@@ -20,6 +20,7 @@ pub async fn list(
     page: (u32, u32),
 ) -> Result<Value, crate::platform::http::Error> {
     let mut f = crate::platform::store::Filter::default();
+
     for (key, column) in [
         ("years", "CAST(year AS TEXT)"),
         ("institutions", "_board"),
@@ -28,6 +29,7 @@ pub async fn list(
     ] {
         f.options(p, key, column);
     }
+
     f.search(p, "title");
     db.list(EXAMS, &f, "year DESC,title,id", page).await
 }
@@ -60,10 +62,16 @@ pub async fn read(
     for row in &mut items {
         apply_variant(row);
     }
-    Ok(Json(
-        serde_json::json!({"questions":{"items":items,"total":exam["questionCount"],
-        "page":page,"pageSize":size},"exam":exam}),
-    ))
+
+    Ok(Json(serde_json::json!({
+        "questions": {
+            "items": items,
+            "total": exam["questionCount"],
+            "page": page,
+            "pageSize": size
+        },
+        "exam": exam
+    })))
 }
 
 pub fn apply_variant(row: &mut Value) {
@@ -75,5 +83,6 @@ pub fn apply_variant(row: &mut Value) {
     ] {
         row[target] = crate::platform::store::field(row, source);
     }
+
     row["institution"] = row["exam"]["institution"].clone();
 }

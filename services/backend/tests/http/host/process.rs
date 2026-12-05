@@ -31,6 +31,7 @@ impl Fixture {
     fn handshake(&mut self) -> String {
         let input = self.0.stdin.as_mut().unwrap();
         input.write_all(b"start\n").expect("start the fixture");
+
         let output = self.0.stdout.take().unwrap();
         let (send, receive) = std::sync::mpsc::channel();
         thread::spawn(move || {
@@ -47,12 +48,14 @@ impl Fixture {
 
     fn stop(&mut self) -> bool {
         drop(self.0.stdin.take());
+
         let started = std::time::Instant::now();
 
         while started.elapsed() < Duration::from_secs(15) {
             if let Ok(Some(status)) = self.0.try_wait() {
                 return status.success();
             }
+
             thread::sleep(Duration::from_millis(50));
         }
 

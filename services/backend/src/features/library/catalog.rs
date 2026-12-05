@@ -53,10 +53,14 @@ pub async fn read(State(env): State<Env>) -> Reply {
         "SELECT _year year,count(*) count,count(*) questionCount FROM atlas_question
         WHERE _visible GROUP BY _year ORDER BY _year DESC";
     let years = db.rows(query, &[]).await?;
-    Ok(Json(
-        json!({"institutions":institutions,"subjects":subjects,"years":years,
-        "areas":areas(&db).await?,"totals":totals(&db).await?}),
-    ))
+
+    Ok(Json(json!({
+        "institutions": institutions,
+        "subjects": subjects,
+        "years": years,
+        "areas": areas(&db).await?,
+        "totals": totals(&db).await?
+    })))
 }
 
 #[send]
@@ -68,5 +72,6 @@ pub async fn institutions(State(env): State<Env>) -> Reply {
             &[],
         )
         .await?;
-    Ok(Json(json!({"items":items})))
+
+    Ok(Json(json!({ "items": items })))
 }

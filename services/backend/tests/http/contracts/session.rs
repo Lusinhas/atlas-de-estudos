@@ -23,13 +23,16 @@ pub fn login(site: &crate::host::Site) -> Session {
 
     let path = "/api/admin/login";
     let refused = site.write("POST", path, &[], invalid);
+
     assert_eq!(refused.status(), 401);
 
     let response = site.write("POST", path, &[], valid);
+
     assert_eq!(response.status(), 200);
     let cookies = cookie_header(response.headers());
     let data = crate::host::json_body(response);
     let csrf = data["csrfToken"].as_str().expect("CSRF token").to_owned();
+
     assert!(!csrf.is_empty());
 
     Session { cookies, csrf }
@@ -45,6 +48,7 @@ fn cookie_header(headers: &ureq::http::HeaderMap) -> String {
         .iter()
         .find(|value| value.starts_with("atlas_admin_session="))
         .expect("session cookie");
+
     assert!(
         session
             .split(';')

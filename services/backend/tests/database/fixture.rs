@@ -10,6 +10,7 @@ pub fn migrations() -> Vec<std::path::PathBuf> {
         .filter(|file| file.extension().is_some_and(|ext| ext == "sql"))
         .collect();
     files.sort();
+
     files
 }
 
@@ -21,9 +22,11 @@ pub fn apply(db: &Connection, file: &Path) {
 pub fn catalog() -> Result<Connection> {
     let db = Connection::open_in_memory()?;
     db.execute_batch("PRAGMA foreign_keys = ON")?;
+
     for file in migrations() {
         apply(&db, &file);
     }
+
     db.execute_batch(
         "INSERT INTO institutions VALUES ('board','atlas','Atlas','Atlas','2026');
          INSERT INTO exams(id,source_key,institution_id,year,phase,booklet,kind,title,
@@ -33,16 +36,19 @@ pub fn catalog() -> Result<Connection> {
              ('other','variant','board',2026,'1ª fase','B','vestibular',
                  'Caderno B','{}','2026');",
     )?;
+
     let metadata = serde_json::json!({
-        "transcription": {"status": "verified"},
+        "transcription": { "status": "verified" },
         "occurrences": [{"examSourceKey":"variant","number":7,"code":"07","answer":"D"}]
     });
+
     db.execute(
         "INSERT INTO questions(id,exam_id,number,statement,statement_text,answer,
              metadata,created_at)
              VALUES('item','main',2,'[]','Medir frações','C',?,'2026')",
         [metadata.to_string()],
     )?;
+
     Ok(db)
 }
 

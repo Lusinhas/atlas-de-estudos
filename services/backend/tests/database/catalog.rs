@@ -16,6 +16,7 @@ fn exam_memberships_retain_their_own_number_and_answer() -> Result<()> {
             ))
         })?
         .collect::<Result<Vec<_>>>()?;
+
     assert_eq!(
         items,
         [
@@ -27,10 +28,12 @@ fn exam_memberships_retain_their_own_number_and_answer() -> Result<()> {
     let error = db
         .execute("DELETE FROM exams WHERE id='main'", [])
         .unwrap_err();
+
     assert_eq!(
         error.sqlite_error_code(),
         Some(rusqlite::ErrorCode::ConstraintViolation)
     );
+
     Ok(())
 }
 
@@ -44,16 +47,20 @@ fn search_tracks_edits_and_deletions_and_ignores_accents() -> Result<()> {
             |row| row.get::<_, i64>(0),
         )
     };
+
     assert_eq!(matches("fracoes")?, 1);
 
     db.execute(
         "UPDATE questions SET statement_text='Escala cartográfica'",
         [],
     )?;
+
     assert_eq!(matches("fracoes")?, 0);
     assert_eq!(matches("cartografica")?, 1);
 
     db.execute("DELETE FROM questions WHERE id='item'", [])?;
+
     assert_eq!(matches("cartografica")?, 0);
+
     Ok(())
 }

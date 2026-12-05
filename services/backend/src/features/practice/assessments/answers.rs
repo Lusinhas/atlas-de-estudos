@@ -49,6 +49,7 @@ impl<'a> Answer<'a> {
         };
 
         let index = letter.checked_sub(b'A').ok_or_else(Error::input)?;
+
         if usize::from(index) >= choices.len() {
             return Err(Error::input());
         }

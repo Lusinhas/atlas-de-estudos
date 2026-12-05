@@ -13,6 +13,7 @@ pub fn encode(password: &str) -> Result<String> {
     if !(12..=512).contains(&password.len()) {
         return Err(Failure::input());
     }
+
     let raw = crate::platform::crypto::random(16);
     let salt = argon2::password_hash::SaltString::encode_b64(raw.as_bytes())
         .map_err(|_| Failure::input())?;

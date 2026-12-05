@@ -10,25 +10,36 @@ fn upgrade_retires_duplicate_triggers_and_preserves_asset_guards() -> Result<()>
         .iter()
         .position(|p| p.ends_with("0107_handoff.sql"))
         .unwrap();
+
     for file in &files[..split] {
         apply(&db, file);
     }
+
     install_legacy_triggers(&db)?;
+
     let before = revisions(&db)?;
+
     db.execute("UPDATE assets SET alt='Arquivo' WHERE id='clip'", [])?;
+
     let duplicated = revisions(&db)?;
+
     assert_eq!(duplicated, (before.0 + 2, before.1 + 2));
 
     for file in &files[split..] {
         apply(&db, file);
     }
+
     let before = revisions(&db)?;
+
     db.execute("UPDATE assets SET alt='Mapa' WHERE id='clip'", [])?;
+
     assert_eq!(revisions(&db)?, (before.0 + 1, before.1 + 1));
     let error = db
         .execute("UPDATE assets SET key='media/b'", [])
         .unwrap_err();
+
     assert!(error.to_string().contains("reserved media location"));
+
     Ok(())
 }
 

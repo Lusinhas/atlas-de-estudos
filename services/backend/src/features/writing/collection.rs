@@ -32,6 +32,7 @@ impl Collection {
 
     pub fn select(&self, params: &Params) -> Filter {
         let mut filter = Filter::default();
+
         if !matches!(self, Self::Repertoires) {
             filter.options(params, "years", "CAST(year AS TEXT)");
         }
@@ -64,6 +65,7 @@ impl Collection {
                 || ' ' || coalesce(author,''))",
             ),
         }
+
         filter
     }
 }

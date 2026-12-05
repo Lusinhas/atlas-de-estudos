@@ -30,19 +30,25 @@ pub fn transcription(
         .cloned()
         .or_else(|| old.map(|r| r["metadata"].clone()))
         .unwrap_or(json!({}));
+
     if !meta.is_object() {
         return Err(Failure::input());
     }
+
     let mut meta = meta;
+
     if changed || data.get("verified").is_some() {
         if !meta["transcription"].is_object() {
             meta["transcription"] = json!({});
         }
+
         let verified = !changed && data["verified"].as_bool() == Some(true);
+
         meta["transcription"]["status"] =
             json!(if verified { "verified" } else { "pending" });
         map.insert("metadata".into(), meta);
     }
+
     Ok(())
 }
 
@@ -56,9 +62,11 @@ pub fn guard(
     if !data["revision"].is_string() {
         return Err(Failure::input());
     }
+
     if data["revision"] != old["revision"] {
         return Err(Failure::conflict());
     }
+
     let table = crate::features::editor::fields::section(name)?.table;
     db.guard(
         &format!("SELECT 1 FROM {table} WHERE id=?2 AND coalesce(
@@ -100,6 +108,7 @@ pub async fn hints(
     } else {
         db.guard("SELECT 1 FROM questions WHERE id=?", &[json!(id)])?
     };
+
     db.commit(vec![
         condition,
         db.sql(

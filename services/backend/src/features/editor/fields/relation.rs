@@ -9,6 +9,7 @@ pub fn check_links(
     values: &BTreeMap<String, Value>,
 ) -> Result<Vec<D1PreparedStatement>> {
     let mut guards = vec![];
+
     for (field, table) in [
         ("institution_id", "institutions"),
         ("module_id", "modules"),
@@ -25,6 +26,7 @@ pub fn check_links(
             )?);
         }
     }
+
     Ok(guards)
 }
 

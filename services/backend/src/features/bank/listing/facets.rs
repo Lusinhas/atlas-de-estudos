@@ -4,6 +4,7 @@ pub async fn questions(
     db: &crate::platform::store::Store,
 ) -> Result<serde_json::Value, crate::platform::http::Error> {
     let mut result = json!({});
+
     for (key, columns, group, order) in [
         ("areas", "_area area,_area value", "_area", "_area"),
         (
@@ -40,7 +41,9 @@ pub async fn questions(
              AND {group} IS NOT NULL AND {group} <> '' GROUP BY {group}
              ORDER BY {order}"
         );
+
         result[key] = json!(db.rows(&sql, &[]).await?);
     }
+
     Ok(result)
 }

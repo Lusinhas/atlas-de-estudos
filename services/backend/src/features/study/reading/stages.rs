@@ -7,9 +7,11 @@ pub fn arrange(stages: &mut [Value], mut rows: Vec<Value>) -> Vec<Value> {
     let selected = rows.partition_point(|row| !row["sequence"].is_null());
     let mut remaining = rows.as_mut_slice();
     let mut count = selected;
+
     for stage in stages {
         let end = terminal(&remaining[..count], stage);
         let (lessons, rest) = remaining.split_at_mut(end);
+
         stage["lessons"] = lessons.iter_mut().map(lesson).collect();
         remaining = rest;
         count -= end;
@@ -23,17 +25,20 @@ fn terminal(rows: &[Value], stage: &Value) -> usize {
     let title = description
         .strip_prefix("Etapa até ")
         .unwrap_or(description);
+
     if let Some(pos) = rows.iter().position(|row| row["title"] == title) {
         return pos + 1;
     }
 
     let slug = slug(title);
+
     if let Some(pos) = rows.iter().position(|row| row["urlSlug"] == slug) {
         let module = &rows[pos]["module"]["id"];
         let additions = rows[pos + 1..].iter().take_while(|row| {
             row["module"]["id"] == *module
                 && row["stageIds"].as_array().is_some_and(Vec::is_empty)
         });
+
         return pos + 1 + additions.count();
     }
 

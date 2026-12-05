@@ -17,7 +17,9 @@ pub async fn browse(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
     let db = Store::open(&env)?;
     let p = Params::new(raw.as_deref());
     let mut answer = crate::features::bank::cards::list(&db, &p, p.page()?).await?;
+
     answer["facets"] = super::super::listing::facets::questions(&db).await?;
+
     Ok(Json(answer))
 }
 

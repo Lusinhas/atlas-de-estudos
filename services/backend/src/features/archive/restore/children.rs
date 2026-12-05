@@ -16,6 +16,7 @@ pub fn children(
         data.get("solution")
             .map(|s| if s.is_null() { json!([]) } else { json!([s]) })
     });
+
     for (name, values) in [
         ("question_choices", data.get("choices")),
         ("question_solutions", solutions.as_ref()),
@@ -24,20 +25,27 @@ pub fn children(
         let values = values.as_array().ok_or_else(Failure::input)?;
         let section = table(name)?;
         let id = &question["id"];
+
         writes.push(db.sql(
             &format!("DELETE FROM {name} WHERE question_id=?"),
             std::slice::from_ref(id),
         )?);
+
         for (i, source) in values.iter().enumerate() {
             let mut source = source.clone();
+
             if !source.is_object() {
                 return Err(Failure::input());
             }
+
             source["questionId"] = id.clone();
+
             if source["id"].is_null() {
                 source["id"] = json!(hash(format!("{id}/{name}/{i}").as_bytes()));
             }
+
             let row = super::normalize(section, &source, date)?;
+
             writes.push(db.guard(
                 &format!(
                     "SELECT 1 WHERE NOT EXISTS
@@ -48,5 +56,6 @@ pub fn children(
             writes.extend(super::upsert(db, section, &row, None)?);
         }
     }
+
     Ok(writes)
 }

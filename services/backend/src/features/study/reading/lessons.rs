@@ -17,7 +17,9 @@ pub async fn browse(
     let p = crate::platform::http::params::Params::new(raw.as_deref());
     let strategy = uri.path().starts_with("/api/strategies");
     let mut result = cards::list(&db, &p, p.page()?, strategy).await?;
+
     result["facets"] = cards::facets(&db, strategy).await?;
+
     Ok(Json(result))
 }
 
@@ -48,10 +50,12 @@ pub async fn detail(
         ORDER BY l.position LIMIT 1";
     let mut lesson = db.one(query, &[id, course.unwrap_or("")]).await?;
     let mut study = crate::platform::store::field(&mut lesson, "study");
+
     if let Some(map) = study.as_object_mut() {
         map.remove("assessment");
         map.remove("bankExamplesRevised");
     }
+
     let course =
         courses::detail(db, crate::platform::store::text(&lesson, "courseSlug"))
             .await?;
@@ -68,8 +72,13 @@ pub async fn detail(
         )
     });
     let assets = crate::features::media::collect(db, &lesson).await?;
-    Ok(
-        serde_json::json!({"lesson":lesson,"study":study,"assets":assets,
-            "next":next,"previous":prev,"stage":stage}),
-    )
+
+    Ok(serde_json::json!({
+        "lesson": lesson,
+        "study": study,
+        "assets": assets,
+        "next": next,
+        "previous": prev,
+        "stage": stage
+    }))
 }

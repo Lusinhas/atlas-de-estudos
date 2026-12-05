@@ -37,7 +37,9 @@ async fn logout(State(env): State<Env>, req: Request) -> Result<Response> {
         &[user.session.into()],
     )
     .await?;
-    let mut response = reply(200, json!({"ok":true}));
+
+    let mut response = reply(200, json!({ "ok": true }));
     session::cookies(&mut response, &req, "", "", 0)?;
+
     Ok(response)
 }

@@ -20,6 +20,7 @@ pub async fn issue(
         WHERE id=? AND password_hash=? AND disabled=0",
         &[id.clone(), user["password_hash"].clone()],
     )?];
+
     if let Some(new) = password {
         writes.push(db.sql(
             "UPDATE admin_users SET password_hash=? WHERE id=?",
@@ -31,6 +32,7 @@ pub async fn issue(
             std::slice::from_ref(id),
         )?);
     }
+
     let expiry = db
         .one(
             "SELECT strftime('%Y-%m-%dT%H:%M:%fZ','now','+8 hours') AS expires",
@@ -39,6 +41,7 @@ pub async fn issue(
         .await?
         .unwrap()["expires"]
         .clone();
+
     writes.push(db.sql(
         "INSERT INTO admin_sessions
         (id,admin_id,token_hash,csrf_hash,created_at,last_used_at,expires_at)
@@ -57,12 +60,17 @@ pub async fn issue(
         std::slice::from_ref(id),
     )?);
     db.commit(writes).await?;
+
     let mut res = reply(
         200,
-        json!({"admin":{"id":id,"username":user["username"]},
-        "csrfToken":csrf,"expiresAt":expiry}),
+        json!({
+            "admin": { "id": id, "username": user["username"] },
+            "csrfToken": csrf,
+            "expiresAt": expiry
+        }),
     );
     cookies(&mut res, req, &session, &csrf, 28800)?;
+
     Ok(res)
 }
 
@@ -80,6 +88,7 @@ pub fn cookies(
     } else {
         "; Secure"
     };
+
     for (name, token, flags) in [
         ("atlas_admin_session", session, "; HttpOnly"),
         ("atlas_admin_csrf", csrf, ""),
@@ -92,5 +101,6 @@ pub fn cookies(
             HeaderValue::from_str(&raw).map_err(|_| Failure::input())?,
         );
     }
+
     Ok(())
 }

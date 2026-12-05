@@ -77,7 +77,17 @@ impl Part {
         let url = format!(
             "/api/admin/export/part?section={section}&offset={offset}&number={number}&count={count}&revision={revision}"
         );
-        json!({"section":section,"number":number,"type":section,"table":t.name,
-            "filename":file,"name":file,"url":url,"bytes":raw,"uncompressedBytes":raw,"count":count})
+        json!({
+            "section": section,
+            "number": number,
+            "type": section,
+            "table": t.name,
+            "filename": file,
+            "name": file,
+            "url": url,
+            "bytes": raw,
+            "uncompressedBytes": raw,
+            "count": count
+        })
     }
 }

@@ -8,6 +8,7 @@ pub use training::tracks;
 
 pub fn router() -> Router<worker::Env> {
     let mut router = Router::new();
+
     for prefix in ["lessons", "strategies"] {
         let base = format!("/api/{prefix}");
         router = router
@@ -18,6 +19,7 @@ pub fn router() -> Router<worker::Env> {
                 get(lessons::permalink),
             );
     }
+
     router
         .route("/api/courses/{slug}", get(courses::read))
         .route("/api/training", get(tracks::browse))

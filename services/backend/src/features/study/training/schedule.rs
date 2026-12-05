@@ -19,22 +19,27 @@ pub fn arrange(stage: &Value, course: &Value, items: &[Value]) -> Vec<Value> {
         return originals.into_iter().cloned().collect();
     };
     let mut output = Vec::new();
+
     for lesson in selected {
         let existing = originals
             .iter()
             .find(|a| a["lesson"]["id"] == lesson["id"] && a["note"].is_null());
         let mut item =
             existing.map_or_else(|| supplemental(stage, lesson), |a| (*a).clone());
+
         item["position"] = json!(output.len());
         output.push(item);
     }
+
     for entry in originals {
         if entry["kind"] != "lesson" || !entry["note"].is_null() {
             let mut item = entry.clone();
+
             item["position"] = json!(output.len());
             output.push(item);
         }
     }
+
     output
 }
 
@@ -52,6 +57,12 @@ fn supplemental(stage: &Value, lesson: &Value) -> Value {
             "readingMinutes",
         ],
     );
-    json!({"id":id,"kind":"lesson","lesson":card,
-        "question":null,"essay":null,"note":null})
+    json!({
+        "id": id,
+        "kind": "lesson",
+        "lesson": card,
+        "question": null,
+        "essay": null,
+        "note": null
+    })
 }

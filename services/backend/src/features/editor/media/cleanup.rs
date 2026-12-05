@@ -12,11 +12,13 @@ pub async fn cleanup(env: &Env) -> Result<()> {
         .all()
         .await?
         .results::<Value>()?;
+
     for row in records {
         let Some(location) = row["location"].as_str() else {
             continue;
         };
         let args = [worker::wasm_bindgen::JsValue::from_str(location)];
+
         if row["abandoned"] == json!(0) {
             db.prepare(
                 "UPDATE asset_uploads SET abandoned=1,next_check_at=
@@ -25,8 +27,10 @@ pub async fn cleanup(env: &Env) -> Result<()> {
             .bind(&args)?
             .run()
             .await?;
+
             continue;
         }
+
         let claimed = db
             .prepare(
                 "SELECT 1 AS yes FROM asset_uploads WHERE location=?1
@@ -36,13 +40,16 @@ pub async fn cleanup(env: &Env) -> Result<()> {
             .bind(&args)?
             .first::<Value>(None)
             .await?;
+
         if claimed.is_some() {
             bucket.delete(location).await?;
         }
+
         db.prepare("DELETE FROM asset_uploads WHERE location=? AND abandoned=1")
             .bind(&args)?
             .run()
             .await?;
     }
+
     Ok(())
 }
