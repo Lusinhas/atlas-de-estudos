@@ -1,0 +1,32 @@
+export const screens = {
+  inicio: "/",
+  biblioteca: "/aulas",
+  curso: "/aulas/matematica",
+  leitura: "/aulas/matematica/fracoes-como-medida-e-reparticao",
+  exercicios: "/aulas/matematica/fracoes-como-medida-e-reparticao?modo=exercicios",
+  treinos: "/treinos",
+  matematica: "/treinos/matematica",
+  estrategias: "/treinos/estrategias",
+  estrategia: "/treinos/estrategias/toulmin-garantia-e-limites",
+  provas: "/provas",
+  prova: "/provas/1f4d2c0c-8f8a-5ea1-adf4-5dfec272ad92",
+  questoes: "/questoes",
+  questao: "/questoes/4332b549-470e-5c12-a5d5-68bbc4d7b7a5",
+  redacoes: "/redacoes",
+  proposta: "/redacoes/ec0414e3-4597-529b-a097-fe9808fc76ea",
+  modelos: "/redacoes/modelos",
+  repertorios: "/redacoes/repertorios",
+  oficina: "/redacoes/atividades/convocacao-comunitaria",
+  caderno: "/caderno",
+  revisao: "/caderno/revisao",
+  leituras: "/caderno/sem-rede",
+  aparelhos: "/sincronizar",
+  equipe: "/admin",
+  busca: "/busca?busca=frações",
+  ausente: "/pagina-sem-registro",
+} as const;
+
+export const viewports = {
+  desktop: { width: 1440, height: 900 },
+  mobile: { width: 390, height: 844 },
+};
