@@ -3,21 +3,21 @@ use axum::{
     response::{IntoResponse, Response},
 };
 use serde_json::json;
-use worker::wasm_bindgen::JsCast;
+
+use crate::platform::monitoring::RequestId;
 
 pub async fn missing() -> Response {
     super::Error::missing().into_response()
 }
 
 pub async fn finish(
-    req: axum::extract::Request,
+    mut req: axum::extract::Request,
     next: axum::middleware::Next,
 ) -> Response {
-    let id = worker::js_sys::global()
-        .unchecked_into::<worker::web_sys::WorkerGlobalScope>()
-        .crypto()
-        .unwrap()
-        .random_uuid();
+    let id = req
+        .extensions_mut()
+        .remove::<RequestId>()
+        .unwrap_or_else(RequestId::generate);
     let mut response = next.run(req).await;
     let status = response.status();
 
@@ -40,7 +40,7 @@ pub async fn finish(
         });
 
         if let Some(error) = value.get_mut("error") {
-            error["requestId"] = json!(id);
+            error["requestId"] = json!(id.as_str());
         }
 
         response =
@@ -53,7 +53,7 @@ pub async fn finish(
 
     let headers = response.headers_mut();
 
-    headers.insert("x-request-id", id.parse().unwrap());
+    headers.insert("x-request-id", id.as_str().parse().unwrap());
     headers
         .entry("cache-control")
         .or_insert(HeaderValue::from_static("no-store"));

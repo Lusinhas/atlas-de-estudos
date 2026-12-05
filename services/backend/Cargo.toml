@@ -28,6 +28,7 @@ subtle = "2"
 tar = { version = "0.4", default-features = false }
 time = { version = "0.3", features = ["parsing", "formatting"] }
 axum = { version = "0.8", default-features = false, features = ["json", "original-uri"] }
+serde-wasm-bindgen = "0.6"
 serde_json = { version = "1", features = ["float_roundtrip"] }
 sha2 = "0.10"
 tower = { version = "0.5", default-features = false, features = ["util"] }

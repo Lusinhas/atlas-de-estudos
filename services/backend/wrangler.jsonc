@@ -3,6 +3,21 @@
   "main": "build/index.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": false,
+  "observability": {
+    "enabled": false,
+    "redact_query_string": true,
+    "logs": {
+      "enabled": false,
+      "invocation_logs": false,
+      "persist": true
+    },
+    "traces": {
+      "enabled": false
+    },
+    "issues": {
+      "enabled": false
+    }
+  },
   "triggers": {
     "crons": [
       "17 * * * *"

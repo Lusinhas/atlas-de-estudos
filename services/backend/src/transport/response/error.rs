@@ -32,8 +32,7 @@ impl Error {
 }
 
 impl From<worker::Error> for Error {
-    fn from(error: worker::Error) -> Self {
-        worker::console_error!("Storage failure: {error}");
+    fn from(_: worker::Error) -> Self {
         Self(
             StatusCode::INTERNAL_SERVER_ERROR,
             "STORAGE_ERROR",
