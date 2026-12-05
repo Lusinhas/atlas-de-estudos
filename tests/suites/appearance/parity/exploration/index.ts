@@ -49,6 +49,14 @@ function validate<T>(options: ExplorationOptions<T>) {
 
   for (const origin of [options.referenceOrigin, options.candidateOrigin]) {
     const url = new URL(origin);
+    for (const path of options.paths) {
+      const entry = new URL(path, url);
+      if (!path.startsWith("/") || entry.origin !== url.origin) {
+        throw new Error("Informe entradas relativas à origem da sessão.");
+      }
+      route(entry.href);
+    }
+
     if (url.origin !== origin || !["http:", "https:"].includes(url.protocol)) {
       throw new Error("Forneça uma origem HTTP completa, sem caminho ou credenciais.");
     }

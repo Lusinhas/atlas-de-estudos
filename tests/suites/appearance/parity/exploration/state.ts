@@ -20,11 +20,22 @@ export function digest(value: unknown) {
 export function route(address: string) {
   const url = new URL(address);
   url.searchParams.sort();
+  const identity =
+    /^\/(?:conta|cadastro|entrar|verificar-email|sincronizar)(?:\/|$)/.test(
+      url.pathname,
+    ) || url.searchParams.has("conta");
+  const privateKey = /token|secret|password|senha|credential|code|email/i;
   if (
     url.username ||
     url.password ||
-    [...url.searchParams.keys()].some((key) =>
-      /token|secret|password|senha|credential|code|email/i.test(key),
+    (url.hash &&
+      (identity || !/^#[\p{L}\d_-]{1,100}$/u.test(decodeURIComponent(url.hash)))) ||
+    [...url.searchParams].some(
+      ([key, value]) =>
+        privateKey.test(key) ||
+        /(?:token|secret|password|senha|credential|code|email)=|[^\s@]+@[^\s@]+\.[^\s@]+/i.test(
+          value,
+        ),
     )
   ) {
     throw new Error("destino com parâmetros pessoais ou de autenticação");

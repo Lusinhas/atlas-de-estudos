@@ -1,5 +1,6 @@
 import { type Browser, expect, type TestInfo, test } from "@playwright/test";
 import { type ExplorationOptions, explore } from "~/appearance/parity/exploration";
+import { route } from "~/appearance/parity/exploration/state";
 
 async function pages(browser: Browser, info: TestInfo) {
   const { viewport, hasTouch } = info.project.use;
@@ -242,5 +243,18 @@ test("uma página sem controles compara a apresentação inicial e conclui sua f
   } finally {
     await Promise.all([sessions.reference.close(), sessions.candidate.close()]);
     await Promise.all([reference.stop(true), candidate.stop(true)]);
+  }
+});
+
+test("a fila preserva âncoras de leitura e recusa fragmentos ou retornos que carregam credenciais", () => {
+  const origin = "http://localhost";
+  expect(route(`${origin}/aulas#conteudo`)).toBe("/aulas#conteudo");
+  for (const path of [
+    "/?conta=recuperar#amostra",
+    "/verificar-email#amostra",
+    "/?next=%2Fdestino%3Ftoken%3Damostra",
+    "/?busca=aluno%40example.invalid",
+  ]) {
+    expect(() => route(origin + path)).toThrow("destino com parâmetros pessoais");
   }
 });
