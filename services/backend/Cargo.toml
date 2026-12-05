@@ -6,8 +6,19 @@ edition = "2024"
 [lib]
 crate-type = ["cdylib", "rlib"]
 
+[[test]]
+name = "public"
+path = "tests/public/mod.rs"
+
 [dependencies]
-atlas-private = { path = "../../packages/private" }
+argon2 = "0.5"
+base64 = "0.22"
+flate2 = "1"
+hex = "0.4"
+serde = { version = "1", features = ["derive"] }
+subtle = "2"
+tar = { version = "0.4", default-features = false }
+time = { version = "0.3", features = ["parsing", "formatting"] }
 axum = { version = "0.8", default-features = false, features = ["json", "original-uri"] }
 serde_json = { version = "1", features = ["float_roundtrip"] }
 sha2 = "0.10"

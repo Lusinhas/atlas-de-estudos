@@ -1,0 +1,50 @@
+use crate::platform::http::Error;
+
+#[derive(Default)]
+pub struct Params(std::collections::BTreeMap<String, Vec<String>>);
+
+impl Params {
+    pub fn new(raw: Option<&str>) -> Self {
+        let mut result = Self::default();
+
+        for (key, value) in url::form_urlencoded::parse(raw.unwrap_or("").as_bytes()) {
+            result
+                .0
+                .entry(key.into_owned())
+                .or_default()
+                .push(value.into_owned());
+        }
+        result
+    }
+
+    pub fn one(&self, key: &str) -> Option<&str> {
+        self.0.get(key)?.first().map(String::as_str)
+    }
+
+    pub fn values(&self, key: &str) -> Vec<&str> {
+        self.0
+            .get(key)
+            .into_iter()
+            .flatten()
+            .flat_map(|v| v.split(','))
+            .map(str::trim)
+            .filter(|v| !v.is_empty())
+            .collect()
+    }
+
+    pub fn number(&self, key: &str, default: u32, max: u32) -> Result<u32, Error> {
+        self.one(key).map_or(Ok(default), |v| {
+            v.parse::<u32>()
+                .ok()
+                .filter(|n| (1..=max).contains(n))
+                .ok_or_else(Error::input)
+        })
+    }
+
+    pub fn page(&self) -> Result<(u32, u32), Error> {
+        Ok((
+            self.number("page", 1, 10_000)?,
+            self.number("pageSize", 24, 100)?,
+        ))
+    }
+}

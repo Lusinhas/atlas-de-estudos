@@ -1,6 +1,5 @@
-mod envelope;
-mod error;
-pub mod params;
+pub mod request;
+pub mod response;
 
-pub use envelope::{finish, missing};
-pub use error::{Error, Reply};
+pub use request::params;
+pub use response::{Error, Reply, finish, missing};

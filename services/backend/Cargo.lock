@@ -35,20 +35,6 @@ dependencies = [
 name = "atlas-api"
 version = "1.0.0"
 dependencies = [
- "atlas-private",
- "axum",
- "serde_json",
- "sha2",
- "tower",
- "url",
- "web-sys",
- "worker",
-]
-
-[[package]]
-name = "atlas-private"
-version = "0.1.0"
-dependencies = [
  "argon2",
  "axum",
  "base64",
@@ -60,6 +46,7 @@ dependencies = [
  "subtle",
  "tar",
  "time",
+ "tower",
  "url",
  "web-sys",
  "worker",

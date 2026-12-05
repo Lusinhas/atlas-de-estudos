@@ -11,7 +11,6 @@ async fn fetch(
     _: worker::Context,
 ) -> worker::Result<axum::response::Response> {
     let router = features::router()
-        .merge(atlas_private::router())
         .fallback(platform::http::missing)
         .layer(axum::middleware::from_fn(platform::http::finish))
         .with_state(env);
@@ -21,7 +20,11 @@ async fn fetch(
 
 #[event(scheduled)]
 async fn scheduled(_: worker::ScheduledEvent, env: Env, _: worker::ScheduleContext) {
-    if let Err(error) = atlas_private::cleanup(&env).await {
+    if let Err(error) = features::editor::media::cleanup(&env).await {
         worker::console_error!("Asset cleanup: {error}");
     }
 }
+
+#[cfg(test)]
+#[path = "../tests/editorial/mod.rs"]
+mod editorial_tests;
