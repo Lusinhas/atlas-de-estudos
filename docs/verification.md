@@ -3,12 +3,12 @@
 ## Verificações de desenvolvimento
 
 ```sh
-bun run --cwd tests chromium --only-shell
+make chromium
 make check
 make test
 ```
 
-O primeiro comando prepara o Chromium do Playwright. Em Linux sem as bibliotecas de sistema, acrescente `--with-deps`. Os testes de integração iniciam Workers isolados e usam um banco e um bucket temporários. Os testes de navegador percorrem o frontend nas dimensões de um computador e de um celular.
+O primeiro comando prepara o Chromium do Playwright. Em Linux sem as bibliotecas de sistema, use `bun run --cwd tests chromium --only-shell --with-deps`. Os testes de integração iniciam Workers isolados e usam um banco e um bucket temporários. Os testes de navegador percorrem o frontend nas dimensões de um computador e de um celular.
 
 | Tarefa | Comando |
 | --- | --- |
@@ -27,13 +27,14 @@ Com o histórico do repositório disponível, `make check-origin` compara arquiv
 
 ## Comparar duas interfaces
 
-Com os dois endereços abertos sobre acervos equivalentes, execute na raiz:
+Use duas instâncias com acervos equivalentes. O exemplo compara a página inicial e a de curso.
 
 ```sh
-bun tests/visual/index.ts http://127.0.0.1:8800 http://127.0.0.1:8787 inicio curso
+make visual VISUAL_REFERENCE=http://127.0.0.1:8800 \
+  VISUAL_CANDIDATE=http://127.0.0.1:8787 VISUAL_SCREENS="inicio curso"
 ```
 
-Omitir os nomes no final percorre todas as páginas cadastradas na suíte. Para conferir o conteúdo após a rolagem, acrescente `--position=middle` ou `--position=bottom`. O padrão é `top`. O comparador abre cada tela em 1440 × 900 e 390 × 844. Ele espera as fontes e as imagens visíveis e captura a janela com movimento reduzido. As imagens de referência, a página candidata, os mapas de diferença e o relatório JSON ficam em `.atlas/visual`. O relatório separa pixels alterados de diferenças maiores que 16 níveis em algum canal de cor. O comando sinaliza falha quando uma origem não retorna o status esperado, falta o título principal, uma imagem visível não carrega, existe transbordamento horizontal ou o navegador registra um erro. O relatório identifica a origem e a posição da rolagem de cada problema.
+Sem `VISUAL_SCREENS`, o comando percorre todas as páginas cadastradas na suíte. Para conferir o conteúdo após a rolagem, use `VISUAL_POSITION=middle` ou `VISUAL_POSITION=bottom`. O padrão é `top`. O comparador abre cada tela em 1440 × 900 e 390 × 844. Ele espera as fontes e as imagens visíveis e captura a janela com movimento reduzido. As imagens de referência, a página candidata, os mapas de diferença e o relatório JSON ficam em `.atlas/visual`. O relatório separa pixels alterados de diferenças maiores que 16 níveis em algum canal de cor. O comando sinaliza falha quando uma origem não retorna o status esperado, falta o título principal, uma imagem visível não carrega, existe transbordamento horizontal ou o navegador registra um erro. O relatório identifica a origem e a posição da rolagem de cada problema.
 
 O tamanho e o conteúdo dos catálogos afetam a comparação. Confira também a abertura e o fechamento dos painéis, a navegação por teclado e a leitura após desligar a rede. Esses comportamentos podem mudar mesmo com uma imagem estática idêntica.
 

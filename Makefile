@@ -8,11 +8,15 @@ LINT := ./node_modules/@biomejs/biome/bin/biome
 INSTALL := $(BUN) run --bun bun install
 export STATE ?= $(CURDIR)/.atlas/state
 export PORT ?= 8787
+export VISUAL_REFERENCE ?= http://127.0.0.1:8800
+export VISUAL_CANDIDATE ?= http://127.0.0.1:$(PORT)
+export VISUAL_POSITION ?= top
+export VISUAL_SCREENS
 export WRANGLER_SEND_METRICS := false
 
 .PHONY: help install setup build build-frontend build-backend dev serve admin migrate \
         check check-tree check-space check-origin check-rust check-ts test test-unit \
-        test-http test-browser audit plan deploy migrate-remote
+        test-http test-browser chromium visual audit plan deploy migrate-remote
 
 help: ## Listar todos os comandos disponíveis.
 	@awk -F ' ## ' '/^[a-z][a-z-]*:/ { sub(/:.*/, "", $$1); printf "  make %-16s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
@@ -81,6 +85,13 @@ test-http: ## Testar os contratos HTTP contra os Workers compilados.
 
 test-browser: ## Percorrer os fluxos de desktop e celular no Chromium.
 	$(BUN) run --bun --cwd tests browser
+
+chromium: ## Instalar o Chromium usado pelos testes.
+	$(BUN) run --bun --cwd tests chromium --only-shell
+
+visual: ## Comparar as telas de duas instâncias do Atlas.
+	$(BUN) tests/visual/index.ts "$$VISUAL_REFERENCE" "$$VISUAL_CANDIDATE" \
+		"--position=$$VISUAL_POSITION" $$VISUAL_SCREENS
 
 audit: ## Consultar os avisos de segurança das dependências.
 	cd $(API) && cargo audit
