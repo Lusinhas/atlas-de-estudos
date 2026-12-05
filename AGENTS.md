@@ -66,5 +66,6 @@
 - No Rust, execute rustfmt e Clippy para o alvo WebAssembly, com avisos tratados como erros. No TypeScript, verifique o Biome e os tipos. Use `make check` e `make test` para validar o conjunto.
 - Escreva testes de sistema independentes em `tests/` na raiz, inclusive fluxos Playwright em desktop e celular.
 - Atualize [SPEC.md](SPEC.md) quando mudar um comportamento, contrato ou limite. Atualize [ARCHITECTURE.md](ARCHITECTURE.md) quando mudar o fluxo entre serviços, as responsabilidades, a persistência ou os controles de acesso. Use os guias em `docs/` para comandos operacionais e verificações.
+- Na documentação, reúna referências e próximos passos em listas ou tabelas com rótulos que indiquem o destino. Quando um link fizer parte de uma frase, integre-o ao texto. Evite acrescentar links soltos ao fim de um parágrafo.
 - Atualize a árvore anotada ao criar, remover ou mover um arquivo e execute `make check-docs`. Quando o fluxo de um recurso mudar, revise também seu percurso na documentação para agentes.
 - Use [Conventional Commits](https://www.conventionalcommits.org/pt-br/) em todos os commits. Escreva o prefixo `tipo(escopo):` ou `tipo:` seguido de um assunto breve em português, com verbo no infinitivo. Depois do assunto, insira uma linha em branco e escreva um corpo detalhado em português que explique o que mudou e por quê.
