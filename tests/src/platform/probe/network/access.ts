@@ -52,7 +52,7 @@ export class PublicAccess {
     return path;
   }
 
-  async handle(route: Route, signal: AbortSignal) {
+  async handle(route: Route, signal: AbortSignal, session?: string) {
     const request = route.request();
     const url = new URL(request.url());
     const sameSite = url.origin === this.origin && !url.username && !url.password;
@@ -72,7 +72,8 @@ export class PublicAccess {
     }
 
     try {
-      await route.fulfill(await read(url, kind, () => false, signal));
+      const cookie = kind === "document" || kind === "json" ? session : undefined;
+      await route.fulfill(await read(url, kind, () => false, signal, cookie));
     } catch {
       await route.abort("failed").catch(() => {});
     }

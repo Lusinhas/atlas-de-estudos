@@ -20,6 +20,7 @@ export async function read(
   kind: Kind,
   permitted: (next: URL) => boolean,
   signal?: AbortSignal,
+  cookie?: string,
 ) {
   let url = start;
   for (let hop = 0; hop < 5; hop++) {
@@ -27,7 +28,11 @@ export async function read(
       method: "GET",
       credentials: "omit",
       redirect: "manual",
-      headers: { Accept: accepts[kind], "Accept-Language": "pt-BR,pt;q=0.9" },
+      headers: {
+        Accept: accepts[kind],
+        "Accept-Language": "pt-BR,pt;q=0.9",
+        ...(cookie ? { Cookie: cookie } : {}),
+      },
       signal: signal
         ? AbortSignal.any([signal, AbortSignal.timeout(15_000)])
         : AbortSignal.timeout(15_000),
@@ -39,7 +44,7 @@ export async function read(
 
     await response.body?.cancel();
     url = new URL(location, url);
-    if (url.origin !== start.origin || !permitted(url)) {
+    if (cookie || url.origin !== start.origin || !permitted(url)) {
       throw new Error("Redirecionamento fora dos recursos autorizados.");
     }
   }

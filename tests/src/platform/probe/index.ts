@@ -1,6 +1,5 @@
-import { chromium } from "@playwright/test";
-import { origin } from "./access";
-import { probe, report } from "./session";
+import { probe, report } from "~/platform/probe/flow";
+import { origin } from "~/platform/probe/network";
 
 async function run(value: string | undefined) {
   if (!value) {
@@ -10,18 +9,30 @@ async function run(value: string | undefined) {
   let address: string;
   try {
     address = origin(value);
+    if (
+      Bun.env.CI &&
+      ["localhost", "127.0.0.1", "[::1]"].includes(new URL(address).hostname)
+    ) {
+      return report("configuration");
+    }
   } catch {
     return report("configuration");
   }
 
   try {
+    delete process.env.DEBUG;
+    delete process.env.PWDEBUG;
+    const { chromium } = await import("@playwright/test");
     const browser = await chromium.launch({
       executablePath: Bun.env.ATLAS_CHROMIUM || undefined,
       timeout: 15_000,
     });
 
     try {
-      return await probe(browser, address);
+      return await probe(browser, address, undefined, {
+        email: Bun.env.ATLAS_PROBE_EMAIL,
+        password: Bun.env.ATLAS_PROBE_PASSWORD,
+      });
     } finally {
       await browser.close();
     }
@@ -32,4 +43,6 @@ async function run(value: string | undefined) {
 
 const result = await run(Bun.env.ATLAS_PROBE_ORIGIN);
 console.log(JSON.stringify(result));
-process.exitCode = { ok: 0, disabled: 0, failed: 1, configuration: 2 }[result.status];
+process.exitCode = { ok: 0, disabled: 0, failed: 1, restricted: 1, configuration: 2 }[
+  result.status
+];

@@ -166,11 +166,23 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [local.ts](../../tests/src/platform/hosting/local.ts) — Valida a origem local permitida para as suítes que podem modificar dados.
     - **probe/**
 
-      - [index.ts](../../tests/src/platform/probe/index.ts) — Ativa a sonda somente com a origem configurada e traduz os resultados em uma linha JSON e no código de saída do processo.
-      - [access.ts](../../tests/src/platform/probe/access.ts) — Valida a origem e libera apenas leituras públicas da aula escolhida, do caderno e dos arquivos do site, com requisições sem credenciais e sem redirecionamentos.
-      - [journey.ts](../../tests/src/platform/probe/journey.ts) — Descobre a aula na biblioteca, confirma o texto de leitura, salva a anotação pela interface e procura seu conteúdo e vínculo no caderno recarregado.
-      - [probe.spec.ts](../../tests/src/platform/probe/probe.spec.ts) — Testa sucesso e falhas independentes na aula e na reabertura do caderno com Workers locais, além das restrições de rede.
-      - [session.ts](../../tests/src/platform/probe/session.ts) — Controla a sessão temporária do Chromium, o prazo da execução e o resultado de cada etapa.
+      - [index.ts](../../tests/src/platform/probe/index.ts) — Valida a origem, lê a configuração opcional de autenticação e traduz o resultado da sonda em um código de saída e JSON sem dados da sessão.
+      - **checks/**
+
+        - [identity.spec.ts](../../tests/src/platform/probe/checks/identity.spec.ts) — Verifica as requisições permitidas no modo restrito, a rejeição de contas da equipe e de segundo fator e o encerramento da sessão temporária.
+        - [index.ts](../../tests/src/platform/probe/checks/index.ts) — Encaminha leituras dos testes de monitoramento aos Workers locais com a codificação de transporte resolvida.
+        - [probe.spec.ts](../../tests/src/platform/probe/checks/probe.spec.ts) — Testa o percurso público, registra falhas por etapa e verifica que o navegador não encaminha credenciais, outros destinos ou métodos.
+      - **flow/**
+
+        - [index.ts](../../tests/src/platform/probe/flow/index.ts) — Expõe o executor da jornada e o formato resumido do resultado.
+        - [journey.ts](../../tests/src/platform/probe/flow/journey.ts) — Descobre a aula na biblioteca, confirma o texto de leitura, salva a anotação e procura seu vínculo no caderno recarregado.
+        - [session.ts](../../tests/src/platform/probe/flow/session.ts) — Controla a sessão efêmera do Chromium, o prazo e o resultado de cada etapa.
+      - **network/**
+
+        - [access.ts](../../tests/src/platform/probe/network/access.ts) — Valida a origem e medeia leituras de aula, caderno e recursos com credenciais apenas para documentos e dados permitidos.
+        - [identity.ts](../../tests/src/platform/probe/network/identity.ts) — Detecta políticas de acesso, confirma o papel de estudante e guarda apenas em memória o cookie usado para ler o acervo restrito e encerrar a sessão.
+        - [index.ts](../../tests/src/platform/probe/network/index.ts) — Expõe a política de rede e a autenticação temporária ao executor.
+        - [request.ts](../../tests/src/platform/probe/network/request.ts) — Executa as requisições dedicadas para detectar a política, iniciar ou encerrar a sessão, mantendo qualquer redirecionamento fora do fluxo.
     - **recovery/**
 
       - [archive.test.ts](../../tests/src/platform/recovery/archive.test.ts) — Exporta o acervo sintético pelos endpoints autenticados, restaura os volumes em D1 e R2 novos e confere as leituras públicas. Exercita rejeições de acesso, arquivo inválido, restauração incompleta e mídia adulterada.

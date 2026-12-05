@@ -1,11 +1,16 @@
 import type { Browser, BrowserContextOptions } from "@playwright/test";
-import { origin, PublicAccess } from "./access";
+import {
+  type Credentials,
+  origin,
+  ProbeIdentity,
+  PublicAccess,
+} from "~/platform/probe/network";
 import { notebook, openLesson } from "./journey";
 
 type Check = "skipped" | "ok" | "failed";
 
 export interface Report {
-  status: "disabled" | "configuration" | "ok" | "failed";
+  status: "disabled" | "configuration" | "restricted" | "ok" | "failed";
   lesson: Check;
   notebook: Check;
 }
@@ -18,6 +23,7 @@ export async function probe(
   browser: Browser,
   address: string,
   viewport?: BrowserContextOptions["viewport"],
+  credentials: Credentials = {},
 ): Promise<Report> {
   const access = new PublicAccess(origin(address));
   const result = report("failed");
@@ -29,6 +35,7 @@ export async function probe(
     viewport,
   });
   const controller = new AbortController();
+  const identity = new ProbeIdentity(access.origin, controller.signal);
   const stop = () => {
     controller.abort();
     return context.close().catch(() => {});
@@ -36,10 +43,17 @@ export async function probe(
   const deadline = setTimeout(() => void stop(), 45_000);
 
   try {
+    const state = await identity.start(credentials);
+    if (state !== "ready") {
+      return report(state);
+    }
+
     context.setDefaultTimeout(7_000);
     context.setDefaultNavigationTimeout(12_000);
     await context.routeWebSocket(/.*/, (socket) => socket.close());
-    await context.route(/.*/, (route) => access.handle(route, controller.signal));
+    await context.route(/.*/, (route) =>
+      access.handle(route, controller.signal, identity.header),
+    );
     const page = await context.newPage();
 
     result.lesson = "failed";
@@ -54,6 +68,9 @@ export async function probe(
   } finally {
     clearTimeout(deadline);
     await stop();
+    await identity.close().catch(() => {
+      result.status = "failed";
+    });
   }
 
   return result;

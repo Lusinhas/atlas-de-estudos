@@ -1,6 +1,7 @@
 import { expect, test } from "@playwright/test";
-import { origin, PublicAccess } from "./access";
-import { probe } from "./session";
+import { probe } from "~/platform/probe/flow";
+import { origin, PublicAccess } from "~/platform/probe/network";
+import { forward } from "./index";
 
 test("a sonda confirma leitura e reabertura da anotação no Worker local", async ({
   browser,
@@ -34,11 +35,7 @@ test("a sonda distingue falha ao abrir a aula de falha ao reabrir o caderno", as
         return new Response(null, { status: 503 });
       }
 
-      const source = await fetch(new URL(path, baseURL), { redirect: "error" });
-      return new Response(source.body, {
-        status: source.status,
-        headers: { "content-type": source.headers.get("content-type") ?? "" },
-      });
+      return forward(new URL(path, baseURL));
     },
   });
 

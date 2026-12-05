@@ -1,5 +1,5 @@
 import type { Page } from "@playwright/test";
-import type { PublicAccess } from "./access";
+import type { PublicAccess } from "~/platform/probe/network";
 
 export async function openLesson(page: Page, access: PublicAccess) {
   let path = "/aulas";
