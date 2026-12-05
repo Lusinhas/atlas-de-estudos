@@ -10,18 +10,19 @@ import { Utilities } from "./utilities";
 export function Editor({ data }: PageProps) {
   const state = data as EditorState;
   const { section, token, mode, id } = state;
-  const home = !section || !token;
-  const title = !token ? "Acesso da equipe" : heading(state);
-  const description = !token
-    ? "Entre para revisar e publicar o material da plataforma."
-    : home
-      ? "Acompanhe as coleções e cuide do acervo do Atlas."
-      : id
-        ? resources[section]?.[1]
-        : descriptions[section];
+  if (!token) {
+    return <Login />;
+  }
+
+  const home = !section;
+  const description = home
+    ? "Acompanhe as coleções e cuide do acervo do Atlas."
+    : id
+      ? resources[section]?.[1]
+      : descriptions[section];
 
   return (
-    <div className={`wrap page editor ${!token ? "editor-login" : ""}`}>
+    <div className="wrap page editor">
       <nav className="crumb" aria-label="Caminho da página">
         <a href="/">Início</a> /
         {home ? (
@@ -34,20 +35,18 @@ export function Editor({ data }: PageProps) {
       </nav>
       {mode !== "pistas" && (
         <PageHeader
-          title={title}
+          title={heading(state)}
           image={home ? "/art/sections/questions.webp" : undefined}
           description={description}
         >
-          {token && section === "estudantes" && (
+          {section === "estudantes" && (
             <a className="button" href="#estudantes">
               Ver contas de estudantes
             </a>
           )}
         </PageHeader>
       )}
-      {!token ? (
-        <Login />
-      ) : home ? (
+      {home ? (
         <Dashboard state={state} />
       ) : section === "estudantes" && state.students ? (
         <Students catalog={state.students} token={token} term={state.term} />

@@ -1,51 +1,27 @@
-main:has(> .editor-login) {
-  display: grid;
+.editor-login > .crumb {
+  margin-block-start: 0;
+  font-weight: 400;
+  text-decoration: none;
+}
+.editor-login .crumb a {
+  display: inline-flex;
+  min-height: 44px;
   align-items: center;
 }
-.editor-login.page {
-  padding-block: 1.1rem 1rem;
+.editor-login .crumb a:is(:hover, :focus-visible) {
+  text-decoration: underline;
 }
-.editor-login .hero-image img {
-  height: 212px;
+.editor-login .identity-content h1 {
+  margin-bottom: 0.65rem;
 }
-.editor-login .editor-form {
-  padding: clamp(16px, 2vw, 26px);
-  padding-block-end: 1rem;
-  border-color: #29417d;
-  box-shadow: 1px 4px #9baecf;
+.editor-login .identity-content > p {
+  max-width: 38ch;
+  color: #435576;
+  line-height: 1.55;
 }
-.editor-login label {
-  gap: 0.43rem;
-  font-weight: 720;
-  font-size: 0.89rem;
+.editor-login .identity-content .editor-form {
+  margin-block: 1.45rem 0;
 }
-.editor-login input:not([type="checkbox"]) {
-  min-height: 0;
-  padding: 0.74rem 0.85rem;
-  border-color: #778bad;
-  border-radius: 9px;
-  box-shadow: inset 0 2px #e5eaf3;
-  font-weight: 460;
-}
-.editor-login .button {
-  min-height: 43px;
-  padding: 0.62rem 1.1rem;
-  border: 2px solid #192d76;
-  box-shadow: 0 4px #192d76;
-}
-@media (min-width: 681px) and (max-width: 900px) {
-  .editor-login .hero-image img {
-    height: 201px;
-  }
-}
-@media (max-width: 680px) {
-  .editor-login.page {
-    padding-block-start: 0.6rem;
-  }
-  .editor-login .hero-image img {
-    height: 106px;
-  }
-  .editor-login > .hero {
-    margin-bottom: 1.6rem;
-  }
+.editor-login .identity-visual img {
+  width: 75%;
 }
