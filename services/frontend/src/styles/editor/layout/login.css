@@ -11,8 +11,8 @@
 .editor-login .crumb a:is(:hover, :focus-visible) {
   text-decoration: underline;
 }
-.editor-login .identity-content h1 {
-  margin-bottom: 0.65rem;
+.identity.editor-login .identity-content h1 {
+  margin-bottom: 0.5rem;
 }
 .editor-login .identity-content > p {
   max-width: 38ch;
@@ -20,7 +20,7 @@
   line-height: 1.55;
 }
 .editor-login .identity-content .editor-form {
-  margin-block: 1.45rem 0;
+  margin-block: 1rem 0;
 }
 .editor-login .identity-visual img {
   width: 75%;

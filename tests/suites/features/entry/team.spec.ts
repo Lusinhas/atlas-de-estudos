@@ -12,6 +12,26 @@ test("a equipe entra na instalação aberta após corrigir suas credenciais", as
   try {
     await page.goto(`${site.origin}/admin`);
     await expect(page.getByRole("heading", { name: "Acesso da equipe" })).toBeVisible();
+    const description = page.getByText(/Entre com seu usuário editorial/);
+    const spacing = await description.evaluate((copy) => {
+      const title = copy.previousElementSibling;
+      const label = copy.parentElement?.querySelector("label");
+      if (!title || !label) {
+        throw new Error("A descrição deve ligar o título ao primeiro campo.");
+      }
+
+      const bounds = copy.getBoundingClientRect();
+      const line = Number.parseFloat(getComputedStyle(copy).lineHeight);
+
+      return [
+        (bounds.top - title.getBoundingClientRect().bottom) / line,
+        (label.getBoundingClientRect().top - bounds.bottom) / line,
+      ];
+    });
+    expect(Math.min(...spacing)).toBeGreaterThan(0);
+    expect(spacing[0]).toBeLessThan(0.4);
+    expect(spacing[1]).toBeLessThan(0.8);
+
     const navigation = page.getByRole("navigation", { name: "Caminho da página" });
     await expect(navigation.getByRole("link", { name: "Início" })).toHaveAttribute(
       "href",
