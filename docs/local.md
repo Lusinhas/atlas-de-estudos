@@ -18,6 +18,8 @@ Para mudar a porta, use `make dev PORT=8800`. O caderno pertence à origem do si
 
 Na primeira compilação, o frontend baixa os arquivos identificados pelo catálogo de arte e confere cada SHA-256. Os arquivos originais ficam em `services/frontend/.atlas/assets`. A distribuição inclui as imagens e as fontes em `services/frontend/dist`.
 
+A fonte de títulos Atlas Incisa é gerada a partir da Bricolage Grotesque, distribuída sob a SIL Open Font License. O build fixa o tamanho óptico e a largura, preserva o peso variável e aplica o desenho do Atlas a seis letras. As fontes necessárias vêm de endereços públicos, inclusive em uma instalação nova.
+
 Depois da primeira compilação, execute `ATLAS_ASSET_OFFLINE=1 make build-frontend` para usar apenas o cache. Use `ATLAS_ASSET_CACHE` para compartilhar um diretório de cache entre checkouts.
 
 [Catálogo das ilustrações](../services/frontend/scripts/assets/catalog/stickers.tsv) · [Fontes e licenças](../services/frontend/scripts/assets/catalog/fonts.ts)
