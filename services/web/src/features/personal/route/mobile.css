@@ -1,0 +1,14 @@
+@media (max-width: 42rem) {
+  .atlas-section-line {
+    align-items: flex-start;
+  }
+  .atlas-notebook-empty {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .atlas-notebook-empty::before {
+    display: none;
+  }
+  .atlas-notebook-tools {
+    align-items: flex-start;
+  }
+}
