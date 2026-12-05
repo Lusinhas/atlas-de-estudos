@@ -1,3 +1,4 @@
+import { ExternalLink } from "lucide-react";
 import { Icon } from "~/ui/elements";
 
 export const creditPanel = "art-credits";
@@ -31,7 +32,7 @@ export function Credits() {
           target="_blank"
           href="https://www.flaticon.com/authors/stickers"
         >
-          Stickers no Flaticon <span aria-hidden="true">↗</span>
+          Stickers no Flaticon <ExternalLink size={13} aria-hidden="true" />
         </a>
         .
       </p>

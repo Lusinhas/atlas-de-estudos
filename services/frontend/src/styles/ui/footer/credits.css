@@ -45,6 +45,10 @@
   font-weight: 630;
 }
 
+.credits a svg {
+  vertical-align: -0.13em;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .credits {
     opacity: 0;
