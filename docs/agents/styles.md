@@ -243,10 +243,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [ui/footer/](../../services/frontend/src/styles/ui/footer/)
 
-- [index.ts](../../services/frontend/src/styles/ui/footer/index.ts) — Reúne os estilos da navegação de rodapé, dos créditos e das adaptações para telas menores.
-- [credits.css](../../services/frontend/src/styles/ui/footer/credits.css) — Posiciona a janela de créditos de arte e tipografia e estiliza sua abertura, seus links e o botão de fechar.
-- [footer.css](../../services/frontend/src/styles/ui/footer/footer.css) — Alinha a marca e os links do rodapé e identifica o destino atual e o acesso aos aparelhos.
-- [mobile.css](../../services/frontend/src/styles/ui/footer/mobile.css) — Reorganiza os links e o botão de créditos do rodapé conforme a largura disponível.
+- [index.ts](../../services/frontend/src/styles/ui/footer/index.ts) — Carrega os estilos da barra inferior e do painel de créditos.
+- [credits.css](../../services/frontend/src/styles/ui/footer/credits.css) — Posiciona o painel de autoria e licenças acima do botão e estiliza seus links, sua abertura e seu controle de fechamento.
+- [footer.css](../../services/frontend/src/styles/ui/footer/footer.css) — Centraliza o botão de créditos na faixa azul, realça o foco e reserva espaço para o indicador de gestos do celular.
 
 ### [ui/header/](../../services/frontend/src/styles/ui/header/)
 
@@ -259,4 +258,4 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/interaction/](../../services/frontend/src/styles/ui/interaction/)
 
 - [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Aplica os estados interativos após a composição das faixas de navegação e do rodapé em `ui/index.ts`.
-- [controls.css](../../services/frontend/src/styles/ui/interaction/controls.css) — Desenha as faces dos controles do cabeçalho e do rodapé nos estados de seleção, passagem do ponteiro e pressão.
+- [controls.css](../../services/frontend/src/styles/ui/interaction/controls.css) — Desenha as faces dos controles do cabeçalho e do botão de créditos nos estados de seleção, passagem do ponteiro e pressão.

@@ -862,8 +862,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/footer/](../../services/frontend/src/ui/footer/)**
 
-- [credits.tsx](../../services/frontend/src/ui/footer/credits.tsx) — Abre o painel de créditos e controla a interação e o foco ao fechá-lo.
-- [footer.tsx](../../services/frontend/src/ui/footer/footer.tsx) — Compõe os links do rodapé e a ação que apresenta os créditos.
+- [credits.tsx](../../services/frontend/src/ui/footer/credits.tsx) — Exibe a autoria e as licenças das ilustrações em um painel que pode ser fechado pelo teclado.
+- [footer.tsx](../../services/frontend/src/ui/footer/footer.tsx) — Apresenta o botão de créditos como a única ação da barra inferior.
 - [index.ts](../../services/frontend/src/ui/footer/index.ts) — Expõe o rodapé da interface principal.
 
 **[ui/header/](../../services/frontend/src/ui/header/)**

@@ -1,48 +1,19 @@
-import { Brand } from "~/ui/common";
-import { Icon } from "~/ui/elements";
-import { Credits } from "./credits";
+import { Palette } from "lucide-react";
+import { Credits, creditPanel } from "./credits";
 
-const destinations = [
-  ["/aulas", "Aulas"],
-  ["/caderno", "Meu caderno"],
-  ["/sincronizar", "Sincronizar aparelhos"],
-];
-
-export function Footer({
-  path,
-  signedIn,
-  editorial,
-}: {
-  path: string;
-  editorial: boolean;
-  signedIn: boolean;
-}) {
+export function Footer() {
   return (
     <footer className="foot">
-      <div className="wrap foot-row">
-        <Brand />
-        <nav aria-label="Rodapé">
-          {destinations.map(([href, label]) => {
-            const current = path === href || path.startsWith(`${href}/`);
-            const devices = href === "/sincronizar";
-
-            return (
-              <a
-                key={href}
-                href={href}
-                aria-current={current ? "page" : undefined}
-                className={devices ? "devices" : undefined}
-              >
-                {devices && <Icon name="devices" size={18} />}
-                <span>{label}</span>
-              </a>
-            );
-          })}
-          {editorial && <a href="/admin">Painel editorial</a>}
-          {signedIn && <a href="/conta">Minha conta</a>}
-          <Credits />
-        </nav>
-      </div>
+      <button
+        type="button"
+        className="credits-trigger"
+        aria-haspopup="dialog"
+        popoverTarget={creditPanel}
+      >
+        <Palette size={19} strokeWidth={1.8} aria-hidden="true" />
+        Créditos das artes
+      </button>
+      <Credits />
     </footer>
   );
 }

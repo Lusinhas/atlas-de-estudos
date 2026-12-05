@@ -32,15 +32,12 @@ export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) 
         url={url}
         editorial={!page.student?.restricted || page.student.editorial}
         locked={!!page.student?.restricted && !page.student.id}
+        signedIn={!!page.student?.id}
       />
       <main id="conteudo" tabIndex={-1}>
         {page.status >= 400 ? <Missing status={page.status} /> : screen}
       </main>
-      <Footer
-        path={url.pathname}
-        signedIn={!!page.student?.id}
-        editorial={!!page.student?.editorial}
-      />
+      <Footer />
     </>
   );
 }

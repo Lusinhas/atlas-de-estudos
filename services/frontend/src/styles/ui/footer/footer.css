@@ -1,46 +1,32 @@
 .foot {
+  display: grid;
+  justify-items: center;
   margin-top: clamp(4px, 0.9vw, 16px);
+  padding: 1rem;
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
   border-top: 2px solid #7eacfa;
   background: #203977;
-  color: white;
 }
-.foot-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem clamp(1rem, 2.8vw, 2.5rem);
-  padding-block: 1.1rem;
-}
-.foot nav {
-  flex: 1;
-  display: flex;
-  justify-content: flex-end;
-  gap: 8px;
-}
-.foot nav > a,
-.credit-wrap > button {
+.credits-trigger {
+  anchor-name: --art-credits;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.4rem;
-  padding: 0.48rem clamp(0.65rem, 1.2vw, 1rem);
-  min-height: 42px;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.55rem 1rem;
+  border: 1px solid #91b2e6;
   border-radius: 9px;
   background: #365591;
-  border: 1px solid #7996c9;
   box-shadow: 0 2px #132b60;
   color: white;
   font:
     630 0.9rem / 1.25 Inter,
     sans-serif;
-  text-decoration: none;
 }
-.foot nav > .devices {
-  background: #4265a5;
-  border-color: #99b9ec;
+.credits-trigger svg {
+  color: #c1dcff;
 }
-.foot nav > [aria-current] {
-  color: #203c76;
-  background: #edf4ff;
-  border-color: #d7e5fb;
+.credits-trigger:focus-visible {
+  outline-color: #deedff;
 }

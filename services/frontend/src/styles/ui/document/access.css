@@ -16,8 +16,7 @@
   outline: 3px solid #4366df;
   outline-offset: 3px;
 }
-.mast :focus-visible,
-.foot-row > a:focus-visible {
+.mast :focus-visible {
   outline-color: #bedcff;
 }
 @media (max-width: 720px) {
