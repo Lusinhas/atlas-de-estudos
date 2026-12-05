@@ -5,7 +5,7 @@ use crate::platform::store::Store;
 use crate::transport::Error;
 
 pub(super) const STRATEGY_COURSE: &str = "estrategias-de-prova";
-const ORDER: &str = "_coursePosition,_modulePosition,position,id";
+const ORDER: &str = "_coursePosition, _modulePosition, position, id";
 
 fn scope(strategy: bool) -> &'static str {
     if strategy {
@@ -20,13 +20,22 @@ pub(super) async fn strategy_navigation(
     id: &str,
 ) -> Result<Navigation, Error> {
     let query = format!(
-        "WITH sequence AS (
-            SELECT id current, lag(id) OVER path previous, lead(id) OVER path next
-            FROM atlas_lesson WHERE courseSlug = ?1 WINDOW path AS (ORDER BY {ORDER})
-        )
-        SELECT l.* FROM sequence s JOIN atlas_lesson l
-        ON l.id IN (s.previous, s.current, s.next)
-        WHERE s.current = ?2 ORDER BY {ORDER}"
+        "
+            WITH sequence AS (
+                SELECT
+                    id current,
+                    lag(id) OVER path previous,
+                    lead(id) OVER path next
+                FROM atlas_lesson
+                WHERE courseSlug = ?1
+                WINDOW path AS (ORDER BY {ORDER})
+            )
+            SELECT l.*
+            FROM sequence s
+            JOIN atlas_lesson l ON l.id IN (s.previous, s.current, s.next)
+            WHERE s.current = ?2
+            ORDER BY {ORDER}
+        "
     );
     let rows = db.rows(&query, &[STRATEGY_COURSE, id]).await?;
 
@@ -62,8 +71,13 @@ pub async fn facets(db: &Store, strategy: bool) -> Result<Value, Error> {
     let areas = db
         .rows(
             &format!(
-                "SELECT _area area,_area value,count(*) count FROM atlas_lesson
-        WHERE {scope} GROUP BY _area ORDER BY _area"
+                "
+                    SELECT _area area, _area value, count(*) count
+                    FROM atlas_lesson
+                    WHERE {scope}
+                    GROUP BY _area
+                    ORDER BY _area
+                "
             ),
             &[STRATEGY_COURSE],
         )
@@ -71,8 +85,13 @@ pub async fn facets(db: &Store, strategy: bool) -> Result<Value, Error> {
     let kinds = db
         .rows(
             &format!(
-                "SELECT kind,kind value,count(*) count FROM atlas_lesson
-        WHERE {scope} GROUP BY kind ORDER BY kind"
+                "
+                    SELECT kind, kind value, count(*) count
+                    FROM atlas_lesson
+                    WHERE {scope}
+                    GROUP BY kind
+                    ORDER BY kind
+                "
             ),
             &[STRATEGY_COURSE],
         )
@@ -80,11 +99,18 @@ pub async fn facets(db: &Store, strategy: bool) -> Result<Value, Error> {
     let courses = db
         .rows(
             &format!(
-                "SELECT c.id,c.slug,c.title,c.description,c.position,
-        c.area,count(*) count, coalesce(t.stageCount,0) stageCount FROM courses c
-        JOIN atlas_lesson l ON l.courseSlug=c.slug
-        LEFT JOIN atlas_track t ON t.slug=c.slug
-        WHERE {scope} GROUP BY c.id ORDER BY c.position,c.title"
+                "
+                    SELECT
+                        c.id, c.slug, c.title, c.description, c.position, c.area,
+                        count(*) count,
+                        coalesce(t.stageCount, 0) stageCount
+                    FROM courses c
+                    JOIN atlas_lesson l ON l.courseSlug = c.slug
+                    LEFT JOIN atlas_track t ON t.slug = c.slug
+                    WHERE {scope}
+                    GROUP BY c.id
+                    ORDER BY c.position, c.title
+                "
             ),
             &[STRATEGY_COURSE],
         )

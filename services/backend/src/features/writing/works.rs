@@ -34,19 +34,27 @@ pub async fn read(
     let collection = Collection::from_path(uri.path());
     let sql = match collection {
         Collection::Repertoires => {
-            "SELECT * FROM atlas_repertoire
-            WHERE id=?1 OR slug=?1"
+            "
+                SELECT *
+                FROM atlas_repertoire
+                WHERE id = ?1 OR slug = ?1
+            "
         }
         Collection::Models => {
-            "SELECT m.*,r.content AS \"@content\",
-            r.comments AS \"@comments\" FROM atlas_model m
-            JOIN essay_models r ON r.id=m.id
-            WHERE m.id=?1 OR m.slug=?1 OR m.urlSlug=?1"
+            r#"
+                SELECT m.*, r.content AS "@content", r.comments AS "@comments"
+                FROM atlas_model m
+                JOIN essay_models r ON r.id = m.id
+                WHERE m.id = ?1 OR m.slug = ?1 OR m.urlSlug = ?1
+            "#
         }
         Collection::Essays => {
-            "SELECT e.*,p.context AS \"@context\",e._visible AS visible
-            FROM atlas_essay e JOIN essay_prompts p ON p.id=e.id
-            WHERE e.id=?1 OR e.slug=?1"
+            r#"
+                SELECT e.*, p.context AS "@context", e._visible AS visible
+                FROM atlas_essay e
+                JOIN essay_prompts p ON p.id = e.id
+                WHERE e.id = ?1 OR e.slug = ?1
+            "#
         }
     };
     let mut value = db.one(sql, &[&id]).await?;

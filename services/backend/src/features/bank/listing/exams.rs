@@ -29,8 +29,14 @@ pub async fn list(
     search::institutions(&mut f, &p.values("institutions"));
     search::exams(db, p, &mut f).await?;
 
-    super::cards::projected(db, "atlas_exam_inventory", &f, "year DESC,title,id", page)
-        .await
+    super::cards::projected(
+        db,
+        "atlas_exam_inventory",
+        &f,
+        "year DESC, title, id",
+        page,
+    )
+    .await
 }
 
 #[send]
@@ -47,14 +53,27 @@ pub async fn read(
 ) -> Reply {
     let db = Store::open(&env)?;
     let (page, size) = Params::new(raw.as_deref()).page()?;
-    let detail =
-        "SELECT *,_metadata AS \"@metadata\" FROM atlas_exam_inventory WHERE id=?";
+    let detail = r#"
+        SELECT *, _metadata AS "@metadata"
+        FROM atlas_exam_inventory
+        WHERE id = ?
+    "#;
     let sql = format!(
-        "SELECT q.*,m.number AS variantNumber,m.code AS variantCode,
-        m.page AS variantPage,e._card AS \"@variantExam\" FROM atlas_membership m
-        JOIN atlas_question q ON q.id=m.questionId JOIN atlas_exam e ON e.id=m.examId
-        WHERE e.id IN (SELECT memberId FROM atlas_booklet_source WHERE examId=?)
-            AND q._visible ORDER BY m.number,q.id LIMIT {size} OFFSET {}",
+        r#"
+            SELECT
+                q.*,
+                m.number AS variantNumber,
+                m.code AS variantCode,
+                m.page AS variantPage,
+                e._card AS "@variantExam"
+            FROM atlas_membership m
+            JOIN atlas_question q ON q.id = m.questionId
+            JOIN atlas_exam e ON e.id = m.examId
+            WHERE e.id IN (SELECT memberId FROM atlas_booklet_source WHERE examId = ?)
+                AND q._visible
+            ORDER BY m.number, q.id
+            LIMIT {size} OFFSET {}
+        "#,
         (page - 1) * size
     );
     let args = [id.as_str()];

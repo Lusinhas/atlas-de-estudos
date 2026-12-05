@@ -44,11 +44,16 @@ pub async fn detail(
     id: &str,
     course: Option<&str>,
 ) -> Result<serde_json::Value, crate::transport::Error> {
-    let query = "SELECT l.*,r.content AS \"@content\",s.document AS \"@study\"
-        FROM atlas_lesson l JOIN lessons r ON r.id=l.id
-        LEFT JOIN lesson_studies s ON s.source_key IN (r.source_key,r.slug)
-        WHERE (l.id=?1 OR l.slug=?1 OR l.urlSlug=?1) AND (?2='' OR l.courseSlug=?2)
-        ORDER BY l.position LIMIT 1";
+    let query = r#"
+        SELECT l.*, r.content AS "@content", s.document AS "@study"
+        FROM atlas_lesson l
+        JOIN lessons r ON r.id = l.id
+        LEFT JOIN lesson_studies s ON s.source_key IN (r.source_key, r.slug)
+        WHERE (l.id = ?1 OR l.slug = ?1 OR l.urlSlug = ?1)
+            AND (?2 = '' OR l.courseSlug = ?2)
+        ORDER BY l.position
+        LIMIT 1
+    "#;
     let mut lesson = db.one(query, &[id, course.unwrap_or("")]).await?;
     let mut study = crate::platform::store::field(&mut lesson, "study");
 

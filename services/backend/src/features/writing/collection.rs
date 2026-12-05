@@ -29,9 +29,9 @@ impl Collection {
 
     pub(super) fn source(&self) -> (&'static str, &'static str) {
         match self {
-            Self::Essays => ("atlas_essay", "year DESC,slug,id"),
-            Self::Models => ("atlas_model", "year DESC,slug,id"),
-            Self::Repertoires => ("atlas_repertoire", "name,id"),
+            Self::Essays => ("atlas_essay", "year DESC, slug, id"),
+            Self::Models => ("atlas_model", "year DESC, slug, id"),
+            Self::Repertoires => ("atlas_repertoire", "name, id"),
         }
     }
 
@@ -53,14 +53,13 @@ impl Collection {
                 filter.options(params, "boards", "board");
                 filter.search(
                     params,
-                    "(title || ' ' || coalesce(theme,'')
-                    || ' ' || coalesce(author,''))",
+                    "(title || ' ' || coalesce(theme, '')
+                        || ' ' || coalesce(author, ''))",
                 );
             }
             Self::Repertoires => filter.search(
                 params,
-                "(name || ' ' || coalesce(idea,'')
-                || ' ' || coalesce(author,''))",
+                "(name || ' ' || coalesce(idea, '') || ' ' || coalesce(author, ''))",
             ),
         }
 
@@ -73,8 +72,13 @@ fn institutions(filter: &mut Filter, params: &Params) {
 
     if !boards.is_empty() {
         filter.bind(
-            "_institution IN (SELECT id FROM institutions
-                WHERE slug IN (SELECT value FROM json_each(?)))",
+            "
+                _institution IN (
+                    SELECT id
+                    FROM institutions
+                    WHERE slug IN (SELECT value FROM json_each(?))
+                )
+            ",
             &serde_json::to_string(&boards).unwrap(),
         );
     }
