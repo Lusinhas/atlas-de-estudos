@@ -10,5 +10,4 @@
 | Consultar a configuração dos Workers, preservar arquivos e recuperar dados | [Operação](operations.md) |
 | Receber registros ou avisos opcionais de falha | [Monitoramento e webhooks](monitoring.md) |
 | Conferir créditos e condições de redistribuição | [Créditos e licenças](licenses.md) |
-
-[Índice da documentação](../README.md)
+| Localizar a arquitetura, a especificação e os mapas de código | [Índice da documentação](../README.md) |

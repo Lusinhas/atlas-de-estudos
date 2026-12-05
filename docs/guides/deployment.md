@@ -12,11 +12,12 @@ Use um terminal com Bash. No Windows, abra o PowerShell como administrador, exec
 - **macOS.** Execute `xcode-select --install` para obter as ferramentas de compilação. Se já estiverem instaladas, siga para o próximo passo.
 - **Bun e Rust.** Instale o **Bun 1.4.5** e o **rustup** pelos instaladores oficiais. O projeto seleciona a versão do Rust e o alvo WebAssembly na instalação. Reabra o terminal depois de instalar.
 
-| Instruções oficiais | Link |
+| O que preparar | Onde consultar |
 | --- | --- |
 | Ubuntu no Windows | [Instalar o WSL](https://learn.microsoft.com/pt-br/windows/wsl/install) |
 | Bun e escolha de versão | [Instalação do Bun](https://bun.com/docs/installation) |
 | Rust e Cargo | [Instalação pelo rustup](https://rustup.rs/) |
+| Testar o Atlas no próprio computador | [Instalação local do Atlas](local.md) |
 
 Confira as ferramentas e baixe o projeto. Se já tem uma cópia, abra a pasta que contém o `Makefile` e confira com `git status -sb` qual revisão está preparando.
 
@@ -37,7 +38,7 @@ Confira que `bun --version` mostrou `1.4.5`. Para instalar as dependências e o 
 make install
 ```
 
-A primeira compilação também precisa de internet para baixar fontes e ilustrações. Para experimentar tudo no próprio computador antes de mexer na Cloudflare, siga o [guia local](local.md).
+A primeira compilação também precisa de internet para baixar fontes e ilustrações. Para experimentar o Atlas antes de configurar a Cloudflare, use um acervo local.
 
 ## 2. Identificar a conta e os destinos
 
@@ -61,7 +62,8 @@ Se usar domínio próprio, coloque a zona DNS na conta da Cloudflare e cadastre 
 | --- | --- |
 | Conta e identificadores | [Localizar o Account ID na Cloudflare](https://developers.cloudflare.com/fundamentals/account/find-account-and-zone-ids/) |
 | Armazenamento de objetos | [Começar com o R2](https://developers.cloudflare.com/r2/get-started/) |
-| Endereço do frontend | [Endereço workers.dev](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/) · [Domínio próprio](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/) |
+| Usar o subdomínio da conta | [Endereço workers.dev](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/) |
+| Usar um domínio seu | [Domínio próprio](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/) |
 
 ## 3. Preencher a configuração local
 
@@ -118,7 +120,7 @@ Escolha **uma** forma de publicar a revisão. Pelo GitHub, as verificações e a
 
 1. Na Cloudflare, abra a página de tokens da conta, escolha **Create Token** e use **Edit Cloudflare Workers** como ponto de partida. Restrinja o token à conta do Atlas. Confira a permissão **Workers Scripts → Edit** para publicar os Workers e **D1 → Edit** para aplicar as migrações. Copie o token para um gerenciador de senhas.
 2. No repositório do GitHub que receberá a publicação, abra **Settings → Environments → New environment**. Use o nome exato `production`. Se o ambiente já existe, abra-o.
-3. Em **Environment secrets**, adicione **um segredo**, `CLOUDFLARE_API_TOKEN`. Em **Environment variables**, adicione **seis variáveis** com os valores da etapa 3. Elas se chamam `CLOUDFLARE_ACCOUNT_ID`, `ATLAS_FRONTEND_WORKER`, `ATLAS_BACKEND_WORKER`, `ATLAS_D1_ID`, `ATLAS_R2_BUCKET` e `WEB_DOMAIN`. O GitHub Actions precisa dos valores cadastrados no GitHub mesmo se você já os cadastrou no Codex Cloud. Para que os estudantes possam recuperar a senha, adicione também a variável `STUDENT_EMAIL_FROM` nesse ambiente e configure o remetente na Cloudflare. [Configurar o envio de e-mail](accounts.md#confirmar-endereços-de-e-mail)
+3. Em **Environment secrets**, adicione **um segredo**, `CLOUDFLARE_API_TOKEN`. Em **Environment variables**, adicione **seis variáveis** com os valores da etapa 3. Elas se chamam `CLOUDFLARE_ACCOUNT_ID`, `ATLAS_FRONTEND_WORKER`, `ATLAS_BACKEND_WORKER`, `ATLAS_D1_ID`, `ATLAS_R2_BUCKET` e `WEB_DOMAIN`. O GitHub Actions precisa dos valores cadastrados no GitHub mesmo se você já os cadastrou no Codex Cloud. Para que os estudantes possam recuperar a senha, adicione também a variável `STUDENT_EMAIL_FROM` nesse ambiente e configure o remetente na Cloudflare.
 4. Abra a pull request para `master` e acompanhe as verificações na aba **Checks**. O Wrangler simula a publicação nessa etapa. O site público continua atendendo a revisão atual.
 5. Ao mesclar a PR, o push na `master` inicia o workflow **Publicar Atlas**. Um push direto nessa branch também o inicia. Em **Actions**, abra a execução do commit, espere **Verificação do Atlas** passar e acompanhe **Publicação na Cloudflare**. Se o ambiente pedir aprovação, use **Review deployments** para liberar a execução.
 6. O job confere se o commit ainda é a ponta da `master`, aplica as migrações pendentes no D1 e publica primeiro o backend e depois o frontend. Um erro interrompe as etapas seguintes. Use a execução mais recente da `master` quando uma revisão for substituída por outra.
@@ -127,6 +129,7 @@ Escolha **uma** forma de publicar a revisão. Pelo GitHub, as verificações e a
 | --- | --- |
 | Criar e restringir o token | [Wrangler no GitHub Actions](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/) |
 | Segredos, variáveis e aprovações | [Ambientes de implantação do GitHub](https://docs.github.com/pt/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments) |
+| Configurar o remetente e validar a entrega | [Envio de e-mail](accounts.md#confirmar-endereços-de-e-mail) |
 | Sequência exata usada no Atlas | [Workflow de publicação](../../.github/workflows/deploy.yml) |
 
 ## 6B. Publicar manualmente
@@ -189,11 +192,16 @@ wrangler d1 execute NOME-DO-BANCO --remote \
   --command "SELECT id,email FROM student_users WHERE role='admin' AND disabled=0"
 ```
 
-Entre no **Início** com o e-mail e a senha administrativa, abra o **Painel** e confira a gestão de contas. No modo de leitura aberta, o acesso a `/admin` usa a credencial editorial. Depois de verificar o acesso, exclua `primeiro-acesso.sql` e a pasta temporária. [Gerenciar estudantes e cargos](accounts.md)
+Entre no **Início** com o e-mail e a senha administrativa, abra o **Painel** e confira a gestão de contas. No modo de leitura aberta, o acesso a `/admin` usa a credencial editorial. Depois de verificar o acesso, exclua `primeiro-acesso.sql` e a pasta temporária.
 
 ## Monitoramento e avisos opcionais
 
-A instalação funciona com as integrações desligadas. Para registrar falhas em Workers Logs, use a variável de ambiente `ATLAS_MONITORING=1` no método de publicação escolhido. Para receber avisos em um webhook, configure o destino e os monitores no Cloudflare Alerts. O guia explica como escolher os limites, o que chega ao destinatário e como desligar cada opção. [Monitorar falhas e configurar avisos](monitoring.md)
+A instalação funciona com as integrações desligadas. Para registrar falhas em Workers Logs, use a variável de ambiente `ATLAS_MONITORING=1` no método de publicação escolhido. Para receber avisos em um webhook, configure o destino e os monitores no Cloudflare Alerts.
+
+| Após a publicação | Guia |
+| --- | --- |
+| Gerenciar estudantes e definir quem pode editar o acervo | [Contas e cargos](accounts.md) |
+| Escolher limites, conferir o conteúdo dos avisos e desativar o monitoramento | [Monitorar falhas e configurar avisos](monitoring.md) |
 
 ## Se algo der errado
 
@@ -211,6 +219,7 @@ A instalação funciona com as integrações desligadas. Para registrar falhas e
 
 **Para recuperar dados**, decida primeiro quais gravações ocorreram após o marcador. Uma restauração do D1 altera o banco em uso e pode descartar trabalho posterior ao ponto escolhido. A reversão de um Worker preserva o estado atual do D1 e do R2. Quando a recuperação precisar abranger banco e arquivos, combine o marcador do D1 com a cópia correspondente das mídias. Registre a decisão e verifique as aulas, provas e imagens depois de restaurar.
 
-[Como reverter um Worker na Cloudflare](https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks/)
-
-[Voltar para os guias](README.md)
+| Referência | Quando consultar |
+| --- | --- |
+| [Como reverter um Worker na Cloudflare](https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks/) | Escolher uma versão anterior no painel. |
+| [Voltar para os guias](README.md) | Consultar os demais procedimentos de operação do Atlas. |

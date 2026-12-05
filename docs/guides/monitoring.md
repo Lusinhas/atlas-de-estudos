@@ -16,7 +16,12 @@ O Atlas funciona com os registros de aplicação e os avisos desligados. São du
 | `api_binding`, `asset_binding` | O frontend não conseguiu consultar o serviço da API ou entregar um recurso estático. Confira os bindings e as versões publicadas. |
 | `ssr_data`, `ssr_render` | O frontend encontrou uma falha ao preparar os dados ou renderizar a página no servidor. Confira a versão em **Deployments** e reproduza o fluxo com um acervo local. |
 
-O código emite categoria e status. Os eventos HTTP do backend incluem também o identificador da requisição. A configuração desliga os logs de invocação, os traces e o recurso Issues, e solicita a remoção dos parâmetros de consulta. O JavaScript entregue ao estudante não instala um coletor de telemetria. A Cloudflare administra os metadados de execução, o acesso e a retenção dos registros hospedados. [Funcionamento dos Workers Logs](https://developers.cloudflare.com/workers/observability/logs/workers-logs/) · [Métricas do runtime](https://developers.cloudflare.com/workers/observability/metrics-and-analytics/)
+O código emite categoria e status. Os eventos HTTP do backend incluem também o identificador da requisição. A configuração desliga os logs de invocação, os traces e o recurso Issues, e solicita a remoção dos parâmetros de consulta. O JavaScript entregue ao estudante não instala um coletor de telemetria. A Cloudflare administra os metadados de execução, o acesso e a retenção dos registros hospedados.
+
+| Documentação da Cloudflare | O que consultar |
+| --- | --- |
+| [Funcionamento dos Workers Logs](https://developers.cloudflare.com/workers/observability/logs/workers-logs/) | Consultar os registros e a retenção disponível para sua conta. |
+| [Métricas do runtime](https://developers.cloudflare.com/workers/observability/metrics-and-analytics/) | Interpretar as métricas operacionais fornecidas pela Cloudflare. |
 
 ## Conectar um webhook
 
@@ -31,13 +36,15 @@ Um webhook é um endereço que aceita avisos por HTTP. Quem administra o serviç
 
 As consultas retornam uma contagem agregada. O aviso pode trazer nome do monitor, estado e horário. Use os lembretes para controlar a repetição. Um evento de encerramento, quando entregue, indica recuperação. Se precisar confirmar a disponibilidade, confira o histórico, o gráfico e uma requisição a `/api/health`. Um monitor por contagem de erros precisa de tráfego para produzir sinal.
 
-[Configuração de monitores](https://developers.cloudflare.com/notifications/monitors/) · [Destinos de webhook](https://developers.cloudflare.com/notifications/get-started/configure-webhooks/) · [Formato dos avisos](https://developers.cloudflare.com/notifications/reference/webhook-payload-schema/)
+| Cloudflare Alerts | O que consultar |
+| --- | --- |
+| [Configuração de monitores](https://developers.cloudflare.com/notifications/monitors/) | Definir consultas, limites e frequência. |
+| [Destinos de webhook](https://developers.cloudflare.com/notifications/get-started/configure-webhooks/) | Configurar o receptor das notificações. |
+| [Formato dos avisos](https://developers.cloudflare.com/notifications/reference/webhook-payload-schema/) | Conferir os campos que chegam ao serviço de destino. |
 
 ## Verificar sem acionar um destino de verdade
 
 Rode `make test-operations` para conferir configuração, colisões e respostas da API com transporte simulado. `make test` acrescenta os contratos locais dos Workers e os fluxos de uso no navegador. O deploy não chama `make alerts`. O token de notificações e a URL do destinatário ficam fora dos bundles dos Workers.
-
-[Verificações do projeto](verification.md) · [Índice dos guias](README.md)
 
 ## Conferir se um estudante consegue ler e anotar
 
@@ -64,4 +71,10 @@ Em uma instalação restrita, use uma conta de teste dedicada com papel `student
 
 Uma aula publicada é necessária para a verificação. Em um teste manual no próprio computador, use uma origem de loopback como `http://127.0.0.1:8787`. No CI, a origem precisa ser HTTPS.
 
-**Para agendar pelo GitHub**, crie a variável de repositório `ATLAS_PROBE_ORIGIN` em **Settings → Secrets and variables → Actions → Variables**. Se o acervo for restrito, cadastre `ATLAS_PROBE_EMAIL` e `ATLAS_PROBE_PASSWORD` separadamente em **Secrets**, usando apenas a conta de teste. Em **Actions → Disponibilidade do Atlas**, use **Run workflow** para conferir a primeira execução. O GitHub agenda a sonda uma vez por hora. Remova a variável de origem para desligar o agendamento. O resultado inclui apenas o estado das etapas, sem endereço, credenciais ou capturas do navegador. [Workflow de disponibilidade](../../.github/workflows/monitor.yml)
+**Para agendar pelo GitHub**, crie a variável de repositório `ATLAS_PROBE_ORIGIN` em **Settings → Secrets and variables → Actions → Variables**. Se o acervo for restrito, cadastre `ATLAS_PROBE_EMAIL` e `ATLAS_PROBE_PASSWORD` separadamente em **Secrets**, usando apenas a conta de teste. Em **Actions → Disponibilidade do Atlas**, use **Run workflow** para conferir a primeira execução. O GitHub agenda a sonda uma vez por hora. Remova a variável de origem para desligar o agendamento. O resultado inclui apenas o estado das etapas, sem endereço, credenciais ou capturas do navegador.
+
+| Verificação | Onde consultar |
+| --- | --- |
+| Agendamento e etapas da sonda no GitHub | [Workflow de disponibilidade](../../.github/workflows/monitor.yml) |
+| Testes locais que simulam o envio de avisos | [Verificações do projeto](verification.md) |
+| Outros procedimentos de configuração e operação | [Índice dos guias](README.md) |

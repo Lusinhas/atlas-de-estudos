@@ -20,7 +20,10 @@ O job de compilação dos Workers prepara o cache de pacotes do Bun para os dema
 
 Entre execuções, o cache do Cargo reaproveita as dependências compatíveis com a toolchain e o perfil de cada job. Na mesma execução, os testes nativos viajam com suas bibliotecas já vinculadas no arquivo do Nextest. O runner de integração pode executá-los sem compilar Rust. O Worker usa bibliotecas geradas separadamente para WebAssembly. A compilação do frontend começa junto com a do backend. O cache compartilhado contém apenas os arquivos das fontes OFL. As ilustrações ficam fora do cache e do ZIP dos Workers. Os runners de integração, navegador, paridade, simulação e publicação recuperam as imagens das fontes oficiais e conferem o SHA-256 antes de usar o frontend. As auditorias consultam os avisos disponíveis a cada execução. O pacote aprovado é o que segue para a publicação na `master`.
 
-[Workflow de verificação](../../.github/workflows/verify.yml) · [Configuração da produção](operations.md)
+| Referência | O que consultar |
+| --- | --- |
+| [Workflow de verificação](../../.github/workflows/verify.yml) | Etapas executadas pelo CI, suas dependências e os artefatos gerados. |
+| [Configuração da produção](operations.md) | Variáveis e sequência de publicação dos Workers. |
 
 ## Verificações de desenvolvimento
 
@@ -52,9 +55,15 @@ O cenário de recuperação de senha usa o executável `openssl` para emitir um 
 
 ## Política de dependências Rust
 
-`make check` inclui `make check-deny`. A política examina o grafo resolvido a partir do lockfile do backend e rejeita vulnerabilidades, versões retiradas do registro, licenças fora da lista permitida, versões declaradas com curinga e registros ou repositórios Git fora da lista aprovada. As versões transitivas duplicadas geram avisos. No lockfile atual, elas vêm de gerações distintas das dependências criptográficas, do roteador Axum e de macros Rust. No CI, o arquivo binário oficial do cargo-deny fica em cache e tem seu SHA-256 conferido antes de cada uso. [Política do backend](../../services/backend/deny.toml) · [Release do cargo-deny](https://github.com/EmbarkStudios/cargo-deny/releases/tag/0.22.3)
+`make check` inclui `make check-deny`. A política examina o grafo resolvido a partir do lockfile do backend e rejeita vulnerabilidades, versões retiradas do registro, licenças fora da lista permitida, versões declaradas com curinga e registros ou repositórios Git fora da lista aprovada. As versões transitivas duplicadas geram avisos. No lockfile atual, elas vêm de gerações distintas das dependências criptográficas, do roteador Axum e de macros Rust. No CI, o arquivo binário oficial do cargo-deny fica em cache e tem seu SHA-256 conferido antes de cada uso.
 
-`make audit` continua consultando o RustSec com cargo-audit e os quatro lockfiles Bun. O aviso de manutenção do Chrono, dependência do Workers Rust SDK, continua aparecendo em cargo-audit. A política do cargo-deny registra somente a exceção desse aviso até que o SDK deixe de depender do Chrono ou haja outra versão que resolva o aviso. [Aviso RUSTSEC-2026-0543](https://rustsec.org/advisories/RUSTSEC-2026-0543.html)
+`make audit` continua consultando o RustSec com cargo-audit e os quatro lockfiles Bun. O aviso de manutenção do Chrono, dependência do Workers Rust SDK, continua aparecendo em cargo-audit. A política do cargo-deny registra somente a exceção desse aviso até que o SDK deixe de depender do Chrono ou haja outra versão que resolva o aviso.
+
+| Dependências | O que conferir |
+| --- | --- |
+| [Política do backend](../../services/backend/deny.toml) | Regras e exceções aplicadas às dependências Rust do Atlas. |
+| [Release do cargo-deny](https://github.com/EmbarkStudios/cargo-deny/releases/tag/0.22.3) | Versão e binários oficiais usados no CI. |
+| [Aviso RUSTSEC-2026-0543](https://rustsec.org/advisories/RUSTSEC-2026-0543.html) | Aviso sobre a manutenção do Chrono. |
 
 ## Origem da implementação
 
@@ -76,13 +85,18 @@ O Chromium abre o frontend desta revisão e o Atlas publicado em `atlas.lucinhas
 - `public-catalog` compara as páginas selecionadas com o mesmo acervo público. Esse também é o escopo para a versão antiga, em que a rota de política ainda não existe.
 - `public-home` compara os títulos, ilustrações, navegação, cartões, caderno e perguntas frequentes que a capa disponibiliza a visitantes. Confere também se o catálogo e o OpenAPI devolvem HTTP 401 e se a biblioteca encaminha o visitante ao Início. O candidato usa os dois Workers compilados com um D1 local descartável. `make parity` prepara ambos localmente. O CI instala as dependências e reaproveita os artefatos da revisão com `PREBUILT=1`.
 
-A comparação não usa cookies, login ou segredos da versão publicada. Erros de rede, política inválida ou divergência na recusa do acervo fazem a execução falhar. O log e o campo `scope` do relatório registram a cobertura. As jornadas autenticadas e as operações de escrita passam pelos Workers locais em `make test`. A sonda opcional verifica a disponibilidade publicada com uma conta de teste quando necessário. [Monitoramento](monitoring.md)
+A comparação não usa cookies, login ou segredos da versão publicada. Erros de rede, política inválida ou divergência na recusa do acervo fazem a execução falhar. O log e o campo `scope` do relatório registram a cobertura. As jornadas autenticadas e as operações de escrita passam pelos Workers locais em `make test`. A sonda opcional verifica a disponibilidade publicada com uma conta de teste quando necessário.
 
 No escopo `public-catalog`, a base de comparação indica quais arquivos mudaram. O roteiro sempre verifica regiões protegidas, como a navegação para aulas, as etapas de curso e o texto de um capítulo. Ele também verifica as regiões cadastradas dos componentes que a mudança preserva. Além das rotas fixas, a verificação consulta o catálogo para escolher cursos e aulas de Linguagens, Ciências Humanas e Ciências da Natureza, cadernos de bancas diferentes, questões e propostas de redação. Confere trechos do material nas duas páginas, o que permite identificar uma aula errada mesmo que o layout seja igual. Para executar **todo o inventário**, inclusive as regiões de componentes modificados, use `make parity` sem indicar uma base.
 
 Um endereço inacessível, uma região ausente, uma mudança de texto visível ou de estrutura acessível ou um deslocamento horizontal superior a meio pixel faz a comparação falhar. A verificação de imagem admite até 1% de pixels diferentes por região. O Chromium suaviza as letras em tons de cinza nas capturas sem monitor físico. O comparador mede a geometria original e alinha os dois recortes à grade de pixels antes de fotografar. O relatório registra o caminho da página, o dispositivo e a região. As imagens de referência, as capturas da candidata e os mapas de diferença ficam em `.atlas/parity/`. Em caso de falha no CI, baixe o artefato **comparacao-producao-…** na página da execução.
 
-[Inventário das regiões](../../tests/suites/appearance/parity/selection/) · [Descoberta de materiais](../../tests/suites/appearance/catalog/) · [Leitura do acervo público](../../tests/suites/appearance/hosting/)
+| Comparação com produção | O que verificar |
+| --- | --- |
+| [Inventário das regiões](../../tests/suites/appearance/parity/selection/) | Quais partes de cada tela entram na comparação. |
+| [Descoberta de materiais](../../tests/suites/appearance/catalog/) | Como o roteiro seleciona cursos, aulas, provas, questões e redações. |
+| [Leitura do acervo público](../../tests/suites/appearance/hosting/) | Como a versão em teste consulta o acervo público da versão de referência. |
+| [Monitoramento](monitoring.md) | Como executar a sonda opcional de leitura e anotação na versão publicada. |
 
 ## Comparar duas interfaces por página inteira
 
@@ -97,4 +111,8 @@ Sem `VISUAL_SCREENS`, o comando percorre todas as páginas cadastradas na suíte
 
 O tamanho e o conteúdo dos catálogos afetam a comparação. Confira também a abertura e o fechamento dos painéis, a navegação por teclado e a leitura após desligar a rede. Esses comportamentos podem mudar mesmo com uma imagem estática idêntica.
 
-[Casos visuais](../../tests/suites/appearance/visual/cases/) · [Jornadas dos estudantes](../../tests/suites/features/) · [Verificadores de origem](../../scripts/origin)
+| Suíte ou ferramenta | O que consultar |
+| --- | --- |
+| [Casos visuais](../../tests/suites/appearance/visual/cases/) | Telas e estados percorridos na captura. |
+| [Jornadas dos estudantes](../../tests/suites/features/) | Fluxos de uso exercitados no navegador. |
+| [Verificadores de origem](../../scripts/origin) | Critérios usados para comparar o código com revisões anteriores. |

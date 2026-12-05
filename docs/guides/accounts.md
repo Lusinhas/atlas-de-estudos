@@ -30,8 +30,10 @@ O link abre o **Início** e leva o código no fragmento, depois de `#`. O navega
 
 Se a confirmação estiver ativa e faltar o binding, o remetente ou a origem, o cadastro público e a criação pelo painel ficam bloqueados antes de gravar a conta. Se o envio falhar depois de a conta ser criada, ela permanece pendente. Restabeleça a entrega e peça o reenvio.
 
-[Ajustar o envio de e-mails na Cloudflare](https://developers.cloudflare.com/email-service/)
-[Planos e limites de envio](https://developers.cloudflare.com/email-service/platform/pricing/)
+| Documentação da Cloudflare | Quando consultar |
+| --- | --- |
+| [Ajustar o envio de e-mails na Cloudflare](https://developers.cloudflare.com/email-service/) | Configurar o serviço para o domínio do remetente. |
+| [Planos e limites de envio](https://developers.cloudflare.com/email-service/platform/pricing/) | Conferir os destinatários aceitos e os limites do plano. |
 
 ## Recuperar a senha
 
@@ -61,5 +63,4 @@ Em produção, salve `ATLAS_STUDENT_MFA_KEY` como segredo do **Worker do backend
 | Provisionar e conferir produção | [Publicação passo a passo](deployment.md) |
 | Guardar uma cópia e recuperar uma instalação | [Operação](operations.md) |
 | Consultar o Swagger e os contratos publicados | [API e Swagger](api.md) |
-
-[Voltar para os guias](README.md)
+| Encontrar outros procedimentos do Atlas | [Índice dos guias](README.md) |

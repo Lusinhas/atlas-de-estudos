@@ -20,13 +20,16 @@ Na primeira compilação, o frontend baixa os arquivos identificados pelo catál
 
 As ilustrações de Stickers no Flaticon têm licença própria. Preserve o crédito visível ao publicar o site. Para redistribuir as imagens do cache ou do build como arquivos independentes, obtenha autorização do Flaticon.
 
-[Licença com atribuição](https://media.flaticon.com/license/license.pdf) · [Termos de uso do Flaticon](https://www.flaticon.com/terms-of-use)
-
 A fonte de títulos Atlas Incisa é gerada a partir da Bricolage Grotesque, distribuída sob a SIL Open Font License. O build fixa o tamanho óptico e a largura, preserva o peso variável e aplica o desenho do Atlas a seis letras. As fontes necessárias vêm de endereços públicos, inclusive em uma instalação nova.
 
 Depois da primeira compilação, execute `ATLAS_ASSET_OFFLINE=1 make build-frontend` para usar apenas o cache. Use `ATLAS_ASSET_CACHE` para compartilhar um diretório de cache entre checkouts.
 
-[Catálogo das ilustrações](../../services/frontend/scripts/assets/catalog/stickers.tsv) · [Fontes e licenças](../../services/frontend/scripts/assets/catalog/fonts.ts)
+| Referência | O que conferir |
+| --- | --- |
+| [Licença com atribuição](https://media.flaticon.com/license/license.pdf) | Crédito exigido pelo uso das ilustrações. |
+| [Termos de uso do Flaticon](https://www.flaticon.com/terms-of-use) | Condições para usar e redistribuir as imagens. |
+| [Catálogo das ilustrações](../../services/frontend/scripts/assets/catalog/stickers.tsv) | Relação das obras e das páginas de origem. |
+| [Fontes e licenças](../../services/frontend/scripts/assets/catalog/fonts.ts) | Arquivos, hashes e licenças das fontes usadas na compilação. |
 
 ## Separar uma experiência dos seus estudos
 
