@@ -1,4 +1,4 @@
-import { expect, test } from "bun:test";
+import { expect, spyOn, test } from "bun:test";
 import { removeEntry, writeEntry } from "../../src";
 import {
   create,
@@ -12,10 +12,27 @@ import {
   sync,
   vault,
 } from "../../src/app/client";
+import * as storage from "../../src/app/client/local/storage";
+import { refresh } from "../../src/app/client/updates/refresh";
+import { localDevice, openNotebook } from "../../src/local";
 import { first, intercept, stamp } from "../support";
 import { VaultServer } from "../support/server";
 
 test("gerencia o cofre sem expor a frase ou apagar o caderno local", async () => {
+  const db = await openNotebook(crypto.randomUUID());
+  const connection = spyOn(storage, "database").mockResolvedValue(db);
+
+  try {
+    await localDevice(db);
+    await lifecycle();
+  } finally {
+    connection.mockRestore();
+    db.close();
+    await refresh();
+  }
+});
+
+async function lifecycle() {
   const server = new VaultServer();
   intercept((request) => server.handle(request));
   const entry = {
@@ -63,4 +80,4 @@ test("gerencia o cofre sem expor a frase ou apagar o caderno local", async () =>
 
   await removeEntry(entry.collection, entry.recordId);
   expect(notebook.read()).toHaveLength(0);
-});
+}
