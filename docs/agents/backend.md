@@ -48,6 +48,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0112_indexing.sql](../../services/backend/migrations/0112_indexing.sql) — Restringe a atualização dos índices FTS a alterações nos campos que realmente alimentam a busca.
   - [0113_phases.sql](../../services/backend/migrations/0113_phases.sql) — Unifica o rótulo de fase usado na navegação de questões, preservando os dias do caderno na apresentação.
   - [0114_login_retention.sql](../../services/backend/migrations/0114_login_retention.sql) — Indexa a janela dos contadores efêmeros para podar registros expirados em lotes.
+  - [0115_students.sql](../../services/backend/migrations/0115_students.sql) — Cria políticas, contas, sessões e códigos de confirmação. Invalida códigos consumidos e sessões de contas desabilitadas.
 
 </details>
 
@@ -208,6 +209,21 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [mod.rs](../../services/backend/src/features/editor/records/mod.rs) — Registra os métodos permitidos por recurso editorial e a rota de revisão de dicas.
         - [read.rs](../../services/backend/src/features/editor/records/read.rs) — Consulta listas de edição e detalhes completos com vínculos, revisão e material de apoio.
         - [review.rs](../../services/backend/src/features/editor/records/review.rs) — Calcula e confere revisão editorial, trata a transcrição e aplica alterações de dicas com controle de concorrência.
+    - `enrollment/`
+      - [mod.rs](../../services/backend/src/features/enrollment/mod.rs) — Combina cadastro e confirmação de estudantes com os controles editoriais de acesso.
+      - `admin/`
+        - [accounts.rs](../../services/backend/src/features/enrollment/admin/accounts.rs) — Cadastra e altera a disponibilidade de contas com sessão editorial e auditoria.
+        - [mod.rs](../../services/backend/src/features/enrollment/admin/mod.rs) — Registra rotas de política e gestão de contas.
+        - [policies.rs](../../services/backend/src/features/enrollment/admin/policies.rs) — Valida alterações de acesso e exige entrega configurada antes de ativar a confirmação.
+        - [read.rs](../../services/backend/src/features/enrollment/admin/read.rs) — Lista contas e projeta os campos administrativos sem credenciais.
+      - `delivery/`
+        - [email.rs](../../services/backend/src/features/enrollment/delivery/email.rs) — Valida remetente e domínio e envia o link de confirmação pelo binding de e-mail do Worker.
+        - [mod.rs](../../services/backend/src/features/enrollment/delivery/mod.rs) — Despacha o envio após a resposta pública e controla falhas de entrega sem registrar endereços.
+        - [token.rs](../../services/backend/src/features/enrollment/delivery/token.rs) — Emite códigos aleatórios, conserva apenas o hash e confere permissões antes de preparar o envio.
+      - `public/`
+        - [accounts.rs](../../services/backend/src/features/enrollment/public/accounts.rs) — Confere origem, política e limites antes de aceitar cadastro sem expor contas existentes.
+        - [mod.rs](../../services/backend/src/features/enrollment/public/mod.rs) — Registra cadastro, confirmação e reenvio.
+        - [verification.rs](../../services/backend/src/features/enrollment/public/verification.rs) — Limita tentativas, aceita reenvio sem revelar a existência da conta e confirma códigos válidos.
     - `library/`
       - [catalog.rs](../../services/backend/src/features/library/catalog.rs) — Agrupa totais, áreas, assuntos, anos e instituições, computando edições compartilhadas por banca.
       - [discovery.rs](../../services/backend/src/features/library/discovery.rs) — Atende saúde do Worker, busca multirrecurso e consulta de dados para o painel público.
@@ -281,6 +297,15 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - [stages.rs](../../services/backend/tests/catalog/stages.rs) — Verifica que o agrupamento curricular conserva ordem editorial e aulas sem etapa atribuída.
   - `database/`
     - [mod.rs](../../services/backend/tests/database/mod.rs) — É o alvo de integração SQLite em memória para contratos do catálogo, revisões e atualizações.
+    - `catalog/`
+      - [editions.rs](../../services/backend/tests/database/catalog/editions.rs) — Testa filtros por banca compartilhada e o vínculo entre prova-base e caderno complementar.
+      - [members.rs](../../services/backend/tests/database/catalog/members.rs) — Confere que cada ocorrência de questão conserva número e gabarito específicos de seu caderno.
+      - [mod.rs](../../services/backend/tests/database/catalog/mod.rs) — Agrupa os cenários de edições, ocorrências, fases e busca do catálogo persistido.
+      - [phases.rs](../../services/backend/tests/database/catalog/phases.rs) — Exercita as fases de filtro e a leitura de links diretos com variantes de fase.
+      - [search.rs](../../services/backend/tests/database/catalog/search.rs) — Verifica prévias a partir de blocos publicados e a atualização FTS após edição ou remoção.
+    - `enrollment/`
+      - [mod.rs](../../services/backend/tests/database/enrollment/mod.rs) — Registra os testes de persistência das contas.
+      - [records.rs](../../services/backend/tests/database/enrollment/records.rs) — Confere o consumo de códigos e a revogação de sessões ao desabilitar uma conta.
     - `catalog/`
       - [editions.rs](../../services/backend/tests/database/catalog/editions.rs) — Testa filtros por banca compartilhada e o vínculo entre prova-base e caderno complementar.
       - [members.rs](../../services/backend/tests/database/catalog/members.rs) — Confere que cada ocorrência de questão conserva número e gabarito específicos de seu caderno.

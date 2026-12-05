@@ -1,0 +1,61 @@
+use std::sync::Arc;
+
+use axum::Extension;
+use axum::extract::{Request, State};
+use axum::response::Response;
+use serde_json::json;
+use worker::{Context, Env};
+
+use crate::features::account::{access::origin, signin::password};
+use crate::features::student::policy::{email, limit, settings};
+use crate::platform::crypto::random;
+use crate::platform::store::Db;
+use crate::transport::request::{field, json_body};
+use crate::transport::response::{Failure, Result, reply};
+
+use super::super::delivery;
+
+#[worker::send]
+pub(super) async fn register(
+    State(env): State<Env>,
+    context: Option<Extension<Arc<Context>>>,
+    req: Request,
+) -> Result<Response> {
+    origin::require(&req, &env)?;
+    let db = Db::open(&env)?;
+
+    if settings(&db).await?["registrationOpen"] != true {
+        return Err(Failure(
+            403,
+            "REGISTRATION_CLOSED",
+            "O cadastro está fechado.",
+        ));
+    }
+
+    let headers = req.headers().clone();
+    let data = json_body(req, 4096).await?;
+    let address = email(&data)?;
+    limit(&db, &headers, "register", &address).await?;
+
+    let password = password::encode(field(&data, "password", 512)?)?;
+    let id = random(16);
+    let created = db
+        .one(
+            "INSERT INTO student_users(id,email,password_hash)
+        SELECT ?,?,? WHERE EXISTS (
+            SELECT 1 FROM student_settings WHERE id=1 AND registration_open=1
+        ) ON CONFLICT(email) DO NOTHING RETURNING id",
+            &[json!(id), json!(address), json!(password)],
+        )
+        .await?;
+
+    delivery::queue(
+        context.map(|Extension(value)| value),
+        env,
+        address,
+        created.map(|_| id),
+        false,
+    );
+
+    Ok(reply(202, json!({"ok":true})))
+}

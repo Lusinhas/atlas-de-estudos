@@ -1,0 +1,50 @@
+mod email;
+mod token;
+
+use std::sync::Arc;
+
+use worker::{Context, Env};
+
+use crate::platform::store::Db;
+
+pub(super) use email::configured;
+pub(super) use token::valid_token;
+
+pub(super) fn queue(
+    context: Option<Arc<Context>>,
+    env: Env,
+    address: String,
+    created: Option<String>,
+    resend: bool,
+) {
+    if let Some(context) = context {
+        context.wait_until(async move {
+            let _ = send(&env, &address, created, resend).await;
+        });
+    }
+}
+
+async fn send(
+    env: &Env,
+    address: &str,
+    created: Option<String>,
+    resend: bool,
+) -> crate::transport::response::Result<()> {
+    let sender = email::sender(env)?;
+    let db = Db::open(env)?;
+
+    let id = if resend {
+        token::pending(&db, address).await?
+    } else {
+        created
+    };
+
+    if let Some(id) = id
+        && let Some((plain, digest)) = token::issue(&db, &id, address).await?
+        && sender.deliver(address, &plain).await.is_err()
+    {
+        token::discard(&db, digest).await?;
+    }
+
+    Ok(())
+}

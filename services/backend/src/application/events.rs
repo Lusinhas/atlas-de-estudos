@@ -1,3 +1,5 @@
+use std::sync::Arc;
+
 use worker::{Env, event, web_sys};
 
 use crate::platform::monitoring::{Incident, RequestId};
@@ -6,10 +8,10 @@ use crate::platform::monitoring::{Incident, RequestId};
 async fn fetch(
     request: web_sys::Request,
     env: Env,
-    _: worker::Context,
+    context: worker::Context,
 ) -> worker::Result<web_sys::Response> {
     let id = RequestId::generate();
-    let response = dispatch(request, env.clone(), id.clone())
+    let response = dispatch(request, env.clone(), id.clone(), context)
         .await
         .unwrap_or_else(|_| unavailable(&id));
 
@@ -24,9 +26,11 @@ async fn dispatch(
     request: web_sys::Request,
     env: Env,
     id: RequestId,
+    context: worker::Context,
 ) -> worker::Result<web_sys::Response> {
     let mut request = worker::request_from_wasm(request)?;
     request.extensions_mut().insert(id);
+    request.extensions_mut().insert(Arc::new(context));
 
     let service = super::routing::service(env);
     let response = tower::ServiceExt::oneshot(service, request).await?;
@@ -53,7 +57,7 @@ async fn scheduled(
 ) {
     let failed =
         if event.cron() == crate::features::account::signin::limits::CLEANUP_CRON {
-            expire_login_counters(&env).await.is_err()
+            expire_accounts(&env).await.is_err()
         } else {
             crate::features::editor::media::cleanup(&env).await.is_err()
         };
@@ -63,8 +67,11 @@ async fn scheduled(
     }
 }
 
-async fn expire_login_counters(env: &Env) -> crate::transport::response::Result<()> {
+async fn expire_accounts(env: &Env) -> crate::transport::response::Result<()> {
     let db = crate::platform::store::Db::open(env)?;
 
-    crate::features::account::signin::limits::cleanup(&db).await
+    let counters = crate::features::account::signin::limits::cleanup(&db).await;
+    let enrollment = crate::features::enrollment::cleanup(&db).await;
+
+    counters.and(enrollment)
 }
