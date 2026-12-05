@@ -27,7 +27,8 @@ export function Directory({ title, lessons, slug, course, open, train }: Props) 
         </span>
         <strong>{title}</strong>
         <small>
-          {lessons.length} aulas{base ? " base" : ""}
+          <b>{lessons.length}</b> {lessons.length === 1 ? "aula" : "aulas"}
+          {base ? " base" : ""}
         </small>
       </summary>
       <ol>
