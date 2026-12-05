@@ -16,7 +16,6 @@ import {
   LockKeyhole,
   LogIn,
   Menu,
-  Search,
   Star,
   X,
 } from "lucide-react";
@@ -39,7 +38,6 @@ const icons = {
   history: History,
   lock: LockKeyhole,
   menu: Menu,
-  search: Search,
   star: Star,
   close: X,
 };

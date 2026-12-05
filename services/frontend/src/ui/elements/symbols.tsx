@@ -1,4 +1,5 @@
 export const strokes: Record<string, string> = {
+  search: "M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0ZM16 16l5 5",
   home: "m2.5 10.8 9.5-8 9.5 8M5.1 8.9v12h5v-7h4v7h4.8v-12",
   lesson:
     "M12 6.8Q7.5 3.4 3 5.5v13Q7.5 16.4 12 19.8q4.5-3.4 9-1.3v-13q-4.5-2.1-9 1.3ZM12 7v12.2",

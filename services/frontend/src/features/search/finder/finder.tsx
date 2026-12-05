@@ -88,7 +88,7 @@ export function Finder({ initial }: { initial: string }) {
       />
       <kbd>/</kbd>
       <button aria-label="Buscar no acervo" type="submit">
-        <Icon name="search" size={20} />
+        <Icon name="search" size={19} />
       </button>
       {open && (
         <Options
