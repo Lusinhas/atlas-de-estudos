@@ -26,9 +26,9 @@ export class Passages {
     return id;
   }
 
-  *rows() {
+  *lines() {
     for (const [id, { blocks, readers }] of this.items) {
-      yield { id, blocks, readers: [...readers] };
+      yield JSON.stringify({ id, blocks, readers: [...readers] }) + "\n";
     }
   }
 }

@@ -22,17 +22,22 @@ test("a fila compara a alternativa e preserva sinais e a extração auditada", a
   await job.run();
   const rows = await job.result("leituras");
 
-  for (const [i, row] of rows.entries()) {
-    Object.assign(source[i]!, {
-      statement: row.statement,
-      context: row.context,
-      choices: row.choices,
-    });
+  const updated = rows.map(({ number, statement, context, choices }) => ({
+    sourceKey: "sino-" + number,
+    examSourceKey: book.id,
+    number,
+    statement,
+    context,
+    choices,
+  }));
+  const wording = updated[0]?.choices[0]?.content[0];
+
+  if (typeof wording?.text !== "string") {
+    throw new Error("A primeira alternativa da prova precisa ter texto.");
   }
 
-  const first = source[0]!.choices as { content: { text: string }[] }[];
-  first[0]!.content[0]!.text += " + 1";
-  await Bun.write(catalog, source.map((r) => JSON.stringify(r)).join("\n"));
+  wording.text += " + 1";
+  await Bun.write(catalog, updated.map((r) => JSON.stringify(r)).join("\n"));
   const out = join(base, "conferencia");
 
   const run = () =>
@@ -63,6 +68,11 @@ test("a fila compara a alternativa e preserva sinais e a extração auditada", a
   expect(work[0].differences).toContain("texto: alternativa A");
   expect(work.every((row) => row.status === "pending")).toBe(true);
   expect(work[0].catalog.support).toBe(work[0].support);
+  const passages = (await Bun.file(join(dir, "passages.ndjson")).text())
+    .trimEnd()
+    .split("\n")
+    .map((line) => JSON.parse(line));
+  expect(passages.some((passage) => passage.id === work[0].support)).toBe(true);
   expect(await Bun.file(join(dir, "book-leituras.html")).exists()).toBe(true);
 
   const current = await Bun.file(join(base, "leituras/latest.json")).json();

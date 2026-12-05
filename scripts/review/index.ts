@@ -7,20 +7,21 @@ const { values } = parseArgs({
   args: process.argv.slice(2),
   options: {
     batch: { type: "string" },
-    runs: { type: "string" },
-    out: { type: "string" },
+    runs: { type: "string", default: "dist/extracao" },
+    out: { type: "string", default: "dist/conferencia" },
     catalog: { type: "string" },
-    help: { type: "boolean" },
+    help: { type: "boolean", short: "h" },
   },
 });
 
 if (values.help) {
   console.log(
-    "bun run review:questions --batch cadernos.json --runs dist/extracao --out dist/conferencia [--catalog questions.ndjson]",
+    "bun run review:questions --batch cadernos.json " +
+      "[--runs dist/extracao] [--out dist/conferencia] [--catalog questions.ndjson]",
   );
 } else {
-  if (!values.batch || !values.runs || !values.out) {
-    throw new Error("Informe --batch, --runs e --out.");
+  if (!values.batch) {
+    throw new Error("Informe o manifesto com --batch cadernos.json.");
   }
 
   const args = ["--batch", values.batch, "--out", values.runs];

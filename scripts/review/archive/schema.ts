@@ -4,6 +4,10 @@ import { z } from "zod";
 const text = z.string();
 const index = z.int().positive();
 const box = z.tuple([z.number(), z.number(), z.number(), z.number()]);
+export const pageGeometry = z.object({
+  bounds: box,
+  lines: z.array(z.object({ box, text })),
+});
 const blocks = contentSchema.nullish().transform((value) => value ?? []);
 const choices = z.array(
   z.object({
