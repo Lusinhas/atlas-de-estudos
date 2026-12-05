@@ -11,7 +11,14 @@ pub async fn upload(
     env: &Env,
     session: &Session,
 ) -> Result<Response> {
-    let (key, kind, bytes, checksum) = match source::read(&mut req).await? {
+    let id = Uuid::new_v4().to_string();
+    let source::File {
+        key,
+        kind,
+        bytes,
+        checksum,
+        alt,
+    } = match source::read(&mut req, &id).await? {
         Ok(value) => value,
         Err(response) => return Ok(response),
     };
@@ -28,7 +35,7 @@ pub async fn upload(
     }
 
     let asset = journal::Upload {
-        id: Uuid::new_v4().to_string(),
+        id,
         location: format!("@atlas/upload/{}", Uuid::new_v4()),
         bucket: env
             .var("R2_BUCKET")
@@ -58,13 +65,13 @@ pub async fn upload(
         return conflict();
     }
 
-    if !journal::publish(&db, &asset, session).await? {
+    if !journal::publish(&db, &asset, session, &alt).await? {
         return conflict();
     }
 
     Ok(Response::from_json(&json!({"asset": {
         "id": asset.id,"key": asset.key,"url": url(&asset.key),"mime": kind,
-        "bytes": asset.size,"alt": "", "width": null,"height": null,
+        "bytes": asset.size,"alt": alt, "width": null,"height": null,
         "blurhash": null,"caption": null,"credit": null,"sourcePath": null,
     }}))?
     .with_status(201))

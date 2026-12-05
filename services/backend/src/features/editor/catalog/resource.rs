@@ -23,13 +23,13 @@ impl Resource {
             ),
             "lessons" => (
                 "lessons",
-                "id,source_key AS sourceKey,module_id AS moduleId,title,slug,subtitle,kind,content,published_at AS publishedAt",
+                "id,source_key AS sourceKey,module_id AS moduleId,title,slug,subtitle,kind,content,reading_minutes AS readingMinutes,position,published_at AS publishedAt",
                 "title || ' ' || slug",
                 "title,id",
             ),
             "questions" => (
                 "questions",
-                "id,source_key AS sourceKey,exam_id AS examId,number,code,kind,statement,context,answer,metadata",
+                "id,source_key AS sourceKey,exam_id AS examId,number,code,kind,difficulty,subject_id AS subjectId,topic_id AS topicId,statement,context,answer,source_url AS sourceUrl,metadata",
                 "statement_text || ' ' || coalesce(code,'') || ' ' || number",
                 "exam_id,number,id",
             ),
@@ -64,6 +64,7 @@ impl Resource {
             "lessons" => Some("lessons"),
             "exams" => Some("exams"),
             "essays" => Some("essays"),
+            "assets" => Some("assets"),
             _ => None,
         };
 

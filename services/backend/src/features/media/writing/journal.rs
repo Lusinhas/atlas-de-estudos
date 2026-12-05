@@ -30,11 +30,12 @@ pub async fn publish(
     db: &D1Database,
     asset: &Upload,
     session: &Session,
+    alt: &str,
 ) -> Result<bool> {
     let now = input::instant(input::epoch());
     let insert = db.prepare(
-        "INSERT INTO assets(id,key,bucket,mime,bytes,created_at,object_key)
-         SELECT ?1,?2,?3,?4,?5,?6,?7
+        "INSERT INTO assets(id,key,bucket,mime,bytes,created_at,object_key,alt)
+         SELECT ?1,?2,?3,?4,?5,?6,?7,?9
          WHERE EXISTS(SELECT 1 FROM asset_uploads
              WHERE location=?7 AND key=?2 AND abandoned=0)
            AND EXISTS(SELECT 1 FROM admin_sessions s JOIN admin_users u ON u.id=s.admin_id
@@ -43,7 +44,7 @@ pub async fn publish(
     ).bind(&[
         asset.id.clone().into(), asset.key.clone().into(), asset.bucket.clone().into(),
         asset.kind.clone().into(), (asset.size as f64).into(), now.clone().into(),
-        asset.location.clone().into(), session.id.clone().into(),
+        asset.location.clone().into(), session.id.clone().into(), alt.into(),
     ])?;
     let remove = db
         .prepare(

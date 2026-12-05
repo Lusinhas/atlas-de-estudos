@@ -2,7 +2,7 @@ use serde_json::{Map, Value};
 use uuid::Uuid;
 use worker::{Env, Request, Response, Result};
 
-use super::super::choices;
+use super::super::{choices, solutions};
 use super::query::statement;
 use crate::features::editor::{
     auth::Session, catalog, change::audit_id, records::fields::Resource,
@@ -44,6 +44,11 @@ pub async fn write(
         .as_ref()
         .map(|body| choices::replace(&db, &id, body, &operation))
         .transpose()?;
+    let solution = edit
+        .solution
+        .as_ref()
+        .map(|body| solutions::replace(&db, &id, body, &operation, &now))
+        .transpose()?;
     let change = statement(&db, &resource, edit, session, &id, &now)?;
     let receipt = audit_id(
         &db,
@@ -54,10 +59,11 @@ pub async fn write(
         &now,
         &operation,
     )?;
-    let statements = match choices {
+    let mut statements = match choices {
         Some((remove, put)) => vec![change, receipt, remove, put],
         None => vec![change, receipt],
     };
+    statements.extend(solution);
     let result = db.batch(statements).await?;
     if let Some(change) = result.first()
         && !change.results::<Value>()?.is_empty()

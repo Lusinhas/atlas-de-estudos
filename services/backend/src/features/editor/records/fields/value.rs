@@ -5,6 +5,8 @@ pub(super) enum Rule {
     Text(usize),
     Choice(&'static [&'static str]),
     Slug,
+    Url,
+    Object,
     Toggle,
     Link(&'static str),
     Number(i64, i64),
@@ -29,8 +31,8 @@ impl Rule {
     ) -> Option<Value> {
         match self {
             Self::Text(_)
-                if matches!(column, "phase" | "booklet")
-                    && value.as_str() == Some("") =>
+                if matches!(column, "phase" | "booklet" | "alt")
+                    && (value.as_str() == Some("") || value.is_null()) =>
             {
                 Some(Value::from(""))
             }
@@ -50,6 +52,14 @@ impl Rule {
             Self::Link(_) => text(value.as_str()?, 160)
                 .filter(|id| !id.chars().any(char::is_whitespace))
                 .map(Value::from),
+            Self::Url => {
+                let url = text(value.as_str()?, 2048)?;
+                let parsed = worker::Url::parse(url).ok()?;
+
+                (matches!(parsed.scheme(), "http" | "https") && parsed.host().is_some())
+                    .then(|| Value::from(url))
+            }
+            Self::Object => value.is_object().then(|| Value::String(value.to_string())),
             Self::Slug => {
                 let value = text(value.as_str()?, 100)?;
 
@@ -81,6 +91,17 @@ pub(super) fn revision(value: String) -> Option<String> {
 pub(super) fn nullable(column: &str) -> bool {
     matches!(
         column,
-        "subtitle" | "context" | "code" | "answer" | "institution_id"
+        "subtitle"
+            | "context"
+            | "code"
+            | "answer"
+            | "institution_id"
+            | "difficulty"
+            | "subject_id"
+            | "topic_id"
+            | "source_url"
+            | "answer_url"
+            | "caption"
+            | "credit"
     )
 }

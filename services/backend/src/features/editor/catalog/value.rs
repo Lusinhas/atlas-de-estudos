@@ -3,7 +3,14 @@ use serde_json::Value;
 use crate::features::media;
 
 pub(super) fn decode(mut row: Value, name: &str) -> Value {
-    for field in ["statement", "context", "content", "metadata", "choices"] {
+    for field in [
+        "statement",
+        "context",
+        "content",
+        "metadata",
+        "choices",
+        "solution",
+    ] {
         if let Some(node) = row.get_mut(field)
             && let Some(value) = node
                 .as_str()

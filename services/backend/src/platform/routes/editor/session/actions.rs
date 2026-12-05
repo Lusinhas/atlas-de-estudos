@@ -18,3 +18,11 @@ pub(super) async fn identity(Authorized { session, .. }: Authorized) -> Response
 pub(super) async fn logout(Authorized { call, session }: Authorized) -> Response {
     reply(auth::logout(&call.request, &call.env, &session).await)
 }
+
+#[send]
+pub(super) async fn password(Authorized { call, session }: Authorized) -> Response {
+    reply(
+        crate::features::editor::security::change(call.request, &call.env, &session)
+            .await,
+    )
+}

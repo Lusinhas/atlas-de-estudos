@@ -30,6 +30,20 @@ pub(super) fn statement(
         ));
     }
 
+    if !edit.media.is_empty() {
+        let media = bind.push(
+            serde_json::Value::Array(edit.media.clone())
+                .to_string()
+                .into(),
+        );
+        condition.push_str(&format!(
+            " AND NOT EXISTS (SELECT 1 FROM json_each({media}) ref
+             WHERE NOT EXISTS (SELECT 1 FROM assets a
+               WHERE (ref.value->>'id' IS NULL OR a.id=ref.value->>'id')
+                 AND (ref.value->>'key' IS NULL OR a.key=ref.value->>'key')))"
+        ));
+    }
+
     let mut fields = bind.fields(&edit, &time);
     let table = resource.table;
     let sql = if let Some(revision) = edit.revision {
@@ -72,7 +86,9 @@ pub(super) fn statement(
                 "metadata",
                 "'{\"transcription\":{\"status\":\"pending\"}}'".into(),
             ));
-        } else if resource.name == "exams" {
+        } else if resource.name == "exams"
+            && !fields.iter().any(|(key, _)| *key == "metadata")
+        {
             fields.push(("metadata", "'{}'".into()));
         }
 

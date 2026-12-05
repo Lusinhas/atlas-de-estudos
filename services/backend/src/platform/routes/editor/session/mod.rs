@@ -4,7 +4,7 @@ use axum::{
 };
 use worker::Env;
 
-use actions::{identity, login, logout};
+use actions::{identity, login, logout, password};
 
 mod actions;
 
@@ -13,4 +13,5 @@ pub(super) fn router() -> Router<Env> {
         .route("/login", post(login))
         .route("/me", get(identity))
         .route("/logout", post(logout))
+        .route("/password", post(password))
 }

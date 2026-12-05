@@ -1,7 +1,6 @@
 use serde_json::{Map, Value};
 
-use super::super::choices;
-use super::document::document;
+use super::super::{choices, document, solutions};
 use super::model::Resource;
 use super::value::{
     Rule::{self, *},
@@ -13,6 +12,8 @@ pub(crate) struct Edit {
     pub references: Vec<(&'static str, Value)>,
     pub revision: Option<String>,
     pub choices: Option<Value>,
+    pub solution: Option<Value>,
+    pub media: Vec<Value>,
     pub status: Option<String>,
 }
 
@@ -35,18 +36,33 @@ impl Resource {
             _ => return None,
         };
 
-        let choices = match body.remove("choices") {
-            None => None,
-            Some(value) if self.name == "questions" => Some(choices::parse(value)?),
+        let (choices, media) = match body.remove("choices") {
+            None => (None, Vec::new()),
+            Some(value) if self.name == "questions" => {
+                let (choices, media) = choices::parse(value)?;
+                (Some(choices), media)
+            }
             _ => return None,
         };
         let mut edit = Edit {
             choices,
+            solution: None,
+            media,
             values: Vec::new(),
             references: Vec::new(),
             revision,
             status,
         };
+        if let Some(value) = body.remove("solution") {
+            if self.name != "questions" {
+                return None;
+            }
+            let (solution, media) = solutions::parse(value)?;
+            edit.values
+                .push(("has_solution", Value::from(i64::from(!solution.is_null()))));
+            edit.media.extend(media);
+            edit.solution = Some(solution);
+        }
         for &(name, column, rule, required) in self.fields {
             match body.remove(name) {
                 Some(value) => edit.add(column, rule, &value, !required)?,
@@ -73,12 +89,13 @@ impl Edit {
     ) -> Option<()> {
         let normalized = match rule {
             Document(search) => {
-                let (document, plain) = document(value, optional)?;
+                let document = document::parse(value, optional)?;
+                self.media.extend(document.media);
                 if let Some(search) = search {
-                    self.values.push((search, Value::from(plain)));
+                    self.values.push((search, Value::from(document.plain)));
                 }
 
-                document
+                document.value
             }
             _ => rule.field(column, value, optional)?,
         };

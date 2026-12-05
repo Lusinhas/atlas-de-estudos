@@ -62,7 +62,11 @@ pub async fn login(mut req: Request, env: &Env) -> Result<Response> {
     issue(&req, env, &db, user, now).await
 }
 
-async fn limited(db: &D1Database, address: &str, now: u64) -> Result<bool> {
+pub(in crate::features::editor) async fn limited(
+    db: &D1Database,
+    address: &str,
+    now: u64,
+) -> Result<bool> {
     let window = now / (15 * 60_000);
     let hit = db.prepare(
         "INSERT INTO admin_login_limits(actor,window_start,attempts) VALUES(?1,?2,1)
@@ -74,7 +78,7 @@ async fn limited(db: &D1Database, address: &str, now: u64) -> Result<bool> {
     Ok(hit.unwrap_or(100) > 8)
 }
 
-fn verify(encoded: &str, password: &[u8]) -> bool {
+pub(in crate::features::editor) fn verify(encoded: &str, password: &[u8]) -> bool {
     let Ok(hash) = PasswordHash::new(encoded) else {
         return false;
     };
