@@ -153,8 +153,14 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
       - [browser.ts](../../tests/src/platform/hosting/browser.ts) — Inicia o servidor local do Playwright na porta configurada e o encerra quando recebe um sinal do processo.
       - [http.ts](../../tests/src/platform/hosting/http.ts) — Controla pela entrada e saída padrão a instância local solicitada pelos testes de contrato HTTP em Rust.
-      - [index.ts](../../tests/src/platform/hosting/index.ts) — Cria o estado temporário, aplica migrações, carrega o acervo de teste, inicia os Workers e limpa os recursos ao terminar.
+      - [index.ts](../../tests/src/platform/hosting/index.ts) — Cria o estado temporário, aplica migrações, prepara a conta editorial, carrega o acervo quando solicitado e limpa os Workers e seus recursos ao terminar.
       - [local.ts](../../tests/src/platform/hosting/local.ts) — Valida a origem local permitida para as suítes que podem modificar dados.
+    - **recovery/**
+
+      - [archive.test.ts](../../tests/src/platform/recovery/archive.test.ts) — Exporta o acervo sintético pelos endpoints autenticados, restaura os volumes em D1 e R2 novos e confere as leituras públicas. Exercita rejeições de acesso, arquivo inválido, restauração incompleta e mídia adulterada.
+      - [archive.ts](../../tests/src/platform/recovery/archive.ts) — Baixa os volumes na ordem do plano e confere o manifesto, o tamanho, o conteúdo e as contagens declaradas de cada volume.
+      - [index.ts](../../tests/src/platform/recovery/index.ts) — Calcula os hashes SHA-256 dos registros, vínculos e mídias e identifica divergências entre os inventários.
+      - [session.ts](../../tests/src/platform/recovery/session.ts) — Abre sessões editoriais locais, envia volumes por formulário e restringe o transporte à origem de loopback.
     - **release/**
 
       - [workers.test.ts](../../tests/src/platform/release/workers.test.ts) — Testa os parâmetros de migração e publicação, a ordem dos Workers, as opções de monitoramento e a limpeza da configuração temporária.

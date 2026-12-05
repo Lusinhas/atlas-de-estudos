@@ -5,9 +5,9 @@ import { join } from "node:path";
 
 import { root } from "@scripts/local/config";
 import { startLocal } from "@scripts/local/host";
-import { seed } from "~/platform/fixtures/catalog";
+import { seed, seedEditor } from "~/platform/fixtures/catalog";
 
-export async function fixture(port = 0) {
+export async function fixture(port = 0, catalog = true) {
   const previous = { STATE: Bun.env.STATE, PORT: Bun.env.PORT };
   const state = await mkdtemp(join(tmpdir(), "atlas-suite-"));
   Bun.env.STATE = state;
@@ -33,7 +33,11 @@ export async function fixture(port = 0) {
       cwd: root,
       stdout: "ignore",
       stderr: "inherit",
-      env: Bun.env,
+      env: {
+        ...Bun.env,
+        WRANGLER_LOG_PATH: join(state, "wrangler.log"),
+        WRANGLER_SEND_METRICS: "false",
+      },
     });
 
     if (await migrations.exited) {
@@ -43,7 +47,11 @@ export async function fixture(port = 0) {
     host = await startLocal();
 
     const password = randomBytes(20).toString("hex");
-    await seed(host, password);
+    await seedEditor(host, password);
+
+    if (catalog) {
+      await seed(host);
+    }
 
     return { origin: (await host.ready).origin, password, close, host };
   } catch (error) {

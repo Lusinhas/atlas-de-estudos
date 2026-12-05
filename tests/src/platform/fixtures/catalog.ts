@@ -6,7 +6,7 @@ export const question = "d6e29732-9e17-4060-8bbf-f8342c1a0760";
 export const lesson = "c06d125b-1006-4fb9-8351-08c59ac35075";
 export const editor = "conferencia";
 
-export async function seed(host: Miniflare, password: string) {
+export async function seed(host: Miniflare) {
   const db = await host.getD1Database("DB", "atlas-backend");
   const timestamp = "2026-01-12T10:00:00Z";
   const blocks = (text: string) => JSON.stringify([{ type: "paragraph", text }]);
@@ -107,22 +107,22 @@ export async function seed(host: Miniflare, password: string) {
         "INSERT INTO question_choices(id,question_id,letter,content,position) VALUES(?,?,?,?,?)",
       )
       .bind("opcao-b", question, "B", blocks("Dois"), 1),
-    db
-      .prepare(
-        "INSERT INTO admin_users(id,username,password_hash,created_at) VALUES(?,?,?,?)",
-      )
-      .bind(
-        crypto.randomUUID(),
-        editor,
-        await Bun.password.hash(password, {
-          algorithm: "argon2id",
-          memoryCost: 19456,
-          timeCost: 2,
-        }),
-        timestamp,
-      ),
   ];
 
   await db.batch(statements);
   await material(host, timestamp, lesson);
+}
+
+export async function seedEditor(host: Miniflare, password: string) {
+  const db = await host.getD1Database("DB", "atlas-backend");
+  const hash = await Bun.password.hash(password, {
+    algorithm: "argon2id",
+    memoryCost: 19456,
+    timeCost: 2,
+  });
+  await db
+    .prepare(`INSERT INTO admin_users(id,username,password_hash,created_at)
+      VALUES(?,?,?,?)`)
+    .bind(crypto.randomUUID(), editor, hash, "2026-01-12T10:00:00Z")
+    .run();
 }
