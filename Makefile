@@ -25,7 +25,7 @@ install:
 	npm --prefix tests ci
 	$(RUST) rustup target add $(TARGET)
 	$(RUST) rustup component add rustfmt clippy
-	cargo install --locked --version 0.9.0 worker-build
+	$(RUST) cargo install --locked --version 0.9.0 worker-build
 
 setup: install migrate
 

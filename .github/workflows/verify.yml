@@ -23,6 +23,7 @@ jobs:
       - run: make install
       - run: make check
       - run: cargo install --locked --version 0.23.0 cargo-audit
+        working-directory: services/api
       - run: make audit
       - run: npm exec --prefix tests -- playwright install --with-deps --only-shell chromium
       - run: make test
