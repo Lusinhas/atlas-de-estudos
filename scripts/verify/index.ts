@@ -15,7 +15,6 @@ export async function verify(part?: string) {
       layout(`scripts/${group}`, errors);
     }
     layout("tests/browser", errors, true);
-    layout("tests/http", errors, true);
     layout("tests/visual", errors, true);
     layout("tests/support", errors, true);
   }

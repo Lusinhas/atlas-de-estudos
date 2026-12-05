@@ -71,12 +71,11 @@ test: build test-unit
 	$(MAKE) test-http test-browser
 
 test-unit:
-	cd $(API) && cargo test --locked
-	$(BUN) test ./$(API)/tests/database
+	cd $(API) && cargo test --locked --lib --test catalog --test database
 	cd $(WEB) && $(BUN) test ./tests
 
 test-http:
-	$(BUN) test --timeout 90000 ./tests/http
+	cd $(API) && cargo test --locked --test http
 
 test-browser:
 	$(BUN) run --bun --cwd tests browser

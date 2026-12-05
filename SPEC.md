@@ -46,6 +46,8 @@ O D1 guarda o acervo, as relações entre provas e questões, as contas editoria
 
 A conta editorial usa um hash de senha e uma sessão com expiração. As gravações autenticadas no navegador passam pela verificação de origem e de CSRF. As revisões permitem rejeitar alterações concorrentes no mesmo registro. O editor pode baixar um plano de exportação e os volumes que o compõem. Para importar em outra instalação, conserve a ordem dos volumes indicada no plano.
 
+A instalação guarda as imagens e fontes preparadas pelo build no diretório de saída do frontend. O código do serviço conserva os endereços públicos das ilustrações, dos créditos e das fontes.
+
 O navegador guarda o caderno no IndexedDB da origem. A frase de sincronização permite derivar a chave AES-GCM e a credencial de acesso ao cofre. Uma tela pode revelar a frase ao titular. Guarde-a em lugar privado. O leitor sem rede usa um Service Worker restrito ao seu caminho e armazena os recursos de leitura no aparelho.
 
 ## Verificação e limites

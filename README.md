@@ -18,7 +18,7 @@ make setup
 make dev
 ```
 
-Abra **[o Atlas local](http://127.0.0.1:8787)**. O catálogo começa vazio. Execute `make admin` em outro terminal para criar um editor. O comando mostra a senha uma vez. Entre pelo painel para cadastrar o primeiro material ou importar um acervo.
+Abra **[o Atlas local](http://127.0.0.1:8787)**. No primeiro build, o frontend baixa as fontes e as ilustrações. O catálogo de estudos começa vazio. Execute `make admin` em outro terminal para criar um editor. O comando mostra a senha uma vez. Entre pelo painel para cadastrar o primeiro material ou importar um acervo.
 
 ## Explorar
 
@@ -34,4 +34,4 @@ Abra **[o Atlas local](http://127.0.0.1:8787)**. O catálogo começa vazio. Exec
 
 O código é distribuído sob a licença MIT. As fontes e ilustrações têm licenças próprias. A ilustração da capa é de Stickers, no Flaticon.
 
-[Licença do código](LICENSE) · [Créditos das ilustrações](services/frontend/public/art/credits.txt) · [Licenças das fontes](services/frontend/public/fonts)
+[Licença do código](LICENSE) · [Créditos das ilustrações](https://atlas.lucinhas.workers.dev/art/credits.txt) · [Licença das fontes](https://openfontlicense.org/open-font-license-official-text/)
