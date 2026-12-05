@@ -1,9 +1,9 @@
-import { createHash } from "node:crypto";
 import { expect, test } from "@playwright/test";
 import { sessionCookie } from "~/features/identity/fixture";
 import { editor, exam, question } from "~/platform/fixtures";
 import { closeBrowser, fixture } from "~/platform/hosting";
 
+import { enter, register } from "./index";
 import { signInManager } from "./manager";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
@@ -21,9 +21,13 @@ test("o acesso protegido retorna à questão da prova após autenticar o estudan
       SELECT ?,?,password_hash,1 FROM admin_users WHERE username=?`)
       .bind(crypto.randomUUID(), email, editor)
       .run();
+    await page.goto(`${site.origin}/?conta=cadastro`);
+    await expect(page.getByRole("heading", { name: "Cadastro fechado" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Criar conta" })).toHaveCount(0);
     const path = `/questoes/${question}?caderno=${exam}`;
     await page.goto(`${site.origin + path}&busca=anotacao`);
     await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
+    await expect(page.getByRole("link", { name: "Criar conta" })).toHaveCount(0);
     expect(page.url()).not.toContain("anotacao");
 
     await page.getByLabel("E-mail", { exact: true }).fill(email);
@@ -38,7 +42,7 @@ test("o acesso protegido retorna à questão da prova após autenticar o estudan
   }
 });
 
-test("a administração abre o cadastro e a confirmação de e-mail usa o fragmento", async ({
+test("o cadastro aberto pela administração permite entrar sem confirmar o e-mail", async ({
   page,
 }) => {
   test.setTimeout(70000);
@@ -73,27 +77,16 @@ test("a administração abre o cadastro e a confirmação de e-mail usa o fragme
       .toBe(1);
     await page.goto(`${site.origin}/conta`);
     await page.getByRole("button", { name: "Sair da conta" }).click();
-    await page.getByRole("link", { name: "Criar uma conta" }).click();
-    await page.getByLabel("E-mail", { exact: true }).fill(email);
-    await page.getByLabel("Senha", { exact: true }).fill(crypto.randomUUID());
-    await page.getByRole("button", { name: "Criar conta", exact: true }).click();
+    const password = crypto.randomUUID();
+    await register(page, email, password);
     await expect(page.getByRole("status")).toContainText("Solicitação recebida");
 
-    const token =
-      crypto.randomUUID().replaceAll("-", "") + crypto.randomUUID().replaceAll("-", "");
-    const hash = createHash("sha256").update(token).digest("hex");
-    await db
-      .prepare(`INSERT INTO student_verifications(token_hash, student_id,expires_at)
-      SELECT ?,id,unixepoch()+60 FROM student_users WHERE email=?`)
-      .bind(hash, email)
-      .run();
-    const requested: string[] = [];
-    page.on("request", (request) => requested.push(request.url()));
-    await page.goto(`${site.origin}/?conta=verificar#${token}`);
-    await page.getByRole("button", { name: "Verificar e-mail" }).click();
-    await expect(page.getByRole("status")).toContainText("E-mail verificado");
-    expect(page.url()).not.toContain(token);
-    expect(requested.every((url) => !url.includes(token))).toBe(true);
+    await expect(page.getByRole("button", { name: /reenviar/i })).toHaveCount(0);
+    await page
+      .getByRole("main")
+      .getByRole("link", { name: "Entrar", exact: true })
+      .click();
+    await enter(page, email, password);
   } finally {
     await closeBrowser(page, site);
   }

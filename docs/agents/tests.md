@@ -131,8 +131,10 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [swagger.spec.ts](../../tests/suites/features/documentation/swagger.spec.ts) — Abre a documentação OpenAPI real, confere a leitura sem cookies ou tráfego externo e verifica os métodos HTTP aceitos pela página.
     - **enrollment/**
 
-      - [access.spec.ts](../../tests/suites/features/enrollment/access.spec.ts) — Abre uma questão com cookie de sessão e confere o controle CSRF do cadastro com sessão persistente, além da confirmação por fragmento.
+      - [access.spec.ts](../../tests/suites/features/enrollment/access.spec.ts) — Confere o cadastro fechado, o retorno à questão protegida e a abertura do cadastro pela administração com CSRF e entrada sem confirmação.
 
+      - [confirmation.spec.ts](../../tests/suites/features/enrollment/confirmation.spec.ts) — Cadastra e confirma uma conta pela caixa local, testa o reenvio contextual e abre o link na mesma aba sem expor e-mail ou código.
+      - [index.ts](../../tests/suites/features/enrollment/index.ts) — Preenche o cadastro público e confere o bloqueio de contas pendentes e a privacidade do endereço no navegador.
       - [manager.ts](../../tests/suites/features/enrollment/manager.ts) — Prepara um administrador no D1 da suíte e autentica sua sessão pela página inicial.
       - [roles.spec.ts](../../tests/suites/features/enrollment/roles.spec.ts) — Cria um editor pela interface, usa a mesma sessão no painel e verifica o bloqueio da gestão de contas.
 
