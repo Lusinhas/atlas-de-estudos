@@ -47,3 +47,13 @@ Preencha `.env` com os destinos da sua instalação. O Bun lê esse arquivo ao e
 Uma reversão de Worker troca a versão que atende as requisições. Verifique também os agendamentos ativos do backend. A reversão de código mantém as migrações aplicadas e os objetos do bucket. Para restaurar dados, use um ponto de D1 e um conjunto de objetos R2 compatíveis.
 
 [Versões e reversão de Workers](https://developers.cloudflare.com/workers/configuration/versions-and-deployments/rollbacks/) · [Recuperação do D1](https://developers.cloudflare.com/d1/reference/time-travel/) · [Bindings de serviço](https://developers.cloudflare.com/workers/runtime-apis/bindings/service-bindings/)
+
+## Manter arquivos estáticos entre publicações
+
+O Wrangler publica o conteúdo de `services/frontend/dist/`. O build prepara as artes e fontes do catálogo e também gera JavaScript, CSS e o leitor offline. Para conservar arquivos adicionais de uma antiga pasta `public/` sem versionar os bytes no Git, mantenha uma cópia integral fora do repositório, por exemplo em um bucket R2 privado. Mantenha com a cópia um manifesto de caminhos e hashes.
+
+Antes de empacotar o frontend, restaure esses arquivos no diretório de saída, confira o manifesto e resolva colisões com os arquivos gerados. Use a mesma etapa no CI e na publicação manual. A publicação atual reconstitui os ativos do catálogo e depende do operador para fornecer os arquivos adicionais.
+
+A API da Cloudflare também oferece `keep_assets` para uma atualização exclusiva do código do Worker. Essa opção conserva o conjunto anterior inteiro. Uma publicação que introduz módulos do navegador precisa enviar o novo conjunto contendo esses módulos.
+
+[Assets no Wrangler](https://developers.cloudflare.com/workers/static-assets/configuration/) · [Atualização de um Worker pela API](https://developers.cloudflare.com/api/resources/workers/subresources/scripts/methods/update/)
