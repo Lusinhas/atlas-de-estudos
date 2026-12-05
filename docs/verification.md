@@ -2,17 +2,18 @@
 
 ## O que bloqueia a publicação
 
-O workflow **Atlas** roda em cada pull request e em cada push na `master`. Duas etapas começam em paralelo.
+O workflow **Atlas** roda nas pull requests. Em um push na `master`, o workflow de publicação chama a mesma verificação para o commit que vai ao ar. As três primeiras etapas começam em paralelo.
 
 | Etapa | O que precisa passar |
 | --- | --- |
 | Código e dependências | Validação dos workflows com actionlint, estrutura e espaçamento, rustfmt, Clippy nativo e WebAssembly, Biome, TypeScript, comparação de origem, auditorias de Cargo e dos três lockfiles Bun. |
-| Workers e navegador | Build de produção dos Workers, testes descobertos pelo Cargo e pelo Bun, contratos HTTP com D1 e R2 locais, testes dos comandos de publicação e fluxos Playwright em desktop e celular. Um teste Playwright marcado com `.only` faz o CI falhar. |
-| `verify` | Exige o sucesso das duas etapas, baixa os arquivos compilados em um runner limpo e executa `wrangler deploy --dry-run` para os dois Workers com bindings de teste. |
+| Compilação dos testes da API | Nextest compila e arquiva os executáveis das suítes Rust descobertas pelo Cargo. O Cargo também executa os testes de documentação. |
+| Compilação dos Workers | Compila o backend WebAssembly em release, prepara o frontend e guarda os arquivos dos dois Workers. |
+| Pacotes de produção | Baixa os dois artefatos em um runner limpo. Roda os binários de teste já compilados, incluindo os contratos HTTP com D1 e R2 locais, os testes Bun e os fluxos Playwright. Por último, executa `wrangler deploy --dry-run` para o backend e o frontend. Um teste Playwright marcado com `.only` faz o CI falhar. |
 
 Os testes de renderização percorrem 33 telas e estados com um acervo temporário, incluindo as quatro abas da aula. Durante a rolagem, verificam o título, os erros de JavaScript, as requisições, as imagens e a largura da página. O botão de sincronização tem uma imagem de referência para cada tamanho de tela. Em caso de falha visual, o GitHub guarda as capturas para inspeção por sete dias.
 
-O cache guarda dependências Rust e o executável de `worker-build`. Cada revisão compila o código do Atlas. As auditorias consultam os avisos disponíveis a cada execução. O pacote aprovado é o que segue para a publicação na `master`.
+Entre execuções, o cache do Cargo reaproveita as dependências compatíveis com a toolchain e o perfil de cada job. Na mesma execução, os testes nativos viajam com suas bibliotecas já vinculadas no arquivo do Nextest. O runner de integração pode executá-los sem compilar Rust. O Worker usa bibliotecas geradas separadamente para WebAssembly. As auditorias consultam os avisos disponíveis a cada execução. O pacote aprovado é o que segue para a publicação na `master`.
 
 [Workflow de verificação](../.github/workflows/verify.yml) · [Configuração da produção](operations.md)
 

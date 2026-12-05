@@ -2,14 +2,13 @@ name: Atlas
 
 on:
   pull_request:
-  push:
-    branches: [master]
+  workflow_call:
 
 permissions:
   contents: read
 
 concurrency:
-  group: atlas-${{ github.workflow }}-${{ github.ref }}
+  group: atlas-checks-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
@@ -39,8 +38,35 @@ jobs:
           chmod +x atlas-bin/{cargo-audit,actionlint}
       - run: make check-workflows check check-origin audit
 
-  tests:
-    name: Workers e navegador
+  native:
+    name: Compilação dos testes da API
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      CARGO_PROFILE_TEST_DEBUG: line-tables-only
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/rust
+      - uses: ./.github/actions/nextest
+      - name: Compilar e arquivar as suítes nativas
+        working-directory: services/backend
+        run: cargo nextest archive --locked --archive-file "$RUNNER_TEMP/api.tar.zst"
+      - name: Executar os testes de documentação
+        working-directory: services/backend
+        run: cargo test --locked --doc
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: api-tests-${{ github.sha }}
+          path: ${{ runner.temp }}/api.tar.zst
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: true
+
+  workers:
+    name: Compilação dos Workers
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -50,26 +76,20 @@ jobs:
       - uses: ./.github/actions/bun
       - uses: ./.github/actions/rust
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
-        id: compiler
         with:
-          path: ~/.cargo/bin/worker-build
-          key: worker-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('Makefile', 'services/backend/rust-toolchain.toml') }}
-      - if: steps.compiler.outputs.cache-hit != 'true'
+          path: ${{ runner.temp }}/worker-tools
+          key: cli-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('services/backend/rust-toolchain.toml') }}-${{ hashFiles('Makefile') }}
+          restore-keys: |
+            cli-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('services/backend/rust-toolchain.toml') }}-
+      - name: Preparar o compilador dos Workers
         env:
+          CARGO_INSTALL_ROOT: ${{ runner.temp }}/worker-tools
           CARGO_PROFILE_DEV_DEBUG: '0'
-        run: make install-worker
+        run: |
+          make install-worker
+          echo "$CARGO_INSTALL_ROOT/bin" >> "$GITHUB_PATH"
       - run: make install-bun
-      - run: bun run --cwd tests chromium --with-deps --only-shell
-      - id: suite
-        run: make test
-      - name: Guardar as imagens de falhas do navegador
-        if: failure() && steps.suite.outcome == 'failure'
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
-        with:
-          name: navegador-${{ github.run_attempt }}
-          path: tests/test-results/**/*.png
-          if-no-files-found: ignore
-          retention-days: 7
+      - run: make build
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: workers-${{ github.sha }}
@@ -83,17 +103,19 @@ jobs:
           retention-days: 7
           overwrite: true
 
-  verify:
-    needs: [checks, tests]
+  packages:
+    name: Pacotes de produção
+    needs: [checks, native, workers]
     if: always()
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 12
     steps:
       - name: Confirmar todas as verificações
         env:
           CHECKS: ${{ needs.checks.result }}
-          TESTS: ${{ needs.tests.result }}
-        run: test "$CHECKS" = success && test "$TESTS" = success
+          NATIVE: ${{ needs.native.result }}
+          WORKERS: ${{ needs.workers.result }}
+        run: test "$CHECKS" = success && test "$NATIVE" = success && test "$WORKERS" = success
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
@@ -102,7 +124,31 @@ jobs:
         with:
           name: workers-${{ github.sha }}
           path: services
-      - run: bun run --bun bun install --cwd scripts --frozen-lockfile
+      - uses: ./.github/actions/nextest
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: api-tests-${{ github.sha }}
+          path: ${{ runner.temp }}
+      - run: make install-bun
+      - name: Executar os testes compilados contra os Workers
+        working-directory: services/backend
+        run: |
+          cargo-nextest nextest run --archive-file "$RUNNER_TEMP/api.tar.zst" \
+            --workspace-remap "$PWD"
+      - name: Testar o frontend e os comandos de publicação
+        run: make test-frontend test-operations
+      - run: bun run --cwd tests chromium --with-deps --only-shell
+      - name: Testar em desktop e celular
+        id: suite
+        run: make test-browser
+      - name: Guardar as imagens de falhas do navegador
+        if: failure() && steps.suite.outcome == 'failure'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: navegador-${{ github.run_attempt }}
+          path: tests/test-results/**/*.png
+          if-no-files-found: ignore
+          retention-days: 7
       - name: Empacotar os dois Workers com Wrangler
         env:
           ATLAS_FRONTEND_WORKER: atlas-plan-frontend
@@ -111,10 +157,3 @@ jobs:
           ATLAS_R2_BUCKET: atlas-plan-media
           WEB_DOMAIN: https://atlas.example.org
         run: make PREBUILT=1 plan
-
-  publish:
-    needs: verify
-    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
-    uses: ./.github/workflows/deploy.yml
-    secrets:
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

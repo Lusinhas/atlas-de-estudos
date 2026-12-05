@@ -1,17 +1,24 @@
 name: Publicar Atlas
 
 on:
-  workflow_call:
-    secrets:
-      CLOUDFLARE_API_TOKEN:
-        required: false
+  push:
+    branches: [master]
 
 permissions:
   contents: read
 
+concurrency:
+  group: atlas-production
+  cancel-in-progress: false
+
 jobs:
+  verification:
+    name: Verificação do Atlas
+    uses: ./.github/workflows/verify.yml
+
   deploy:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    name: Publicação na Cloudflare
+    needs: verification
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     environment: production
