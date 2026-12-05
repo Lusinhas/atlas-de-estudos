@@ -139,7 +139,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
     - **navigation/**
 
       - [controls.spec.ts](../../tests/suites/features/navigation/controls.spec.ts) — Verifica a imagem do atalho de sincronização, sua adaptação à largura, o foco e a navegação pela tecla Enter.
-      - [credits.spec.ts](../../tests/suites/features/navigation/credits.spec.ts) — Testa a abertura dos créditos pelo teclado e o fechamento com Escape ou clique fora do painel.
+      - [credits.spec.ts](../../tests/suites/features/navigation/credits.spec.ts) — Confere a ação única centralizada no rodapé, seu tamanho para toque e a abertura e o fechamento dos créditos pelo teclado, toque ou clique.
       - [header.spec.ts](../../tests/suites/features/navigation/header.spec.ts) — Verifica navegação pelo teclado, capa do curso, enunciado disponível sem JavaScript e entrada animada da ilustração.
       - [motion.spec.ts](../../tests/suites/features/navigation/motion.spec.ts) — Confere a direção das transições entre seções e o comportamento quando o estudante prefere movimento reduzido.
     - **notebook/**

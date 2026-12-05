@@ -22,7 +22,6 @@ export const permanent: Partial<Record<Screen, Region[]>> = {
       name: "navegacao-aulas",
       selector: 'nav[aria-label="Seções de estudo"] a[href="/aulas"]',
     },
-    { name: "rodape-caderno", selector: 'footer nav a[href="/caderno"]' },
   ],
   curso: [
     { name: "etapas", selector: "main h2:visible >> nth=0" },

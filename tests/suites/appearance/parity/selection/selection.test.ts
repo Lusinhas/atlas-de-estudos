@@ -52,12 +52,7 @@ test("protege a navegação e a leitura mesmo quando todos os seus módulos muda
   const names = (page: string) =>
     active.find(({ name }) => name === page)?.regions.map(({ name }) => name);
 
-  expect(names("inicio")).toEqual([
-    "titulo",
-    "apresentacao",
-    "navegacao-aulas",
-    "rodape-caderno",
-  ]);
+  expect(names("inicio")).toEqual(["titulo", "apresentacao", "navegacao-aulas"]);
   expect(names("curso")).toEqual(["etapas", "objetivo", "primeira-etapa"]);
   expect(names("leitura")).toEqual(["titulo-capitulo", "orientacao"]);
   expect(names("exemplos")).toBeUndefined();
