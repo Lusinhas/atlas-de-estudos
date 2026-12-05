@@ -15,12 +15,6 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [tsconfig.json](../../services/frontend/tsconfig.json) — Verifica React e TypeScript em modo estrito e sem emissão, incluindo scripts e testes, e resolve `~/` a partir de `src/`.
 - [wrangler.jsonc](../../services/frontend/wrangler.jsonc) — Define o Worker do site, a pasta de arquivos estáticos, o vínculo com a API e os valores padrão de observabilidade.
 
-## [licenses/](../../services/frontend/licenses/)
-
-- [feather.txt](../../services/frontend/licenses/feather.txt) — Preserva a permissão MIT de Cole Bemis para os ícones Feather incorporados pelo Lucide, conforme a distribuição Feather 4.29.2.
-- [remark.txt](../../services/frontend/licenses/remark.txt) — Fornece a licença MIT publicada no repositório de remark-math para as versões de remark-math e rehype-katex que omitem o texto no pacote npm.
-- [swagger.txt](../../services/frontend/licenses/swagger.txt) — Reúne as atribuições das bibliotecas do relatório de tamanho do Swagger UI e identifica o JavaScript correspondente por versão e SHA-256.
-
 ## [scripts/](../../services/frontend/scripts/)
 
 - [index.ts](../../services/frontend/scripts/index.ts) — Executa primeiro a preparação de recursos visuais e em seguida a compilação dos programas do navegador e dos Workers.
@@ -49,6 +43,13 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [math.ts](../../services/frontend/scripts/assets/output/math.ts) — Copia o CSS e as fontes KaTeX e combina os avisos de nome reservado incorporados nos TTF com o texto completo da OFL.
 - [swagger.ts](../../services/frontend/scripts/assets/output/swagger.ts) — Confere a versão e o hash do JavaScript, depois copia o Swagger UI, seus avisos oficiais e as licenças dos componentes para a documentação da API.
 
+#### [scripts/assets/swagger/](../../services/frontend/scripts/assets/swagger/)
+
+- [index.ts](../../services/frontend/scripts/assets/swagger/index.ts) — Confere a distribuição instalada e gera os avisos por componente e versão.
+- [graph.ts](../../services/frontend/scripts/assets/swagger/graph.ts) — Relaciona os nomes do inventário às versões e dependências efetivamente usadas pelo bundle.
+- [sources.ts](../../services/frontend/scripts/assets/swagger/sources.ts) — Resolve fontes e integridade dos pacotes no lockfile oficial e limita as leituras simultâneas.
+- [archive.ts](../../services/frontend/scripts/assets/swagger/archive.ts) — Extrai os avisos e completa declarações abreviadas com as condições integrais da licença.
+
 #### [scripts/assets/typeface/](../../services/frontend/scripts/assets/typeface/)
 
 - [index.ts](../../services/frontend/scripts/assets/typeface/index.ts) — Produz Atlas Incisa a partir da matriz Bricolage Grotesque, aplicando os ajustes de contorno, métrica e nome e codificando o WOFF2.
@@ -66,6 +67,8 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 ### [scripts/notices/](../../services/frontend/scripts/notices/)
 
 - [index.ts](../../services/frontend/scripts/notices/index.ts) — Publica a licença do Atlas e agrupa os textos das dependências compartilhadas nos artefatos do navegador e do Worker.
+- [cache.ts](../../services/frontend/scripts/notices/cache.ts) — Obtém avisos de origens públicas permitidas e confere a integridade dos bytes antes de gravar ou reutilizar o cache local.
+- [sources.ts](../../services/frontend/scripts/notices/sources.ts) — Associa os avisos ausentes do Feather e dos pacotes Remark às revisões e aos hashes dos textos originais.
 - [packages.ts](../../services/frontend/scripts/notices/packages.ts) — Seleciona os pacotes que contribuíram bytes para os bundles do Bun, lê suas licenças e completa os avisos de Feather e remark.
 
 ## [tests/](../../services/frontend/tests/)

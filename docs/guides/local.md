@@ -22,7 +22,7 @@ As ilustrações de Stickers no Flaticon têm licença própria. Preserve o cré
 
 A fonte de títulos Atlas Incisa é gerada a partir da Bricolage Grotesque, distribuída sob a SIL Open Font License. O build fixa o tamanho óptico e a largura, preserva o peso variável e aplica o desenho do Atlas a seis letras. As fontes necessárias vêm de endereços públicos, inclusive em uma instalação nova.
 
-Depois da primeira compilação, execute `ATLAS_ASSET_OFFLINE=1 make build-frontend` para usar apenas o cache. Use `ATLAS_ASSET_CACHE` para compartilhar um diretório de cache entre checkouts.
+Depois da primeira compilação, execute `ATLAS_ASSET_OFFLINE=1 make build-frontend` para usar apenas o cache. O cache das fontes e ilustrações e o dos avisos de licença são independentes. Para reaproveitá-los entre cópias do projeto, configure `ATLAS_ASSET_CACHE` e `ATLAS_NOTICE_CACHE`, respectivamente. Para exigir o uso local apenas dos avisos, execute `ATLAS_NOTICE_OFFLINE=1 make build-frontend`. Se um arquivo faltar, faça uma compilação com acesso à internet para completar o cache.
 
 | Referência | O que conferir |
 | --- | --- |

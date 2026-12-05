@@ -119,6 +119,12 @@ jobs:
           path: services/frontend/.atlas/fonts
           key: atlas-fonts-${{ hashFiles('services/frontend/scripts/assets/catalog/fonts.ts') }}
           restore-keys: atlas-fonts-
+      - name: Reaproveitar as fontes dos avisos de terceiros
+        uses: actions/cache@v6.1.0
+        with:
+          path: services/frontend/.atlas/notices
+          key: atlas-notices-${{ hashFiles('services/frontend/bun.lock', 'services/frontend/scripts/notices/**', 'services/frontend/scripts/assets/swagger/**', 'services/frontend/scripts/assets/output/swagger.ts') }}
+          restore-keys: atlas-notices-
       - name: Ler os dispositivos configurados no Playwright
         id: devices
         working-directory: tests

@@ -23,6 +23,8 @@ O Atlas usa Inter e distribui a fonte modificada Atlas Incisa, derivada de Brico
 
 O build do frontend reúne os avisos das bibliotecas incorporadas em `/licenses.txt`. O navegador pode abrir esse arquivo diretamente. Os termos das fontes matemáticas do KaTeX acompanham os TTF em `/math/fonts/OFL.txt`. O Swagger UI leva seus avisos e a relação das bibliotecas da distribuição em `/api/docs/components.txt` junto com `license.txt`, `notice.txt` e `swagger-ui-bundle.js.LICENSE.txt`. A documentação da API segue a política de acesso da instalação.
 
+O build lê os avisos dos pacotes instalados. Para os textos que faltam, baixa uma cópia identificada por versão e confere sua integridade. Esses arquivos ficam em `services/frontend/.atlas/notices`. Ao visitar o site, o estudante recebe os avisos já preparados pelo próprio Atlas.
+
 | Fonte ou biblioteca | Referência |
 | --- | --- |
 | [Origem das fontes](../../services/frontend/scripts/assets/catalog/fonts.ts) | Endereços e versões usados na compilação do Atlas. |
