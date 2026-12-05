@@ -3,6 +3,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { layout, suiteDirectories } from "@scripts/verify/layout";
+import { separation } from "@scripts/verify/spacing";
 
 function verify(paths: string[], needsIndex: boolean) {
   const root = mkdtempSync(join(tmpdir(), "atlas-layout-"));
@@ -65,4 +66,11 @@ test("três diretórios comportam fontes e um quarto nível de código é recusa
   expect(verify(["features/course/reading/chapter/page.ts"], false)).toEqual([
     "suite/features/course/reading ultrapassa três níveis com módulos nos subdiretórios.",
   ]);
+});
+
+test("o verificador distingue propriedades compostas de uma definição simples", () => {
+  const fields = ['"id": {"type": "string"}', '"url": {"type": "string"}'];
+
+  expect(separation(fields.join(", "), "models.rs")).toHaveLength(1);
+  expect(separation(fields.join(",\n"), "models.rs")).toEqual([]);
 });
