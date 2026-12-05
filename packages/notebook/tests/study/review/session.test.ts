@@ -89,3 +89,18 @@ test("um acervo esgotado não recicla a própria questão para aferição", asyn
     first(reviewsFor(notebook.read())).stages.every((stage) => !stage.attempt),
   ).toBe(true);
 });
+
+test("um agendamento antigo inválido não impede a leitura dos demais", async () => {
+  const source = crypto.randomUUID();
+  const other = crypto.randomUUID();
+  await scheduleReview("fracoes", source);
+  const plan = first(reviewsFor(notebook.read()));
+
+  await writeEntry({
+    collection: "setting",
+    recordId: `review:fracoes:${other}`,
+    value: { ...plan, sourceId: other, skill: ["fracoes"] },
+  });
+
+  expect(reviewsFor(notebook.read())).toEqual([plan]);
+});

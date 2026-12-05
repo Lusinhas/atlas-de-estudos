@@ -1,12 +1,20 @@
 import { inspectStudy, updateStudy } from "../../shared";
-import { parseSchedule, type ReviewTask, reviewKey, reviewsFor } from "../agenda";
+import {
+  attemptPrefix,
+  parseSchedule,
+  type ReviewTask,
+  reviewAttempts,
+  reviewKey,
+  reviewsFor,
+  withReviewAttempts,
+} from "../agenda";
 import { sessionBatch } from "./batch";
 import { reviewCatalog } from "./catalog";
 import { dueStage } from "./select";
 
 export async function openReview(signal?: AbortSignal) {
   const initial = await inspectStudy(async (store) => {
-    const plans = reviewsFor(await store.rows("setting", "review:"));
+    const plans = reviewsFor(await store.rows("setting", "review"));
     const due = plans.some((plan) => dueStage(plan, Date.now()));
 
     return { owner: store.owner, due };
@@ -23,7 +31,7 @@ export async function openReview(signal?: AbortSignal) {
       throw new Error("O caderno ativo mudou. Reabra a revisão.");
     }
 
-    const rows = await store.rows("setting", "review:");
+    const rows = await store.rows("setting", "review");
     const answered = new Set((await store.keys("answer")).map((key) => key[1]));
 
     return sessionBatch(store, reviewsFor(rows), pools, answered);
@@ -45,10 +53,14 @@ export async function recordReview(
 
   const key = reviewKey(task.skill, task.sourceId);
   await updateStudy(async (store) => {
-    const plan = parseSchedule(await store.get(key));
+    const saved = parseSchedule(await store.get(key));
+    const prefix = attemptPrefix(key);
+    const receipts = reviewAttempts(await store.rows("setting", prefix));
+    const plan = saved && withReviewAttempts(saved, receipts.get(key));
     const stage = plan?.stages.find((item) => item.day === task.day);
 
     if (
+      !plan ||
       !stage?.assignmentId ||
       stage.assignmentId !== task.assignmentId ||
       stage.questionId !== task.questionId ||
@@ -67,6 +79,11 @@ export async function recordReview(
     }
 
     stage.attempt = { choice, correct, answeredAt: new Date().toISOString() };
+    await store.put(prefix + crypto.randomUUID(), {
+      key,
+      schedule: plan.scheduledAt,
+      stage,
+    });
     await store.put(key, plan);
   });
 }

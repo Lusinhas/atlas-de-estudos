@@ -37,7 +37,9 @@ export function studyScope() {
       if (
         key[0] === "progress" ||
         (key[0] === "setting" &&
-          /^(?:cycle:|prior:|review:|review-session$|seen:|surprise[:-])/.test(key[1]))
+          /^(?:cycle:|prior:|review:|review-attempt:|review-session$|seen:|surprise[:-])/.test(
+            key[1],
+          ))
       ) {
         await tx.store.delete(key);
       }
