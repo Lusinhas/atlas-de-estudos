@@ -1,15 +1,19 @@
 import { ChevronDown } from "lucide-react";
 import type { Reference } from "~/features/writing/reader";
-import { Outside } from "~/ui/practice";
+import { Banner, Outside, SectionTitle } from "~/ui/practice";
 
 export function ReferenceCard({ item, open }: { item: Reference; open?: boolean }) {
   if (open) {
     return (
-      <section className="pr-card pr-pad">
-        <h1>{item.name}</h1>
-        <p>{item.author}</p>
-        <Content item={item} />
-      </section>
+      <div className="pr-reference-sheet">
+        <Banner
+          compact
+          title={item.name}
+          description={item.author}
+          art="references.png"
+        />
+        <Content item={item} standalone />
+      </div>
     );
   }
 
@@ -29,7 +33,13 @@ export function ReferenceCard({ item, open }: { item: Reference; open?: boolean 
   );
 }
 
-function Content({ item }: { item: Reference }) {
+function Content({
+  item,
+  standalone = false,
+}: {
+  item: Reference;
+  standalone?: boolean;
+}) {
   const source =
     item.sourceUrl && URL.canParse(item.sourceUrl) ? new URL(item.sourceUrl) : null;
   const uses = item.uses ?? [];
@@ -38,37 +48,51 @@ function Content({ item }: { item: Reference }) {
 
   return (
     <article aria-label={item.name} className="pr-reference-body">
-      <p>{item.idea}</p>
+      {item.idea &&
+        (standalone ? (
+          <section>
+            <SectionTitle>Ideia central</SectionTitle>
+            <p className="pr-card pr-reference-idea">{item.idea}</p>
+          </section>
+        ) : (
+          <p>{item.idea}</p>
+        ))}
       {uses.length > 0 && (
         <section className="pr-examples">
-          <h3>{heading}</h3>
+          {standalone ? <SectionTitle>{heading}</SectionTitle> : <h3>{heading}</h3>}
           <ul>
             {uses.map((use) => (
               <li key={use.trecho ?? use.tema}>
                 <small>{use.eixo}</small>
-                <h4>{use.tema}</h4>
+                {standalone ? <h3>{use.tema}</h3> : <h4>{use.tema}</h4>}
                 <p>{use.trecho}</p>
               </li>
             ))}
           </ul>
         </section>
       )}
-      <footer>
-        {item.limits && (
-          <>
-            <h3>Alcance da referência</h3>
-            <p>{item.limits}</p>
-          </>
-        )}
-        {source && /^https?:$/.test(source.protocol) && (
-          <div className="pr-actions">
-            <small>{source.hostname}</small>
-            <Outside href={source.href} label="Consultar fonte (abre em nova aba)">
-              Consultar fonte
-            </Outside>
-          </div>
-        )}
-      </footer>
+      {(item.limits || (source && /^https?:$/.test(source.protocol))) && (
+        <footer>
+          {item.limits && (
+            <>
+              {standalone ? (
+                <h2>Alcance da referência</h2>
+              ) : (
+                <h3>Alcance da referência</h3>
+              )}
+              <p>{item.limits}</p>
+            </>
+          )}
+          {source && /^https?:$/.test(source.protocol) && (
+            <div className="pr-actions">
+              <small>{source.hostname}</small>
+              <Outside href={source.href} label="Consultar fonte (abre em nova aba)">
+                Consultar fonte
+              </Outside>
+            </div>
+          )}
+        </footer>
+      )}
     </article>
   );
 }
