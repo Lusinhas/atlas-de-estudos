@@ -21,7 +21,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [scripts/assets/](../../services/frontend/scripts/assets/)
 
-- [index.ts](../../services/frontend/scripts/assets/index.ts) — Processa artes e fontes do catálogo em lotes e grava os créditos, o favicon e os recursos necessários ao KaTeX.
+- [index.ts](../../services/frontend/scripts/assets/index.ts) — Processa artes e fontes verificadas em lotes, separa o cache de fontes do CI e repõe apenas as ilustrações e a ficha de créditos quando o restante do frontend já foi compilado.
 
 #### [scripts/assets/cache/](../../services/frontend/scripts/assets/cache/)
 

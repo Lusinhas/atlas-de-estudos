@@ -8,7 +8,9 @@ interface Source {
 }
 
 export class AssetCache {
-  private readonly root = process.env.ATLAS_ASSET_CACHE || ".atlas/assets";
+  constructor(
+    private readonly root = process.env.ATLAS_ASSET_CACHE || ".atlas/assets",
+  ) {}
 
   async prepare() {
     await mkdir(this.root, { recursive: true });

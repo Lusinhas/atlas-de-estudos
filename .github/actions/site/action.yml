@@ -1,5 +1,9 @@
 name: Atlas para testes
-description: Prepara o Bun e os Workers compilados por esta execução.
+description: Prepara os Workers compilados e recupera as ilustrações nas fontes oficiais.
+inputs:
+  installation:
+    description: Pacotes Bun necessários para testes ou publicação.
+    default: tests
 runs:
   using: composite
   steps:
@@ -8,5 +12,13 @@ runs:
       with:
         name: workers-${{ github.sha }}
         path: services
-    - shell: bash
+    - if: inputs.installation == 'tests'
+      shell: bash
       run: make install-bun
+    - if: inputs.installation == 'release'
+      shell: bash
+      run: |
+        bun run --bun bun install --cwd services/frontend --frozen-lockfile
+        bun run --bun bun install --cwd scripts --frozen-lockfile
+    - shell: bash
+      run: make art-frontend

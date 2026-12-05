@@ -17,7 +17,7 @@ export VISUAL_POSITION ?= top
 export VISUAL_SCREENS
 export WRANGLER_SEND_METRICS := false
 
-.PHONY: help install install-bun install-worker setup build build-frontend build-backend dev serve admin admin-plan migrate \
+.PHONY: help install install-bun install-worker setup build build-frontend build-backend art-frontend dev serve admin admin-plan migrate \
         check check-tree check-space check-docs check-origin check-rust check-ts check-workflows test test-unit \
         test-http test-browser test-frontend test-operations test-recovery chromium visual parity probe \
         audit plan deploy migrate-remote alerts alerts-plan
@@ -61,6 +61,9 @@ build-backend: ## Compilar a API Rust para WebAssembly.
 
 build-frontend: ## Compilar o site e preparar fontes e ilustrações.
 	$(BUN) run --bun --cwd $(WEB) build
+
+art-frontend: ## Preparar as ilustrações de um frontend já compilado.
+	$(BUN) run --bun --cwd $(WEB) build --art-only
 
 check: check-tree check-space check-docs check-rust check-ts ## Verificar estrutura, espaçamento, formatação e tipos.
 

@@ -97,12 +97,12 @@ jobs:
           make install-worker
           echo "$CARGO_INSTALL_ROOT/bin" >> "$GITHUB_PATH"
       - run: make install-bun
-      - name: Reaproveitar fontes e ilustrações
+      - name: Reaproveitar apenas as fontes OFL
         uses: actions/cache@v6.1.0
         with:
-          path: services/frontend/.atlas/assets
-          key: atlas-art-${{ hashFiles('services/frontend/scripts/assets/catalog/**') }}
-          restore-keys: atlas-art-
+          path: services/frontend/.atlas/fonts
+          key: atlas-fonts-${{ hashFiles('services/frontend/scripts/assets/catalog/fonts.ts') }}
+          restore-keys: atlas-fonts-
       - name: Ler os dispositivos configurados no Playwright
         id: devices
         working-directory: tests
@@ -110,6 +110,9 @@ jobs:
           bun -e 'import config from "./playwright.config";
             console.log("projects=" + JSON.stringify(config.projects.map(p => p.name)))' >> "$GITHUB_OUTPUT"
       - run: make -j2 build
+        env:
+          ATLAS_FONT_CACHE: .atlas/fonts
+          ATLAS_BUILD_WITHOUT_ART: "1"
       - uses: actions/upload-artifact@v7.0.2
         with:
           name: workers-${{ github.sha }}
@@ -117,6 +120,7 @@ jobs:
             services/backend/build/
             services/frontend/build/index.js
             services/frontend/dist/
+            !services/frontend/dist/art/**
           include-hidden-files: true
           compression-level: 1
           if-no-files-found: error
@@ -232,12 +236,9 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: ./.github/actions/bun
-      - uses: actions/download-artifact@v8.0.2
+      - uses: ./.github/actions/site
         with:
-          name: workers-${{ github.sha }}
-          path: services
-      - run: bun run --bun bun install --cwd scripts --frozen-lockfile
+          installation: release
       - name: Empacotar os dois Workers com Wrangler
         env:
           ATLAS_FRONTEND_WORKER: atlas-plan-frontend
