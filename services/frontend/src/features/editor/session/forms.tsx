@@ -28,7 +28,7 @@ export function Login() {
         <input type="password" name="senha" autoComplete="current-password" required />
       </label>
       <button className="button primary" type="submit" disabled={action.pending}>
-        Entrar na administração
+        {action.pending ? "Entrando…" : "Entrar na administração"}
       </button>
       {action.message && <p role="alert">{action.message}</p>}
     </form>
@@ -37,6 +37,7 @@ export function Login() {
 
 export function Account({ token }: { token: string }) {
   const action = useAction();
+
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = new FormData(event.currentTarget);
@@ -46,6 +47,7 @@ export function Account({ token }: { token: string }) {
       return undefined;
     });
   }
+
   return (
     <form method="post" className="editor-form panel" onSubmit={submit}>
       <h2>Alterar senha</h2>
