@@ -21,7 +21,12 @@ export async function editorialImport(
   const [first] = await execute(db, batch);
   const updated = first?.results[0]?.updated;
 
-  if (!Number.isSafeInteger(updated) || updated === undefined) {
+  if (
+    updated === undefined ||
+    !Number.isSafeInteger(updated) ||
+    updated < 0 ||
+    updated > records.length
+  ) {
     throw new Error("O D1 não retornou a contagem da importação.");
   }
 
@@ -36,12 +41,17 @@ function writes(
 ): D1PreparedStatement[] {
   const size = Math.floor(100 / definition.fields.length);
   const writes: D1PreparedStatement[] = [];
+  const full =
+    rows.length > size ? db.prepare(statement(section, definition, size)) : null;
 
   for (let offset = 0; offset < rows.length; offset += size) {
     const group = rows.slice(offset, offset + size);
-    const sql = statement(section, definition, group.length);
+    const query =
+      full && group.length === size
+        ? full
+        : db.prepare(statement(section, definition, group.length));
 
-    writes.push(db.prepare(sql).bind(...group.flat()));
+    writes.push(query.bind(...group.flat()));
   }
 
   return writes;

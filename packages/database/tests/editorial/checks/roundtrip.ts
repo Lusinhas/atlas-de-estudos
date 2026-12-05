@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { editorialImport, editorialProjection, editorialSections } from "../../../src";
-import { fixture, seedLesson, seedQuestions } from "../examples";
+import { course, fixture, seedLesson, seedQuestions } from "../examples";
 import { revision } from "./revision";
 
 export async function checkRoundTrip(db: D1Database) {
@@ -29,5 +29,25 @@ export async function checkRoundTrip(db: D1Database) {
   assert.equal(
     (await revision(db))?.version,
     original.version + editorialSections.length,
+  );
+}
+
+export async function checkChunkedImport(db: D1Database) {
+  const rows = Array.from({ length: 24 }, (_, index) => ({
+    ...course,
+    id: crypto.randomUUID(),
+    slug: `roundtrip-${index.toString().padStart(2, "0")}`,
+  }));
+
+  await editorialImport(db, "courses", rows.slice(0, 12));
+  const result = await editorialImport(db, "courses", rows);
+  const { results } = await db
+    .prepare("SELECT slug FROM courses WHERE slug LIKE 'roundtrip-%' ORDER BY slug")
+    .all<{ slug: string }>();
+
+  assert.deepEqual(result, { created: 12, updated: 12 });
+  assert.deepEqual(
+    results,
+    rows.map(({ slug }) => ({ slug })),
   );
 }
