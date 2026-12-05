@@ -21,13 +21,19 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
     });
   });
   await page.emulateMedia({ reducedMotion: "no-preference" });
-  await page.goto("/aulas");
+  await page.goto("/aulas?area=matematica");
 
   const navigation = page.getByRole("navigation", { name: "Seções de estudo" });
 
   await navigation.getByRole("link", { name: "Treinos" }).click();
 
   await expect.poll(() => movement(page)).toBe("0.23s|0.245s|36px");
+  expect(
+    await page.evaluate(() => ({
+      referrer: document.referrer,
+      arrival: sessionStorage.getItem("atlas:arrival"),
+    })),
+  ).toEqual({ referrer: "", arrival: null });
   await expect(navigation.getByRole("link", { name: "Treinos" })).toBeInViewport();
   await navigation.getByRole("link", { name: "Aulas" }).click();
 

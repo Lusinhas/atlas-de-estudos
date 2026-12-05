@@ -1,3 +1,5 @@
+import { sectionOrder } from "./links";
+
 export function carryRailPosition() {
   const rail = document.querySelector<HTMLElement>(".sections");
   const navigation = window.navigation;
@@ -23,17 +25,17 @@ export function carryRailPosition() {
   });
 }
 
-export function alignSelection(path: string) {
+export function alignSelection(source: number) {
   const selected = document.querySelector<HTMLAnchorElement>(".mast a[aria-current]");
   const marker = selected?.querySelector<HTMLElement>(".selected-face");
   const links = selected?.parentElement?.querySelectorAll<HTMLAnchorElement>("a");
 
-  if (!selected || !marker || !links) {
+  if (source < 0 || !selected || !marker || !links) {
     return;
   }
 
   const preceding = Array.from(links).find(
-    ({ pathname }) => path === pathname || path.startsWith(`${pathname}/`),
+    ({ pathname }) => sectionOrder(pathname) === source,
   );
 
   if (!preceding || preceding === selected) {

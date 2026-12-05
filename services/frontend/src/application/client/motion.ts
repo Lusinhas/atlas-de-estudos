@@ -1,24 +1,29 @@
 import { alignSelection, carryRailPosition, sectionOrder } from "~/ui/header";
 
+import { rememberDeparture, takeDeparture } from "./arrival";
+
 export function entryMotion() {
   carryRailPosition();
 
-  const departing = window.navigation?.activation?.from?.url || document.referrer;
-  const previous = departing && new URL(departing);
+  rememberDeparture();
+  const root = document.documentElement;
+  const after = sectionOrder(location.pathname);
 
-  if (!previous || previous.origin !== location.origin) {
-    return;
+  function arrive() {
+    const before = takeDeparture();
+    if (before === null) {
+      return;
+    }
+
+    const back = before >= 0 && after >= 0 && after < before;
+    root.style.setProperty("--arrival-offset", back ? "-36px" : "36px");
+    alignSelection(before);
+    root.classList.add("arriving");
   }
 
-  const root = document.documentElement;
-  const before = sectionOrder(previous.pathname);
-  const after = sectionOrder(location.pathname);
-  const back = before >= 0 && after >= 0 && after < before;
-  root.style.setProperty("--arrival-offset", back ? "-36px" : "36px");
-  alignSelection(previous.pathname);
-  root.classList.add("arriving");
-
+  arrive();
   window.addEventListener("pagereveal", ({ viewTransition }) => {
+    arrive();
     if (viewTransition) {
       root.classList.remove("arriving");
       void viewTransition.ready.catch(() => root.classList.add("arriving"));

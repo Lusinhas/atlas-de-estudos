@@ -58,6 +58,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[application/client/](../../services/frontend/src/application/client/)**
 
 - [app.tsx](../../services/frontend/src/application/client/app.tsx) — Monta a página com cabeçalho e rodapé ou abre o leitor independente com seu próprio conteúdo principal.
+- [arrival.ts](../../services/frontend/src/application/client/arrival.ts) — Transfere entre documentos da mesma aba os índices das seções de saída e chegada e os remove após a leitura.
 - [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial do documento, carrega a tela da rota e hidrata o HTML com React.
 - [motion.ts](../../services/frontend/src/application/client/motion.ts) — Aplica a animação de entrada da página conforme as preferências de movimento do visitante.
 - [view.ts](../../services/frontend/src/application/client/view.ts) — Seleciona o módulo de tela por seção e o carrega sob demanda durante a hidratação.
