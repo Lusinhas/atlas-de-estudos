@@ -26,6 +26,10 @@ export class VaultClient {
 
     const response = await fetch(`/api/${path}?${query}`, {
       method,
+      mode: "same-origin",
+      credentials: "omit",
+      redirect: "error",
+      referrerPolicy: "no-referrer",
       headers: {
         Authorization: `Bearer ${this.identity.token}`,
         "Content-Type": "application/json",

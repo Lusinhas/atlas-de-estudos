@@ -16,6 +16,10 @@ export async function request(
   const res = await fetch(`/api/admin/${path}`, {
     method,
     credentials: "same-origin",
+    mode: "same-origin",
+    redirect: "error",
+    referrerPolicy: "no-referrer",
+    cache: "no-store",
     headers,
     body: data,
   });
