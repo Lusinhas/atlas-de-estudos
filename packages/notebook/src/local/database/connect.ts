@@ -1,4 +1,4 @@
-import { openDB } from "idb";
+import { type IDBPTransaction, openDB } from "idb";
 import type { Database, NotebookSchema } from "./schema";
 
 export async function openNotebook(name = "atlas-vivo"): Promise<Database> {
@@ -32,4 +32,31 @@ export async function openNotebook(name = "atlas-vivo"): Promise<Database> {
   });
 
   return database;
+}
+
+export type RecordTransaction = IDBPTransaction<
+  NotebookSchema,
+  ["records", "meta"],
+  "readwrite"
+>;
+
+export async function writeRecords<Result>(
+  db: Database,
+  operation: (tx: RecordTransaction) => Promise<Result>,
+) {
+  const tx = db.transaction(["records", "meta"], "readwrite");
+
+  try {
+    const result = await operation(tx);
+    await tx.done;
+
+    return result;
+  } catch (error) {
+    try {
+      tx.abort();
+    } catch {}
+
+    await tx.done.catch(() => undefined);
+    throw error;
+  }
 }

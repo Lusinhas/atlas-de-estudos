@@ -5,6 +5,7 @@ import { publicEntry } from "../records/keys";
 export interface EntryRevision {
   readonly token: string;
   readonly entry: NotebookEntry | undefined;
+  readonly owner?: string | null;
 }
 
 export class EntryConflict extends Error {
@@ -22,7 +23,7 @@ export async function storedRevision(db: Database, key: Key): Promise<EntryRevis
   const tx = db.transaction(["records", "meta"]);
   const row = await tx.objectStore("records").get(key);
 
-  return revision(tx.objectStore("meta"), key, row);
+  return recordRevision(tx.objectStore("meta"), key, row);
 }
 
 export async function checkRevision(
@@ -31,14 +32,14 @@ export async function checkRevision(
   key: Key,
   row: RecordRow | undefined,
 ) {
-  const current = await revision(meta, key, row);
+  const current = await recordRevision(meta, key, row);
 
   if (token !== current.token) {
     throw new EntryConflict(current);
   }
 }
 
-async function revision(
+export async function recordRevision(
   meta: Metadata,
   key: Key,
   row: RecordRow | undefined,
@@ -46,7 +47,7 @@ async function revision(
   const owner = await activeOwner(meta);
   const token = revisionToken(owner, key, row);
 
-  return { token, entry: row && !row.deletedAt ? publicEntry(row) : undefined };
+  return { token, entry: row && !row.deletedAt ? publicEntry(row) : undefined, owner };
 }
 
 export function revisionToken(owner: string | null, key: Key, row?: RecordRow) {

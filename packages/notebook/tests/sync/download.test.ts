@@ -1,4 +1,4 @@
-import { expect, test } from "bun:test";
+import { expect, spyOn, test } from "bun:test";
 import { attach, checkpoint, unlink } from "../../src/local";
 import { prepare, receive } from "../../src/sync";
 import { encrypted, fixture, intercept } from "../support";
@@ -77,4 +77,37 @@ test("uma resposta atrasada preserva os dados e o cursor do outro cofre", async 
   expect(await session.db.count("records")).toBe(0);
   expect((await checkpoint(session.db)).cursor).toBeNull();
   session.db.close();
+});
+
+test("a página e o cursor são revertidos quando a gravação do cursor falha", async () => {
+  const session = await fixture();
+  const record = await encrypted(session, "fonte", "resumo");
+  intercept(() => ({
+    vaultId: session.credentials.vaultId,
+    records: [record],
+    hasMore: false,
+    nextCursor: "fim",
+  }));
+
+  const write = IDBObjectStore.prototype.put;
+  const fail = spyOn(IDBObjectStore.prototype, "put").mockImplementation(function (
+    this: IDBObjectStore,
+    value,
+    key,
+  ) {
+    if (this.name === "meta" && value.key === "sync") {
+      throw new DOMException("Falha ao gravar o cursor", "DataError");
+    }
+
+    return write.call(this, value, key);
+  });
+
+  try {
+    await expect(receive(session)).rejects.toThrow("cursor");
+    expect(await session.db.count("records")).toBe(0);
+    expect((await checkpoint(session.db)).cursor).toBeNull();
+  } finally {
+    fail.mockRestore();
+    session.db.close();
+  }
 });

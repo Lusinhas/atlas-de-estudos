@@ -1,7 +1,9 @@
 import { expect, test } from "bun:test";
 import { decryptSyncRecord, type EncryptedRecord } from "@atlas/core";
-import { send } from "../../src/sync";
+import { checkpoint } from "../../src/local";
+import { cycle, send } from "../../src/sync";
 import { encrypted, first, fixture, intercept, stamp } from "../support";
+import { VaultServer } from "../support/server";
 
 test("envia lotes cifrados e retoma após falha sem perder registros", async () => {
   const session = await fixture();
@@ -71,3 +73,40 @@ test("uma rejeição de versão é autenticada e gera um reenvio", async () => {
   expect(await records.pending()).toMatchObject([{ value: "local", version: 9 }]);
   db.close();
 });
+
+test.each([false, true])(
+  "a quarta passagem verifica se restam edições: %s",
+  async (editAgain) => {
+    const session = await fixture();
+    const { db, records, device, credentials } = session;
+    const remote = new VaultServer();
+    remote.id = credentials.vaultId;
+    remote.devices.set(device.id, { ...device, createdAt: stamp, lastSeenAt: stamp });
+    const entry = { collection: "note", recordId: "concorrente" } as const;
+    let uploads = 0;
+
+    intercept(async (request) => {
+      if (request.url.includes("/enviar") && ++uploads <= (editAgain ? 4 : 3)) {
+        await records.edit({ ...entry, value: uploads }, device.id, false);
+      }
+
+      return remote.handle(request);
+    });
+    await records.edit({ ...entry, value: 0 }, device.id, false);
+
+    try {
+      if (editAgain) {
+        await expect(cycle(session)).rejects.toThrow("alterações concorrentes");
+        expect((await checkpoint(db)).lastSyncAt).toBeNull();
+      } else {
+        await expect(cycle(session)).resolves.toMatchObject({ vaultId: remote.id });
+        expect((await checkpoint(db)).lastSyncAt).toEqual(expect.any(String));
+      }
+
+      expect(uploads).toBe(4);
+      expect(await records.pending()).toHaveLength(editAgain ? 1 : 0);
+    } finally {
+      db.close();
+    }
+  },
+);
