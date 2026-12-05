@@ -15,7 +15,10 @@ export function inspect(directory: string, root: string): string[] {
   const issues = layout(index, files, implementations.length, folders.length);
 
   for (const file of implementations) {
-    const name = basename(file, extname(file)).replace(/\.(spec|test)$/, "");
+    const name = basename(file, extname(file)).replace(
+      /\.(d|server|client|spec|test)$/,
+      "",
+    );
     if (!/^[a-z]+$/.test(name)) {
       issues.push(`nome de arquivo inválido: ${file}`);
     }

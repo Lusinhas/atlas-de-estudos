@@ -3,13 +3,16 @@ import { layersOf } from "./layers.ts";
 import { inspect } from "./tree.ts";
 
 const root = resolve(import.meta.dirname, "../..");
+const libraries = ["authoring", "core", "notebook", "transport"];
 const targets = [
   "scripts",
+  ...libraries.flatMap((name) => [`packages/${name}/src`, `packages/${name}/tests`]),
   "services/backend/src",
   "services/backend/tests",
   "services/frontend/src",
+  "services/frontend/app",
   "services/frontend/worker",
-  "services/frontend/offline",
+  "services/frontend/tooling",
   "services/frontend/runtime",
   "tests",
 ];

@@ -11,8 +11,8 @@ TARGET := wasm32-unknown-unknown
 RUST := cd $(BACKEND) &&
 
 .PHONY: help install setup migrate admin build build-backend build-frontend serve dev \
-        check check-tree check-space check-rust check-frontend check-scripts audit \
-        test test-backend test-browser
+        check check-tree check-space check-rust check-frontend check-scripts check-libraries audit \
+        test test-backend test-browser test-libraries
 
 help:
 	@echo 'make setup        Instalar ferramentas e preparar o banco local'
@@ -23,6 +23,7 @@ help:
 	@echo 'make audit        Verificar os lockfiles contra avisos de segurança'
 
 install:
+	$(BUN_INSTALL) --cwd packages
 	$(BUN_INSTALL) --cwd $(FRONTEND)
 	$(BUN_INSTALL) --cwd tests
 	$(RUST) rustup target add $(TARGET)
@@ -52,7 +53,7 @@ serve:
 dev: build migrate
 	$(MAKE) serve
 
-check: check-tree check-space check-rust check-frontend check-scripts
+check: check-tree check-space check-rust check-libraries check-frontend check-scripts
 
 check-tree:
 	$(BUN) scripts/structure/index.ts
@@ -67,9 +68,13 @@ check-rust:
 	$(RUST) cargo clippy --locked --target $(TARGET) --all-targets -- -D warnings
 
 check-frontend:
-	cd $(FRONTEND) && $(BUN) "$(BIOME)" check biome.json src worker offline \
-		runtime vite.config.ts
+	cd $(FRONTEND) && $(BUN) "$(BIOME)" check biome.json app src worker \
+		runtime tooling vite.config.ts
 	$(BUN) run --bun --cwd $(FRONTEND) check
+
+check-libraries:
+	cd $(FRONTEND) && $(BUN) "$(BIOME)" check ../../packages
+	cd packages && $(BUN) run --bun --filter '*' typecheck
 
 check-scripts:
 	cd tests && $(BUN) "$(BIOME)" check . ../scripts
@@ -77,12 +82,16 @@ check-scripts:
 
 audit:
 	$(RUST) cargo audit
+	$(BUN) audit --cwd packages --audit-level=high
 	$(BUN) audit --cwd $(FRONTEND) --audit-level=high
 	$(BUN) audit --cwd tests --audit-level=high
 
 test: build
 	$(RUST) cargo test --locked --lib
-	$(MAKE) test-backend test-browser
+	$(MAKE) test-libraries test-backend test-browser
+
+test-libraries:
+	cd packages && $(BUN) run --bun --filter '*' test
 
 test-backend:
 	$(BUN) run --bun --cwd tests http

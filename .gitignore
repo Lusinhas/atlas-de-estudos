@@ -4,6 +4,7 @@
 .dev.vars*
 .atlas/
 .wrangler/
+.react-router/
 node_modules/
 dist/
 target/
