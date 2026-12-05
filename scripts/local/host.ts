@@ -7,6 +7,14 @@ import { location } from "./config";
 import { worker } from "./service";
 
 export async function startLocal() {
+  const options = await localOptions();
+  const server = new Miniflare(convertV4MiniflareOptions(options));
+  await server.ready;
+
+  return server;
+}
+
+export async function localOptions() {
   const { state, port } = location();
   const [front, back] = await Promise.all([worker("frontend"), worker("backend")]);
   const files = front.value.assets;
@@ -33,15 +41,10 @@ export async function startLocal() {
   back.options.d1Databases = { DB: database.database_id || database.database_name };
   back.options.r2Buckets = { MEDIA: Bun.env.ATLAS_LOCAL_BUCKET || bucket.bucket_name };
 
-  const server = new Miniflare(
-    convertV4MiniflareOptions({
-      host: "127.0.0.1",
-      port,
-      resourcePersistencePath: join(state, "v3"),
-      workers: [front.options, back.options],
-    }),
-  );
-  await server.ready;
-
-  return server;
+  return {
+    host: "127.0.0.1",
+    port,
+    resourcePersistencePath: join(state, "v3"),
+    workers: [front.options, back.options],
+  };
 }

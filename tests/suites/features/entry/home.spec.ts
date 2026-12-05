@@ -1,0 +1,57 @@
+import { expect, test } from "@playwright/test";
+
+import { fixture } from "~/platform/hosting";
+
+test("o visitante conhece o Atlas e escolhe quando entrar", async ({ page }) => {
+  const site = await fixture(0, true, true);
+
+  try {
+    const db = await site.host.getD1Database("DB", "atlas-backend");
+    const markers = await db
+      .prepare("SELECT title FROM lessons UNION SELECT title FROM exams")
+      .all<{ title: string }>();
+    const requests: string[] = [];
+    page.on("request", (request) => {
+      const { pathname } = new URL(request.url());
+      if (pathname.startsWith("/api/")) {
+        requests.push(pathname);
+      }
+    });
+
+    const response = await page.goto(site.origin);
+    if (!response) {
+      throw new Error("O Início precisa devolver um documento.");
+    }
+
+    expect(response.status()).toBe(200);
+    await expect(page).toHaveURL(`${site.origin}/`);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+      /Seu mundo\s*de estudos/i,
+    );
+    await expect(
+      page.getByRole("heading", { name: "Como você quer estudar hoje?" }),
+    ).toBeVisible();
+    await expect(page.getByLabel("Senha", { exact: true })).toHaveCount(0);
+    const footer = page.getByRole("contentinfo");
+    await expect(footer.getByRole("button")).toHaveText("Créditos das artes");
+    await expect(footer.getByRole("link")).toHaveCount(0);
+
+    const html = await response.text();
+    const dom = await page.content();
+    expect(markers.results.length).toBeGreaterThan(0);
+    for (const { title } of markers.results) {
+      expect(!html.includes(title) && !dom.includes(title)).toBe(true);
+    }
+    expect(requests.filter((path) => path !== "/api/student/session")).toEqual([]);
+
+    await page.getByRole("link", { name: "Entrar", exact: true }).click();
+    await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
+    await page.getByRole("link", { name: "Voltar ao início" }).click();
+    await expect(page).toHaveURL(`${site.origin}/`);
+    await page.getByRole("link", { name: "Explorar aulas" }).click();
+    await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
+    expect(new URL(page.url()).searchParams.get("next")).toBe("/aulas");
+  } finally {
+    await site.close();
+  }
+});

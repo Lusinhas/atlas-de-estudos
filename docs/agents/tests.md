@@ -130,6 +130,11 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [manager.ts](../../tests/suites/features/enrollment/manager.ts) — Prepara um administrador no D1 da suíte e autentica sua sessão pela página inicial.
       - [roles.spec.ts](../../tests/suites/features/enrollment/roles.spec.ts) — Cria um editor pela interface, usa a mesma sessão no painel e verifica o bloqueio da gestão de contas.
 
+    - **entry/**
+      - [home.spec.ts](../../tests/suites/features/entry/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público e segue os caminhos voluntário e protegido de entrada.
+      - [mailbox.ts](../../tests/suites/features/entry/mailbox.ts) — Configura HTTPS e caixa de saída do Miniflare para capturar apenas mensagens de teste na máquina local.
+      - [recovery.spec.ts](../../tests/suites/features/entry/recovery.spec.ts) — Solicita uma recuperação pela interface, abre o link emitido e conclui o login com a nova senha nos Workers.
+
     - **identity/**
 
       - [authenticator.ts](../../tests/suites/features/identity/authenticator.ts) — Instala um autenticador CTAP2 virtual no Chromium e gera códigos TOTP a partir da chave temporária do teste.
