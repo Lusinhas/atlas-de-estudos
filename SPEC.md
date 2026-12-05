@@ -44,6 +44,8 @@ O sorteio entrega o identificador e a revisão de cada questão. Na correção, 
 
 O D1 guarda o acervo, as relações entre provas e questões, as contas editoriais e os registros cifrados de sincronização. O R2 guarda os bytes dos arquivos de mídia. As migrações usam as tabelas e os identificadores persistidos para abrir um acervo existente. A instalação local começa vazia. Os dados pequenos de integração são criados pela suíte em armazenamento temporário.
 
+Ao abrir um curso, a API combina as aulas dos módulos com os vínculos editoriais e a ordem de estudo. A consulta devolve os campos dos cartões e deixa o texto integral para a abertura da aula. No banco de questões, as sete categorias de filtros usam a mesma seleção de questões verificadas. O índice de busca textual acompanha edições de enunciados, títulos e outros campos pesquisáveis.
+
 A conta editorial usa um hash de senha e uma sessão com expiração. As gravações autenticadas no navegador passam pela verificação de origem e de CSRF. As revisões permitem rejeitar alterações concorrentes no mesmo registro. O editor pode baixar um plano de exportação e os volumes que o compõem. Para importar em outra instalação, conserve a ordem dos volumes indicada no plano.
 
 A instalação guarda as imagens e fontes preparadas pelo build no diretório de saída do frontend. O código do serviço conserva os endereços públicos das ilustrações, dos créditos e das fontes.
@@ -63,5 +65,6 @@ Os testes executam uma instalação local com Workers, D1 e R2 e abrem o fronten
 | [Axum, mantido pelo projeto Tokio](https://github.com/tokio-rs/axum) | Rotas por domínio e estado da aplicação nas fronteiras HTTP. |
 | [Workers Rust SDK da Cloudflare](https://github.com/cloudflare/workers-rs) | Execução da API em WebAssembly e acesso aos bindings D1 e R2. |
 | [Cloudflare Service Bindings](https://developers.cloudflare.com/workers/runtime-apis/bindings/service-bindings/) | Comunicação interna entre o frontend e o backend. |
+| [Índices no D1](https://developers.cloudflare.com/d1/best-practices/use-indexes/) e [índices parciais no SQLite](https://www.sqlite.org/partialindex.html) | Índices restritos a publicações verificadas e inspeção das consultas com `EXPLAIN QUERY PLAN`. |
 | [React DOM Server](https://react.dev/reference/react-dom/server) | HTML inicial com conteúdo antes da hidratação. |
 | [web.dev sobre movimento reduzido](https://web.dev/articles/prefers-reduced-motion) | Respeito à preferência de movimento do sistema. |
