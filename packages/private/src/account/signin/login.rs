@@ -3,12 +3,13 @@ use axum::response::Response;
 use serde_json::json;
 use worker::Env;
 
-use super::{access, authorize, password as credentials, session};
+use super::{password as credentials, session};
+use crate::account::{access, authorize};
 use crate::platform::{Db, Failure, Result, field, hash, header, json_body};
 
 #[worker::send]
 pub async fn login(State(env): State<Env>, req: Request) -> Result<Response> {
-    access::origin(&req)?;
+    access::origin::require(&req, &env)?;
     let db = Db::open(&env)?;
     let ip = hash(header(req.headers(), "cf-connecting-ip").as_bytes());
     let (parts, body) = req.into_parts();
@@ -40,7 +41,7 @@ pub async fn login(State(env): State<Env>, req: Request) -> Result<Response> {
 #[worker::send]
 pub async fn password(State(env): State<Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
-    let identity = authorize(&db, &req).await?;
+    let identity = authorize(&db, &req, &env).await?;
     let (parts, body) = req.into_parts();
     let data = json_body(Request::new(body), 4096).await?;
     let user = db

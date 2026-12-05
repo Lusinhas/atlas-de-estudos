@@ -71,11 +71,12 @@ pub fn cookies(
     csrf: &str,
     age: u32,
 ) -> Result<()> {
-    let secure = if req.uri().scheme_str() == Some("http") {
-        ""
-    } else {
-        "; Secure"
-    };
+    let secure =
+        if !crate::platform::header(req.headers(), "origin").starts_with("https://") {
+            ""
+        } else {
+            "; Secure"
+        };
     for (name, token, flags) in [
         ("atlas_admin_session", session, "; HttpOnly"),
         ("atlas_admin_csrf", csrf, ""),

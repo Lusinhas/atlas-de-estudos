@@ -24,7 +24,7 @@ pub async fn edit(
 
 async fn save(env: Env, req: Request, target: Option<String>) -> Result<Response> {
     let db = Db::open(&env)?;
-    let admin = authorize(&db, &req).await?;
+    let admin = authorize(&db, &req, &env).await?;
     let section = read::resource(&req)?;
     let mut data = json_body(req, 96 * 1024).await?;
     if let Some(sol) = data.get("solution").cloned() {
@@ -96,7 +96,7 @@ pub async fn remove(
     req: Request,
 ) -> Result<Response> {
     let db = Db::open(&env)?;
-    let admin = authorize(&db, &req).await?;
+    let admin = authorize(&db, &req, &env).await?;
     let s = read::resource(&req)?;
     let record = read::detail(&db, s, &id).await?;
     let args = [json!(id)];

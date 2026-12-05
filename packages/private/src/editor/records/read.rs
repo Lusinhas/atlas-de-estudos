@@ -14,7 +14,7 @@ pub fn resource(req: &Request) -> Result<Section> {
 #[worker::send]
 pub async fn list(State(env): State<Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
-    authorize(&db, &req).await?;
+    authorize(&db, &req, &env).await?;
     let s = resource(&req)?;
     let page_no = page(req.uri(), "page", 1, 10000)?;
     let limit = page(req.uri(), "pageSize", 25, 100)?;
@@ -53,7 +53,7 @@ pub async fn item(
     req: Request,
 ) -> Result<Response> {
     let db = Db::open(&env)?;
-    authorize(&db, &req).await?;
+    authorize(&db, &req, &env).await?;
     respond(&db, resource(&req)?, &id, 200).await
 }
 

@@ -15,7 +15,7 @@ pub async fn download(
     req: Request,
 ) -> Result<Response> {
     let db = Db::open(&env)?;
-    authorize(&db, &req).await?;
+    authorize(&db, &req, &env).await?;
     let section = if name == "part" {
         query(req.uri(), "section").ok_or_else(Failure::input)?
     } else {

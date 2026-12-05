@@ -1,4 +1,4 @@
-use crate::account::{access, password};
+use crate::account::{access::origin, signin::password};
 use axum::body::Body;
 use axum::extract::Request;
 
@@ -22,12 +22,31 @@ fn editorial_origin_includes_scheme_host_and_port() {
             .body(Body::empty())
             .unwrap()
     };
-    assert!(access::origin(&prepare("https://estudo.example")).is_ok());
+    assert!(origin::check(&prepare("https://estudo.example"), None).is_ok());
     assert_eq!(
-        access::origin(&prepare("http://estudo.example"))
+        origin::check(&prepare("http://estudo.example"), None)
             .unwrap_err()
             .0,
         403
     );
-    assert!(access::origin(&prepare("https://estudo.example:8000")).is_err());
+    assert!(origin::check(&prepare("https://estudo.example:8000"), None).is_err());
+}
+
+#[test]
+fn configured_frontend_origin_controls_requests_on_the_service_host() {
+    let prepare = |origin: &str| {
+        Request::builder()
+            .uri("http://backend.internal/api/admin/login")
+            .header("Origin", origin)
+            .header("X-Forwarded-Host", "elsewhere.example")
+            .body(Body::empty())
+            .unwrap()
+    };
+    let allowed = "https://estudo.example";
+    assert!(origin::check(&prepare(allowed), Some(allowed)).is_ok());
+    assert!(origin::check(&prepare("http://backend.internal"), Some(allowed)).is_err());
+    assert!(
+        origin::check(&prepare("https://elsewhere.example"), Some(allowed)).is_err()
+    );
+    assert!(origin::check(&prepare(allowed), Some("")).is_err());
 }

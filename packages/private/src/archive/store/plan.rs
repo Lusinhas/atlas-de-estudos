@@ -8,7 +8,7 @@ use serde_json::{Value, json};
 #[worker::send]
 pub async fn plan(State(env): State<worker::Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
-    authorize(&db, &req).await?;
+    authorize(&db, &req, &env).await?;
     let revision = revision(&db).await?;
     let names = query(req.uri(), "types");
     let selected = names.as_deref().map(|s| s.split(',').collect::<Vec<_>>());

@@ -81,7 +81,7 @@ pub async fn hints(
     req: Request,
 ) -> Result<Response> {
     let db = Db::open(&env)?;
-    let admin = authorize(&db, &req).await?;
+    let admin = authorize(&db, &req, &env).await?;
     let section = read::resource(&req)?;
     read::detail(&db, section, &id).await?;
     let data = json_body(req, 4096).await?;

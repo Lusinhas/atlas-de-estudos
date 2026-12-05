@@ -1,7 +1,7 @@
 pub(crate) mod access;
-mod login;
-pub(crate) mod password;
-mod session;
+pub(crate) mod signin;
+
+use signin::{login, session};
 
 pub(crate) use access::authorize;
 use axum::extract::{Request, State};
@@ -22,14 +22,14 @@ pub fn routes() -> axum::Router<Env> {
 
 #[worker::send]
 async fn me(State(env): State<Env>, req: Request) -> Result<Response> {
-    let user = authorize(&Db::open(&env)?, &req).await?;
+    let user = authorize(&Db::open(&env)?, &req, &env).await?;
     Ok(reply(200, user.public()))
 }
 
 #[worker::send]
 async fn logout(State(env): State<Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
-    let user = authorize(&db, &req).await?;
+    let user = authorize(&db, &req, &env).await?;
     db.run(
         "UPDATE admin_sessions SET revoked_at=strftime('%Y-%m-%dT%H:%M:%fZ','now')
             WHERE id=?",

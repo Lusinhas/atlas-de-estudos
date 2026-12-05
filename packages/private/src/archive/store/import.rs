@@ -10,7 +10,7 @@ use crate::platform::{Db, Failure, Result, form, reply};
 #[worker::send]
 pub async fn import(State(env): State<worker::Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
-    let admin = authorize(&db, &req).await?;
+    let admin = authorize(&db, &req, &env).await?;
     let form = form(req, 24 * 1024 * 1024).await?;
     let Some(worker::FormEntry::File(file)) = form.get("file") else {
         return Err(Failure::input());
