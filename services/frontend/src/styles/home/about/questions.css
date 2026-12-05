@@ -62,10 +62,14 @@
   transition: transform 190ms cubic-bezier(0.2, 0.75, 0.2, 1);
 }
 .faq-items summary:is(:hover, :focus-visible) {
-  background: #e6eefc;
+  background: #e3edfc;
+}
+.faq-items details[open] {
+  border-color: var(--blue);
 }
 .faq-items details[open] summary {
-  border-bottom: 1px solid currentColor;
+  border-bottom: 1px solid #9db1d1;
+  background: #edf3ff;
 }
 .faq-items details[open] summary > svg {
   transform: rotate(180deg);
@@ -81,6 +85,18 @@
   margin-top: 1rem;
   border: 2px solid #192d76;
   box-shadow: 0 4px #192d76;
+}
+.faq-items details .button:hover {
+  background: #ecf3ff;
+  box-shadow: 0 5px #253c81;
+}
+.faq-items details .button:active {
+  box-shadow: 0 1px #253c81;
+}
+@media (prefers-reduced-motion: reduce) {
+  .faq-items .button:is(:hover, :active) {
+    transform: none;
+  }
 }
 @media (max-width: 860px) {
   .faq-label {
