@@ -51,6 +51,7 @@
 
 - A pasta `services/` contém os serviços independentes `backend/` e `frontend/`. Use Rust e Axum no backend e mantenha o TypeScript do site no frontend. Cada serviço tem seu manifesto e lockfile. O Makefile coordena builds e testes a partir da raiz.
 - No backend, mantenha as funcionalidades em `features/` e os mecanismos de HTTP e persistência em `platform/`. No frontend, separe a composição da aplicação em `application/`, as funcionalidades em `features/` e a apresentação compartilhada em `ui/`.
+- No frontend, use `~/` para importar ou reexportar módulos de outra parte de `src/`. Use `./` para arquivos do mesmo diretório e seus descendentes.
 - No Rust, deixe referências qualificadas únicas no local e importe símbolos repetidos no início do módulo. Conte referências em todo o arquivo, inclusive em assinaturas, atributos, derives e macros. Mantenha imports agrupados e glob no início do módulo.
 - No Rust, execute rustfmt e Clippy para o alvo WebAssembly, com avisos tratados como erros. No TypeScript, verifique o Biome e os tipos. Use `make check` e `make test` para validar o conjunto.
 - Escreva testes de sistema independentes em `tests/` na raiz, inclusive fluxos Playwright em desktop e celular.

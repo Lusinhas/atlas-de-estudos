@@ -1,6 +1,6 @@
 {
   "files": {
-    "includes": ["**", "!**/target", "!**/build", "!**/dist", "!**/public"]
+    "includes": ["**", "!**/target", "!**/build", "!**/dist"]
   },
   "formatter": {
     "enabled": true,
@@ -17,5 +17,27 @@
         "organizeImports": "on"
       }
     }
-  }
+  },
+  "overrides": [
+    {
+      "includes": ["src/**/*.ts", "src/**/*.tsx"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["../**"],
+                    "message": "Use ~/ para módulos de src fora do diretório atual."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
 }
