@@ -9,6 +9,10 @@ export function blocksToMarkdown(input: unknown) {
 }
 
 function simple(block: ContentBlock): string | undefined {
+  if (block.activity !== undefined) {
+    return;
+  }
+
   switch (block.type) {
     case "paragraph":
       return block.role === "body" && plain(block.text) ? block.text : undefined;
