@@ -11,7 +11,7 @@
 
 - Use nomes em inglês de uma palavra para arquivos e diretórios. Preserve as convenções de extensão das ferramentas, como `.test.ts`.
 - Organize o código por domínio e responsabilidade. Distribua módulos relacionados em uma árvore equilibrada e com poucos itens por nível.
-- Cada diretório de código ou testes contém um `index.ts` e no máximo quatro arquivos além dele. Um diretório de agrupamento contém apenas esse arquivo e subdiretórios. Um diretório final contém apenas arquivos e inclui pelo menos uma implementação além de `index.ts`.
+- Cada diretório de código ou testes contém um índice e no máximo quatro arquivos além dele. Use `index.ts` no TypeScript, `mod.rs` nos módulos Rust e `lib.rs` na raiz da crate. Um diretório de agrupamento contém apenas esse arquivo e subdiretórios. Um diretório final contém apenas arquivos e inclui pelo menos uma implementação além de `index.ts`.
 - Use o índice como entrada do módulo. Dê um propósito claro a cada arquivo. Divida arquivos grandes por responsabilidade e mantenha as dependências explícitas.
 - Limite o código quebrável a 88 colunas. Distribua assinaturas, tipos, argumentos e propriedades JSX longos em várias linhas. Literais indivisíveis, como URLs e vetores de teste, podem ocupar uma linha maior.
 - Prefira funções de até 25 linhas e arquivos focados de 40 a 80 linhas. Ao ultrapassar 100 linhas, separe responsabilidades coesas. Preserve nomes legíveis e a continuidade de uma mesma operação.
@@ -23,14 +23,14 @@
 - Em classes, apresente o estado e o construtor, os métodos públicos na sequência em que o consumidor os usa e os auxiliares privados relacionados. Em testes, ordene os cenários para apresentar o fluxo principal e depois as variações.
 - Antes de prosseguir com novas funcionalidades, revise todo o código já existente do pacote. Corrija primeiro o respiro, a organização das funções e os casos concretos de encapsulamento em classes. Registre as verificações e aplique os mesmos critérios aos novos arquivos.
 - Priorize segurança, velocidade e facilidade de manutenção. Centralize regras repetidas e valide entradas nas fronteiras do sistema. Verifique autorização, persistência, concorrência e desempenho pelos fluxos que as pessoas usam.
-- Escreva os testes de cada pacote em `tests/`, ao lado de `src/`. Reserve `tests/` da raiz para fluxos entre pacotes. Aplique as regras de índices também às suítes. Rode `bun run check:tree` e `bun run check:space` antes de encerrar uma entrega.
+- Escreva os testes de cada pacote em `tests/`, ao lado de `src/`. Reserve `tests/` da raiz para fluxos entre pacotes. Aplique as regras de índices também às suítes. Rode `make check-tree` e `make check-space` antes de encerrar uma entrega.
 - Depois da implementação e da integração, faça uma revisão independente de todo o repositório. Verifique estrutura, responsabilidades, ordem, legibilidade, segurança, consultas, compatibilidade e fluxos de uso. Corrija os problemas encontrados e repita as verificações relevantes.
 
 ## Plataforma
 
 - Execute o site e a API exclusivamente em Cloudflare Workers. Use D1 para os dados relacionais e R2 para os arquivos. O desenvolvimento local usa o runtime de Workers.
-- Publique a plataforma a partir da raiz com `bun run deploy`. O domínio público pertence ao Worker web, que encaminha `/api/*` à API interna pelo binding de serviço.
-- Use o `.env` da raiz e variáveis do ambiente para configurar os dois Workers. Centralize as propriedades públicas em `scripts/cloudflare/` e mantenha tokens e credenciais S3 fora de configurações geradas e bundles.
+- Publique a plataforma a partir da raiz com `make deploy`. O domínio público pertence ao Worker web, que encaminha `/api/*` à API interna pelo binding de serviço.
+- Use variáveis do ambiente para configurar os dois Workers. Centralize a configuração de publicação em `scripts/release/` e mantenha tokens e credenciais S3 fora de configurações geradas e bundles.
 - Mantenha Docker e servidores alternativos fora do projeto.
 - Antes de uma reconstrução integral, crie e verifique um backup recuperável. Quando a solicitação for começar do zero, remova a implementação anterior em uma operação antes de construir a nova.
 - Proteja o acervo, as anotações, as respostas, os rascunhos, o progresso e as frases de sincronização dos estudantes.
@@ -49,6 +49,8 @@
 
 ## Repositório
 
-- Mantenha as bibliotecas no workspace da raiz, diretamente em `packages/`. A pasta `services/` contém somente os dois diretórios `api/` e `web/`. Cada serviço é um pacote Bun independente com nome, manifesto, lockfile, dependências, comandos e configuração de Worker próprios. Os scripts da raiz coordenam os testes e builds.
+- A pasta `services/` contém os serviços independentes `api/` e `web/`. Use Rust e Axum na API e mantenha o TypeScript do site no serviço web. Cada serviço tem seu manifesto e lockfile. O Makefile coordena builds e testes a partir da raiz.
+- Na API, mantenha as funcionalidades em `features/` e os mecanismos de HTTP e persistência em `platform/`. No site, separe a composição da aplicação em `application/`, as funcionalidades em `features/` e a apresentação compartilhada em `ui/`.
+- No Rust, execute rustfmt e Clippy para o alvo WebAssembly, com avisos tratados como erros. No TypeScript, verifique o Biome e os tipos. Use `make check` e `make test` para validar o conjunto.
 - Escreva testes de sistema independentes em `tests/` na raiz, inclusive fluxos Playwright em desktop e celular.
 - Registre a arquitetura, contratos, armazenamento, comandos de verificação e limitações confirmadas no `SPEC.md` da raiz após concluir o site.

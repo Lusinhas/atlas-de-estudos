@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.dev.vars*
+.atlas/
+.wrangler/
+node_modules/
+dist/
+target/
+build/
+test-results/
+playwright-report/
+*.tsbuildinfo
+wrangler.generated.*.jsonc
