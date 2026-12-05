@@ -1,6 +1,7 @@
 import type { StateCase } from "~/appearance/parity/states";
 import { notes } from "~/appearance/parity/states/reading";
 import { screens } from "~/appearance/visual/cases";
+import type { Gap } from "./distance";
 
 const completion = 'main button:has-text("Marcar aula como concluída")';
 const source = 'main details:has(> summary:has-text("Fontes da aula"))';
@@ -55,59 +56,42 @@ export const layoutCases: StateCase[] = [
     ],
     gaps: [{ name: "notas-conclusao", before: notes, after: completion }],
   },
-  {
-    name: "espaco-caderno",
-    path: screens.caderno,
-    steps: [],
-    state: notebook,
-    regions: [],
-    gaps: [{ name: "ferramentas-registros", before: notebook, after: records }],
-  },
-  {
-    name: "espaco-lista-provas",
-    path: screens.provas,
-    steps: [],
-    state: examSearch,
-    regions: [],
-    gaps: [{ name: "buscar-cadernos", before: examSearch, after: examList }],
-  },
-  ...writing.map(([name, path, action, list]) => {
-    const submit = `main form button:text-is("${action}")`;
-    return {
-      name: `espaco-lista-${name}`,
-      path,
-      steps: [],
-      state: submit,
-      regions: [],
-      gaps: [{ name: "buscar-resultados", before: submit, after: list }],
-    };
+  spacing("caderno", screens.caderno, {
+    name: "ferramentas-registros",
+    before: notebook,
+    after: records,
   }),
-  {
-    name: "espaco-leitura",
-    path: screens.leitura,
-    steps: [],
-    state: "main article h2:visible >> nth=0",
-    regions: [],
-    gaps: [
-      {
-        name: "titulo-conteudo",
-        before: "main article h2:visible >> nth=0",
-        after: "main article p:visible >> nth=0",
-      },
-    ],
-  },
-  {
-    name: "espaco-curso",
-    path: screens.curso,
-    steps: [],
-    state: "main details summary:visible >> nth=0",
-    regions: [],
-    gaps: [
-      {
-        name: "etapas-primeira",
-        before: "main h2:visible >> nth=0",
-        after: "main details summary:visible >> nth=0",
-      },
-    ],
-  },
+  spacing("lista-provas", screens.provas, {
+    name: "buscar-cadernos",
+    before: examSearch,
+    after: examList,
+  }),
+  ...writing.map(([name, path, action, list]) =>
+    spacing(`lista-${name}`, path, {
+      name: "buscar-resultados",
+      before: `main form button:text-is("${action}")`,
+      after: list,
+    }),
+  ),
+  spacing("leitura", screens.leitura, {
+    name: "titulo-conteudo",
+    before: "main article h2:visible >> nth=0",
+    after: "main article p:visible >> nth=0",
+  }),
+  spacing("curso", screens.curso, {
+    name: "etapas-primeira",
+    before: "main h2:visible >> nth=0",
+    after: "main details summary:visible >> nth=0",
+  }),
 ];
+
+function spacing(name: string, path: string, gap: Gap): StateCase {
+  return {
+    name: `espaco-${name}`,
+    path,
+    steps: [],
+    state: gap.before,
+    regions: [],
+    gaps: [gap],
+  };
+}

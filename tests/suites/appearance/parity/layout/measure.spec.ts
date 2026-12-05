@@ -60,6 +60,11 @@ test("detecta a divisória ausente e aceita a mesma faixa pintada por um pseudoe
     compareDivider(anchors(page), anchors(other), info.outputPath("divisoria"));
   expect((await compare()).issues).toEqual([]);
 
+  await other.locator("#next").evaluate((node) => {
+    node.style.backgroundColor = "rebeccapurple";
+  });
+  expect((await compare()).issues).toEqual([]);
+
   await other.locator("#frame").evaluate((node) => {
     const sheet = new CSSStyleSheet();
     sheet.replaceSync("#first::after{display:none}");
@@ -68,5 +73,5 @@ test("detecta a divisória ausente e aceita a mesma faixa pintada por um pseudoe
   expect((await compareGap(anchors(page), anchors(other))).issues).toEqual([]);
   const missing = await compare();
   expect(missing.issues).toHaveLength(1);
-  expect(missing.divider?.changedRows).toEqual([11]);
+  expect(missing.divider?.changedRows).toEqual([10]);
 });

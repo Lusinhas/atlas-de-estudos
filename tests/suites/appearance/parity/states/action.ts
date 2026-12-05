@@ -12,9 +12,13 @@ export function selector(target: Target, side: Side) {
   return typeof target === "string" ? target : target[side];
 }
 
-export async function applySteps(page: Page, side: Side, steps: Step[]) {
+export async function applySteps(
+  page: Page,
+  side: Side,
+  steps: Step[],
+  timeout = 5_000,
+) {
   for (const step of steps) {
-    const timeout = 5_000;
     if (step.method === "reload") {
       await page.reload({ waitUntil: "domcontentloaded", timeout: 30_000 });
       continue;

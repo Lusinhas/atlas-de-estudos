@@ -3,12 +3,12 @@ import { chromium } from "@playwright/test";
 import { catalogCases } from "~/appearance/catalog";
 import { startCandidate, startRestricted } from "~/appearance/hosting";
 import { publishedPolicy } from "~/appearance/hosting/policy";
+import { inspectMotion } from "~/appearance/parity/motion";
 import { publicHome } from "~/appearance/parity/selection/regions";
 import { catalogReadingStates, states } from "~/appearance/parity/states";
 import { chromiumOptions } from "~/appearance/visual/capture";
-import { viewports } from "~/appearance/visual/cases";
 import { layoutCases } from "./layout";
-import { inspectDevice, inspectIntermediate, testCases } from "./run";
+import { inspectDevice, inspectIntermediate, inspectViewports, testCases } from "./run";
 
 const policy = await publishedPolicy();
 const scope = policy.accessRequired ? "public-home" : "public-catalog";
@@ -22,27 +22,27 @@ try {
     ? [...testCases(Bun.env.PARITY_BASE), ...catalog]
     : [{ name: "inicio", path: "/", regions: publicHome }];
   const interactive = publicHost
-    ? [...states.filter((state) => !state.local),
-        ...layoutCases, ...catalogReadingStates(catalog)]
+    ? [
+        ...states.filter((state) => !state.local),
+        ...layoutCases,
+        ...catalogReadingStates(catalog),
+      ]
     : states.filter((state) => state.restricted);
   const browser = await chromium.launch(chromiumOptions);
 
   try {
-    const results = await Promise.all(
-      Object.entries(viewports).map(([name, viewport]) =>
-        inspectDevice(
-          browser,
-          host.origin,
-          [...pages, ...interactive],
-          { name, viewport },
-          output,
-          { restricted: policy.accessRequired },
-        ),
-      ),
+    const results = await inspectViewports((device) =>
+      inspectDevice(browser, host.origin, [...pages, ...interactive], device, output, {
+        restricted: policy.accessRequired,
+      }),
     );
     if (publicHost) {
       results.push(await inspectIntermediate(browser, host.origin, output));
     }
+    const motion = await inspectViewports((device) =>
+      inspectMotion(browser, host.origin, device, policy.accessRequired),
+    );
+
     const reference = Bun.env.PARITY_LOCAL_REFERENCE;
     if (reference && !publicHost) {
       console.log(
@@ -53,20 +53,14 @@ try {
     const localCases = states.filter((state) => state.local);
     const local =
       publicHost && reference
-        ? await Promise.all(
-            Object.entries(viewports).map(([name, viewport]) =>
-              inspectDevice(
-                browser,
-                host.origin,
-                localCases,
-                { name, viewport },
-                output,
-                { reference },
-              ),
-            ),
+        ? await inspectViewports((device) =>
+            inspectDevice(browser, host.origin, localCases, device, output, {
+              reference,
+            }),
           )
         : [];
-    const regions = [...results.flat(), ...local.flat()];
+    const published = [...results.flat(), ...motion.flat()];
+    const regions = [...published, ...local.flat()];
     const failures = regions.filter((region) => region.issues.length);
     await Bun.write(
       `${output}/report.json`,
@@ -78,7 +72,7 @@ try {
     );
 
     console.log(
-      `${pages.length} páginas, ${interactive.length} estados internos e ${results.flat().length} verificações com produção. Escopo: ${scope}.`,
+      `${pages.length} páginas, ${interactive.length} estados internos e ${published.length} verificações com produção. Escopo: ${scope}.`,
     );
     if (local.length) {
       console.log(

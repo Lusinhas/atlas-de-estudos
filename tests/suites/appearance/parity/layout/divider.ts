@@ -61,13 +61,13 @@ async function strip({ before, after }: Pair, path: string) {
     const bounds = await before.evaluate((element, target) => {
       const a = element.getBoundingClientRect();
       const b = target.getBoundingClientRect();
-      const top = Math.round(a.bottom + scrollY) - 1;
+      const top = Math.round(a.bottom + scrollY);
 
       return {
         x: Math.round(a.left + scrollX),
         y: top,
         width: Math.round(a.width),
-        height: Math.round(b.top + scrollY) + 1 - top,
+        height: Math.round(b.top + scrollY) - top,
       };
     }, next);
 

@@ -41,7 +41,7 @@ export const states = [...readingStates, ...catalogStates, ...platformStates].fl
 
 export async function reveal(page: Page, side: Side, state: StateCase) {
   await page.emulateMedia({ reducedMotion: state.motion ?? "reduce" });
-  await applySteps(page, side, state.steps);
+  await applySteps(page, side, state.steps, state.local ? 15_000 : undefined);
   if (state.steps.at(-1)?.method !== "hover") {
     await page.mouse.move(0, 0);
   }
