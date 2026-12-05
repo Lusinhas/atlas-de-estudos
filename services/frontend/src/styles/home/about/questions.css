@@ -1,8 +1,10 @@
 .faq-items {
+  --faq-inset: clamp(1.15rem, 3.5vw, 3rem);
+  --faq-gap: 0.8rem;
   display: grid;
   align-content: start;
-  gap: 0.8rem;
-  padding: clamp(1.15rem, 3.5vw, 3rem);
+  gap: var(--faq-gap);
+  padding: var(--faq-inset) var(--faq-inset) 0;
 }
 .faq-items h3 {
   font: 720 clamp(1.55rem, 2.28vw, 2.05rem) / 1.16 var(--display);
@@ -11,7 +13,10 @@
 .faq-items small {
   display: flex;
   flex-wrap: wrap;
+  align-content: flex-start;
   gap: 0.25rem 1rem;
+  min-height: calc(var(--faq-inset) - var(--faq-gap));
+  padding-bottom: 0.5rem;
 }
 .faq-items details {
   border: 1px solid #9baed4;
