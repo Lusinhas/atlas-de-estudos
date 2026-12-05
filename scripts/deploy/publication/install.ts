@@ -5,8 +5,10 @@ import { editionTables } from "../editions/source";
 import { Seed } from "../editions/statements";
 import { nameStatements } from "../institutions";
 import { editionMedia } from "../media";
+import { publishedMedia } from "../media/journal";
+import { planMedia } from "../media/plan";
+import { installMedia } from "../media/publish";
 import { modelRevisions, modelStatements } from "../models";
-import { deployR2 } from "../objects";
 import { ratingStatements } from "../ratings";
 import { completeRevisions, verifyRevisions } from "../revisions";
 import { type Options, Wrangler } from "../runtime";
@@ -19,17 +21,21 @@ import { publish, volume } from "./progress";
 export async function installEditions(options: Options) {
   const started = performance.now();
   console.error("D1 · preparando as edições do acervo");
-  const editions = editionTables();
-  const { file, batches } = prepare(options, statements(editions));
+  const media = editionMedia();
+  const editions = editionTables(media);
+  const db = options.dry ? undefined : new Wrangler(options);
+  const assets = editions.tables.find((table) => table.name === "assets");
+  const planned = db && planMedia(db, media, assets?.rows ?? []);
+  const guards = publishedMedia(planned?.version ?? null);
+  const { file, batches } = prepare(options, statements(editions, !planned), guards);
   const bytes = batches.sizes.reduce((sum, n) => sum + n, 0);
   const elapsed = ((performance.now() - started) / 1000).toFixed(1);
   console.error(
     `D1 · ${batches.statements} instruções · ${batches.sizes.length} lotes · ${volume(bytes)} · ${elapsed} s`,
   );
 
-  if (!options.dry) {
-    await deployR2(editionMedia(), { ...options, limit: undefined });
-    const db = new Wrangler(options);
+  if (db && planned) {
+    await installMedia(options, db, planned);
     await publish(batches, (batch) => db.importFile(batch));
   }
 
@@ -39,15 +45,16 @@ export async function installEditions(options: Options) {
   console.log(JSON.stringify({ file, rows, bytes, batches: batches.sizes.length }));
 }
 
-function* statements({
-  tables,
-  corrections,
-  keys,
-  samples,
-  notices,
-}: ReturnType<typeof editionTables>) {
+function* statements(
+  { tables, corrections, keys, samples, notices }: ReturnType<typeof editionTables>,
+  withAssets: boolean,
+) {
   const seed = new Seed();
-  const entries = tables.flatMap((table) => seed.insert(table));
+  const entries = tables.flatMap((table) => {
+    const records = seed.insert(table);
+
+    return table.name === "assets" && !withAssets ? [] : records;
+  });
   const revisions = seed.revisions();
   const formats = calculations();
   yield* verifyRevisions(revisions);

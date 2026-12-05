@@ -1,8 +1,12 @@
+import { createHash } from "node:crypto";
+
 export interface State {
   files: Record<string, string>;
   denied?: string;
   listError?: string;
+  disposeError?: string;
   unconfirmed?: string;
+  writeError?: string;
   puts: string[];
   lists: string[];
 }
@@ -53,7 +57,14 @@ export class FixtureBucket {
     const data = new Uint8Array(value);
     this.state.puts.push(key);
 
-    if (key !== this.state.unconfirmed) {
+    const digest = createHash("sha256").update(data).digest("hex").slice(0, 24);
+    const logical = `media/${digest}.webp`;
+
+    if (logical === this.state.writeError) {
+      throw new Error("Resultado da escrita desconhecido.");
+    }
+
+    if (key !== this.state.unconfirmed && logical !== this.state.unconfirmed) {
       this.state.files[key] = new TextDecoder().decode(data);
     }
 

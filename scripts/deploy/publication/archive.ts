@@ -11,17 +11,27 @@ import { resolve } from "node:path";
 import { RemoteFiles } from "../database/archive/remote";
 import type { Options } from "../runtime";
 
-export function prepare(options: Options, sql: Iterable<string>) {
+export function prepare(
+  options: Options,
+  sql: Iterable<string>,
+  guards: string[] = [],
+) {
   const file = resolve(options.out, "editions.sql");
   const temporary = `${file}.${randomUUID()}.tmp`;
   const root = options.dry ? undefined : resolve(options.out, "editions");
   mkdirSync(options.out, { recursive: true });
-  const fd = openSync(temporary, "wx");
   const limit = (options.local ? 4 : 16) * 1024 * 1024;
-  const batches = new RemoteFiles(root, limit, (chunk) => writeFileSync(fd, chunk));
+  const fd = openSync(temporary, "wx");
+  let batches: RemoteFiles;
 
   try {
     try {
+      batches = new RemoteFiles(
+        root,
+        limit,
+        (chunk) => writeFileSync(fd, chunk),
+        guards,
+      );
       batches.add(sql);
       batches.flush();
     } finally {
@@ -29,9 +39,9 @@ export function prepare(options: Options, sql: Iterable<string>) {
     }
 
     renameSync(temporary, file);
+
+    return { file, batches };
   } finally {
     rmSync(temporary, { force: true });
   }
-
-  return { file, batches };
 }

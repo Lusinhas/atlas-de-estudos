@@ -1,25 +1,38 @@
-import { expect, test } from "bun:test";
-import { mkdirSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import { expect } from "bun:test";
+import { databaseTest as test } from "../../inputs/bun";
 import { runStorage } from "../binding/command";
 import { Deployment } from "../fixtures";
-import { asset } from "../inventory/fixtures";
+import { mediaFiles } from "../inventory/fixtures";
 
-test("a CLI confere o tamanho e relata falha de acesso na chave afetada", () => {
+test("a CLI relata falha de leitura e bytes corrompidos sem reescrever mídias", () => {
   using fixture = new Deployment();
-  const keys = ["media/presente", "media/incompleto", "media/proibido"];
-  fixture.archive.assets = keys.map(asset);
-  mkdirSync(fixture.archive.root, { recursive: true });
-  writeFileSync(join(fixture.archive.root, "file"), "abc");
+  const [present, denied, corrupt] = mediaFiles(fixture, ["abc", "def", "ghi"]);
+
+  if (!present || !denied || !corrupt) {
+    throw new Error("Faltam mídias da fixture.");
+  }
+
+  const first = runStorage(fixture, { files: {}, lists: [], puts: [] });
+  expect(first.status, first.diagnostic).toBe(0);
+  const record = first.records?.published.find(({ key }) => key === denied.key);
+  const changed = first.records?.published.find(({ key }) => key === corrupt.key);
+
+  if (!record || !changed) {
+    throw new Error("Faltam mídias publicadas na fixture.");
+  }
+
+  first.stored.files[changed.location] = "???";
 
   const result = runStorage(fixture, {
-    files: { "media/presente": "abc", "media/incompleto": "x" },
-    denied: "media/proibido",
+    files: first.stored.files,
+    denied: record.location,
     lists: [],
     puts: [],
   });
   expect(result.status).toBe(1);
-  expect(result.stored.puts).toEqual(["media/incompleto"]);
-  expect(result.report).toMatchObject({ uploaded: 1, skipped: 1, failed: 1 });
-  expect(result.report.errors[0]).toContain("media/proibido");
-});
+  expect(result.stored.puts).toEqual([]);
+  expect(result.report).toMatchObject({ uploaded: 0, skipped: 1, failed: 2 });
+  expect(result.report.errors).toContainEqual(expect.stringContaining(denied.key));
+  expect(result.report.errors).toContainEqual(expect.stringContaining(corrupt.key));
+  expect(result.stored.files[changed.location]).toBe("???");
+}, 90_000);

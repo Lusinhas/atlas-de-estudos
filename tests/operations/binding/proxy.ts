@@ -38,6 +38,10 @@ module.exports = {
       env: { R2: new FixtureBucket(state) },
       async dispose() {
         writeFileSync(file, JSON.stringify(state));
+
+        if (state.disposeError) {
+          throw new Error(state.disposeError);
+        }
       },
     };
   },

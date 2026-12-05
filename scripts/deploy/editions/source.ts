@@ -10,7 +10,7 @@ import {
 import { answers, assets, directory, exams, questions } from "../content/catalog";
 import { type Bank, References } from "../content/schema";
 import { prompts, repertoires } from "../content/study";
-import { editionMedia } from "../media";
+import type { Media } from "../media";
 import { samples } from "../samples";
 import { sourceNotices } from "../wording/source";
 import { moves } from "./moves";
@@ -62,14 +62,14 @@ export function readEditions() {
   return { bank, proposals, references, corrections: moves(data.moves) };
 }
 
-export function editionTables() {
+export function editionTables(media: Media) {
   const { bank, proposals, references, corrections } = readEditions();
   const refs = new References(bank);
 
   const tables = [
     ...directory(bank, refs),
     exams(bank, refs),
-    assets({ manifest: bank.manifest, assets: editionMedia().assets }),
+    assets({ manifest: bank.manifest, assets: media.assets }),
     questions(bank, refs),
     ...answers(bank),
     repertoires({ manifest: bank.manifest, repertoires: references }),

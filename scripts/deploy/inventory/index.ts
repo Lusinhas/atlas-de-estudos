@@ -1,1 +1,1 @@
-export { sizes, snapshot } from "./sizes";
+export { inspectRegistered, sizes, snapshot } from "./sizes";
