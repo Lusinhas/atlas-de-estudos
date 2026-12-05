@@ -1,7 +1,7 @@
+import type { Lesson } from "~/features/reading/publication";
 import { Banner, Link, Section, Trail } from "~/features/study/layout";
-import type { Lesson } from "~/features/study/reader/publication";
 import { lessonLink } from "~/features/study/routing";
-import type { Stage } from "~/features/study/tracks/stages";
+import type { Stage } from "~/features/training/stages";
 import { type Course, groups } from "./outline";
 import { Directory } from "./stage";
 

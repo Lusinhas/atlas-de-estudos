@@ -1,14 +1,13 @@
+import { Reader } from "~/features/reading";
+import type { Reading } from "~/features/reading/publication";
 import { Library, Strategies } from "~/features/study/catalog";
-import { Guard } from "~/features/study/challenge";
 import {
   type Collection,
   type Course,
   type CourseData,
   Curriculum,
 } from "~/features/study/course";
-import { Reader } from "~/features/study/reader";
-import type { Reading } from "~/features/study/reader/publication";
-import { Track, type TrackData, Training } from "~/features/study/tracks";
+import { Guard, Track, type TrackData, Training } from "~/features/training";
 
 export function Page({ url, data }: { url: string; data: unknown }) {
   const current = new URL(url, "https://atlas.invalid");

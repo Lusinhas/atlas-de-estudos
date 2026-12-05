@@ -1,5 +1,5 @@
+import type { Lesson } from "~/features/reading/publication";
 import { Link } from "~/features/study/layout";
-import type { Lesson } from "~/features/study/reader/publication";
 import { lessonLink } from "~/features/study/routing";
 import { Icon } from "~/ui/elements";
 

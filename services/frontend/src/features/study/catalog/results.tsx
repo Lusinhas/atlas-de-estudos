@@ -1,6 +1,6 @@
+import type { Lesson } from "~/features/reading/publication";
 import { type Collection, kinds } from "~/features/study/course";
 import { Section } from "~/features/study/layout";
-import type { Lesson } from "~/features/study/reader/publication";
 import { lessonLink, updated } from "~/features/study/routing";
 
 import { Icon } from "~/ui/elements";

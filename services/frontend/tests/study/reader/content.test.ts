@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
-import { partition } from "~/features/study/reader/content/chapters";
-import type { Block } from "~/features/study/reader/publication";
+import { partition } from "~/features/reading/content/chapters";
+import type { Block } from "~/features/reading/publication";
 
 test("separa leitura, exercícios e exemplos sem mostrar o comentário na teoria", () => {
   const blocks: Block[] = [
@@ -47,9 +47,7 @@ test("identifica alternativas do banco e alternativas editoriais em uma verifica
 });
 
 test("preserva coeficientes e resto durante a divisão sintética", async () => {
-  const { syntheticDivision } = await import(
-    "~/features/study/reader/pilots/polynomial"
-  );
+  const { syntheticDivision } = await import("~/features/reading/pilots/polynomial");
 
   expect(syntheticDivision([2, -3, -8, 12], 2)).toEqual([2, 1, -6, 0]);
   expect(syntheticDivision([1, 0, 0], -2)).toEqual([1, -2, 4]);
@@ -80,7 +78,7 @@ test("abre uma publicação sem suplemento e preserva seu resumo", async () => {
 });
 
 test("mostra o guia uma vez e preserva fórmulas de outros trechos da teoria", async () => {
-  const { readingBlocks } = await import("~/features/study/reader/materials/blocks");
+  const { readingBlocks } = await import("~/features/reading/materials/blocks");
   const guide = {
     idea: "Uma relação",
     equations: ["a=b"],

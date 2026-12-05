@@ -1,4 +1,4 @@
-import type { Lesson } from "~/features/study/reader/publication";
+import type { Lesson } from "~/features/reading/publication";
 import type { Course } from "./outline";
 
 export interface Collection {

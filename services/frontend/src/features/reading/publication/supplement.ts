@@ -1,0 +1,72 @@
+import type { Stage } from "~/features/training/stages";
+import type { Lesson } from "./lesson";
+
+type Pair = [string, string];
+
+export interface Example {
+  title?: string;
+  board?: string;
+  year?: number;
+  number?: number;
+  support?: string;
+  situation?: string;
+  prompt: string;
+  method?: string;
+  answer: string;
+  steps: string[];
+  questionId?: string;
+  sourceUrl?: string;
+}
+
+export interface Study {
+  coursePosition?: number;
+  courseTotal?: number;
+  examples?: Example[];
+  bankExamples?: Example[];
+  unit?: {
+    title: string;
+    opening: string[];
+    terms: Pair[];
+    lessons: { title: string; slug: string }[];
+  };
+  fractionModel?: {
+    selected: number;
+    total: number;
+    equivalent?: { selected: number; total: number; caption?: string };
+    caption?: string;
+  };
+  guided?: {
+    title: string;
+    invite: string;
+    refs?: { label: string; url?: string }[];
+    definition: string;
+    steps: { label: string; rows: Pair[]; explanation: string }[];
+  };
+  formulaGuide?: {
+    idea: string;
+    equations: string[];
+    symbols: Pair[];
+    notes?: string[];
+    example?: Example;
+  };
+  formulaRelation?: {
+    tex: string;
+    spoken: string;
+    terms: Pair[];
+    interpretation: string;
+  };
+  concept?: {
+    title: string;
+    definition: string;
+    sections: { title: string; text: string }[];
+  };
+  application?: { questionId: string; title: string; board: string };
+}
+
+export interface Reading {
+  lesson: Lesson;
+  stage?: Stage;
+  study: Study;
+  previous?: Lesson;
+  next?: Lesson;
+}
