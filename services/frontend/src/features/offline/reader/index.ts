@@ -1,1 +1,1 @@
-export { OfflineReader } from "./screen";
+import "./boot";

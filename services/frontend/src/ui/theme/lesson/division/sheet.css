@@ -1,0 +1,89 @@
+figure.divisionGuide {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  container: division / inline-size;
+  gap: 0;
+  margin: 0.85em 0;
+  padding: 0;
+  overflow: clip;
+  border: 1px solid #b6c9df;
+  border-radius: 12px;
+  background: #fff;
+  color: #213c59;
+  font: 500 1rem / 1.45 var(--text);
+  text-align: start;
+  white-space: normal;
+}
+.divisionGuide:last-child:not([data-prose-after]) {
+  margin-block-end: 0;
+}
+.divisionGuide > .divisionHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.1rem;
+  margin: 0;
+  padding: 0.82rem clamp(0.9rem, 3cqi, 1.4rem);
+  border-bottom: 1px solid #d4dfea;
+  background: white;
+  color: #203c60;
+  text-align: start;
+}
+.divisionTitle {
+  display: grid;
+  gap: 0.16rem;
+}
+.divisionTitle > b {
+  font: 710 1.08rem / 1.35 var(--text);
+}
+.divisionHint {
+  color: #52647c;
+  font: 480 0.84rem / 1.4 var(--text);
+}
+.divisionHint > strong {
+  color: #365887;
+  font-weight: 650;
+}
+@media print {
+  .divisionHint {
+    display: none;
+  }
+}
+.divisionProblem {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.1rem 0.4rem;
+  margin-inline-start: auto;
+  justify-content: flex-end;
+  color: #445b73;
+  max-width: 100%;
+  font-size: 0.94rem;
+}
+.divisionDivisor {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.1rem 0.4rem;
+}
+.divisionDivisor > span {
+  white-space: nowrap;
+}
+.divisionRoot {
+  color: #3f5974;
+  font: 570 0.82rem / 1.4 var(--text);
+}
+.divisionRoot > span {
+  margin-inline-end: 0.2rem;
+}
+.divisionRoot b {
+  color: #214b7b;
+  font-variant-numeric: tabular-nums;
+}
+@container division (max-width: 34rem) {
+  .divisionGuide > .divisionHeading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

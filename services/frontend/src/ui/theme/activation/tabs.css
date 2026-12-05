@@ -1,0 +1,50 @@
+.tabs a {
+  -webkit-tap-highlight-color: transparent;
+  background-color: var(--tab-face, #3b55c5);
+}
+.tabs a:focus-visible {
+  outline: none;
+}
+@media (hover: hover) {
+  .tabs a:hover {
+    --tab-face: #445fce;
+  }
+}
+
+.tabRail a[data-relief] {
+  --relief-base: 2px;
+  --relief-color: #203581;
+}
+.tabRail a[data-relief]:focus-visible {
+  --relief-color: #b9e2ff;
+}
+.tabRail a[data-relief]:is(:active, [data-press]) {
+  --relief-color: #83b2ee;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tabRail [data-joining] .tabInk {
+    animation: welcomeTab 240ms var(--ease);
+  }
+  @keyframes welcomeTab {
+    from {
+      clip-path: inset(0 50% round 10px);
+    }
+    to {
+      clip-path: inset(0 round 10px);
+    }
+  }
+}
+
+@media (forced-colors: active) {
+  .tabRail a[data-tab] {
+    border-color: ButtonText;
+  }
+  .tabRail a[data-tab]:is(:focus-visible, :active, [data-press])::after {
+    content: "";
+    position: absolute;
+    inset: auto -1px -5px;
+    border-block-end: 3px solid CanvasText;
+    pointer-events: none;
+  }
+}

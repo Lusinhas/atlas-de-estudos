@@ -1,0 +1,113 @@
+.mast[data-catalog] .mastCopy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+@media (min-width: 32rem) and (max-width: 690px) {
+  .mast[data-catalog] .mastCopy {
+    min-block-size: 9.3rem;
+  }
+}
+@media (max-width: 32rem) {
+  .mast[data-catalog] .mastCopy {
+    min-block-size: 13.625rem;
+  }
+}
+@media (max-width: 23rem) {
+  .mast[data-catalog] .mastCopy {
+    min-block-size: max(15.25rem, 34.5rem - 100vw);
+  }
+}
+
+.writingDesk {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+.writingShelf {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: clamp(0.55rem, 1.3vw, 1rem);
+  min-height: 4.65rem;
+  padding: 0.85rem clamp(0.75rem, 1.6vw, 1.15rem);
+  color: #192e67;
+  background-color: #e0edff;
+  border: 1px solid #9ab1d7;
+  border-radius: 14px;
+  --relief-color: #acbfdf;
+  text-decoration: none;
+}
+.writingShelf:nth-child(3) {
+  background-color: #e5f0fa;
+}
+.writingShelf[aria-current] {
+  color: #fff;
+  background: #293fa0;
+  border-color: #192c78;
+  --relief-base: 3px;
+  --relief-color: #192c78;
+}
+.shelfSymbol {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: 10px;
+  background-color: white;
+  color: #293e92;
+}
+.writingShelf strong,
+.writingShelf small {
+  display: block;
+}
+.writingShelf strong {
+  font: 680 clamp(1rem, 1.4vw, 1.16rem) / 1.25 var(--text);
+}
+.writingShelf small {
+  margin-top: 0.12rem;
+  font-size: 0.85rem;
+}
+.writingShelf:not([aria-current]):is(:hover, :focus-visible) {
+  border-color: #243e97;
+  background-color: #cedfff;
+}
+.shelfNotice {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  border: 1px solid #a3b5d6;
+  border-radius: 12px;
+  padding: 1.15rem;
+  background: #f8fbff;
+}
+@media (max-width: 680px) {
+  .writingDesk {
+    gap: 0.4rem;
+  }
+  .writingShelf {
+    align-items: center;
+    min-height: 4.35rem;
+    padding: 0.85rem 0.5rem;
+    border-radius: 10px;
+  }
+  .writingShelf small {
+    font-size: 0.76rem;
+  }
+  .shelfSymbol {
+    display: none;
+  }
+}
+@media (max-width: 390px) {
+  .writingShelf strong {
+    font-size: 0.96rem;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .writingShelf {
+    transition:
+      background-color 160ms ease,
+      border-color 160ms ease;
+  }
+}

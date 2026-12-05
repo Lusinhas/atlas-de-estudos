@@ -1,0 +1,49 @@
+.lessonCard.exercise > .lessonChapter.exercise {
+  display: grid;
+  gap: 16px;
+}
+.lessonCard.exercise
+  > .lessonChapter.exercise
+  > :is(.lessonHeading, .material, .exerciseField, .lessonSolution) {
+  margin-block: 0;
+}
+.lessonCard.exercise > .lessonChapter.exercise > .material {
+  display: grid;
+  gap: 16px;
+}
+.lessonCard.exercise > .lessonChapter.exercise > .material > * {
+  margin-block: 0;
+}
+.lessonCard.exercise > .lessonChapter.exercise > .lessonHeading {
+  align-items: center;
+  font-size: 1.28em;
+}
+.lessonCard.exercise > .lessonChapter.exercise > .lessonSolution {
+  justify-self: start;
+  inline-size: 100%;
+}
+.lessonCard.example > .lessonChapter.example,
+.lessonCard.example > .lessonChapter.example > .material {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+.lessonCard.example > .lessonChapter.example > :is(.lessonHeading, .material, aside),
+.lessonCard.example > .lessonChapter.example > .material > :is(.paragraph, ol),
+.lessonCard.example > .lessonChapter.example > .material > .paragraph.question {
+  margin-block: 0;
+}
+.lessonCard.example > .lessonChapter.example .material > ol > li + li {
+  margin-block-start: 0.85em;
+}
+
+.lessonChapter:has(> .chapterAlias) {
+  position: relative;
+}
+.lessonChapter > .chapterAlias {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 0;
+  height: 0;
+  scroll-margin-top: 1rem;
+}

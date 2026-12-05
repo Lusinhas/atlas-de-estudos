@@ -1,0 +1,58 @@
+.mathGuide.workedFormula {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 1rem;
+  padding: 0 0 var(--case-inset, 1.25rem);
+  overflow: clip;
+}
+.workedFormula > :not(.workedHeader) {
+  margin-inline: var(--case-inset, 1.25rem);
+}
+.workedFormula .workedHeader h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.52rem;
+  margin: 0;
+  color: #203c63;
+  font: 710 1.23em / 1.3 var(--book-face);
+}
+.workedHeader h2 svg {
+  box-sizing: content-box;
+  flex: none;
+  padding: 0.32rem;
+  border-radius: 8px;
+  color: var(--tool-ink);
+  background: var(--tool-fill);
+}
+.workedFormula .exampleReasoning .guideEquations {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0;
+}
+.workedFormula .guideLine {
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--formula-line);
+  border-radius: 9px;
+  background: #f5f8fc;
+}
+.workedFormula .guideLine + .guideLine {
+  margin: 0;
+}
+.workedFormula .guideLine > .formula.displayed {
+  padding: 0.35rem 0 0;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+}
+.workedFormula .formulaConclusion {
+  margin: 0;
+  color: #245347;
+  border-color: #bfd6cf;
+  background: #f0f8f5;
+}
+.workedFormula .formulaConclusion h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.42rem;
+  color: #24594b;
+}

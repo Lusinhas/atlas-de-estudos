@@ -1,4 +1,6 @@
-export * from "./classification";
-export * from "./errors";
-export * from "./home";
-export * from "./review";
+import { metadata } from "@/application/data";
+
+export { privateHeaders as headers } from "@/application/data/controls";
+export { default } from "./screen";
+
+export const meta = () => metadata("Meu caderno");

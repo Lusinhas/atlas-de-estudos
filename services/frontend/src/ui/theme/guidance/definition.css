@@ -1,0 +1,49 @@
+.lessonDefinition {
+  display: grid;
+  grid-template-columns: minmax(8rem, auto) minmax(0, 1fr);
+  margin: 0;
+  overflow: clip;
+  border: 1px solid #c9d9ec;
+  border-radius: 9px;
+  background: #f1f6fc;
+  color: #2a4260;
+}
+.lessonDefinition dt {
+  display: flex;
+  align-items: center;
+  gap: 0.44rem;
+  min-width: 0;
+  padding: 0.78rem 1rem;
+  background: #fbfdff;
+  font: 710 1em / 1.45 var(--book-face, var(--text));
+}
+.lessonDefinition dt svg {
+  flex: none;
+  align-self: center;
+  color: #476e9b;
+}
+.lessonDefinition dt span::first-letter {
+  text-transform: uppercase;
+}
+.lessonDefinition dd {
+  min-width: 0;
+  margin: 0;
+  padding: 0.78rem 1rem;
+  border-inline-start: 1px solid #c8d8ea;
+  line-height: 1.55;
+}
+@container (max-width: 33rem) {
+  .lessonDefinition {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lessonDefinition dd {
+    border-inline-start: 0;
+    border-block-start: 1px solid #c8d8ea;
+  }
+}
+
+@container writing-definition (min-width: 33.01rem) {
+  .writingDirections .lessonDefinition {
+    grid-template-columns: 12rem minmax(0, 1fr);
+  }
+}

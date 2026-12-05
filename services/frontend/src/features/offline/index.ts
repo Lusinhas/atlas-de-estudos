@@ -1,1 +1,1 @@
-export { offlineRoutes } from "./route";
+export {};

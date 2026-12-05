@@ -1,3 +1,4 @@
+import { readdirSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -38,6 +39,13 @@ function worker(configUrl: URL, wasm?: string): V4WorkerOptions {
   const modules: V4ModuleDefinition[] = [{ type: "ESModule", path: entry }];
   if (wasm) {
     modules.push({ type: "CompiledWasm", path: join(modulesRoot, wasm) });
+  } else {
+    const assets = join(modulesRoot, "assets");
+    for (const name of readdirSync(assets, { recursive: true, encoding: "utf8" })) {
+      if (name.endsWith(".js")) {
+        modules.push({ type: "ESModule", path: join(assets, name) });
+      }
+    }
   }
 
   delete workerOptions.modulesRules;

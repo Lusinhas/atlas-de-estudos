@@ -1,0 +1,56 @@
+.lessonPage[data-view="exercicios"] .exerciseField .clientFields {
+  min-width: 0;
+  gap: 0;
+  padding: 0;
+  border: 1px solid #a9c0dc;
+  border-radius: 10px;
+  background: white;
+}
+.exerciseField .field {
+  gap: 0.32rem;
+  padding: 0.7rem 0.9rem 0;
+  color: #375777;
+}
+.exerciseField .field textarea {
+  width: 100%;
+  min-height: 5.3rem;
+  border: 0;
+  border-radius: 6px;
+  padding: 0.4rem 0.15rem;
+  background: white;
+  box-shadow: none;
+  font: 440 1rem / 1.55 var(--book-face);
+}
+.exerciseField .field textarea:focus-visible {
+  outline: 2px solid #5484bc;
+  outline-offset: 0;
+}
+.exerciseField .clientFields .actions {
+  justify-content: flex-end;
+  padding: 0.45rem 0.72rem 0.55rem;
+  border-top: 1px solid #d9e4ef;
+  border-radius: 0 0 10px 10px;
+  background: #f2f6fc;
+}
+.exerciseField .actions .button {
+  min-height: 35px;
+  padding: 0.35rem 0.8rem;
+  border-width: 1px;
+  border-radius: 7px;
+  box-shadow: 0 2px 0 #233f86;
+}
+.exerciseField .actions .button:disabled {
+  box-shadow: 0 1px 0 #a5b4c9;
+}
+.exerciseField [role="status"]:empty {
+  margin: 0;
+}
+.exerciseField [role="status"]:not(:empty) {
+  padding: 0.45rem 0.85rem;
+  color: #365571;
+  font-size: 0.89rem;
+}
+.lessonPage[data-view="exercicios"] .exerciseField + .lessonSolution {
+  border-block-start: 1px solid #dde6ef;
+  padding-block-start: 0.85rem;
+}

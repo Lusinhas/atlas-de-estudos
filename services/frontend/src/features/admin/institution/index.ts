@@ -1,1 +1,0 @@
-export { AddInstitution } from "./form";

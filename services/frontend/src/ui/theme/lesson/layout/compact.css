@@ -1,0 +1,72 @@
+@media (max-width: 850px) {
+  .lessonPage {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "intro" "sequence" "column";
+    gap: 0.85rem;
+  }
+  .lessonSequence {
+    position: static;
+  }
+  .lessonSequence ol {
+    grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
+  }
+  .lessonSequence li + li {
+    border: 0;
+  }
+  .lessonSequence .sequenceCourse {
+    width: fit-content;
+  }
+}
+@container lesson-column (max-width: 48rem) {
+  .lessonToolbar {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
+  }
+  .lessonModes {
+    display: block;
+  }
+  .lessonModes :is(.modeRail, .tabMark) {
+    display: grid;
+    grid-auto-columns: minmax(max-content, 1fr);
+    grid-auto-flow: column;
+  }
+  .lessonTools {
+    justify-content: space-between;
+    padding-block-start: 0.5rem;
+    border-block-start: 1px solid #d0ddec;
+  }
+  .lessonTools .lessonSize {
+    margin-inline-start: auto;
+    padding-inline-start: 0;
+    border: 0;
+  }
+}
+@container lesson-column (max-width: 33rem) {
+  .lessonModes :is(.modeRail, .tabMark) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-flow: row;
+    gap: 0.25rem;
+  }
+  .lessonModes :is(a, .modeMirror) {
+    font-size: 0.86rem;
+    padding-inline: 0.25rem;
+    background: #eaf1fc;
+  }
+  .lessonModes a[aria-current] {
+    background: #28498e;
+  }
+}
+@container lesson-column (min-width: 16rem) and (max-width: 33rem) {
+  .lessonModes :is(.modeRail, .tabMark) {
+    grid-template-columns: repeat(2, minmax(max-content, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  .lessonFacts {
+    margin-top: 0.75rem;
+  }
+  .lessonPage {
+    padding-top: 0.8rem;
+  }
+}

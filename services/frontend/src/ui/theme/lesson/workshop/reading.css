@@ -1,0 +1,94 @@
+.studyCase .studyResult ol {
+  margin: 0;
+}
+.studyCase :is(.studyScene, .studyQuote),
+.lessonPage:is([data-view="exemplos"], [data-view="exercicios"])
+  .lessonCard:is(.example, .exercise)
+  .paragraph.lead {
+  padding: 0.86em 1em;
+  border: 1px solid #c3d4e8;
+  border-radius: 11px;
+  background: #f6f9fe;
+  box-shadow: var(--panel-shadow);
+  color: #294665;
+  font-weight: 465;
+  line-height: 1.63;
+}
+.studyCase .studyQuote figcaption {
+  border-top: 1px solid #dce6f1;
+  padding-top: 0.48em;
+  color: #495f7e;
+}
+.studyCase .studySteps,
+.lessonPage[data-view="exemplos"] .lessonChapter.example .material > ol {
+  margin-block: 0;
+  padding-inline-start: 0;
+  list-style: decimal inside;
+}
+:is(
+    .studyCase .studySteps,
+    .lessonPage[data-view="exemplos"] .lessonChapter.example .material > ol
+  )
+  > li {
+  position: relative;
+  padding-inline-start: 2.3em;
+  line-height: 1.6;
+}
+:is(
+    .studyCase .studySteps,
+    .lessonPage[data-view="exemplos"] .lessonChapter.example .material > ol
+  )
+  > li
+  + li {
+  margin-top: 0.68em;
+}
+:is(
+    .studyCase .studySteps,
+    .lessonPage[data-view="exemplos"] .lessonChapter.example .material > ol
+  )
+  > li::marker {
+  color: transparent;
+  font-size: 0;
+}
+:is(
+    .studyCase .studySteps,
+    .lessonPage[data-view="exemplos"] .lessonChapter.example .material > ol
+  )
+  > li::before {
+  position: absolute;
+  inset: 0.07em auto auto 0;
+  display: grid;
+  place-items: center;
+  min-width: 1.72em;
+  height: 1.72em;
+  border-radius: 50%;
+  background: #e5eefb;
+  color: #2b5087;
+  font-size: 0.86em;
+  font-weight: 690;
+  content: counter(list-item) / "";
+}
+.studyCase .studyResult,
+.lessonPage[data-view="exemplos"] .lessonChapter.example .lessonAnnotation.success {
+  margin: 0;
+  padding: 0.9em 1em;
+  border: 1px solid #bfd6d1;
+  border-radius: 11px;
+  background: #f2f8f7;
+  box-shadow: var(--panel-shadow);
+  color: #244c46;
+}
+.studyCase .studyResult h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  color: #26564d;
+}
+
+.studyCase .studyResult h3 > svg {
+  margin: 0;
+  color: currentColor;
+}
+.studyCase .studyResult h3 + :is(p, ol) {
+  margin-inline-start: calc(17px + 0.4em);
+}

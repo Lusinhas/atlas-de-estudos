@@ -1,0 +1,64 @@
+.lessonNotes .readingInset {
+  padding: 0.85rem 12px 1rem;
+  border-top: 1px solid #dbe3ec;
+}
+.lessonNotes .stack {
+  display: grid;
+  gap: 0;
+}
+.lessonNotes .field {
+  display: block;
+}
+.lessonNotes .field > span,
+.lessonNotes [role="status"]:empty,
+.lessonActions [role="status"]:empty {
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+}
+.lessonNotes textarea {
+  display: block;
+  min-height: 7rem;
+  padding: 0.8rem 0.95rem;
+  border: 1px solid #adbed3;
+  border-radius: 9px;
+  background: #fff;
+  color: #213958;
+  box-shadow: none;
+  font: 425 1rem / 1.58 var(--book-face);
+}
+.lessonNotes textarea::placeholder {
+  color: #607186;
+}
+.lessonNotes .field textarea:focus-visible {
+  position: relative;
+  outline: 2px solid #5075ad;
+  outline-offset: -2px;
+}
+.lessonNotes .actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.35rem;
+  margin-top: 0.55rem;
+}
+.lessonNotes .button {
+  width: 100%;
+  min-height: 46px;
+  padding: 0.38rem 0.78rem;
+  border-width: 1px;
+  border-radius: 7px;
+  box-shadow: 0 2px 0 #233f86;
+  font: 660 0.88rem / 1.4 var(--book-face);
+}
+.lessonNotes .button:disabled {
+  box-shadow: 0 2px 0 #b4c2d5;
+}
+.lessonNotes :is(.actions small, [role="status"]) {
+  color: #475e7c;
+  font: 520 0.85rem / 1.5 var(--book-face);
+}
+.lessonNotes [role="status"]:not(:empty) {
+  margin-top: 0.48rem;
+}

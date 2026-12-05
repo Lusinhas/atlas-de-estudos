@@ -1,0 +1,53 @@
+.atlasAbout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.59fr) minmax(0, 1.41fr);
+  margin-top: clamp(3rem, 6vw, 5rem);
+  overflow: clip;
+  border: 1px solid var(--surface-line);
+  border-radius: 20px;
+  background: #fbfdff;
+  box-shadow: var(--panel-shadow);
+}
+
+.aboutCover {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 1rem;
+  padding: clamp(1.25rem, 3vw, 2.6rem);
+  border-inline-end: 1px solid var(--surface-line);
+  background-color: #d7e2ff;
+  background-image:
+    linear-gradient(#bcccf282 1px, transparent 1px),
+    linear-gradient(90deg, #bcccf282 1px, transparent 1px);
+  background-size: 20px 20px;
+  text-align: center;
+}
+
+.aboutCover h2 {
+  font-size: clamp(2rem, 3.5vw, 3.5rem);
+  letter-spacing: -0.035em;
+}
+
+.aboutCover .art {
+  width: clamp(7rem, 14vw, 13rem);
+  height: auto;
+  aspect-ratio: 3 / 2;
+}
+
+@media (max-width: 690px) {
+  .atlasAbout {
+    grid-template-columns: 1fr;
+  }
+  .aboutCover {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    justify-items: start;
+    text-align: left;
+    border-inline-end: 0;
+    border-block-end: 1px solid var(--surface-line);
+  }
+  .aboutCover .art {
+    width: 6.5rem;
+  }
+}

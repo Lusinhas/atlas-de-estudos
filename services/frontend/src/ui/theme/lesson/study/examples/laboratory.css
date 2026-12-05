@@ -1,0 +1,116 @@
+.labChoices {
+  position: relative;
+  isolation: isolate;
+}
+
+.labChoices::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--lab-width);
+  box-sizing: border-box;
+  height: var(--lab-height);
+  border: 1px solid #7391c1;
+  border-radius: 8px;
+  background: #cadaf5;
+  box-shadow: 0 2px 0 #91a9ce;
+  transform: translate(var(--lab-x), var(--lab-y));
+  pointer-events: none;
+}
+
+.labChoices[data-ready]::after {
+  content: "";
+}
+
+.labChoices .studyControl[aria-pressed="true"] {
+  border-color: #7896c8;
+  background: #dfe9fc;
+  box-shadow: 0 2px 0 #9ab0d4;
+  color: #17386f;
+}
+
+.labChoices[data-ready] .studyControl {
+  z-index: 1;
+  position: relative;
+  background: transparent;
+  color: #193965;
+}
+
+.labChoices[data-ready] .studyControl[aria-pressed="true"] {
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.labChoices .studyControl:focus-visible {
+  outline: 2px solid #3043a0;
+  outline-offset: 2px;
+}
+
+.labStage {
+  position: relative;
+  isolation: isolate;
+  --lab-shift: 13px;
+}
+
+.labStage[data-direction="back"] {
+  --lab-shift: -13px;
+}
+
+.labStage[data-resizing],
+.labStage:has(.labLeaving) {
+  overflow: clip;
+}
+
+.labLeaving {
+  position: absolute;
+  inset: 0 0 auto;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .labChoices::after {
+    transition:
+      transform 290ms var(--ease),
+      width 290ms var(--ease),
+      height 290ms var(--ease);
+  }
+
+  .labChoices .studyControl {
+    transition:
+      background-color 230ms ease,
+      color 180ms ease,
+      box-shadow 240ms ease,
+      border-color 240ms ease;
+  }
+
+  .labLeaving {
+    animation: labDepart 145ms ease-out forwards;
+  }
+
+  .labEntering {
+    animation: labArrive 320ms var(--ease) both;
+  }
+
+  @keyframes labDepart {
+    to {
+      transform: translateX(calc(-1 * var(--lab-shift)));
+      opacity: 0;
+    }
+  }
+
+  @keyframes labArrive {
+    from {
+      transform: translateX(var(--lab-shift));
+      opacity: 0;
+    }
+    45% {
+      opacity: 0.79;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .labLeaving {
+    display: none;
+  }
+}

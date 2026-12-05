@@ -1,0 +1,72 @@
+.trackStage {
+  display: grid;
+  gap: 1rem;
+}
+.trackHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+.trackHeading h2 {
+  color: var(--title-ink);
+  font: 730 clamp(1.42rem, 2.4vw, 2rem) / 1.24 var(--text);
+}
+.trackAmount {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.32em;
+  padding: 0.18rem 0.55rem;
+  border: 1px solid #c1d2e5;
+  border-radius: 6px;
+  background: #f1f6fc;
+  color: #49617b;
+  white-space: nowrap;
+  font: 550 0.85rem / 1.4 var(--text);
+}
+.trackAmount b {
+  color: #28496f;
+  font-weight: 720;
+  font-variant-numeric: tabular-nums;
+}
+.trackStage > p {
+  color: #4a6079;
+}
+.trackGroup {
+  display: grid;
+  gap: 0.44rem;
+}
+.trackGroup h3 {
+  color: #34516e;
+  font: 700 1.02rem / 1.4 var(--text);
+}
+.trackActivities {
+  padding: 0 clamp(0.65rem, 1.4vw, 1.1rem);
+  margin: 0;
+  list-style: none;
+  background: #fff;
+  border: 1px solid var(--surface-line);
+  border-radius: 11px;
+  box-shadow: var(--panel-shadow);
+}
+.trackActivities > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.3rem 0.85rem;
+  padding-block: 0.6rem;
+}
+.trackActivities > li + li {
+  border-top: 1px solid #dae4ee;
+}
+.trackFeedback:empty {
+  position: absolute;
+  overflow: hidden;
+  inline-size: 1px;
+  block-size: 1px;
+  clip-path: inset(50%);
+}
+main:has(.trackStage) + .footer {
+  margin-block-start: 0.55rem;
+}

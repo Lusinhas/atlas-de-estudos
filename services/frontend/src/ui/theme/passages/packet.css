@@ -1,0 +1,32 @@
+.documentBody:has(> .passageNotes) {
+  row-gap: 0.5rem;
+}
+.material.documentPacket {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+}
+.material.documentPacket > :not(:first-child) {
+  margin-block-start: 0.85rem;
+}
+.material.documentPacket > .readingLead + .readingDocument {
+  margin-block-start: 0.38rem;
+}
+.material.documentPacket > * {
+  margin-block: 0;
+}
+.readingDocument[data-untitled] > .documentBody {
+  border-top: 0;
+}
+.material .documentBody > .tableScroll {
+  box-shadow: none;
+}
+.documentBody > :is(.supportAttribution, .citation) + .passageNotes {
+  margin-block: 0;
+  border-top: 0;
+  padding-block-start: 0;
+}
+
+.documentBody > :is(.supportAttribution, .citation):has(+ .passageNotes) {
+  border-block-end: 1px solid #d5e2f1;
+}

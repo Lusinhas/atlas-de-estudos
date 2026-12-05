@@ -1,1 +1,1 @@
-export { App, pageTitle, recognizes } from "./router";
+export { ui } from "./interface";

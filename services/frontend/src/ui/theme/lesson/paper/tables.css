@@ -1,0 +1,46 @@
+.lessonChapter .tableScroll {
+  overflow: auto;
+  border: 1px solid #a6bad7;
+  border-radius: 13px;
+  box-shadow: var(--panel-shadow);
+  background: white;
+  scrollbar-width: thin;
+}
+.lessonChapter table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font: inherit;
+  line-height: 1.52;
+}
+.lessonChapter caption {
+  padding: 0.82rem 1rem;
+  background: #304b80;
+  color: white;
+  text-align: start;
+  font: 670 1.04em / 1.38 var(--book-face);
+}
+.lessonChapter :is(th, td) {
+  min-inline-size: 9ch;
+  padding: 0.74rem 0.95rem;
+  border: 0;
+  vertical-align: top;
+}
+.lessonChapter th {
+  border-bottom: 1px solid #aebfda;
+  color: #284268;
+  background: #e6effd;
+  font: 680 0.94em / 1.48 var(--book-face);
+}
+.lessonChapter tr > * + * {
+  border-inline-start: 1px solid #cbd8e9;
+}
+.lessonChapter tbody td:first-child {
+  font-weight: 590;
+}
+.lessonChapter tbody tr:nth-child(even) {
+  background: #f6f9fe;
+}
+.lessonChapter tbody tr + tr > * {
+  border-block-start: 1px solid #cbd8e9;
+}

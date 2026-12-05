@@ -1,0 +1,21 @@
+.lessonRowAction {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 38px;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid #9bb1dd;
+  border-radius: 8px;
+  --relief-color: #adbfdf;
+  background: #edf3ff;
+  color: #294a9d;
+  font: 650 0.94rem / 1.35 var(--text);
+  white-space: nowrap;
+}
+.lessonRow:is(:hover, :focus-visible) .lessonRowAction {
+  background: #304fa9;
+  color: white;
+  border-color: #304fa9;
+  --relief-color: #203879;
+}

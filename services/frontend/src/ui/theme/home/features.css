@@ -1,0 +1,66 @@
+.features {
+  padding-block: clamp(40px, 4.6vw, 72px);
+}
+.intro {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 28px;
+  margin-bottom: clamp(1.2rem, 2.5vw, 2rem);
+}
+.intro h2,
+.journal h2 {
+  letter-spacing: -0.034em;
+}
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.9rem, 2vw, 1.35rem);
+}
+.feature {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--surface-line);
+  border-radius: var(--radius);
+  background: white;
+  overflow: hidden;
+  box-shadow: var(--panel-shadow);
+}
+.featureImage {
+  flex: none;
+  height: clamp(160px, 15vw, 230px);
+  padding: clamp(16px, 1.5vw, 24px);
+  overflow: clip;
+  border-bottom: 1px solid var(--surface-line);
+}
+.science .featureImage {
+  background: repeating-linear-gradient(-45deg, #c9e8ef 0 14px, #d4eff4 14px 28px);
+}
+.exams .featureImage {
+  background-color: #c7d4ff;
+  background-image: radial-gradient(#9faee8 1.4px, transparent 1.4px);
+  background-size: 11px 11px;
+}
+.writing .featureImage {
+  background: repeating-linear-gradient(0deg, #ebdbff 0 16px, #d6c6ef 16px 17px);
+}
+.featureBody {
+  flex: 1;
+  padding: clamp(18px, 2.2vw, 29px);
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+.featureBody h3 {
+  font: 690 clamp(1.24rem, 1.9vw, 1.65rem) / 1.2 var(--text);
+  letter-spacing: -0.025em;
+  color: var(--title-ink);
+}
+.featureBody p {
+  margin: 0.6rem 0 1.25rem;
+  color: var(--sub);
+}
+.featureBody .button {
+  margin-top: auto;
+  font-size: 0.92rem;
+}

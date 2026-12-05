@@ -1,0 +1,41 @@
+figure.dictionary {
+  margin-inline: 0;
+  color: #263c5b;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+figure.dictionary > dl {
+  margin: 0;
+  padding: clamp(0.85rem, 2vw, 1.15rem);
+  border: 1px solid #b9cbe4;
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: var(--panel-shadow);
+}
+.dictionary dl > div + div {
+  margin-block-start: 1rem;
+}
+.dictionary dt {
+  color: #213d69;
+  font: 680 1.03rem / 1.36 var(--text);
+}
+.dictionary dd {
+  margin: 0.2rem 0 0;
+}
+.dictionary dd .paragraph {
+  margin: 0;
+  font: 450 1rem / 1.58 var(--text);
+}
+.dictionary dd .paragraph + .paragraph {
+  margin-top: 0.5em;
+}
+figure.dictionary > figcaption {
+  margin: 0.55rem 0.2rem 0;
+  color: #53647d;
+  font: 480 0.84rem / 1.45 var(--text);
+}
+.dictionary > figcaption .citation {
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+}

@@ -1,0 +1,1 @@
+export { CourseGate } from "./screen";

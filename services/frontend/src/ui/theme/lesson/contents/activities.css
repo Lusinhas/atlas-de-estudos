@@ -1,0 +1,75 @@
+.lessonCard:is(.exercise, .example, .opening) :is(ul, ol) {
+  padding-inline-start: 1.6em;
+  margin-bottom: 0;
+}
+.lessonCard:is(.exercise, .example, .opening) li {
+  padding-inline-start: 0.25em;
+}
+.lessonCard:is(.exercise, .example, .opening) li::marker {
+  color: #44638c;
+  font-weight: 680;
+}
+.lessonCard.opening .material > .paragraph:first-child {
+  font-weight: 475;
+  color: #273f63;
+}
+.lessonCard.opening .material > .paragraph + ul {
+  padding: 0;
+  list-style: none;
+}
+.lessonCard.opening .material > .paragraph + ul > li {
+  padding: 0.45em 0 0.45em 1.25em;
+  border-top: 1px solid #dbe5f0;
+  position: relative;
+}
+.lessonCard.opening .material > .paragraph + ul > li::before {
+  content: "";
+  width: 0.42em;
+  height: 0.42em;
+  position: absolute;
+  left: 0.1em;
+  top: 1.12em;
+  border-radius: 50%;
+  background: #5880aa;
+}
+.lessonCard[data-practice] {
+  border-color: #b9cbe2;
+}
+.lessonCard.example .lessonChapter.example .paragraph.question {
+  margin-top: 0.9em;
+  color: #20395e;
+  font-weight: 620;
+}
+.lessonCard.exercise .material > .paragraph.lead:has(+ .paragraph.question) {
+  margin-block: 0;
+  padding: 0.65em 0.85em;
+  border: 1px solid #c5d3e4;
+  border-radius: 9px;
+  background: #f5f8fc;
+  box-shadow: var(--panel-shadow);
+  color: #304865;
+  font-weight: 475;
+  line-height: 1.55;
+}
+.lessonCard.exercise .material > .paragraph.lead + .paragraph.question {
+  color: #253e64;
+  font-weight: 610;
+}
+.lessonCard.example .lessonChapter.example .material > .paragraph.lead:first-child {
+  padding: 0.65em 0.85em;
+  border: 1px solid #c2d3e6;
+  border-radius: 9px;
+  background: #f4f8fd;
+  box-shadow: var(--panel-shadow);
+}
+.exerciseField {
+  margin-block: 1rem 0.8rem;
+  scroll-margin-top: 1.25rem;
+}
+.exerciseField .stack {
+  gap: 0.6rem;
+}
+.exerciseField textarea {
+  background: #fbfdff;
+  line-height: 1.5;
+}

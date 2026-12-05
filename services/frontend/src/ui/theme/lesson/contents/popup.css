@@ -1,0 +1,94 @@
+.tocButton {
+  anchor-name: --lesson-summary;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.37rem;
+  min-height: 36px;
+  padding: 0.45rem 0.63rem;
+  border: 1px solid #b1c2dc;
+  border-radius: 7px;
+  background: #edf3fc;
+  color: #2c4770;
+  font: 650 0.87rem / 1.3 var(--book-face);
+}
+.lessonToc {
+  inset: 0;
+  width: min(24rem, calc(100vw - 3rem));
+  height: fit-content;
+  max-height: min(56dvh, 27rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 0.35rem;
+  border: 1px solid #9fb3d1;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 7px 24px #233c642a;
+  color: #263b5d;
+  scrollbar-width: thin;
+}
+@supports (top: anchor(bottom)) {
+  .lessonToc {
+    position-anchor: --lesson-summary;
+    inset: auto;
+    top: calc(anchor(bottom) + 0.4rem);
+    right: anchor(right);
+    margin: 0;
+    position-try-fallbacks: flip-block;
+  }
+  @container lesson-column (max-width: 41.5rem) {
+    .lessonToc {
+      right: auto;
+      left: anchor(left);
+    }
+  }
+}
+.lessonToc ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.lessonToc a {
+  display: grid;
+  grid-template-columns: 1.8rem 1fr;
+  align-items: baseline;
+  gap: 0.35rem;
+  padding: 0.46rem 0.55rem;
+  border-radius: 6px;
+  color: inherit;
+  font: 650 0.87rem / 1.4 var(--book-face);
+  text-decoration: none;
+}
+.lessonToc [data-level="3"] a,
+.lessonToc [data-level="4"] a {
+  color: #455b79;
+  font-weight: 450;
+}
+.lessonToc small {
+  color: #526b91;
+  font: 600 0.75rem / 1 var(--book-face);
+  font-variant-numeric: tabular-nums;
+}
+.lessonToc a:is(:hover, :focus-visible) {
+  background: #e6effc;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lessonToc {
+    opacity: 0;
+    transform: translateY(-4px);
+    transition:
+      opacity 150ms ease,
+      transform 160ms var(--ease),
+      display 160ms allow-discrete,
+      overlay 160ms allow-discrete;
+  }
+  .lessonToc:popover-open {
+    opacity: 1;
+    transform: none;
+  }
+  @starting-style {
+    .lessonToc:popover-open {
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+  }
+}

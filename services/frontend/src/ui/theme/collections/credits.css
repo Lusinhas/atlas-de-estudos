@@ -1,0 +1,50 @@
+.promptTableSources .citation,
+.promptSupport > figcaption .citation {
+  margin: 0;
+  font: 500 0.84rem / 1.45 var(--text);
+  overflow-wrap: anywhere;
+}
+.promptLicense {
+  margin-block-start: 0.28rem;
+  color: #365676;
+  font: 500 0.84rem / 1.45 var(--text);
+}
+.promptLicense summary {
+  width: fit-content;
+  padding-block: 0.2rem;
+  cursor: pointer;
+  font-weight: 630;
+}
+.promptLicense summary:focus-visible {
+  outline: 2px solid #325b99;
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+.promptLicense[open] > .material {
+  margin-block: 0.28rem 0.1rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .promptLicense::details-content {
+    overflow: clip;
+    block-size: 0;
+    transition:
+      block-size 170ms ease-out,
+      content-visibility 170ms allow-discrete;
+  }
+  .promptLicense[open]::details-content {
+    block-size: auto;
+  }
+}
+.tableReference {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  margin: 0;
+  font: 500 0.84rem / 1.45 var(--text);
+}
+.tableReference a {
+  color: #315a8c;
+  font-weight: 650;
+  text-underline-offset: 0.15em;
+}

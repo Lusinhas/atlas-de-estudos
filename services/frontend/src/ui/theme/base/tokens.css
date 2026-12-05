@@ -1,0 +1,100 @@
+:root {
+  --ink: #19275a;
+  --sub: #47577a;
+  --blue: #2648cc;
+  --deep: #152d90;
+  --line: #29417d;
+  --muted-line: #a3b4d3;
+  --mist: #edf3ff;
+  --sky: #badfff;
+  --ice: #f8fbff;
+  --face: "Atlas Incisa", "Inter", sans-serif;
+  --text: "Inter", system-ui, sans-serif;
+  --edge: 2px solid var(--line);
+  --lift: 3px 5px 0 var(--line);
+  --radius: 14px;
+  --title-ink: #203652;
+  --surface-paper: #fff;
+  --tool-ink: #365b8c;
+  --tool-fill: #e5eefb;
+  --tool-edge: #bed0e8;
+  --surface-line: #b5c7de;
+  --surface-radius: 13px;
+  --surface-gap: clamp(1.35rem, 2.7vw, 2.25rem);
+  --panel-shadow: 0 2px 0 #c5d4e9;
+  --ease: cubic-bezier(0.2, 0.75, 0.2, 1);
+  font-family: var(--text);
+  color: var(--ink);
+  background: var(--mist);
+  font-synthesis: none;
+  interpolate-size: allow-keywords;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-width: 280px;
+}
+img {
+  max-width: 100%;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button,
+summary {
+  cursor: pointer;
+}
+a {
+  color: var(--deep);
+}
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--face);
+  overflow-wrap: break-word;
+}
+p {
+  line-height: 1.6;
+}
+h1 {
+  font-weight: 800;
+}
+h2,
+h3 {
+  font-weight: 720;
+}
+h2 {
+  font-size: clamp(1.75rem, 3.3vw, 3.3rem);
+  line-height: 1.04;
+}
+h3 {
+  font-size: clamp(1.2rem, 2vw, 1.7rem);
+  line-height: 1.16;
+}
+svg {
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+::selection {
+  color: #fff;
+  background: #324dba;
+}
+:focus-visible {
+  outline: 3px solid #8c37c4;
+  outline-offset: 4px;
+}

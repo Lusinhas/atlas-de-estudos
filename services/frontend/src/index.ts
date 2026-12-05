@@ -1,1 +1,1 @@
-import "./application/client";
+export { ui } from "./application";

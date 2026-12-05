@@ -1,0 +1,130 @@
+.promptTables {
+  min-width: 0;
+  overflow: clip;
+  border: 1px solid #b8cbe3;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: var(--panel-shadow);
+}
+.promptTables > h3 {
+  padding: 0.75rem 1.1rem;
+  margin: 0;
+  border-block-end: 1px solid #c9d8eb;
+  background: #eaf2fb;
+  color: #243e64;
+  font: 700 1.14rem / 1.35 var(--text);
+}
+.promptTable {
+  min-width: 0;
+  padding: 1rem clamp(0.85rem, 2vw, 1.5rem);
+  margin: 0;
+}
+.promptTable + .promptTable {
+  border-block-start: 1px solid #ccdaeb;
+}
+.promptTableTitle {
+  margin-block-end: 0.65rem;
+  color: #284466;
+  font: 650 1.01rem / 1.4 var(--text);
+}
+.promptTableBody .tableScroll,
+.promptTableBody table {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+.promptTableBody table {
+  border-collapse: collapse;
+  color: #253c5e;
+  font: 500 0.95rem / 1.4 var(--text);
+}
+.promptTableBody :is(th, td) {
+  padding: 0.45rem 0.75rem;
+  border: 0;
+  text-align: start;
+  background: none;
+}
+.promptTableBody thead th {
+  background: #f0f5fc;
+  color: #486183;
+  font-size: 0.86rem;
+  font-weight: 650;
+}
+.promptTableBody tbody th {
+  font-weight: 520;
+}
+.promptTableBody tbody tr + tr > * {
+  border-block-start: 1px solid #e0e8f1;
+}
+.promptTable[data-numeric] :is(td, th):last-child {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+.promptTable[data-numeric] td:last-child {
+  color: #253f67;
+  font-weight: 680;
+}
+.promptTableSources {
+  padding-block-start: 0.6rem;
+  margin-block-start: 0.5rem;
+  border-block-start: 1px solid #cfdaea;
+  color: #526784;
+}
+.promptPacket .promptReading .tableScroll,
+.promptPacket .promptReading .tableScroll table {
+  width: 100%;
+}
+@media (min-width: 48rem) {
+  .promptTableBody[data-split] {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1.2rem, 3vw, 2.5rem);
+  }
+  .promptTable[data-years] table,
+  .promptTable[data-years] tbody {
+    display: flex;
+  }
+  .promptTable[data-years] thead {
+    flex: 0 1 14rem;
+  }
+  .promptTable[data-years] tbody,
+  .promptTable[data-years] tbody tr {
+    flex: 1;
+  }
+  .promptTable[data-years] table tr {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    justify-content: space-between;
+    border-inline-start: 1px solid #d7e2f0;
+  }
+  .promptTable[data-years] thead tr {
+    border: 0;
+  }
+  .promptTable[data-years] tr > :is(td, th) {
+    border: 0;
+    background: none;
+    text-align: start;
+  }
+  .promptTable[data-years] :is(th, td):last-child {
+    text-align: start;
+  }
+  .promptTable[data-years] td:last-child {
+    font-size: 1.25rem;
+  }
+}
+@media (max-width: 47.99rem) {
+  .promptTableBody[data-split] .tableScroll + .tableScroll thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .promptTableBody[data-split] table {
+    table-layout: fixed;
+  }
+  .promptTableBody[data-split] .tableScroll + .tableScroll {
+    border-block-start: 1px solid #e0e8f1;
+  }
+}

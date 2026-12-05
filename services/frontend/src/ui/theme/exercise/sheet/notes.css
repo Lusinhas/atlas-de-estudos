@@ -1,0 +1,70 @@
+.exerciseAside .exerciseNotes {
+  gap: 0;
+  padding: 0;
+  overflow: clip;
+}
+.exerciseNotes h2 {
+  padding: 0.9rem 1.05rem;
+  border-bottom: 1px solid #ccdaef;
+  background: #edf3ff;
+  font: 670 1.1rem / 1.4 var(--text);
+  letter-spacing: -0.012em;
+}
+.exerciseNotes h2 svg {
+  box-sizing: content-box;
+  padding: 0.4rem;
+  border: 1px solid #bdceec;
+  border-radius: 8px;
+  color: #355ba7;
+  background: #fff;
+}
+.exerciseNotes form {
+  padding: 0.9rem 1.05rem 1.05rem;
+}
+.exerciseNotes .clientFields {
+  gap: 0.8rem;
+}
+.exerciseNotes .field > span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+.exerciseNotes .field textarea {
+  min-height: 6.5rem;
+  padding: 0.68rem 0.8rem;
+  line-height: 1.6;
+  font-size: 0.91rem;
+  border-color: #bacce6;
+  box-shadow: none;
+  background: #fafcff;
+}
+.exerciseNotes textarea::placeholder {
+  color: #536989;
+  opacity: 1;
+}
+.exerciseNotes .actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.5rem;
+}
+.exerciseNotes .actions .button {
+  width: 100%;
+  min-height: 46px;
+  padding: 0.45rem 0.8rem;
+  border-width: 1px;
+  border-radius: 8px;
+  font-size: 0.83rem;
+  box-shadow: 0 2px 0 #233d83;
+}
+.exerciseNotes .actions .button:disabled {
+  background: #eef3fb;
+  border-color: #b9cbe6;
+  box-shadow: 0 2px 0 #c7d5ea;
+}
+.exerciseNotes .actions small,
+.exerciseNotes [role="status"] {
+  color: var(--sub);
+  font-size: 0.78rem;
+}

@@ -1,0 +1,25 @@
+.button.light.compact {
+  --button-depth: #9fb6d6;
+  --action-depth: var(--button-depth);
+  --button-base: 2px;
+  --action-base: var(--button-base);
+  justify-self: start;
+  gap: 0.45rem;
+  min-height: 40px;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid #9fb5d3;
+  border-radius: 9px;
+  background: #fff;
+  color: #2e507e;
+  font: 650 0.9rem / 1.3 var(--text);
+  white-space: nowrap;
+}
+.button.light.compact:focus-visible {
+  outline: 2px solid #315c96;
+  outline-offset: 3px;
+}
+@media (pointer: coarse) {
+  .button.light.compact {
+    min-height: 44px;
+  }
+}

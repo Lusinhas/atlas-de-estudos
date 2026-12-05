@@ -1,0 +1,86 @@
+.bookletAssignment {
+  overflow: clip;
+  border-color: #a4bbd8;
+}
+.bookletAssignment > h3 {
+  padding: 0.86rem var(--booklet-gutter);
+  border-bottom: 1px solid #bfcee2;
+  background: #e8f0fc;
+}
+.bookletDirections {
+  display: grid;
+  gap: 0.7rem;
+  min-width: 0;
+  padding: 1.15rem var(--booklet-gutter) 1.35rem;
+}
+.bookletDirections .writingDirections,
+.bookletDirections .promptReading {
+  gap: 0.7rem;
+}
+.bookletDirections .material > .paragraph {
+  max-width: var(--booklet-measure);
+  line-height: 1.6;
+}
+.bookletDirections .promptSupport {
+  padding: 0;
+  margin: 0;
+  max-width: var(--booklet-measure);
+  border: 0;
+  border-inline-start: 3px solid #7896b9;
+  border-radius: 0;
+  background: #f5f8fc;
+  box-shadow: none;
+}
+.bookletDirections .promptSupport .supportQuote {
+  margin: 0;
+  padding: 0.8rem 1rem 0.35rem;
+  border: 0;
+  background: transparent;
+}
+.bookletDirections .promptSupport figcaption {
+  padding: 0.35rem 1rem 0.75rem;
+  border: 0;
+}
+.bookletRules {
+  margin: 0;
+  max-width: var(--booklet-measure);
+  padding-inline-start: 1.6rem;
+  list-style-position: outside;
+}
+.bookletRules > li {
+  margin: 0;
+  padding-inline-start: 0.15rem;
+}
+.bookletRules > li + li {
+  margin-block-start: 0.4em;
+}
+.bookletRules > li::marker {
+  font-weight: 700;
+  color: #234c7a;
+}
+.bookletRules .material > .paragraph {
+  margin: 0;
+  text-indent: 0;
+}
+.bookletDirections .material > .excerpt {
+  max-inline-size: var(--booklet-measure);
+  margin: 0;
+  border: 0;
+  border-inline-start: 3px solid #7896b9;
+  border-radius: 0;
+  background: #f5f8fc;
+  box-shadow: none;
+}
+.bookletDirections .material > .excerpt > blockquote {
+  padding: 0.72rem 1rem 0.3rem;
+  background: transparent;
+}
+.bookletDirections .material > .excerpt > figcaption {
+  padding: 0.35rem 1rem 0.7rem;
+  border: 0;
+  background: transparent;
+}
+
+.bookletRules > li::marker {
+  content: attr(data-marker) " ";
+}

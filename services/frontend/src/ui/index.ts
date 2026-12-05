@@ -1,2 +1,7 @@
-export { Icon, type IconName, Shell } from "./shell";
-export { Button, type ButtonProps, Page, type PageProps, Section } from "./styles";
+export * from "./actions";
+export * from "./confirmation";
+export * from "./feedback";
+export * from "./layout";
+export * from "./metadata";
+export * from "./navigation";
+export * from "./symbols";

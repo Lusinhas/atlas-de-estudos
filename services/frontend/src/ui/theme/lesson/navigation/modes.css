@@ -1,0 +1,38 @@
+.modeRail,
+.modeRail .tabMark {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+.modeRail {
+  position: relative;
+}
+.modeRail[data-painted] .tabInk {
+  display: block;
+  filter: drop-shadow(0 2px 0 #193464);
+}
+.modeRail .tabMark {
+  background: #28498e;
+  clip-path: inset(
+    var(--tab-top) var(--tab-end) var(--tab-bottom) var(--tab-start) round 7px
+  );
+}
+.lessonModes .tabMark .modeMirror {
+  background: transparent;
+  color: white;
+}
+.lessonModes .modeRail[data-painted] a[aria-current] {
+  color: #304a71;
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+@media (forced-colors: active) {
+  .modeRail[data-painted] .tabInk {
+    display: none;
+  }
+  .lessonModes .modeRail[data-painted] a[aria-current] {
+    color: HighlightText;
+    background: Highlight;
+  }
+}

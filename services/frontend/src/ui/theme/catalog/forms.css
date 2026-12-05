@@ -1,0 +1,125 @@
+.finder {
+  display: flex;
+  gap: 12px;
+  align-items: end;
+  flex-wrap: wrap;
+  background: #d7e6ff;
+  border: var(--edge);
+  border-radius: 14px;
+  padding: clamp(16px, 2vw, 24px);
+  box-shadow: 2px 4px 0 #879dc8;
+}
+.field {
+  display: grid;
+  gap: 0.43rem;
+  font-size: 0.89rem;
+  font-weight: 720;
+  text-align: left;
+  flex: 1 1 145px;
+}
+.field:has(input[type="search"]) {
+  flex-grow: 3;
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  font-weight: 460;
+}
+.disclosure {
+  background: #f8fbff;
+  border: var(--edge);
+  border-radius: 12px;
+  box-shadow: 2px 3px 0 #889cc3;
+  overflow: clip;
+}
+.finder > .disclosure,
+.finder > .grid {
+  flex: 1 0 100%;
+}
+.clientFields {
+  min-inline-size: 0;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.disclosure summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 54px;
+  padding: 0.82rem 1.05rem;
+  list-style: none;
+  background: #e0ebff;
+  font-weight: 740;
+}
+.disclosure summary::-webkit-details-marker {
+  display: none;
+}
+.disclosure summary:focus-visible {
+  outline-offset: -4px;
+}
+.disclosure[open] summary {
+  background: #cbdfff;
+  border-bottom: 1px solid #9db1d1;
+}
+.answer {
+  padding: 1rem 1.1rem;
+}
+.answer p + p {
+  margin-top: 0.8rem;
+}
+.choice {
+  display: flex;
+  align-items: baseline;
+  gap: 0.65rem;
+  background: #f5f8ff;
+  border: 1.5px solid #9aacca;
+  padding: 0.85rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.choice:has(input:checked) {
+  background: #dce8ff;
+  border-color: var(--blue);
+}
+.choices {
+  display: grid;
+  gap: 0.55rem;
+  padding: 0.9rem;
+  min-width: 0;
+  border: 1px solid var(--muted-line);
+  border-radius: 12px;
+}
+.choices legend {
+  font-weight: 730;
+}
+
+.foldIcon {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  inline-size: 1em;
+  block-size: 1em;
+  color: inherit;
+}
+[aria-expanded="true"] > .foldIcon svg,
+details[open]:not([data-folding="closing"]) > summary > .foldIcon svg {
+  transform: rotate(180deg);
+}
+.disclosure > summary:focus-visible {
+  outline: 2px solid #4569ae;
+  outline-offset: -3px;
+  border-radius: 9px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .foldIcon svg {
+    transition: transform 190ms var(--ease);
+  }
+}
+
+.disclosure.courseGroup {
+  border: 1px solid #afc0da;
+  box-shadow: var(--panel-shadow);
+}

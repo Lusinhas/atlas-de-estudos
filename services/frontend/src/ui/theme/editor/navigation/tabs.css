@@ -1,0 +1,45 @@
+.deskTabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 0.38rem;
+}
+.deskTabs a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.36rem;
+  padding: 0.48rem 0.7rem;
+  min-height: 40px;
+  background: #fff;
+  color: #38577f;
+  border: 1px solid #afc3e0;
+  border-radius: 8px;
+  text-decoration: none;
+  font: 590 0.87rem / 1.32 var(--text);
+}
+.deskTabs .deskIcon {
+  display: inline-flex;
+  width: auto;
+  height: auto;
+  color: inherit;
+  background: transparent;
+}
+.deskTabs a:focus-visible {
+  outline: 2px solid #315daf;
+  outline-offset: 2px;
+}
+.deskTabs a[aria-current] {
+  color: #fff;
+  background: #294990;
+  border-color: #233e7a;
+  --relief-color: #172f67;
+}
+.deskTabs a:hover:not([aria-current]) {
+  background: #edf4ff;
+  border-color: #7192c0;
+}
+.deskIdentity {
+  max-width: 32rem;
+  margin-block-end: 1rem;
+}
