@@ -7,7 +7,9 @@ type Props = Pick<ReturnType<typeof useDownloads>, "cached" | "saved" | "task">;
 export function Saved({ cached, saved, task }: Props) {
   return (
     <section className="panel">
-      <h2>Neste aparelho</h2>
+      <header className="nb-section">
+        <h2>Neste aparelho</h2>
+      </header>
       {saved.value === null && (
         <p role="status">Consultando os arquivos deste aparelho…</p>
       )}

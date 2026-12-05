@@ -7,8 +7,7 @@
 .notebook .hero-image img {
   height: 212px;
 }
-.notebook .nb-section h2,
-.notebook .nb-downloads h2 {
+.notebook .nb-section h2 {
   color: #203652;
   font-size: clamp(26.4px, 2.55vw, 36.72px);
   font-weight: 730;
@@ -39,6 +38,9 @@
   font-size: clamp(21.6px, 2.6vw, 28.8px);
   font-weight: 720;
   line-height: 1.15;
+}
+.notebook .panel.nb-review {
+  justify-items: stretch;
 }
 .notebook .panel[aria-label] > p {
   margin: 0;

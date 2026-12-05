@@ -27,7 +27,7 @@ export function Calendar() {
 
   return (
     <>
-      <section className="panel" aria-label="Praticar o que está na hora">
+      <section className="panel nb-review" aria-label="Praticar o que está na hora">
         <h2>Praticar o que está na hora</h2>
         <p role={queried ? "status" : undefined}>
           {queried && !due.length

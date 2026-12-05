@@ -35,7 +35,9 @@ export function Offline({ initial }: { initial: Choice[] | null }) {
       <div className="nb-columns nb-downloads">
         <Saved cached={cached} saved={saved} task={task} />
         <section className="panel">
-          <h2>Baixar um conjunto</h2>
+          <header className="nb-section">
+            <h2>Baixar um conjunto</h2>
+          </header>
           {choices === null ? (
             <>
               <p role="status">Não foi possível consultar o catálogo de conjuntos.</p>
