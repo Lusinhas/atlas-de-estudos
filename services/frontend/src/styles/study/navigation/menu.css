@@ -29,10 +29,11 @@
   font-size: 19.2px;
 }
 .st-contents {
+  --st-contents-width: min(384px, calc(100vw - 48px));
   position: fixed;
   margin: 0;
   inset: auto;
-  width: min(384px, calc(100vw - 48px));
+  width: var(--st-contents-width);
   max-height: min(432px, 56dvh);
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -57,7 +58,7 @@
   @media (max-width: 720px) {
     .st-contents {
       right: auto;
-      left: anchor(left);
+      left: clamp(12px, anchor(left), calc(100vw - var(--st-contents-width) - 12px));
     }
   }
 }
@@ -100,8 +101,8 @@
   .st-options {
     padding-top: 8px;
     border-top: 1px solid #d0ddec;
-    justify-content: center;
-    gap: 12px;
+    justify-content: space-between;
+    gap: 8.8px;
   }
 }
 .st-options button[aria-pressed="true"] {
@@ -111,7 +112,7 @@
 @media (max-width: 720px) {
   .st-options > div {
     padding-left: 0;
-    margin: 0;
+    margin-left: auto;
     border: 0;
   }
 }
