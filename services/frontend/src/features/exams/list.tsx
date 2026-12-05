@@ -51,14 +51,18 @@ export function Exams({
           placeholder="Todos os anos"
           initial={url.searchParams.get("anos")}
         />
-        <button type="submit" className="pr-button primary">
-          Procurar provas
-        </button>
-        {url.search && (
-          <a href="/provas" className="pr-button">
+        <div className="pr-actions">
+          <button type="submit" className="pr-button primary">
+            Procurar provas
+          </button>
+          <a
+            href="/provas"
+            className="pr-button"
+            data-clear={url.search ? "active" : "empty"}
+          >
             Limpar filtros
           </a>
-        )}
+        </div>
       </form>
       <SectionTitle>{formatCount(listing.total)} cadernos</SectionTitle>
       <ul aria-label="Cadernos de prova" className="pr-list">

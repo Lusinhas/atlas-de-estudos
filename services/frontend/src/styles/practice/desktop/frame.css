@@ -28,6 +28,9 @@
   .practice .pr-fields label {
     flex: 1 1 0;
   }
+  .practice .pr-boards + .pr-fields label {
+    flex: 1 1 145px;
+  }
   .practice .pr-fields label:has(input[type="search"]) {
     flex: 1.84 1 0;
   }
@@ -36,7 +39,7 @@
     grid-template-columns: 2fr 1fr 1fr;
   }
   .practice .pr-boards + .pr-fields label:has(input[type="search"]) {
-    flex-grow: 2.09;
+    flex: 3 1 145px;
   }
   .practice .pr-fields input,
   .practice .pr-fields select {

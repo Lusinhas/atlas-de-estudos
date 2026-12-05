@@ -20,6 +20,12 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
     await expect(empty).toContainText("Nenhuma banca no acervo");
     await expect(empty.getByRole("navigation")).toHaveCount(0);
     const none = await panelLayout(empty);
+    const clear = page.getByRole("link", { name: "Limpar filtros" });
+    await expect(clear).toBeHidden();
+    await page.getByRole("searchbox", { name: "Pesquisar" }).fill("Fuvest");
+    await expect(clear).toBeVisible();
+    await clear.click();
+    await expect(clear).toBeHidden();
 
     await insert.bind("local", "BL").run();
     archive.search = "anos=2025&busca=vestibular&pagina=2";
