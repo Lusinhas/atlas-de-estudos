@@ -9,17 +9,23 @@ export function layout(
   path: string,
   issues: string[],
   needsIndex: (path: string) => boolean = () => true,
+  depth = 0,
 ): boolean {
   const entries = readdirSync(path, { withFileTypes: true });
   const modules = entries.filter((entry) => entry.isFile() && source.test(entry.name));
   const code = modules.filter((entry) => !indexes.test(entry.name));
   const children = entries.filter(
     (entry) =>
-      entry.isDirectory() && layout(resolve(path, entry.name), issues, needsIndex),
+      entry.isDirectory() &&
+      layout(resolve(path, entry.name), issues, needsIndex, depth + 1),
   );
 
   if (!modules.length && !children.length) {
     return false;
+  }
+
+  if (depth === 3 && children.length) {
+    issues.push(`${path} ultrapassa três níveis com módulos nos subdiretórios.`);
   }
 
   if (needsIndex(path) && !modules.some((entry) => indexes.test(entry.name))) {
