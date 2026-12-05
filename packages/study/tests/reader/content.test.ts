@@ -48,3 +48,26 @@ test("preserva coeficientes e resto durante a divisão sintética", async () => 
   expect(syntheticDivision([2, -3, -8, 12], 2)).toEqual([2, 1, -6, 0]);
   expect(syntheticDivision([1, 0, 0], -2)).toEqual([1, -2, 4]);
 });
+
+test("abre uma publicação sem suplemento e preserva seu resumo", async () => {
+  const { createElement } = await import("react");
+  const { renderToStaticMarkup } = await import("react-dom/server");
+  const { Page } = await import("../../src/routing");
+  const lesson = {
+    id: "id",
+    title: "Períodos",
+    slug: "ingles--periodos",
+    urlSlug: "periodos",
+    course: { slug: "ingles", title: "Inglês" },
+    content: [],
+    excerpt: "Uma frase em inglês.",
+  };
+  const page = renderToStaticMarkup(
+    createElement(Page, {
+      url: "https://atlas.test/aulas/ingles/periodos",
+      data: { lesson, study: null },
+    }),
+  );
+  expect(page).toContain("Uma frase em inglês.");
+  expect(page).toContain("A leitura completa desta aula ainda não está disponível.");
+});

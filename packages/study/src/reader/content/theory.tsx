@@ -17,6 +17,13 @@ export function Theory({ data }: { data: Reading }) {
     <>
       <article className="st-paper st-prose">
         {strategy && <h2>Como aplicar</h2>}
+        {!chapters.length && (
+          <>
+            <h2>Leitura da aula</h2>
+            <RichText value={lesson.excerpt} />
+            <p>A leitura completa desta aula ainda não está disponível.</p>
+          </>
+        )}
         {chapters.map((c, i) => (
           <section key={c.id} id={c.id}>
             {i === 0 && !strategy ? <h2>{c.title}</h2> : <h3>{c.title}</h3>}

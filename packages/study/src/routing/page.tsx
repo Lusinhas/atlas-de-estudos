@@ -24,7 +24,8 @@ function Content({ url, data }: { url: URL; data: unknown }) {
     );
   }
   if ("lesson" in data) {
-    const reading = data as Reading;
+    const response = data as Reading;
+    const reading = { ...response, study: response.study ?? {} };
     return (
       <Guard course={reading.lesson.course?.slug ?? ""} lesson={reading.lesson.slug}>
         <Reader url={url} data={reading} />
