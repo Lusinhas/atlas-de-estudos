@@ -25,13 +25,23 @@ export async function download(page: Page) {
   await page.route(`/api/offline/${id}`, (route) => route.fulfill({ json: data }));
 
   await page.goto("/caderno/sem-rede");
-  await page.evaluate(
+  const estimate = await page.evaluate(
     async ({ id, url }) => {
       const { prepareOffline, saveOffline } = await import(url);
-      await saveOffline(await prepareOffline(id));
+      const shell = await fetch("/caderno/sem-rede/assets/shell.json");
+      const { cache, bytes } = await shell.json();
+      await caches.open(cache);
+
+      const plan = await prepareOffline(id);
+      await saveOffline(plan);
+
+      return { actual: plan.readerBytes, expected: bytes };
     },
     { id, url: browserModule },
   );
+  expect(estimate.expected).toBeGreaterThan(0);
+  expect(estimate.actual).toBe(estimate.expected);
+
   const active = await page.evaluate(
     async () => (await navigator.serviceWorker.ready).active?.scriptURL,
   );

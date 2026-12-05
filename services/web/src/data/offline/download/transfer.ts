@@ -15,17 +15,7 @@ export async function saveOffline(plan: OfflinePlan) {
         signal: controller.signal,
       });
 
-      if (!response.ok || !response.headers.get("Content-Type")?.startsWith("image/")) {
-        throw new Error("Uma figura não pôde ser baixada. Tente novamente.");
-      }
-
-      const blob = await response.blob();
-
-      if (blob.size !== asset.bytes) {
-        throw new Error("Uma figura mudou de tamanho. Atualize o conjunto da aula.");
-      }
-
-      figures.set(asset.id, blob);
+      figures.set(asset.id, await readFigure(response, asset.bytes));
     }
   }
 
@@ -39,4 +29,35 @@ export async function saveOffline(plan: OfflinePlan) {
   }
 
   await savePacket(plan, figures);
+}
+
+export async function readFigure(response: Response, expectedBytes: number) {
+  const type = response.headers.get("Content-Type");
+
+  if (!response.ok || !type?.startsWith("image/")) {
+    throw new Error("Uma figura não pôde ser baixada. Tente novamente.");
+  }
+
+  const changed = "Uma figura mudou de tamanho. Atualize o conjunto da aula.";
+  let bytes = 0;
+  const body = response.body?.pipeThrough(
+    new TransformStream<Uint8Array, Uint8Array>({
+      transform(chunk, stream) {
+        bytes += chunk.byteLength;
+
+        if (bytes > expectedBytes) {
+          throw new Error(changed);
+        }
+
+        stream.enqueue(chunk);
+      },
+    }),
+  );
+  const blob = await new Response(body, { headers: { "Content-Type": type } }).blob();
+
+  if (bytes !== expectedBytes) {
+    throw new Error(changed);
+  }
+
+  return blob.type ? blob : blob.slice(0, bytes, type);
 }

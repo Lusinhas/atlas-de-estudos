@@ -14,8 +14,7 @@ export function Reading({ id }: { id: string }) {
     let alive = true;
     const current = loadPacket(id);
 
-    async function check() {
-      const ticket = ++revision;
+    async function check(ticket: number) {
       const item = await current;
       const course = item?.lesson.lesson.course.slug;
       const active = course && (await readSurprise(course));
@@ -35,15 +34,20 @@ export function Reading({ id }: { id: string }) {
       );
     }
 
-    const update = () =>
-      void check().catch(() => {
-        if (alive) {
+    function update() {
+      const ticket = ++revision;
+
+      void check(ticket).catch(() => {
+        if (alive && ticket === revision) {
+          setGate("");
           setPacket(undefined);
           setNotice(
             "Não foi possível abrir os dados locais. Recarregue para tentar novamente.",
           );
         }
       });
+    }
+
     const stop = notebook.listen(update);
     update();
 
