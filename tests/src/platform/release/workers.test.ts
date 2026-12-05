@@ -8,6 +8,7 @@ const settings = {
   ATLAS_D1_ID: "41000000-0000-4000-8000-000000000001",
   ATLAS_R2_BUCKET: "test-media",
   WEB_DOMAIN: "https://atlas.example.org",
+  ATLAS_MONITORING: "0",
 };
 const previous = Object.fromEntries(
   Object.keys(settings).map((key) => [key, Bun.env[key]]),
@@ -62,6 +63,8 @@ test("publica o backend antes do frontend e preserva os bindings da instalação
     expect([command, flag, ...extra]).toEqual(["deploy", "--config"]);
     const config = await Bun.file(path).json();
     names.push(config.name);
+    expect(config.vars.ATLAS_MONITORING).toBe("0");
+    expect(config.observability.logs.enabled).toBe(false);
 
     if (config.name === settings.ATLAS_BACKEND_WORKER) {
       expect(config.keep_vars).toBe(true);
@@ -75,6 +78,33 @@ test("publica o backend antes do frontend e preserva os bindings da instalação
       ]);
     }
   });
+
+  expect(names).toEqual([
+    settings.ATLAS_BACKEND_WORKER,
+    settings.ATLAS_FRONTEND_WORKER,
+  ]);
+});
+
+test("ativa somente os logs solicitados nos dois Workers de produção", async () => {
+  Bun.env.ATLAS_MONITORING = "1";
+  const names: string[] = [];
+
+  try {
+    await release("plan", async ([, , path]) => {
+      const config = await Bun.file(path).json();
+      expect(config.vars.ATLAS_MONITORING).toBe("1");
+      expect(config.observability).toEqual({
+        enabled: true,
+        redact_query_string: true,
+        issues: { enabled: false },
+        logs: { enabled: true, invocation_logs: false, persist: true },
+        traces: { enabled: false },
+      });
+      names.push(config.name);
+    });
+  } finally {
+    Bun.env.ATLAS_MONITORING = "0";
+  }
 
   expect(names).toEqual([
     settings.ATLAS_BACKEND_WORKER,

@@ -50,6 +50,7 @@ jobs:
           ATLAS_D1_ID: ${{ vars.ATLAS_D1_ID }}
           ATLAS_R2_BUCKET: ${{ vars.ATLAS_R2_BUCKET }}
           WEB_DOMAIN: ${{ vars.WEB_DOMAIN }}
+          ATLAS_MONITORING: ${{ vars.ATLAS_MONITORING }}
         run: |
           : "${CLOUDFLARE_ACCOUNT_ID:?Configure CLOUDFLARE_ACCOUNT_ID no GitHub.}"
           : "${CLOUDFLARE_API_TOKEN:?Configure CLOUDFLARE_API_TOKEN no GitHub.}"

@@ -1,12 +1,14 @@
 import { unlink } from "node:fs/promises";
 
 import { wrangler } from "./command";
+import { monitoring } from "./monitoring";
 import { target } from "./options";
 
 type Operation = "plan" | "deploy" | "migrate-remote";
 
 export async function release(action: Operation, execute = wrangler) {
   const setup = target();
+  const { flag, observability } = monitoring();
   const cleanup: string[] = [];
 
   try {
@@ -15,7 +17,11 @@ export async function release(action: Operation, execute = wrangler) {
       {
         name: setup.backend,
         keep_vars: true,
-        vars: setup.origin ? { WEB_ORIGIN: setup.origin } : {},
+        vars: {
+          ATLAS_MONITORING: flag,
+          ...(setup.origin && { WEB_ORIGIN: setup.origin }),
+        },
+        observability,
         d1_databases: [
           { binding: "DB", database_id: setup.database, migrations_dir: "migrations" },
         ],
@@ -43,6 +49,8 @@ export async function release(action: Operation, execute = wrangler) {
       {
         name: setup.frontend,
         workers_dev: true,
+        vars: { ATLAS_MONITORING: flag },
+        observability,
         services: [{ binding: "API", service: setup.backend }],
       },
       cleanup,

@@ -2,6 +2,7 @@ import { basename, dirname, join } from "node:path";
 
 import type { V4ModuleDefinition, V4WorkerOptions } from "miniflare";
 
+import { monitoring } from "../release/monitoring";
 import { configFor } from "./config";
 
 async function modules(path: string, wasm: boolean) {
@@ -31,6 +32,7 @@ export async function worker(name: "backend" | "frontend") {
     compatibilityDate: value.compatibility_date,
     compatibilityFlags: value.compatibility_flags || [],
     modulesRoot: dirname(file),
+    bindings: { ATLAS_MONITORING: monitoring().flag },
     modules: await modules(file, name === "backend"),
   };
 
