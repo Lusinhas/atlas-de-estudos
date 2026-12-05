@@ -50,8 +50,10 @@ export function usePacket(id: string) {
             url: URL.createObjectURL(blob),
             expandable: bitmap.has(blob.type),
           };
+
           urls.set(asset.id, image);
           urls.set(asset.url, image);
+
           if (asset.key) {
             urls.set(asset.key, image);
           }

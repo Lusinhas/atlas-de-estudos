@@ -35,6 +35,7 @@ async fn save(env: Env, req: Request, target: Option<String>) -> Result<Response
     let (id, previous) = match target {
         Some(id) => {
             identifier(&id)?;
+
             let previous = read::detail(&db, section, &id).await?;
             (id, Some(previous))
         }
@@ -54,6 +55,7 @@ async fn save(env: Env, req: Request, target: Option<String>) -> Result<Response
         ("create", 201)
     };
     let mut batch = statements::prepare(&db, section, &id, &data, previous.as_ref())?;
+
     batch.push(admin.audit(&db, action, section.name, &id)?);
     db.commit(batch).await?;
 

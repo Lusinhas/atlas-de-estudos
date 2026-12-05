@@ -33,8 +33,10 @@ export function Material({ value, images }: { value: unknown; images: Gallery })
 
 export function unplaced(assets: Asset[], content: unknown[]) {
   const used = new Set<string>();
+
   for (const block of content.flat()) {
     const asset = embedded(block);
+
     if (asset) {
       used.add(asset.key ?? asset.id ?? asset.url);
     }

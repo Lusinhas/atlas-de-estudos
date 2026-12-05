@@ -63,6 +63,7 @@ fn question_previews_use_four_readable_fragments_or_the_question_number() -> Res
         { "type": "list", "items": ["C", "D"] },
         { "type": "paragraph", "text": "E" }
     ]);
+
     db.execute("UPDATE questions SET statement=?", [blocks.to_string()])?;
 
     assert_eq!(preview()?, "Escala A B C D");

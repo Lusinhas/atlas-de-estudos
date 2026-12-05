@@ -31,6 +31,7 @@ export function passages(blocks: Block[]) {
   }
 
   finish();
+
   return result;
 }
 

@@ -40,6 +40,7 @@ export async function trackModules(outputs: Bun.BuildArtifact[]) {
 
 async function record(modules: string) {
   const temporary = `${ledger}.${crypto.randomUUID()}.tmp`;
+
   await Bun.write(temporary, modules);
   await rename(temporary, ledger);
 }

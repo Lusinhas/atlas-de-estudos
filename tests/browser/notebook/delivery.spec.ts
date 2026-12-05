@@ -7,8 +7,10 @@ test("o leitor carrega os módulos em uma nova aba sem conexão", async ({
 }) => {
   const url = `/caderno/sem-rede/leitor.html?aula=${lesson}`;
   await page.goto(url);
+
   const prepared = await page.evaluate(async (id) => {
     await navigator.serviceWorker.register("/sw.js", { scope: "/caderno/sem-rede/" });
+
     const { active } = await navigator.serviceWorker.ready;
     const replies = new MessageChannel();
 

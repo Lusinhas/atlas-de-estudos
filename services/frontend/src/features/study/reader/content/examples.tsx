@@ -24,6 +24,7 @@ export function Examples({ data }: Props) {
     const seen = order.length ? order : [0];
     let pool = choices.map((_, i) => i).filter((i) => !seen.includes(i));
     const nextCycle = !pool.length;
+
     if (nextCycle) {
       pool = choices.map((_, i) => i).filter((i) => i !== index);
     }
@@ -33,6 +34,7 @@ export function Examples({ data }: Props) {
   }
 
   const chapters = partition(lesson.content ?? []).examples;
+
   return (
     <>
       {choices[index] && (

@@ -6,10 +6,12 @@ use super::super::fixture::catalog;
 #[test]
 fn question_filters_use_exam_phases_and_keep_booklet_days_on_cards() -> Result<()> {
     let db = catalog()?;
+
     db.execute(
         "UPDATE exams SET phase='2ª fase',booklet='1º dia' WHERE id='main'",
         [],
     )?;
+
     let (label, card): (String, String) = db.query_row(
         "SELECT e.label,q.\"@exam\" ->> '$.phase' FROM atlas_question q
          JOIN atlas_exam_phase e ON e.id=q._exam",
@@ -35,6 +37,7 @@ fn direct_question_links_accept_alternate_and_unlisted_phase_names() -> Result<(
         ("Vestibular Indígena", None),
     ] {
         db.execute("UPDATE exams SET phase=? WHERE id='main'", [phase])?;
+
         let actual: Option<String> = db.query_row(
             "SELECT label FROM atlas_exam_phase WHERE id='main'",
             [],

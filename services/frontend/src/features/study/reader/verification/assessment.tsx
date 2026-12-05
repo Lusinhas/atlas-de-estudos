@@ -14,6 +14,7 @@ export function Assessment({
 }) {
   const state = useQuiz(id, progress);
   const { quiz, score, error, busy, start } = state;
+
   return (
     <section id="verificacao" className="st-assessment st-box">
       <header>

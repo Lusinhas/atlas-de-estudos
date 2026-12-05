@@ -17,6 +17,7 @@ export function partition(blocks: Block[], figureCaption?: string) {
   let group = 0;
   let parent = theory;
   const activities = new Map<string, Chapter>();
+
   theory.push(chapter);
 
   for (const [i, block] of blocks.entries()) {
@@ -39,12 +40,15 @@ export function partition(blocks: Block[], figureCaption?: string) {
       const mark = block.activity;
       const key = mark.appendTo ?? mark.id;
       let activity = activities.get(key);
+
       if (!activity) {
         activity = { id: key, title: mark.title ?? chapter.title, blocks: [] };
         activities.set(key, activity);
         (mark.kind === "exercise" ? exercises : examples).push(activity);
       }
+
       activity.blocks.push(block);
+
       if (!block.retain) {
         continue;
       }
@@ -60,6 +64,7 @@ export function partition(blocks: Block[], figureCaption?: string) {
           : level > 3
             ? parent
             : theory;
+
       if (level <= 3) {
         parent = lane;
       }
@@ -81,6 +86,7 @@ export function partition(blocks: Block[], figureCaption?: string) {
       !chapter.blocks.some((b) => b.role === "question")
     ) {
       const task = { id: `questao-${i}`, title: chapter.title, blocks: [block] };
+
       exercises.push(task);
       chapter = task;
       active = exercises;

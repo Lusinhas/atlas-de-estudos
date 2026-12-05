@@ -22,6 +22,7 @@ export function Offline({ initial }: { initial: Choice[] | null }) {
 
   async function retry() {
     setRetrying(true);
+
     const { items } = await readCatalog(() => fetch("/api/offline"));
 
     setChoices(items);

@@ -14,6 +14,7 @@ test("o caderno conserva uma anotação e permite encontrá-la e removê-la", as
   await page.goto(`/questoes/${question}`, { waitUntil: "commit" });
 
   const entry = page.getByRole("textbox", { name: "Anotação sobre a questão" });
+
   await expect(entry).toHaveJSProperty("readOnly", true);
   hydration.resolve();
 

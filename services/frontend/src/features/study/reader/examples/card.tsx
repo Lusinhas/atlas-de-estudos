@@ -6,6 +6,7 @@ export function ExampleCard({ example }: { example: Example }) {
   const source = example.questionId
     ? `/questoes/${example.questionId}`
     : example.sourceUrl;
+
   return (
     <div className="st-examplebody st-change">
       {example.board && (

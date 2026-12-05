@@ -54,6 +54,7 @@ fn update(
     let sql = format!("UPDATE {} SET {assignments} WHERE id=?", section.table);
 
     let mut bindings: Vec<_> = values.into_values().collect();
+
     bindings.push(json!(id));
 
     db.sql(&sql, &bindings)

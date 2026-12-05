@@ -25,6 +25,7 @@ function entries(
 
   if (mode === "exemplos") {
     const links = [];
+
     if (availableExamples(study).length) {
       links.push({ id: "exemplo", title: "Exemplo adaptado de vestibular" });
     }
@@ -41,6 +42,7 @@ function entries(
   }
 
   const links = theory.map(({ id, title, level }) => ({ id, title, level }));
+
   if (study.fractionModel && theory.length) {
     links.splice(1, 0, {
       id: "representacao-fracoes",
@@ -78,6 +80,7 @@ export function Contents({ data, mode }: { data: Reading; mode: Mode }) {
   function position() {
     const bounds = trigger.current?.getBoundingClientRect();
     const panel = menu.current;
+
     if (bounds && panel) {
       const width = Math.min(384, innerWidth - 48);
       panel.style.left = `${Math.min(bounds.left, innerWidth - width - 12)}px`;

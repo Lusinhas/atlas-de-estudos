@@ -5,6 +5,7 @@ use super::super::fixture::catalog;
 #[test]
 fn shared_boards_include_the_owner_once_and_filter_empty_catalogs() -> Result<()> {
     let db = catalog()?;
+
     db.execute(
         "INSERT INTO institutions VALUES ('partner','partner','Partner','P','2026')",
         [],
@@ -14,6 +15,7 @@ fn shared_boards_include_the_owner_once_and_filter_empty_catalogs() -> Result<()
         WHERE id='main'",
         [],
     )?;
+
     let count = |table: &str| {
         db.query_row(&format!("SELECT count(*) FROM {table}"), [], |row| {
             row.get::<_, i64>(0)
@@ -38,6 +40,7 @@ fn only_a_matching_pair_projects_questions_in_both_editions() -> Result<()> {
     let paper = "https://www.comvest.unicamp.br/vest2026/F1/f12026Q_X.pdf";
     let key =
         "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/Q_X-gabarito.pdf";
+
     db.execute("UPDATE institutions SET slug='unicamp'", [])?;
     db.execute(
         "UPDATE exams SET source_url=?,answer_url=?,booklet='caderno Q/X',
