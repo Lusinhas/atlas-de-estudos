@@ -68,8 +68,13 @@
   background-repeat: no-repeat;
 }
 .notebook .nb-columns select {
-  min-height: 2.8rem;
-  padding-right: 2.4rem;
+  padding-right: 2.7rem;
+  background-position: right 0.9rem center;
+}
+.notebook .nb-columns select:focus-visible {
+  border-color: #456bc0;
+  outline: 2px solid #aac4f1;
+  outline-offset: 1px;
 }
 .notebook .button.primary {
   color: white;

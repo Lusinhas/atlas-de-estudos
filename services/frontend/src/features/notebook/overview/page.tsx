@@ -20,12 +20,10 @@ export function Book({ manual }: { manual: boolean }) {
     <>
       <nav className="actions nb-tools" aria-label="Ferramentas do caderno">
         <ButtonLink href="/caderno/revisao">
-          <Icon name="history" size={16} />
-          Revisão espaçada
+          <Icon name="history" size={17} /> Revisão espaçada
         </ButtonLink>
         <ButtonLink href="/caderno/sem-rede">
-          <Icon name="download" size={16} />
-          Estudar sem rede
+          <Icon name="download" size={17} /> Estudar sem rede
         </ButtonLink>
         {errors && <ButtonLink href="/caderno/erros">Caderno de erros</ButtonLink>}
       </nav>
