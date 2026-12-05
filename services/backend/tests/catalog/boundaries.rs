@@ -1,3 +1,4 @@
+use atlas_api::features::writing::works::Collection;
 use atlas_api::{features::media::range::interval, platform::http::params::Params};
 
 #[test]
@@ -47,8 +48,6 @@ fn pagination_rejects_values_outside_its_contract() {
 
 #[test]
 fn writing_lists_bind_each_selected_year_and_institution() {
-    use atlas_api::features::writing::works::Collection;
-
     let query = Params::new(Some("institutions=unicamp&years=2023&years=2024"));
 
     for collection in [Collection::Essays, Collection::Models] {

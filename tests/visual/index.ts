@@ -49,6 +49,10 @@ try {
         ),
       );
 
+      if (states[0].heading.join(" ") !== states[1].heading.join(" ")) {
+        issues.push("o título da candidata difere do título da referência");
+      }
+
       if (issues.length) {
         console.error(`${device} ${path}: ${issues.join(", ")}`);
         process.exitCode = 1;

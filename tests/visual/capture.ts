@@ -1,5 +1,8 @@
 import type { Browser, BrowserContext } from "@playwright/test";
 
+const pending =
+  /^(?:Carregando (?:o |a )?(?:acervo|conteúdo|aula|curso)|Consultando o estado desta disciplina no caderno)/i;
+
 export async function session(
   browser: Browser,
   viewport: { width: number; height: number },
@@ -59,20 +62,15 @@ export async function photograph(
       () => true,
       () => false,
     );
-    await page
-      .waitForFunction(
-        () => {
-          const content = document.querySelector("main")?.textContent ?? "";
+    const main = page.getByRole("main");
+    await main.locator("h1").first().waitFor({ state: "visible" });
 
-          return (
-            !!content.trim() &&
-            !/carregando (?:o |a )?(?:acervo|conteúdo|aula|curso)/i.test(content)
-          );
-        },
-        undefined,
-        { timeout: 10_000 },
-      )
-      .catch(() => undefined);
+    const loading = main.getByText(pending).filter({ visible: true });
+    await loading
+      .first()
+      .waitFor({ state: "hidden", timeout: 10_000 })
+      .catch(() => {});
+
     await page.evaluate(async (ratio) => {
       await document.fonts.ready;
 
@@ -102,11 +100,8 @@ export async function photograph(
     return {
       status: response?.status(),
       networkIdle: idle,
-      loading: await page
-        .locator("main")
-        .getByText(/^Carregando/i)
-        .allTextContents(),
-      heading: await page.getByRole("main").locator("h1").allTextContents(),
+      loading: await loading.allTextContents(),
+      heading: await main.locator("h1").allTextContents(),
       overflow: await page.evaluate(
         () => document.documentElement.scrollWidth > innerWidth + 1,
       ),
