@@ -4,13 +4,11 @@ export function Action({
   label,
   perform,
   onBusy,
-  afterSubmit,
   children,
 }: {
   label: string;
   perform: (data: FormData, signal: AbortSignal) => Promise<void>;
   onBusy?: (busy: boolean) => void;
-  afterSubmit?: ReactNode;
   children?: ReactNode;
 }) {
   const active = useRef<AbortController | null>(null);
@@ -61,7 +59,6 @@ export function Action({
       <button type="submit" className="button primary" disabled={!ready || busy}>
         {busy ? "Aguarde…" : label}
       </button>
-      {afterSubmit}
     </form>
   );
 }

@@ -20,15 +20,6 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
       )}
       <Action
         label="Entrar"
-        afterSubmit={
-          <div className="login-options">
-            <label>
-              <input name="rememberMe" type="checkbox" />
-              Lembrar de mim
-            </label>
-            <a href="/?conta=recuperar">Esqueci minha senha</a>
-          </div>
-        }
         perform={async (form) => {
           const next = await submit<StudentSession>("login", {
             email: form.get("email"),
@@ -43,6 +34,13 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
         }}
       >
         <Credentials />
+        <div className="login-options">
+          <label>
+            <input name="rememberMe" type="checkbox" />
+            Lembrar de mim
+          </label>
+          <a href="/?conta=recuperar">Esqueci minha senha</a>
+        </div>
       </Action>
       {state.registrationOpen && (
         <a href={state.accessRequired ? "/?conta=cadastro" : "/cadastro"}>
