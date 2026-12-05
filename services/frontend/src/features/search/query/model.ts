@@ -4,6 +4,8 @@ import { type Item, type Result, result } from "./result";
 
 export type { Result } from "./result";
 
+export const pageLimit = 12;
+
 export const starters: Result[] = [
   {
     title: "Biblioteca de aulas",
@@ -49,7 +51,7 @@ export async function search(
 
   const data: Record<string, Item[]> = await response.json();
 
-  return ["lessons", "questions", "essays", "strategies"].flatMap((kind) =>
+  return ["lessons", "strategies", "questions", "essays"].flatMap((kind) =>
     (data[kind] ?? []).map((item) => result(kind, item)),
   );
 }

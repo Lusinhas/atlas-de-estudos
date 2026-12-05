@@ -1,5 +1,7 @@
 import type { Exam } from "~/features/practice/catalog/exams";
 
+import { excerpt } from "~/ui/text";
+
 const words: Record<string, string> = {
   linguagens: "Linguagens",
   humanas: "Ciências Humanas",
@@ -37,18 +39,5 @@ export function examLink(exam: Exam) {
 }
 
 export function snippet(text: string, limit = 185) {
-  const sentence = text.match(/^(.+?[.!?])(?:\s|$)/)?.[1];
-
-  if (sentence && sentence.length >= 60 && sentence.length <= limit) {
-    return sentence;
-  }
-
-  if (text.length <= limit) {
-    return text;
-  }
-
-  return `${text
-    .slice(0, limit)
-    .trimEnd()
-    .replace(/\s+\S*$/, "")}…`;
+  return excerpt(text, { limit, minimumSentence: 60 });
 }

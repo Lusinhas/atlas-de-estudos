@@ -33,7 +33,12 @@ const containers = new Set([
   "hr",
 ]);
 
-export function Prose({ text, compact = false }: { text: unknown; compact?: boolean }) {
+interface Props {
+  text: unknown;
+  compact?: boolean | "label";
+}
+
+export function Prose({ text, compact = false }: Props) {
   if (typeof text !== "string") {
     return null;
   }
@@ -48,8 +53,14 @@ export function Prose({ text, compact = false }: { text: unknown; compact?: bool
     <Markdown
       remarkPlugins={extensions}
       rehypePlugins={math}
-      allowElement={compact ? (element) => !containers.has(element.tagName) : undefined}
-      unwrapDisallowed={compact}
+      allowElement={(element) => {
+        if (compact === "label" && ["a", "img"].includes(element.tagName)) {
+          return false;
+        }
+
+        return !compact || !containers.has(element.tagName);
+      }}
+      unwrapDisallowed={Boolean(compact)}
     >
       {normalized}
     </Markdown>

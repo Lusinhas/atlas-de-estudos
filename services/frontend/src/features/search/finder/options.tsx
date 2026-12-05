@@ -1,4 +1,5 @@
 import type { Result } from "~/features/search/query/model";
+import { Prose } from "~/ui/content/prose";
 import { Icon } from "~/ui/elements";
 
 interface Options {
@@ -28,7 +29,13 @@ export function Options({ items, active, setActive, label, term }: Options) {
               <Icon name={item.icon} size={17} />
             </span>
             <span className="match">
-              <strong>{item.title}</strong>
+              <strong>
+                {item.icon === "question" ? (
+                  <Prose compact="label" text={item.title} />
+                ) : (
+                  item.title
+                )}
+              </strong>
               <small>{item.meta}</small>
             </span>
             <Icon name="arrow" size={15} />
