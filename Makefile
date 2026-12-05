@@ -14,20 +14,23 @@ export VISUAL_POSITION ?= top
 export VISUAL_SCREENS
 export WRANGLER_SEND_METRICS := false
 
-.PHONY: help install setup build build-frontend build-backend dev serve admin migrate \
-        check check-tree check-space check-origin check-rust check-ts test test-unit \
+.PHONY: help install install-bun install-worker setup build build-frontend build-backend dev serve admin migrate \
+        check check-tree check-space check-origin check-rust check-ts check-workflows test test-unit \
         test-http test-browser chromium visual audit plan deploy migrate-remote
 
 help: ## Listar todos os comandos disponíveis.
 	@awk -F ' ## ' '/^[a-z][a-z-]*:/ { sub(/:.*/, "", $$1); printf "  make %-16s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
 
-install: ## Instalar as dependências do Bun e as ferramentas Rust.
+install: install-bun install-worker ## Instalar as dependências do Bun e as ferramentas Rust.
+
+install-bun: ## Instalar as dependências JavaScript dos serviços, scripts e testes.
 	$(INSTALL) --cwd $(WEB) --frozen-lockfile
 	$(INSTALL) --cwd scripts --frozen-lockfile
 	$(INSTALL) --cwd tests --frozen-lockfile
-	cd $(API) && rustup target add $(TARGET)
-	cd $(API) && rustup component add rustfmt clippy
-	cd $(API) && cargo install --locked --version 0.9.0 worker-build
+
+install-worker: ## Instalar o compilador do Worker com a toolchain do backend.
+	cd $(API) && rustup toolchain install
+	cd $(API) && cargo install --locked --debug --version 0.9.0 worker-build
 
 setup: install migrate ## Instalar as dependências e preparar o banco local.
 
@@ -73,8 +76,13 @@ check-ts: ## Executar Biome e verificar os tipos com TypeScript.
 	cd $(WEB) && $(BUN) ./node_modules/typescript/bin/tsc --noEmit
 	cd tests && $(BUN) ./node_modules/typescript/bin/tsc --noEmit
 
-test: build test-unit ## Compilar e rodar as suítes de backend, frontend e navegador.
-	$(MAKE) test-http test-browser
+check-workflows: ## Validar os workflows do GitHub Actions com actionlint.
+	actionlint
+
+test: build ## Compilar e rodar as suítes de backend, frontend e navegador.
+	cd $(API) && cargo test --locked
+	cd $(WEB) && $(BUN) test ./tests
+	$(MAKE) test-browser
 
 test-unit: ## Testar domínio, migrações e componentes com Rust e Bun.
 	cd $(API) && cargo test --locked --lib --test catalog --test database
@@ -99,10 +107,10 @@ audit: ## Consultar os avisos de segurança das dependências.
 	$(BUN) audit --cwd scripts
 	$(BUN) audit --cwd tests
 
-plan: build ## Simular a publicação dos dois Workers.
+plan: $(if $(PREBUILT),,build) ## Simular a publicação dos dois Workers.
 	$(BUN) scripts/index.ts plan
 
-deploy: build ## Publicar os dois Workers no ambiente configurado.
+deploy: $(if $(PREBUILT),,build) ## Publicar os dois Workers no ambiente configurado.
 	$(BUN) scripts/index.ts deploy
 
 migrate-remote: ## Aplicar as migrações ao D1 remoto configurado.

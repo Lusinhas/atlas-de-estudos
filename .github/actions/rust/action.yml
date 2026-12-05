@@ -1,0 +1,12 @@
+name: Rust
+description: Prepara o compilador do backend e reaproveita dependências compiladas.
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      working-directory: services/backend
+      run: rustup toolchain install
+    - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0
+      with:
+        workspaces: services/backend
+        cache-bin: 'false'

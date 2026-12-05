@@ -6,6 +6,7 @@ const executablePath = Bun.env.ATLAS_CHROMIUM;
 
 export default defineConfig({
   testDir: "browser",
+  forbidOnly: Boolean(Bun.env.CI),
   workers: 2,
   use: {
     baseURL,
