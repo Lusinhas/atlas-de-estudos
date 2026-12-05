@@ -24,7 +24,7 @@ test("o caderno conserva uma anotação e permite encontrá-la e removê-la", as
     "href",
     `/questoes/${question}`,
   );
-  await reopened.getByLabel("Coleção").selectOption("review");
+  await reopened.getByRole("combobox", { name: "Coleção" }).selectOption("review");
 
   await expect(
     reopened.getByText("Nenhum registro corresponde à seleção."),
