@@ -24,7 +24,7 @@
 }
 .hint-reference {
   border-bottom: 1px solid #ccdaeb;
-  background: #e2edfc;
+  background: #e7f0fc;
   color: #20385d;
 }
 .editor .hint-reference h2 {
@@ -39,6 +39,10 @@
   font-weight: 700;
   font-family: inherit;
   font-size: 0.95rem;
+}
+.hint-reference .rich {
+  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+  line-height: 1.5;
 }
 .hint-reference .rich > :first-child {
   margin-top: 0;
@@ -65,7 +69,7 @@
 .hint-order {
   border-radius: 5px;
   padding: 3px 8px;
-  background: #e5edff;
+  background: #edf2fb;
   color: #304e91;
   font-size: 0.8rem;
   font-weight: 750;
@@ -76,7 +80,14 @@
   min-height: 70px;
   resize: vertical;
   padding: 11px 13px;
+  border-color: #aabdd7;
+  background-color: #fbfcff;
   line-height: 1.5;
+}
+.hint-step textarea:focus-visible {
+  outline: 2px solid #3654bf;
+  outline-offset: 2px;
+  background-color: white;
 }
 .hint-actions {
   border-top: 1px solid #d8e3f1;
@@ -87,6 +98,16 @@
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+  gap: 6px;
+  text-decoration: none;
   color: #35568d;
   font-weight: 650;
+}
+.hint-actions a:hover {
+  text-decoration: underline;
+}
+@media (pointer: coarse) {
+  .hint-step textarea {
+    resize: none;
+  }
 }

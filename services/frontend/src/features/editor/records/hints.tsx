@@ -86,7 +86,10 @@ export function Hints({ state }: { state: EditorState }) {
             >
               Salvar pistas
             </button>
-            <a href="/admin/questoes">Voltar às questões</a>
+            <a href="/admin/questoes">
+              <Icon name="back" size={16} />
+              Voltar às questões
+            </a>
           </div>
           {action.failed && <p role="alert">{action.message}</p>}
           <Toast
