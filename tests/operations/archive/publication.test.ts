@@ -1,8 +1,8 @@
 import { Database } from "bun:sqlite";
 import { expect } from "bun:test";
-import { catalogDatabaseTest as test, catalogTest } from "../../inputs/bun";
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { catalogTest, catalogDatabaseTest as test } from "../../inputs/bun";
 import { Deployment, migrate } from "../fixtures";
 import { isolatedCatalog } from "../history/catalog";
 import { external } from "../history/source";

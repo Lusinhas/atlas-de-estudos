@@ -1,7 +1,6 @@
 import { defineConfig, devices } from "@playwright/test";
-
-import { hasDatabase } from "./tests/inputs";
 import { origin as baseURL } from "./tests";
+import { hasDatabase } from "./tests/inputs";
 
 export default defineConfig({
   testDir: "./tests/browser",

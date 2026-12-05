@@ -63,7 +63,9 @@ test("Estratégias anima a ida e a volta", async ({ page }) => {
   ).toBeVisible();
   await expect(page.locator("html")).toHaveAttribute("data-turn", "forward");
   await page.goBack();
-  await expect(page.getByRole("heading", { name: "Estratégias de prova" })).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Estratégias de prova" }),
+  ).toBeVisible();
   await expect(page.locator("html")).toHaveAttribute("data-turn", "back");
 });
 

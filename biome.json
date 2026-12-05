@@ -1,6 +1,7 @@
 {
   "$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
   "files": {
+    "maxSize": 2097152,
     "includes": [
       "**",
       "!!**/node_modules",
@@ -54,6 +55,10 @@
     }
   },
   "overrides": [
+    {
+      "includes": ["services/api/resources/notation.json"],
+      "json": { "formatter": { "expand": "always" } }
+    },
     {
       "includes": ["tests/**", "packages/*/tests/**", "services/*/tests/**"],
       "linter": {

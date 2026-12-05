@@ -11,6 +11,7 @@
     "@esbuild-kit/core-utils/esbuild": "0.25.12"
   },
   "scripts": {
+    "setup": "bun run install:all && bun run db:d1:migrate && bun run db:d1:seed",
     "dev": "bun run dev:web",
     "dev:api": "bun run --cwd services/api dev",
     "dev:web": "bun run --cwd services/web dev",
@@ -18,6 +19,7 @@
     "build:api": "bun run --cwd services/api build",
     "build:web": "bun run --cwd services/web build",
     "start": "bun run --cwd services/web start",
+    "check": "bun run check:tree && bun run check:space && bun run lint && bun run typecheck && bun run test",
     "typecheck": "tsc --project tsconfig.json && bun run --sequential --filter '*' typecheck && bun run --cwd services/api typecheck && bun run --cwd services/web typecheck",
     "test": "bun run --sequential --filter '*' test && bun run --cwd services/api test && bun run --cwd services/web test && bun test ./tests/operations ./tests/release",
     "db:d1:migrate": "bun scripts/cloudflare/index.ts api wrangler d1 migrations apply DB --local",
@@ -27,7 +29,8 @@
     "db:d1:seed:remote": "bun scripts/cloudflare/index.ts api wrangler d1 execute DB --remote --file ../../packages/database/data/seed.sql",
     "admin:create": "bun scripts/cloudflare/index.ts api && bun packages/database/src/admin/index.ts",
     "admin:create:d1:local": "bun scripts/cloudflare/index.ts api && bun packages/database/src/admin/index.ts --local",
-    "lint": "biome check .",
+    "audit:high": "bun audit --audit-level=high && bun audit --cwd services/api --audit-level=high && bun audit --cwd services/web --audit-level=high",
+    "lint": "biome check . --diagnostic-level=warn",
     "format": "biome format --write .",
     "test:e2e": "bun run build && playwright test",
     "extract:questions": "bun scripts/extract/index.ts",
