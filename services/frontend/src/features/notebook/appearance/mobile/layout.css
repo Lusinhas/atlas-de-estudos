@@ -1,0 +1,64 @@
+@media (max-width: 680px) {
+  .notebook.page {
+    row-gap: 1.35rem;
+    padding-bottom: 1.25rem;
+  }
+  .notebook .nb-breadcrumb {
+    line-height: 1rem;
+  }
+  .notebook .nb-breadcrumb + .hero {
+    margin-top: -0.05rem;
+  }
+  .notebook .hero p {
+    margin-top: 0.8rem;
+  }
+  .notebook .hero-image {
+    padding-block: 2px;
+  }
+  .notebook .hero-image img {
+    width: 100%;
+    height: 106px;
+  }
+  .nb-columns,
+  .nb-empty {
+    grid-template-columns: 1fr;
+  }
+  .nb-section {
+    align-items: start;
+  }
+  .notebook .nb-empty > div:last-child {
+    padding: 22px 20px;
+  }
+  .notebook .nb-empty p {
+    margin: 0.65rem 0 1.25rem;
+    line-height: 1.6;
+  }
+  .notebook .nb-empty .actions {
+    gap: 0.7rem;
+  }
+  .nb-illustration {
+    min-height: 110px;
+  }
+  .notebook .nb-illustration img {
+    width: 88px;
+    height: 88px;
+  }
+  .notebook .nb-tools {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.55rem;
+    justify-items: start;
+  }
+  .nb-tools a:first-child {
+    grid-column: 1 / -1;
+  }
+  .notebook .nb-tools a {
+    padding-inline: 10px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 350px) {
+  .notebook .nb-tools {
+    grid-template-columns: 1fr;
+  }
+}

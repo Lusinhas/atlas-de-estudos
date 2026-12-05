@@ -1,24 +1,6 @@
 @import "./frame.css";
 @import "./forms.css";
 @import "./reader.css";
-@media (max-width: 680px) {
-  .notebook {
-    gap: 24px;
-  }
-  .nb-columns,
-  .nb-empty {
-    grid-template-columns: 1fr;
-  }
-  .nb-illustration {
-    min-height: 110px;
-  }
-  .nb-illustration img {
-    height: 90px;
-  }
-  .nb-section {
-    align-items: start;
-  }
-}
 .notebook .hero-copy {
   flex: 1;
   padding-inline: clamp(21px, 3.3vw, 48px);
@@ -55,17 +37,4 @@
 }
 .notebook .nb-downloads .panel {
   padding: 20px;
-}
-@media (max-width: 680px) {
-  .notebook .hero-image img {
-    height: 106px;
-    width: 100%;
-  }
-  .notebook .nb-illustration img {
-    width: 88px;
-    height: 88px;
-  }
-  .notebook .nb-empty > div:last-child {
-    padding: 22px 20px;
-  }
 }

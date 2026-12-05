@@ -69,32 +69,3 @@
   box-sizing: border-box;
   padding: 10px;
 }
-@media (max-width: 680px) {
-  .notebook .nb-tools {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 8px;
-    justify-items: start;
-  }
-  .nb-tools a:first-child {
-    grid-column: 1 / -1;
-  }
-  .notebook .nb-tools a {
-    padding-inline: 10px;
-    font-size: 14px;
-  }
-  .notebook .nb-state {
-    display: grid;
-    justify-items: start;
-    gap: 4px;
-  }
-  .notebook .nb-section:has(.nb-state) {
-    display: grid;
-    gap: 12px;
-  }
-}
-@media (max-width: 350px) {
-  .notebook .nb-tools {
-    grid-template-columns: 1fr;
-  }
-}
