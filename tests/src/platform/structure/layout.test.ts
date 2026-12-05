@@ -44,3 +44,10 @@ test("pastas que guardam apenas capturas geradas não contam como módulos", () 
     [],
   );
 });
+
+test("três diretórios comportam fontes e um quarto nível de código é recusado", () => {
+  expect(verify(["features/course/reading/page.ts"], false)).toEqual([]);
+  expect(verify(["features/course/reading/chapter/page.ts"], false)).toEqual([
+    "suite/features/course/reading ultrapassa três níveis com módulos nos subdiretórios.",
+  ]);
+});

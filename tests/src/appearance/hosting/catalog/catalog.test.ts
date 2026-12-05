@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test";
-import { isPublicRead, production } from "~/appearance/parity/hosting/resources";
+import { isPublicRead, production } from "~/appearance/hosting/resources";
 import { PublicCatalog } from "./catalog";
 
 function request(path: string, method = "GET") {

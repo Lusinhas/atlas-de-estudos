@@ -8,8 +8,7 @@ export default defineConfig({
   testDir: "src",
   testMatch: "**/*.spec.ts",
   forbidOnly: Boolean(Bun.env.CI),
-  snapshotPathTemplate:
-    "{testDir}/appearance/visual/snapshots/{projectName}/{arg}{ext}",
+  snapshotPathTemplate: "{testDir}/appearance/snapshots/{projectName}/{arg}{ext}",
   updateSnapshots: "none",
   workers: 2,
   use: {

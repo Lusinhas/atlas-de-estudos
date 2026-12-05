@@ -1,7 +1,4 @@
-import {
-  isPublicRead,
-  production,
-} from "~/appearance/parity/hosting/resources/contract";
+import { isPublicRead, production } from "~/appearance/hosting/resources/contract";
 import { art, asset, type Kind } from "./assets";
 
 const sections = new Set([

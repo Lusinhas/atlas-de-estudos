@@ -1,6 +1,6 @@
 import type { Page } from "@playwright/test";
-import { compareRegion } from "~/appearance/parity/capture";
-import type { CatalogPage } from "~/appearance/parity/catalog";
+import { compareRegion } from "~/appearance/capture";
+import type { CatalogPage } from "~/appearance/catalog";
 
 type Session = { page: Page; origin: string };
 

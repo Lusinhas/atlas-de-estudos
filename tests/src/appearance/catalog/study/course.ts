@@ -1,4 +1,4 @@
-import { record, rows, slug, text } from "~/appearance/parity/catalog/fields";
+import { record, rows, slug, text } from "~/appearance/catalog/fields";
 
 export function published(data: unknown, area: string) {
   const courses = rows(record(record(data).facets).courses);

@@ -1,6 +1,6 @@
 import type { Browser } from "@playwright/test";
-import type { CatalogPage } from "~/appearance/parity/catalog";
-import { production } from "~/appearance/parity/hosting";
+import type { CatalogPage } from "~/appearance/catalog";
+import { production } from "~/appearance/hosting";
 import { openPage } from "~/appearance/parity/session";
 import { inspectScreen } from "./page";
 

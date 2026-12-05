@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { compareRegion } from "~/appearance/parity/capture";
+import { compareRegion } from "~/appearance/capture";
 import { control, surface } from "./surface";
 
 test("o antialiasing entre posições fracionárias preserva a comparação de cores lisas", async ({

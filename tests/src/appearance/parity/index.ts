@@ -1,9 +1,8 @@
 import { resolve } from "node:path";
 import { chromium } from "@playwright/test";
-
+import { catalogCases } from "~/appearance/catalog";
+import { startCandidate } from "~/appearance/hosting";
 import { viewports } from "~/appearance/visual/cases";
-import { catalogCases } from "./catalog";
-import { startCandidate } from "./hosting";
 import { inspectDevice, testCases } from "./run";
 
 const selected = testCases(Bun.env.PARITY_BASE);

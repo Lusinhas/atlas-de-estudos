@@ -1,4 +1,4 @@
-import type { CatalogPage, ReadCatalog } from "~/appearance/parity/catalog";
+import type { CatalogPage, ReadCatalog } from "~/appearance/catalog";
 import { outline, published } from "./course";
 import { material } from "./material";
 

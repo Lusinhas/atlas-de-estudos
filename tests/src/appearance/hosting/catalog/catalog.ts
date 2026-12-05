@@ -4,7 +4,7 @@ import {
   production,
   publicUrl,
   type Transfer,
-} from "~/appearance/parity/hosting/resources";
+} from "~/appearance/hosting/resources";
 
 export class PublicCatalog {
   private legacy?: Promise<boolean>;

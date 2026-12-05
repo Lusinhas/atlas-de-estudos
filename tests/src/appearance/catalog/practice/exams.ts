@@ -1,5 +1,5 @@
-import type { ReadCatalog } from "~/appearance/parity/catalog";
-import { record, rows, slug, text } from "~/appearance/parity/catalog/fields";
+import type { ReadCatalog } from "~/appearance/catalog";
+import { record, rows, slug, text } from "~/appearance/catalog/fields";
 import { questions } from "./reading";
 
 export async function book(

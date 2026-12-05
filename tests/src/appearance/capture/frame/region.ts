@@ -1,6 +1,6 @@
 import { expect, type Locator } from "@playwright/test";
 import { PNG } from "pngjs";
-import { inspect, visibleText } from "~/appearance/parity/capture/dom";
+import { inspect, visibleText } from "~/appearance/capture/dom";
 import { pending } from "~/appearance/visual/capture";
 import { semantics } from "./semantics";
 
