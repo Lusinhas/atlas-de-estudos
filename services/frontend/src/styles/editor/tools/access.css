@@ -1,5 +1,4 @@
 .editor-access,
-.editor-hints,
 .access-settings {
   display: grid;
   gap: 20px;
@@ -8,17 +7,17 @@
 .editor-grid {
   align-items: start;
 }
-.editor :is(.access-settings, .editor-hints, .editor-grid) > .panel {
+.editor :is(.access-settings, .editor-grid) > .panel {
   min-width: 0;
   margin: 0;
 }
-.editor :is(.editor-access, .editor-hints) h2 {
+.editor .editor-access h2 {
   display: flex;
   align-items: center;
   gap: 10px;
   margin-top: 0;
 }
-.editor :is(.editor-access, .editor-hints) h2 svg {
+.editor .editor-access h2 svg {
   color: #3657a8;
   flex: none;
 }
@@ -48,6 +47,9 @@
 .access-directory {
   scroll-margin-top: 1rem;
 }
+.access-directory > ul:last-child {
+  margin-block-end: 0;
+}
 .access-directory .access-search {
   grid-template-columns: minmax(0, 28rem) auto;
   justify-content: start;
@@ -65,9 +67,6 @@
   cursor: pointer;
   font-weight: 650;
 }
-.editor-hints {
-  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-}
 .editor-tools {
   display: flex;
   flex-wrap: wrap;
@@ -84,8 +83,7 @@
   }
 }
 @media (max-width: 680px) {
-  .access-directory .access-search,
-  .editor-hints {
+  .access-directory .access-search {
     grid-template-columns: minmax(0, 1fr);
   }
 }

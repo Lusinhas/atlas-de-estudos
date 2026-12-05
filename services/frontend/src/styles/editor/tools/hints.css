@@ -1,0 +1,92 @@
+.hint-workspace {
+  max-width: 850px;
+  margin-inline: auto;
+}
+.hint-heading h1 {
+  color: #1f3659;
+  font: 800 clamp(2.1rem, 4vw, 3.2rem) / 1 var(--display);
+  letter-spacing: -0.035em;
+}
+.hint-heading p {
+  margin: 8px 0 20px;
+  color: #445978;
+}
+.hint-sheet {
+  overflow: hidden;
+  border: 1px solid #aebfdb;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 3px #bacbe4;
+}
+.hint-reference,
+.hint-writing {
+  padding: clamp(17px, 3vw, 30px);
+}
+.hint-reference {
+  border-bottom: 1px solid #ccdaeb;
+  background: #e2edfc;
+  color: #20385d;
+}
+.editor .hint-reference h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  padding: 0;
+  margin: 0 0 8px;
+  color: #365888;
+  line-height: 1.4;
+  font-weight: 700;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+.hint-reference .rich > :first-child {
+  margin-top: 0;
+}
+.hint-reference .rich > :last-child {
+  margin-bottom: 0;
+}
+.hint-steps,
+.hint-writing {
+  display: grid;
+  gap: 20px;
+}
+.hint-step label,
+.hint-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.hint-step label {
+  margin-bottom: 8px;
+  color: #24395b;
+}
+.hint-order {
+  border-radius: 5px;
+  padding: 3px 8px;
+  background: #e5edff;
+  color: #304e91;
+  font-size: 0.8rem;
+  font-weight: 750;
+}
+.hint-step textarea {
+  display: block;
+  width: 100%;
+  min-height: 70px;
+  resize: vertical;
+  padding: 11px 13px;
+  line-height: 1.5;
+}
+.hint-actions {
+  border-top: 1px solid #d8e3f1;
+  padding-top: 16px;
+  gap: 18px;
+}
+.hint-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #35568d;
+  font-weight: 650;
+}

@@ -6,7 +6,9 @@ import {
   useAction,
 } from "~/features/editor/session";
 import { RichText } from "~/ui/content";
-import { ButtonLink, Icon, Toast } from "~/ui/elements";
+import { Icon, Toast } from "~/ui/elements";
+
+import { HintSteps } from "./steps";
 
 export function Hints({ state }: { state: EditorState }) {
   const action = useAction();
@@ -43,67 +45,56 @@ export function Hints({ state }: { state: EditorState }) {
   }
 
   return (
-    <div className="editor-hints">
-      <section className="panel hint-reference">
-        <h2>
-          <Icon name="book" size={24} />
-          Enunciado
-        </h2>
-        <RichText value={state.item?.statement} />
-      </section>
-      <form className="panel editor-form" method="post" onSubmit={save}>
-        <h2>
-          <Icon name="help" size={24} />
-          Pistas de resolução
-        </h2>
-        {[0, 1].map((i) => (
-          <label key={i} htmlFor={`hint-${i}`}>
-            Pista {i + 1}
-            <textarea
-              id={`hint-${i}`}
-              placeholder={
-                i === 0
-                  ? "Por onde o estudante pode começar?"
-                  : "Qual é o próximo passo?"
-              }
-              name="hint"
-              rows={3}
-              maxLength={500}
-              defaultValue={Array.isArray(hints) ? hints[i] : ""}
-            />
-          </label>
-        ))}
-        {remote && (
-          <aside>
-            <h3>Pistas da versão atual</h3>
-            {Array.isArray(remote.hints) && (
-              <p>{remote.hints.map(String).join(" · ")}</p>
-            )}
+    <section className="hint-workspace">
+      <header className="hint-heading">
+        <h1>Editar pistas</h1>
+        <p>Prepare a ajuda que o estudante poderá abrir durante a resolução.</p>
+      </header>
+      <div className="hint-sheet">
+        <section className="hint-reference">
+          <h2>
+            <Icon name="book" />
+            Questão {String(state.item?.number ?? "")}
+          </h2>
+          <RichText value={state.item?.statement} />
+        </section>
+        <form className="hint-writing" method="post" onSubmit={save}>
+          <HintSteps hints={hints} />
+          {remote && (
+            <aside>
+              <h3>Pistas da versão atual</h3>
+              {Array.isArray(remote.hints) && (
+                <p>{remote.hints.map(String).join(" · ")}</p>
+              )}
+              <button
+                type="button"
+                className="button"
+                onClick={() => {
+                  setRevision(remote.revision);
+                  setRemote(undefined);
+                }}
+              >
+                Usar versão atual como base
+              </button>
+            </aside>
+          )}
+          <div className="hint-actions">
             <button
-              type="button"
-              className="button"
-              onClick={() => {
-                setRevision(remote.revision);
-                setRemote(undefined);
-              }}
+              className="button primary"
+              type="submit"
+              disabled={action.pending || !!remote}
             >
-              Usar versão atual como base
+              Salvar pistas
             </button>
-          </aside>
-        )}
-        <div className="actions">
-          <button
-            className="button primary"
-            type="submit"
-            disabled={action.pending || !!remote}
-          >
-            Salvar pistas
-          </button>
-          <ButtonLink href="/admin/questoes">Voltar às questões</ButtonLink>
-        </div>
-        {action.failed && <p role="alert">{action.message}</p>}
-        <Toast message={action.failed ? "" : action.message} dismiss={action.dismiss} />
-      </form>
-    </div>
+            <a href="/admin/questoes">Voltar às questões</a>
+          </div>
+          {action.failed && <p role="alert">{action.message}</p>}
+          <Toast
+            message={action.failed ? "" : action.message}
+            dismiss={action.dismiss}
+          />
+        </form>
+      </div>
+    </section>
   );
 }

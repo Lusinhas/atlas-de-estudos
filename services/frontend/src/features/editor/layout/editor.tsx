@@ -16,11 +16,9 @@ export function Editor({ data }: PageProps) {
     ? "Entre para revisar e publicar o material da plataforma."
     : home
       ? "Acompanhe as coleções e cuide do acervo do Atlas."
-      : mode === "pistas"
-        ? "Ofereça até duas pistas, da mais geral à mais direta."
-        : id
-          ? resources[section]?.[1]
-          : descriptions[section];
+      : id
+        ? resources[section]?.[1]
+        : descriptions[section];
 
   return (
     <div className={`wrap page editor ${!token ? "editor-login" : ""}`}>
@@ -34,17 +32,19 @@ export function Editor({ data }: PageProps) {
           </a>
         )}
       </nav>
-      <PageHeader
-        title={title}
-        image={home ? "/art/sections/questions.webp" : undefined}
-        description={description}
-      >
-        {token && section === "estudantes" && (
-          <a className="button" href="#estudantes">
-            Ver contas de estudantes
-          </a>
-        )}
-      </PageHeader>
+      {mode !== "pistas" && (
+        <PageHeader
+          title={title}
+          image={home ? "/art/sections/questions.webp" : undefined}
+          description={description}
+        >
+          {token && section === "estudantes" && (
+            <a className="button" href="#estudantes">
+              Ver contas de estudantes
+            </a>
+          )}
+        </PageHeader>
+      )}
       {!token ? (
         <Login />
       ) : home ? (
