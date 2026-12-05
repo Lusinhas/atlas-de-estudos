@@ -6,19 +6,24 @@ import type { Question } from "./question";
 
 export function Resources({ q }: { q: Question }) {
   const [text, set] = useState("");
-  const [saved, cache] = useState("");
+  const [saved, cache] = useState<string | null>(null);
   const [message, show] = useState("");
 
   useEffect(() => {
     let active = true;
+
     getNote("question", q.id)
       .then((value) => {
         if (active) {
-          set(value ?? "");
-          cache(value ?? "");
+          set(value);
+          cache(value);
         }
       })
-      .catch(() => show("Não foi possível abrir a anotação."));
+      .catch(() => {
+        if (active) {
+          show("Recarregue a página para abrir a anotação.");
+        }
+      });
 
     return () => {
       active = false;
@@ -50,6 +55,7 @@ export function Resources({ q }: { q: Question }) {
           <textarea
             aria-label="Anotação sobre a questão"
             value={text}
+            readOnly={saved === null}
             onChange={(e) => set(e.target.value)}
             rows={5}
             placeholder="O que ajudou você a resolver esta questão?"
@@ -58,7 +64,7 @@ export function Resources({ q }: { q: Question }) {
             className="pr-button"
             type="button"
             onClick={save}
-            disabled={text === saved}
+            disabled={saved === null || text === saved}
           >
             <Icon name="note" size={16} />
             Salvar anotação

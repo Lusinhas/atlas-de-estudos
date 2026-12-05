@@ -6,10 +6,18 @@ test("o caderno conserva uma anotação e permite encontrá-la e removê-la", as
   context,
   baseURL,
 }) => {
-  await page.goto(`/questoes/${question}`);
-  await page
-    .getByRole("textbox", { name: "Anotação sobre a questão" })
-    .fill("Conferir a escala.");
+  const hydration = Promise.withResolvers<void>();
+  await page.route("**/app.js", async (route) => {
+    await hydration.promise;
+    await route.continue();
+  });
+  await page.goto(`/questoes/${question}`, { waitUntil: "commit" });
+
+  const entry = page.getByRole("textbox", { name: "Anotação sobre a questão" });
+  await expect(entry).toHaveJSProperty("readOnly", true);
+  hydration.resolve();
+
+  await entry.fill("Conferir a escala.");
   await page.getByRole("button", { name: "Salvar anotação" }).click();
 
   await expect(page.getByText("Anotação salva.")).toBeVisible();

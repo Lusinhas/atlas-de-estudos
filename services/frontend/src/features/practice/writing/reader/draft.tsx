@@ -16,11 +16,12 @@ export function WritingTitle() {
 
 export function Draft({ id, title }: { id: string; title: string }) {
   const [text, set] = useState("");
-  const [saved, cache] = useState("");
+  const [saved, cache] = useState<string | null>(null);
   const [message, show] = useState("");
 
   useEffect(() => {
     let active = true;
+
     getDraft(id, location.pathname)
       .then((value) => {
         if (active) {
@@ -28,7 +29,11 @@ export function Draft({ id, title }: { id: string; title: string }) {
           cache(value);
         }
       })
-      .catch(() => show("Não foi possível abrir o rascunho."));
+      .catch(() => {
+        if (active) {
+          show("Recarregue a página para abrir o rascunho.");
+        }
+      });
 
     return () => {
       active = false;
@@ -51,12 +56,17 @@ export function Draft({ id, title }: { id: string; title: string }) {
       <div className="pr-card">
         <label>
           Texto da redação
-          <textarea rows={14} value={text} onChange={(e) => set(e.target.value)} />
+          <textarea
+            rows={14}
+            value={text}
+            readOnly={saved === null}
+            onChange={(e) => set(e.target.value)}
+          />
         </label>
         <button
           type="button"
           className="pr-button primary"
-          disabled={saved === text}
+          disabled={saved === null || saved === text}
           onClick={save}
         >
           Salvar rascunho
