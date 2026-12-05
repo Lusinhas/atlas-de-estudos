@@ -7,12 +7,22 @@ pub fn selection(p: &Params) -> Filter {
     for (key, column) in [
         ("institutions", "_board"),
         ("years", "CAST(_year AS TEXT)"),
-        ("phases", "_phase"),
         ("areas", "_area"),
         ("kinds", "kind"),
         ("difficulties", "difficulty"),
     ] {
         f.options(p, key, column);
+    }
+
+    let phases = p.values("phases");
+
+    if !phases.is_empty() {
+        f.bind(
+            "_exam IN (WITH selected AS (SELECT value FROM json_each(?))
+                SELECT id FROM atlas_exam_phase
+                WHERE phase IN selected OR label IN selected)",
+            &serde_json::to_string(&phases).unwrap(),
+        );
     }
 
     let mut subjects = p.values("subjects");

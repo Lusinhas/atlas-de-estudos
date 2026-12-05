@@ -6,7 +6,7 @@ pub async fn questions(db: &Store) -> Result<serde_json::Value, Error> {
             SELECT q.kind,q.difficulty,e.label phase,e.year,
                 i.slug board,i.name boardName,i.short_name shortName,
                 s.slug subject,s.area,s.id subjectId,s.name subjectName
-            FROM atlas_verified_question q JOIN atlas_booklet e ON e.id=q.exam_id
+            FROM atlas_verified_question q JOIN atlas_exam_phase e ON e.id=q.exam_id
             JOIN institutions i ON i.id=e.institution_id
             LEFT JOIN subjects s ON s.id=q.subject_id
         ), areas AS (
