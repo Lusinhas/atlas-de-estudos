@@ -2,6 +2,7 @@ export function secure(initial: Headers, nonce: string, url: string) {
   const headers = new Headers(initial);
   const { pathname, protocol } = new URL(url);
   const local = import.meta.env.DEV;
+  const privatePage = /^\/(?:admin|caderno|sincronizar)(?:\/|\.|$)/.test(pathname);
   const scripts = local
     ? "'self' 'unsafe-inline' 'unsafe-eval'"
     : `'self' 'nonce-${nonce}'`;
@@ -23,7 +24,10 @@ export function secure(initial: Headers, nonce: string, url: string) {
   );
 
   headers.set("X-Content-Type-Options", "nosniff");
-  headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+  headers.set(
+    "Referrer-Policy",
+    privatePage ? "no-referrer" : "strict-origin-when-cross-origin",
+  );
   headers.set(
     "Permissions-Policy",
     "camera=(), microphone=(), geolocation=(), payment=()",
@@ -34,7 +38,7 @@ export function secure(initial: Headers, nonce: string, url: string) {
     headers.set("Strict-Transport-Security", "max-age=31536000");
   }
 
-  if (/^\/(?:admin|caderno|sincronizar)(?:\/|\.|$)/.test(pathname)) {
+  if (privatePage) {
     headers.set("Cache-Control", "private, no-store");
   }
 

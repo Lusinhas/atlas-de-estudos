@@ -58,4 +58,12 @@ export async function cache(site: Service) {
     assert.match(filtered.headers.get("cache-control") ?? "", /no-store/);
     await filtered.body?.cancel();
   }
+
+  for (const path of ["/admin", "/caderno", "/caderno/revisao.data", "/sincronizar"]) {
+    const response = await site.fetch(origin + path);
+    assert.equal(response.status, 200, path);
+    assert.equal(response.headers.get("referrer-policy"), "no-referrer", path);
+    assert.match(response.headers.get("cache-control") ?? "", /no-store/, path);
+    await response.body?.cancel();
+  }
 }
