@@ -11,7 +11,7 @@ export class Filter {
 
   list(column: string, values: string[]) {
     if (values.length) {
-      this.add(`${column} IN (${marks(values)})`, ...values);
+      this.add(`${column} IN (SELECT value FROM json_each(?))`, JSON.stringify(values));
     }
   }
 

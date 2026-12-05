@@ -1,6 +1,7 @@
 import {
   essayLibraryDtoSchema,
   essayModelDetailDtoSchema,
+  essayModelListDtoSchema,
   essayRepertoireDetailDtoSchema,
   trainingTrackDetailDtoSchema,
 } from "@atlas/core";
@@ -16,7 +17,9 @@ export async function library(client: Client) {
   await db.batch([
     db
       .prepare(`INSERT INTO essay_models(id,slug,year,title,theme,content,comments,
-      created_at) VALUES(?,'cultura--popular',2024,'Cultura','Memória','[]','[]',?)`)
+      institution_id,board,created_at)
+      VALUES(?,'cultura--popular',2024,'Cultura','Memória','[]','[]',
+        (SELECT id FROM institutions WHERE slug='fuvest'),'FUVEST',?)`)
       .bind(crypto.randomUUID(), date),
     db
       .prepare(`INSERT INTO essay_repertoires(id,slug,name,uses,created_at)
@@ -56,4 +59,17 @@ export async function library(client: Client) {
     training.stages[0]?.items[0]?.lesson?.courseSlug === "fisica",
     "Etapa de treino",
   );
+  await combinedFilters(client, model.id);
+}
+
+async function combinedFilters(client: Client, id: string) {
+  const options = Array.from({ length: 39 }, (_, index) => `banca-${index}`);
+  const query = new URLSearchParams({
+    instituicoes: ["fuvest", ...options].join(","),
+    bancas: ["FUVEST", ...options].join(","),
+    anos: Array.from({ length: 40 }, (_, index) => 2000 + index).join(","),
+  });
+  const result = await client.read(essayModelListDtoSchema, `modelos?${query}`);
+
+  confirm(result.total === 1 && result.items[0]?.id === id, "Filtros combinados");
 }
