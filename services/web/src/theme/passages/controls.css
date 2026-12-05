@@ -1,5 +1,0 @@
-details:not([open]) > summary .whenOpen,
-details[data-folding="closing"] > summary .whenOpen,
-details[open]:not([data-folding="closing"]) > summary .whenClosed {
-  visibility: hidden;
-}

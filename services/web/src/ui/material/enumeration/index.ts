@@ -1,1 +1,0 @@
-export { ReadingParagraph } from "./paragraph";

@@ -1,1 +1,0 @@
-export { lessonNotation } from "./passages";
