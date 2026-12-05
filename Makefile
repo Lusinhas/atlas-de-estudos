@@ -10,7 +10,7 @@ TARGET := wasm32-unknown-unknown
 RUST := cd $(API) &&
 
 .PHONY: help install setup migrate admin build build-api build-web serve dev check \
-        check-tree check-space check-rust check-web audit test test-api test-browser
+        check-tree check-space check-rust check-web check-node audit test test-api test-browser
 
 help:
 	@echo 'make setup        Instalar ferramentas e preparar o banco local'
@@ -51,7 +51,7 @@ serve:
 dev: build migrate
 	$(MAKE) serve
 
-check: check-tree check-space check-rust check-web
+check: check-tree check-space check-rust check-web check-node
 
 check-tree:
 	$(NODE_TEST) scripts/structure/index.ts
@@ -67,6 +67,9 @@ check-rust:
 check-web:
 	$(BIOME) check scripts $(WEB)/src $(WEB)/worker $(WEB)/offline $(WEB)/vite.config.ts tests
 	npm --prefix $(WEB) run check
+
+check-node:
+	$(WEB)/node_modules/.bin/tsc --project tests/tsconfig.json
 
 audit:
 	$(RUST) cargo audit

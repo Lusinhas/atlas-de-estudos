@@ -7,6 +7,7 @@
     "http": "node --experimental-strip-types --test http/index.ts"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.2"
+    "@playwright/test": "1.65.2",
+    "@types/node": "24.19.4"
   }
 }
