@@ -5,13 +5,18 @@ export function Dialog({
   close,
   busy,
   children,
+  glyph,
+  focusStep,
 }: {
   title: string;
   close: () => void;
   busy: boolean;
   children: ReactNode;
+  glyph: ReactNode;
+  focusStep: boolean;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
+  const heading = useRef<HTMLHeadingElement>(null);
   const label = useId();
   useEffect(() => {
     const dialog = ref.current;
@@ -26,10 +31,16 @@ export function Dialog({
     };
   }, []);
 
+  useEffect(() => {
+    if (focusStep) {
+      heading.current?.focus();
+    }
+  }, [focusStep]);
+
   return (
     <dialog
       ref={ref}
-      className="nb-confirm"
+      className="account-dialog"
       aria-labelledby={label}
       onCancel={(event) => {
         event.preventDefault();
@@ -38,11 +49,13 @@ export function Dialog({
         }
       }}
     >
-      <h2 id={label}>{title}</h2>
+      <header className="account-dialog-heading">
+        <span className="account-glyph">{glyph}</span>
+        <h2 id={label} ref={heading} tabIndex={-1}>
+          {title}
+        </h2>
+      </header>
       {children}
-      <button className="button" type="button" disabled={busy} onClick={close}>
-        Cancelar
-      </button>
     </dialog>
   );
 }

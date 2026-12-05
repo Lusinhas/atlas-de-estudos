@@ -1,5 +1,6 @@
+import { KeyRound, Smartphone, TriangleAlert } from "lucide-react";
 import { useState } from "react";
-import { Action, Dialog } from "~/features/identity/controls";
+import { Action, Dialog, Secret } from "~/features/identity/controls";
 import { type StudentSession, submit } from "~/features/identity/session";
 import { Provision, prepare, type Setup } from "~/features/identity/totp";
 import type { Assertion } from "~/features/identity/webauthn";
@@ -65,22 +66,41 @@ export function Enrollment({
     <Dialog
       title={remove ? `Remover ${remove.label}?` : `Configurar ${name}`}
       close={close}
+      focusStep={!!pending}
+      glyph={
+        remove ? (
+          <TriangleAlert size={22} aria-hidden="true" />
+        ) : method === "totp" ? (
+          <Smartphone size={22} aria-hidden="true" />
+        ) : (
+          <KeyRound size={22} aria-hidden="true" />
+        )
+      }
       busy={busy}
     >
       <Action
         key={pending ? "confirmation" : "password"}
         perform={confirm}
         onBusy={setBusy}
+        cancel={close}
+        danger={!!remove}
         label={remove ? "Remover método" : pending ? "Confirmar e ativar" : "Continuar"}
       >
         {remove && (
-          <p>
-            Confirme a senha. Esta ação exige uma verificação em duas etapas nos últimos
-            cinco minutos.
-          </p>
+          <div className="account-warning">
+            <p>
+              Confirme a senha. A remoção exige uma verificação em duas etapas nos
+              últimos cinco minutos.
+            </p>
+            {remove.last && (
+              <p>
+                Ao remover o último método, o acesso voltará a exigir apenas a senha.
+              </p>
+            )}
+          </div>
         )}
-        {remove?.last && (
-          <p>Ao remover o último método, o acesso voltará a exigir apenas a senha.</p>
+        {!remove && !pending && (
+          <p>Confirme sua senha para continuar a configuração.</p>
         )}
         {pending?.method === "passkey" ? (
           <p role="status">
@@ -96,15 +116,7 @@ export function Enrollment({
                 <input name="label" autoComplete="off" maxLength={100} required />
               </label>
             )}
-            <label>
-              Senha atual
-              <input
-                name="password"
-                type="password"
-                autoComplete="current-password"
-                required
-              />
-            </label>
+            <Secret label="Senha atual" />
           </>
         )}
       </Action>

@@ -4,10 +4,14 @@ export function Action({
   label,
   perform,
   onBusy,
+  cancel,
+  danger = false,
   children,
 }: {
   label: string;
   perform: (data: FormData, signal: AbortSignal) => Promise<void>;
+  cancel?: () => void;
+  danger?: boolean;
   onBusy?: (busy: boolean) => void;
   children?: ReactNode;
 }) {
@@ -52,13 +56,30 @@ export function Action({
     }
   }
 
+  const send = (
+    <button
+      type="submit"
+      className={danger ? "button account-danger" : "button primary"}
+      disabled={!ready || busy}
+    >
+      {busy ? "Aguarde…" : label}
+    </button>
+  );
+
   return (
     <form method="post" onSubmit={commit} className="editor-form" aria-busy={busy}>
       {children}
       {error && <p role="alert">{error}</p>}
-      <button type="submit" className="button primary" disabled={!ready || busy}>
-        {busy ? "Aguarde…" : label}
-      </button>
+      {cancel ? (
+        <div className="account-dialog-actions">
+          <button className="button" type="button" disabled={busy} onClick={cancel}>
+            Cancelar
+          </button>
+          {send}
+        </div>
+      ) : (
+        send
+      )}
     </form>
   );
 }

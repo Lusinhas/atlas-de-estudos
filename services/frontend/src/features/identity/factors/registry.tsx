@@ -1,3 +1,4 @@
+import { KeyRound, Smartphone } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { read } from "~/features/identity/session";
 import type { Selection } from "./enrollment";
@@ -47,41 +48,67 @@ export function Registered({
   const last = records.passkeys.length + Number(records.totp) === 1;
 
   return (
-    <ul>
-      {records.totp && (
-        <li>
-          Aplicativo autenticador{" "}
-          <button
-            type="button"
-            className="button"
-            onClick={() =>
-              select({
-                method: "totp",
-                remove: { label: "aplicativo autenticador", last },
-              })
-            }
-          >
-            Remover aplicativo autenticador
-          </button>
-        </li>
+    <div className="account-methods">
+      <div className="account-method">
+        <Smartphone aria-hidden="true" size={19} />
+        <div>
+          <h3>Aplicativo autenticador</h3>
+          <p>
+            {records.totp ? "Configurado" : "Gere códigos de acesso no seu aplicativo."}
+          </p>
+        </div>
+        <button
+          type="button"
+          className={records.totp ? "button account-remove" : "button"}
+          onClick={() =>
+            select({
+              method: "totp",
+              remove: records.totp
+                ? { label: "aplicativo autenticador", last }
+                : undefined,
+            })
+          }
+        >
+          {records.totp
+            ? "Remover aplicativo autenticador"
+            : "Configurar aplicativo autenticador"}
+        </button>
+      </div>
+      <div className="account-method">
+        <KeyRound aria-hidden="true" size={19} />
+        <div>
+          <h3>Passkeys</h3>
+          <p>Use biometria, PIN do dispositivo ou uma chave de segurança.</p>
+        </div>
+        <button
+          type="button"
+          className="button"
+          onClick={() => select({ method: "passkey" })}
+        >
+          Cadastrar passkey
+        </button>
+      </div>
+      {records.passkeys.length > 0 && (
+        <ul className="account-passkeys" aria-label="Passkeys cadastradas">
+          {records.passkeys.map((key) => (
+            <li key={key.id}>
+              <strong>{key.label}</strong>
+              <button
+                type="button"
+                className="button account-remove"
+                onClick={() =>
+                  select({
+                    method: "passkey",
+                    remove: { label: key.label, id: key.id, last },
+                  })
+                }
+              >
+                Remover {key.label}
+              </button>
+            </li>
+          ))}
+        </ul>
       )}
-      {records.passkeys.map((key) => (
-        <li key={key.id}>
-          Passkey · {key.label}{" "}
-          <button
-            type="button"
-            className="button"
-            onClick={() =>
-              select({
-                method: "passkey",
-                remove: { label: key.label, id: key.id, last },
-              })
-            }
-          >
-            Remover {key.label}
-          </button>
-        </li>
-      ))}
-    </ul>
+    </div>
   );
 }

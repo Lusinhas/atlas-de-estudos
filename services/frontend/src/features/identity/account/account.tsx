@@ -1,8 +1,10 @@
+import { LogOut, UserRound } from "lucide-react";
 import { useState } from "react";
 import { navigate } from "~/features/identity/access";
 import { Action } from "~/features/identity/controls";
 import { AccountFactors } from "~/features/identity/factors";
 import { read, roles, type StudentSession, submit } from "~/features/identity/session";
+import { PageHeader } from "~/ui/elements";
 
 import { Password } from "./password";
 
@@ -10,20 +12,27 @@ export function Account({ initial }: { initial: StudentSession }) {
   const [state, update] = useState(initial);
 
   return (
-    <>
-      <section className="panel">
-        <p>{state.email}</p>
-        {state.role && <p>{roles[state.role]}</p>}
+    <div className="wrap page account-settings">
+      <nav className="crumb" aria-label="Caminho da página">
+        <a href="/">Início</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Minha conta</span>
+      </nav>
+      <PageHeader
+        title="Minha conta"
+        description="Gerencie seu acesso e os métodos de segurança da sua conta."
+      />
+      <section className="panel account-panel account-profile" aria-label="Perfil">
+        <span className="account-glyph">
+          <UserRound aria-hidden="true" size={21} />
+        </span>
+        <div>
+          <strong>{state.email}</strong>
+          {state.role && <p>{roles[state.role]}</p>}
+        </div>
         {state.role && state.role !== "student" && (
           <a href="/admin">Painel editorial</a>
         )}
-        <Action
-          label="Sair da conta"
-          perform={async () => {
-            await submit("logout");
-            navigate(state.accessRequired ? "/?conta=entrar" : "/entrar");
-          }}
-        />
       </section>
       <Password />
       <AccountFactors
@@ -34,6 +43,16 @@ export function Account({ initial }: { initial: StudentSession }) {
             .catch(() => location.reload());
         }}
       />
-    </>
+      <div className="account-logout">
+        <LogOut aria-hidden="true" size={17} />
+        <Action
+          label="Sair da conta"
+          perform={async () => {
+            await submit("logout");
+            navigate(state.accessRequired ? "/?conta=entrar" : "/entrar");
+          }}
+        />
+      </div>
+    </div>
   );
 }

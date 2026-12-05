@@ -1,11 +1,23 @@
+import { ChevronDown, LockKeyhole } from "lucide-react";
 import { navigate } from "~/features/identity/access";
 import { Action, Secret } from "~/features/identity/controls";
 import { submit } from "~/features/identity/session";
 
 export function Password() {
   return (
-    <details className="panel">
-      <summary>Alterar senha</summary>
+    <details className="panel account-panel account-password">
+      <summary>
+        <span className="account-glyph">
+          <LockKeyhole aria-hidden="true" size={21} />
+        </span>
+        <span className="account-summary">
+          <span>Senha</span>
+          <small>Atualize a senha usada para entrar na plataforma.</small>
+        </span>
+        <span className="account-summary-action">
+          Alterar senha <ChevronDown aria-hidden="true" size={16} />
+        </span>
+      </summary>
       <Action
         label="Salvar nova senha"
         perform={async (data) => {
@@ -15,10 +27,7 @@ export function Password() {
       >
         <Secret name="currentPassword" label="Senha atual" />
         <Secret name="newPassword" label="Nova senha" creating />
-        <p>
-          Use pelo menos 12 caracteres. Após a alteração, entre novamente em cada
-          aparelho.
-        </p>
+        <p>Após a alteração, entre novamente em cada aparelho.</p>
       </Action>
     </details>
   );
