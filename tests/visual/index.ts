@@ -14,7 +14,9 @@ const { pages, position, scrollRatio } = selection(options, screens);
 if (!before || !after) {
   throw new Error("Informe a origem de referência e a origem candidata.");
 }
+
 const roots = [new URL(before), new URL(after)];
+
 if (roots.some((root) => !["http:", "https:"].includes(root.protocol))) {
   throw new Error("Use endereços HTTP ou HTTPS.");
 }
