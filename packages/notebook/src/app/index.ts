@@ -4,6 +4,7 @@ export {
   disconnect,
   join,
   notebook,
+  openLocalNotebook,
   phrase,
   readEntry,
   readRevision,

@@ -1,3 +1,4 @@
+import { localCopies } from "../accounts";
 import {
   type Database,
   localDevice,
@@ -25,7 +26,7 @@ export async function readNotebook(db: Database) {
 }
 
 async function read(db: Database) {
-  const tx = db.transaction(["meta", "records"]);
+  const tx = db.transaction(["meta", "records", "archives"]);
   const meta = tx.objectStore("meta");
   const profile = readProfile(await meta.get("device"));
 
@@ -40,12 +41,14 @@ async function read(db: Database) {
     meta.get("sync"),
     activeOwner(meta, linked),
   ]);
+  const vaultId = parseVault(member)?.vaultId ?? null;
 
   return {
     rows,
     owner,
     deviceId: profile.id,
-    vaultId: parseVault(member)?.vaultId ?? null,
+    vaultId,
     lastSyncAt: parseCheckpoint(sync).lastSyncAt,
+    localNotebooks: vaultId ? [] : await localCopies(tx, owner),
   };
 }

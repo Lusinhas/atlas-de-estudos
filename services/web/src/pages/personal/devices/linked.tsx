@@ -53,7 +53,7 @@ export function Linked({ vault, operation, status }: LinkedProps) {
           <ConfirmAction
             action="Excluir cofre remoto"
             title="Excluir o cofre deste caderno?"
-            description="Os dados do cofre remoto serão excluídos e todos os aparelhos serão desconectados."
+            description="Os dados do cofre remoto serão excluídos e todos os aparelhos serão desconectados. A cópia deste navegador fica disponível em Cadernos neste navegador."
             disabled={operation.busy}
             onConfirm={() => leave(true)}
           />
