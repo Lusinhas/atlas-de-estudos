@@ -32,6 +32,15 @@ pub(super) async fn complete(State(env): State<Env>, req: Request) -> Result<Res
     }
 
     let digest = json!(hash(token.as_bytes()));
+    db.one(
+        "SELECT 1 FROM student_password_resets r JOIN student_users u
+         ON u.id=r.student_id AND u.disabled=0
+         WHERE r.token_hash=? AND r.expires_at>unixepoch()",
+        std::slice::from_ref(&digest),
+    )
+    .await?
+    .ok_or_else(invalid)?;
+
     let encoded = password::encode(field(&data, "password", 512)?)?;
     db.one(
         "UPDATE student_users SET password_hash=?1
