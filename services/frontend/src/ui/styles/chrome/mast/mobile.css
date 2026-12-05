@@ -24,6 +24,20 @@
   }
 }
 @media (max-width: 720px) {
+  .mast-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    column-gap: 6px;
+  }
+  .mast-row .brand {
+    flex: none;
+    white-space: nowrap;
+  }
+  .mast-row .global-search {
+    flex: 1 0 100%;
+    order: 1;
+  }
   .brand {
     gap: 6px;
   }
@@ -40,10 +54,11 @@
   }
   .mast-tools {
     gap: 4px;
+    margin-inline-start: auto;
   }
   .mast-tools a {
     min-height: 39px;
-    width: 39px;
+    width: 37px;
     gap: 4px;
     padding: 4px;
   }
@@ -51,13 +66,18 @@
     display: none;
   }
   .mast-tools a.devices {
-    width: 93px;
+    width: max-content;
+    gap: 5px;
+    padding-inline: 7px;
   }
   .mast-tools .devices span {
     display: block;
-    white-space: normal;
-    font-size: 0.74rem;
-    line-height: 1.06;
+    font-size: 0.8125rem;
+    line-height: 1.2;
+  }
+  .mast-tools .devices svg {
+    width: 16px;
+    height: 16px;
   }
   .sections {
     overflow-x: auto;
@@ -72,6 +92,22 @@
   .sections a {
     padding-inline: 10px;
     font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .mast-row {
+    width: calc(100% - 16px);
+  }
+}
+@media (max-width: 385px) {
+  .mast-row .brand small {
+    display: none;
+  }
+}
+@media (max-width: 372px) {
+  .mast-row .brand span {
+    display: none;
   }
 }
 
