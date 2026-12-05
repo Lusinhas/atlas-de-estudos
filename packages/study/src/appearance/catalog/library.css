@@ -1,0 +1,138 @@
+.st-areas,
+.st-courses {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 11px;
+}
+.st-areas a,
+.st-courses a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 12px;
+  border: 1px solid #b8cae0;
+  background: white;
+  color: #243c64;
+  box-shadow: 0 3px 0 #c3d2e5;
+}
+.st-areas a {
+  min-height: 80px;
+  overflow: hidden;
+  padding-right: 16px;
+}
+.st-areas a[aria-current] {
+  background: #dfeaff;
+  border-color: #4169ae;
+}
+.st-areas img {
+  width: 72px;
+  height: 78px;
+  object-fit: contain;
+  padding: 5px;
+  background: #f2f5fb;
+  border-right: 1px solid #c8d6eb;
+}
+.st-areas span,
+.st-courses span,
+.st-tracks :where(h3) span {
+  margin-left: auto;
+  font-size: 18px;
+}
+.st-courses a {
+  padding: 15px 18px;
+  gap: 4px;
+  align-items: flex-start;
+  flex-direction: column;
+}
+.st-courses span {
+  position: absolute;
+  top: 27%;
+  right: 16px;
+}
+.st-form {
+  display: grid;
+  align-items: end;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr auto;
+  gap: 14px;
+  padding: 22px;
+}
+.st-form input,
+.st-form select {
+  font-size: 14px;
+}
+.st-form .st-btn {
+  min-height: 44px;
+}
+.st-listing {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px 22px;
+  gap: 12px;
+  margin: 0 0 12px;
+}
+.st-listing h3 {
+  font:
+    710 17px / 1.4 Inter,
+    sans-serif;
+  margin: 4px 0;
+}
+.st-listing p {
+  color: #435571;
+  line-height: 1.5;
+}
+.st-module {
+  border: 1px solid #b1c5e4;
+  border-radius: 12px;
+  background: #f8fbff;
+  overflow: hidden;
+  margin-bottom: 14px;
+  box-shadow: 0 3px 0 #c2d3ec;
+}
+.st-module summary {
+  padding: 18px;
+  background: #e2ecfd;
+  font-weight: 670;
+  list-style: none;
+}
+.st-module[open] summary {
+  background: #cfdefa;
+}
+.st-module > div {
+  padding: 16px 16px 4px;
+}
+@media (max-width: 800px) {
+  .st-areas,
+  .st-courses {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .st-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .st-areas,
+  .st-courses,
+  .st-form {
+    grid-template-columns: 1fr;
+  }
+  .st-areas {
+    gap: 9px;
+  }
+  .st-areas a {
+    min-height: 64px;
+  }
+  .st-areas img {
+    width: 64px;
+    height: 62px;
+  }
+  .st-form {
+    padding: 16px;
+    gap: 16px;
+  }
+  .st-listing {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

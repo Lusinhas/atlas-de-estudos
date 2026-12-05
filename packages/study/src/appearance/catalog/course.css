@@ -1,0 +1,122 @@
+.st-directory {
+  border: 1px solid #99b7e6;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 2px 0 #c2d0e6;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+.st-directory summary,
+.st-module summary {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.st-directory summary {
+  padding: 13px 20px;
+  min-height: 61px;
+  color: #223f71;
+}
+.st-directory summary strong {
+  font-size: clamp(17px, 1.36vw, 20px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.st-directory summary small,
+.st-activities h2 small {
+  margin-left: auto;
+  padding: 3px 7px;
+  color: #426084;
+  background: #eef4fb;
+  border: 1px solid #c4d6ee;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+.st-study summary::-webkit-details-marker {
+  display: none;
+}
+.st-directory summary::after,
+.st-module summary::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border: solid #406394;
+  border-width: 0 1px 1px 0;
+  transform: rotate(45deg);
+  margin: 0 5px;
+  flex: none;
+}
+.st-module summary::after {
+  margin-left: auto;
+}
+.st-directory[open] summary::after,
+.st-module[open] summary::after {
+  transform: rotate(225deg);
+}
+.st-directory[open] summary {
+  background: #ecf3ff;
+  border-bottom: 1px solid #cfdef4;
+}
+.st-directory ol {
+  padding: 3px 16px;
+  list-style: none;
+}
+.st-directory li + li {
+  border-top: 1px solid #dbe5f3;
+}
+.st-directory li a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 52px;
+  padding: 8px;
+}
+.st-directory li a:hover {
+  background: #eff5ff;
+}
+.st-directory .st-time {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.st-time::before {
+  content: "◷ ";
+}
+.st-open {
+  margin: 0 8px;
+  color: #315891;
+  font:
+    630 14px Inter,
+    sans-serif;
+}
+.st-directory footer {
+  background: #f6f9fd;
+  border-top: 1px solid #cfdeef;
+  padding: 10px 20px 12px;
+}
+@media (max-width: 720px) {
+  .st-directory summary {
+    padding: 13px 10px;
+    gap: 6px;
+  }
+  .st-directory summary strong {
+    line-height: 1.3;
+  }
+  .st-directory ol {
+    padding: 3px 9px;
+  }
+  .st-directory li a {
+    gap: 6px;
+    padding: 7px 0;
+  }
+  .st-time::before,
+  .st-open {
+    display: none;
+  }
+  .st-directory footer {
+    padding: 9px;
+  }
+}
+.st-directory li strong {
+  font-weight: 630;
+  color: #233f70;
+}

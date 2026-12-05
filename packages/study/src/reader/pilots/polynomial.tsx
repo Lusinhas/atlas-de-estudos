@@ -1,0 +1,74 @@
+import { useState } from "react";
+
+const coefficients = [2, -3, -8, 12];
+const terms = ["2x³", "−3x²", "−8x", "+12"];
+
+export function syntheticDivision(values: number[], root: number) {
+  const sums: number[] = [];
+  for (const value of values) {
+    const previous = sums.at(-1) ?? 0;
+    sums.push(value + previous * root);
+  }
+  return sums;
+}
+
+export function Polynomial() {
+  const [step, choose] = useState(0);
+  const sums = syntheticDivision(coefficients, 2);
+  const previous = sums[step - 1];
+  const value = coefficients[step];
+  return (
+    <figure className="st-fractions st-polynomial">
+      <h3>Briot–Ruffini</h3>
+      <p>Escolha um termo do dividendo.</p>
+      <p>2x³ − 3x² − 8x + 12 dividido por x − 2 · Raiz 2</p>
+      <div className="st-actions">
+        {terms.map((term, i) => (
+          <button
+            type="button"
+            className="st-btn"
+            aria-pressed={step === i}
+            onClick={() => choose(i)}
+            key={term}
+          >
+            {term}
+          </button>
+        ))}
+      </div>
+      <div aria-live="polite" className="st-change" key={step}>
+        <p>
+          {step === 0
+            ? "Copie o primeiro coeficiente, 2."
+            : `Multiplique a soma anterior por 2 e adicione o coeficiente ${value}.`}
+        </p>
+        <strong>
+          {step ? `${previous} × 2 + (${value}) = ${sums[step]}` : "2 → 2"}
+        </strong>
+        <p>Somas obtidas · {sums.slice(0, step + 1).join(" → ")}</p>
+        {step === 3 && <p>Quociente: 2x² + x − 6. Resto: 0.</p>}
+      </div>
+      <div className="st-actions">
+        <button
+          type="button"
+          className="st-btn"
+          disabled={step === 0}
+          onClick={() => choose(step - 1)}
+        >
+          Passo anterior
+        </button>
+        <small>Passo {step + 1} de 4</small>
+        <button
+          type="button"
+          className="st-btn"
+          disabled={step === 3}
+          onClick={() => choose(step + 1)}
+        >
+          Próximo passo
+        </button>
+      </div>
+      <p className="st-print">
+        Somas obtidas · 2 → 1 → −6 → 0. Quociente 2x² + x − 6 e resto zero.
+      </p>
+    </figure>
+  );
+}

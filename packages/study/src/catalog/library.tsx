@@ -1,0 +1,63 @@
+import { areas, type Collection, updated } from "../data";
+import { Banner, Section, Trail } from "../layout";
+import { Filter } from "./filter";
+import { Results } from "./results";
+
+export function Library({ url, data }: { url: URL; data: Collection }) {
+  const area = url.searchParams.get("area");
+  const filtered = ["busca", "curso", "formato"].some((k) => url.searchParams.get(k));
+  const courses = data.facets.courses.filter((c) => !area || c.area === area);
+  return (
+    <>
+      <Trail items={[["Início", "/"], ["Biblioteca"]]} />
+      <Banner
+        large
+        title="Biblioteca de aulas"
+        image="/art/sections/library.png"
+        description="Explore as áreas de conhecimento e escolha sua próxima leitura."
+      />
+      <Section title="Explore por área">
+        <div className="st-areas">
+          {Object.entries(areas).map(([key, label]) => (
+            <a
+              key={key}
+              aria-current={key === area ? "true" : undefined}
+              href={updated(url, "area", key === area ? null : key)}
+            >
+              <img
+                alt=""
+                src={
+                  "/art/sections/area-" +
+                  key +
+                  (["matematica", "natureza"].includes(key) ? ".webp" : ".png")
+                }
+              />
+              <strong>{label}</strong>
+              <span aria-hidden="true">→</span>
+            </a>
+          ))}
+        </div>
+      </Section>
+      <Section title="Encontre uma aula">
+        <Filter url={url} facets={data.facets} />
+      </Section>
+      {filtered ? (
+        <Results url={url} data={data} />
+      ) : (
+        <Section title="Cursos por disciplina">
+          <div className="st-courses">
+            {courses.map((c) => (
+              <a className="st-box" key={c.id} href={`/aulas/${c.slug}`}>
+                <strong>{c.title}</strong>
+                <small>
+                  {c.stageCount} etapas · {c.count} aulas
+                </small>
+                <span aria-hidden="true">→</span>
+              </a>
+            ))}
+          </div>
+        </Section>
+      )}
+    </>
+  );
+}

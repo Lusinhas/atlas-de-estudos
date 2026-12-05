@@ -1,0 +1,50 @@
+import { expect, test } from "bun:test";
+import type { Block } from "../../src/data";
+import { partition } from "../../src/reader/content/chapters";
+
+test("separa leitura, exercícios e exemplos sem mostrar o comentário na teoria", () => {
+  const blocks: Block[] = [
+    { type: "heading", text: "Introdução", id: "teoria" },
+    { type: "paragraph", text: "Identifique o inteiro." },
+    { type: "paragraph", role: "question", text: "Quanto mede a metade?" },
+    { type: "callout", title: "Resposta", text: "Dois metros." },
+    { type: "heading", text: "Exemplo resolvido · Retângulos", id: "retangulos" },
+    { type: "paragraph", text: "Aplique a proporção." },
+  ];
+  const { theory, examples, exercises } = partition(blocks);
+  expect(theory[0].blocks.map((b) => b.text)).toEqual(["Identifique o inteiro."]);
+  expect(exercises[0].blocks).toEqual(blocks.slice(2, 4));
+  expect(examples[0].id).toBe("retangulos");
+});
+
+test("reúne partes editoriais da mesma prática sob uma única atividade", () => {
+  const block = {
+    type: "paragraph",
+    text: "Enunciado",
+    activity: { kind: "exercise", id: "a" },
+  };
+  const resolution = {
+    ...block,
+    text: "Resolução",
+    activity: { ...block.activity, appendTo: "a" },
+  };
+  const parts = partition([block, resolution]);
+  expect(parts.theory).toBeEmpty();
+  expect(parts.exercises[0].blocks).toEqual([block, resolution]);
+});
+
+test("identifica alternativas do banco e alternativas editoriais em uma verificação", async () => {
+  const { options } = await import("../../src/questions/model");
+  const block = { type: "paragraph", text: "Uma parte." };
+  const item = { id: "1", choices: ["Editorial", { letter: "C", content: [block] }] };
+  expect(options(item)).toEqual([
+    { letter: "A", content: "Editorial" },
+    { letter: "C", content: [block] },
+  ]);
+});
+
+test("preserva coeficientes e resto durante a divisão sintética", async () => {
+  const { syntheticDivision } = await import("../../src/reader/pilots/polynomial");
+  expect(syntheticDivision([2, -3, -8, 12], 2)).toEqual([2, 1, -6, 0]);
+  expect(syntheticDivision([1, 0, 0], -2)).toEqual([1, -2, 4]);
+});

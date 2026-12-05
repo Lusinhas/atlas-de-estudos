@@ -1,0 +1,122 @@
+.st-box {
+  background: white;
+  border: 1px solid var(--edge);
+  border-radius: 13px;
+  box-shadow: 0 3px 0 #c2d3ec;
+}
+.st-study :is(a, button, summary) {
+  transition:
+    background-color 0.16s,
+    box-shadow 0.16s,
+    transform 0.16s;
+}
+.st-study :focus-visible {
+  outline: 3px solid #2658cf;
+  outline-offset: 3px;
+}
+.st-study .st-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 37px;
+  background: #fff;
+  border: 1px solid #9ab7e4;
+  color: #274886;
+  border-radius: 8px;
+  box-shadow: 0 2px 0 #acc4e4;
+  padding: 7px 14px;
+  font:
+    650 14.08px / 1.4 Inter,
+    sans-serif;
+  cursor: pointer;
+  text-align: center;
+}
+.st-study .st-primary,
+.st-banner .st-btn {
+  background: #2947c9;
+  border: 2px solid #192d72;
+  color: white;
+  font-weight: 760;
+  box-shadow: 0 4px 0 #172864;
+  border-radius: 10px;
+  padding: 9px 17px;
+}
+.st-banner .st-btn {
+  font-size: 16px;
+  line-height: 1.2;
+  min-height: 43px;
+}
+.st-study :is(.st-btn, button, summary, .st-box[href]):is(:hover, :focus-visible) {
+  transform: translateY(-1px);
+}
+.st-study .st-btn:active {
+  transform: translateY(2px);
+  box-shadow: none;
+}
+.st-study button:disabled {
+  cursor: default;
+  opacity: 0.65;
+}
+.st-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.st-study :is(label, legend) {
+  color: #243b59;
+  font-weight: 630;
+  font-size: 14px;
+}
+.st-study :is(label > input:not([type="radio"]), label > select, textarea) {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+  background: #fbfdff;
+  border: 1px solid #9aaecb;
+  padding: 11px;
+  border-radius: 7px;
+  color: #243b59;
+  font: inherit;
+  font-weight: 430;
+  min-height: 44px;
+}
+.st-study textarea {
+  min-height: 90px;
+}
+.st-number {
+  display: grid;
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  border: 1px solid #9ab5d6;
+  border-radius: 50%;
+  font-size: 13px;
+  color: #385883;
+}
+.st-book {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 35px;
+  height: 35px;
+  background: #e5effc;
+  border: 1px solid #b5d0f0;
+  border-radius: 8px;
+  color: #38619e;
+}
+.st-study :is(a, button) svg {
+  vertical-align: middle;
+}
+@media (prefers-reduced-motion: reduce) {
+  .st-study * {
+    animation: none;
+    transition: none;
+    scroll-behavior: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .st-study :is(a, button, summary) {
+    transition: none;
+  }
+}

@@ -1,0 +1,59 @@
+import { Icon } from "@atlas/view";
+import type { Progress } from "../actions/progress";
+import { useQuiz } from "./controller";
+import { QuizForm } from "./form";
+export function Assessment({
+  id,
+  progress,
+  exit,
+}: {
+  id: string;
+  progress: Progress;
+  exit?: () => void;
+}) {
+  const state = useQuiz(id, progress);
+  const { quiz, score, error, busy, start } = state;
+  return (
+    <section id="verificacao" className="st-assessment st-box">
+      <header>
+        <span className="st-book" aria-hidden="true">
+          <Icon name="exam" size={18} />
+        </span>
+        <div>
+          <h2>Verificação da aula</h2>
+          <small>3 questões  |  Mínimo de 2 acertos</small>
+        </div>
+        {(!quiz || score) && (
+          <button
+            type="button"
+            className="st-btn st-primary"
+            onClick={start}
+            disabled={busy}
+          >
+            {score || progress.approved ? "Refazer verificação" : "Iniciar verificação"}
+              →
+          </button>
+        )}
+      </header>
+      <QuizForm state={state} />
+      {score && (
+        <p role="status">
+          {score.correct} de {score.total} acertos. 
+          {score.passed ? "Verificação concluída." : "Revise e tente novamente."}
+          {score.passed && exit && (
+            <button type="button" onClick={exit}>
+              Continuar
+            </button>
+          )}
+        </p>
+      )}
+      {error && <p role="alert">{error}</p>}
+      {!quiz && (
+        <footer>
+          <Icon name="lesson" size={14} />  Conclua a leitura e a verificação para
+          liberar a Aula rápida.
+        </footer>
+      )}
+    </section>
+  );
+}
