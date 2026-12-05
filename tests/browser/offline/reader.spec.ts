@@ -6,6 +6,17 @@ test("baixa dados e figura reais, responde sem rede e remove apenas o pacote", a
   context,
   page,
 }) => {
+  const reader = "/caderno/sem-rede/leitor";
+
+  for (const path of [reader, reader + ".html"]) {
+    const url = `${path}?aula=${lesson}`;
+    const response = await page.request.get(url, { maxRedirects: 0 });
+
+    expect(response.status()).toBe(200);
+    expect(response.headers()["content-type"]).toContain("text/html");
+    expect(await response.text()).toContain("Leitura sem rede");
+  }
+
   await page.goto(`/caderno/sem-rede?aula=${lesson}`);
   await page.getByRole("button", { name: "Consultar tamanho" }).click();
   await page.getByRole("button", { name: "Confirmar download" }).click();
@@ -33,6 +44,11 @@ test("baixa dados e figura reais, responde sem rede e remove apenas o pacote", a
   await exercise.getByRole("button", { name: "Registrar resposta" }).click();
   await expect(exercise.getByRole("status")).toContainText("Resposta correta");
   await page.reload();
+  await expect(choice).toBeChecked();
+
+  const savedAddress = `${reader}?aula=${lesson}`;
+  await page.goto(savedAddress);
+  await expect(page).toHaveURL(new RegExp(`${reader}\\?aula=`));
   await expect(choice).toBeChecked();
 
   await page.goto("/caderno/sem-rede/leitor.html");

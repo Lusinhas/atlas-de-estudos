@@ -1,12 +1,11 @@
 import { loadImage } from "../../../application/data/offline/storage/records";
-import { imageRequest, navigation, shellFile } from "./routes";
+import { imageRequest, navigation, readerFile, readerPage, shellFile } from "./routes";
 
 import type { ReaderScope } from "./scope";
 
 declare const OFFLINE_CACHE: string;
 declare const OFFLINE_FILES: string[];
 const scope = globalThis as unknown as ReaderScope;
-const reader = "/caderno/sem-rede/leitor.html";
 
 scope.addEventListener("install", (event) => {
   event.waitUntil(install());
@@ -56,14 +55,14 @@ async function activate() {
 }
 
 async function navigate(request: Request, path: string) {
-  if (path.endsWith("/leitor") || path === reader) {
-    return cached(reader);
+  if (readerPage(path)) {
+    return cached(readerFile);
   }
 
   try {
     return await fetch(request);
   } catch {
-    return cached(reader);
+    return cached(readerFile);
   }
 }
 

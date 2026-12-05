@@ -1,4 +1,10 @@
 const root = "/caderno/sem-rede";
+const reader = root + "/leitor";
+export const readerFile = reader + ".html";
+
+export function readerPage(path: string) {
+  return path === reader || path === readerFile;
+}
 
 export function navigation(path: string) {
   return (
@@ -6,8 +12,7 @@ export function navigation(path: string) {
     path === "/caderno/" ||
     path === root ||
     path === root + "/" ||
-    path === root + "/leitor" ||
-    path === root + "/leitor.html"
+    readerPage(path)
   );
 }
 
