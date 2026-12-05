@@ -20,7 +20,7 @@ export default defineConfig({
     ? undefined
     : {
         command: "node --experimental-strip-types browser/host/index.ts",
-        url: baseURL + "/api/saude",
+        url: `${baseURL}/api/saude`,
         reuseExistingServer: false,
         timeout: 90_000,
       },

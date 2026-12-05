@@ -26,7 +26,7 @@ export function inspect(directory: string, root: string): string[] {
   const issues: string[] = [];
 
   if (!files.includes(index)) {
-    issues.push("falta " + index);
+    issues.push(`falta ${index}`);
   }
   if (folders.length && implementations.length) {
     issues.push("agrupador contém arquivos além do índice");
@@ -38,18 +38,18 @@ export function inspect(directory: string, root: string): string[] {
   for (const file of implementations) {
     const name = basename(file, extname(file)).replace(/\.(spec|test)$/, "");
     if (!/^[a-z]+$/.test(name)) {
-      issues.push("nome de arquivo inválido: " + file);
+      issues.push(`nome de arquivo inválido: ${file}`);
     }
   }
 
   for (const folder of folders) {
     if (!/^[a-z]+$/.test(folder.name)) {
-      issues.push("nome de diretório inválido: " + folder.name);
+      issues.push(`nome de diretório inválido: ${folder.name}`);
     }
   }
 
   return [
-    ...issues.map((issue) => path + " — " + issue),
+    ...issues.map((issue) => `${path} — ${issue}`),
     ...folders.flatMap((folder) => inspect(join(directory, folder.name), root)),
   ];
 }

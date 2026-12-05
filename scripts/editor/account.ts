@@ -41,11 +41,11 @@ export async function provision(state: string) {
       username,
       hash.join("$"),
       new Date().toISOString(),
-    ].map((value) => "'" + value.replaceAll("'", "''") + "'");
+    ].map((value) => `'${value.replaceAll("'", "''")}'`);
 
     await writeFile(
       file,
-      "INSERT INTO admin_users (" + fields + ") VALUES (" + values.join(",") + ");",
+      `INSERT INTO admin_users (${fields}) VALUES (${values.join(",")});`,
       { mode: 0o600 },
     );
 
@@ -67,7 +67,7 @@ export async function provision(state: string) {
       { stdio: "inherit" },
     );
 
-    process.stdout.write("Usuário local: " + username + "\nSenha: " + password + "\n");
+    process.stdout.write(`Usuário local: ${username}\nSenha: ${password}\n`);
   } finally {
     await rm(temporary, { recursive: true, force: true });
   }

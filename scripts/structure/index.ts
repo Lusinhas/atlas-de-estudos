@@ -23,7 +23,7 @@ export function verify() {
 if (import.meta.main) {
   const errors = verify();
   if (errors.length) {
-    process.stderr.write(errors.join("\n") + "\n");
+    process.stderr.write(`${errors.join("\n")}\n`);
     process.exitCode = 1;
   } else {
     process.stdout.write("Estrutura dos módulos verificada.\n");
