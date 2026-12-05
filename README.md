@@ -36,6 +36,6 @@ Abra **[o Atlas local](http://127.0.0.1:8787)**. No primeiro build, o frontend b
 
 ## Licença
 
-O código é distribuído sob a licença MIT. As fontes e ilustrações têm licenças próprias. A ilustração da capa é de Stickers, no Flaticon.
+O código é distribuído sob a licença MIT. As fontes e ilustrações têm licenças próprias. A ilustração da capa foi criada por Stickers no Flaticon.
 
-[Licença do código](LICENSE) · [Créditos das ilustrações](https://atlas.lucinhas.workers.dev/art/credits.txt) · [Licença das fontes](https://openfontlicense.org/open-font-license-official-text/)
+[Licença do código](LICENSE) · [Obra da capa no Flaticon](https://www.flaticon.com/free-sticker/student_4860827) · [Créditos das ilustrações](https://atlas.lucinhas.workers.dev/art/credits.txt) · [Licença das fontes](https://openfontlicense.org/open-font-license-official-text/)

@@ -7,15 +7,16 @@ interface Credit {
 export function credits(assets: Credit[]) {
   const works = assets.filter((asset) => asset.work);
   const lines = works.map(({ path, work, description }) =>
-    [path, description, work].filter(Boolean).join(" · "),
+    [path, description, "Stickers no Flaticon", work].filter(Boolean).join(" · "),
   );
 
   return [
     "Ilustrações das páginas de estudo",
-    "Stickers no Flaticon · Retro Cartoon Flat",
+    "Ilustrações de Stickers no Flaticon",
     "https://www.flaticon.com/authors/stickers",
     "Licença Flaticon para uso com atribuição",
-    "https://www.flaticon.com/license/license.pdf",
+    "https://media.flaticon.com/license/license.pdf",
+    "https://www.flaticon.com/terms-of-use",
     "",
     ...lines,
     "",

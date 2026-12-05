@@ -16,7 +16,11 @@ Para mudar a porta, use `make dev PORT=8800`. O caderno pertence à origem do si
 
 ## Fontes e ilustrações
 
-Na primeira compilação, o frontend baixa os arquivos identificados pelo catálogo de arte e confere cada SHA-256. Os arquivos originais ficam em `services/frontend/.atlas/assets`. A distribuição inclui as imagens e as fontes em `services/frontend/dist`.
+Na primeira compilação, o frontend baixa os arquivos identificados pelo catálogo de arte e confere cada SHA-256. Os arquivos originais ficam em `services/frontend/.atlas/assets`. O build prepara as imagens e as fontes para uso no site em `services/frontend/dist` e gera a ficha `/art/credits.txt`.
+
+As ilustrações de Stickers no Flaticon têm licença própria. Preserve o crédito visível ao publicar o site. Para redistribuir as imagens do cache ou do build como arquivos independentes, obtenha autorização do Flaticon.
+
+[Licença com atribuição](https://media.flaticon.com/license/license.pdf) · [Termos de uso do Flaticon](https://www.flaticon.com/terms-of-use)
 
 A fonte de títulos Atlas Incisa é gerada a partir da Bricolage Grotesque, distribuída sob a SIL Open Font License. O build fixa o tamanho óptico e a largura, preserva o peso variável e aplica o desenho do Atlas a seis letras. As fontes necessárias vêm de endereços públicos, inclusive em uma instalação nova.
 
