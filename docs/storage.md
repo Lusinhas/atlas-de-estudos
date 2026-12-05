@@ -12,6 +12,15 @@ O D1 guarda o catálogo e decide o que está publicado. O R2 guarda os bytes das
 
 [Esquema do D1](../services/backend/migrations) · [Caderno](../services/frontend/src/features/personal/state/storage) · [Pacotes locais](../services/frontend/src/features/offline/data/storage) · [Cache do leitor](../services/frontend/offline/shell.ts) · [Tentativa do simulado](../services/frontend/src/features/simulation/data/storage.ts)
 
+## Atualizar uma instalação existente
+
+Para continuar usando o acervo atual, configure `ATLAS_D1_ID` com o identificador do banco existente e `ATLAS_R2_BUCKET` com o nome do bucket existente, na mesma conta Cloudflare. Antes de executar `make migrate-remote`, valide as migrações em uma cópia do D1 e confira se uma mídia conhecida abre com a cópia correspondente do R2. Preserve também a origem pública do frontend para que o navegador mantenha acesso ao armazenamento local.
+
+| Dados da versão anterior | Comportamento na atualização |
+| --- | --- |
+| Aulas baixadas | O leitor anterior salvava os pacotes em `atlas-leituras-offline`. O leitor atual abre `atlas-leituras`. Os pacotes antigos precisam ser baixados novamente enquanto as aulas estiverem disponíveis. |
+| Caderno salvo somente no aparelho | Alguns perfis antigos têm o marcador `offline` em `atlas-vivo`. As anotações desses perfis continuam no navegador, mas ficam invisíveis no caderno atual. Para preservar o acesso, mantenha os dados do site e valide a migração desses perfis antes de trocar a versão. |
+
 ## Da publicação à leitura de uma mídia
 
 A suíte HTTP usa o SVG `media/test-http.svg`. O registro de teste no D1 aponta para o objeto físico `stage/test-http.svg` no R2. Ao receber `GET /api/assets/media/test-http.svg`, a API consulta `assets.key` e lê o endereço em `assets.object_key`. Registros antigos sem `object_key` usam a própria chave como endereço físico. O teste compara os bytes com o SVG original, confere o ETag via `HEAD` e pede os quatro primeiros bytes com `Range`. Um objeto R2 sem registro no catálogo responde com 404 pela API. [Registro de teste](../tests/http/fixtures/catalog.sql) · [Conferência HTTP](../tests/http/media.ts) · [Leitura no Worker](../services/backend/src/features/media/reading/download.rs)
