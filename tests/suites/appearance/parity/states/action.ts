@@ -10,8 +10,12 @@ export type Step =
   | { method: "wait"; target: Target }
   | { method: "reload" };
 
+export function selector(target: Target, side: Side) {
+  return typeof target === "string" ? target : target[side];
+}
+
 export function stateRegion(page: Page, side: Side, target: Target) {
-  return page.locator(typeof target === "string" ? target : target[side]);
+  return page.locator(selector(target, side));
 }
 
 export async function applySteps(
