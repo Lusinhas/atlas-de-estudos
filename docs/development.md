@@ -26,6 +26,7 @@ Use este guia para localizar o código de uma funcionalidade e escolher a verifi
 | Contrato HTTP, elegibilidade e revisões com D1 local | `make build && make test-backend` |
 | Fluxo do simulado no Chromium, da escolha da banca até o registro do erro | `make build && bun run --bun --cwd tests browser browser/simulation.spec.ts --project=desktop` |
 | Formatação, lint e tipos do frontend | `make check-frontend` |
+| Formatação, lint e tipos dos testes e scripts | `make check-scripts` |
 | Verificações completas antes da revisão | `make check` |
 
 O teste Rust compila a biblioteca para rodar os casos de entrada. `make test-backend` e o comando do Playwright usam os Workers já compilados. Se só um serviço mudou e o outro já está compilado, rode `make build-backend` ou `make build-frontend` antes de repetir o teste. `make test` compila os dois Workers e executa os testes Rust, HTTP e de navegador em desktop e celular. [Makefile](../Makefile)

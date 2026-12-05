@@ -2,7 +2,7 @@
 FRONTEND := services/frontend
 BACKEND := services/backend
 WRANGLER := $(FRONTEND)/node_modules/.bin/wrangler
-BIOME := $(FRONTEND)/node_modules/.bin/biome
+BIOME := $(CURDIR)/$(FRONTEND)/node_modules/.bin/biome
 STATE ?= $(CURDIR)/.atlas/local
 PORT ?= 8787
 BUN ?= bun
@@ -67,11 +67,12 @@ check-rust:
 	$(RUST) cargo clippy --locked --target $(TARGET) --all-targets -- -D warnings
 
 check-frontend:
-	$(BUN) $(BIOME) check scripts $(FRONTEND)/src $(FRONTEND)/worker \
-		$(FRONTEND)/offline $(FRONTEND)/runtime $(FRONTEND)/vite.config.ts tests
+	cd $(FRONTEND) && $(BUN) "$(BIOME)" check biome.json src worker offline \
+		runtime vite.config.ts
 	$(BUN) run --bun --cwd $(FRONTEND) check
 
 check-scripts:
+	cd tests && $(BUN) "$(BIOME)" check . ../scripts
 	$(BUN) $(FRONTEND)/node_modules/.bin/tsc --project tests/tsconfig.json
 
 audit:
