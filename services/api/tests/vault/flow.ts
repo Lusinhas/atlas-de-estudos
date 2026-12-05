@@ -1,7 +1,9 @@
 import { syncPullResponseDtoSchema, vaultStatusDtoSchema } from "@atlas/core";
 import { digest } from "../../src/runtime";
 import { type Client, confirm } from "../fixtures";
+import { bytePages } from "./pages";
 import { device, id, push, rejected, sealed } from "./records";
+import { largeBatch, largeConflicts } from "./volume";
 
 export async function synchronization(client: Client) {
   const token = crypto.randomUUID();
@@ -71,7 +73,9 @@ export async function synchronization(client: Client) {
     "Cursor no POST",
   );
 
-  await client.json(`cofres/aparelhos/${device}?cofreId=${id}`, "DELETE");
+  await bytePages(client, next.nextCursor);
+  await largeBatch(client);
+  await largeConflicts(client);
   await rejected(client, [sealed("C")]);
   await client.json(`cofres/meu?cofreId=${id}`, "DELETE");
   await client.json(`cofres/meu?cofreId=${id}`, "GET", undefined, 410);

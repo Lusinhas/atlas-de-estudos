@@ -2,6 +2,9 @@ import { vaultCreateSchema, vaultIdentifierSchema } from "@atlas/core";
 
 import { type Context, deny, digest, Failure, first, invalid } from "../../runtime";
 
+export const authorizedDevice = `EXISTS(SELECT 1 FROM vault_devices d JOIN vaults v
+  ON v.id=d.vault_id WHERE d.vault_id=? AND d.device_id=? AND v.deleted_at IS NULL)`;
+
 export interface VaultRecord {
   id: string;
   createdAt: string;

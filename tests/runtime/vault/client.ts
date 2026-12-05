@@ -3,9 +3,11 @@ import assert from "node:assert/strict";
 import {
   createDeviceId,
   deriveVaultCredentials,
+  type EncryptedRecord,
   formatSyncPhrase,
   generateVaultKey,
   parseSyncPhrase,
+  syncPushResponseDtoSchema,
 } from "@atlas/core";
 import { origin } from "../../index";
 import type { Service } from "../checks";
@@ -48,6 +50,17 @@ export class Device {
     await reply.body?.cancel();
 
     return client;
+  }
+
+  async push(records: EncryptedRecord[]) {
+    const reply = await this.request("sincronizacao/enviar", {
+      vaultId: this.access.vaultId,
+      deviceId: this.id,
+      records,
+    });
+    assert.equal(reply.status, 200);
+
+    return syncPushResponseDtoSchema.parse(await reply.json());
   }
 
   request(path: string, payload?: unknown) {

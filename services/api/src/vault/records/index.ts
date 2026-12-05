@@ -1,1 +1,2 @@
-export { pull, push } from "./sync";
+export { pull } from "./pull";
+export { push } from "./push";
