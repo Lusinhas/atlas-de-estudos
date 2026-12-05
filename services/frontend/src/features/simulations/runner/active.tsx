@@ -1,5 +1,7 @@
-import { ItemReader } from "~/features/simulations/reading";
-import { clock, move, type Session } from "~/features/simulations/session";
+import { ArrowLeft, ArrowRight, CheckCheck } from "lucide-react";
+import { ItemReader, Navigation, Progress } from "~/features/simulations/reading";
+import { move, type Session } from "~/features/simulations/session";
+import { SectionTitle } from "~/ui/practice";
 
 interface Props {
   session: Session;
@@ -16,53 +18,49 @@ export function Active({ session: s, now, update, finish, grading }: Props) {
     update({ ...s, choices: { ...s.choices, [item.id]: v } });
 
   return (
-    <section className="pr-card pr-pad">
-      <h2>Caderno do simulado</h2>
+    <section className="sim-active">
+      <SectionTitle>Caderno do simulado</SectionTitle>
+      <Progress session={s} now={now} />
       {s.items.length < s.requested && (
         <p>
           <b>Caderno incompleto</b> · {s.items.length} questões disponíveis.
         </p>
       )}
-      <p>
-        Tempo restante <b>{clock(s.deadline - now)}</b>
-      </p>
-      <fieldset disabled={s.locked} className="pr-session">
-        <nav aria-label="Questões do simulado">
-          {s.items.map((v, i) => (
-            <button
-              className="pr-button"
-              type="button"
-              key={v.id}
-              aria-current={i === s.index ? "step" : undefined}
-              onClick={() => navigate(i)}
-            >
-              {i + 1}
-            </button>
-          ))}
-        </nav>
-        <h3>
-          Questão {s.index + 1} de {s.items.length}
-        </h3>
-        <p>
-          {item.board} · {item.year} · {item.subject}
-        </p>
-        <ItemReader
-          key={item.id}
-          id={item.id}
-          selection={s.choices[item.id] ?? ""}
-          choose={choose}
-        />
-        <div className="pr-actions">
+      <fieldset disabled={s.locked} className="sim-session">
+        <Navigation session={s} navigate={navigate} />
+        <article className="pr-card sim-paper" aria-label="Questão atual">
+          <header>
+            <h3>
+              Questão {s.index + 1} de {s.items.length}
+            </h3>
+            <span>
+              {item.board} · {item.year} · {item.subject}
+            </span>
+          </header>
+          <ItemReader
+            key={item.id}
+            id={item.id}
+            selection={s.choices[item.id] ?? ""}
+            choose={choose}
+          />
+          <button
+            className="sim-clear"
+            type="button"
+            disabled={!s.choices[item.id]}
+            onClick={() => choose("")}
+          >
+            Limpar resposta
+          </button>
+        </article>
+        <div className="pr-actions sim-paging">
           <button
             className="pr-button"
             type="button"
             disabled={!s.index}
             onClick={() => navigate(s.index - 1)}
           >
+            <ArrowLeft size={16} aria-hidden="true" />
             Questão anterior
-          </button>
-          <button className="pr-button" type="button" onClick={() => choose("")}>
-            Limpar resposta
           </button>
           <button
             className="pr-button"
@@ -71,21 +69,25 @@ export function Active({ session: s, now, update, finish, grading }: Props) {
             onClick={() => navigate(s.index + 1)}
           >
             Próxima questão
+            <ArrowRight size={16} aria-hidden="true" />
           </button>
         </div>
       </fieldset>
-      <button
-        className="pr-button primary"
-        type="button"
-        disabled={grading}
-        onClick={finish}
-      >
-        {grading
-          ? "Corrigindo…"
-          : s.locked
-            ? "Tentar corrigir novamente"
-            : "Corrigir simulado"}
-      </button>
+      <div className="sim-submit">
+        <button
+          className="pr-button primary"
+          type="button"
+          disabled={grading}
+          onClick={finish}
+        >
+          <CheckCheck size={18} aria-hidden="true" />
+          {grading
+            ? "Corrigindo…"
+            : s.locked
+              ? "Tentar corrigir novamente"
+              : "Corrigir simulado"}
+        </button>
+      </div>
     </section>
   );
 }

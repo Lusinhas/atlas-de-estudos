@@ -60,10 +60,29 @@ test("o simulado retoma a resposta e a corrige no servidor", async ({ page }) =>
   await page.reload();
 
   await expect(answer).toBeChecked();
+  await expect(page.getByRole("progressbar")).toHaveAccessibleName(
+    "Questões respondidas 1 de 1",
+  );
+  await expect(
+    page.getByRole("button", { name: "Questão 1, respondida" }),
+  ).toHaveAttribute("aria-current", "step");
   await page.getByRole("button", { name: "Corrigir simulado" }).click();
 
   await expect(
     page.getByRole("heading", { name: "Resultado do simulado" }),
   ).toBeVisible();
-  await expect(page.getByText(/1 corretas? · 0 incorretas?/)).toBeVisible();
+  const totals = page.getByLabel("Desempenho no simulado");
+  for (const [label, count] of [
+    ["Corretas", "1"],
+    ["Incorretas", "0"],
+    ["Omitidas", "0"],
+    ["Alteradas", "0"],
+  ]) {
+    await expect(
+      totals
+        .locator("div")
+        .filter({ has: page.getByText(label, { exact: true }) })
+        .locator("dd"),
+    ).toHaveText(count);
+  }
 });

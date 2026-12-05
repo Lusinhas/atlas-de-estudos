@@ -17,7 +17,19 @@ export function Runner({ catalog, owner }: { catalog: Catalog; owner: string }) 
   const [message, show] = useState("");
   const [grading, busy] = useState(false);
   const lock = useRef(false);
+  const panel = useRef<HTMLDivElement>(null);
+  const stage = !session ? "setup" : session.score ? "result" : "active";
+  const previous = useRef(stage);
   const [time, tick] = useState(() => Date.now());
+
+  useEffect(() => {
+    if (previous.current !== stage) {
+      const title = panel.current?.querySelector("h2");
+      title?.setAttribute("tabindex", "-1");
+      title?.focus();
+      previous.current = stage;
+    }
+  }, [stage]);
 
   useEffect(() => {
     try {
@@ -76,7 +88,7 @@ export function Runner({ catalog, owner }: { catalog: Catalog; owner: string }) 
   }, [time, session, finish]);
 
   return (
-    <>
+    <div ref={panel}>
       {!session && <Setup catalog={catalog} start={set} />}
       {session?.score && (
         <Result
@@ -96,7 +108,7 @@ export function Runner({ catalog, owner }: { catalog: Catalog; owner: string }) 
           grading={grading}
         />
       )}
-      <p role="status">{message}</p>
-    </>
+      {message && <p role="status">{message}</p>}
+    </div>
   );
 }

@@ -1,0 +1,94 @@
+.sim-tracker,
+.sim-time,
+.sim-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.sim-tracker {
+  justify-content: space-between;
+  padding: 16px clamp(16px, 2vw, 28px);
+  color: #304a72;
+}
+.sim-tracker label {
+  display: grid;
+  gap: 6px;
+  flex: 1 1 140px;
+  max-width: 340px;
+  font-weight: 650;
+}
+.sim-tracker progress {
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border: 0;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #dfe9f8;
+}
+.sim-tracker progress::-webkit-progress-bar {
+  background: #dfe9f8;
+}
+.sim-tracker progress::-webkit-progress-value {
+  background: #3559b2;
+}
+.sim-tracker progress::-moz-progress-bar {
+  background: #3559b2;
+}
+.sim-time {
+  color: #344d73;
+  border-inline-start: 1px solid #d1def0;
+  padding-inline-start: 16px;
+}
+.sim-time span {
+  display: grid;
+  font-size: 0.84rem;
+}
+.sim-time b {
+  font:
+    700 1.35rem / 1.25 Inter,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.sim-tracker label span {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+.sim-tracker label b {
+  color: #334e80;
+  font-size: 0.88rem;
+  font-variant-numeric: tabular-nums;
+}
+.sim-nav {
+  margin: 16px 0;
+  gap: 8px;
+}
+.sim-nav button {
+  display: inline-flex;
+  gap: 3px;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid #9db6d9;
+  border-radius: 9px;
+  background: white;
+  box-shadow: 0 2px #b8c9e3;
+  color: #294b81;
+  font:
+    670 0.95rem Inter,
+    sans-serif;
+  cursor: pointer;
+}
+.sim-nav button:has(svg) {
+  background: #e4f2ed;
+  color: #265d4c;
+}
+.sim-nav button[aria-current] {
+  color: white;
+  background: #284cb4;
+  border-color: #203b85;
+}
