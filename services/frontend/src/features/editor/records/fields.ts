@@ -39,6 +39,7 @@ const definitions: Partial<Record<SectionName, Field[]>> = {
   questions: [
     field("examId", "Identificador da prova", "text", true),
     field("number", "Número", "integer", true),
+    field("code", "Código da questão"),
     kind,
     field("difficulty", "Dificuldade"),
     field("subjectId", "Identificador do assunto"),

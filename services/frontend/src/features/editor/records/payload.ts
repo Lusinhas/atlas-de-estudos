@@ -42,6 +42,18 @@ export function formPayload(
   }
 
   const status = data.get("transcriptionStatus");
+
+  if (
+    status === "verified" &&
+    ["statement", "context", "answer", "kind", "theme", "choices"].some(
+      (key) => key in result,
+    )
+  ) {
+    throw new Error(
+      "Salve as alterações antes de marcar a transcrição como verificada.",
+    );
+  }
+
   if (status === "pending" || status === "verified") {
     result.transcriptionStatus = status;
   }
