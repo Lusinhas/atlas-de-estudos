@@ -15,6 +15,12 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [tsconfig.json](../../services/frontend/tsconfig.json) — Verifica React e TypeScript em modo estrito e sem emissão, incluindo scripts e testes, e resolve `~/` a partir de `src/`.
 - [wrangler.jsonc](../../services/frontend/wrangler.jsonc) — Define o Worker do site, a pasta de arquivos estáticos, o vínculo com a API e os valores padrão de observabilidade.
 
+## [licenses/](../../services/frontend/licenses/)
+
+- [feather.txt](../../services/frontend/licenses/feather.txt) — Preserva a permissão MIT de Cole Bemis para os ícones Feather incorporados pelo Lucide, conforme a distribuição Feather 4.29.2.
+- [remark.txt](../../services/frontend/licenses/remark.txt) — Fornece a licença MIT publicada no repositório de remark-math para as versões de remark-math e rehype-katex que omitem o texto no pacote npm.
+- [swagger.txt](../../services/frontend/licenses/swagger.txt) — Reúne as atribuições das bibliotecas do relatório de tamanho do Swagger UI e identifica o JavaScript correspondente por versão e SHA-256.
+
 ## [scripts/](../../services/frontend/scripts/)
 
 - [index.ts](../../services/frontend/scripts/index.ts) — Executa primeiro a preparação de recursos visuais e em seguida a compilação dos programas do navegador e dos Workers.
@@ -40,8 +46,8 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [index.ts](../../services/frontend/scripts/assets/output/index.ts) — Grava cada recurso em `dist/` e encaminha os destinos WebP para a conversão de imagem adequada.
 - [brand.ts](../../services/frontend/scripts/assets/output/brand.ts) — Renderiza o componente da marca em SVG para gerar o favicon utilizado pelo site.
 - [image.ts](../../services/frontend/scripts/assets/output/image.ts) — Converte as ilustrações para WebP, redimensionando as artes de trilha e centralizando as demais sobre fundo transparente.
-- [math.ts](../../services/frontend/scripts/assets/output/math.ts) — Copia as fontes do pacote KaTeX e sua folha minificada para que as fórmulas usem recursos locais.
-- [swagger.ts](../../services/frontend/scripts/assets/output/swagger.ts) — Copia o Swagger UI e os avisos de licença de sua distribuição para os ativos locais da documentação da API.
+- [math.ts](../../services/frontend/scripts/assets/output/math.ts) — Copia o CSS e as fontes KaTeX e combina os avisos de nome reservado incorporados nos TTF com o texto completo da OFL.
+- [swagger.ts](../../services/frontend/scripts/assets/output/swagger.ts) — Confere a versão e o hash do JavaScript, depois copia o Swagger UI, seus avisos oficiais e as licenças dos componentes para a documentação da API.
 
 #### [scripts/assets/typeface/](../../services/frontend/scripts/assets/typeface/)
 
@@ -56,6 +62,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [graph.ts](../../services/frontend/scripts/bundle/graph.ts) — Percorre o grafo produzido pelo Bun para descobrir módulos a pré-carregar por seção e os necessários ao leitor offline.
 - [outputs.ts](../../services/frontend/scripts/bundle/outputs.ts) — Mantém o inventário dos módulos JavaScript gerados e remove arquivos antigos após a conclusão do build.
 - [rendering.ts](../../services/frontend/scripts/bundle/rendering.ts) — Aplica no build do cliente o plugin que redireciona a formatação de conteúdo para a implementação de carregamento adiado.
+
+### [scripts/notices/](../../services/frontend/scripts/notices/)
+
+- [index.ts](../../services/frontend/scripts/notices/index.ts) — Publica a licença do Atlas e agrupa os textos das dependências compartilhadas nos artefatos do navegador e do Worker.
+- [packages.ts](../../services/frontend/scripts/notices/packages.ts) — Seleciona os pacotes que contribuíram bytes para os bundles do Bun, lê suas licenças e completa os avisos de Feather e remark.
 
 ## [tests/](../../services/frontend/tests/)
 
@@ -124,6 +135,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/worker/](../../services/frontend/tests/worker/)
 
+- [notices.test.ts](../../services/frontend/tests/worker/notices.test.ts) — Verifica que os avisos públicos chegam ao binding de arquivos sem depender da autenticação e que o build inclui os avisos ausentes nos pacotes de ícones e fórmulas.
 - [privacy.test.ts](../../services/frontend/tests/worker/privacy.test.ts) — Inspeciona os cookies encaminhados durante a renderização no servidor e limita o envio da sessão editorial ao painel.
 - [requests.ts](../../services/frontend/tests/worker/requests.ts) — Fornece requisições com marcadores aleatórios e serviços simulados com falha para os testes de privacidade e de monitoramento do Worker.
 - [runtime.test.ts](../../services/frontend/tests/worker/runtime.test.ts) — Testa a ativação explícita do monitoramento, a omissão de dados da requisição nos logs e o tratamento de erros de proxy, arquivos e renderização.

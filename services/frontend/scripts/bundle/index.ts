@@ -1,3 +1,4 @@
+import { writeNotices } from "../notices";
 import { compile } from "./compile";
 import { browserModules } from "./graph";
 import { trackModules } from "./outputs";
@@ -11,15 +12,20 @@ export async function bundles() {
   const { pages, reader } = browserModules(client.metafile);
   const clean = await trackModules(client.outputs);
 
-  await compile(
+  const viewer = await compile(
     "src/application/documentation/viewer.ts",
     "dist/api/docs",
     "viewer.js",
   );
-  await compile("src/features/notebook/worker/index.ts", "dist", "sw.js", {
-    define: { ATLAS_READER_MODULES: JSON.stringify(reader) },
-  });
-  await compile("src/index.ts", "build", "index.[ext]", {
+  const offline = await compile(
+    "src/features/notebook/worker/index.ts",
+    "dist",
+    "sw.js",
+    {
+      define: { ATLAS_READER_MODULES: JSON.stringify(reader) },
+    },
+  );
+  const server = await compile("src/index.ts", "build", "index.[ext]", {
     conditions: ["worker", "workerd", "browser"],
     define: { ATLAS_PAGE_MODULES: JSON.stringify(pages) },
   });
@@ -28,5 +34,6 @@ export async function bundles() {
     "dist/_headers",
     "/modules/*\n  Cache-Control: public, max-age=31536000, immutable\n",
   );
+  await writeNotices([client, viewer, offline, server]);
   await clean();
 }

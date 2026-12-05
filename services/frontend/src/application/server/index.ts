@@ -8,7 +8,8 @@ import { documentResponse } from "./render";
 
 const staticPath =
   /^\/(?:art|math|fonts|modules)\/.+\.(?:js|css|woff2?|png|jpe?g|webp|gif|svg|avif)$/i;
-const licenseFile = /^\/(?:art\/credits|fonts\/[^/]+\/OFL)\.txt$/;
+const licenseFile =
+  /^\/(?:licenses|art\/credits|(?:fonts\/(?:inter|incisa)|math\/fonts)\/OFL)\.txt$/;
 const staticRoot = /^\/(?:app\.(?:css|js)|sw\.js|favicon\.svg)$/;
 
 export default {

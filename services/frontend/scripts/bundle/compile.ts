@@ -21,7 +21,8 @@ export async function compile(
     conditions: ["browser"],
     drop: ["debugger"],
     ...options,
-    metafile: options.splitting,
+    metafile: true,
+    banner: "/*! Atlas de Estudos · /licenses.txt */",
     define: { "process.env.NODE_ENV": '"production"', ...options.define },
   });
 
