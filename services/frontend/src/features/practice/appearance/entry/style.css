@@ -8,6 +8,7 @@
 @import "~/features/practice/appearance/base/badge.css";
 @import "~/features/practice/appearance/question/identity.css";
 @import "~/features/practice/appearance/question/reader.css";
+@import "~/features/practice/appearance/document/context.css";
 @import "~/features/practice/appearance/question/sidebar.css";
 @import "~/features/practice/appearance/question/choices.css";
 @import "~/features/practice/appearance/response/controls.css";

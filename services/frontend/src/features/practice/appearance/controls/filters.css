@@ -19,14 +19,12 @@
 .practice :where(details[open]) > summary::after {
   content: "⌃";
 }
-.pr-filter details,
-.pr-context {
+.pr-filter details {
   border: 1px solid var(--pr-line);
   border-radius: 9px;
   overflow: hidden;
 }
 .pr-filter summary,
-.pr-context summary,
 .pr-sidebar summary {
   padding: 13px 16px;
   background: #f0f5fc;

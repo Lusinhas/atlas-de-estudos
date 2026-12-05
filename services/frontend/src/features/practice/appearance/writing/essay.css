@@ -51,7 +51,7 @@
   border-radius: 0;
   box-shadow: none;
 }
-.pr-source :is(.pr-reading > .rich, .pr-support) {
+.pr-source :is(.pr-reading > .rich, figure > .rich:has(> p), .pr-support) {
   padding: 12px 16px;
 }
 .pr-source .pr-reading blockquote {
@@ -67,8 +67,8 @@
   margin: 0;
   line-height: 1.6;
 }
-.pr-source .pr-support p,
-.pr-source .pr-reading blockquote .rich p {
+.pr-source :is(.pr-reading > .rich, figure > .rich, blockquote .rich, .pr-support) p {
+  white-space: pre-wrap;
   font-size: 16.32px;
   line-height: 1.6;
   text-indent: var(--pr-indent);
@@ -83,7 +83,7 @@
 .pr-source .pr-reading figcaption .rich p {
   font: inherit;
 }
-.pr-source .pr-support {
+.pr-source :is(figure > .rich:has(> p), .pr-support) {
   background: #f8fafd;
 }
 .pr-source .pr-reading .rich figure {

@@ -46,23 +46,28 @@
   padding: 10.4px 11.2px;
   gap: 12px;
   border-radius: 8px;
+  color: #344d7b;
+  border-color: #b6c8e2;
+  box-shadow: 0 2px 0 #c8d9ed;
   font:
     640 14.08px Inter,
     sans-serif;
 }
-.pr-boards nav .pr-button:not([aria-current]) {
-  color: #344d7b;
-  border-color: #b6c8e2;
-  box-shadow: 0 2px 0 #c8d9ed;
+.pr-boards nav [aria-current] {
+  background: #2c50ac;
+  border-color: #2c50ac;
+  color: white;
 }
-.pr-boards nav a::after {
-  content: "";
+.pr-boards nav a span {
+  display: grid;
+  place-items: center;
   flex: 0 0 15px;
   height: 15px;
   border-radius: 50%;
   border: 1.5px solid #b6c6df;
 }
-.pr-boards nav [aria-current]::after {
+.pr-boards nav [aria-current] span {
+  color: #234695;
   background: white;
 }
 .pr-session nav {

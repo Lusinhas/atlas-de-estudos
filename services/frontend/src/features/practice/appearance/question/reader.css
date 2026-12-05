@@ -13,7 +13,7 @@
   align-items: center;
   gap: 9.6px;
   margin: 0 0 12.8px;
-  padding-bottom: 12.8px;
+  padding-bottom: 13.12px;
   border-bottom: 1px solid #d5e1ef;
 }
 .pr-problem-heading > svg {
@@ -34,19 +34,12 @@
   margin: 0;
   color: #2a446b;
 }
-.pr-context {
-  margin: 14px 0;
-}
-.pr-context > .pr-reading {
-  padding: 16px;
-}
-.pr-context summary {
-  font-size: 14px;
-  border-bottom: 1px solid #bccdea;
-}
 .pr-solving > .pr-reading {
   font-size: 16.64px;
   line-height: 1.65;
+}
+.pr-solving > .pr-reading .rich p {
+  white-space: pre-wrap;
 }
 .pr-solving > .pr-reading > * + * {
   margin-top: 16.64px;

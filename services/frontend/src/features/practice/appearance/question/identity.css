@@ -20,6 +20,7 @@
   color: white;
   font: 760 clamp(41.6px, 5vw, 65.6px) / 0.98 var(--display);
   letter-spacing: normal;
+  font-variant-numeric: tabular-nums;
 }
 .pr-question-head h1 span {
   font:

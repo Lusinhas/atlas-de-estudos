@@ -19,7 +19,7 @@
 @media (max-width: 800px) {
   .pr-question-grid,
   .pr-model-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 @media (max-width: 680px) {
@@ -31,6 +31,9 @@
   }
 }
 @media (max-width: 680px) {
+  .pr-booklet-list .pr-row {
+    padding-inline: 15.2px;
+  }
   .pr-fields > .pr-button.primary {
     margin-bottom: 2px;
   }

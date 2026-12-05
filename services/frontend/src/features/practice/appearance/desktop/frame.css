@@ -15,7 +15,7 @@
   .practice .pr-banner p {
     margin-top: 12.8px;
     font-size: clamp(16px, 1.25vw, 17.92px);
-    max-width: 41em;
+    max-width: 715px;
     line-height: 1.6;
   }
   .practice .pr-banner figure {

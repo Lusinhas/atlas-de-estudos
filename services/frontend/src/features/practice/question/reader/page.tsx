@@ -1,6 +1,7 @@
 import { PencilLine } from "lucide-react";
 import { Fragment } from "react";
 import { Answer, propositions } from "~/features/practice/question/answer";
+import { Context } from "~/features/practice/question/document";
 import { Guidance } from "~/features/practice/question/solution";
 import { Badge, caption, Frame, Meta } from "~/features/practice/ui";
 import { Reading } from "~/features/practice/ui/layout/blocks";
@@ -47,12 +48,7 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
               <PencilLine size={35} strokeWidth={1.8} aria-hidden="true" />
               <h2>Resolva a questão</h2>
             </header>
-            {!!q.context?.length && (
-              <details open className="pr-context">
-                <summary>Material de apoio</summary>
-                <Reading blocks={q.context} />
-              </details>
-            )}
+            {q.context && <Context blocks={q.context} />}
             <Reading blocks={statement} />
             <Answer question={q} />
           </article>

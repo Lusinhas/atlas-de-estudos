@@ -1,6 +1,6 @@
 @media (min-width: 801px) {
   .pr-boards {
-    grid-template-columns: minmax(192px, 23%) minmax(0, 1fr);
+    grid-template-columns: minmax(192px, 0.313fr) minmax(0, 1fr);
   }
   .pr-boards > div {
     display: grid;

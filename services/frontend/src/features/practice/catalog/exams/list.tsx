@@ -45,7 +45,7 @@ export function Exams({
         <nav aria-label="Escolha uma instituição">
           {boards.items.map((item) => (
             <a
-              className={`pr-button${selected === item.slug ? " primary" : ""}`}
+              className="pr-button"
               key={item.slug}
               aria-current={selected === item.slug ? "true" : undefined}
               href={
@@ -53,6 +53,9 @@ export function Exams({
               }
             >
               {item.shortName}
+              <span aria-hidden="true">
+                {selected === item.slug && <Icon name="check" size={12} />}
+              </span>
             </a>
           ))}
         </nav>

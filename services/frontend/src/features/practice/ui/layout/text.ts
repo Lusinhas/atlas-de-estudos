@@ -20,7 +20,10 @@ export function caption(value?: string) {
     return "";
   }
 
-  return words[value] ?? value.charAt(0).toUpperCase() + value.slice(1);
+  return value
+    .split(" · ")
+    .map((part) => words[part] ?? part.charAt(0).toUpperCase() + part.slice(1))
+    .join(" · ");
 }
 
 export function formatCount(value: number) {

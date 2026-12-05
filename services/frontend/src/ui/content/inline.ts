@@ -6,7 +6,7 @@ interface Element {
   children?: Element[];
 }
 
-const tags = { b: "strong", i: "em", sup: "sup", sub: "sub" } as const;
+const tags = { b: "strong", i: "em", u: "u", sup: "sup", sub: "sub" } as const;
 
 export function inline() {
   return function render(tree: Element) {
@@ -32,7 +32,7 @@ export function inline() {
 
 function split(text: string): Element[] {
   const result: Element[] = [];
-  const pattern = /\[(b|i|sup|sub)\]([\s\S]*?)\[\/\1\]/gi;
+  const pattern = /\[(b|i|u|sup|sub)\]([\s\S]*?)\[\/\1\]/gi;
   let offset = 0;
 
   for (const match of text.matchAll(pattern)) {
