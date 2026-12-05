@@ -66,3 +66,33 @@ function movement(page: Page) {
     return [visual, offset].join("|");
   });
 }
+
+test("a entrada alternativa contém o deslocamento e libera a largura ao terminar", async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/provas");
+  const layout = await page.evaluate(() => {
+    const root = document.documentElement;
+    root.classList.add("arriving");
+    const wrapper = document.getElementById("atlas");
+    const main = document.querySelector("main");
+    if (!wrapper || !main) {
+      throw new Error("O arquivo de provas precisa do conteúdo e de seu contêiner.");
+    }
+
+    const animations = [...wrapper.getAnimations(), ...main.getAnimations()];
+    for (const animation of animations) {
+      animation.pause();
+      animation.currentTime = 0;
+    }
+    const moving = main.getBoundingClientRect().right > innerWidth;
+    const horizontal = root.scrollWidth > innerWidth;
+    for (const animation of animations) {
+      animation.finish();
+    }
+
+    return { moving, horizontal, released: getComputedStyle(wrapper).overflowX };
+  });
+  expect(layout).toEqual({ moving: true, horizontal: false, released: "visible" });
+});

@@ -1,4 +1,8 @@
 @media (prefers-reduced-motion: no-preference) {
+  :root {
+    --atlas-arrival-time: 230ms;
+  }
+
   @view-transition {
     navigation: auto;
   }
@@ -27,9 +31,12 @@
   ::view-transition-old(atlas-page) {
     animation: atlas-leave 100ms ease-out both;
   }
+  .arriving #atlas {
+    animation: atlas-viewport var(--atlas-arrival-time);
+  }
   ::view-transition-new(atlas-page),
   .arriving main {
-    animation: atlas-arrive 230ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    animation: atlas-arrive var(--atlas-arrival-time) cubic-bezier(0.2, 0.8, 0.2, 1) both;
   }
   .arriving .selected-face {
     transform-origin: left;
@@ -44,6 +51,12 @@
   ::view-transition-group(.atlas-label) {
     z-index: 2;
     animation-duration: 245ms;
+  }
+  @keyframes atlas-viewport {
+    from,
+    to {
+      overflow-x: clip;
+    }
   }
   @keyframes atlas-leave {
     to {
