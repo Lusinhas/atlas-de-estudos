@@ -49,6 +49,14 @@ A consulta de um curso combina os módulos, os vínculos editoriais e a ordem de
 
 O navegador usa IndexedDB para o caderno e a leitura offline. Um Service Worker com escopo restrito ao caminho do leitor offline prepara os recursos que a leitura precisa acessar sem conexão. O build com Bun distribui o JavaScript por seção. O HTML antecipa módulos via `modulepreload`, e arquivos com hash no nome podem usar cache imutável.
 
+## Documentação HTTP e controle de acesso
+
+O build da API gera a especificação com Utoipa e a incorpora ao Worker como conteúdo estático. O Swagger UI é servido pelo frontend em `/api/docs` e lê `/api/openapi.json` da mesma origem. A lista de operações de integração determina quais esquemas podem aparecer nessa resposta. O controle de acesso ao acervo se aplica também aos pedidos diretos ao backend.
+
+O D1 guarda a política da instalação, os hashes de senha e os hashes dos tokens de sessão. O frontend renderiza o Início público e consulta a sessão antes de servir uma rota protegida. O backend aplica a política também às leituras diretas de dados e mídia. O cookie de estudante é HttpOnly. Ao concluir a segunda etapa, o backend troca a credencial pendente por uma sessão completa. O painel consulta os cargos da mesma sessão. O cadastro, o envio de confirmações e o segundo fator de cada conta têm controles próprios.
+
+A recuperação envia um link pelo binding de e-mail da Cloudflare. O token chega ao navegador no fragmento e o cliente o envia no corpo do pedido de troca. O D1 guarda apenas seu hash e sua expiração. A atualização da senha invalida os links pendentes, as sessões e os desafios de autenticação numa única transação. [Mapa das contas de estudantes](docs/agents/students.md)
+
 ## Fronteiras de acesso
 
 A API editorial verifica as sessões e a expiração no backend. O servidor armazena o hash da senha e verifica a origem e o token CSRF nas gravações do navegador. Na troca de senha, o mesmo lote D1 revalida a sessão que iniciou a operação, registra a ação na auditoria, atualiza o hash e substitui as sessões. Os registros sujeitos a edição concorrente usam revisões para detectar alterações.

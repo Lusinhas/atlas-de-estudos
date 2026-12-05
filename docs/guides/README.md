@@ -3,6 +3,8 @@
 | O que quero fazer | Guia |
 | --- | --- |
 | Abrir a plataforma no meu computador e criar um editor local | [Instalação local](local.md) |
+| Configurar contas, cargos, confirmação de e-mail e segunda etapa | [Contas e acesso](accounts.md) |
+| Consultar rotas, parâmetros e respostas do acervo | [API e Swagger](api.md) |
 | Conferir uma mudança e comparar as telas com o site publicado | [Verificação](verification.md) |
 | Publicar pela primeira vez ou atualizar uma instalação pelo GitHub ou pelo terminal | [Publicação passo a passo](deployment.md) |
 | Consultar a configuração dos Workers, preservar arquivos e recuperar dados | [Operação](operations.md) |

@@ -10,7 +10,19 @@ O Atlas reúne aulas, exercícios, treinos, provas, redações e ferramentas de 
 - O caderno guarda anotações e registros de estudo no navegador. A tela de revisões oferece atividades a partir dos registros do estudante. A biblioteca offline permite preparar conjuntos antes de perder a conexão e abrir o material baixado no leitor independente.
 - A sincronização usa um cofre vinculado à frase do estudante. A interface permite conectar ou remover aparelhos e excluir o cofre. A sincronização envia registros cifrados e recebe os registros alterados por páginas.
 
+## Contas de estudantes
+
+Uma instalação nova exige conta de estudante para ler o acervo. Com o controle ligado, somente o Início abre para visitantes. A abertura de `/` exibe a página inicial completa, com as seções, artes e perguntas frequentes. O login aparece quando a pessoa escolhe **Entrar** ou tenta abrir um recurso protegido. A barra inferior contém apenas o botão **Créditos das artes**, que abre os créditos e as licenças. Links diretos e consultas à API respeitam a exigência de sessão, inclusive ao pedir uma mídia ou o Swagger. O administrador pode abrir a leitura anônima, liberar o cadastro público e exigir a confirmação do endereço de e-mail. O cadastro público e a confirmação começam desligados. Enquanto o cadastro estiver fechado, o painel editorial continua podendo criar contas. Se a política exigir confirmação de e-mail e o envio estiver indisponível, o servidor bloqueia a criação da conta. A conta que aguarda confirmação só pode entrar depois de validar o endereço.
+
+O estudante entra com e-mail e senha e pode habilitar pessoalmente a segunda etapa. Uma conta pode ter passkey e TOTP ativos ao mesmo tempo. Depois da senha, qualquer um dos métodos cadastrados conclui o login. Enquanto essa etapa estiver pendente, a sessão não concede acesso ao acervo protegido. A desativação da conta interrompe o acesso. O vínculo de aparelhos com um cofre de sincronização tem credenciais próprias.
+
+O link **Esqueci minha senha** envia instruções ao endereço cadastrado quando há um remetente configurado. A resposta preserva a privacidade de quem tem conta. O link expira em 15 minutos e funciona uma vez. A troca encerra as sessões, preserva as passkeys e o TOTP e exige uma nova entrada.
+
+Em modo restrito, a mesma sessão dá acesso segundo o cargo. O estudante usa o acervo, o editor também edita materiais e o administrador gerencia contas e políticas. O sistema exige pelo menos um administrador apto a entrar. [Guia de contas](docs/guides/accounts.md)
+
 ## Interface HTTP
+
+O contrato OpenAPI do acervo está em `/api/openapi.json` e pode ser consultado pelo Swagger em `/api/docs`. A especificação distribuída contém somente operações de integração aprovadas e os esquemas a que elas se referem. [Referência da API](docs/guides/api.md)
 
 As listagens paginadas devolvem `items`, `page`, `pageSize` e `total`. Cada recurso tem filtros próprios. As consultas públicas de catálogo que usam a paginação comum aceitam `page` de 1 a 10.000 e `pageSize` de 1 a 100, com padrão de 24 itens. A API identifica a requisição pelo cabeçalho `X-Request-Id`. As respostas de erro em JSON trazem `error.code`, `error.message` e `error.requestId`.
 

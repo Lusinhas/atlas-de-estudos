@@ -27,6 +27,7 @@ Abra **[o Atlas local](http://127.0.0.1:8787)**. No primeiro build, o frontend b
 | Estudar | [Atlas de Estudos](https://atlas.lucinhas.workers.dev/) |
 | Rodar em casa | [Instalação local](docs/guides/local.md) |
 | Conhecer o código | [Arquitetura dos Workers](ARCHITECTURE.md) |
+| Integrar com a API | [Referência OpenAPI e Swagger](docs/guides/api.md) |
 | Consultar contratos e limites | [Especificação do Atlas](SPEC.md) |
 | Verificar uma mudança | [Guia de testes](docs/guides/verification.md) |
 | Publicar | [Publicação passo a passo](docs/guides/deployment.md) |
