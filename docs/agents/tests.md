@@ -151,6 +151,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [catalog.ts](../../tests/src/platform/fixtures/catalog.ts) — Define os registros de prova, questão e aula e prepara o catálogo e a conta editorial para os testes locais.
       - [index.ts](../../tests/src/platform/fixtures/index.ts) — Expõe o conteúdo de teste e a operação de preparação usados pelos testes HTTP e de navegador.
       - [material.ts](../../tests/src/platform/fixtures/material.ts) — Prepara atividades de leitura, treino e redação no D1 local e grava no R2 a figura usada nos testes.
+      - [students.ts](../../tests/src/platform/fixtures/students.ts) — Prepara estudantes, sessões e confirmações descartáveis no D1 temporário dos contratos de acesso.
     - **hosting/**
 
       - [browser.ts](../../tests/src/platform/hosting/browser.ts) — Inicia o servidor local do Playwright na porta configurada e o encerra quando recebe um sinal do processo.

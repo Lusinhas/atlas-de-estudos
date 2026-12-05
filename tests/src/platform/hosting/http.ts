@@ -1,6 +1,7 @@
 import { createInterface } from "node:readline";
 
 import { editor, question } from "~/platform/fixtures";
+import { students } from "~/platform/fixtures/students";
 import { fixture } from "./index";
 
 const commands = createInterface({ input: process.stdin });
@@ -11,11 +12,15 @@ try {
     throw new Error("Inicie a fixture pelo teste HTTP em Rust.");
   }
 
-  const server = await fixture();
+  const restricted = Bun.env.ATLAS_TEST_RESTRICTED === "1";
+  const server = await fixture(0, true, restricted);
 
   try {
     const { origin, password } = server;
-    const frame = JSON.stringify({ origin, password, editor, question });
+    const student = restricted
+      ? await students(server.host, Bun.env.ATLAS_TEST_VERIFY_EMAIL === "1")
+      : undefined;
+    const frame = JSON.stringify({ origin, password, editor, question, student });
     await new Promise<void>((resolve, reject) => {
       process.stdout.write(`${frame}\n`, (error) => {
         if (error) {

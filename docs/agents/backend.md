@@ -325,6 +325,12 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - [sync.rs](../../services/backend/tests/editorial/sync.rs) — Testa equivalência de reenvios cifrados, avanço de revisão e retomada de registros pelo cursor.
   - `http/`
     - [mod.rs](../../services/backend/tests/http/mod.rs) — Executa a integração HTTP dos Workers com catálogo sintético, sessão e edição concorrente.
+    - `access/`
+      - [mod.rs](../../services/backend/tests/http/access/mod.rs) — Coordena a integração entre conta administrativa, autenticação estudantil e leitura privada.
+      - [account.rs](../../services/backend/tests/http/access/account.rs) — Verifica criação administrativa, consulta, desativação, reativação e encerramento de sessão.
+      - [email.rs](../../services/backend/tests/http/access/email.rs) — Confere a exigência de endereço confirmado, a liberação do acesso e o consumo único da confirmação.
+      - [policy.rs](../../services/backend/tests/http/access/policy.rs) — Alterna acesso e cadastro, conferindo também a recusa da verificação por e-mail sem transporte configurado.
+      - [session.rs](../../services/backend/tests/http/access/session.rs) — Exercita os estados anônimo, expirado e pendente de MFA nos caminhos de leitura, mídia, documentação e prática.
     - `contracts/`
       - [catalog.rs](../../services/backend/tests/http/contracts/catalog.rs) — Confere busca e publicação de conteúdo e que notas editoriais e caminhos de mídia não aparecem na API pública.
       - [identity.rs](../../services/backend/tests/http/contracts/identity.rs) — Verifica a identidade atribuída pelo servidor às respostas HTTP mesmo com identificador recebido do cliente.

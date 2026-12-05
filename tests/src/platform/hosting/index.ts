@@ -7,7 +7,7 @@ import { root } from "@scripts/local/config";
 import { startLocal } from "@scripts/local/host";
 import { seed, seedEditor } from "~/platform/fixtures/catalog";
 
-export async function fixture(port = 0, catalog = true) {
+export async function fixture(port = 0, catalog = true, accessRequired = false) {
   const previous = { STATE: Bun.env.STATE, PORT: Bun.env.PORT };
   const state = await mkdtemp(join(tmpdir(), "atlas-suite-"));
   Bun.env.STATE = state;
@@ -48,6 +48,13 @@ export async function fixture(port = 0, catalog = true) {
 
     const password = randomBytes(20).toString("hex");
     await seedEditor(host, password);
+
+    if (!accessRequired) {
+      const db = await host.getD1Database("DB", "atlas-backend");
+      await db
+        .prepare("UPDATE student_settings SET access_required = 0 WHERE id = 1")
+        .run();
+    }
 
     if (catalog) {
       await seed(host);

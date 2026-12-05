@@ -14,6 +14,15 @@ pub struct Settings {
     pub editor: String,
     pub password: String,
     pub question: String,
+    pub student: Option<Student>,
+}
+
+#[derive(serde::Deserialize)]
+pub struct Student {
+    pub email: String,
+    pub expired: String,
+    pub session: String,
+    pub verification: String,
 }
 
 impl Site {

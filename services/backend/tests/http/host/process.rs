@@ -9,9 +9,22 @@ pub struct Fixture(process::Child);
 
 impl Fixture {
     pub fn start() -> (Self, Site) {
+        Self::launch(false, false)
+    }
+
+    pub fn restricted(verify_email: bool) -> (Self, Site) {
+        Self::launch(true, verify_email)
+    }
+
+    fn launch(restricted: bool, verify_email: bool) -> (Self, Site) {
         let bun = std::env::var_os("BUN").unwrap_or_else(|| "bun".into());
         let child = process::Command::new(bun)
             .arg("tests/src/platform/hosting/http.ts")
+            .env("ATLAS_TEST_RESTRICTED", if restricted { "1" } else { "0" })
+            .env(
+                "ATLAS_TEST_VERIFY_EMAIL",
+                if verify_email { "1" } else { "0" },
+            )
             .current_dir("../..")
             .stdin(Stdio::piped())
             .stdout(Stdio::piped())

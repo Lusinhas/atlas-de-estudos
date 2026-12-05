@@ -1,5 +1,6 @@
 #![cfg(not(target_arch = "wasm32"))]
 
+mod access;
 mod contracts;
 mod host;
 mod openapi;
@@ -15,5 +16,19 @@ fn local_workers_serve_the_public_catalog_and_protect_editorial_updates() {
     contracts::edit(&site, &session);
     contracts::unpublished_subject(&site, &session);
     contracts::rotate(&site, &session);
+    fixture.finish();
+}
+
+#[test]
+fn restricted_catalog_requires_an_eligible_student() {
+    let (fixture, site) = host::Fixture::restricted(false);
+    access::restricted(&site);
+    fixture.finish();
+}
+
+#[test]
+fn email_confirmation_changes_eligibility_once() {
+    let (fixture, site) = host::Fixture::restricted(true);
+    access::email(&site);
     fixture.finish();
 }
