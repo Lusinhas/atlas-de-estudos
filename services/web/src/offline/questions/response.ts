@@ -19,8 +19,7 @@ export function useAnswer(item: QuestionDetailDto, title: string) {
     let known: string | undefined;
     let reading = 0;
 
-    async function refresh() {
-      const current = ++reading;
+    async function refresh(current: number) {
       const row = await readRevision("answer", item.id);
 
       if (!live || reading !== current || known === row.token) {
@@ -36,14 +35,19 @@ export function useAnswer(item: QuestionDetailDto, title: string) {
       notify(row.entry ? "Resposta recuperada do seu caderno." : "");
     }
 
-    const update = () =>
-      void refresh().catch(() => {
-        if (live) {
+    function update() {
+      const current = ++reading;
+
+      void refresh(current).catch(() => {
+        if (live && reading === current) {
+          known = undefined;
           revision(undefined);
           choose("");
           notify("Não foi possível ler o caderno local.");
         }
       });
+    }
+
     const stop = notebook.listen(update);
     update();
 

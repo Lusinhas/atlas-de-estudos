@@ -4,6 +4,7 @@ import { Explanation } from "../../pages/practice/answer/explanation";
 import { AnswerKey } from "../../pages/practice/answer/key";
 import { Material } from "../../ui/material/content/blocks";
 import { SupportingMaterial } from "../../ui/material/documents/support";
+import { Choice } from "../../ui/material/enumeration/choice";
 import { FigurePreview, QuestionFigureExam } from "../../ui/material/media/frame";
 import { questionStatement } from "../../ui/material/statements";
 import { localAssets } from "../material/assets";
@@ -22,10 +23,17 @@ export function Question({
     item.exam.year +
     " · Questão " +
     item.number;
-  const assets = localAssets(lesson, [
-    ...item.assets,
-    ...item.choices.flatMap((choice) => choice.asset ?? []),
-  ]);
+  const choices = item.choices.map((choice) => ({
+    ...choice,
+    asset: choice.asset && {
+      ...choice.asset,
+      url: imagePath(lesson, choice.asset.id),
+    },
+  }));
+  const assets = [
+    ...localAssets(lesson, item.assets),
+    ...choices.flatMap((choice) => choice.asset ?? []),
+  ];
   const state = useAnswer(item, title);
   const solution = item.solution;
 
@@ -41,7 +49,7 @@ export function Question({
         </div>
         <fieldset disabled={!state.ready || state.saving}>
           <legend>Escolha uma alternativa</legend>
-          {item.choices.map((choice) => (
+          {choices.map((choice) => (
             <label key={choice.id}>
               <input
                 type="radio"
@@ -52,13 +60,7 @@ export function Question({
               />
               <span>
                 <strong>{choice.letter}</strong>
-                <Material blocks={choice.content} assets={assets} />
-                {choice.asset && (
-                  <img
-                    src={imagePath(lesson, choice.asset.id)}
-                    alt={choice.asset.alt}
-                  />
-                )}
+                <Choice choice={choice} assets={assets} />
               </span>
             </label>
           ))}
