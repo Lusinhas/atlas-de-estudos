@@ -31,11 +31,18 @@ export interface Question {
     why?: string;
     sourceUrl?: string;
     sourceProvider?: string;
+    sourcePage?: number;
   };
   sourceUrl?: string;
   hints?: string[];
   metadata?: {
-    transcription?: { officialAnswer?: string; correctAssertionCodes?: string[] };
-    solutionReading?: { url?: string; provider?: string };
+    annulled?: boolean | number;
+    keyDisputed?: boolean | number;
+    transcription?: {
+      officialAnswer?: string;
+      correctAssertionCodes?: string[];
+      keyDisputed?: boolean | number;
+    };
+    solutionReading?: { url?: string; provider?: string; page?: number };
   };
 }

@@ -58,10 +58,12 @@ export function Outside({
   href,
   children,
   primary,
+  label,
 }: {
   href?: string;
   children: ReactNode;
   primary?: boolean;
+  label?: string;
 }) {
   if (!href || !/^https?:\/\//i.test(href)) {
     return null;
@@ -69,6 +71,7 @@ export function Outside({
   return (
     <a
       href={href}
+      aria-label={label}
       target="_blank"
       rel="noreferrer"
       className={`pr-button${primary ? " primary" : ""}`}

@@ -1,7 +1,7 @@
 .pr-banner {
   display: flex;
-  border: 2px solid #2a4180;
-  background: #cbe2ff;
+  border: 2px solid #29417d;
+  background: #c9e2ff;
   border-radius: 17px;
   box-shadow: 3px 5px 0 #293e77;
   min-height: 172px;
@@ -40,7 +40,7 @@
   place-items: center;
   border-left: 2px solid #476298;
   margin: 0;
-  background-color: #a7ceff;
+  background-color: #9ecaff;
   background-image: radial-gradient(#83b1ed 1px, transparent 1px);
   background-size: 12px 12px;
 }

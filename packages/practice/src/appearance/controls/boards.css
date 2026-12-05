@@ -1,4 +1,5 @@
 .pr-boards {
+  background-color: #f9fbff;
   padding: 32px;
   display: grid;
   grid-template-columns: 23.5% 1fr;

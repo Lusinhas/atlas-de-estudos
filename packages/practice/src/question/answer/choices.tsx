@@ -6,12 +6,12 @@ export function Alternatives({
   choices,
   selected,
   onChange,
-  keyLetter,
+  keys,
 }: {
   choices: Choice[];
   selected: string;
   onChange: (v: string) => void;
-  keyLetter?: string;
+  keys?: string[];
 }) {
   return (
     <fieldset className="pr-options">
@@ -32,8 +32,8 @@ export function Alternatives({
               <img src={c.asset.url} alt={c.asset.alt ?? ""} />
             )}
           </div>
-          {keyLetter &&
-            (keyLetter === c.letter
+          {keys &&
+            (keys.includes(c.letter.toUpperCase())
               ? "Gabarito"
               : selected === c.letter
                 ? "Sua resposta"

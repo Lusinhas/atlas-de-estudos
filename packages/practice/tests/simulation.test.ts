@@ -1,6 +1,8 @@
 import { expect, test } from "bun:test";
 import { begin, clock, type Item, move } from "../src/simulation/session/state";
 
+import { persist, restore } from "../src/simulation/session/storage";
+
 const items: Item[] = ["um", "dois"].map((id, i) => ({
   id,
   revision: "inicial",
@@ -23,4 +25,26 @@ test("expiry caps the timer even if the browser resumes late", () => {
   expect(ended.elapsed.um).toBe(60_000);
   expect(clock(59_200)).toBe("01:00");
   expect(clock(-1)).toBe("00:00");
+});
+
+test("each notebook restores only its own simulation in the same tab", () => {
+  const values = new Map<string, string>();
+  const storage = {
+    getItem: (key: string) => values.get(key) ?? null,
+    setItem: (key: string, value: string) => {
+      values.set(key, value);
+    },
+    removeItem: (key: string) => {
+      values.delete(key);
+    },
+  };
+  const session = begin(items, 2, 10, 1_000);
+  session.choices.um = "B";
+
+  persist("primeiro", session, storage);
+  expect(restore("segundo", storage)).toBeNull();
+  persist("segundo", null, storage);
+  expect(restore("primeiro", storage)?.choices).toEqual({ um: "B" });
+  persist("primeiro", null, storage);
+  expect(restore("primeiro", storage)).toBeNull();
 });

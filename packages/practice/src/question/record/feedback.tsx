@@ -1,5 +1,7 @@
 import type { Question } from "../../data";
 
+import { answerKey } from "../answer/grading";
+
 export function Feedback({
   question: q,
   numeric,
@@ -12,11 +14,7 @@ export function Feedback({
   error: string;
 }) {
   const hasKey = numeric || !!q.choices?.length;
-  const correctCodes = q.metadata?.transcription?.correctAssertionCodes;
-  const key =
-    numeric && correctCodes?.length
-      ? `${correctCodes.join(" + ")} = ${Number.parseInt(q.answer ?? "", 10)}`
-      : q.answer;
+  const key = answerKey(q);
 
   return (
     <div role="status">

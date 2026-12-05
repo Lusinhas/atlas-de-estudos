@@ -1,6 +1,12 @@
 import { expect, test } from "bun:test";
 import type { Question } from "../src/data";
-import { grade, propositions, sum } from "../src/question/answer/grading";
+import {
+  acceptedLetters,
+  answerKey,
+  grade,
+  propositions,
+  sum,
+} from "../src/question/answer/grading";
 
 const base: Question = {
   id: "q",
@@ -39,4 +45,43 @@ test("discursive self-assessment retains the deferred state", () => {
   const q = { ...base, kind: "discursiva", answer: "Uma justificativa." };
   expect(grade(q, "Minha resposta", "later")).toBeNull();
   expect(grade(q, "Minha resposta", "incorrect")).toBe(false);
+});
+
+test("both letters of a compound answer are accepted", () => {
+  const choices = ["A", "B", "D"].map((letter) => ({ letter, content: [] }));
+  const q = { ...base, choices, answer: "D/A" };
+
+  expect(acceptedLetters(q)).toEqual(["D", "A"]);
+  expect(grade(q, "A", "later")).toBe(true);
+  expect(grade(q, "D", "later")).toBe(true);
+  expect(grade(q, "B", "later")).toBe(false);
+  expect(grade({ ...q, answer: "D/E" }, "D", "later")).toBeNull();
+});
+
+test("annulled and disputed questions can be recorded without grading", () => {
+  const choices = [{ letter: "A", content: [] }];
+  const q = { ...base, choices, answer: "A" };
+  const flags = [
+    { annulled: 1 },
+    { keyDisputed: true },
+    { transcription: { keyDisputed: 1 } },
+  ];
+
+  for (const metadata of flags) {
+    expect(grade({ ...q, metadata }, "A", "later")).toBeNull();
+  }
+  expect(grade({ ...q, answer: "Anulada" }, "A", "later")).toBeNull();
+});
+
+test("sum answer keys display every accepted assertion and the total", () => {
+  const codes = ["01", "02", "16"];
+  const q = {
+    ...base,
+    statement: [
+      { type: "subitems", items: codes.map((label) => ({ label, blocks: [] })) },
+    ],
+    metadata: { transcription: { correctAssertionCodes: codes } },
+  };
+
+  expect(answerKey(q)).toBe("01 + 02 + 16 = 19");
 });

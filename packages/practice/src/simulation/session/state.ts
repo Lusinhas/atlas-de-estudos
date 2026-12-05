@@ -28,8 +28,6 @@ export interface Session {
   score?: Score;
 }
 
-const storageKey = "atlas.practice.simulation.v1";
-
 export function begin(
   items: Item[],
   requested: number,
@@ -57,39 +55,6 @@ export function move(session: Session, index: number, now: number) {
     entered: now,
     elapsed: { ...session.elapsed, [id]: (session.elapsed[id] ?? 0) + elapsed },
   };
-}
-
-export function restore(): Session | null {
-  try {
-    const s = JSON.parse(
-      sessionStorage.getItem(storageKey) ?? "null",
-    ) as Session | null;
-    if (
-      !s ||
-      !Array.isArray(s.items) ||
-      !s.items.length ||
-      !s.items[s.index] ||
-      !s.items.every(
-        (i) => typeof i.id === "string" && typeof i.revision === "string",
-      ) ||
-      !s.choices ||
-      !s.elapsed ||
-      !Number.isFinite(s.deadline)
-    ) {
-      return null;
-    }
-    return s;
-  } catch {
-    return null;
-  }
-}
-
-export function persist(session: Session | null) {
-  if (session) {
-    sessionStorage.setItem(storageKey, JSON.stringify(session));
-  } else {
-    sessionStorage.removeItem(storageKey);
-  }
 }
 
 export function clock(milliseconds: number) {

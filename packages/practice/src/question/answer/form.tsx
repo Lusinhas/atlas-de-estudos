@@ -1,6 +1,7 @@
 import type { Question } from "../../data";
 import { Feedback, useAttempt, Written } from "../record";
 import { Alternatives, SumChoices } from "./choices";
+import { acceptedLetters } from "./grading";
 import { Reason } from "./reason";
 
 export function Answer({ question: q }: { question: Question }) {
@@ -16,7 +17,7 @@ export function Answer({ question: q }: { question: Question }) {
           choices={q.choices}
           selected={attempt.choice}
           onChange={attempt.choose}
-          keyLetter={attempt.result ? q.answer : undefined}
+          keys={attempt.result?.correct != null ? acceptedLetters(q) : undefined}
         />
       ) : (
         <Written {...attempt} />
