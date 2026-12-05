@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
-import type { Entry } from "~/features/notebook/local/database";
-import { batches } from "~/features/notebook/vault/exchange/outgoing";
-import { createPhrase, derive } from "~/features/notebook/vault/identity";
+import type { Entry } from "~/features/notebook/database";
+import { createPhrase, derive } from "~/features/vault/identity";
+import { batches } from "~/features/vault/outgoing";
 
 test("limita cada lote pela quantidade e pelos bytes após cifrar", async () => {
   const identity = await derive(await createPhrase());

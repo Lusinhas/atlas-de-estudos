@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { Offline, readCatalog } from "~/features/notebook/screens/offline";
+import { Offline, readCatalog } from "~/features/offline/library";
 
 test("preserva a biblioteca do aparelho quando o catálogo está indisponível", async () => {
   const { items } = await readCatalog(async () => new Response(null, { status: 503 }));

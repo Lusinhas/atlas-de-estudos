@@ -1,0 +1,81 @@
+import { type ReactNode, useMemo, useState } from "react";
+import type { Entry } from "~/features/notebook/database";
+import { update } from "~/features/notebook/local";
+import { Notice, useTask } from "~/features/notebook/shared";
+import { Confirm } from "~/features/notebook/shared/confirm";
+import { Card } from "./card";
+import { Filters } from "./filters";
+import { belongs, describe, fold, type RecordItem } from "./model";
+
+type Props = { rows: Entry[]; owner: string; manual: boolean; compose: ReactNode };
+
+export function Collection({ rows, owner, manual, compose }: Props) {
+  const [group, setGroup] = useState(manual ? "review" : "all");
+  const [query, setQuery] = useState("");
+  const [request, setRequest] = useState<RecordItem>();
+  const task = useTask();
+  const records = useMemo(
+    () =>
+      rows
+        .map(describe)
+        .sort((a, b) => b.entry.updatedAt.localeCompare(a.entry.updatedAt)),
+    [rows],
+  );
+  const term = fold(query);
+  const filtered = records.filter(
+    (item) => belongs(item, group) && item.search.includes(term),
+  );
+  const count = filtered.length;
+
+  async function remove() {
+    if (!request) {
+      return;
+    }
+
+    const { collection, recordId } = request.entry;
+    await task.run(async () => {
+      await update(collection, recordId, () => null, owner);
+      setRequest(undefined);
+    });
+  }
+
+  return (
+    <div className="nb-records">
+      <Filters group={group} query={query} setGroup={setGroup} setQuery={setQuery} />
+      {group === "compose" ? (
+        compose
+      ) : (
+        <>
+          <p role="status">
+            {count
+              ? `${count} ${count === 1 ? "registro" : "registros"}`
+              : "Nenhum registro corresponde à seleção."}
+          </p>
+          {filtered.map((item) => (
+            <Card
+              key={JSON.stringify([
+                item.group,
+                item.entry.recordId,
+                item.entry.collection,
+              ])}
+              item={item}
+              remove={() => setRequest(item)}
+            />
+          ))}
+        </>
+      )}
+      {request && (
+        <Confirm
+          title="Remover registro do caderno?"
+          description={`“${request.title}” será removido de Meu caderno.`}
+          action="Remover registro"
+          cancel={() => setRequest(undefined)}
+          confirm={remove}
+          busy={task.busy}
+          error={task.message}
+        />
+      )}
+      {!request && <Notice text={task.message} />}
+    </div>
+  );
+}

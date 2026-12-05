@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
-import type { Packet } from "~/features/notebook/offline/storage";
-import { media } from "~/features/notebook/offline/storage";
 import { cacheable, readerUrl } from "~/features/notebook/worker/policy";
+import type { Packet } from "~/features/offline/storage";
+import { media } from "~/features/offline/storage";
 
 test("endereça o leitor por aula e só guarda recursos públicos da aplicação", () => {
   const origin = "https://teste.example";

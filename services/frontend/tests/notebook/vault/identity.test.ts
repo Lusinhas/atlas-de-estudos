@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
-import { seal, unseal } from "~/features/notebook/vault/exchange/records";
-import { createPhrase, decodePhrase, derive } from "~/features/notebook/vault/identity";
+import { createPhrase, decodePhrase, derive } from "~/features/vault/identity";
+import { seal, unseal } from "~/features/vault/records";
 
 const phrase =
   "ATLAS1-000G4-0R40M-30E20-9185G-R38E1-W8124-GK2GA-HC5RR-34D1P-70X3R-FP638";

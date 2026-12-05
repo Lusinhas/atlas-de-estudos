@@ -1,11 +1,7 @@
 import { afterAll, expect, test } from "bun:test";
 import "fake-indexeddb/auto";
-import { openStore, read, transaction } from "~/features/notebook/local/database";
-import {
-  downloads,
-  loadPacket,
-  removePacket,
-} from "~/features/notebook/offline/storage";
+import { openStore, read, transaction } from "~/features/notebook/database";
+import { downloads, loadPacket, removePacket } from "~/features/offline/storage";
 
 const original = Object.getOwnPropertyDescriptor(globalThis, "localStorage");
 

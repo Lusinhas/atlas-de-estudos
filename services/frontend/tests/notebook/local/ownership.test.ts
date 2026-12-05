@@ -1,5 +1,6 @@
 import { afterAll, beforeAll, expect, test } from "bun:test";
 import "fake-indexeddb/auto";
+import { openStore, read, transaction } from "~/features/notebook/database";
 import {
   activeOwner,
   entries,
@@ -7,8 +8,7 @@ import {
   saveAttempt,
   saveNote,
 } from "~/features/notebook/local";
-import { openStore, read, transaction } from "~/features/notebook/local/database";
-import { changeOwner, database, profile } from "~/features/notebook/local/profile";
+import { changeOwner, database, profile } from "~/features/notebook/profile";
 
 const original = Object.getOwnPropertyDescriptor(globalThis, "window");
 
