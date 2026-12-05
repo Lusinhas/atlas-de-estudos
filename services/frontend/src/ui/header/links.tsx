@@ -52,13 +52,14 @@ export function Links({
 
     const active = path === href || path.startsWith(`${href}/`);
     const sync = icon === "devices";
+    const login = icon === "login";
 
     return (
       <a
         href={href}
         key={href}
         aria-label={label}
-        title={sync ? label : undefined}
+        title={sync || login ? label : undefined}
         className={icon}
         aria-current={active ? "page" : undefined}
       >
@@ -71,7 +72,7 @@ export function Links({
             size={tools ? 19 : 16}
             compact={sync ? "sync" : undefined}
           />
-          <span className="control-label">{label}</span>
+          {!login && <span className="control-label">{label}</span>}
         </span>
         {active && <i className="selected-face" aria-hidden="true" />}
       </a>

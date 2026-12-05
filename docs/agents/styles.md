@@ -218,7 +218,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ## [search/](../../services/frontend/src/styles/search/)
 
 - [index.ts](../../services/frontend/src/styles/search/index.ts) — Carrega o campo de busca, o menu de sugestões, os filtros da página e os cartões de resultado.
-- [finder.css](../../services/frontend/src/styles/search/finder.css) — Estiliza a busca do cabeçalho com campo de texto, atalho de teclado, botão e contorno de foco.
+- [finder.css](../../services/frontend/src/styles/search/finder.css) — Estiliza o campo de busca, o atalho de teclado e a lupa, inclusive o controle que conduz ao login no acervo restrito.
 - [page.css](../../services/frontend/src/styles/search/page.css) — Distribui o formulário da página de busca e seus campos e muda o alinhamento dos filtros no celular.
 - [results.css](../../services/frontend/src/styles/search/results.css) — Organiza resultados por grupo e diferencia os cartões de questão, inclusive nos estados de foco e pressão.
 - [suggestions.css](../../services/frontend/src/styles/search/suggestions.css) — Posiciona o menu de sugestões e destaca a opção ativa do teclado e o acesso a todos os resultados.

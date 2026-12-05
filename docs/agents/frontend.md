@@ -912,7 +912,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/header/](../../services/frontend/src/ui/header/)**
 
-- [header.tsx](../../services/frontend/src/ui/header/header.tsx) — Monta a marca, as ações e a navegação principal que acompanha as telas públicas.
+- [header.tsx](../../services/frontend/src/ui/header/header.tsx) — Compõe as duas faixas de navegação e mostra a busca interativa ou o atalho de entrada conforme a sessão.
 - [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho e os mecanismos de ordem e posicionamento da faixa de seções.
 - [links.tsx](../../services/frontend/src/ui/header/links.tsx) — Define os destinos, a ordem das seções e os links pessoais exibidos na navegação.
 - [rail.ts](../../services/frontend/src/ui/header/rail.ts) — Preserva a rolagem horizontal da faixa e alinha o item selecionado.

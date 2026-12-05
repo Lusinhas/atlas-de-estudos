@@ -34,7 +34,8 @@
     600 0.8rem Inter,
     sans-serif;
 }
-.finder > button {
+.finder > button,
+.finder-glyph {
   display: grid;
   place-items: center;
   width: 35px;
@@ -43,4 +44,28 @@
   border-radius: 7px;
   background: #334ec4;
   color: white;
+}
+.finder-login {
+  justify-content: space-between;
+  min-height: 44px;
+  padding-inline-start: 0.95rem;
+  color: #435776;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+.finder-login .finder-glyph {
+  flex: none;
+  align-self: stretch;
+  width: 37px;
+  height: auto;
+}
+.finder-login:is(:hover, :focus-visible) {
+  color: #203d88;
+  background: #f4f8ff;
+}
+@media (max-width: 810px) {
+  .finder-login {
+    min-height: 46px;
+  }
 }

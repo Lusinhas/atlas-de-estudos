@@ -3,13 +3,7 @@ import { Icon } from "~/ui/elements";
 import { useMatches } from "./control";
 import { Options } from "./options";
 
-export function Finder({
-  initial,
-  locked = false,
-}: {
-  initial: string;
-  locked?: boolean;
-}) {
+export function Finder({ initial }: { initial: string }) {
   const [term, setTerm] = useState(initial);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(-1);
@@ -33,14 +27,10 @@ export function Finder({
       }
     }
 
-    if (locked) {
-      return;
-    }
-
     window.addEventListener("keydown", shortcut);
 
     return () => window.removeEventListener("keydown", shortcut);
-  }, [locked]);
+  }, []);
 
   function navigate(event: KeyboardEvent<HTMLInputElement>) {
     if (event.key === "Escape") {
@@ -84,11 +74,8 @@ export function Finder({
           open && active >= 0 ? `search-result-${active}` : undefined
         }
         autoComplete="off"
-        disabled={locked}
         name="busca"
-        placeholder={
-          locked ? "Entre para pesquisar no acervo" : "Encontre aulas, temas e questões"
-        }
+        placeholder="Encontre aulas, temas e questões"
         value={term}
         onChange={(e) => {
           setTerm(e.target.value);
@@ -99,8 +86,8 @@ export function Finder({
         onFocus={() => setOpen(true)}
         onKeyDown={navigate}
       />
-      {!locked && <kbd>/</kbd>}
-      <button disabled={locked} aria-label="Buscar no acervo" type="submit">
+      <kbd>/</kbd>
+      <button aria-label="Buscar no acervo" type="submit">
         <Icon name="search" size={20} />
       </button>
       {open && (

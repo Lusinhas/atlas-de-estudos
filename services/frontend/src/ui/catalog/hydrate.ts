@@ -7,8 +7,7 @@ export function hydrateListing(root: HTMLElement) {
   const input = finder?.querySelector("input");
 
   if (finder && input) {
-    const props = { initial: input.defaultValue, locked: input.disabled };
-    hydrateRoot(finder, createElement(Finder, props));
+    hydrateRoot(finder, createElement(Finder, { initial: input.defaultValue }));
   }
 
   const form = root.querySelector<HTMLFormElement>("form[data-catalog-filter]");

@@ -1,5 +1,6 @@
 import { Finder } from "~/features/search/finder";
 import { Brand } from "~/ui/common";
+import { Icon } from "~/ui/elements";
 import { Links } from "./links";
 
 export function Header({
@@ -18,12 +19,20 @@ export function Header({
       <div className="wrap mast-row">
         <Brand />
         <search className="global-search">
-          <Finder
-            locked={locked}
-            initial={
-              url.pathname === "/busca" ? (url.searchParams.get("busca") ?? "") : ""
-            }
-          />
+          {locked ? (
+            <a className="finder finder-login" href="/busca">
+              Entre para pesquisar no acervo
+              <span className="finder-glyph">
+                <Icon name="search" size={20} />
+              </span>
+            </a>
+          ) : (
+            <Finder
+              initial={
+                url.pathname === "/busca" ? (url.searchParams.get("busca") ?? "") : ""
+              }
+            />
+          )}
         </search>
         <div className="mast-tools">
           <Links

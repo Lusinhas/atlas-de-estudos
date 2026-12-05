@@ -41,10 +41,22 @@ test("o visitante conhece o Atlas e escolhe quando entrar", async ({ page }) => 
     }
     expect(requests.filter((path) => path !== "/api/student/session")).toEqual([]);
 
-    await page.getByRole("link", { name: "Entrar", exact: true }).click();
+    const login = page.getByRole("link", { name: "Entrar", exact: true });
+    await expect(login).toHaveAttribute("title", "Entrar");
+    await expect(login).toHaveText("");
+    await login.click();
     await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
     await page.getByRole("link", { name: "Voltar ao início" }).click();
     await expect(page).toHaveURL(`${site.origin}/`);
+    const search = page.getByRole("link", { name: "Entre para pesquisar no acervo" });
+    await search.focus();
+    await page.keyboard.press("Enter");
+    await expect(
+      page.getByRole("button", { name: "Entrar", exact: true }),
+    ).toBeVisible();
+    expect(new URL(page.url()).searchParams.get("next")).toBe("/busca");
+    await page.getByRole("link", { name: "Voltar ao início" }).click();
+
     await page.getByRole("link", { name: "Explorar aulas" }).click();
     await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
     expect(new URL(page.url()).searchParams.get("next")).toBe("/aulas");
