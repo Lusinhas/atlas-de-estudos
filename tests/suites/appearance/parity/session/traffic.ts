@@ -5,7 +5,11 @@ import { type Download, read } from "./read";
 export class Traffic {
   private readonly staticFiles = new Map<string, Promise<Download>>();
 
-  constructor(private readonly access: Access) {}
+  constructor(
+    private readonly access: Access,
+    private readonly discovering = false,
+    private readonly failures?: Set<string>,
+  ) {}
 
   async handle(route: Route) {
     const request = route.request();
@@ -14,6 +18,10 @@ export class Traffic {
     const type = request.resourceType();
     const kind = this.access.resource(url, navigation, type);
     if (request.method() !== "GET" || !kind) {
+      if (navigation || request.method() !== "GET") {
+        this.failures?.add(`${request.method()} ${url.pathname}`);
+      }
+
       await route.abort("blockedbyclient");
 
       return;
@@ -24,7 +32,16 @@ export class Traffic {
         read(
           url,
           kind,
-          (next) => this.access.resource(next, navigation, type) === kind,
+          (next) => {
+            if (this.discovering && navigation) {
+              this.access.visit(next);
+            }
+
+            return this.access.resource(next, navigation, type) === kind;
+          },
+          undefined,
+          undefined,
+          this.discovering,
         );
       const result =
         kind === "document" || kind === "json" || kind === "router"
@@ -32,6 +49,7 @@ export class Traffic {
           : this.cached(url, load);
       await route.fulfill(await result);
     } catch {
+      this.failures?.add(`Falha de leitura: ${url.pathname}`);
       await route.abort("failed").catch(() => {});
     }
   }

@@ -47,6 +47,22 @@ export class Access {
     }
   }
 
+  visit(destination: string | URL) {
+    const page = URL.parse(String(destination), this.origin);
+    if (
+      !page ||
+      page.origin !== this.origin ||
+      page.username ||
+      page.password ||
+      /^(?:\/api(?:\/|$)|\/__)/.test(page.pathname)
+    ) {
+      return false;
+    }
+
+    this.pages.add(address(page));
+    return true;
+  }
+
   resource(url: URL, navigation: boolean, type: string): Kind | undefined {
     if (url.username || url.password) {
       return;
@@ -60,7 +76,7 @@ export class Access {
       return this.pages.has(address(url)) ? "document" : undefined;
     }
 
-    if ((type === "fetch" || type === "xhr") && routerManifest(url, this.pages)) {
+    if ((type === "fetch" || type === "xhr") && routerManifest(url)) {
       return "json";
     }
 

@@ -211,8 +211,13 @@ jobs:
     name: Comparação com produção
     needs: workers
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 60
     env:
+      ATLAS_LEGACY_ROOT: .atlas/legacy
+      ATLAS_LEGACY_REVISION: a3e90d47f0beec4a4e6c1baeb6804b29be0534ab
+      ATLAS_TRAVERSAL_STATES: 80
+      ATLAS_TRAVERSAL_ACTIONS: 300
+      ATLAS_TRAVERSAL_MS: 120000
       PARITY_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
     steps:
       - uses: actions/checkout@v7.0.1
@@ -226,13 +231,37 @@ jobs:
           git -c credential.helper='!gh auth git-credential' fetch --no-tags --depth=1 origin "$PARITY_BASE"
       - uses: ./.github/actions/site
       - run: bun run --cwd tests chromium --with-deps --only-shell
-      - run: make PREBUILT=1 parity
+      - name: Obter o checkout histórico
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ env.ATLAS_LEGACY_REVISION }}
+          path: ${{ env.ATLAS_LEGACY_ROOT }}
+          persist-credentials: false
+      - name: Compilar a referência histórica
+        working-directory: .atlas/legacy
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          bun run install:all
+          bun run --bun build
+      - name: Preparar os recursos estáticos comuns
+        run: |
+          for directory in art fonts; do
+            destination="$ATLAS_LEGACY_ROOT/services/web/build/client/$directory"
+            mkdir -p "$destination"
+            cp -an "services/frontend/dist/$directory/." "$destination/"
+          done
+      - name: Comparar as regiões e explorar as interações
+        if: always() && !cancelled()
+        run: make PREBUILT=1 parity
       - name: Guardar as capturas comparadas e o relatório
         if: failure()
         uses: actions/upload-artifact@v7.0.2
         with:
           name: comparacao-producao-${{ github.run_attempt }}
-          path: .atlas/parity/
+          path: |
+            .atlas/parity/
+            .atlas/traversal/
           include-hidden-files: true
           if-no-files-found: ignore
           retention-days: 7

@@ -65,6 +65,16 @@ test("a sessão de produção só amplia navegações dentro da origem de leitur
   expect(access.resource(page, true, "document")).toBe("document");
   expect(access.visit("https://example.invalid/")).toBe(false);
   expect(access.visit("/api/admin/me")).toBe(false);
+
+  const manifest = new URL("/__manifest", origin);
+  manifest.searchParams.set("paths", "/aulas,/aulas/matematica");
+  manifest.searchParams.set("version", "0011223344556677");
+  expect(access.resource(manifest, false, "fetch")).toBe("json");
+  expect(
+    access.resource(new URL("/aulas/outra-aula", origin), true, "document"),
+  ).toBeUndefined();
+  manifest.searchParams.set("paths", "/aulas,/api/admin");
+  expect(access.resource(manifest, false, "fetch")).toBeUndefined();
 });
 
 test("a leitura descoberta restringe formulários e descarta cookies da resposta", async () => {

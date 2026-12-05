@@ -22,6 +22,7 @@ export async function read(
   permitted: (next: URL) => boolean,
   signal?: AbortSignal,
   cookie?: string,
+  discovering = false,
 ) {
   let url = start;
   for (let hop = 0; hop < 5; hop++) {
@@ -40,7 +41,7 @@ export async function read(
     });
     const location = response.headers.get("location");
     if (response.status < 300 || response.status >= 400 || !location) {
-      return download(response, kind);
+      return download(response, kind, discovering);
     }
 
     await response.body?.cancel();
@@ -53,7 +54,11 @@ export async function read(
   throw new Error("Redirecionamentos demais na comparação.");
 }
 
-async function download(response: Response, kind: Kind): Promise<Download> {
+async function download(
+  response: Response,
+  kind: Kind,
+  discovering: boolean,
+): Promise<Download> {
   const headers: Record<string, string> = {};
   for (const key of [
     "content-type",
@@ -72,8 +77,8 @@ async function download(response: Response, kind: Kind): Promise<Download> {
   }
 
   if (kind === "document") {
-    const policy =
-      "connect-src 'self'; form-action 'none'; frame-src 'none'; object-src 'none'";
+    const target = discovering ? "'self'" : "'none'";
+    const policy = `connect-src 'self'; form-action ${target}; frame-src ${target}; object-src 'none'`;
     headers["content-security-policy"] = [headers["content-security-policy"], policy]
       .filter(Boolean)
       .join(", ");

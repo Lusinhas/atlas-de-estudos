@@ -31,7 +31,10 @@ export function art(url: URL) {
   );
 }
 
-export function routerManifest(url: URL, pages: Set<string>) {
+const manifestRoute =
+  /^\/(?:$|(?:admin|aulas|busca|cadastro|caderno|conta|pagina-sem-registro|provas|questoes|redacoes|simulados|sincronizar|treinos|verificar-email)(?:\/[a-z0-9-]+)*\/?$)/i;
+
+export function routerManifest(url: URL) {
   const version = url.searchParams.get("version");
   const paths = url.searchParams.get("paths")?.split(",");
 
@@ -41,16 +44,10 @@ export function routerManifest(url: URL, pages: Set<string>) {
     !version ||
     !/^[a-f0-9]{8,64}$/i.test(version) ||
     !paths?.length ||
-    paths.length > 8
+    paths.length > 128
   ) {
     return false;
   }
 
-  return paths.every((path) =>
-    [...pages].some((entry) => {
-      const approved = entry.split("?")[0];
-
-      return path === approved || approved.startsWith(`${path}/`);
-    }),
-  );
+  return paths.every((path) => path.length <= 200 && manifestRoute.test(path));
 }

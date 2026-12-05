@@ -6,7 +6,7 @@ O workflow **Atlas** roda nas pull requests. Em um push na `master`, o workflow 
 
 | Etapa | O que precisa passar |
 | --- | --- |
-| Código e dependências | Validação dos workflows com actionlint, estrutura e espaçamento, rustfmt, Clippy nativo e WebAssembly, Biome, TypeScript, comparação de origem, cargo-deny, cargo-audit e auditoria dos quatro lockfiles Bun (backend, frontend, scripts e testes). |
+| Código e dependências | Validação dos workflows com actionlint, estrutura e espaçamento, rustfmt, Clippy nativo e WebAssembly, Biome, TypeScript, comparação de origem, cargo-deny, cargo-audit e auditoria dos três lockfiles Bun (frontend, scripts e testes). |
 | Compilação dos testes da API | Nextest compila e arquiva os executáveis das suítes Rust descobertas pelo Cargo. O Cargo também executa os testes de documentação. |
 | Compilação dos Workers | Compila o backend WebAssembly em release, prepara o frontend e guarda os arquivos dos dois Workers. As ilustrações são recuperadas nos runners que as usam. |
 | Contratos da API e testes Bun | Executa os binários Rust já compilados, os testes do frontend e da publicação, e recupera um acervo em outro banco D1 e bucket R2 locais. |
@@ -16,7 +16,7 @@ O workflow **Atlas** roda nas pull requests. Em um push na `master`, o workflow 
 
 Os testes de renderização percorrem 33 telas e estados com um acervo temporário, incluindo as quatro abas da aula. Durante a rolagem, verificam o título, os erros de JavaScript, as requisições, as imagens e a largura da página. O botão de sincronização tem uma imagem de referência para cada tamanho de tela. Em caso de falha visual, o GitHub guarda as capturas para inspeção por sete dias.
 
-O job de compilação dos Workers prepara o cache de pacotes do Bun para os demais runners. O GitHub identifica o cache pelo sistema, pela arquitetura, pela versão do Bun e pelos quatro lockfiles. Depois de uma mudança nas dependências, a instalação pode recuperar pacotes do cache anterior e busca as versões que faltam. Cada instalação continua usando `--frozen-lockfile`.
+O job de compilação dos Workers prepara o cache de pacotes do Bun para os demais runners. O GitHub identifica o cache pelo sistema, pela arquitetura, pela versão do Bun e pelos três lockfiles. Depois de uma mudança nas dependências, a instalação pode recuperar pacotes do cache anterior e busca as versões que faltam. Cada instalação continua usando `--frozen-lockfile`.
 
 Entre execuções, o cache do Cargo reaproveita as dependências compatíveis com a toolchain e o perfil de cada job. Na mesma execução, os testes nativos viajam com suas bibliotecas já vinculadas no arquivo do Nextest. O runner de integração pode executá-los sem compilar Rust. O Worker usa bibliotecas geradas separadamente para WebAssembly. A compilação do frontend começa junto com a do backend. O CI mantém caches separados para as fontes OFL e os avisos de licença. O build verifica a integridade dos avisos recuperados e baixa as versões que faltarem. As ilustrações ficam fora do cache e do ZIP dos Workers. Os runners de integração, navegador, paridade, simulação e publicação recuperam as imagens das fontes oficiais e conferem o SHA-256 antes de usar o frontend. As auditorias consultam os avisos disponíveis a cada execução. O pacote aprovado é o que segue para a publicação na `master`.
 
@@ -57,7 +57,7 @@ O cenário de recuperação de senha usa o executável `openssl` para emitir um 
 
 `make check` inclui `make check-deny`. A política examina o grafo resolvido a partir do lockfile do backend e rejeita vulnerabilidades, versões retiradas do registro, licenças fora da lista permitida, versões declaradas com curinga e registros ou repositórios Git fora da lista aprovada. As versões transitivas duplicadas geram avisos. No lockfile atual, elas vêm de gerações distintas das dependências criptográficas, do roteador Axum e de macros Rust. No CI, o arquivo binário oficial do cargo-deny fica em cache e tem seu SHA-256 conferido antes de cada uso.
 
-`make audit` continua consultando o RustSec com cargo-audit e os quatro lockfiles Bun. O aviso de manutenção do Chrono, dependência do Workers Rust SDK, continua aparecendo em cargo-audit. A política do cargo-deny registra somente a exceção desse aviso até que o SDK deixe de depender do Chrono ou haja outra versão que resolva o aviso.
+`make audit` continua consultando o RustSec com cargo-audit e os três lockfiles Bun. O aviso de manutenção do Chrono, dependência do Workers Rust SDK, continua aparecendo em cargo-audit. A política do cargo-deny registra somente a exceção desse aviso até que o SDK deixe de depender do Chrono ou haja outra versão que resolva o aviso.
 
 | Dependências | O que conferir |
 | --- | --- |
@@ -129,3 +129,39 @@ O tamanho e o conteúdo dos catálogos afetam a comparação. Confira também a 
 | [Casos visuais](../../tests/suites/appearance/visual/cases/) | Telas e estados percorridos na captura. |
 | [Jornadas dos estudantes](../../tests/suites/features/) | Fluxos de uso exercitados no navegador. |
 | [Verificadores de origem](../../scripts/origin) | Critérios usados para comparar o código com revisões anteriores. |
+
+## Explorar as interações automaticamente
+
+`make parity` executa a comparação de regiões e a exploração de interações. As duas verificações rodam mesmo quando uma detecta diferenças. Para executar só uma parte, use `make parity-regions` ou `make parity-interactions`.
+
+A etapa publicada abre páginas sem credenciais e permite apenas leituras. As etapas descartáveis usam Workers históricos e da candidata, com D1 e R2 novos por caminho explorado e dados fictícios equivalentes nos fluxos comuns. O navegador abre um contexto independente para cada lado. As URLs e os cookies são válidos apenas até o descarte do par.
+
+Prepare o checkout histórico em outro diretório. O CI fixa a versão `a3e90d47f0beec4a4e6c1baeb6804b29be0534ab`. Nesse checkout, compile sem aplicar migrações ou carregar dados de produção.
+
+```sh
+bun run install:all
+bun run --bun build
+```
+
+Na raiz da candidata, configure as duas entradas e execute a exploração. O checkout histórico não inclui a distribuição de ilustrações e fontes. Assim como no CI, compartilhe esses recursos do build local sem sobrescrever arquivos do checkout histórico, mantendo seus Workers e migrações originais.
+
+```sh
+export ATLAS_LEGACY_ROOT=/caminho/do/checkout-historico
+export ATLAS_LEGACY_REVISION=a3e90d47f0beec4a4e6c1baeb6804b29be0534ab
+make build
+for directory in art fonts; do
+  destination="$ATLAS_LEGACY_ROOT/services/web/build/client/$directory"
+  mkdir -p "$destination"
+  cp -an "services/frontend/dist/$directory/." "$destination/"
+done
+make PREBUILT=1 parity-interactions
+```
+
+| Configuração | Efeito |
+| --- | --- |
+| `ATLAS_TRAVERSAL_OUT` | Diretório dos relatórios e evidências. O padrão é `.atlas/traversal`. |
+| `ATLAS_TRAVERSAL_RESUME=1` | Retoma a fila registrada para a mesma revisão e configuração. |
+| `ATLAS_TRAVERSAL_STAGE` | Limita a execução a `published`, `public`, `editor`, `student` ou `simulation`. As últimas quatro etapas usam somente Workers locais. |
+| `ATLAS_TRAVERSAL_STATES`, `ATLAS_TRAVERSAL_ACTIONS` e `ATLAS_TRAVERSAL_MS` | Controlam o orçamento adicional por etapa, dispositivo e preferência de movimento. Sem essas variáveis, a execução local continua até esgotar a fila. O CI define 80 estados, 300 ações e 120.000 ms para cada combinação. |
+
+O relatório inclui os estados visitados, a fila restante, as ações sem par, os destinos acessíveis e as diferenças de layout e movimento. O comando sinaliza pendência se houver diferenças, fila por explorar ou uma referência indisponível. A exploração usa entradas representativas. Contas de estudante e simulados podem existir somente na candidata. A execução registra a ausência histórica e mantém essas interações como cobertura sem comparação. Fluxos que exigem transferência de arquivos, serviços externos ou Service Worker precisam de testes específicos.

@@ -28,9 +28,8 @@ help: ## Listar todos os comandos disponíveis.
 
 install: install-bun install-worker ## Instalar as dependências do Bun e as ferramentas Rust.
 
-install-bun: ## Instalar as dependências JavaScript dos serviços, scripts e testes.
+install-bun: ## Instalar as dependências JavaScript do frontend, dos scripts e dos testes.
 	$(INSTALL) --cwd $(WEB) --frozen-lockfile
-	$(INSTALL) --cwd $(API) --frozen-lockfile
 	$(INSTALL) --cwd scripts --frozen-lockfile
 	$(INSTALL) --cwd tests --frozen-lockfile
 
@@ -134,17 +133,29 @@ visual: ## Comparar as telas de duas instâncias do Atlas.
 audit: ## Consultar os avisos de segurança das dependências.
 	$(CARGO_JOBSERVER)cd $(API) && cargo audit
 	$(BUN) audit --cwd $(WEB)
-	$(BUN) audit --cwd $(API)
 	$(BUN) audit --cwd scripts
 	$(BUN) audit --cwd tests
 
 ifneq ($(PREBUILT),1)
 plan deploy test-recovery: build
-parity: build
+parity parity-regions parity-interactions: build
 endif
 
-parity: ## Comparar no Chromium as regiões públicas inalteradas com a produção.
+.PHONY: parity-regions parity-interactions parity-full
+
+parity: ## Medir a paridade de regiões e explorar as interações.
+	+@regions=0; interactions=0; \
+		$(MAKE) PREBUILT=1 parity-regions || regions=$$?; \
+		$(MAKE) PREBUILT=1 parity-interactions || interactions=$$?; \
+		test "$$regions" -eq 0 && test "$$interactions" -eq 0
+
+parity-regions: ## Comparar as regiões públicas inalteradas com a produção.
 	$(BUN) tests/suites/appearance/parity/index.ts
+
+parity-interactions: ## Explorar páginas e estados com orçamento e relatório retomável.
+	$(BUN) tests/suites/appearance/parity/traversal/index.ts
+
+parity-full: parity-interactions
 
 probe: ## Conferir uma aula e o caderno em um navegador temporário.
 	$(BUN) tests/suites/platform/probe/index.ts

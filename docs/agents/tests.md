@@ -147,10 +147,17 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - **session/**
 
         - [access.ts](../../tests/suites/appearance/parity/session/access.ts) — Decide quais documentos, respostas de API e ativos a sessão pode acessar segundo sua origem, caminho e tipo.
-        - [assets.ts](../../tests/suites/appearance/parity/session/assets.ts) — Reconhece tipos de recursos estáticos e endereços de ilustrações usados pelas páginas comparadas.
+        - [assets.ts](../../tests/suites/appearance/parity/session/assets.ts) — Reconhece recursos estáticos, imagens e os caminhos públicos aceitos pelo manifesto do roteador.
         - [index.ts](../../tests/suites/appearance/parity/session/index.ts) — Cria uma sessão isolada do navegador para cada origem, com armazenamento inicial vazio, movimento reduzido e interceptação de rede.
         - [read.ts](../../tests/suites/appearance/parity/session/read.ts) — Baixa um recurso autorizado, limita redirecionamentos e recompõe os cabeçalhos de resposta usados na sessão.
         - [traffic.ts](../../tests/suites/appearance/parity/session/traffic.ts) — Intercepta requisições do navegador, bloqueia métodos ou recursos não permitidos e reutiliza respostas de arquivos estáticos.
+      - **traversal/**
+
+        - [hosts.ts](../../tests/suites/appearance/parity/traversal/hosts.ts) — Abre sessões de leitura pública ou descarta o estado local ao fechar o par.
+        - [index.ts](../../tests/suites/appearance/parity/traversal/index.ts) — Executa as etapas, dispositivos e modos de movimento e agrega os resultados.
+        - [options.ts](../../tests/suites/appearance/parity/traversal/options.ts) — Define as rotas iniciais, os limites e a revisão de referência da exploração.
+        - [report.ts](../../tests/suites/appearance/parity/traversal/report.ts) — Grava resultados e checkpoints e identifica etapas incompletas.
+
     - **rendering/**
 
       - [explore.spec.ts](../../tests/suites/appearance/rendering/explore.spec.ts) — Exercita a retomada, a volta no histórico, a descoberta de ramos exclusivos e o bloqueio de gravação pública em duas origens locais.
