@@ -9,7 +9,7 @@
 
 <p align="center">
   <strong>Aulas, questões comentadas e provas dos vestibulares brasileiros.</strong><br>
-  Resolva um simulado, entenda seus erros e retome a revisão no seu caderno.
+  Estude por disciplina, pratique por banca e guarde suas anotações no caderno.
 </p>
 
 <p align="center">
@@ -18,19 +18,6 @@
   <a href="#rodar-no-seu-computador">Instalação local</a> ·
   <a href="docs/README.md">Documentação</a>
 </p>
-
-## Do simulado à revisão
-
-Em **Provas → Explorar simulados**, escolha a banca, a disciplina, o número de questões e a duração. Você pode deixar itens em branco. Ao corrigir, o Atlas mostra os acertos, as omissões e o tempo por questão. Se errar, registre o motivo e volte ao assunto pelo **Caderno de erros**.
-
-<picture>
-  <source media="(max-width: 540px)" srcset="docs/images/simulation-mobile.webp">
-  <img src="docs/images/simulation.webp" alt="Formulário do simulado com filtros de banca e disciplina, dez questões e duração de trinta minutos" width="100%">
-</picture>
-
-[Passo a passo do simulado](docs/study.md#fazer-um-simulado-por-banca) · [Agendar uma revisão](docs/study.md#rever-um-erro-e-agendar-revisão)
-
-**Para estudar sem internet**, baixe uma aula com cinco questões, resoluções e mídias. **Para continuar o caderno em outro aparelho**, conecte os dois navegadores com a frase de sincronização. [Leitura sem rede](docs/study.md#preparar-uma-aula-sem-rede) · [Sincronizar aparelhos](docs/study.md#levar-o-caderno-a-outro-aparelho)
 
 ## Rodar no seu computador
 
