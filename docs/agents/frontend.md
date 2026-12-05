@@ -195,6 +195,30 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 <details>
 <summary>Arquivos de <code>features/notebook/</code></summary>
 
+**[features/identity/controls/](../../services/frontend/src/features/identity/controls/)**
+
+- [index.ts](../../services/frontend/src/features/identity/controls/index.ts) — Expõe o formulário de confirmação e a janela modal usados pela conta de estudante.
+- [action.tsx](../../services/frontend/src/features/identity/controls/action.tsx) — Controla o envio do formulário, evita submissões simultâneas e anuncia erros de confirmação.
+- [dialog.tsx](../../services/frontend/src/features/identity/controls/dialog.tsx) — Abre uma janela modal nativa e devolve o foco ao controle de origem ao fechar.
+
+**[features/identity/factors/](../../services/frontend/src/features/identity/factors/)**
+
+- [index.ts](../../services/frontend/src/features/identity/factors/index.ts) — Expõe a gestão dos métodos da conta e a segunda etapa de login.
+- [account.tsx](../../services/frontend/src/features/identity/factors/account.tsx) — Apresenta os métodos ativos e abre os diálogos para configurar ou remover um método.
+- [challenge.tsx](../../services/frontend/src/features/identity/factors/challenge.tsx) — Oferece as passkeys e o aplicativo autenticador disponíveis para confirmar o acesso atual.
+- [enrollment.tsx](../../services/frontend/src/features/identity/factors/enrollment.tsx) — Solicita a senha e coordena a confirmação de posse ou a remoção do método escolhido.
+- [registry.tsx](../../services/frontend/src/features/identity/factors/registry.tsx) — Carrega o inventário autenticado de métodos e apresenta o aplicativo e cada passkey pelo nome.
+
+**[features/identity/totp/](../../services/frontend/src/features/identity/totp/)**
+
+- [index.ts](../../services/frontend/src/features/identity/totp/index.ts) — Expõe a preparação do autenticador e o campo de código numérico.
+- [provision.tsx](../../services/frontend/src/features/identity/totp/provision.tsx) — Valida o endereço otpauth, gera o QR no navegador e oferece a chave de configuração manual.
+
+**[features/identity/webauthn/](../../services/frontend/src/features/identity/webauthn/)**
+
+- [index.ts](../../services/frontend/src/features/identity/webauthn/index.ts) — Expõe criação, prova de posse e autenticação de passkeys.
+- [credential.ts](../../services/frontend/src/features/identity/webauthn/credential.ts) — Executa as cerimônias WebAuthn com o autenticador do aparelho e entrega as respostas à API da mesma origem.
+
 **[features/notebook/](../../services/frontend/src/features/notebook/)**
 
 - [index.ts](../../services/frontend/src/features/notebook/index.ts) — Carrega o estilo do caderno e expõe suas rotas, carregador e tela.

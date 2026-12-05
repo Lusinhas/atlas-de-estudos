@@ -1,0 +1,75 @@
+import {
+  browserSupportsWebAuthn,
+  type PublicKeyCredentialCreationOptionsJSON,
+  type PublicKeyCredentialRequestOptionsJSON,
+  startAuthentication,
+  startRegistration,
+  WebAuthnAbortService,
+} from "@simplewebauthn/browser";
+import { submit } from "~/features/identity/session";
+
+export type Assertion = PublicKeyCredentialRequestOptionsJSON;
+
+export async function enrollPasskey(
+  password: string,
+  label: string,
+  signal: AbortSignal,
+) {
+  requireSupport();
+  const { publicKey } = await submit<{
+    publicKey: PublicKeyCredentialCreationOptionsJSON;
+  }>("mfa/passkeys/start", { password, label });
+  const credential = await ceremony(signal, () =>
+    startRegistration({ optionsJSON: publicKey }),
+  );
+  const confirmation = await submit<{ publicKey: Assertion }>("mfa/passkeys/finish", {
+    credential,
+  });
+  return confirmation.publicKey;
+}
+
+export async function confirmPasskey(optionsJSON: Assertion, signal: AbortSignal) {
+  const credential = await ceremony(signal, () => startAuthentication({ optionsJSON }));
+  await submit("mfa/passkeys/confirm", { credential });
+}
+
+export async function verifyPasskey(signal: AbortSignal) {
+  requireSupport();
+  const { publicKey } = await submit<{
+    publicKey: PublicKeyCredentialRequestOptionsJSON;
+  }>("mfa/login/passkeys/start");
+  const credential = await ceremony(signal, () =>
+    startAuthentication({ optionsJSON: publicKey }),
+  );
+  await submit("mfa/login/passkeys/finish", { credential });
+}
+
+function requireSupport() {
+  if (!window.isSecureContext || !browserSupportsWebAuthn()) {
+    throw new Error(
+      "Abra o Atlas em um navegador com suporte a passkeys e conexão segura.",
+    );
+  }
+}
+
+async function ceremony<T>(signal: AbortSignal, perform: () => Promise<T>) {
+  signal.throwIfAborted();
+  const stop = () => WebAuthnAbortService.cancelCeremony();
+  signal.addEventListener("abort", stop, { once: true });
+
+  try {
+    const credential = await perform();
+    signal.throwIfAborted();
+    return credential;
+  } catch (cause) {
+    if (cause instanceof Error && cause.name === "InvalidStateError") {
+      throw new Error("Este autenticador já tem uma passkey para a conta.");
+    }
+
+    throw new Error(
+      "A passkey não foi confirmada. Tente novamente no seu autenticador.",
+    );
+  } finally {
+    signal.removeEventListener("abort", stop);
+  }
+}
