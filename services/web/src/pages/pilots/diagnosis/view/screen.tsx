@@ -32,12 +32,17 @@ export function Diagnostic({ id }: { id: string }) {
     });
   }
 
+  function reload() {
+    choose("");
+    state.reload();
+  }
+
   return (
     <Pilot title="Antes de estudar juros compostos" id="sondagem">
       <FilterResults className="pilotState" selection={stage} resizeOnInteraction>
         {!state.ready ? (
           state.failed ? (
-            <Button onClick={state.reload}>Tentar abrir a sondagem</Button>
+            <Button onClick={reload}>Tentar abrir a sondagem</Button>
           ) : (
             <p role="status">Abrindo a sondagem opcional…</p>
           )
@@ -87,7 +92,7 @@ export function Diagnostic({ id }: { id: string }) {
         {operation.message && (
           <>
             <p role="alert">{operation.message}</p>
-            <Button variant="light" onClick={state.reload}>
+            <Button variant="light" onClick={reload}>
               Carregar andamento do caderno
             </Button>
           </>

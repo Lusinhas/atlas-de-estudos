@@ -1,4 +1,4 @@
-import { type EntryRevision, readRevision, writeEntry } from "@atlas/notebook";
+import { type EntryRevision, readRevision, writeEntryRevision } from "@atlas/notebook";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 export function usePrivate<T extends Record<string, unknown>>(
@@ -43,12 +43,14 @@ export function usePrivate<T extends Record<string, unknown>>(
     }
 
     const turn = sequence.current;
-    await writeEntry({ collection, recordId: id, value: next }, base.token);
-    const latest = await readRevision(collection, id);
+    const saved = await writeEntryRevision(
+      { collection, recordId: id, value: next },
+      base.token,
+    );
 
     if (turn === sequence.current) {
-      revision(latest);
-      edit((current) => (current === value ? decode(latest.entry?.value) : current));
+      revision(saved);
+      edit((current) => (current === value ? decode(saved.entry?.value) : current));
     }
   }
 
