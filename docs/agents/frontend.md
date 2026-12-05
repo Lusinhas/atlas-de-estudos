@@ -63,6 +63,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [motion.ts](../../services/frontend/src/application/client/motion.ts) — Aplica a animação de entrada da página conforme as preferências de movimento do visitante.
 - [view.ts](../../services/frontend/src/application/client/view.ts) — Seleciona o módulo de tela por seção e o carrega sob demanda durante a hidratação.
 
+**[application/documentation/](../../services/frontend/src/application/documentation/)**
+
+- [index.ts](../../services/frontend/src/application/documentation/index.ts) — Expõe a resposta da documentação da API para o Worker do frontend.
+- [page.ts](../../services/frontend/src/application/documentation/page.ts) — Serve a página do Swagger e seus arquivos locais em `/api/docs`, com política de conteúdo própria.
+- [viewer.ts](../../services/frontend/src/application/documentation/viewer.ts) — Inicializa o leitor Swagger com o contrato de mesma origem, execução desabilitada e consulta sem credenciais.
+
 **[application/routing/](../../services/frontend/src/application/routing/)**
 
 - [index.ts](../../services/frontend/src/application/routing/index.ts) — Reúne a seleção de rotas, o contrato de dados da página e a geração do título.

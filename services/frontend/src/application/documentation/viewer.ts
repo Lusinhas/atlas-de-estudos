@@ -1,0 +1,32 @@
+import type SwaggerUI from "swagger-ui";
+
+declare const SwaggerUIBundle: typeof SwaggerUI;
+
+const contract = new URL("/api/openapi.json", location.origin);
+const hidden = () => null;
+
+SwaggerUIBundle({
+  dom_id: "#swagger-ui",
+  url: contract.href,
+  deepLinking: true,
+  filter: true,
+  docExpansion: "none",
+  validatorUrl: "none",
+  queryConfigEnabled: false,
+  persistAuthorization: false,
+  tryItOutEnabled: false,
+  supportedSubmitMethods: [],
+  plugins: [
+    () => ({ components: { authorizeBtn: hidden, authorizeOperationBtn: hidden } }),
+  ],
+  requestInterceptor(request) {
+    if (
+      (request.method ?? "GET") !== "GET" ||
+      new URL(request.url, contract).href !== contract.href
+    ) {
+      throw new Error("A documentação consulta apenas o contrato público do Atlas.");
+    }
+
+    return { ...request, credentials: "omit", redirect: "error" };
+  },
+});

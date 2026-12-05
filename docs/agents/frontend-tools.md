@@ -41,6 +41,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [brand.ts](../../services/frontend/scripts/assets/output/brand.ts) — Renderiza o componente da marca em SVG para gerar o favicon utilizado pelo site.
 - [image.ts](../../services/frontend/scripts/assets/output/image.ts) — Converte as ilustrações para WebP, redimensionando as artes de trilha e centralizando as demais sobre fundo transparente.
 - [math.ts](../../services/frontend/scripts/assets/output/math.ts) — Copia as fontes do pacote KaTeX e sua folha minificada para que as fórmulas usem recursos locais.
+- [swagger.ts](../../services/frontend/scripts/assets/output/swagger.ts) — Copia o Swagger UI e os avisos de licença de sua distribuição para os ativos locais da documentação da API.
 
 #### [scripts/assets/typeface/](../../services/frontend/scripts/assets/typeface/)
 

@@ -11,6 +11,11 @@ export async function bundles() {
   const { pages, reader } = browserModules(client.metafile);
   const clean = await trackModules(client.outputs);
 
+  await compile(
+    "src/application/documentation/viewer.ts",
+    "dist/api/docs",
+    "viewer.js",
+  );
   await compile("src/features/notebook/worker/index.ts", "dist", "sw.js", {
     define: { ATLAS_READER_MODULES: JSON.stringify(reader) },
   });

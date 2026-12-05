@@ -1,3 +1,4 @@
+import { documentation } from "~/application/documentation";
 import { pageTitle } from "~/application/routing";
 import { type Environment, unavailable, WorkerRuntime } from "~/application/worker";
 import { load, redirect } from "./load";
@@ -10,6 +11,10 @@ export default {
   async fetch(request: Request, env: Environment) {
     const url = new URL(request.url);
     const runtime = new WorkerRuntime(env);
+
+    if (url.pathname === "/api/docs" || url.pathname.startsWith("/api/docs/")) {
+      return documentation(request, url.pathname, runtime);
+    }
 
     if (url.pathname.startsWith("/api/")) {
       return runtime.forward("API", request);

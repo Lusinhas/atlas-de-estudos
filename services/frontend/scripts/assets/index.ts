@@ -1,7 +1,7 @@
 import { AssetCache } from "./cache";
 import { type Asset, catalog } from "./catalog";
 import { credits } from "./catalog/credits";
-import { copyMath, emit, favicon } from "./output";
+import { copyMath, copySwagger, emit, favicon } from "./output";
 import { incisa } from "./typeface";
 
 export async function assets() {
@@ -16,7 +16,7 @@ export async function assets() {
 
   await Bun.write("dist/art/credits.txt", credits(files));
   await Bun.write("dist/favicon.svg", favicon());
-  await copyMath();
+  await Promise.all([copyMath(), copySwagger()]);
 }
 
 async function materialize(file: Asset, cache: AssetCache) {

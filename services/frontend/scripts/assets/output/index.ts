@@ -3,6 +3,7 @@ import { webp } from "./image";
 
 export { favicon } from "./brand";
 export { copyMath } from "./math";
+export { copySwagger } from "./swagger";
 
 export async function emit(path: string, bytes: Uint8Array) {
   const contents = path.endsWith(".webp")
