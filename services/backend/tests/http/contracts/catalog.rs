@@ -34,6 +34,7 @@ pub fn catalog(site: &Site) {
     assert_eq!(missing.status(), 404);
     course_image(site);
     filters(site);
+    exam_search(site);
 }
 
 fn course_image(site: &Site) {
@@ -60,4 +61,13 @@ fn filters(site: &Site) {
     assert_eq!(facets["institutions"][0]["shortName"], "BL");
     assert_eq!(facets["areas"][0]["count"], catalog["totals"]["questions"]);
     assert_eq!(facets["phases"], serde_json::json!([]));
+}
+
+fn exam_search(site: &Site) {
+    let listed =
+        json_body(site.get("/api/exams?institutions=banca-local&years=2026", &[]));
+    let searched = json_body(site.get("/api/exams?search=2026%20BL", &[]));
+
+    assert_eq!(listed["total"], 1);
+    assert_eq!(searched, listed);
 }

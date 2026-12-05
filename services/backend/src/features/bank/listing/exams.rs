@@ -5,6 +5,7 @@ use axum::{
 use serde_json::Value;
 use worker::{Env, send};
 
+use super::search;
 use crate::platform::{
     http::{Reply, params::Params},
     store::Store,
@@ -27,17 +28,9 @@ pub async fn list(
         f.options(p, key, column);
     }
 
-    let boards = p.values("institutions");
+    search::institutions(&mut f, &p.values("institutions"));
+    search::exams(db, p, &mut f).await?;
 
-    if !boards.is_empty() {
-        f.bind(
-            "id IN (SELECT examId FROM atlas_exam_board
-                WHERE board IN (SELECT value FROM json_each(?)))",
-            &serde_json::to_string(&boards).unwrap(),
-        );
-    }
-
-    f.search(p, "title");
     db.list("atlas_exam_inventory", &f, "year DESC,title,id", page)
         .await
 }
