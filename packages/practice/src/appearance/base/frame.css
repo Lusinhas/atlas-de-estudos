@@ -1,0 +1,78 @@
+.wrap.page.practice {
+  --pr-line: #b2c7ec;
+  --pr-shadow: #c4d3e8;
+  width: min(1200px, calc(100% - 64px));
+  margin-inline: auto;
+  color: #19275a;
+  padding-block: 24px 64px;
+}
+.practice .pr-breadcrumb {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 13.76px;
+  line-height: 16px;
+  color: #47577a;
+  margin: 0 0 21px;
+}
+.pr-breadcrumb a {
+  font-weight: 600;
+  color: #18358b;
+  text-decoration: none;
+}
+.practice .pr-section {
+  color: #203652;
+  font: 730 32.64px / 1.13 var(--display);
+  letter-spacing: -0.022em;
+  margin: 34px 0 14px;
+  padding-bottom: 11px;
+  border-bottom: 1px solid #cbd8ec;
+}
+.pr-card,
+.pr-form,
+.pr-boards {
+  background: white;
+  border: 1px solid var(--pr-line);
+  border-radius: 13px;
+  box-shadow: 0 2px 0 var(--pr-shadow);
+  min-width: 0;
+}
+.pr-card + .pr-card,
+.pr-question-grid > div > section {
+  margin-top: 20px;
+}
+.pr-pad {
+  padding: 18px 22px;
+}
+.practice .pr-tool-title {
+  font:
+    675 23.04px / 1.32 Inter,
+    sans-serif;
+  letter-spacing: -0.025em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #284374;
+}
+.pr-tool-title i,
+.pr-tabs i {
+  background: #e5eefb;
+  border: 1px solid #b5cfff;
+  color: #2b5798;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+}
+.pr-actions,
+.pr-between {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.pr-between {
+  justify-content: space-between;
+  margin-block: 22px;
+}

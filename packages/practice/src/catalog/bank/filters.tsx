@@ -1,0 +1,96 @@
+import type { Label } from "../../data";
+import { caption, Field, Select, search } from "../../ui";
+
+const fields = [
+  ["Instituição", "instituicoes", "institutions"],
+  ["Ano", "anos", "years"],
+  ["Área", "areas", "areas"],
+  ["Assunto", "assuntos", "subjects"],
+  ["Tipo", "tipos", "kinds"],
+  ["Fase", "fases", "phases"],
+  ["Dificuldade", "dificuldades", "difficulties"],
+];
+function option(item: Label) {
+  const value = String(
+    item.slug ??
+      item.value ??
+      item.year ??
+      item.area ??
+      item.difficulty ??
+      item.kind ??
+      "",
+  );
+  return { value, label: item.shortName ?? item.name ?? caption(value) };
+}
+
+export function Filters({
+  url,
+  facets,
+}: {
+  url: URL;
+  facets: Record<string, Label[]>;
+}) {
+  const get = (k: string) => url.searchParams.get(k);
+  const selects = fields.map(([label, name, key]) => (
+    <Select
+      key={key}
+      label={label}
+      name={name}
+      initial={get(name)}
+      options={(facets[key] ?? []).map(option)}
+    />
+  ));
+
+  return (
+    <form action="/questoes" className="pr-form pr-filter" onSubmit={search}>
+      <div className="pr-fields">
+        <Field
+          name="busca"
+          label="Pesquisar"
+          initial={get("busca")}
+          placeholder="Assunto, palavra do enunciado ou banca"
+        />
+        {selects.slice(0, 2)}
+      </div>
+      <details
+        open={
+          fields.slice(2).some((f) => get(f[1])) ||
+          !!get("ordem") ||
+          !!get("comResolucao")
+        }
+      >
+        <summary>Mais filtros</summary>
+        <div className="pr-filter-grid">
+          {selects.slice(2)}
+          <Select
+            label="Ordenação"
+            name="ordem"
+            initial={get("ordem")}
+            options={[
+              { value: "recentes", label: "Mais recentes" },
+              { value: "antigas", label: "Mais antigas" },
+              { value: "dificuldade", label: "Dificuldade" },
+            ]}
+          />
+          <Select
+            label="Resolução"
+            name="comResolucao"
+            empty="Todas as questões"
+            initial={get("comResolucao")}
+            options={[{ value: "true", label: "Com resolução" }]}
+          />
+        </div>
+      </details>
+      <div className="pr-actions">
+        <button type="submit" className="pr-button primary">
+          Buscar questões
+        </button>
+        {url.search && (
+          <a className="pr-button" href="/questoes">
+            Limpar filtros
+          </a>
+        )}
+      </div>
+    </form>
+  );
+}

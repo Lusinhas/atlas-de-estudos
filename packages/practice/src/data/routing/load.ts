@@ -1,0 +1,64 @@
+import type { Exam, Listing } from "../schema";
+import { parameters } from "./query";
+import { type Api, PracticeApi } from "./service";
+
+const collections: Record<string, string> = {
+  questoes: "questions",
+  provas: "exams",
+  redacoes: "essays",
+  modelos: "models",
+  repertorios: "repertoires",
+};
+
+export async function loadPage(url: URL, send: Api): Promise<unknown> {
+  const api = new PracticeApi(send);
+  const [section, sub, id] = url.pathname.split("/").filter(Boolean);
+
+  if (section === "simulados") {
+    return api.read("catalog");
+  }
+  if (section === "provas" && sub) {
+    return examPage(api, url, sub, id);
+  }
+  if (section === "questoes" && sub) {
+    const exam = url.searchParams.get("caderno") ?? url.searchParams.get("examId");
+    const query = exam ? `?${new URLSearchParams({ examId: exam })}` : "";
+    return api.read(`questions/${encodeURIComponent(sub)}${query}`);
+  }
+  if (section === "redacoes" && sub === "atividades") {
+    return { activity: id };
+  }
+
+  const writing = sub === "modelos" || sub === "repertorios";
+  const collection = collections[writing ? sub : section];
+  if (sub && (!writing || id)) {
+    return api.read(`${collection}/${encodeURIComponent(id ?? sub)}`);
+  }
+
+  const [listing, boards, library] = await Promise.all([
+    api.read(`${collection}?${parameters(url)}`),
+    ["exams", "essays"].includes(collection) ? api.read("institutions") : null,
+    section === "redacoes" ? api.read("essay-library") : null,
+  ]);
+
+  return { listing, boards, library };
+}
+
+async function examPage(api: PracticeApi, url: URL, institution: string, year: string) {
+  let exam = url.searchParams.get("caderno");
+
+  if (!exam) {
+    const query = new URLSearchParams({
+      institutions: institution,
+      years: year,
+      pageSize: "1",
+    });
+    const listing = await api.read<Listing<Exam>>(`exams?${query}`);
+    exam = listing.items[0]?.id ?? null;
+  }
+  if (!exam) {
+    return { status: 404 };
+  }
+
+  return api.read(`exams/${encodeURIComponent(exam)}?${parameters(url, 30)}`);
+}

@@ -1,0 +1,46 @@
+.practice .pr-button,
+.practice .pr-row-action,
+.pr-pager :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 9px 17px;
+  border: 1px solid #9db6e8;
+  border-radius: 9px;
+  box-shadow: 0 3px 0 #a6bbdc;
+  background: white;
+  color: #284e91;
+  font:
+    650 15px / 1.25 Inter,
+    sans-serif;
+  text-decoration: none;
+}
+.practice .pr-button.primary,
+.pr-pager a[aria-current] {
+  background: #284aca;
+  color: white;
+  border-color: #253e9b;
+  box-shadow: 0 3px 0 #20377f;
+  min-height: 44px;
+}
+.practice .pr-button:disabled {
+  background: #eef3fa;
+  color: #5a6a85;
+  cursor: default;
+}
+.pr-pager {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+.pr-pager p {
+  margin-right: auto;
+}
+.pr-pager :is(a, button) {
+  min-width: 38px;
+  padding: 8px;
+}

@@ -1,0 +1,82 @@
+.pr-form {
+  padding: 23px;
+  margin-block: 0 14px;
+}
+.pr-fields {
+  display: flex;
+  align-items: flex-end;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+.pr-fields > label {
+  flex: 1 1 140px;
+}
+.pr-fields > label:has(input[type="search"]) {
+  flex: 2.15 1 200px;
+}
+.practice
+  label:has(> :is(select, textarea, input:not([type="checkbox"], [type="radio"]))) {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13.76px;
+  color: #405772;
+  font-weight: 650;
+  min-width: 0;
+}
+.practice
+  :is(select, textarea, input:not([type="checkbox"], [type="radio"], [type="hidden"])) {
+  padding: 12px 13px;
+  background: #f9fbfd;
+  border: 1px solid #a8bfe3;
+  border-radius: 8px;
+  font-family: inherit;
+  font-weight: 450;
+  font-size: 13.76px;
+  color: #334d72;
+  width: 100%;
+  min-height: 46px;
+}
+.practice textarea {
+  resize: vertical;
+  line-height: 1.55;
+}
+.pr-filter {
+  display: grid;
+  gap: 16px;
+}
+.practice summary {
+  list-style: none;
+  cursor: pointer;
+  color: #294766;
+  font-weight: 650;
+}
+.practice summary::-webkit-details-marker {
+  display: none;
+}
+.practice summary::after {
+  content: "⌄";
+  float: right;
+  color: #365c90;
+}
+.practice details[open] > summary::after {
+  content: "⌃";
+}
+.pr-filter details,
+.pr-context {
+  border: 1px solid var(--pr-line);
+  border-radius: 9px;
+  overflow: hidden;
+}
+.pr-filter summary,
+.pr-context summary,
+.pr-sidebar summary {
+  padding: 13px 16px;
+  background: #f0f5fc;
+}
+.pr-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  padding: 16px;
+}

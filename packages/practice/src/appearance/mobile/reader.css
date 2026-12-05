@@ -1,0 +1,55 @@
+@media (max-width: 720px) {
+  .practice .pr-question-head h1 {
+    width: 75px;
+  }
+  .pr-question-head h1 strong {
+    font-size: 43.2px;
+  }
+  .pr-question-head > div {
+    padding: 13px 14px;
+  }
+  .pr-question-head p {
+    font-size: 21.6px;
+  }
+  .pr-question-head .pr-meta {
+    max-width: 210px;
+  }
+  .pr-solving {
+    padding: 17px 18px;
+  }
+  .practice .pr-tool-title {
+    font-size: 18.4px;
+  }
+  .pr-writing-title {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .practice .pr-writing-title h2 {
+    font-size: 25px;
+  }
+  .pr-meta > span + span::before {
+    margin-inline: 4px;
+  }
+  .pr-count {
+    margin-bottom: 15px;
+  }
+  .pr-actions {
+    gap: 10px;
+  }
+  .pr-choice {
+    padding: 11px;
+    gap: 10px;
+  }
+  .pr-sum legend {
+    padding: 11px;
+  }
+  .pr-excerpt {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+  }
+  .pr-boards nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

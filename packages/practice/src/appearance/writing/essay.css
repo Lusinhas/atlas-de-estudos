@@ -1,0 +1,66 @@
+.pr-writing-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 28px 0 18px;
+  gap: 12px;
+}
+.pr-draft h2,
+.practice .pr-writing-title h2 {
+  font:
+    700 32px / 1.18 Inter,
+    sans-serif;
+  letter-spacing: -0.045em;
+}
+.pr-source,
+.pr-activity {
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+.pr-source > h3,
+.pr-activity > h3 {
+  padding: 12px 16px;
+  margin: 0;
+  border-bottom: 1px solid #d0deef;
+  font:
+    650 16.48px / 21px Inter,
+    sans-serif;
+  color: #294766;
+}
+.pr-source .pr-reading > figure {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.pr-source .pr-reading > .rich {
+  padding: 12px 16px;
+}
+.pr-source blockquote {
+  text-indent: 1.5em;
+}
+.pr-activity {
+  padding: 20px 24px;
+}
+.pr-activity > h3 {
+  padding: 0 0 12px;
+}
+.pr-activity p,
+.pr-model-grid .pr-reading .rich p {
+  margin: 12px 0;
+  line-height: 1.7;
+}
+.pr-activity ol {
+  padding-left: 22px;
+}
+.pr-activity li {
+  padding: 8px 0;
+  border-bottom: 1px solid #d8e3f1;
+}
+.pr-draft {
+  margin-top: 28px;
+  display: grid;
+  gap: 16px;
+}
+.pr-draft button {
+  justify-self: start;
+}

@@ -1,0 +1,67 @@
+.pr-reading {
+  font-size: 16.32px;
+  color: #19275a;
+  line-height: 1.6;
+}
+.pr-reading > * + * {
+  margin-top: 16px;
+}
+.pr-reading .rich {
+  color: inherit;
+  max-width: none;
+}
+.pr-reading .rich p {
+  font: inherit;
+  line-height: inherit;
+  margin: 0;
+}
+.pr-reading figure {
+  margin-inline: 0;
+  border: 1px solid #c3d5ee;
+  border-radius: 10px;
+  box-shadow: 0 2px 0 #c5d4e8;
+  overflow: hidden;
+}
+.pr-reading blockquote {
+  background: #f1f6fc;
+  padding: 13px 16px;
+  margin: 0;
+  color: #28426c;
+}
+.pr-reading blockquote .rich p {
+  white-space: pre-line;
+  font-size: 16.64px;
+  line-height: 1.65;
+}
+.pr-reading blockquote + blockquote {
+  padding-top: 0;
+}
+.pr-reading figcaption {
+  padding: 9px 16px;
+  background: #eaf0f8;
+  border-top: 1px solid #d7e1f0;
+  font-size: 13.44px;
+  color: #495f81;
+}
+.pr-reading dl > div {
+  display: flex;
+  gap: 14px;
+  padding-block: 7px;
+  border-top: 1px solid #dbe5f2;
+}
+.pr-reading dt {
+  font-weight: 700;
+  color: #385780;
+}
+.pr-reading dd {
+  margin: 0;
+}
+.pr-choice > .pr-reading {
+  font-size: 16px;
+}
+.pr-context .pr-reading > figure blockquote {
+  background: white;
+}
+.pr-context .pr-reading > figure figcaption {
+  background: white;
+}

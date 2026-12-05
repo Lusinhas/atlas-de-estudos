@@ -1,0 +1,50 @@
+.pr-boards {
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 23.5% 1fr;
+  align-items: center;
+  gap: 32px;
+  margin: 0 0 34px;
+}
+.pr-session nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.pr-boards h2 {
+  font:
+    700 25.6px / 1.2 Inter,
+    sans-serif;
+  margin: 0 0 8px;
+}
+
+.pr-boards nav {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 9px 10px;
+}
+.pr-boards nav a {
+  justify-content: space-between;
+  min-width: 0;
+  min-height: 38px;
+  border-radius: 6px;
+  padding: 7px 11px;
+}
+.pr-boards nav a::after {
+  content: "";
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1px solid #c5d4eb;
+}
+.pr-boards nav a.primary::after {
+  background: white;
+}
+.pr-boards i {
+  display: inline-grid;
+  padding: 9px;
+  background: #e3edfc;
+  color: #365b91;
+  margin-bottom: 10px;
+  border-radius: 7px;
+}

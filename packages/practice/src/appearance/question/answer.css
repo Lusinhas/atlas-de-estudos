@@ -1,0 +1,37 @@
+.pr-selection,
+.pr-response {
+  padding: 16px;
+  background: #f1f6fc;
+  border-radius: 8px;
+}
+.pr-self label,
+.pr-reason label,
+.pr-answer .pr-actions label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: 12px;
+}
+.pr-self,
+.pr-reason {
+  padding-block: 12px;
+}
+.pr-response b,
+.pr-reason button {
+  margin-left: 8px;
+}
+.pr-session {
+  display: grid;
+  gap: 14px;
+  margin: 20px 0;
+}
+.pr-sim-setup h2,
+.pr-sim-setup .pr-filter-grid {
+  margin-bottom: 16px;
+}
+.pr-sim-setup .pr-filter-grid {
+  padding: 0;
+}
+.pr-reason [role="status"] {
+  display: block;
+}

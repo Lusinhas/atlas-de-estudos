@@ -1,0 +1,59 @@
+.pr-reference {
+  margin: 0 0 4px;
+}
+.pr-reference summary {
+  padding: 16px 23px;
+  position: relative;
+}
+.pr-reference summary::after {
+  position: absolute;
+  right: 24px;
+  top: 36px;
+}
+.pr-reference small {
+  display: block;
+  color: #405772;
+  margin-bottom: 4px;
+}
+.pr-reference summary strong {
+  font: 700 25px / 1.2 var(--display);
+  color: #19275a;
+}
+.pr-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.pr-tabs a {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  text-decoration: none;
+  color: #19275a;
+  border: 1px solid #b5c9e6;
+  background: #e0edff;
+  border-radius: 12px;
+  padding: 13px 17px;
+  min-height: 74px;
+  box-shadow: 0 2px 0 var(--pr-shadow);
+}
+.pr-tabs a:nth-child(3) {
+  background: #e6f0f8;
+}
+.pr-tabs a[aria-current] {
+  color: white;
+  background: #2b409f;
+  box-shadow: 0 3px 0 #203479;
+}
+.pr-tabs a strong,
+.pr-tabs a small {
+  display: block;
+}
+.pr-tabs a strong {
+  font-size: 17.5px;
+  line-height: 1.35;
+}
+.pr-tabs a small {
+  font-size: 13px;
+  margin-top: 2px;
+}

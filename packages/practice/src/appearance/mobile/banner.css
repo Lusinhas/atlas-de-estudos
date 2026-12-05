@@ -1,0 +1,59 @@
+@media (max-width: 720px) {
+  .wrap.page.practice {
+    width: calc(100% - 36px);
+    padding-top: 16px;
+  }
+  .practice .pr-breadcrumb {
+    margin-bottom: 21px;
+    line-height: 16px;
+    gap: 9px;
+  }
+  .pr-banner {
+    flex-direction: column;
+    min-height: 0;
+    margin-bottom: 22px;
+  }
+  .pr-banner > div {
+    padding: 22px 21px;
+  }
+  .pr-banner:not(.compact):has(figure) > div {
+    min-height: 218px;
+  }
+  .practice .pr-banner h1 {
+    font-size: 43.2px;
+  }
+  .practice .pr-banner.compact h1 {
+    font-size: 30px;
+  }
+  .pr-banner figure {
+    width: 100%;
+    min-height: 112px;
+    border-left: 0;
+    border-top: 2px solid #476298;
+  }
+  .pr-banner figure img {
+    height: 96px;
+  }
+  .pr-tabs {
+    gap: 6px;
+  }
+  .pr-tabs a {
+    padding: 9px 8px;
+    min-height: 80px;
+    border-radius: 10px;
+  }
+  .pr-tabs a strong {
+    font-size: 15.5px;
+  }
+  .pr-tabs a small {
+    font-size: 12px;
+  }
+  .pr-tabs i {
+    display: none;
+  }
+  .practice .pr-section {
+    font-size: 26.4px;
+    margin-top: 22px;
+    padding-bottom: 11px;
+  }
+}

@@ -1,0 +1,20 @@
+.pr-model-grid {
+  grid-template-columns: minmax(0, 1fr) 31.5%;
+}
+.pr-model-grid > article {
+  overflow: hidden;
+}
+.pr-model-grid .pr-reading .rich p {
+  text-indent: 1.6em;
+  margin: 0;
+}
+.pr-model-grid article > .pr-pad {
+  padding: 18px 24px;
+}
+.pr-model-grid aside ol {
+  padding: 0 16px 0 43px;
+}
+.pr-model-grid aside li {
+  margin: 14px 0;
+  font-size: 14px;
+}

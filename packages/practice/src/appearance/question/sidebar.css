@@ -1,0 +1,62 @@
+.pr-sidebar {
+  display: grid;
+  gap: 20px;
+}
+.pr-sidebar .pr-card {
+  overflow: hidden;
+}
+.pr-sidebar .pr-card + .pr-card {
+  margin: 0;
+}
+
+.practice .pr-sidebar h2,
+.pr-model-grid article > .pr-tool-title {
+  margin: 0;
+  padding: 14px 17px;
+  font:
+    700 17.92px / 1.25 Inter,
+    sans-serif;
+  background: #edf3fe;
+  border-bottom: 1px solid #ccd8ed;
+}
+.pr-sidebar .pr-pad {
+  display: grid;
+  gap: 12px;
+  padding: 14px 17px 17px;
+}
+.pr-sidebar .pr-pad textarea {
+  min-height: 140px;
+}
+.pr-sidebar [role="status"]:empty,
+.pr-sim-setup [role="status"]:empty {
+  display: none;
+}
+.pr-exam-note {
+  padding: 20px 18px;
+  display: grid;
+  gap: 12px;
+  background: #f8fbff;
+}
+.pr-exam-note p {
+  margin: -7px 0 4px;
+  font-size: 14px;
+  color: #47577a;
+}
+.pr-exam-note strong,
+.pr-exam-note p {
+  padding-left: 54px;
+}
+.pr-exam-note strong {
+  position: relative;
+}
+.pr-exam-note strong::before {
+  content: "▤";
+  position: absolute;
+  left: 0;
+  top: 0;
+  background: #e0ebff;
+  border-left: 4px solid #4a71b2;
+  border-radius: 6px;
+  padding: 12px;
+  color: #375a94;
+}

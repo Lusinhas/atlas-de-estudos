@@ -1,0 +1,52 @@
+.pr-banner {
+  display: flex;
+  border: 2px solid #2a4180;
+  background: #cbe2ff;
+  border-radius: 17px;
+  box-shadow: 3px 5px 0 #293e77;
+  min-height: 172px;
+  overflow: hidden;
+  margin-bottom: 34px;
+}
+.pr-banner > div {
+  flex: 1 1 0;
+  padding: 38px 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+.practice .pr-banner h1 {
+  color: #19275a;
+  font-family: var(--display);
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 0.99;
+  letter-spacing: -0.045em;
+  margin: 0;
+}
+.practice .pr-banner.compact h1 {
+  font-size: 48.64px;
+}
+.pr-banner p {
+  color: #32476b;
+  margin: 13px 0 0;
+  max-width: 656px;
+}
+.pr-banner figure {
+  display: grid;
+  width: 27.35%;
+  min-height: 212px;
+  place-items: center;
+  border-left: 2px solid #476298;
+  margin: 0;
+  background-color: #a7ceff;
+  background-image: radial-gradient(#83b1ed 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+.pr-banner figure img {
+  max-width: 90%;
+  width: auto;
+  height: 193px;
+  object-fit: contain;
+}

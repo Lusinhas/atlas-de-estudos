@@ -1,0 +1,33 @@
+@media (max-width: 720px) {
+  .pr-form {
+    padding: 15px;
+  }
+  .pr-fields,
+  .pr-fields > label {
+    display: grid;
+    width: 100%;
+    gap: 14px;
+  }
+  .pr-filter-grid,
+  .pr-boards,
+  .pr-question-grid,
+  .pr-model-grid {
+    grid-template-columns: 1fr;
+  }
+  .pr-boards {
+    padding: 18px;
+    gap: 18px;
+  }
+  .pr-boards nav {
+    gap: 8px;
+  }
+  .pr-boards nav a {
+    min-width: 0;
+  }
+  .practice .pr-row {
+    padding: 14px 15px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
