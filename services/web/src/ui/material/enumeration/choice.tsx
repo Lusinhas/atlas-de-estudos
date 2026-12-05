@@ -1,4 +1,9 @@
-import type { QuestionChoiceDto, QuestionDetailDto } from "@atlas/core";
+import type {
+  AssetDto,
+  ContentBlock,
+  QuestionChoiceDto,
+  QuestionDetailDto,
+} from "@atlas/core";
 import { Material } from "../content/blocks";
 
 export function Choice({
@@ -10,13 +15,7 @@ export function Choice({
 }) {
   const { asset, content } = choice;
   const media = asset ? [...assets, asset] : assets;
-  const shown =
-    asset &&
-    content.some(
-      (block) =>
-        block.type === "figure" &&
-        (block.asset.assetId === asset.id || block.asset.key === asset.key),
-    );
+  const shown = asset && referencesAsset(content, asset);
 
   return (
     <div className="bankChoice">
@@ -35,4 +34,17 @@ export function Choice({
       )}
     </div>
   );
+}
+
+function referencesAsset(blocks: ContentBlock[], asset: AssetDto): boolean {
+  return blocks.some((block) => {
+    if (block.type === "subitems") {
+      return block.items.some((item) => referencesAsset(item.blocks, asset));
+    }
+
+    return (
+      block.type === "figure" &&
+      (block.asset.assetId === asset.id || block.asset.key === asset.key)
+    );
+  });
 }
