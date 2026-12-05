@@ -1,0 +1,23 @@
+.atlas-shell {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+.atlas-shell > main {
+  flex: 1;
+  min-width: 0;
+  outline: none;
+}
+.atlas-skip {
+  position: absolute;
+  left: var(--atlas-gutter);
+  top: 8px;
+  transform: translateY(-150%);
+  z-index: 10;
+  background: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+.atlas-skip:focus {
+  transform: none;
+}

@@ -1,0 +1,24 @@
+:root {
+  color-scheme: light;
+  --atlas-background: #edf3ff;
+  --atlas-white: #fff;
+  --atlas-text: #203652;
+  --atlas-muted: #47577a;
+  --atlas-heading: #19275a;
+  --atlas-header: #243caa;
+  --atlas-tabs: #314cc2;
+  --atlas-primary: #2648cc;
+  --atlas-primary-shadow: #1d3581;
+  --atlas-secondary: #284e91;
+  --atlas-footer: #203977;
+  --atlas-line: #b7cbe6;
+  --atlas-shadow: #a5bbda;
+  --atlas-radius: 12px;
+  --atlas-width: 1224px;
+  --atlas-gutter: 18px;
+  --atlas-body-font: Inter, system-ui, sans-serif;
+  --atlas-title-font: "Atlas Incisa", Inter, sans-serif;
+  font-family: var(--atlas-body-font);
+  color: var(--atlas-text);
+  background: var(--atlas-background);
+}

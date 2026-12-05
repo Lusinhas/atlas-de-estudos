@@ -1,0 +1,41 @@
+.atlas-tabs {
+  background: #314cc2;
+  box-shadow:
+    0 1px 0 #667ad6 inset,
+    0 -1px 0 #223998 inset;
+}
+.atlas-tabs-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 58px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.atlas-tabs a {
+  min-height: 40px;
+  padding: 5px 15px;
+  color: white;
+  background: #3f59c6;
+  border-radius: 11px;
+  box-shadow: 0 2px 0 #263993;
+}
+.atlas-tabs a:hover {
+  background: #4962cf;
+}
+.atlas-tabs a[aria-current="page"] {
+  color: #1f3b9f;
+  background: #fff;
+}
+@media (max-width: 720px) {
+  .atlas-tabs-row {
+    width: 100%;
+    padding-inline: var(--atlas-gutter);
+    gap: 6px;
+  }
+  .atlas-tabs a {
+    padding-inline: 11px;
+    gap: 5px;
+    font-size: 0.85rem;
+  }
+}

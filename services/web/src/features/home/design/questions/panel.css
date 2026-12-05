@@ -1,0 +1,45 @@
+.atlas-about {
+  display: grid;
+  grid-template-columns: minmax(220px, 29.5%) 1fr;
+  margin-block-start: 80px;
+  color: var(--atlas-heading);
+  background: #f9fcff;
+  overflow: hidden;
+  border: 1px solid #b9cee9;
+  border-radius: 19px;
+  box-shadow: 0 2px 0 #bacde6;
+}
+.atlas-about-banner {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 16px;
+  min-width: 0;
+  padding: 24px;
+  border-inline-end: 1px solid #b7cbec;
+  text-align: center;
+  background:
+    linear-gradient(#b0c5ef55 1px, transparent 1px),
+    linear-gradient(90deg, #b0c5ef55 1px, transparent 1px), #d8e5fb;
+  background-size: 20px 20px;
+}
+.atlas-about-banner h2 {
+  margin: 0;
+  font: 730 clamp(2rem, 3.5vw, 3.15rem) / 1.04 var(--atlas-title-font);
+  letter-spacing: -0.047em;
+}
+.atlas-about-banner img {
+  width: min(202px, 100%);
+  aspect-ratio: 1.5;
+  object-fit: contain;
+}
+.atlas-about-body {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  padding: 45px 48px;
+}
+.atlas-about-body h3 {
+  margin: 0 0 7px;
+  font: 730 clamp(1.55rem, 2.28vw, 2.05rem) / 1.18 var(--atlas-title-font);
+}

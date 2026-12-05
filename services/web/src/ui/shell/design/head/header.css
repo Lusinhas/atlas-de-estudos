@@ -1,0 +1,28 @@
+.atlas-header {
+  background: #243caa;
+  color: white;
+}
+.atlas-header-row {
+  display: grid;
+  grid-template-columns: max-content minmax(100px, 1fr) max-content;
+  align-items: center;
+  column-gap: clamp(12px, 2.2vw, 32px);
+  min-height: 78px;
+  position: relative;
+  z-index: 3;
+}
+@media (max-width: 900px) {
+  .atlas-header-row {
+    column-gap: 12px;
+  }
+}
+@media (max-width: 720px) {
+  .atlas-header-row {
+    grid-template-columns: auto 1fr;
+    grid-template-areas: "brand tools" "search search";
+    grid-template-rows: 37px 43px;
+    gap: 8px 5px;
+    min-height: 112px;
+    padding-block: 13px 11px;
+  }
+}

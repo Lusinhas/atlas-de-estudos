@@ -1,0 +1,23 @@
+.atlas-tools a,
+.atlas-tabs a,
+.atlas-footer nav a,
+.atlas-footer nav button {
+  color: inherit;
+  font-size: 0.9rem;
+  font-weight: 690;
+  text-decoration: none;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 1px solid transparent;
+}
+.atlas-tools a:hover,
+.atlas-footer nav :is(a, button):hover {
+  filter: brightness(0.94);
+}
+.atlas-header :focus-visible,
+.atlas-footer :focus-visible {
+  outline-color: #dceaff;
+}
