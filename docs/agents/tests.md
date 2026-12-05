@@ -123,6 +123,12 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
     - **documentation/**
       - [swagger.spec.ts](../../tests/src/features/documentation/swagger.spec.ts) — Abre a documentação OpenAPI real, confere a leitura sem cookies ou tráfego externo e verifica os métodos HTTP aceitos pela página.
+    - **identity/**
+
+      - [authenticator.ts](../../tests/src/features/identity/authenticator.ts) — Instala um autenticador CTAP2 virtual no Chromium e gera códigos TOTP a partir da chave temporária do teste.
+      - [fixture.ts](../../tests/src/features/identity/fixture.ts) — Prepara estudantes sintéticos em um D1 isolado e facilita o login e o encerramento de sessão pela interface.
+      - [mfa.spec.ts](../../tests/src/features/identity/mfa.spec.ts) — Confere as duas cerimônias de cadastro de passkey, a provisão TOTP, a rejeição de código reutilizado e o acesso pelos dois métodos.
+      - [privacy.spec.ts](../../tests/src/features/identity/privacy.spec.ts) — Alterna dois estudantes no mesmo navegador e verifica a separação e recuperação das anotações pessoais.
     - **navigation/**
 
       - [controls.spec.ts](../../tests/src/features/navigation/controls.spec.ts) — Verifica a imagem do atalho de sincronização, sua adaptação à largura, o foco e a navegação pela tecla Enter.
