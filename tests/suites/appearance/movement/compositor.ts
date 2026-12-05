@@ -59,7 +59,7 @@ export function compositor(session: CDPSession) {
     await Promise.all([...pending]);
     const groups = new Map<number, string[]>();
     for (const [id, { span, start }] of effects) {
-      const at = Math.min(span - 0.001, Math.max(0, time - start));
+      const at = Math.min(Math.max(0, span - 0.1), Math.max(0, time - start));
       groups.set(at, [...(groups.get(at) ?? []), id]);
     }
 

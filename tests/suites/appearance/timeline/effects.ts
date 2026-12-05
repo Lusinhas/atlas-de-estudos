@@ -47,7 +47,10 @@ export function installEffects() {
 
       for (const [animation, { start, span }] of clocks) {
         if (animation.playState !== "idle") {
-          animation.currentTime = Math.min(span - 0.001, Math.max(0, time - start));
+          animation.currentTime = Math.min(
+            Math.max(0, span - 0.1),
+            Math.max(0, time - start),
+          );
         }
       }
 

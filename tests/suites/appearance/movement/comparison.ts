@@ -38,6 +38,7 @@ function resample(trace: MotionTrace, grid: number[]) {
       if (next < 0) {
         return track.samples[track.samples.length - 1];
       }
+
       if (trace.times[next] === time || next === 0) {
         return track.samples[next];
       }

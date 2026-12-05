@@ -60,6 +60,9 @@ export async function observeAction(
     clocks.set(page, start);
     native.arm();
     await action();
+    await session.send("Page.captureScreenshot", {
+      clip: { x: 0, y: 0, width: 1, height: 1, scale: 1 },
+    });
 
     let previous = 0;
     let horizon = times.at(-1) ?? 0;

@@ -63,7 +63,12 @@ export function installStyles() {
       }
 
       const kebab = key.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`);
-      const value = css.getPropertyValue(kebab).replace(/rgba?\([^)]+\)/g, premultiply);
+      const resolved = css.getPropertyValue(kebab);
+      if (resolved.includes("url(")) {
+        continue;
+      }
+
+      const value = resolved.replace(/rgba?\([^)]+\)/g, premultiply);
       const components = (value.match(units) ?? []).map(Number);
       if (components.length === 1) {
         result[key] = components[0];

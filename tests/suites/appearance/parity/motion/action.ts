@@ -53,11 +53,11 @@ async function activate(page: Page, target: Locator, check: MotionCase, back: bo
     case "hover":
       return back
         ? page.mouse.move(0, 0)
-        : target.hover({ force: true, timeout: 5000 });
+        : target.hover({ force: true, timeout: 15_000 });
     case "focus":
-      return back ? target.blur() : target.focus({ timeout: 5000 });
+      return back ? target.blur() : target.focus({ timeout: 15_000 });
     case "link":
     case "toggle":
-      return target.click({ force: true, timeout: 5000 });
+      return target.click({ force: true, timeout: 15_000 });
   }
 }

@@ -165,3 +165,19 @@ make PREBUILT=1 parity-interactions
 | `ATLAS_TRAVERSAL_STATES`, `ATLAS_TRAVERSAL_ACTIONS` e `ATLAS_TRAVERSAL_MS` | Controlam o orçamento adicional por etapa, dispositivo e preferência de movimento. Sem essas variáveis, a execução local continua até esgotar a fila. O CI define 80 estados, 300 ações e 120.000 ms para cada combinação. |
 
 O relatório inclui os estados visitados, a fila restante, as ações sem par, os destinos acessíveis e as diferenças de layout e movimento. O comando sinaliza pendência se houver diferenças, fila por explorar ou uma referência indisponível. A exploração usa entradas representativas. Contas de estudante e simulados podem existir somente na candidata. A execução registra a ausência histórica e mantém essas interações como cobertura sem comparação. Fluxos que exigem transferência de arquivos, serviços externos ou Service Worker precisam de testes específicos.
+
+### Como ler as diferenças de movimento
+
+Cada ação descoberta pode produzir movimento no controle, num painel irmão ou em outro elemento da página. O relatório traz as trajetórias dos dois lados, o intervalo em milissegundos e a propriedade que mudou. Os casos dirigidos também repetem abertura e fechamento, entrada e saída do ponteiro e foco e perda de foco. A preferência por movimento reduzido é definida antes de abrir a página.
+
+O Chromium amostra as mudanças entre 0 e 850 ms, com mais pontos para efeitos CSS ou Web Animations que duram além desse intervalo. Os números são variações em relação à primeira amostra. Por exemplo, uma translação que começa em −4 px e termina em 0 px aparece como 0 a 4 px. O teste verifica os valores intermediários para detectar mudanças na curva mesmo quando as duas trajetórias chegam ao mesmo ponto.
+
+| Medição | Tolerância |
+| --- | --- |
+| Duração declarada | 3 ms |
+| Opacidade e escala | 0,04 |
+| Rotação | 0,3 grau |
+| Canais RGB e alfa | 5 unidades de cor e 0,035 de alfa |
+| Posição e dimensão | 1,25 px |
+
+A inspeção acompanha estilos computados, animações nativas e mudanças do DOM durante a interação. Animações desenhadas em canvas e quadros internos de vídeos e imagens animadas exigem uma verificação visual específica.

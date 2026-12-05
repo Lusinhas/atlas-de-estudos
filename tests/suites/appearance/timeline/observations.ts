@@ -46,9 +46,10 @@ export function installObservations() {
 
     function record(reading: Reading) {
       const { element, pseudo, values, fields } = reading;
-      const next = element.isConnected
-        ? window.atlasStyles.values(element, pseudo, [...fields])
-        : {};
+      const next =
+        element.isConnected && element.getClientRects().length > 0
+          ? window.atlasStyles.values(element, pseudo, [...fields])
+          : {};
 
       for (const [key, list] of values) {
         if (!(key in next)) {
