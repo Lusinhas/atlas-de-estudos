@@ -58,7 +58,8 @@ test("origens públicas, compartilhadas e pares iguais são recusados", async ()
 
 test("a sessão de produção só amplia navegações dentro da origem de leitura", () => {
   const origin = "http://127.0.0.1:22001";
-  const access = new Access(origin, ["/"]);
+  const access = new Access(origin, ["/"], true);
+  const fixed = new Access(origin, ["/"]);
   const page = new URL("/aulas/matematica", origin);
   expect(access.resource(page, true, "document")).toBeUndefined();
   expect(access.visit(page)).toBe(true);
@@ -73,6 +74,9 @@ test("a sessão de produção só amplia navegações dentro da origem de leitur
   expect(
     access.resource(new URL("/aulas/outra-aula", origin), true, "document"),
   ).toBeUndefined();
+  manifest.searchParams.set("paths", "/aulas,/admin");
+  expect(access.resource(manifest, false, "fetch")).toBe("json");
+  expect(fixed.resource(manifest, false, "fetch")).toBeUndefined();
   manifest.searchParams.set("paths", "/aulas,/api/admin");
   expect(access.resource(manifest, false, "fetch")).toBeUndefined();
 });

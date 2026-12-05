@@ -3,7 +3,7 @@ import { Access } from "./access";
 import { Traffic } from "./traffic";
 
 export function reader(origin: string, paths: string[], discovering = false) {
-  const access = new Access(origin, paths);
+  const access = new Access(origin, paths, discovering);
   const failures = new Set<string>();
   const traffic = new Traffic(access, discovering, failures);
   return {

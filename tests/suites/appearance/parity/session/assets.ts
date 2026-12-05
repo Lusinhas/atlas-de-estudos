@@ -34,7 +34,7 @@ export function art(url: URL) {
 const manifestRoute =
   /^\/(?:$|(?:admin|aulas|busca|cadastro|caderno|conta|pagina-sem-registro|provas|questoes|redacoes|simulados|sincronizar|treinos|verificar-email)(?:\/[a-z0-9-]+)*\/?$)/i;
 
-export function routerManifest(url: URL) {
+export function routerManifest(url: URL, pages?: ReadonlySet<string>) {
   const version = url.searchParams.get("version");
   const paths = url.searchParams.get("paths")?.split(",");
 
@@ -49,5 +49,17 @@ export function routerManifest(url: URL) {
     return false;
   }
 
-  return paths.every((path) => path.length <= 200 && manifestRoute.test(path));
+  return paths.every((path) => {
+    if (path.length > 200 || !manifestRoute.test(path)) {
+      return false;
+    }
+
+    return (
+      !pages ||
+      [...pages].some((entry) => {
+        const approved = entry.split("?")[0];
+        return path === approved || approved.startsWith(`${path}/`);
+      })
+    );
+  });
 }

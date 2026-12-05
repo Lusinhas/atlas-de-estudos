@@ -16,7 +16,11 @@ export class Access {
   private readonly pages = new Set<string>();
   private readonly origin: string;
 
-  constructor(origin: string, paths: string[]) {
+  constructor(
+    origin: string,
+    paths: string[],
+    private readonly discovering = false,
+  ) {
     const base = new URL(origin);
     const loopback = ["127.0.0.1", "[::1]", "localhost"].includes(base.hostname);
     if (
@@ -76,7 +80,10 @@ export class Access {
       return this.pages.has(address(url)) ? "document" : undefined;
     }
 
-    if ((type === "fetch" || type === "xhr") && routerManifest(url)) {
+    if (
+      (type === "fetch" || type === "xhr") &&
+      routerManifest(url, this.discovering ? undefined : this.pages)
+    ) {
       return "json";
     }
 
