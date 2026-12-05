@@ -1,0 +1,11 @@
+{
+  "name": "@atlas/libraries",
+  "private": true,
+  "packageManager": "bun@1.4.5",
+  "workspaces": [
+    "core",
+    "transport",
+    "notebook",
+    "authoring"
+  ]
+}
