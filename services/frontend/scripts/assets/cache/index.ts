@@ -5,37 +5,39 @@ import { download } from "./download";
 interface Source {
   url: string;
   hash: string;
+  algorithm?: "sha256" | "sha384" | "sha512";
 }
 
 export class AssetCache {
   constructor(
     private readonly root = process.env.ATLAS_ASSET_CACHE || ".atlas/assets",
+    private readonly offline = process.env.ATLAS_ASSET_OFFLINE === "1",
   ) {}
 
   async prepare() {
     await mkdir(this.root, { recursive: true });
   }
 
-  async read({ url, hash }: Source) {
+  async read({ url, hash, algorithm = "sha256" }: Source, load = () => download(url)) {
     const path = join(this.root, hash);
     const file = Bun.file(path);
 
     if (await file.exists()) {
       const bytes = await file.bytes();
 
-      if (digest(bytes) === hash) {
+      if (digest(algorithm, bytes) === hash) {
         return bytes;
       }
     }
 
-    if (process.env.ATLAS_ASSET_OFFLINE === "1") {
+    if (this.offline) {
       throw new Error(`O cache precisa de uma cópia verificada de ${url}.`);
     }
 
-    const bytes = await download(url);
+    const bytes = await load();
 
-    if (digest(bytes) !== hash) {
-      throw new Error(`Os bytes de ${url} diferem do SHA-256 registrado.`);
+    if (digest(algorithm, bytes) !== hash) {
+      throw new Error(`Os bytes de ${url} diferem do digest registrado.`);
     }
 
     const temporary = `${path}.${crypto.randomUUID()}.tmp`;
@@ -51,6 +53,6 @@ export class AssetCache {
   }
 }
 
-function digest(bytes: Uint8Array) {
-  return new Bun.CryptoHasher("sha256").update(bytes).digest("hex");
+function digest(algorithm: NonNullable<Source["algorithm"]>, bytes: Uint8Array) {
+  return new Bun.CryptoHasher(algorithm).update(bytes).digest("hex");
 }

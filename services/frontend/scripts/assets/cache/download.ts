@@ -1,7 +1,10 @@
-export async function download(url: string) {
+export async function download(url: string, options: RequestInit = {}) {
   for (let attempt = 1; ; attempt++) {
     try {
-      const response = await fetch(url, { signal: AbortSignal.timeout(20000) });
+      const response = await fetch(url, {
+        ...options,
+        signal: AbortSignal.timeout(20000),
+      });
 
       if (!response.ok) {
         throw new Error(`HTTP ${response.status}`);
