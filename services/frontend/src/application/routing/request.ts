@@ -1,3 +1,5 @@
+import { readerPath } from "~/features/notebook/worker/policy";
+
 export interface Snapshot {
   url: string;
   title: string;
@@ -23,6 +25,7 @@ const specific: Record<string, string> = {
   "/caderno/erros": "Caderno de erros",
   "/caderno/revisao": "Revisão espaçada",
   "/caderno/sem-rede": "Estudar sem rede",
+  [readerPath]: "Leitura sem rede",
   "/redacoes/modelos": "Modelos de redação",
   "/redacoes/repertorios": "Repertórios de redação",
   "/treinos/estrategias": "Estratégias de prova",
