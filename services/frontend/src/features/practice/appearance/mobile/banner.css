@@ -56,9 +56,6 @@
   .pr-tabs i {
     display: none;
   }
-  .practice .pr-section {
-    font-size: 26.4px;
-  }
 }
 @media (max-width: 512px) {
   .pr-banner:has(+ .pr-tabs) > div {

@@ -5,6 +5,7 @@ import {
   Frame,
   Pages,
   Row,
+  SectionTitle,
   Select,
   search,
 } from "~/features/practice/ui";
@@ -45,7 +46,7 @@ export function Workshop({ url, listing, boards, library }: Props) {
     >
       <Banner {...tab} />
       <Tabs tab={tab} counts={library.counts} />
-      <h2 className="pr-section">{tab.heading}</h2>
+      <SectionTitle>{tab.heading}</SectionTitle>
       <form className="pr-form pr-fields" action={tab.path} onSubmit={search}>
         <Field name="busca" label="Pesquisar" initial={term} placeholder={tab.search} />
         {first && (

@@ -21,9 +21,6 @@
   .practice .pr-banner figure {
     width: 27.54%;
   }
-  .practice .pr-section {
-    font-size: clamp(26.4px, 2.55vw, 38px);
-  }
   .practice .pr-form {
     padding: clamp(15px, 1.8vw, 23.2px);
     column-gap: 13.6px;

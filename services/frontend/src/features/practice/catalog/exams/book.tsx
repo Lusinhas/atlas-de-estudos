@@ -8,6 +8,7 @@ import {
   Outside,
   Pages,
   Row,
+  SectionTitle,
   snippet,
 } from "~/features/practice/ui";
 import { RichText } from "~/ui/content";
@@ -40,11 +41,11 @@ export function Book({
         </Outside>
         <Outside href={exam.answerUrl}>Consultar gabarito</Outside>
       </div>
-      <h2 className="pr-section">
+      <SectionTitle>
         {original > total
           ? "Questões deste caderno"
           : `${total} questões neste caderno`}
-      </h2>
+      </SectionTitle>
       {original > total && (
         <p className="pr-count">
           {total} de {original} questões disponíveis.

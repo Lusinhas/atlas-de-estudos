@@ -1,7 +1,8 @@
+import { PencilLine } from "lucide-react";
 import { Fragment } from "react";
 import { Answer, propositions } from "~/features/practice/question/answer";
 import { Guidance } from "~/features/practice/question/solution";
-import { Badge, caption, Frame, Meta, ToolTitle } from "~/features/practice/ui";
+import { Badge, caption, Frame, Meta } from "~/features/practice/ui";
 import { Reading } from "~/features/practice/ui/layout/blocks";
 import { Icon } from "~/ui/elements";
 import type { Question } from "./question";
@@ -42,7 +43,10 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
       <div className="pr-question-grid">
         <div>
           <article className="pr-card pr-solving">
-            <ToolTitle icon="edit">Resolva a questão</ToolTitle>
+            <header className="pr-problem-heading">
+              <PencilLine size={35} strokeWidth={1.8} aria-hidden="true" />
+              <h2>Resolva a questão</h2>
+            </header>
             {!!q.context?.length && (
               <details open className="pr-context">
                 <summary>Material de apoio</summary>

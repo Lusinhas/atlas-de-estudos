@@ -8,10 +8,31 @@
 .pr-solving {
   padding: clamp(17.6px, 2.5vw, 32px);
 }
-.pr-solving > h2 {
+.pr-problem-heading {
+  display: flex;
+  align-items: center;
+  gap: 9.6px;
   margin: 0 0 12.8px;
   padding-bottom: 12.8px;
   border-bottom: 1px solid #d5e1ef;
+}
+.pr-problem-heading > svg {
+  flex: none;
+  width: 34.75px;
+  height: 34.75px;
+  padding: 6.88px;
+  background: #e5eefb;
+  border: 1px solid #bed0e8;
+  border-radius: 8px;
+  color: #365b8c;
+}
+.practice .pr-problem-heading h2 {
+  font:
+    675 clamp(18.4px, 1.8vw, 24px) / 1.32 Inter,
+    sans-serif;
+  letter-spacing: -0.025em;
+  margin: 0;
+  color: #2a446b;
 }
 .pr-context {
   margin: 14px 0;

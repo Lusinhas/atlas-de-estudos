@@ -22,13 +22,17 @@
   color: #152d90;
   text-decoration: none;
 }
-.practice .pr-section {
-  color: #203652;
-  font: 730 clamp(26.4px, 2.55vw, 38px) / 1.13 var(--display);
-  letter-spacing: -0.022em;
+.pr-section {
+  display: flex;
   margin: var(--pr-gap) 0 14.4px;
   padding-bottom: 9.6px;
   border-bottom: 1px solid #c9d6e7;
+}
+.practice .pr-section h2 {
+  color: #203652;
+  font: 730 clamp(26.4px, 2.55vw, 38px) / 1.13 var(--display);
+  letter-spacing: -0.022em;
+  margin: 0;
 }
 .pr-card,
 .pr-form,

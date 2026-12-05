@@ -8,6 +8,7 @@ import {
   formatCount,
   Pages,
   Row,
+  SectionTitle,
   search,
 } from "~/features/practice/ui";
 import { Icon } from "~/ui/elements";
@@ -79,7 +80,7 @@ export function Exams({
           </a>
         )}
       </form>
-      <h2 className="pr-section">{formatCount(listing.total)} cadernos</h2>
+      <SectionTitle>{formatCount(listing.total)} cadernos</SectionTitle>
       <ul aria-label="Cadernos de prova" className="pr-list">
         {listing.items.map((exam) => (
           <Row

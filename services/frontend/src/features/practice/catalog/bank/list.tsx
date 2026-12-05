@@ -8,6 +8,7 @@ import {
   Meta,
   Pages,
   Row,
+  SectionTitle,
 } from "~/features/practice/ui";
 import type { Listing } from "./facets";
 import { Filters } from "./filters";
@@ -21,11 +22,11 @@ export function Bank({ url, listing }: { url: URL; listing: Listing<Question> })
         art="questions.webp"
       />
       <Filters url={url} facets={listing.facets ?? {}} />
-      <h2 className="pr-section">
+      <SectionTitle>
         {listing.total === 1
           ? "1 questão encontrada"
           : `${formatCount(listing.total)} questões encontradas`}
-      </h2>
+      </SectionTitle>
       <ul className="pr-list" aria-label="Questões disponíveis">
         {listing.items.map((q) => (
           <Row

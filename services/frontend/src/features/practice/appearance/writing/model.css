@@ -10,16 +10,20 @@
   border-color: #b9cbe4;
   border-radius: 14px;
 }
-.practice .pr-model-grid article > .pr-tool-title {
+.pr-model-heading {
+  display: flex;
   background: #edf4ff;
   border-bottom: 1px solid #d1dfef;
+  padding: 13.44px clamp(16px, 1.9vw, 24.8px);
+}
+.practice .pr-model-heading .pr-tool-title {
+  margin: 0;
   gap: 10.4px;
   color: #19275a;
   font:
     700 20.8px / 1.2 Inter,
     sans-serif;
   letter-spacing: -0.035em;
-  padding: 13.44px clamp(16px, 1.9vw, 24.8px);
 }
 .pr-model-grid article > .pr-pad {
   padding: 17.6px clamp(16px, 1.9vw, 24.8px);
@@ -30,6 +34,7 @@
   border-radius: 7px;
   border-color: #cadbec;
   background: #f8fbff;
+  color: #315b86;
 }
 .pr-model-grid .pr-reading .rich p {
   color: #19275a;

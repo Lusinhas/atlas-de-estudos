@@ -9,8 +9,7 @@
   margin: 0;
 }
 
-.practice .pr-sidebar h2,
-.pr-model-grid article > .pr-tool-title {
+.practice .pr-sidebar h2 {
   margin: 0;
   padding: 14px 17px;
   font:

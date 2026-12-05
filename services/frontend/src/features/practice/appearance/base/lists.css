@@ -45,6 +45,7 @@
   color: #879bbc;
 }
 .practice .pr-row h3 {
+  width: fit-content;
   font:
     690 clamp(17.6px, 1.4vw, 19.2px) / 1.35 Inter,
     sans-serif;

@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import { Icon } from "~/ui/elements";
 
 interface FrameProps {
   label: string;
@@ -40,17 +39,6 @@ export function Banner({ title, description, art, compact }: BannerProps) {
         </figure>
       )}
     </header>
-  );
-}
-
-export function ToolTitle({ children, icon }: { children: ReactNode; icon: string }) {
-  return (
-    <h2 className="pr-tool-title">
-      <i>
-        <Icon name={icon} size={20} />
-      </i>
-      {children}
-    </h2>
   );
 }
 

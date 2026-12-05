@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { getNote, saveNote } from "~/features/notebook/local";
-import { caption, examLink, Outside, ToolTitle } from "~/features/practice/ui";
+import { caption, examLink, Outside, WritingTitle } from "~/features/practice/ui";
 import { Icon } from "~/ui/elements";
 import type { Question } from "./question";
 
@@ -50,7 +50,7 @@ export function Resources({ q }: { q: Question }) {
   return (
     <aside aria-label="Caderno e prova" className="pr-sidebar">
       <section className="pr-card">
-        <ToolTitle icon="edit">Minhas anotações</ToolTitle>
+        <WritingTitle>Minhas anotações</WritingTitle>
         <div className="pr-pad">
           <textarea
             aria-label="Anotação sobre a questão"

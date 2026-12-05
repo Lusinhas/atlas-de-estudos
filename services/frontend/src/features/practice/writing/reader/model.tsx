@@ -1,4 +1,4 @@
-import { Banner, Frame, Outside, ToolTitle } from "~/features/practice/ui";
+import { Banner, Frame, Outside, WritingTitle } from "~/features/practice/ui";
 import { Reading } from "~/features/practice/ui/layout/blocks";
 import { Icon } from "~/ui/elements";
 import type { Model } from "./material";
@@ -13,7 +13,9 @@ export function ModelPage({ model: m }: { model: Model }) {
       />
       <div className="pr-model-grid">
         <article className="pr-card">
-          <ToolTitle icon="edit">Texto do modelo</ToolTitle>
+          <header className="pr-model-heading">
+            <WritingTitle>Texto do modelo</WritingTitle>
+          </header>
           <div className="pr-pad">
             <Reading blocks={m.content} />
           </div>
