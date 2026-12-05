@@ -62,7 +62,7 @@ make parity PARITY_BASE=origin/master
 O Chromium abre o frontend desta revisão e o Atlas publicado em `atlas.lucinhas.workers.dev`, a 1440 × 900 e 390 × 844. O roteiro consulta de forma anônima a política publicada antes de escolher o escopo.
 
 - `public-catalog` compara as páginas selecionadas com o mesmo acervo público. Esse também é o escopo para a versão antiga, em que a rota de política ainda não existe.
-- `public-home` compara os títulos, ilustrações, navegação, cartões, caderno, perguntas frequentes e créditos que a capa disponibiliza a visitantes. Confere também se o catálogo e o OpenAPI devolvem HTTP 401 e se a biblioteca encaminha o visitante ao Início. O candidato usa os dois Workers compilados com um D1 local descartável. `make parity` prepara ambos localmente. O CI instala as dependências e reaproveita os artefatos da revisão com `PREBUILT=1`.
+- `public-home` compara os títulos, ilustrações, navegação, cartões, caderno e perguntas frequentes que a capa disponibiliza a visitantes. Confere também se o catálogo e o OpenAPI devolvem HTTP 401 e se a biblioteca encaminha o visitante ao Início. O candidato usa os dois Workers compilados com um D1 local descartável. `make parity` prepara ambos localmente. O CI instala as dependências e reaproveita os artefatos da revisão com `PREBUILT=1`.
 
 A comparação não usa cookies, login ou segredos da versão publicada. Erros de rede, política inválida ou divergência na recusa do acervo fazem a execução falhar. O log e o campo `scope` do relatório registram a cobertura. As jornadas autenticadas e as operações de escrita passam pelos Workers locais em `make test`. A sonda opcional verifica a disponibilidade publicada com uma conta de teste quando necessário. [Monitoramento](monitoring.md)
 

@@ -34,7 +34,6 @@ export const publicHome: Region[] = [
   },
   { name: "caderno", selector: "main .note-feature" },
   { name: "perguntas-frequentes", selector: "main .faq-items" },
-  { name: "creditos", selector: "footer .credits-trigger" },
 ];
 
 export const permanent: Partial<Record<Screen, Region[]>> = {
