@@ -1,4 +1,4 @@
-import { Check, Clock3 } from "lucide-react";
+import { AlarmClockOff, Check, Clock3 } from "lucide-react";
 import { clock, type Session } from "~/features/simulations/session";
 
 interface Props {
@@ -29,7 +29,10 @@ export function Navigation({ session, navigate }: Props) {
 
 export function Progress({ session, now }: { session: Session; now: number }) {
   const answered = session.items.filter(({ id }) => session.choices[id]).length;
-  const remaining = clock(session.deadline - Math.max(now, session.entered));
+  const remaining =
+    session.deadline === null
+      ? null
+      : clock(session.deadline - Math.max(now, session.entered));
 
   return (
     <div className="pr-card sim-tracker">
@@ -43,10 +46,19 @@ export function Progress({ session, now }: { session: Session; now: number }) {
         <progress max={session.items.length} value={answered} />
       </label>
       <div className="sim-time">
-        <Clock3 aria-hidden="true" size={20} />
-        <span>
-          Tempo restante <b>{remaining}</b>
-        </span>
+        {remaining === null ? (
+          <>
+            <AlarmClockOff aria-hidden="true" size={20} />
+            <span>Sem limite de tempo</span>
+          </>
+        ) : (
+          <>
+            <Clock3 aria-hidden="true" size={20} />
+            <span>
+              Tempo restante <b>{remaining}</b>
+            </span>
+          </>
+        )}
       </div>
     </div>
   );

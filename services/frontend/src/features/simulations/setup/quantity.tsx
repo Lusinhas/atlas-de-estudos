@@ -7,9 +7,10 @@ interface Props {
   subject: string;
   maximum: number;
   initial: number;
+  disabled?: boolean;
 }
 
-export function Quantity({ name, label, subject, initial, maximum }: Props) {
+export function Quantity({ name, label, subject, initial, maximum, disabled }: Props) {
   const input = useId();
   const [text, set] = useState(String(initial));
   const value = text ? Number(text) : Number.NaN;
@@ -26,7 +27,7 @@ export function Quantity({ name, label, subject, initial, maximum }: Props) {
         <button
           type="button"
           aria-label={`Reduzir ${subject}`}
-          disabled={value <= 1}
+          disabled={disabled || value <= 1}
           onClick={() => adjust(-1)}
         >
           <Minus size={16} aria-hidden="true" />
@@ -39,13 +40,14 @@ export function Quantity({ name, label, subject, initial, maximum }: Props) {
           min={1}
           max={maximum}
           required
+          disabled={disabled}
           value={text}
           onChange={(event) => set(event.target.value)}
         />
         <button
           type="button"
           aria-label={`Aumentar ${subject}`}
-          disabled={value >= maximum}
+          disabled={disabled || value >= maximum}
           onClick={() => adjust(1)}
         >
           <Plus size={16} aria-hidden="true" />

@@ -1,8 +1,14 @@
-import { ArrowRight } from "lucide-react";
 import { type FormEvent, useState } from "react";
 import type { Catalog } from "~/features/practice/transport";
-import { begin, draw, type Session } from "~/features/simulations/session";
-import { SectionTitle, Select } from "~/ui/practice";
+import {
+  begin,
+  draw,
+  invalidPlan,
+  maximum,
+  type Session,
+} from "~/features/simulations/session";
+import { SectionTitle } from "~/ui/practice";
+import { Filters } from "./filters";
 import { Quantity } from "./quantity";
 
 export function Setup({
@@ -13,6 +19,7 @@ export function Setup({
   start: (s: Session) => void;
 }) {
   const [pending, busy] = useState(false);
+  const [unlimited, toggle] = useState(false);
   const [error, warn] = useState("");
 
   async function submit(event: FormEvent<HTMLFormElement>) {
@@ -20,7 +27,14 @@ export function Setup({
 
     const fields = new FormData(event.currentTarget);
     const count = Number(fields.get("count"));
-    const duration = Number(fields.get("duration"));
+    const duration = unlimited ? null : Number(fields.get("duration"));
+    const problem = invalidPlan(count, duration);
+    if (problem) {
+      warn(problem);
+      return;
+    }
+
+    warn("");
     const query = new URLSearchParams({ count: String(count) });
 
     for (const key of ["institution", "subject"]) {
@@ -49,48 +63,41 @@ export function Setup({
   }
 
   return (
-    <section>
+    <section className="sim-configure">
       <SectionTitle>Monte seu simulado</SectionTitle>
       <form className="pr-form sim-setup" onSubmit={submit}>
-        <div className="sim-filters">
-          <Select
-            name="institution"
-            label="Banca"
-            empty="Todas as bancas"
-            options={catalog.institutions.map((i) => ({
-              label: i.shortName ?? "",
-              value: i.slug ?? "",
-            }))}
-          />
-          <Select
-            name="subject"
-            label="Disciplina"
-            empty="Todas as disciplinas"
-            options={catalog.subjects
-              .filter((i) => !i.parentId)
-              .map((i) => ({ label: i.name ?? "", value: i.slug ?? "" }))}
-          />
-        </div>
+        <Filters catalog={catalog} />
         <div className="sim-plan">
           <div className="sim-quantities">
             <Quantity
               name="count"
               label="Número de questões"
-              maximum={60}
+              maximum={maximum.questions}
               initial={10}
               subject="o número de questões"
             />
             <Quantity
               name="duration"
               label="Duração (minutos)"
-              maximum={300}
+              maximum={maximum.minutes}
+              disabled={unlimited}
               initial={30}
               subject="a duração"
             />
+            <label className="sim-unlimited">
+              <input
+                type="checkbox"
+                checked={unlimited}
+                onChange={(event) => {
+                  toggle(event.target.checked);
+                  warn("");
+                }}
+              />
+              Sem limite de tempo
+            </label>
           </div>
           <button type="submit" className="pr-button primary" disabled={pending}>
             {pending ? "Preparando simulado…" : "Iniciar simulado"}
-            <ArrowRight size={17} aria-hidden="true" />
           </button>
         </div>
         {error && <p role="alert">{error}</p>}

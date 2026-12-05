@@ -23,7 +23,7 @@ export function restore(owner: string, storage?: Store): Session | null {
       ) ||
       !s.choices ||
       !s.elapsed ||
-      !Number.isFinite(s.deadline)
+      (s.deadline !== null && !Number.isFinite(s.deadline))
     ) {
       return null;
     }

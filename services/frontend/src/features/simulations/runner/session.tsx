@@ -39,15 +39,17 @@ export function Runner({ catalog, owner }: { catalog: Catalog; owner: string }) 
     }
   }, [session, owner]);
 
+  const timed = session?.deadline != null && !session.locked;
   useEffect(() => {
-    if (!session || session.locked) {
+    if (!timed) {
       return;
     }
 
+    tick(Date.now());
     const id = setInterval(() => tick(Date.now()), 500);
 
     return () => clearInterval(id);
-  }, [session]);
+  }, [timed]);
 
   const finish = useCallback(
     async (s: Session) => {
@@ -82,7 +84,7 @@ export function Runner({ catalog, owner }: { catalog: Catalog; owner: string }) 
   );
 
   useEffect(() => {
-    if (session && !session.locked && time >= session.deadline) {
+    if (session?.deadline != null && !session.locked && time >= session.deadline) {
       void finish(session);
     }
   }, [time, session, finish]);

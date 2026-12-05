@@ -29,6 +29,14 @@ test("expiry caps the timer even if the browser resumes late", () => {
   expect(clock(-1)).toBe("00:00");
 });
 
+test("uma prova sem prazo conserva o tempo de leitura e a duração zero é inválida", () => {
+  const started = begin(items, 2, null, 1_000);
+  const moved = move(started, 1, 500_000);
+  expect(started.deadline).toBeNull();
+  expect(moved.elapsed.um).toBe(499_000);
+  expect(() => begin(items, 2, 0, 1_000)).toThrow(RangeError);
+});
+
 test("each notebook restores only its own simulation in the same tab", () => {
   const values = new Map<string, string>();
   const storage = {
