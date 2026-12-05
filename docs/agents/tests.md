@@ -123,6 +123,13 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
     - **documentation/**
       - [swagger.spec.ts](../../tests/src/features/documentation/swagger.spec.ts) — Abre a documentação OpenAPI real, confere a leitura sem cookies ou tráfego externo e verifica os métodos HTTP aceitos pela página.
+    - **enrollment/**
+
+      - [access.spec.ts](../../tests/src/features/enrollment/access.spec.ts) — Autentica em uma questão de prova e verifica a administração do cadastro e a confirmação por fragmento no navegador.
+
+      - [manager.ts](../../tests/src/features/enrollment/manager.ts) — Prepara um administrador no D1 da suíte e autentica sua sessão pela página inicial.
+      - [roles.spec.ts](../../tests/src/features/enrollment/roles.spec.ts) — Cria um editor pela interface, usa a mesma sessão no painel e verifica o bloqueio da gestão de contas.
+
     - **identity/**
 
       - [authenticator.ts](../../tests/src/features/identity/authenticator.ts) — Instala um autenticador CTAP2 virtual no Chromium e gera códigos TOTP a partir da chave temporária do teste.
