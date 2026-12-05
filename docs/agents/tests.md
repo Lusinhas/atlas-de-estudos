@@ -91,6 +91,13 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [colors.spec.ts](../../tests/suites/appearance/parity/checks/colors.spec.ts) — Testa cores, bordas suavizadas e deslocamento horizontal com elementos em posições fracionárias e páginas de alturas diferentes.
         - [states.spec.ts](../../tests/suites/appearance/parity/checks/states.spec.ts) — Compara o sumário aberto, verifica a restauração da geometria e detecta texto alterado dentro do popover.
         - [surface.ts](../../tests/suites/appearance/parity/checks/surface.ts) — Abre páginas locais simuladas com um controle de dimensões conhecidas para os testes do comparador.
+      - **exploration/**
+
+        - [actions.ts](../../tests/suites/appearance/parity/exploration/actions.ts) — Identifica gestos aplicáveis a cada controle, percorre as opções dos seletores e executa as ações de teclado ou ponteiro.
+        - [contract.ts](../../tests/suites/appearance/parity/exploration/contract.ts) — Define caminhos reproduzíveis, limites de execução, observadores e os resultados serializados de cada interação.
+        - [index.ts](../../tests/suites/appearance/parity/exploration/index.ts) — Coordena a exploração por estados, as restrições de rede, o orçamento e a retomada de sessões.
+        - [queue.ts](../../tests/suites/appearance/parity/exploration/queue.ts) — Agenda as interações pareadas e exclusivas, mede seus efeitos e registra os novos destinos, janelas e retornos.
+        - [state.ts](../../tests/suites/appearance/parity/exploration/state.ts) — Reconstrói o caminho de cada sessão e identifica estados pela rota, pelos controles expostos e pela apresentação renderizada.
       - **geometry/**
 
         - [index.ts](../../tests/suites/appearance/parity/geometry/index.ts) — Compara a composição e a janela capturada depois de cada ação explorada.
@@ -146,6 +153,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [traffic.ts](../../tests/suites/appearance/parity/session/traffic.ts) — Intercepta requisições do navegador, bloqueia métodos ou recursos não permitidos e reutiliza respostas de arquivos estáticos.
     - **rendering/**
 
+      - [explore.spec.ts](../../tests/suites/appearance/rendering/explore.spec.ts) — Exercita a retomada, a volta no histórico, a descoberta de ramos exclusivos e o bloqueio de gravação pública em duas origens locais.
       - [page.ts](../../tests/suites/appearance/rendering/page.ts) — Observa erros de página e de rede e confere o conteúdo renderizado enquanto percorre a área visível.
       - [routes.spec.ts](../../tests/suites/appearance/rendering/routes.spec.ts) — Executa a verificação de renderização das rotas locais nos dispositivos configurados pelo Playwright.
       - [routes.ts](../../tests/suites/appearance/rendering/routes.ts) — Relaciona as rotas e o conteúdo esperado pelos testes locais de renderização.

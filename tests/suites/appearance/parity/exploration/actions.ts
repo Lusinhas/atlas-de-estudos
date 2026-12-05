@@ -1,0 +1,264 @@
+import type { Control } from "~/appearance/parity/discovery";
+import type { Endpoint, Operation, Side, Step } from "./contract";
+
+type Variant = { key: string; operation: Operation; value?: string[] };
+type Choice = { value: string; label: string; selected: boolean; enabled: boolean };
+const secret = /^(password|file|hidden)$/;
+const mutation =
+  /(?:apagar|excluir|limpar caderno|salvar|enviar|entregar|publicar|importar|adicionar|remover|confirmar conta|cadastr|desconectar|entrar|sair da conta|redefinir senha|sincronizar|gerar código|concluir:|marcar aula|criar conta)/i;
+
+export function deferred(control: Control, mode: "public" | "disposable") {
+  if (secret.test(control.type)) {
+    return "entrada sensível exige dados de teste específicos";
+  }
+
+  if (
+    mode === "public" &&
+    ((control.formMethod && !/^get$/i.test(control.formMethod)) ||
+      mutation.test(control.name) ||
+      /\/(?:admin|api|conta|cadastro|entrar|verificar-email)(?:[/?#]|$)/.test(
+        control.destination,
+      ))
+  ) {
+    return "operação reservada à instalação descartável";
+  }
+
+  return "";
+}
+
+async function nativeOptions(control: Control) {
+  return control.locator.evaluate((node) => {
+    if (!(node instanceof HTMLSelectElement)) {
+      return null;
+    }
+
+    return {
+      multiple: node.multiple,
+      options: [...node.options].map(
+        (option): Choice => ({
+          value: option.value,
+          label: option.label.trim(),
+          selected: option.selected,
+          enabled: !option.matches(":disabled"),
+        }),
+      ),
+    };
+  });
+}
+
+async function variants(control: Control, note: (message: string) => void) {
+  const result: Variant[] = [];
+  const add = (operation: Operation, key = operation as string, value?: string[]) => {
+    result.push({ key, operation, value });
+  };
+  const behavior = await control.locator.evaluate((node) => {
+    const css = getComputedStyle(node);
+    const rect = node.getBoundingClientRect();
+    const fixed = css.position === "fixed";
+    const right = fixed ? rect.right : rect.right + scrollX;
+    const bottom = fixed ? rect.bottom : rect.bottom + scrollY;
+    const pointer =
+      css.pointerEvents !== "none" &&
+      css.clipPath !== "inset(50%)" &&
+      right > 0 &&
+      bottom > 0 &&
+      rect.width > 0 &&
+      rect.height > 0;
+    return {
+      keyboard:
+        (node as HTMLElement).tabIndex >= 0 ||
+        (node as HTMLElement).isContentEditable ||
+        node.localName === "summary",
+      hover: pointer && matchMedia("(hover: hover)").matches,
+      pointer,
+    };
+  });
+  if (behavior.pointer) {
+    add("click");
+  } else if (behavior.keyboard) {
+    add("focus");
+  }
+
+  if (control.tag === "select") {
+    const field = await nativeOptions(control);
+    if (!field) {
+      note("select sem opções identificáveis");
+    } else {
+      for (const [index, option] of field.options.entries()) {
+        if (!option.enabled) {
+          continue;
+        }
+
+        const selected = field.options.filter(
+          (choice) => choice.selected && choice !== option,
+        );
+        if (!option.selected) {
+          selected.push(option);
+        }
+
+        const occurrence = field.options
+          .slice(0, index)
+          .filter((other) => other.label === option.label).length;
+        add(
+          "select",
+          `select:${option.label}:${occurrence}`,
+          field.multiple ? selected.map((choice) => choice.value) : [option.value],
+        );
+      }
+    }
+  } else if (control.type === "range" || control.role === "slider") {
+    for (const key of ["Home", "End", "ArrowLeft", "ArrowRight"]) {
+      add("key", key, [key]);
+    }
+
+    const continuous = await control.locator.evaluate(
+      (node) => !(node instanceof HTMLInputElement) || node.step === "any",
+    );
+    if (continuous) {
+      note(
+        "intervalo contínuo; percursos discretos por teclado não esgotam os valores",
+      );
+    }
+  } else if (
+    control.editable ||
+    control.tag === "textarea" ||
+    [
+      "text",
+      "search",
+      "email",
+      "url",
+      "tel",
+      "number",
+      "date",
+      "time",
+      "range",
+      "datetime-local",
+      "month",
+      "week",
+    ].includes(control.type)
+  ) {
+    note(
+      "domínio de entrada livre ou paramétrico; foram exercitados valores representativos",
+    );
+    const examples: Record<string, string> = {
+      email: "aluno@example.invalid",
+      url: "https://example.invalid/",
+      tel: "12345",
+      number: "1",
+      date: "2026-01-15",
+      time: "12:30",
+      "datetime-local": "2026-01-15T12:30",
+      month: "2026-01",
+      week: "2026-W03",
+      range: "50",
+    };
+    add("fill", "preencher", [examples[control.type] ?? "Atlas"]);
+    if (control.type !== "range") {
+      add("fill", "esvaziar", [""]);
+    }
+    add("enter");
+    add("escape");
+  } else {
+    add("enter");
+    if (
+      ["button", "checkbox", "switch", "radio", "tab"].includes(control.role) ||
+      control.tag === "summary"
+    ) {
+      add("space");
+    }
+  }
+
+  if (
+    ["combobox", "tab", "menuitem", "listbox", "treeitem", "spinbutton"].includes(
+      control.role,
+    )
+  ) {
+    for (const key of [
+      "ArrowDown",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowRight",
+      "Home",
+      "End",
+    ]) {
+      add("key", key, [key]);
+    }
+  }
+
+  if (control.tag === "select") {
+    add("escape");
+  }
+
+  if (behavior.keyboard) {
+    add("focus");
+    add("key", "Tab", ["Tab"]);
+    add("key", "Shift+Tab", ["Shift+Tab"]);
+  }
+
+  if (behavior.hover) {
+    add("hover");
+  }
+
+  return result;
+}
+
+export async function stepsFor(
+  controls: Partial<Record<Side, Control>>,
+  note: (reason: string) => void,
+) {
+  const steps = new Map<string, Step>();
+  for (const side of ["reference", "candidate"] as const) {
+    const control = controls[side];
+    if (!control) {
+      continue;
+    }
+
+    for (const variant of await variants(control, note)) {
+      const step = steps.get(variant.key) ?? { operation: variant.operation };
+      const endpoint: Endpoint = {
+        key: control.key,
+        tag: control.tag,
+        type: control.type,
+        frame: control.frame,
+        context: control.context,
+        state: control.state,
+        role: control.role,
+        name: control.name,
+        destination: control.destination,
+      };
+      if (variant.value) {
+        endpoint.value = variant.value;
+      }
+      step[side] = endpoint;
+      steps.set(variant.key, step);
+    }
+  }
+
+  return steps.values();
+}
+
+export async function perform(control: Control, operation: Operation, data?: string[]) {
+  const item = control.locator;
+  switch (operation) {
+    case "key":
+      return item.press(data?.[0] ?? "Enter", { timeout: 3000 });
+    case "back":
+      throw new Error("A volta usa o histórico da página.");
+    case "click":
+      return item.click({ timeout: 3000 });
+    case "focus":
+      return item.focus({ timeout: 3000 });
+    case "hover":
+      return item.hover({ timeout: 3000 });
+    case "enter":
+      return item.press("Enter", { timeout: 3000 });
+    case "space":
+      return item.press("Space", { timeout: 3000 });
+    case "escape":
+      return item.press("Escape", { timeout: 3000 });
+    case "select":
+      return item.selectOption(data ?? [], { timeout: 3000 });
+    case "fill":
+      return item.fill(data?.[0] ?? "", { timeout: 3000 });
+  }
+}
