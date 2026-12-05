@@ -1,38 +1,54 @@
+import { Mail, MailCheck } from "lucide-react";
 import { useState } from "react";
 import { Action } from "~/features/identity/controls";
+import { IdentityPanel } from "~/features/identity/layout/status";
 import { useFragment } from "~/features/identity/recovery/token";
 import { submit } from "~/features/identity/session";
-import { Email } from "./register";
 
 export function Verify() {
   const [token, clear] = useFragment();
-  const [notice, notify] = useState("");
+  const [confirmed, confirm] = useState(false);
+  const done = !token && confirmed;
 
   return (
-    <section className="panel">
-      {notice ? (
-        <p role="status">{notice}</p>
+    <IdentityPanel
+      title={done ? "E-mail confirmado" : "Verificar e-mail"}
+      icon={done ? MailCheck : Mail}
+    >
+      {done ? (
+        <>
+          <p role="status">Você já pode entrar no Atlas com seu e-mail e senha.</p>
+          <div className="actions">
+            <a className="button primary" href="/?conta=entrar">
+              Entrar
+            </a>
+          </div>
+        </>
       ) : token ? (
-        <Action
-          label="Verificar e-mail"
-          perform={async () => {
-            await submit("verify", { token });
-            clear();
-            notify("E-mail verificado. Você já pode entrar.");
-          }}
-        />
+        <>
+          <p>Confirme que este endereço de e-mail é seu para concluir o cadastro.</p>
+          <Action
+            key={token}
+            label="Verificar e-mail"
+            perform={async (_, signal) => {
+              await submit("verify", { token }, signal);
+              if (!signal.aborted) {
+                confirm(true);
+                clear();
+              }
+            }}
+          />
+        </>
       ) : (
-        <Action
-          label="Reenviar e-mail"
-          perform={async (form) => {
-            await submit("resend", { email: form.get("email") });
-            notify("Se a conta precisar de verificação, você receberá uma mensagem.");
-          }}
-        >
-          <Email />
-        </Action>
+        <>
+          <p>Abra o link de verificação enviado ao seu e-mail.</p>
+          <div className="actions">
+            <a className="button primary" href="/">
+              Voltar ao início
+            </a>
+          </div>
+        </>
       )}
-      <a href="/?conta=entrar">Entrar na plataforma</a>
-    </section>
+    </IdentityPanel>
   );
 }

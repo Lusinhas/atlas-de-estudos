@@ -137,3 +137,26 @@ test("a capa pública continua disponível quando a sessão não responde", asyn
   expect((await visit("/?conta=entrar")).status).toBe(503);
   expect((await visit("/aulas")).status).toBe(503);
 });
+
+test("o HTML de cadastro e confirmação não concede reenvio sem uma inscrição na aba", async () => {
+  const closed = await (await host(guest).get("/?conta=cadastro")).text();
+  expect(closed).toContain("<title>Cadastro fechado · Atlas de Estudos</title>");
+  expect(closed).not.toContain('name="password"');
+  const enabled = host({
+    ...guest,
+    registrationOpen: true,
+    emailVerificationRequired: true,
+  });
+
+  for (const screen of ["entrar", "verificar", "confira-email"]) {
+    const response = await enabled.get(`/?conta=${screen}`);
+    expect(response.status).toBe(200);
+    const body = await response.text();
+    expect(body).not.toContain("Reenviar e-mail");
+
+    if (screen === "confira-email") {
+      expect(body).toContain("Confira seu e-mail");
+      expect(body).not.toContain('name="email"');
+    }
+  }
+});

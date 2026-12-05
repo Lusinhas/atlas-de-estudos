@@ -2,6 +2,17 @@
   display: grid;
   gap: 0.45rem;
 }
+.secret-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 0.6rem;
+}
+.secret-heading small {
+  color: #475c7a;
+  font-size: 0.79rem;
+}
 .secret-field > div {
   position: relative;
 }

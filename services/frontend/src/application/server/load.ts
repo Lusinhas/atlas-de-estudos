@@ -60,8 +60,14 @@ export async function load(request: Request, runtime: WorkerRuntime) {
       state.data = { offlineDisabled: true };
     } else if (url.pathname === "/" && !landing && student?.accessRequired) {
       state.data = { accessRequired: true };
-    } else if (landing || identityPath(url.pathname)) {
+    } else if (student && (landing || identityPath(url.pathname))) {
       state.data = student;
+      const screen = accountScreen(url, student.authenticated);
+      const title =
+        screen === "cadastro" && !student.registrationOpen
+          ? "Cadastro fechado"
+          : titles[screen];
+      state.title = `${title} · Atlas de Estudos`;
     } else {
       state.data = await handler.loadPage(url, api);
     }
@@ -93,10 +99,7 @@ export async function load(request: Request, runtime: WorkerRuntime) {
     }
   }
 
-  state.title =
-    state.landing && state.status < 400
-      ? `${titles[accountScreen(url, !!state.student?.id)]} · Atlas de Estudos`
-      : pageTitle(url, state.status, state.data);
+  state.title ||= pageTitle(url, state.status, state.data);
 
   return state;
 }

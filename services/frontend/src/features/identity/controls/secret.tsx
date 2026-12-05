@@ -12,16 +12,21 @@ export function Secret({
 }) {
   const [visible, reveal] = useState(false);
   const id = useId();
+  const hint = creating ? `${id}-length` : undefined;
   const Glyph = visible ? EyeOff : Eye;
 
   return (
     <div className="secret-field">
-      <label htmlFor={id}>{label}</label>
+      <div className="secret-heading">
+        <label htmlFor={id}>{label}</label>
+        {creating && <small id={hint}>Mínimo de 12 caracteres</small>}
+      </div>
       <div>
         <input
           id={id}
           name={name}
           type={visible ? "text" : "password"}
+          aria-describedby={hint}
           autoComplete={creating ? "new-password" : "current-password"}
           minLength={creating ? 12 : undefined}
           required

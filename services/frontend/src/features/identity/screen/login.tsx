@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { navigate } from "~/features/identity/access";
-import { Action } from "~/features/identity/controls";
+import { Action, PasswordChanged } from "~/features/identity/controls";
 import { MfaChallenge } from "~/features/identity/factors";
 import { destination, type StudentSession, submit } from "~/features/identity/session";
 import { Credentials } from "./register";
@@ -15,9 +15,7 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
 
   return (
     <section className="panel">
-      {url.searchParams.get("senha") === "alterada" && (
-        <p role="status">Senha alterada. Entre novamente com a nova senha.</p>
-      )}
+      <PasswordChanged />
       <Action
         label="Entrar"
         perform={async (form) => {
@@ -43,14 +41,13 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
         </div>
       </Action>
       {state.registrationOpen && (
-        <a href={state.accessRequired ? "/?conta=cadastro" : "/cadastro"}>
-          Criar uma conta
-        </a>
-      )}
-      {state.emailVerificationRequired && (
-        <p>
-          <a href={state.accessRequired ? "/?conta=verificar" : "/verificar-email"}>
-            Reenviar e-mail de verificação
+        <p className="identity-switch">
+          Não tem conta?{" "}
+          <a
+            className="button signup-link"
+            href={state.accessRequired ? "/?conta=cadastro" : "/cadastro"}
+          >
+            Criar conta
           </a>
         </p>
       )}

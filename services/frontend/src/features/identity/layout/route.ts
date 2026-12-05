@@ -3,6 +3,7 @@ export const titles: Record<string, string> = {
   recuperar: "Recuperar senha",
   redefinir: "Redefinir senha",
   cadastro: "Criar conta de estudante",
+  "confira-email": "Confira seu e-mail",
   conta: "Minha conta",
   verificar: "Verificar e-mail",
 };

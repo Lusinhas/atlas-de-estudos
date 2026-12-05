@@ -47,7 +47,14 @@ export function accountEntry(url: URL) {
 
   return (
     url.pathname === "/" &&
-    ["entrar", "cadastro", "verificar", "recuperar", "redefinir"].includes(entry ?? "")
+    [
+      "entrar",
+      "cadastro",
+      "confira-email",
+      "verificar",
+      "recuperar",
+      "redefinir",
+    ].includes(entry ?? "")
   );
 }
 
