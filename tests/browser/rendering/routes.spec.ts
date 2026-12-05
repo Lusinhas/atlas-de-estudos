@@ -2,6 +2,7 @@ import { expect, test } from "@playwright/test";
 import { render, watch } from "./page";
 import { content, routes } from "./routes";
 
+test.describe.configure({ mode: "parallel" });
 test.use({ screenshot: "only-on-failure", reducedMotion: "reduce" });
 
 for (const [name, path] of Object.entries(routes)) {

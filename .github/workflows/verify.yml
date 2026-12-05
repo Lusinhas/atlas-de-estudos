@@ -19,7 +19,6 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          fetch-depth: 0
           persist-credentials: false
       - uses: ./.github/actions/bun
       - uses: ./.github/actions/rust
@@ -36,7 +35,14 @@ jobs:
           echo '8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8  actionlint.tgz' | sha256sum -c
           tar -xzOf actionlint.tgz actionlint > atlas-bin/actionlint
           chmod +x atlas-bin/{cargo-audit,actionlint}
-      - run: make check-workflows check check-origin audit
+      - run: make check-workflows check audit
+      - name: Comparar com as revisões históricas
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIT_CONFIG_COUNT: '1'
+          GIT_CONFIG_KEY_0: credential.helper
+          GIT_CONFIG_VALUE_0: '!gh auth git-credential'
+        run: make check-origin
 
   native:
     name: Compilação dos testes da API
@@ -103,19 +109,74 @@ jobs:
           retention-days: 7
           overwrite: true
 
-  packages:
-    name: Pacotes de produção
-    needs: [checks, native, workers]
-    if: always()
+  integration:
+    name: Contratos da API e testes Bun
+    needs: [native, workers]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/site
+      - uses: ./.github/actions/nextest
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: api-tests-${{ github.sha }}
+          path: ${{ runner.temp }}
+      - name: Executar os testes compilados contra os Workers
+        working-directory: services/backend
+        run: |
+          cargo-nextest nextest run --archive-file "$RUNNER_TEMP/api.tar.zst" \
+            --workspace-remap "$PWD"
+      - name: Testar o frontend e os comandos de publicação
+        run: make test-frontend test-operations
+
+  browser:
+    name: Navegador no ${{ matrix.device }}
+    needs: workers
     runs-on: ubuntu-24.04
     timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        device: [computador, celular]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/site
+      - run: bun run --cwd tests chromium --with-deps --only-shell
+      - name: Executar a suíte deste dispositivo
+        id: suite
+        env:
+          DEVICE: ${{ matrix.device }}
+        run: bun run --cwd tests browser --project="$DEVICE" --reporter=list
+      - name: Guardar as imagens de falhas do navegador
+        if: failure() && steps.suite.outcome == 'failure'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: navegador-${{ matrix.device }}-${{ github.run_attempt }}
+          path: tests/test-results/**/*.png
+          if-no-files-found: ignore
+          retention-days: 7
+
+  packages:
+    name: Pacotes de produção
+    needs: [checks, integration, browser]
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
     steps:
       - name: Confirmar todas as verificações
         env:
           CHECKS: ${{ needs.checks.result }}
-          NATIVE: ${{ needs.native.result }}
-          WORKERS: ${{ needs.workers.result }}
-        run: test "$CHECKS" = success && test "$NATIVE" = success && test "$WORKERS" = success
+          INTEGRATION: ${{ needs.integration.result }}
+          BROWSER: ${{ needs.browser.result }}
+        run: |
+          test "$CHECKS" = success
+          test "$INTEGRATION" = success
+          test "$BROWSER" = success
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
@@ -124,31 +185,7 @@ jobs:
         with:
           name: workers-${{ github.sha }}
           path: services
-      - uses: ./.github/actions/nextest
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
-        with:
-          name: api-tests-${{ github.sha }}
-          path: ${{ runner.temp }}
-      - run: make install-bun
-      - name: Executar os testes compilados contra os Workers
-        working-directory: services/backend
-        run: |
-          cargo-nextest nextest run --archive-file "$RUNNER_TEMP/api.tar.zst" \
-            --workspace-remap "$PWD"
-      - name: Testar o frontend e os comandos de publicação
-        run: make test-frontend test-operations
-      - run: bun run --cwd tests chromium --with-deps --only-shell
-      - name: Testar em desktop e celular
-        id: suite
-        run: make test-browser
-      - name: Guardar as imagens de falhas do navegador
-        if: failure() && steps.suite.outcome == 'failure'
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
-        with:
-          name: navegador-${{ github.run_attempt }}
-          path: tests/test-results/**/*.png
-          if-no-files-found: ignore
-          retention-days: 7
+      - run: bun run --bun bun install --cwd scripts --frozen-lockfile
       - name: Empacotar os dois Workers com Wrangler
         env:
           ATLAS_FRONTEND_WORKER: atlas-plan-frontend
