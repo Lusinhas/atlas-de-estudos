@@ -1,0 +1,162 @@
+# Testes de sistema
+
+A suíte reúne testes de navegador, verificações da infraestrutura e comparações com a plataforma publicada. Para executar uma área específica, consulte o [guia de verificação](../verification.md).
+
+## tests/
+
+- [biome.json](../../tests/biome.json) — Define as regras de formatação, análise estática e organização dos imports aplicadas à suíte.
+- [bun.lock](../../tests/bun.lock) — Fixa as versões e a integridade das dependências que o Bun instala para os testes.
+- [package.json](../../tests/package.json) — Declara Playwright, TypeScript e as bibliotecas de comparação de imagens. Expõe os comandos de instalação do Chromium e execução dos testes de navegador.
+- [playwright.config.ts](../../tests/playwright.config.ts) — Configura os projetos de celular e computador, o servidor local, os rastros de falha e as imagens de referência.
+- [tsconfig.json](../../tests/tsconfig.json) — Habilita a checagem estrita da suíte e resolve os atalhos de importação para os testes e os scripts do projeto.
+- **src/**
+
+  - **appearance/**
+
+    - **capture/**
+
+      - [index.ts](../../tests/src/appearance/capture/index.ts) — Coordena a comparação de uma região entre duas páginas, grava as capturas e relata diferenças de estrutura e de imagem.
+      - **dom/**
+
+        - [index.ts](../../tests/src/appearance/capture/dom/index.ts) — Obtém a geometria da região no documento, seus estilos computados e a visibilidade de texto ou desenho.
+        - [text.ts](../../tests/src/appearance/capture/dom/text.ts) — Extrai texto dos nós visíveis, recupera espaços entre linhas e normaliza a grafia para comparação.
+      - **frame/**
+
+        - [index.ts](../../tests/src/appearance/capture/frame/index.ts) — Reúne as operações de preparar a região, capturar o recorte e comparar sua estrutura e seus pixels.
+        - [pixels.ts](../../tests/src/appearance/capture/frame/pixels.ts) — Compara as cores dos recortes em PNG e trata a suavização de bordas em coordenadas fracionárias.
+        - [region.ts](../../tests/src/appearance/capture/frame/region.ts) — Localiza uma única região visível, valida seu conteúdo, calcula o retângulo de captura e rejeita imagens vazias ou cortadas.
+        - [semantics.ts](../../tests/src/appearance/capture/frame/semantics.ts) — Compara os papéis de acessibilidade, seus estados, o texto, as dimensões e, quando exigida, a posição horizontal.
+    - **catalog/**
+
+      - [index.ts](../../tests/src/appearance/catalog/index.ts) — Combina casos de estudo e prática descobertos na API e define o formato de uma página, das regiões e do texto esperado.
+      - **fields/**
+
+        - [index.ts](../../tests/src/appearance/catalog/fields/index.ts) — Expõe as funções que os seletores de casos usam para ler campos do catálogo público.
+        - [values.ts](../../tests/src/appearance/catalog/fields/values.ts) — Converte respostas desconhecidas em registros ou listas e valida textos obrigatórios e identificadores de URL.
+      - **practice/**
+
+        - [exams.ts](../../tests/src/appearance/catalog/practice/exams.ts) — Seleciona um caderno por banca, confere os dados de sua edição e identifica as regiões da listagem e da prova.
+        - [index.ts](../../tests/src/appearance/catalog/practice/index.ts) — Escolhe bancas com provas disponíveis e reúne as páginas de provas, questões e redações para comparação.
+        - [practice.test.ts](../../tests/src/appearance/catalog/practice/practice.test.ts) — Verifica a descoberta de materiais em duas bancas e as falhas quando o catálogo ignora o filtro ou carece de conteúdo.
+        - [reading.ts](../../tests/src/appearance/catalog/practice/reading.ts) — Vincula questões ao caderno correto, evita rotas repetidas e seleciona trechos de enunciado para comparar.
+        - [writing.ts](../../tests/src/appearance/catalog/practice/writing.ts) — Seleciona propostas de redação publicadas com texto de apoio e identifica o título e o trecho que a página deve exibir.
+      - **study/**
+
+        - [course.ts](../../tests/src/appearance/catalog/study/course.ts) — Escolhe um curso publicado da área solicitada e identifica no roteiro uma etapa com aula disponível.
+        - [index.ts](../../tests/src/appearance/catalog/study/index.ts) — Monta casos de curso e leitura nas áreas de linguagens, ciências humanas e ciências da natureza.
+        - [material.ts](../../tests/src/appearance/catalog/study/material.ts) — Confere a identidade da aula e extrai título, capítulo e palavras iniciais de um parágrafo do acervo.
+        - [study.test.ts](../../tests/src/appearance/catalog/study/study.test.ts) — Testa a descoberta das três áreas e a rejeição de caminhos externos, aulas de outro curso ou materiais incompletos.
+    - **hosting/**
+
+      - [index.ts](../../tests/src/appearance/hosting/index.ts) — Inicia o frontend candidato em Miniflare com seus arquivos compilados e um binding de leitura do catálogo público.
+      - **catalog/**
+
+        - [catalog.test.ts](../../tests/src/appearance/hosting/catalog/catalog.test.ts) — Testa a adaptação dos dois contratos públicos e o bloqueio de métodos de escrita, rotas privadas e imagens alheias ao acervo.
+        - [catalog.ts](../../tests/src/appearance/hosting/catalog/catalog.ts) — Atende o binding de API do frontend em teste, identifica a versão publicada do contrato e encaminha somente leituras permitidas.
+        - [index.ts](../../tests/src/appearance/hosting/catalog/index.ts) — Exporta o catálogo público usado pelo Worker candidato durante a comparação.
+      - **resources/**
+
+        - [contract.ts](../../tests/src/appearance/hosting/resources/contract.ts) — Reconhece caminhos públicos em inglês e português e monta a URL correspondente à versão de API em produção.
+        - [index.ts](../../tests/src/appearance/hosting/resources/index.ts) — Reúne o contrato público, a origem de referência e o transporte que consulta os recursos autorizados.
+        - [media.ts](../../tests/src/appearance/hosting/resources/media.ts) — Registra as imagens identificadas no conteúdo publicado e permite que o comparador solicite as mídias correspondentes.
+        - [query.ts](../../tests/src/appearance/hosting/resources/query.ts) — Valida os filtros permitidos para cada recurso e traduz os nomes de parâmetros entre versões da API.
+        - [transport.ts](../../tests/src/appearance/hosting/resources/transport.ts) — Carrega arquivos e respostas da API, reutiliza leituras e descobre imagens a partir dos documentos JSON retornados.
+    - **parity/**
+
+      - [index.ts](../../tests/src/appearance/parity/index.ts) — Executa a paridade com produção em duas larguras, grava o relatório JSON e sinaliza falhas quando há divergências.
+      - **checks/**
+
+        - [capture.spec.ts](../../tests/src/appearance/parity/checks/capture.spec.ts) — Testa o detector de alterações de texto, estilo e acessibilidade, além da rejeição de regiões ausentes, ambíguas ou vazias.
+        - [colors.spec.ts](../../tests/src/appearance/parity/checks/colors.spec.ts) — Testa cores, bordas suavizadas e deslocamento horizontal com elementos em posições fracionárias e páginas de alturas diferentes.
+        - [surface.ts](../../tests/src/appearance/parity/checks/surface.ts) — Abre páginas locais simuladas com um controle de dimensões conhecidas para os testes do comparador.
+      - **run/**
+
+        - [device.ts](../../tests/src/appearance/parity/run/device.ts) — Abre as sessões de referência e da candidata em uma largura, percorre os casos e identifica os resultados por tela e dispositivo.
+        - [index.ts](../../tests/src/appearance/parity/run/index.ts) — Seleciona a comparação integral ou calcula no Git os arquivos alterados desde a revisão indicada em PARITY_BASE.
+        - [page.ts](../../tests/src/appearance/parity/run/page.ts) — Valida a navegação nas duas sessões, aguarda os controles iniciais e as fontes e compara as regiões da página.
+      - **selection/**
+
+        - [domains.ts](../../tests/src/appearance/parity/selection/domains.ts) — Relaciona mudanças em fontes e estilos às telas afetadas de busca, provas, redação e caderno, incorporando as regras de estudo.
+        - [index.ts](../../tests/src/appearance/parity/selection/index.ts) — Monta a lista de regiões por tela para uma execução integral ou para um conjunto de arquivos alterados.
+        - [regions.ts](../../tests/src/appearance/parity/selection/regions.ts) — Define os seletores e os nomes das regiões permanentes e das regiões de conteúdo de cada tela.
+        - [selection.test.ts](../../tests/src/appearance/parity/selection/selection.test.ts) — Confere o inventário de rotas e verifica quais regiões continuam em comparação diante de mudanças em diferentes módulos.
+        - [study.ts](../../tests/src/appearance/parity/selection/study.ts) — Mapeia módulos de biblioteca, curso, leitura e treinamento às páginas que suas alterações podem afetar.
+      - **session/**
+
+        - [access.ts](../../tests/src/appearance/parity/session/access.ts) — Decide quais documentos, respostas de API e ativos a sessão pode acessar segundo sua origem, caminho e tipo.
+        - [assets.ts](../../tests/src/appearance/parity/session/assets.ts) — Reconhece tipos de recursos estáticos e endereços de ilustrações usados pelas páginas comparadas.
+        - [index.ts](../../tests/src/appearance/parity/session/index.ts) — Cria uma sessão isolada do navegador para cada origem, com armazenamento inicial vazio, movimento reduzido e interceptação de rede.
+        - [read.ts](../../tests/src/appearance/parity/session/read.ts) — Baixa um recurso autorizado, limita redirecionamentos e recompõe os cabeçalhos de resposta usados na sessão.
+        - [traffic.ts](../../tests/src/appearance/parity/session/traffic.ts) — Intercepta requisições do navegador, bloqueia métodos ou recursos não permitidos e reutiliza respostas de arquivos estáticos.
+    - **rendering/**
+
+      - [page.ts](../../tests/src/appearance/rendering/page.ts) — Observa erros de página e de rede e confere o conteúdo renderizado enquanto percorre a área visível.
+      - [routes.spec.ts](../../tests/src/appearance/rendering/routes.spec.ts) — Executa a verificação de renderização das rotas locais nos dispositivos configurados pelo Playwright.
+      - [routes.ts](../../tests/src/appearance/rendering/routes.ts) — Relaciona as rotas e o conteúdo esperado pelos testes locais de renderização.
+    - **snapshots/**
+
+      - **celular/**
+
+        - [sincronizar.png](../../tests/src/appearance/snapshots/celular/sincronizar.png) — Guarda o recorte de referência de 39 × 39 pixels do atalho de sincronização no cabeçalho móvel.
+      - **computador/**
+
+        - [sincronizar.png](../../tests/src/appearance/snapshots/computador/sincronizar.png) — Guarda o recorte de referência de 209 × 44 pixels do botão de sincronização com ícone e texto no computador.
+    - **visual/**
+
+      - [index.ts](../../tests/src/appearance/visual/index.ts) — Compara duas origens fornecidas na linha de comando, salva capturas por tela e posição e escreve o relatório da execução.
+      - **analysis/**
+
+        - [index.ts](../../tests/src/appearance/visual/analysis/index.ts) — Exporta a comparação de pixels e a análise das condições de captura para a inspeção visual de páginas inteiras.
+        - [pixels.ts](../../tests/src/appearance/visual/analysis/pixels.ts) — Calcula as diferenças RGB entre duas capturas de página e grava o mapa visual dos pixels alterados.
+        - [review.ts](../../tests/src/appearance/visual/analysis/review.ts) — Interpreta as telas e posições solicitadas e identifica erros de status, títulos, imagens, carregamento e largura.
+      - **capture/**
+
+        - [index.ts](../../tests/src/appearance/visual/capture/index.ts) — Prepara sessões de leitura, aguarda o carregamento e fotografa a página na posição de rolagem solicitada.
+        - [viewport.ts](../../tests/src/appearance/visual/capture/viewport.ts) — Posiciona a rolagem e mede o conteúdo que o navegador exibe, incluindo imagens carregadas e transbordamento horizontal.
+      - **cases/**
+
+        - [index.ts](../../tests/src/appearance/visual/cases/index.ts) — Expõe o conjunto de telas e as dimensões de janela compartilhadas pelos comparadores visuais.
+        - [screens.ts](../../tests/src/appearance/visual/cases/screens.ts) — Identifica as rotas de referência por nome e define as larguras de celular e computador.
+  - **features/**
+
+    - **navigation/**
+
+      - [controls.spec.ts](../../tests/src/features/navigation/controls.spec.ts) — Verifica a imagem do atalho de sincronização, sua adaptação à largura, o foco e a navegação pela tecla Enter.
+      - [credits.spec.ts](../../tests/src/features/navigation/credits.spec.ts) — Testa a abertura dos créditos pelo teclado e o fechamento com Escape ou clique fora do painel.
+      - [header.spec.ts](../../tests/src/features/navigation/header.spec.ts) — Verifica navegação pelo teclado, capa do curso, enunciado disponível sem JavaScript e entrada animada da ilustração.
+      - [motion.spec.ts](../../tests/src/features/navigation/motion.spec.ts) — Confere a direção das transições entre seções e o comportamento quando o estudante prefere movimento reduzido.
+    - **notebook/**
+
+      - [collections.spec.ts](../../tests/src/features/notebook/collections.spec.ts) — Exercita a persistência, a busca e a remoção de anotações, além da confirmação antes de excluir um cofre.
+      - [offline.spec.ts](../../tests/src/features/notebook/offline.spec.ts) — Verifica se um material preparado permanece acessível em uma nova aba sem conexão.
+    - **practice/**
+
+      - [bank.spec.ts](../../tests/src/features/practice/bank.spec.ts) — Testa o filtro de fase, as pistas e os erros no caderno, e a retomada e correção de um simulado.
+    - **study/**
+
+      - [reader.spec.ts](../../tests/src/features/study/reader.spec.ts) — Confere se concluir a leitura e passar na verificação libera a aula rápida no mesmo aparelho.
+  - **platform/**
+
+    - **alerts/**
+
+      - [destination.test.ts](../../tests/src/platform/alerts/destination.test.ts) — Verifica cadastro e reutilização do destino de alertas, tratamento de conflitos e proteção de credenciais nas mensagens de erro.
+      - [index.ts](../../tests/src/platform/alerts/index.ts) — Fornece os identificadores de conta e Workers usados nas consultas e destinos simulados dos testes de alertas.
+      - [plan.test.ts](../../tests/src/platform/alerts/plan.test.ts) — Confere o escopo das consultas agregadas por host e Worker e a rejeição de valores inválidos antes de formar o SQL.
+    - **fixtures/**
+
+      - [catalog.ts](../../tests/src/platform/fixtures/catalog.ts) — Define os registros de prova, questão e aula e prepara o catálogo e a conta editorial para os testes locais.
+      - [index.ts](../../tests/src/platform/fixtures/index.ts) — Expõe o conteúdo de teste e a operação de preparação usados pelos testes HTTP e de navegador.
+      - [material.ts](../../tests/src/platform/fixtures/material.ts) — Prepara atividades de leitura, treino e redação no D1 local e grava no R2 a figura usada nos testes.
+    - **hosting/**
+
+      - [browser.ts](../../tests/src/platform/hosting/browser.ts) — Inicia o servidor local do Playwright na porta configurada e o encerra quando recebe um sinal do processo.
+      - [http.ts](../../tests/src/platform/hosting/http.ts) — Controla pela entrada e saída padrão a instância local solicitada pelos testes de contrato HTTP em Rust.
+      - [index.ts](../../tests/src/platform/hosting/index.ts) — Cria o estado temporário, aplica migrações, carrega o acervo de teste, inicia os Workers e limpa os recursos ao terminar.
+      - [local.ts](../../tests/src/platform/hosting/local.ts) — Valida a origem local permitida para as suítes que podem modificar dados.
+    - **release/**
+
+      - [workers.test.ts](../../tests/src/platform/release/workers.test.ts) — Testa os parâmetros de migração e publicação, a ordem dos Workers, as opções de monitoramento e a limpeza da configuração temporária.
+    - **structure/**
+
+      - [layout.test.ts](../../tests/src/platform/structure/layout.test.ts) — Exercita as regras de profundidade, índices de módulo, pastas de testes e separação entre arquivos e subdiretórios.
+      - [origin.test.ts](../../tests/src/platform/structure/origin.test.ts) — Verifica quais endereços podem ser usados como origem local nas suítes com operações de escrita.
