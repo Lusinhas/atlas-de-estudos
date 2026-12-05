@@ -25,7 +25,7 @@ export async function startLocal() {
     assetConfig: { html_handling: files.html_handling ?? "auto-trailing-slash" },
   };
   back.options.d1Databases = { DB: database.database_id || database.database_name };
-  back.options.r2Buckets = { MEDIA: bucket.bucket_name };
+  back.options.r2Buckets = { MEDIA: Bun.env.ATLAS_LOCAL_BUCKET || bucket.bucket_name };
 
   const server = new Miniflare(
     convertV4MiniflareOptions({

@@ -35,3 +35,5 @@ curl -fsS 'http://127.0.0.1:8787/api/questions?page=1&pageSize=10'
 ```
 
 Em uma instalação nova, uma listagem vazia é o resultado esperado. As questões criadas pelos testes existem apenas durante a execução da suíte, em diretórios temporários.
+
+Para abrir um estado já existente com um nome de bucket local diferente, use `ATLAS_LOCAL_BUCKET=nome-do-bucket make dev`. O diretório `STATE` continua identificando a instalação local.
