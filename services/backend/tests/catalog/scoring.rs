@@ -37,6 +37,6 @@ fn json_projection_omits_internal_columns_and_restores_nested_data() {
 
     assert_eq!(
         decode(row),
-        json!({"id":"p","choices":[1,2],"reviewed":true,"cover":null})
+        json!({"id":"p", "choices":[1, 2], "reviewed":true, "cover":null})
     );
 }

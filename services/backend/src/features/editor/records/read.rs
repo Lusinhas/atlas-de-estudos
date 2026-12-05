@@ -39,7 +39,7 @@ pub async fn list(State(env): State<Env>, req: Request) -> Result<Response> {
                 s.table,
                 s.search
             ),
-            &[json!(s.name),json!(search), json!(limit), json!((page_no - 1) * limit)],
+            &[json!(s.name), json!(search), json!(limit), json!((page_no - 1) * limit)],
         )
         .await?;
 

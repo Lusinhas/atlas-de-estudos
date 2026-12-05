@@ -31,7 +31,7 @@ pub async fn draw(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
     );
 
     Ok(Json(
-        json!({ "items": db.rows(&sql,&filter.bindings()).await? }),
+        json!({ "items": db.rows(&sql, &filter.bindings()).await? }),
     ))
 }
 

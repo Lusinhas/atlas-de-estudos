@@ -1,5 +1,8 @@
-use crate::features::vault::sync::record::{same, validate};
+use base64::{Engine, engine::general_purpose::URL_SAFE_NO_PAD};
 use serde_json::json;
+
+use crate::features::vault::sync::pull::{cursor, encode};
+use crate::features::vault::sync::record::{same, validate};
 
 #[test]
 fn sync_retries_compare_the_full_encrypted_body() {
@@ -44,8 +47,6 @@ fn sync_versions_must_advance_from_the_base() {
 
 #[test]
 fn a_saved_notebook_cursor_resumes_in_server_order() {
-    use crate::features::vault::sync::pull::{cursor, encode};
-    use base64::{Engine, engine::general_purpose::URL_SAFE_NO_PAD};
     let wire = URL_SAFE_NO_PAD
         .encode(r#"["2026-04-01T10:00:00Z","lesson:algebra","progress"]"#);
     let row = json!({

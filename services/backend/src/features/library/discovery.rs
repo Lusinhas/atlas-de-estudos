@@ -37,15 +37,16 @@ pub async fn health(State(env): State<Env>) -> axum::response::Response {
     } else {
         StatusCode::SERVICE_UNAVAILABLE
     };
+
     (
         status,
         Json(json!({
-            "status": if ok {"ok"} else {"degraded"},
+            "status": if ok { "ok" } else { "degraded" },
             "version": "1",
             "time": now(),
             "services": {
-                "database": if database {"up"} else {"down"},
-                "storage": if storage {"configured"} else {"missing"}
+                "database": if database { "up" } else { "down" },
+                "storage": if storage { "configured" } else { "missing" }
             }
         })),
     )
@@ -66,10 +67,10 @@ pub async fn search(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
 
     Ok(Json(json!({
         "query": search,
-        "questions": cards::list(&db,&p,page).await?["items"],
-        "lessons": lessons::list(&db,&p,page,false).await?["items"],
-        "strategies": lessons::list(&db,&p,page,true).await?["items"],
-        "essays": Collection::Essays.list(&db,&p,page).await?["items"]
+        "questions": cards::list(&db, &p, page).await?["items"],
+        "lessons": lessons::list(&db, &p, page, false).await?["items"],
+        "strategies": lessons::list(&db, &p, page, true).await?["items"],
+        "essays": Collection::Essays.list(&db, &p, page).await?["items"]
     })))
 }
 

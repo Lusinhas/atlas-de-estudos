@@ -1,6 +1,8 @@
+use base64::{Engine, engine::general_purpose::URL_SAFE_NO_PAD};
+use serde_json::Value;
+
 use crate::platform::http::request::{field, identifier};
 use crate::platform::http::response::{Failure, Result};
-use serde_json::Value;
 
 pub const FIELDS: &str = "collection,record_id AS recordId,device_id AS deviceId,
     version,updated_at AS updatedAt,deleted_at AS deletedAt,iv,ciphertext,
@@ -25,7 +27,6 @@ pub fn validate(r: &Value, device: &str) -> Result<()> {
         return Err(Failure::input());
     }
 
-    use base64::{Engine, engine::general_purpose::URL_SAFE_NO_PAD};
     let iv = field(r, "iv", 256)?;
     let cipher = field(r, "ciphertext", 200000)?;
 

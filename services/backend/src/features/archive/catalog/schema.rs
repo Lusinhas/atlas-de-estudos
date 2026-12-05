@@ -16,7 +16,7 @@ pub fn table(name: &str) -> Result<Table> {
 }
 
 macro_rules! table {
-    ($name:literal,$columns:literal,$keys:literal) => {
+    ($name:literal, $columns:literal, $keys:literal) => {
         Table {
             name: $name,
             columns: $columns,
