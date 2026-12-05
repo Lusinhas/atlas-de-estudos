@@ -18,7 +18,7 @@ export function detach(device: Device) {
   return {
     id: device.id,
     title: "Remover aparelho?",
-    description: `O aparelho “${device.name}” será desconectado do cofre.`,
+    description: `O aparelho “${device.name}” sairá da lista. Quem tiver a frase de sincronização ainda poderá acessar o cofre e cadastrar um aparelho.`,
     action: "Remover aparelho",
   };
 }

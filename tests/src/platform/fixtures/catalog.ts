@@ -11,7 +11,16 @@ export async function seed(host: Miniflare, password: string) {
   const timestamp = "2026-01-12T10:00:00Z";
   const blocks = (text: string) => JSON.stringify([{ type: "paragraph", text }]);
   const verified = JSON.stringify({
-    transcription: { status: "verified" },
+    transcription: {
+      status: "verified",
+      editorialComment: "Revisão interna da questão",
+    },
+    editorialComment: "Nota de revisão da questão",
+    solutionReading: {
+      provider: "Acervo",
+      page: 2,
+      editorialComment: "Nota do crédito",
+    },
     hints: ["Identifique os dois valores.", "Divida vinte por dez."],
   });
   const statements = [
@@ -61,7 +70,18 @@ export async function seed(host: Miniflare, password: string) {
       .prepare(
         "INSERT INTO exams(id,institution_id,year,title,question_count,metadata,created_at) VALUES(?,?,?,?,?,?,?)",
       )
-      .bind(exam, "banca", 2026, "Caderno de aferição", 1, "{}", timestamp),
+      .bind(
+        exam,
+        "banca",
+        2026,
+        "Caderno de aferição",
+        1,
+        JSON.stringify({
+          totalOriginal: 1,
+          editorialComment: "Nota de revisão da prova",
+        }),
+        timestamp,
+      ),
     db
       .prepare(
         "INSERT INTO questions(id,exam_id,number,subject_id,statement,statement_text,answer,metadata,created_at) VALUES(?,?,?,?,?,?,?,?,?)",

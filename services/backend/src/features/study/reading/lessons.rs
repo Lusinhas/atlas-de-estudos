@@ -53,8 +53,22 @@ pub async fn detail(
     let mut study = crate::platform::store::field(&mut lesson, "study");
 
     if let Some(map) = study.as_object_mut() {
-        map.remove("assessment");
-        map.remove("bankExamplesRevised");
+        map.retain(|key, _| {
+            matches!(
+                key.as_str(),
+                "coursePosition"
+                    | "courseTotal"
+                    | "examples"
+                    | "bankExamples"
+                    | "unit"
+                    | "fractionModel"
+                    | "guided"
+                    | "formulaGuide"
+                    | "formulaRelation"
+                    | "concept"
+                    | "application"
+            )
+        });
     }
 
     let slug = text(&lesson, "courseSlug");

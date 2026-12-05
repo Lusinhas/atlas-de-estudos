@@ -14,7 +14,8 @@ pub async fn collect(
 
     let values = serde_json::to_string(&ids).unwrap();
     db.rows(
-        "SELECT * FROM atlas_asset WHERE key IN (SELECT value FROM json_each(?1))
+        "SELECT id,key,mime,width,height,bytes,alt,caption,credit,blurhash,url
+        FROM atlas_asset WHERE key IN (SELECT value FROM json_each(?1))
         OR id IN (SELECT value FROM json_each(?1)) ORDER BY id",
         &[&values],
     )

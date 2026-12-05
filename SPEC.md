@@ -33,11 +33,15 @@ O sorteio de simulado aceita até 60 questões. A resposta traz o identificador 
 
 A leitura de atualizações exige `vaultId` e aceita um `cursor`. A resposta tem `records`, `nextCursor` e `hasMore`. O serviço devolve até 100 registros por página e pode encurtá-la em função do tamanho dos dados. Ao enviar atualizações, o cliente usa versões para detectar conflitos com registros já alterados no cofre.
 
+Remover um aparelho desfaz seu vínculo no cadastro. Quem conserva a frase de sincronização ainda pode acessar o mesmo cofre e cadastrar um aparelho. A exclusão do cofre remoto encerra o acesso a esse cofre.
+
 ## Área editorial e transferência
 
 A área editorial exige uma sessão válida. Operações de escrita no navegador verificam origem e CSRF. Quando um registro usa revisão editorial, envie a revisão recebida no detalhe para atualizar o registro. Se outra edição já mudou a revisão, a API rejeita a alteração.
 
 Ao exportar, o plano informa os nomes e a ordem dos volumes. Baixe os volumes a partir desse plano e conserve a ordem na importação. O formato é TAR.GZ. O leitor de importação aceita até 32 MiB descompactados e até 8.192 arquivos por volume. Veja o procedimento operacional para preparar uma instalação ou recuperar dados. [Operação](docs/operations.md)
+
+A mídia registrada no acervo fica disponível pela sua chave em `/api/assets/{key}` assim que o envio ou a importação é concluído, inclusive quando vinculada a um rascunho. A API pública devolve os dados necessários para exibir a mídia e reserva o caminho de origem do arquivo para a transferência editorial autenticada.
 
 ## Verificação
 

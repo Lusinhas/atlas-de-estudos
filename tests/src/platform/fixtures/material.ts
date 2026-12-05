@@ -38,8 +38,8 @@ export async function material(host: Miniflare, date: string, lesson: string) {
 function writing(db: Database, date: string) {
   return [
     db
-      .prepare(`INSERT INTO assets(id,key,bucket,mime,bytes,alt,created_at)
-      VALUES('escala',?,'media','image/svg+xml',?,'Escala',?)`)
+      .prepare(`INSERT INTO assets(id,key,bucket,mime,bytes,alt,source_path,created_at)
+      VALUES('escala',?,'media','image/svg+xml',?,'Escala','importacao/escala.svg',?)`)
       .bind(figure, drawing.length, date),
     db
       .prepare(`INSERT INTO essay_prompts(
@@ -76,7 +76,13 @@ function training(db: Database, date: string, lesson: string) {
       .bind(lesson, date),
     db
       .prepare("INSERT INTO lesson_studies(source_key,document) VALUES('unidades',?)")
-      .bind(JSON.stringify({ assessment, examples: [example] })),
+      .bind(
+        JSON.stringify({
+          assessment,
+          examples: [example],
+          editorialComment: "Nota de revisão da aula",
+        }),
+      ),
   ];
 }
 

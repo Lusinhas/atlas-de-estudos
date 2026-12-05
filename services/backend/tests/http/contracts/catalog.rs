@@ -15,6 +15,19 @@ pub fn catalog(site: &Site) {
         .expect("question text");
 
     assert_eq!(prompt, "Qual é a razão entre vinte e dez?");
+    assert_eq!(
+        detail["metadata"],
+        json!({
+            "transcription": {"status":"verified"},
+            "solutionReading": {"provider":"Acervo","page":2},
+            "hints": ["Identifique os dois valores.", "Divida vinte por dez."]
+        })
+    );
+    assert_eq!(detail["hints"], detail["metadata"]["hints"]);
+
+    let exam = detail["exam"]["id"].as_str().expect("exam identifier");
+    let exam = json_body(site.get(&format!("/api/exams/{exam}"), &[]));
+    assert_eq!(exam["exam"]["metadata"], json!({"totalOriginal":1}));
 
     let mut page = site.get(&format!("/questoes/{question}"), &[]);
 
@@ -38,6 +51,7 @@ pub fn catalog(site: &Site) {
     course_image(site);
     filters(site);
     exam_search(site);
+    public_lesson_and_media(site);
 }
 
 pub fn unpublished_subject(site: &Site, session: &Session) {
@@ -47,6 +61,11 @@ pub fn unpublished_subject(site: &Site, session: &Session) {
         ("x-csrf-token", session.csrf.as_str()),
     ];
     let record = json_body(site.get(&resource, &headers));
+    assert_eq!(
+        record["metadata"]["editorialComment"],
+        "Nota de revisão da questão"
+    );
+
     let review = json!({ "revision": record["revision"], "verified": false });
 
     assert_eq!(site.write("PUT", &resource, &headers, review).status(), 200);
@@ -90,4 +109,24 @@ fn exam_search(site: &Site) {
 
     assert_eq!(listed["total"], 1);
     assert_eq!(searched, listed);
+}
+
+fn public_lesson_and_media(site: &Site) {
+    let lesson = json_body(site.get("/api/lessons/matematica/unidades", &[]));
+
+    assert_eq!(lesson["lesson"]["title"], "Unidades do desenho");
+    assert!(
+        lesson["study"]["examples"]
+            .as_array()
+            .is_some_and(|v| !v.is_empty())
+    );
+    assert!(lesson["study"].get("assessment").is_none());
+    assert!(lesson["study"].get("editorialComment").is_none());
+
+    let essay = json_body(site.get("/api/essays/espaco", &[]));
+    let asset = &essay["assets"][0];
+
+    assert_eq!(asset["id"], "escala");
+    assert_eq!(asset["alt"], "Escala");
+    assert!(asset.get("sourcePath").is_none());
 }

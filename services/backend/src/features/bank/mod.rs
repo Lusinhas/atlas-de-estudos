@@ -1,6 +1,7 @@
 use axum::{Router, routing::get};
 
 mod listing;
+mod metadata;
 mod reading;
 
 pub use listing::{cards, exams};

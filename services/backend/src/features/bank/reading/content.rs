@@ -61,6 +61,7 @@ async fn load(
     crate::features::bank::exams::apply_variant(&mut q);
     q["choices"] = choices.into();
     q["solution"] = solutions.into_iter().next().unwrap_or_default();
+    q["metadata"] = super::super::metadata::question(&q["metadata"]);
     q["hints"] = q["metadata"]["hints"]
         .as_array()
         .cloned()

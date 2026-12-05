@@ -49,7 +49,8 @@ pub async fn read(
     let (page, size) = Params::new(raw.as_deref()).page()?;
     let sql =
         "SELECT *,_metadata AS \"@metadata\" FROM atlas_exam_inventory WHERE id=?";
-    let exam = db.one(sql, &[&id]).await?;
+    let mut exam = db.one(sql, &[&id]).await?;
+    exam["metadata"] = super::super::metadata::exam(&exam["metadata"]);
     let sql = format!(
         "SELECT q.*,m.number AS variantNumber,m.code AS variantCode,
         m.page AS variantPage,e._card AS \"@variantExam\" FROM atlas_membership m
