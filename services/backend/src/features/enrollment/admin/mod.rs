@@ -1,6 +1,7 @@
 mod accounts;
 mod policies;
 mod read;
+mod roles;
 
 use axum::{
     Router,

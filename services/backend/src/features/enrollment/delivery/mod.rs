@@ -3,11 +3,24 @@ mod token;
 
 use std::sync::Arc;
 
+use serde_json::Value;
 use worker::{Context, Env};
+
+use crate::transport::response::Result;
 
 use crate::platform::store::Db;
 
 pub(super) use email::configured;
+
+pub(super) fn readiness(env: &Env, policy: &Value) -> Result<bool> {
+    let ready = configured(env);
+    if policy["emailVerificationRequired"] == true {
+        ready?;
+        return Ok(true);
+    }
+
+    Ok(ready.is_ok())
+}
 pub(super) use token::valid_token;
 
 pub(super) fn queue(
@@ -29,7 +42,7 @@ async fn send(
     address: &str,
     created: Option<String>,
     resend: bool,
-) -> crate::transport::response::Result<()> {
+) -> Result<()> {
     let sender = email::sender(env)?;
     let db = Db::open(env)?;
 

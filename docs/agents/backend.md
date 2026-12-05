@@ -50,7 +50,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0114_login_retention.sql](../../services/backend/migrations/0114_login_retention.sql) — Indexa a janela dos contadores efêmeros para podar registros expirados em lotes.
   - [0115_students.sql](../../services/backend/migrations/0115_students.sql) — Cria políticas, contas, sessões e códigos de confirmação. Invalida códigos consumidos e sessões de contas desabilitadas.
   - [0116_mfa.sql](../../services/backend/migrations/0116_mfa.sql) — Persiste fatores confirmados, desafios de uso único, passos TOTP já usados e tentativas por aluno.
-  - [0117_roles.sql](../../services/backend/migrations/0117_roles.sql) — Atribui cargos às contas, protege o último administrador ativo e revoga sessões após a troca de cargo.
+  - [0117_roles.sql](../../services/backend/migrations/0117_roles.sql) — Atribui cargos às contas, protege o último administrador elegível e revoga sessões após a troca de cargo.
 
 </details>
 
@@ -216,11 +216,12 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `admin/`
         - [accounts.rs](../../services/backend/src/features/enrollment/admin/accounts.rs) — Cadastra e altera a disponibilidade de contas com sessão editorial e auditoria.
         - [mod.rs](../../services/backend/src/features/enrollment/admin/mod.rs) — Registra rotas de política e gestão de contas.
-        - [policies.rs](../../services/backend/src/features/enrollment/admin/policies.rs) — Valida alterações de acesso e exige entrega configurada antes de ativar a confirmação.
+        - [policies.rs](../../services/backend/src/features/enrollment/admin/policies.rs) — Exige um administrador elegível para restringir o acervo e valida o transporte antes de ativar a confirmação.
         - [read.rs](../../services/backend/src/features/enrollment/admin/read.rs) — Lista contas e projeta os campos administrativos sem credenciais.
+        - [roles.rs](../../services/backend/src/features/enrollment/admin/roles.rs) — Valida cargos e alterações parciais nas contas geridas pelo administrador.
       - `delivery/`
         - [email.rs](../../services/backend/src/features/enrollment/delivery/email.rs) — Valida remetente e domínio e envia o link de confirmação pelo binding de e-mail do Worker.
-        - [mod.rs](../../services/backend/src/features/enrollment/delivery/mod.rs) — Despacha o envio após a resposta pública e controla falhas de entrega sem registrar endereços.
+        - [mod.rs](../../services/backend/src/features/enrollment/delivery/mod.rs) — Bloqueia a criação se a política exigir confirmação e faltar configuração. Falhas de entrega preservam a conta pendente para reenvio.
         - [token.rs](../../services/backend/src/features/enrollment/delivery/token.rs) — Emite códigos aleatórios, conserva apenas o hash e confere permissões antes de preparar o envio.
       - `public/`
         - [accounts.rs](../../services/backend/src/features/enrollment/public/accounts.rs) — Confere origem, política e limites antes de aceitar cadastro sem expor contas existentes.
@@ -332,6 +333,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - `enrollment/`
       - [mod.rs](../../services/backend/tests/database/enrollment/mod.rs) — Registra os testes de persistência das contas.
       - [records.rs](../../services/backend/tests/database/enrollment/records.rs) — Confere o consumo de códigos e a revogação de sessões ao desabilitar uma conta.
+      - [roles.rs](../../services/backend/tests/database/enrollment/roles.rs) — Confere o cargo padrão, a revogação de sessões e a proteção concorrente do último administrador e elegibilidade por e-mail.
     - `catalog/`
       - [editions.rs](../../services/backend/tests/database/catalog/editions.rs) — Testa filtros por banca compartilhada e o vínculo entre prova-base e caderno complementar.
       - [members.rs](../../services/backend/tests/database/catalog/members.rs) — Confere que cada ocorrência de questão conserva número e gabarito específicos de seu caderno.

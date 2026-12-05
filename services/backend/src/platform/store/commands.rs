@@ -32,6 +32,14 @@ impl Db {
         if let Err(err) = self.0.batch(statements).await {
             let reason = err.to_string().to_ascii_lowercase();
 
+            if reason.contains("last_admin") {
+                return Err(Failure(
+                    409,
+                    "LAST_ADMIN",
+                    "Mantenha pelo menos um administrador ativo.",
+                ));
+            }
+
             if ["constraint", "malformed json"]
                 .iter()
                 .any(|s| reason.contains(s))

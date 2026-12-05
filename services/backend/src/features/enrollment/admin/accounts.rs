@@ -6,14 +6,14 @@ use axum::response::Response;
 use serde_json::json;
 use worker::{Context, Env};
 
-use crate::features::account::{authorize, signin::password};
-use crate::features::student::policy::email;
+use crate::features::account::{authorize_admin, signin::password};
+use crate::features::student::policy::{email, settings};
 use crate::platform::{crypto::random, store::Db};
 use crate::transport::request::{field, identifier, json_body};
-use crate::transport::response::{Failure, Result, reply};
+use crate::transport::response::{Result, reply};
 
 use super::super::delivery;
-use super::read::get;
+use super::{read::get, roles};
 
 #[worker::send]
 pub(super) async fn create(
@@ -22,20 +22,33 @@ pub(super) async fn create(
     req: Request,
 ) -> Result<Response> {
     let db = Db::open(&env)?;
-    let admin = authorize(&db, &req, &env).await?;
+    let admin = authorize_admin(&db, &req, &env).await?;
+    let ready = delivery::readiness(&env, &settings(&db).await?)?;
     let data = json_body(req, 4096).await?;
     let address = email(&data)?;
+    let role = roles::create(&data)?;
     let password = password::encode(field(&data, "password", 512)?)?;
     let id = random(16);
 
-    db.commit(vec![
+    let result = db
+        .commit(vec![
+        db.guard(
+            "SELECT 1 FROM student_settings WHERE id=1
+             AND (email_verification_required=0 OR ?=1)",
+            &[json!(ready)],
+        )?,
         admin.audit(&db, "create", "student_users", &id)?,
         db.sql(
-            "INSERT INTO student_users(id,email,password_hash) VALUES(?,?,?)",
-            &[json!(id), json!(address), json!(password)],
+            "INSERT INTO student_users(id,email,password_hash,role) VALUES(?,?,?,?)",
+            &[json!(id), json!(address), json!(password), json!(role)],
         )?,
     ])
-    .await?;
+        .await;
+
+    if result.as_ref().is_err_and(|failure| failure.0 == 409) && !ready {
+        delivery::readiness(&env, &settings(&db).await?)?;
+    }
+    result?;
 
     let result = get(&db, &id).await?;
     delivery::queue(
@@ -56,16 +69,20 @@ pub(super) async fn toggle(
     req: Request,
 ) -> Result<Response> {
     let db = Db::open(&env)?;
-    let admin = authorize(&db, &req, &env).await?;
+    let admin = authorize_admin(&db, &req, &env).await?;
     identifier(&id)?;
     let data = json_body(req, 4096).await?;
-    let disabled = data["disabled"].as_bool().ok_or_else(Failure::input)?;
+    let [disabled, role] = roles::patch(&data)?;
     get(&db, &id).await?;
 
-    let args = [json!(id), json!(disabled)];
+    let args = [json!(id), disabled, role];
     db.commit(vec![
         admin.audit(&db, "update", "student_users", &id)?,
-        db.sql("UPDATE student_users SET disabled=?2 WHERE id=?1", &args)?,
+        db.sql(
+            "UPDATE student_users
+             SET disabled=coalesce(?2,disabled),role=coalesce(?3,role) WHERE id=?1",
+            &args,
+        )?,
     ])
     .await?;
 

@@ -24,7 +24,8 @@ pub(super) async fn register(
     origin::require(&req, &env)?;
     let db = Db::open(&env)?;
 
-    if settings(&db).await?["registrationOpen"] != true {
+    let policy = settings(&db).await?;
+    if policy["registrationOpen"] != true {
         return Err(Failure(
             403,
             "REGISTRATION_CLOSED",
@@ -32,8 +33,13 @@ pub(super) async fn register(
         ));
     }
 
+    let ready = delivery::readiness(&env, &policy)?;
     let headers = req.headers().clone();
     let data = json_body(req, 4096).await?;
+    if data.get("role").is_some() {
+        return Err(Failure::input());
+    }
+
     let address = email(&data)?;
     limit(&db, &headers, "register", &address).await?;
 
@@ -41,13 +47,18 @@ pub(super) async fn register(
     let id = random(16);
     let created = db
         .one(
-            "INSERT INTO student_users(id,email,password_hash)
-        SELECT ?,?,? WHERE EXISTS (
-            SELECT 1 FROM student_settings WHERE id=1 AND registration_open=1
-        ) ON CONFLICT(email) DO NOTHING RETURNING id",
-            &[json!(id), json!(address), json!(password)],
+            "INSERT INTO student_users(id,email,password_hash,role)
+        SELECT ?1,?2,?3,'student' FROM student_settings
+         WHERE id=1 AND registration_open=1
+           AND (email_verification_required=0 OR ?4=1)
+         ON CONFLICT(email) DO NOTHING RETURNING id",
+            &[json!(id), json!(address), json!(password), json!(ready)],
         )
         .await?;
+
+    if created.is_none() && !ready {
+        delivery::readiness(&env, &settings(&db).await?)?;
+    }
 
     delivery::queue(
         context.map(|Extension(value)| value),

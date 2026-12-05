@@ -3,18 +3,18 @@ use axum::response::Response;
 use serde_json::{Value, json};
 use worker::Env;
 
-use crate::features::account::authorize;
+use crate::features::account::authorize_admin;
 use crate::platform::store::Db;
 use crate::transport::request::{page, query};
 use crate::transport::response::{Failure, Result, reply};
 
-const FIELDS: &str = "id,email,email_verified AS emailVerified,disabled,
+const FIELDS: &str = "id,email,email_verified AS emailVerified,disabled,role,
     created_at AS createdAt";
 
 #[worker::send]
 pub(super) async fn list(State(env): State<Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
-    authorize(&db, &req, &env).await?;
+    authorize_admin(&db, &req, &env).await?;
     let page_no = page(req.uri(), "page", 1, 10_000)?;
     let size = page(req.uri(), "pageSize", 25, 100)?;
     let search = query(req.uri(), "search").unwrap_or_default();
