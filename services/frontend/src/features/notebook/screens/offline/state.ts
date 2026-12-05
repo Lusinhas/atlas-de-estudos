@@ -22,6 +22,7 @@ export function size(bytes: number) {
 export function useDownloads(choices: Choice[]) {
   const [id, setId] = useState(choices[0]?.id ?? "");
   const [preview, setPreview] = useState<Packet>();
+  const [pending, setPending] = useState("");
   const saved = useLoad(downloads, []);
   const task = useTask();
   const cached = useCached(saved.value);
@@ -48,6 +49,13 @@ export function useDownloads(choices: Choice[]) {
       setPreview(undefined);
     }
   };
+
+  async function download() {
+    setPending(preview ? "Baixando…" : "Calculando…");
+    await task.run(preview ? confirm : consult, preview ? "Conjunto baixado." : "");
+    setPending("");
+  }
+
   const assets = preview ? media(preview) : [];
 
   return {
@@ -58,8 +66,8 @@ export function useDownloads(choices: Choice[]) {
     setPreview,
     saved,
     task,
-    consult,
-    confirm,
+    download,
+    pending,
     assets,
   };
 }

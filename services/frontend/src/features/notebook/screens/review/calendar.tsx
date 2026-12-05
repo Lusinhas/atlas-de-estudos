@@ -5,8 +5,9 @@ import { Notice, useLoad } from "~/features/notebook/screens/shared";
 import { ButtonLink } from "~/ui/elements";
 
 export function Calendar() {
-  const { value, error } = useLoad(entries, []);
-  const [queried, setQueried] = useState(false);
+  const { value, error, refresh } = useLoad(entries, []);
+  const [status, setStatus] = useState<"ready" | "pending" | "done">("ready");
+  const queried = status === "done";
   const live = value.filter((row) => !row.deletedAt);
   const plans = live.filter(
     (row) => row.collection === "setting" && Array.isArray(row.value.steps),
@@ -17,6 +18,13 @@ export function Calendar() {
   const due = steps
     .filter((step) => Date.parse(step.due) <= Date.now() && !answer(step.id))
     .slice(0, 3);
+
+  async function consult() {
+    setStatus("pending");
+    await refresh();
+    setStatus("done");
+  }
+
   return (
     <>
       <section className="panel" aria-label="Praticar o que está na hora">
@@ -29,9 +37,13 @@ export function Calendar() {
         <button
           type="button"
           className="button primary"
-          onClick={() => setQueried(true)}
+          disabled={status === "pending"}
+          aria-busy={status === "pending"}
+          onClick={consult}
         >
-          Consultar revisões de hoje
+          {status === "pending"
+            ? "Consultando revisões…"
+            : "Consultar revisões de hoje"}
         </button>
         {queried && due.length > 0 && (
           <ul>

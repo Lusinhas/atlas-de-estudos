@@ -13,8 +13,8 @@ export function Offline({ choices }: { choices: Choice[] }) {
     setPreview,
     saved,
     task,
-    consult,
-    confirm,
+    download,
+    pending,
     assets,
   } = useDownloads(choices);
 
@@ -85,11 +85,10 @@ export function Offline({ choices }: { choices: Choice[] }) {
             type="button"
             className="button primary"
             disabled={!id || task.busy}
-            onClick={() =>
-              task.run(preview ? confirm : consult, preview ? "Conjunto baixado." : "")
-            }
+            aria-busy={!!pending}
+            onClick={download}
           >
-            {preview ? "Confirmar download" : "Consultar tamanho"}
+            {pending || (preview ? "Confirmar download" : "Consultar tamanho")}
           </button>
         </section>
       </div>
