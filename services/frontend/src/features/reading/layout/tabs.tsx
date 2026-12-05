@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useId, useRef } from "react";
 import type { Reading } from "~/features/reading/publication";
 import { Icon } from "~/ui/elements";
 import { Contents } from "./contents";
@@ -26,6 +26,7 @@ interface Props {
 }
 
 export function Tabs(p: Props) {
+  const lockDescription = useId();
   const rail = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const container = rail.current;
@@ -57,6 +58,9 @@ export function Tabs(p: Props) {
             key={key}
             data-mode={key}
             aria-current={key === p.mode ? "page" : undefined}
+            aria-describedby={
+              key === "rapida" && p.locked ? lockDescription : undefined
+            }
             href={modeLink(p.path, key as Mode)}
             onClick={(event) => {
               if (
@@ -73,15 +77,16 @@ export function Tabs(p: Props) {
               p.change(key as Mode);
             }}
           >
-            {key === "rapida" && p.locked && (
-              <span aria-hidden="true">
-                <Icon name="lock" size={12} /> 
-              </span>
-            )}
+            {key === "rapida" && p.locked && <Icon name="lock" size={16} />}
             {text}
           </a>
         ))}
       </div>
+      {p.locked && (
+        <span id={lockDescription} hidden>
+          Disponível após concluir a leitura e passar na verificação.
+        </span>
+      )}
       {p.mode !== "rapida" && (
         <div className="st-options">
           <Contents data={p.data} mode={p.mode} />

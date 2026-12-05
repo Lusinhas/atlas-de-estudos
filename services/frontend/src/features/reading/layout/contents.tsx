@@ -1,4 +1,4 @@
-import { useId, useMemo, useRef } from "react";
+import { useEffect, useId, useMemo, useRef } from "react";
 import { prompts } from "~/features/reading/actions/prompts";
 import { partition } from "~/features/reading/content/chapters";
 import { availableExamples } from "~/features/reading/examples";
@@ -77,20 +77,50 @@ export function Contents({ data, mode }: { data: Reading; mode: Mode }) {
 
   const links = useMemo(() => entries(data, mode), [data, mode]);
 
-  function position() {
-    const bounds = trigger.current?.getBoundingClientRect();
+  useEffect(() => {
     const panel = menu.current;
+    const button = trigger.current;
 
-    if (bounds && panel) {
-      const width = Math.min(384, innerWidth - 48);
-      panel.style.left = `${Math.min(bounds.left, innerWidth - width - 12)}px`;
-      panel.style.top = `${bounds.bottom + 6}px`;
+    if (!panel || !button) {
+      return;
     }
-  }
+
+    const position = () => {
+      const bounds = button.getBoundingClientRect();
+      const width = Math.min(384, innerWidth - 48);
+      const below = innerHeight - bounds.bottom - 18;
+      const above = bounds.top - 18;
+      const upward = below < 160 && above > below;
+
+      panel.style.left = `${Math.max(12, Math.min(bounds.left, innerWidth - width - 12))}px`;
+      panel.style.top = upward ? "auto" : `${bounds.bottom + 6}px`;
+      panel.style.bottom = upward ? `${innerHeight - bounds.top + 6}px` : "auto";
+      panel.style.setProperty(
+        "--contents-space",
+        `${Math.max(0, upward ? above : below)}px`,
+      );
+    };
+
+    const follow = () => {
+      if (panel.matches(":popover-open")) {
+        position();
+      }
+    };
+
+    panel.addEventListener("beforetoggle", position);
+    window.addEventListener("resize", follow);
+    window.addEventListener("scroll", follow, { passive: true });
+
+    return () => {
+      panel.removeEventListener("beforetoggle", position);
+      window.removeEventListener("resize", follow);
+      window.removeEventListener("scroll", follow);
+    };
+  }, []);
 
   return (
     <>
-      <button type="button" ref={trigger} popoverTarget={id} onClick={position}>
+      <button type="button" ref={trigger} popoverTarget={id}>
         <Icon name="exam" size={14} />
         Sumário
       </button>

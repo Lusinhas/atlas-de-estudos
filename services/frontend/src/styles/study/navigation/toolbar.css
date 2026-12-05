@@ -96,3 +96,9 @@
     font-size: 13.76px;
   }
 }
+.st-modes a[data-mode="rapida"] {
+  gap: 5.76px;
+}
+.st-modes a[data-mode="rapida"] svg {
+  flex: none;
+}

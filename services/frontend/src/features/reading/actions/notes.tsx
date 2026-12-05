@@ -1,7 +1,7 @@
+import { Save } from "lucide-react";
 import { useEffect, useState } from "react";
 import { getNote, saveNote } from "~/features/notebook/local";
 import { Panel } from "~/features/reading/materials";
-import { Icon } from "~/ui/elements";
 
 interface Props {
   id: string;
@@ -14,6 +14,7 @@ export function Notes({ id, title, url, exercise }: Props) {
   const kind = exercise ? "exercise" : "lesson";
   const [draft, setDraft] = useState<string | null>(null);
   const [message, setMessage] = useState("");
+  const [busy, setBusy] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -36,35 +37,49 @@ export function Notes({ id, title, url, exercise }: Props) {
   }, [id, kind]);
 
   async function save() {
-    if (draft === null) {
+    if (draft === null || busy) {
       return;
     }
+
+    setBusy(true);
 
     try {
       await saveNote(kind, id, draft, title, url);
       setMessage(exercise ? "Resposta salva." : "Anotação salva.");
     } catch {
       setMessage("Não foi possível salvar. Tente novamente.");
+    } finally {
+      setBusy(false);
     }
   }
 
   const form = (
-    <div className="st-notes">
+    <div className={exercise ? "st-notes" : "st-notes st-lesson-note"} aria-busy={busy}>
       <label>
-        {exercise ? "Sua resposta" : "Sua anotação"}
+        {exercise && "Sua resposta"}
         <textarea
           value={draft ?? ""}
-          readOnly={draft === null}
+          readOnly={draft === null || busy}
+          aria-label={exercise ? undefined : "Sua anotação"}
           onChange={(e) => {
             setDraft(e.target.value);
             setMessage("");
           }}
-          placeholder={exercise ? "Escreva seu raciocínio." : "Escreva sua anotação."}
+          placeholder={
+            exercise
+              ? "Escreva seu raciocínio."
+              : "Registre uma ideia ou dúvida desta aula."
+          }
         />
       </label>
-      <button type="button" className="st-btn" disabled={!draft?.trim()} onClick={save}>
-        <Icon name="note" size={14} />
-        {exercise ? "Salvar resposta" : "Salvar anotação"}
+      <button
+        type="button"
+        className="st-btn"
+        disabled={!draft?.trim() || busy}
+        onClick={save}
+      >
+        <Save size={16} aria-hidden="true" />
+        {busy ? "Salvando…" : exercise ? "Salvar resposta" : "Salvar anotação"}
       </button>
       <span role="status">{message}</span>
     </div>
@@ -73,7 +88,7 @@ export function Notes({ id, title, url, exercise }: Props) {
   return exercise ? (
     form
   ) : (
-    <Panel title="Minhas anotações" icon="note">
+    <Panel title="Minhas anotações" icon="edit">
       {form}
     </Panel>
   );

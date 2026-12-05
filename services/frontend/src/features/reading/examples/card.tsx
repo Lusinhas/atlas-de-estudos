@@ -1,9 +1,11 @@
-import { Compass } from "lucide-react";
+import { Check, Compass } from "lucide-react";
+import { useId } from "react";
 import type { Example } from "~/features/reading/publication";
 import { RichText } from "~/ui/content";
 import { Icon } from "~/ui/elements";
 
 export function ExampleCard({ example }: { example: Example }) {
+  const answer = useId();
   const source = example.questionId
     ? `/questoes/${example.questionId}`
     : example.sourceUrl;
@@ -54,9 +56,24 @@ export function ExampleCard({ example }: { example: Example }) {
           <span>Recolher resolução</span>
           <Icon name="down" size={16} />
         </summary>
-        <RichText value={[{ type: "list", items: example.steps, ordered: true }]} />
-        <h3>Resposta</h3>
-        <RichText value={example.answer} />
+        <div className="st-reasoning">
+          <ol className="st-steps">
+            {example.steps.map((step, index) => (
+              <li key={step}>
+                <span className="st-step-number" aria-hidden="true">
+                  {index + 1}
+                </span>
+                <RichText value={step} />
+              </li>
+            ))}
+          </ol>
+          <section className="st-answer" aria-labelledby={answer}>
+            <h3 id={answer}>
+              <Check aria-hidden="true" size={17} /> Resposta
+            </h3>
+            <RichText value={example.answer} />
+          </section>
+        </div>
       </details>
     </div>
   );

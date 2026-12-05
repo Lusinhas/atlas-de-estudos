@@ -64,7 +64,12 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
           {mode !== "rapida" && (
             <>
               <Sources data={data} />
-              <Notes id={lesson.slug} title={lesson.title} url={path} />
+              <Notes
+                key={lesson.slug}
+                id={lesson.slug}
+                title={lesson.title}
+                url={path}
+              />
               <div className="st-lessonactions">
                 <button
                   type="button"

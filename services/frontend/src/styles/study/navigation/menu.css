@@ -33,7 +33,7 @@
   margin: 0;
   inset: auto;
   width: min(384px, calc(100vw - 48px));
-  max-height: min(432px, 65vh);
+  max-height: min(432px, 65vh, var(--contents-space, 65vh));
   overflow-y: auto;
   overscroll-behavior: contain;
   background: white;
@@ -78,5 +78,26 @@
     padding-left: 0;
     margin: 0;
     border: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .st-contents {
+    opacity: 0;
+    transform: translateY(-5px);
+    transition:
+      opacity 150ms ease,
+      transform 150ms ease,
+      overlay 150ms allow-discrete,
+      display 150ms allow-discrete;
+  }
+  .st-contents:popover-open {
+    opacity: 1;
+    transform: none;
+  }
+  @starting-style {
+    .st-contents:popover-open {
+      opacity: 0;
+      transform: translateY(-5px);
+    }
   }
 }

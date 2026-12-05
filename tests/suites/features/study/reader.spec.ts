@@ -9,6 +9,10 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
     page.getByRole("heading", { name: "Liberar a Aula rápida" }),
   ).toBeVisible();
   const tabs = page.getByRole("navigation", { name: "Abas da aula" });
+  const quick = tabs.getByRole("link", { name: "Aula rápida" });
+  await expect(quick).toHaveAccessibleDescription(
+    "Disponível após concluir a leitura e passar na verificação.",
+  );
   await tabs.getByRole("link", { name: "Teoria" }).click();
   await page.getByRole("button", { name: "Marcar aula como concluída" }).click();
   await tabs.getByRole("link", { name: "Exercícios" }).click();
@@ -21,10 +25,50 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
 
   await page.getByRole("button", { name: "Corrigir respostas" }).click();
   await expect(page.getByText("Correta", { exact: true })).toHaveCount(3);
-  await tabs.getByRole("link", { name: "Aula rápida" }).click();
+  await quick.click();
   await page.reload();
 
   await expect(
     page.getByRole("heading", { name: "Aula rápida", exact: true }),
   ).toBeVisible();
+  await expect(quick).not.toHaveAttribute("aria-describedby");
+});
+
+test("o leitor mantém a resolução, os atalhos do sumário e as anotações locais", async ({
+  page,
+}) => {
+  await page.goto(routes.exemplos);
+  const summary = page.getByText("Ver resolução e resposta", { exact: true });
+  await summary.click();
+  await expect(page.getByText("Multiplique pela escala.", { exact: true })).toBeVisible();
+  const answer = page.getByRole("region", { name: "Resposta" });
+  await expect(answer.getByText("Dez metros.", { exact: true })).toBeVisible();
+  await page.getByText("Recolher resolução", { exact: true }).click();
+  await expect(answer).not.toBeVisible();
+
+  await page.goto(routes.leitura);
+  const trigger = page.getByRole("button", { name: "Sumário" });
+  const contents = page.getByRole("navigation", { name: "Sumário da aula" });
+  await trigger.focus();
+  await page.keyboard.press("Enter");
+  await expect(contents).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(contents).not.toBeVisible();
+  await expect(trigger).toBeFocused();
+  await trigger.click();
+  const first = contents.getByRole("link").first();
+  const anchor = await first.getAttribute("href");
+  await first.click();
+  await expect(page).toHaveURL(new RegExp(`${anchor}$`));
+  await expect(contents).not.toBeVisible();
+
+  const notes = page.locator("summary").filter({ hasText: "Minhas anotações" });
+  const draft = page.getByRole("textbox", { name: "Sua anotação" });
+  await notes.click();
+  await draft.fill("Rever a razão entre centímetros e metros.");
+  await page.getByRole("button", { name: "Salvar anotação" }).click();
+  await expect(page.getByText("Anotação salva.", { exact: true })).toBeVisible();
+  await page.reload();
+  await notes.click();
+  await expect(draft).toHaveValue("Rever a razão entre centímetros e metros.");
 });
