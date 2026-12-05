@@ -23,14 +23,18 @@ As migrações criam as tabelas e as projeções públicas no D1. As questões e
 
 | Endpoint | Contrato |
 | --- | --- |
-| `GET /api/saude` | Disponibilidade da API e de seus bindings |
-| `GET /api/catalogo` | Instituições, assuntos, anos e contagens do acervo |
-| `GET /api/aulas`, `/api/questoes`, `/api/provas`, `/api/redacoes` | Listagens paginadas com filtros e leitura dos itens publicados |
-| `GET /api/simulados` | Sorteio de até 60 questões objetivas elegíveis, com filtros opcionais `banca`, `disciplina` e `quantidade`. Retorna as referências e suas revisões. |
-| `GET /api/simulados/:id` | Enunciado, contexto, alternativas e arquivos necessários à leitura |
-| `POST /api/simulados` | Recebe IDs, revisões e alternativas. Cada resultado identifica acerto, erro, omissão ou alteração editorial. |
+| `GET /api/health` | Disponibilidade da API e de seus bindings |
+| `GET /api/catalog` | Instituições, assuntos, anos e contagens do acervo |
+| `GET /api/lessons`, `/api/questions`, `/api/exams`, `/api/essays` | Listagens paginadas com filtros e leitura dos itens publicados |
+| `GET /api/simulations` | Sorteio de até 60 questões objetivas elegíveis, com filtros opcionais `institution`, `subject` e `count`. Retorna as referências e suas revisões. |
+| `GET /api/simulations/:id` | Enunciado, contexto, alternativas e arquivos necessários à leitura |
+| `POST /api/simulations` | Recebe IDs, revisões e alternativas. Cada resultado identifica acerto, erro, omissão ou alteração editorial. |
 | `PATCH /api/admin/questions/:id/hints` | Atualiza até duas pistas editoriais de uma questão com autenticação e proteção CSRF. |
 | `GET /api/offline` e `/api/offline/:id` | Seleção de aulas elegíveis e seus pacotes de estudo com questões conferidas. |
+
+Rotas, parâmetros e nomes de campos da API usam inglês. O corpo de `POST /api/simulations` usa `answers`, com `id`, `revision` e `choice` por questão. Para uma questão omitida, envie `choice: null`. Em `POST /api/assessments/:id`, a revisão da aferição vai em `version` e cada item de `answers` contém `id` e `choice`. As rotas de página continuam em português, por exemplo, `/questoes` consulta `/api/questions`. Aplicações que consumiam os antigos caminhos precisam usar os novos.
+
+A área privada usa `/api/vaults` para criar o cofre, `/api/vaults/devices` para vincular aparelhos e `/api/sync/push` e `/api/sync/pull` para as alterações cifradas. Uma gravação usa os campos `vaultId`, `deviceId` e `records`. As coleções públicas aceitam paginação em `page` e `pageSize`. [Catálogo e avaliações](services/api/src/platform/routes) · [Rotas de edição, estudo e sincronização](services/api/src/platform/http/routes.rs)
 
 O Worker web pode buscar até quatro recursos públicos durante a renderização de uma página de catálogo. Os dados da primeira resposta são reaproveitados na hidratação. O limite de 512 KiB por recurso e o prazo de três segundos preservam a navegação quando a API demora. Os arquivos de build com hash têm cache imutável.
 
