@@ -1,6 +1,7 @@
 import { Button } from "../../../ui/styles";
 import { ErrorCause } from "../../personal";
 import {
+  apiSearch,
   entries,
   firstText,
   identifier,
@@ -8,7 +9,6 @@ import {
   type RecordData,
   route,
   useResource,
-  withSearch,
 } from "../data";
 
 export function Review({
@@ -30,7 +30,7 @@ export function Review({
     identifier(question.subjectId),
   );
   const query = new URLSearchParams({ assuntos: subjectId });
-  const source = useResource(subjectId ? withSearch("/questoes", query) : "");
+  const source = useResource(subjectId ? apiSearch("/questions", query) : "");
   const candidate = entries(source.data?.items).find(
     (row) => identifier(row.id) !== id && route("question", row),
   );

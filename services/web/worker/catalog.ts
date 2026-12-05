@@ -1,7 +1,20 @@
 import type { InitialCatalog } from "../src/features/study/initial";
 
-const resource =
-  /^\/(aulas|cursos|questoes|provas|redacoes|treinos|busca|catalogo|instituicoes|estrategias|modelos|repertorios)(?:[/?]|$)/;
+const resources = new Set([
+  "lessons",
+  "courses",
+  "questions",
+  "exams",
+  "essays",
+  "training",
+  "search",
+  "catalog",
+  "institutions",
+  "strategies",
+  "models",
+  "repertoires",
+  "essay-library",
+]);
 const maxBytes = 512 * 1024;
 
 export async function prefetch(
@@ -14,7 +27,15 @@ export async function prefetch(
   const initial = render({
     ...state,
     collect(path) {
-      if (path.length <= 4096 && endpoints.size < 4 && resource.test(path)) {
+      const [root, resource] = path.split(/[/?]/, 2);
+
+      if (
+        root === "" &&
+        path.startsWith("/") &&
+        path.length <= 4096 &&
+        endpoints.size < 4 &&
+        resources.has(resource ?? "")
+      ) {
         endpoints.add(path);
       }
     },

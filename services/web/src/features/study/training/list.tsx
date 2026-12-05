@@ -3,7 +3,7 @@ import { entries, useResource } from "../data";
 import { Results, Status } from "../ui";
 
 export function Tracks() {
-  const source = useResource("/treinos");
+  const source = useResource("/training");
   const items = entries(source.data?.items);
 
   return (

@@ -27,8 +27,8 @@ type Entry = {
 type Results = Record<"lessons" | "strategies" | "questions" | "essays", Entry[]>;
 
 export async function searchMatches(query: string, signal: AbortSignal) {
-  const params = new URLSearchParams({ busca: query, limite: "3" });
-  const response = await fetch(`/api/busca?${params}`, { signal });
+  const params = new URLSearchParams({ search: query, limit: "3" });
+  const response = await fetch(`/api/search?${params}`, { signal });
 
   if (!response.ok) {
     throw new Error("Não foi possível consultar as sugestões.");

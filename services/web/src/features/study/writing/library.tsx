@@ -1,6 +1,6 @@
 import { Link, useSearchParams } from "react-router";
 import { Page, Section } from "../../../ui/styles";
-import { entries, integer, object, useResource, withSearch } from "../data";
+import { apiSearch, entries, integer, object, useResource } from "../data";
 import { Filters, Pagination, Results, Status } from "../ui";
 
 export type Shelf = "essay" | "model" | "reference";
@@ -9,7 +9,7 @@ const shelves = {
   essay: {
     label: "Propostas",
     href: "/redacoes",
-    api: "/redacoes",
+    api: "/essays",
     count: "prompts",
     title: "Oficina de redação",
     section: "Propostas para escrever",
@@ -21,7 +21,7 @@ const shelves = {
   model: {
     label: "Modelos",
     href: "/redacoes/modelos",
-    api: "/modelos",
+    api: "/models",
     count: "models",
     title: "Modelos de redação",
     section: "Textos comentados",
@@ -32,7 +32,7 @@ const shelves = {
   reference: {
     label: "Repertórios",
     href: "/redacoes/repertorios",
-    api: "/repertorios",
+    api: "/repertoires",
     count: "repertoires",
     title: "Repertórios de redação",
     section: "Referências para argumentar",
@@ -44,8 +44,8 @@ const shelves = {
 export function Writing({ shelf = "essay" }: { shelf?: Shelf }) {
   const [params] = useSearchParams();
   const current = shelves[shelf];
-  const resource = useResource(withSearch(current.api, params));
-  const library = useResource("/biblioteca-redacoes");
+  const resource = useResource(apiSearch(current.api, params));
+  const library = useResource("/essay-library");
   const data = resource.data ?? {};
   const items = entries(data.items);
   const counts = object(library.data?.counts);

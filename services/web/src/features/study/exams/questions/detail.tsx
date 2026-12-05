@@ -16,7 +16,7 @@ import { Hints } from "./hints";
 
 export function Question() {
   const { question = "" } = useParams();
-  const source = useResource(`/questoes/${segment(question)}`);
+  const source = useResource(`/questions/${segment(question)}`);
   const data = source.data ?? {};
   const current = unwrapped(data, "question");
   const title = firstText(

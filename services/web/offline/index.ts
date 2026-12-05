@@ -1,6 +1,13 @@
 import { mediaPath } from "../src/features/offline/data/packet/media";
 import { savedMedia } from "../src/features/offline/data/storage/database";
-import { cacheName, installShell, logo, prefix, shell, shellResponse } from "./shell";
+import {
+  cacheName,
+  installShell,
+  prefix,
+  shell,
+  shellAsset,
+  shellResponse,
+} from "./shell";
 
 const worker = globalThis as unknown as ServiceWorkerGlobalScope;
 
@@ -24,7 +31,7 @@ worker.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (url.pathname === logo || url.pathname.startsWith("/assets/")) {
+  if (shellAsset(url.pathname)) {
     event.respondWith(shellResponse(request, url.pathname));
     return;
   }

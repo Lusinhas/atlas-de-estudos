@@ -1,6 +1,6 @@
 import { useSearchParams } from "react-router";
 import { Page, Section } from "../../../ui/styles";
-import { type Collection, entries, useResource, withSearch } from "../data";
+import { apiSearch, type Collection, entries, useResource } from "../data";
 import { Filters, Results, Status } from "../ui";
 
 const groups = [
@@ -13,7 +13,7 @@ const groups = [
 export function Search() {
   const [params] = useSearchParams();
   const query = params.get("busca")?.trim() ?? "";
-  const source = useResource(query ? withSearch("/busca", params) : "");
+  const source = useResource(query ? apiSearch("/search", params) : "");
   const results = groups.map((group) => ({
     ...group,
     items: entries(source.data?.[group.key]),

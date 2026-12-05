@@ -1,11 +1,11 @@
 import { useSearchParams } from "react-router";
 import { Page, Section } from "../../../../ui/styles";
-import { entries, integer, object, useResource, withSearch } from "../../data";
+import { apiSearch, entries, integer, object, useResource } from "../../data";
 import { areas, Filters, options, Pagination, Results, Status } from "../../ui";
 
 export function Questions() {
   const [params] = useSearchParams();
-  const source = useResource(withSearch("/questoes", params));
+  const source = useResource(apiSearch("/questions", params));
   const data = source.data ?? {};
   const facets = object(data.facets);
   const items = entries(data.items);

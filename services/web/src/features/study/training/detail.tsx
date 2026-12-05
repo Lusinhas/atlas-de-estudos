@@ -6,7 +6,7 @@ import { Activity } from "./activity";
 
 export function Track() {
   const { track = "" } = useParams();
-  const source = useResource(`/treinos/${segment(track)}`);
+  const source = useResource(`/training/${segment(track)}`);
   const current = object(source.data?.track);
   const stages = entries(source.data?.stages);
 

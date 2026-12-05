@@ -17,8 +17,8 @@ export function RelatedQuestion({ entry }: { entry: Mistake }) {
     setNote("");
 
     try {
-      const params = new URLSearchParams({ assuntos: entry.subjectId, pageSize: "20" });
-      const response = await fetch(`/api/questoes?${params}`);
+      const params = new URLSearchParams({ subjects: entry.subjectId, pageSize: "20" });
+      const response = await fetch(`/api/questions?${params}`);
       if (!response.ok) {
         throw new Error();
       }

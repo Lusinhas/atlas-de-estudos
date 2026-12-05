@@ -1,0 +1,1 @@
+export { apiSearch } from "./translate";

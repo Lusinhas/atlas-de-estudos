@@ -82,8 +82,8 @@ export async function schedule(
 }
 
 async function skills(question?: string): Promise<Skill[]> {
-  const params = question ? `?questao=${encodeURIComponent(question)}` : "";
-  const response = await fetch(`/api/revisoes${params}`);
+  const params = question ? `?questionId=${encodeURIComponent(question)}` : "";
+  const response = await fetch(`/api/reviews${params}`);
 
   if (!response.ok) {
     throw new Error("Não foi possível consultar o catálogo de revisão.");

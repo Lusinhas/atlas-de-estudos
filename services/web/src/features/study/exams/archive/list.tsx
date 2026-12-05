@@ -1,13 +1,13 @@
 import { useSearchParams } from "react-router";
 import { Button, Page, Section } from "../../../../ui/styles";
-import { entries, integer, useResource, withSearch } from "../../data";
+import { apiSearch, entries, integer, useResource } from "../../data";
 import { Filters, Pagination, Results, Status } from "../../ui";
 import { Boards } from "./boards";
 
 export function Exams() {
   const [params] = useSearchParams();
-  const source = useResource(withSearch("/provas", params));
-  const institutions = useResource("/instituicoes");
+  const source = useResource(apiSearch("/exams", params));
+  const institutions = useResource("/institutions");
   const data = source.data ?? {};
   const items = entries(data.items);
 

@@ -5,7 +5,7 @@ import { type PullResponse, type PushResponse, SyncError, type Vault } from "./m
 
 export function createVault(keys: VaultKeys, device: Device) {
   return call<{ vaultId: string; created: boolean; deletedAt: string | null }>(
-    "/api/cofres",
+    "/api/vaults",
     undefined,
     { vaultId: keys.vaultId, authHash: keys.authHash, device },
   );
@@ -13,14 +13,14 @@ export function createVault(keys: VaultKeys, device: Device) {
 
 export function vaultStatus(keys: VaultKeys) {
   return call<Vault>(
-    `/api/cofres/meu?cofreId=${encodeURIComponent(keys.vaultId)}`,
+    `/api/vaults/me?vaultId=${encodeURIComponent(keys.vaultId)}`,
     keys,
   );
 }
 
 export function addDevice(keys: VaultKeys, device: Device) {
   return call<{ device: Device }>(
-    `/api/cofres/aparelhos?cofreId=${encodeURIComponent(keys.vaultId)}`,
+    `/api/vaults/devices?vaultId=${encodeURIComponent(keys.vaultId)}`,
     keys,
     {
       vaultId: keys.vaultId,
@@ -31,7 +31,7 @@ export function addDevice(keys: VaultKeys, device: Device) {
 
 export function push(keys: VaultKeys, deviceId: string, records: WireRecord[]) {
   return call<PushResponse>(
-    `/api/sincronizacao/enviar?cofreId=${encodeURIComponent(keys.vaultId)}`,
+    `/api/sync/push?vaultId=${encodeURIComponent(keys.vaultId)}`,
     keys,
     {
       vaultId: keys.vaultId,
@@ -42,12 +42,12 @@ export function push(keys: VaultKeys, deviceId: string, records: WireRecord[]) {
 }
 
 export function pull(keys: VaultKeys, cursor: string | null) {
-  const query = new URLSearchParams({ cofreId: keys.vaultId, limite: "100" });
+  const query = new URLSearchParams({ vaultId: keys.vaultId, limit: "100" });
   if (cursor !== null) {
     query.set("cursor", cursor);
   }
 
-  return call<PullResponse>(`/api/sincronizacao/receber?${query}`, keys);
+  return call<PullResponse>(`/api/sync/pull?${query}`, keys);
 }
 
 async function call<T>(path: string, keys?: VaultKeys, body?: unknown): Promise<T> {

@@ -4,7 +4,7 @@ import { Status } from "../ui";
 import { Practice } from "./practice";
 
 export function Assessment({ lesson }: { lesson: string }) {
-  const endpoint = lesson ? `/afericoes/${segment(lesson)}` : "";
+  const endpoint = lesson ? `/assessments/${segment(lesson)}` : "";
   const source = useResource(endpoint);
   const version = text(source.data?.version);
   const items = entries(source.data?.items);

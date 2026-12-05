@@ -1,5 +1,6 @@
 export const shell = "/caderno/sem-rede/leitor.html";
 export const logo = "/atlas.svg";
+const fontPath = /\/(?:assets\/[\w.-]+|fonts\/(?:incisa|inter)\/[a-z]+)\.woff2/g;
 export const prefix = "atlas-offline-shell-";
 declare const ATLAS_OFFLINE_VERSION: string;
 export const version =
@@ -27,9 +28,7 @@ export async function installShell() {
     const asset = await publicAsset(url);
 
     if (url.endsWith(".css")) {
-      for (const match of (await asset.clone().text()).matchAll(
-        /\/assets\/[\w.-]+\.woff2/g,
-      )) {
+      for (const match of (await asset.clone().text()).matchAll(fontPath)) {
         fonts.add(match[0]);
       }
     }
@@ -42,6 +41,10 @@ export async function installShell() {
   }
 
   await cache.put(shell, response);
+}
+
+export function shellAsset(path: string) {
+  return path === logo || path.startsWith("/assets/") || path.startsWith("/fonts/");
 }
 
 export async function shellResponse(request: Request, path: string) {

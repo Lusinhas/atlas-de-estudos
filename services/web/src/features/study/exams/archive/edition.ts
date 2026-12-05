@@ -1,12 +1,12 @@
 import { useParams, useSearchParams } from "react-router";
 import {
+  apiSearch,
   entries,
   identifier,
   object,
   segment,
   unwrapped,
   useResource,
-  withSearch,
 } from "../../data";
 
 export function useEdition() {
@@ -19,7 +19,7 @@ export function useEdition() {
     porPagina: "1",
   });
   const matches = useResource(
-    institution && year && !requested ? withSearch("/provas", filters) : "",
+    institution && year && !requested ? apiSearch("/exams", filters) : "",
   );
   const id = requested || identifier(entries(matches.data?.items)[0]?.id);
   const page = new URLSearchParams();
@@ -31,7 +31,7 @@ export function useEdition() {
     }
   }
 
-  const source = useResource(id ? withSearch(`/provas/${segment(id)}`, page) : "");
+  const source = useResource(id ? apiSearch(`/exams/${segment(id)}`, page) : "");
   const data = source.data ?? {};
   const current = unwrapped(data, "exam");
   const found = object(current.institution);

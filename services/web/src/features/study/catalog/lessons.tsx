@@ -1,13 +1,13 @@
 import { useSearchParams } from "react-router";
 import { Page, Section } from "../../../ui/styles";
-import { entries, integer, object, useResource, withSearch } from "../data";
+import { apiSearch, entries, integer, object, useResource } from "../data";
 import { areas, Filters, options, Pagination, Results, Status } from "../ui";
 import { AreaLinks } from "./areas";
 
 export function Lessons({ strategy = false }: { strategy?: boolean }) {
   const [params] = useSearchParams();
-  const endpoint = strategy ? "/estrategias" : "/aulas";
-  const source = useResource(withSearch(endpoint, params));
+  const endpoint = strategy ? "/strategies" : "/lessons";
+  const source = useResource(apiSearch(endpoint, params));
   const data = source.data ?? {};
   const items = entries(data.items);
   const facets = object(data.facets);

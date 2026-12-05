@@ -5,7 +5,7 @@ import { Results, Status } from "../ui";
 
 export function Course() {
   const { course = "" } = useParams();
-  const source = useResource(`/cursos/${segment(course)}`);
+  const source = useResource(`/courses/${segment(course)}`);
   const info = object(source.data?.course);
   const stages = entries(source.data?.stages);
   const complements = entries(source.data?.complements);

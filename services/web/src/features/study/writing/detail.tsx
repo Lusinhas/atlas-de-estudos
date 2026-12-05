@@ -15,19 +15,19 @@ import { WritingMaterial } from "./material";
 
 const details = {
   essay: {
-    api: "/redacoes",
+    api: "/essays",
     key: "essay",
     href: "/redacoes",
     label: "Propostas de redação",
   },
   model: {
-    api: "/modelos",
+    api: "/models",
     key: "model",
     href: "/redacoes/modelos",
     label: "Modelos de redação",
   },
   reference: {
-    api: "/repertorios",
+    api: "/repertoires",
     key: "repertoire",
     href: "/redacoes/repertorios",
     label: "Repertórios de redação",

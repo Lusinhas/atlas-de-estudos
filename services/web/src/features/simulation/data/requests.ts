@@ -17,16 +17,16 @@ async function request<T>(path: string, options?: RequestInit): Promise<T> {
 }
 
 export function catalog(signal: AbortSignal) {
-  return request<Catalog>("/api/catalogo", { signal });
+  return request<Catalog>("/api/catalog", { signal });
 }
 
 export async function draw(options: Options, signal: AbortSignal) {
   const query = new URLSearchParams({
-    banca: options.board,
-    disciplina: options.subject,
-    quantidade: String(options.count),
+    institution: options.board,
+    subject: options.subject,
+    count: String(options.count),
   });
-  const { items } = await request<{ items: Reference[] }>(`/api/simulados?${query}`, {
+  const { items } = await request<{ items: Reference[] }>(`/api/simulations?${query}`, {
     signal,
   });
 
@@ -35,7 +35,7 @@ export async function draw(options: Options, signal: AbortSignal) {
 
 export async function readQuestion(id: string, signal: AbortSignal) {
   try {
-    return await request<Question>(`/api/simulados/${encodeURIComponent(id)}`, {
+    return await request<Question>(`/api/simulations/${encodeURIComponent(id)}`, {
       signal,
     });
   } catch (error) {
@@ -54,7 +54,7 @@ export function grade(paper: Paper, signal: AbortSignal) {
     choice: paper.choices[id] ?? null,
   }));
 
-  return request<Score>("/api/simulados", {
+  return request<Score>("/api/simulations", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ answers }),

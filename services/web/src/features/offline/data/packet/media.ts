@@ -11,19 +11,43 @@ export interface SavedAsset {
   body: Blob;
 }
 
-const prefix = "/api/acervo/";
+const prefix = "/api/assets/";
+const legacyPrefix = "/api/acervo/";
 
 export function mediaPath(value: unknown) {
+  if (typeof value !== "string") {
+    return;
+  }
+
+  const legacy = value.startsWith(legacyPrefix);
+  const base = legacy ? legacyPrefix : prefix;
+  const key = value.slice(base.length);
+
   if (
-    typeof value === "string" &&
-    value.startsWith(prefix) &&
-    value
-      .slice(prefix.length)
+    !value.startsWith(base) ||
+    !key
       .split("/")
       .every((part) => /^[a-zA-Z0-9._-]+$/.test(part) && part !== "." && part !== "..")
   ) {
-    return value;
+    return;
   }
+
+  const canonical = legacy && key.startsWith("midia/") ? `media/${key.slice(6)}` : key;
+
+  return prefix + canonical;
+}
+
+export function storedMediaPaths(value: string) {
+  const canonical = mediaPath(value);
+
+  if (!canonical) {
+    return [];
+  }
+
+  const key = canonical.slice(prefix.length);
+  const prior = key.startsWith("media/") ? `midia/${key.slice(6)}` : key;
+
+  return new Set([canonical, legacyPrefix + prior, legacyPrefix + key]);
 }
 
 export function collectMedia(...documents: unknown[]) {

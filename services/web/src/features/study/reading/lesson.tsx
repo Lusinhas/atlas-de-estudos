@@ -18,7 +18,7 @@ import { Progress } from "./progress";
 export function Lesson({ strategy = false }: { strategy?: boolean }) {
   const { course, lesson = "" } = useParams();
   const { pathname } = useLocation();
-  const prefix = strategy ? "/estrategias" : "/aulas";
+  const prefix = strategy ? "/strategies" : "/lessons";
   const path = course ? `${segment(course)}/${segment(lesson)}` : segment(lesson);
   const source = useResource(`${prefix}/${path}`);
   const data = source.data ?? {};
