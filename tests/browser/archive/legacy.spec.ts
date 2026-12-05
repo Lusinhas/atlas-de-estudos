@@ -15,33 +15,35 @@ function fixture(content: string) {
   };
 }
 
-test("imports a legacy catalog ZIP through the native archive endpoint", async ({
+test("imports full legacy catalog ZIPs and rejects lesson-edit patches", async ({
   page,
 }) => {
   await editorialSession(page);
   await page.goto("/admin/importar");
-  await page.getByLabel("Arquivo do acervo").setInputFiles(fixture(full));
-  const response = page.waitForResponse(
-    (result) =>
-      new URL(result.url()).pathname === "/api/admin/import" &&
-      result.request().method() === "POST",
-  );
+  const input = page.getByLabel("Arquivo do acervo");
+  const submit = page.getByRole("button", { name: "Importar acervo" });
 
-  await page.getByRole("button", { name: "Importar acervo" }).click();
-  expect((await response).status()).toBe(200);
-  const institutions = await page.request.get("/api/institutions");
-  expect((await institutions.json()).items).toEqual(
-    expect.arrayContaining([expect.objectContaining({ slug: "legado-browser" })]),
-  );
-});
+  await test.step("rejects lesson edits before submitting the archive", async () => {
+    await input.setInputFiles(fixture(lessonEdits));
+    await expect(page.getByRole("status")).toHaveText(
+      "Este ZIP contém revisões de aulas de um formato anterior.",
+    );
+    await expect(submit).toBeDisabled();
+  });
 
-test("rejects legacy lesson edits before submitting the archive", async ({ page }) => {
-  await editorialSession(page);
-  await page.goto("/admin/importar");
-  await page.getByLabel("Arquivo do acervo").setInputFiles(fixture(lessonEdits));
+  await test.step("imports a complete package through the native endpoint", async () => {
+    await input.setInputFiles(fixture(full));
+    const response = page.waitForResponse(
+      (result) =>
+        new URL(result.url()).pathname === "/api/admin/import" &&
+        result.request().method() === "POST",
+    );
 
-  await expect(
-    page.getByText("Este ZIP contém revisões de aulas de um formato anterior."),
-  ).toBeVisible();
-  await expect(page.getByRole("button", { name: "Importar acervo" })).toBeDisabled();
+    await submit.click();
+    expect((await response).status()).toBe(200);
+    const institutions = await page.request.get("/api/institutions");
+    expect((await institutions.json()).items).toEqual(
+      expect.arrayContaining([expect.objectContaining({ slug: "legado-browser" })]),
+    );
+  });
 });
