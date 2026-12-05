@@ -6,21 +6,6 @@
   width: min(1224px, calc(100% - 80px));
   margin-inline: auto;
   color: #19275a;
-  padding-block: 24px 16px;
-}
-.practice .pr-breadcrumb {
-  display: flex;
-  gap: 8.8px;
-  align-items: center;
-  font-size: 13.76px;
-  line-height: 16px;
-  color: #47577a;
-  margin: 0 0 20.8px;
-}
-.pr-breadcrumb a {
-  font-weight: 650;
-  color: #152d90;
-  text-decoration: none;
 }
 .pr-section {
   display: flex;

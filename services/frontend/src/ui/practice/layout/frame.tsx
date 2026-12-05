@@ -9,7 +9,7 @@ interface FrameProps {
 export function Frame({ label, back, children }: FrameProps) {
   return (
     <div className="wrap page practice">
-      <nav className="pr-breadcrumb" aria-label="Caminho da página">
+      <nav className="crumb" aria-label="Caminho da página">
         <a href="/">Início</a>
         <span>/</span>
         {back ? <a href={back}>{label}</a> : label}

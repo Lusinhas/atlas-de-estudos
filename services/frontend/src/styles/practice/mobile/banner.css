@@ -7,7 +7,6 @@
 @media (max-width: 680px) {
   .wrap.page.practice {
     --pr-indent: 1.15em;
-    padding-top: 16px;
   }
   .pr-banner {
     flex-direction: column;
