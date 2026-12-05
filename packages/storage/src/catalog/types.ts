@@ -3,6 +3,7 @@ export interface MediaAsset {
   bytes: number;
   sourcePath: string;
   mime: string;
+  location?: string;
 }
 
 interface Metadata {
@@ -18,8 +19,12 @@ interface Metadata {
   storageClass?: string;
 }
 
-interface ObjectBody extends Metadata {
+interface ObjectInfo {
   size: number;
+  checksums?: { readonly sha256?: ArrayBuffer };
+}
+
+export interface ObjectBody extends Metadata, ObjectInfo {
   body: ReadableStream<Uint8Array>;
   arrayBuffer(): Promise<ArrayBuffer>;
 }
@@ -31,12 +36,15 @@ interface Listing {
 }
 
 export interface MediaBinding {
-  head(key: string): Promise<{ size: number } | null>;
+  head(key: string): Promise<ObjectInfo | null>;
   get(key: string): Promise<ObjectBody | null>;
   put(
     key: string,
     body: ReadableStream<Uint8Array> | ArrayBuffer | Uint8Array,
-    metadata: Metadata,
+    metadata: Metadata & {
+      sha256?: ArrayBuffer;
+      onlyIf?: { etagDoesNotMatch: string };
+    },
   ): Promise<{ size: number } | null>;
   list(options: { prefix: string; limit: number; cursor?: string }): Promise<Listing>;
 }

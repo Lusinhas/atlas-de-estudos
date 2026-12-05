@@ -1,5 +1,6 @@
 import { expect, test } from "bun:test";
 import { assetUrl, isCatalogKey, isStorageKey, storageKey } from "../../src";
+import { requireCatalogKey } from "../../src/catalog";
 
 test("public paths round trip canonical keys and preserve legacy names", () => {
   const samples = [
@@ -18,6 +19,10 @@ test("public paths round trip canonical keys and preserve legacy names", () => {
 });
 
 test("the URL alias cannot become a distinct catalog key", () => {
+  for (const key of ["media/ação.png", "media/meu mapa.png", "midia/foto.webp"]) {
+    expect(() => requireCatalogKey(key)).toThrow(key);
+  }
+
   expect(isCatalogKey("media")).toBe(true);
   expect(isCatalogKey("media/photo.png")).toBe(true);
   expect(isCatalogKey("older/midia/photo.png")).toBe(true);
