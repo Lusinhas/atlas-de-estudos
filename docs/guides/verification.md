@@ -10,7 +10,7 @@ O workflow **Atlas** roda nas pull requests. Em um push na `master`, o workflow 
 | Compilação dos testes da API | Nextest compila e arquiva os executáveis das suítes Rust descobertas pelo Cargo. O Cargo também executa os testes de documentação. |
 | Compilação dos Workers | Compila o backend WebAssembly em release, prepara o frontend e guarda os arquivos dos dois Workers. |
 | Contratos da API e testes Bun | Executa os binários Rust já compilados, os testes do frontend e da publicação, e recupera um acervo em outro banco D1 e bucket R2 locais. |
-| Navegador no computador e Navegador no celular | Cada runner percorre a suíte Playwright completa de um dispositivo. As duas execuções rodam em paralelo e ambas precisam passar. Um teste Playwright marcado com `.only` faz o CI falhar. |
+| Navegador no computador e Navegador no celular | Os cenários de cada dispositivo são distribuídos em duas partes. Quatro runners executam a matriz em paralelo. Cada um usa até quatro processos, de acordo com os núcleos disponíveis, e todas as partes precisam passar. Um teste Playwright marcado com `.only` faz o CI falhar. |
 | Comparação com produção | Confere conteúdo, aparência, posição horizontal e semântica das regiões anônimas em duas larguras. Compara o acervo quando aberto e verifica a capa e a recusa do acervo quando restrito. |
 | Pacotes de produção | Exige o sucesso de todas as etapas, baixa os mesmos Workers em um runner limpo e executa `wrangler deploy --dry-run` para o backend e o frontend. |
 

@@ -1,3 +1,4 @@
+import { availableParallelism } from "node:os";
 import { defineConfig } from "@playwright/test";
 import { chromiumOptions } from "./suites/appearance/visual/capture/browser";
 import { localOrigin } from "./suites/platform/hosting/local";
@@ -11,7 +12,8 @@ export default defineConfig({
   forbidOnly: Boolean(Bun.env.CI),
   snapshotPathTemplate: "{testDir}/appearance/snapshots/{projectName}/{arg}{ext}",
   updateSnapshots: "none",
-  workers: 2,
+  fullyParallel: true,
+  workers: Math.min(4, availableParallelism()),
   use: {
     baseURL,
     locale: "pt-BR",
