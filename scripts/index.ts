@@ -1,3 +1,4 @@
+import { alerts } from "./alerts";
 import { runLocal } from "./local";
 import { compareSources } from "./origin";
 import { release } from "./release";
@@ -6,6 +7,10 @@ import { verify } from "./verify";
 const [action = "help", ...args] = Bun.argv.slice(2);
 
 switch (action) {
+  case "alerts":
+  case "alerts-plan":
+    await alerts(action);
+    break;
   case "serve":
   case "admin":
   case "migrate":
