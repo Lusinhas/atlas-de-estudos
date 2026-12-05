@@ -52,10 +52,12 @@ export function Hints({ state }: { state: EditorState }) {
       </header>
       <div className="hint-sheet">
         <section className="hint-reference">
-          <h2>
-            <Icon name="book" />
-            Questão {String(state.item?.number ?? "")}
-          </h2>
+          <header className="hint-source">
+            <h2>Enunciado</h2>
+            {state.item?.number != null && (
+              <span>Questão {String(state.item.number)}</span>
+            )}
+          </header>
           <RichText value={state.item?.statement} />
         </section>
         <form className="hint-writing" method="post" onSubmit={save}>
@@ -86,9 +88,11 @@ export function Hints({ state }: { state: EditorState }) {
             >
               Salvar pistas
             </button>
-            <a href="/admin/questoes">
+            <a href="/admin/questoes" aria-label="Voltar às questões">
               <Icon name="back" size={16} />
-              Voltar às questões
+              <span>
+                Voltar<span className="hint-destination"> às questões</span>
+              </span>
             </a>
           </div>
           {action.failed && <p role="alert">{action.message}</p>}
