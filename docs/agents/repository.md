@@ -29,9 +29,14 @@ O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute
     - [client.ts](../../scripts/alerts/client.ts) — Faz as chamadas autenticadas à API de destinos da Cloudflare e trata as respostas sem divulgar credenciais de webhook.
     - [options.ts](../../scripts/alerts/options.ts) — Valida conta, Workers, nomes e destinos HTTPS usados pelos comandos de alertas.
     - [plan.ts](../../scripts/alerts/plan.ts) — Produz consultas agregadas e instruções de configuração e recuperação para os monitores da instalação.
+  - **bootstrap/**
+    - [index.ts](../../scripts/bootstrap/index.ts) — Reúne a preparação local e a geração do plano de primeiro acesso.
+    - [account.ts](../../scripts/bootstrap/account.ts) — Valida o endereço, gera credenciais com Argon2id e define as inserções condicionais das contas.
+    - [identities.ts](../../scripts/bootstrap/identities.ts) — Prepara identificadores, senhas e parâmetros independentes das identidades administrativa e editorial.
+    - [plan.ts](../../scripts/bootstrap/plan.ts) — Grava o SQL condicionado em arquivo privado novo para aplicação manual no D1 de destino.
   - **local/**
     - [index.ts](../../scripts/local/index.ts) — Inicia os serviços ou despacha o provisionamento editorial e as migrações conforme o comando local solicitado.
-    - [account.ts](../../scripts/local/account.ts) — Cria o editor com uma senha aleatória e hash Argon2id. Aplica a operação em um D1 local com estado isolável.
+    - [account.ts](../../scripts/local/account.ts) — Aplica a criação inicial das identidades em um lote atômico no D1 local e conduz as migrações desse banco.
     - [config.ts](../../scripts/local/config.ts) — Lê e valida os descritores dos Workers e resolve o diretório de persistência e a porta local.
     - [host.ts](../../scripts/local/host.ts) — Conecta os dois Workers, o binding de serviço, os assets, D1 e R2 dentro do Miniflare.
     - [service.ts](../../scripts/local/service.ts) — Localiza o bundle de cada Worker, inclui os módulos WebAssembly e prepara as opções usadas pelo runtime.

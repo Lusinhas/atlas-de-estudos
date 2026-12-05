@@ -191,6 +191,8 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [session.ts](../../tests/src/platform/recovery/session.ts) — Abre sessões editoriais locais, envia volumes por formulário e restringe o transporte à origem de loopback.
     - **release/**
 
+      - [admin.test.ts](../../tests/src/platform/release/admin.test.ts) — Verifica credenciais independentes, arquivo privado e preservação de cadastros existentes ao aplicar o plano inicial.
+      - [database.ts](../../tests/src/platform/release/database.ts) — Aplica em memória as migrações utilizadas para conferir o provisionamento das identidades.
       - [workers.test.ts](../../tests/src/platform/release/workers.test.ts) — Testa os parâmetros de migração e publicação, a ordem dos Workers, as opções de monitoramento e a limpeza da configuração temporária.
     - **structure/**
 

@@ -5,7 +5,9 @@ export { startLocal } from "./host";
 
 export async function runLocal(command: "serve" | "admin" | "migrate", args: string[]) {
   if (args.length) {
-    throw new Error("Configure STATE, PORT e ATLAS_ADMIN_USER pelo ambiente.");
+    throw new Error(
+      "Configure STATE, PORT, ATLAS_ADMIN_EMAIL e ATLAS_ADMIN_USER pelo ambiente.",
+    );
   }
 
   if (command === "migrate") {

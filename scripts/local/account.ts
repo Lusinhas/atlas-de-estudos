@@ -1,40 +1,48 @@
-import { randomBytes } from "node:crypto";
-import { mkdtemp, rm, writeFile } from "node:fs/promises";
-import { tmpdir } from "node:os";
 import { join } from "node:path";
 
+import type { Miniflare } from "miniflare";
+
+import { accounts } from "../bootstrap";
 import { wrangler } from "../release/command";
 import { configFor, location } from "./config";
 
-function literal(value: string) {
-  return `'${value.replaceAll("'", "''")}'`;
-}
+type Database = Awaited<ReturnType<Miniflare["getD1Database"]>>;
 
 export async function provision() {
-  const username = (Bun.env.ATLAS_ADMIN_USER || "editor").trim();
-
-  if (!username || username.length > 64 || /[\p{C}]/u.test(username)) {
-    throw new Error("Informe um nome editorial de até 64 caracteres.");
-  }
-
-  const password = randomBytes(24).toString("base64url");
-  const hash = await Bun.password.hash(password, {
-    algorithm: "argon2id",
-    memoryCost: 19456,
-    timeCost: 2,
+  const users = await accounts(true);
+  const { getPlatformProxy } = await import("wrangler");
+  const { path } = await configFor("backend");
+  const host = await getPlatformProxy<{ DB: Database }>({
+    configPath: path,
+    envFiles: [],
+    remoteBindings: false,
+    persist: { path: join(location().state, "v3") },
   });
-  const fields = [crypto.randomUUID(), username, hash, new Date().toISOString()];
-  const sql = `INSERT INTO admin_users(id, username, password_hash, created_at)
-    VALUES (${fields.map(literal).join(", ")});`;
-  const temporary = await mkdtemp(join(tmpdir(), "atlas-account-"));
 
   try {
-    const path = join(temporary, "account.sql");
-    await writeFile(path, sql, { mode: 0o600 });
-    await localDatabase(["execute", "DB", "--file", path]);
-    console.log(`Conta editorial local: ${username}\nSenha: ${password}`);
+    const results = await host.env.DB.batch(
+      users.map(({ sql, fields }) => host.env.DB.prepare(sql).bind(...fields)),
+    );
+    const [first, legacy] = results;
+    const [admin, editor] = users;
+    if (!first.meta.changes) {
+      throw new Error(
+        "Não foi possível criar o primeiro administrador. Confira se já existe um " +
+          "administrador, se o e-mail está em uso ou se o nome editorial pertence " +
+          "a uma conta desativada sem outro editor ativo.",
+      );
+    }
+
+    console.log(`Administrador local: ${admin.name}\nSenha: ${admin.password}`);
+    if (legacy.meta.changes) {
+      console.log(`Editor do modo aberto: ${editor.name}\nSenha: ${editor.password}`);
+    } else {
+      console.log(
+        "A instalação já possui um editor ativo ou o nome editorial está em uso.",
+      );
+    }
   } finally {
-    await rm(temporary, { recursive: true, force: true });
+    await host.dispose();
   }
 }
 

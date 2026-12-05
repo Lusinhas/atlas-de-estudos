@@ -18,7 +18,7 @@ make setup
 make dev
 ```
 
-Abra **[o Atlas local](http://127.0.0.1:8787)**. No primeiro build, o frontend baixa as fontes e as ilustrações. O catálogo de estudos começa vazio. Execute `make admin` em outro terminal para criar um editor. O comando mostra a senha uma vez. Entre pelo painel para cadastrar o primeiro material ou importar um acervo.
+Abra **[o Atlas local](http://127.0.0.1:8787)**. No primeiro build, o frontend baixa as fontes e as ilustrações. O catálogo de estudos começa vazio. Em outro terminal, execute `make admin` para criar o primeiro administrador. Entre na página inicial com `admin@atlas.test` e a senha exibida. A mesma sessão abre o painel para cadastrar materiais, importar um acervo e gerenciar contas.
 
 ## Explorar
 

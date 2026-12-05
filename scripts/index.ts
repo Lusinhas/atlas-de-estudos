@@ -1,4 +1,5 @@
 import { alerts } from "./alerts";
+import { plan } from "./bootstrap";
 import { runLocal } from "./local";
 import { compareSources } from "./origin";
 import { release } from "./release";
@@ -7,6 +8,9 @@ import { verify } from "./verify";
 const [action = "help", ...args] = Bun.argv.slice(2);
 
 switch (action) {
+  case "admin-plan":
+    await plan();
+    break;
   case "alerts":
   case "alerts-plan":
     await alerts(action);

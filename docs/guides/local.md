@@ -8,7 +8,7 @@ O desenvolvimento usa dois Cloudflare Workers ligados entre si. O endereço do f
 | --- | --- |
 | `make setup` | Instala as dependências com os lockfiles do Bun e prepara o esquema local. |
 | `make dev` | Compila os serviços e inicia o site em `127.0.0.1:8787`. |
-| `make admin` | Cria uma conta editorial no banco local e mostra uma senha gerada para ela. |
+| `make admin` | Cria o primeiro administrador local e prepara uma credencial independente para o painel no modo aberto. |
 | `make serve` | Usa a compilação existente e inicia os Workers. |
 | `make help` | Lista os comandos da raiz. |
 
@@ -31,19 +31,19 @@ Use um caminho de estado exclusivo para manter a conta, o catálogo e os arquivo
 ```sh
 export STATE="$PWD/.atlas/ensaio"
 make migrate
-ATLAS_ADMIN_USER=editora make admin
+ATLAS_ADMIN_EMAIL=admin@atlas.test ATLAS_ADMIN_USER=editora make admin
 make dev PORT=8801
 ```
 
-Abra `http://127.0.0.1:8801/admin` e use a senha fornecida. O nome de conta é único dentro do estado escolhido. Feche o servidor com **Ctrl+C** antes de mover o diretório de persistência.
+Abra `http://127.0.0.1:8801/` e entre com o e-mail administrativo e a primeira senha fornecida. Essa sessão também abre o painel. O e-mail padrão local é `admin@atlas.test`. Se abrir a leitura para visitantes, use o nome editorial e a senha correspondente em `/admin`. O comando preserva as contas existentes e interrompe a criação se o e-mail já pertencer a alguém ou o administrador inicial já existir. Feche o servidor com **Ctrl+C** antes de mover o diretório de persistência.
 
 ## Conferir o serviço
 
 ```sh
 curl -fsS http://127.0.0.1:8787/api/health
-curl -fsS 'http://127.0.0.1:8787/api/questions?page=1&pageSize=10'
+curl -i 'http://127.0.0.1:8787/api/questions?page=1&pageSize=10'
 ```
 
-Em uma instalação nova, uma listagem vazia é o resultado esperado. As questões criadas pelos testes existem apenas durante a execução da suíte, em diretórios temporários.
+A consulta do acervo exige sessão na configuração inicial e devolve HTTP 401 ao terminal anônimo. Em modo de leitura aberta, a mesma consulta devolve uma listagem vazia até o primeiro cadastro editorial. As questões criadas pelos testes existem apenas durante a execução da suíte, em diretórios temporários.
 
 Para abrir um estado já existente com um nome de bucket local diferente, use `ATLAS_LOCAL_BUCKET=nome-do-bucket make dev`. O diretório `STATE` continua identificando a instalação local.

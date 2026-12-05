@@ -17,7 +17,7 @@ export VISUAL_POSITION ?= top
 export VISUAL_SCREENS
 export WRANGLER_SEND_METRICS := false
 
-.PHONY: help install install-bun install-worker setup build build-frontend build-backend dev serve admin migrate \
+.PHONY: help install install-bun install-worker setup build build-frontend build-backend dev serve admin admin-plan migrate \
         check check-tree check-space check-docs check-origin check-rust check-ts check-workflows test test-unit \
         test-http test-browser test-frontend test-operations chromium visual parity audit plan deploy migrate-remote alerts alerts-plan
 
@@ -40,8 +40,11 @@ setup: install migrate ## Instalar as dependências e preparar o banco local.
 migrate: ## Aplicar as migrações ao D1 local.
 	$(BUN) scripts/index.ts migrate
 
-admin: ## Criar uma conta editorial no banco local.
+admin: ## Criar o administrador inicial e o editor do modo aberto no banco local.
 	$(BUN) scripts/index.ts admin
+
+admin-plan: ## Preparar o SQL privado para o primeiro administrador de produção.
+	$(BUN) scripts/index.ts admin-plan
 
 serve: ## Iniciar os Workers usando a última compilação.
 	$(BUN) scripts/index.ts serve

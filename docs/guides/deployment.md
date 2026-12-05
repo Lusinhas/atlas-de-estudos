@@ -155,37 +155,40 @@ curl -i https://estudos.example.org/api/health
 Espere **HTTP 200** com `status` igual a `ok`, `services.database` igual a `up` e `services.storage` igual a `configured`. A API faz uma leitura simples do D1 e confirma o binding de R2. Abra uma imagem conhecida para verificar também a leitura de um objeto.
 
 - **Atualização do site.** Abra os links de aula, prova e mídia registrados antes da publicação. Confira o total da biblioteca e faça uma busca por um título conhecido. No navegador habitual, confira seu caderno no endereço de sempre.
-- **Instalação nova.** Abra a página inicial e a biblioteca. O acervo pode estar vazio. Para ter acesso ao painel editorial, siga a etapa 8.
+- **Instalação nova.** Abra a página inicial. Para acessar a biblioteca e o painel, crie o primeiro administrador conforme a etapa 8. O acervo pode estar vazio.
 - **Aparência.** Confira uma aula no celular e no computador. Abra o menu e navegue até uma página com imagem. Isso verifica a entrega de JavaScript, CSS, fontes e mídia além do estado da API.
 
-## 8. Criar o primeiro editor de uma instalação nova
+## 8. Criar o primeiro administrador
 
-Se o Atlas já tem editores, entre no painel com a conta existente. Este procedimento serve para um D1 novo, depois das migrações. Em um terminal privado, substitua `NOME-DO-BANCO` pelo nome que anotou na etapa 2 e confirme que a contagem é zero.
+Uma instalação com o acervo restrito usa o login da página inicial para estudar, editar e administrar. Depois de aplicar as migrações, confira no D1 se a instalação já tem um administrador. Substitua `NOME-DO-BANCO` pelo nome confirmado na etapa 2.
 
 ```sh
 wrangler d1 execute NOME-DO-BANCO --remote \
-  --command 'SELECT COUNT(*) AS editores FROM admin_users'
+  --command "SELECT id,email,disabled FROM student_users WHERE role='admin'"
 ```
 
-Gere uma única conta em um estado local temporário. O terminal mostrará o nome e a senha. Guarde-os no seu gerenciador de senhas. O arquivo SQL que será transferido contém o hash da senha. A pasta temporária recebe permissões privadas.
+Se a consulta retornar uma conta, procure o responsável por ela para obter acesso. Se a instalação só tiver editores antigos ou se o banco estiver vazio, escolha um endereço sob seu controle que ainda esteja livre no Atlas. A provisão inicial considera esse endereço verificado.
+
+Em um terminal privado, substitua o endereço abaixo pelo escolhido e prepare as credenciais. O plano cria um arquivo com permissão de leitura exclusiva do operador. O SQL contém hashes Argon2id. As duas senhas geradas aparecem no terminal. Guarde-as no gerenciador de senhas junto com os identificadores exibidos.
 
 ```sh
 umask 077
-atlas_editor=$(mktemp -d)
-cp services/backend/wrangler.jsonc "$atlas_editor/wrangler.jsonc"
-STATE="$atlas_editor/.wrangler/state" make migrate
-STATE="$atlas_editor/.wrangler/state" make admin
-wrangler d1 export DB --local --config "$atlas_editor/wrangler.jsonc" \
-  --table admin_users --no-schema --output "$atlas_editor/editor.sql"
+atlas_bootstrap=$(mktemp -d)
+ATLAS_ADMIN_EMAIL='seu-endereco@example.org' \
+  ATLAS_ADMIN_SQL="$atlas_bootstrap/primeiro-acesso.sql" make admin-plan
 ```
 
-Confira mais uma vez o nome do banco. Este comando grava a conta no D1 de produção.
+O plano prepara o administrador e uma credencial editorial independente para o modo de leitura aberta. O segundo cadastro só acontece se faltar um editor ativo e o nome editorial estiver livre. Para escolher esse nome, informe também `ATLAS_ADMIN_USER` ao preparar o plano. Um endereço de estudante já ocupado, mesmo com diferenças de maiúsculas e minúsculas, impede a criação de ambas as contas. Se o único nome editorial escolhido pertencer a uma conta desativada e faltar um editor ativo, escolha outro nome e gere um novo plano. Alterações de cargos posteriores são feitas pelo administrador no painel.
+
+Confira o banco de destino antes de executar o comando que grava as contas. Em seguida, confronte o identificador exibido na consulta com o indicado no plano. O mesmo arquivo pode ser reaplicado após uma interrupção.
 
 ```sh
-wrangler d1 execute NOME-DO-BANCO --remote --file "$atlas_editor/editor.sql"
+wrangler d1 execute NOME-DO-BANCO --remote --file "$atlas_bootstrap/primeiro-acesso.sql"
+wrangler d1 execute NOME-DO-BANCO --remote \
+  --command "SELECT id,email FROM student_users WHERE role='admin' AND disabled=0"
 ```
 
-Abra `/admin` no domínio público e entre com as credenciais que guardou. Depois de conferir o acesso, elimine a cópia temporária apontada por `atlas_editor`. O guia local mostra como experimentar um cadastro e a importação de um acervo. [Trabalhar com o acervo](local.md)
+Entre no **Início** com o e-mail e a senha administrativa, abra o **Painel** e confira a gestão de contas. No modo de leitura aberta, o acesso a `/admin` usa a credencial editorial. Depois de verificar o acesso, exclua `primeiro-acesso.sql` e a pasta temporária. [Gerenciar estudantes e cargos](accounts.md)
 
 ## Monitoramento e avisos opcionais
 
