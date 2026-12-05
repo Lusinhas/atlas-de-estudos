@@ -53,10 +53,6 @@
   --relief-color: #193776;
   border-color: #284783;
 }
-.ratingRail:not([data-painted]) input:checked + .ratingFace {
-  background: var(--rail-face);
-  color: white;
-}
 .ratingFace .railFace {
   inset: -1px;
   border: 1px solid transparent;
@@ -69,6 +65,10 @@
 }
 .ratingRail label:active .ratingFace {
   --relief-offset: 1px;
+}
+.ratingRail:not([data-painted]) input:checked + .ratingFace {
+  background: var(--rail-face);
+  color: white;
 }
 @media (max-width: 40rem) {
   .ratingRail label {
