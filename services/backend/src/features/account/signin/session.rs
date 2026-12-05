@@ -10,7 +10,7 @@ pub async fn issue(
     db: &Db,
     req: &Request,
     user: &Value,
-    password: Option<String>,
+    rotation: Option<(crate::features::account::access::Identity, String)>,
 ) -> Result<Response> {
     let session = random(32);
     let csrf = random(32);
@@ -21,10 +21,12 @@ pub async fn issue(
         &[id.clone(), user["password_hash"].clone()],
     )?];
 
-    if let Some(new) = password {
+    if let Some((identity, password_hash)) = rotation {
+        let account = id.as_str().ok_or_else(Failure::denied)?;
+        writes.push(identity.audit(db, "change_password", "admin_users", account)?);
         writes.push(db.sql(
             "UPDATE admin_users SET password_hash=? WHERE id=?",
-            &[json!(new), id.clone()],
+            &[json!(password_hash), id.clone()],
         )?);
         writes.push(db.sql(
             "UPDATE admin_sessions SET revoked_at=strftime('%Y-%m-%dT%H:%M:%fZ','now')

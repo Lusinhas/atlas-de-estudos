@@ -38,6 +38,25 @@ pub fn login(site: &crate::host::Site) -> Session {
     Session { cookies, csrf }
 }
 
+pub fn rotate(site: &crate::host::Site, session: &Session) {
+    let headers = [
+        ("cookie", session.cookies.as_str()),
+        ("x-csrf-token", session.csrf.as_str()),
+    ];
+    let body = serde_json::json!({
+        "currentPassword": site.settings.password,
+        "newPassword": site.settings.password.repeat(2)
+    });
+
+    let response = site.write("POST", "/api/admin/password", &headers, body);
+
+    assert_eq!(response.status(), 200);
+    let fresh = cookie_header(response.headers());
+    let me = "/api/admin/me";
+    assert_eq!(site.get(me, &[("cookie", &session.cookies)]).status(), 401);
+    assert_eq!(site.get(me, &[("cookie", &fresh)]).status(), 200);
+}
+
 fn cookie_header(headers: &ureq::http::HeaderMap) -> String {
     let fields: Vec<_> = headers
         .get_all("set-cookie")

@@ -39,6 +39,8 @@ Remover um aparelho desfaz seu vínculo no cadastro. Quem conserva a frase de si
 
 A área editorial exige uma sessão válida. Operações de escrita no navegador verificam origem e CSRF. Quando um registro usa revisão editorial, envie a revisão recebida no detalhe para atualizar o registro. Se outra edição já mudou a revisão, a API rejeita a alteração.
 
+A troca da senha editorial exige a senha atual e uma sessão ativa até a gravação. Quando a troca é concluída, a API encerra as sessões anteriores e devolve uma nova sessão.
+
 O login admite até 12 tentativas por janela de dez minutos, com contadores separados por endereço de rede e nome de usuário. Os identificadores dos contadores mudam a cada janela, e uma tarefa agendada remove os contadores vencidos em lotes, preservando o limite em vigor.
 
 Ao exportar, o plano informa os nomes e a ordem dos volumes. Baixe os volumes a partir desse plano e conserve a ordem na importação. O formato é TAR.GZ. O leitor de importação aceita até 32 MiB descompactados e até 8.192 arquivos por volume. Veja o procedimento operacional para preparar uma instalação ou recuperar dados. [Operação](docs/guides/operations.md)

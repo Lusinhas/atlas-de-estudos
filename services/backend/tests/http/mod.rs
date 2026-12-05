@@ -12,5 +12,6 @@ fn local_workers_serve_the_public_catalog_and_protect_editorial_updates() {
     let session = contracts::login(&site);
     contracts::edit(&site, &session);
     contracts::unpublished_subject(&site, &session);
+    contracts::rotate(&site, &session);
     fixture.finish();
 }

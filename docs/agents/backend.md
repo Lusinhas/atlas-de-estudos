@@ -102,7 +102,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [login.rs](../../services/backend/src/features/account/signin/login.rs) — Aplica o limite de tentativas, verifica o hash da conta e coordena login e troca de senha.
         - [mod.rs](../../services/backend/src/features/account/signin/mod.rs) — Declara os módulos de credenciais, login e emissão de cookies usados pelas rotas de conta.
         - [password.rs](../../services/backend/src/features/account/signin/password.rs) — Valida senhas com Argon2 e cria novos hashes com salt aleatório dentro do limite aceito.
-        - [session.rs](../../services/backend/src/features/account/signin/session.rs) — Emite sessões com expiração e cookies, e revoga sessões anteriores no lote de troca de senha.
+        - [session.rs](../../services/backend/src/features/account/signin/session.rs) — Emite sessões com expiração e cookies. Na troca de senha, revalida a sessão, registra a ação e revoga as sessões anteriores no mesmo lote.
     - `archive/`
       - [mod.rs](../../services/backend/src/features/archive/mod.rs) — Registra exportação por plano e volume e importação do acervo na área editorial.
       - `catalog/`
@@ -225,6 +225,8 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 <summary>Testes</summary>
 
 - `tests/`
+  - `account/`
+    - [rotation.rs](../../services/backend/tests/account/rotation.rs) — Confere que apenas a sessão ativa da conta habilitada autoriza a troca de senha no momento da gravação.
   - `assessment/`
     - [grading.rs](../../services/backend/tests/assessment/grading.rs) — Confere ordenação das respostas, versão, IDs únicos e alternativas válidas na correção da aferição.
   - `catalog/`
@@ -259,7 +261,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [identity.rs](../../services/backend/tests/http/contracts/identity.rs) — Verifica a identidade atribuída pelo servidor às respostas HTTP mesmo com identificador recebido do cliente.
       - [mod.rs](../../services/backend/tests/http/contracts/mod.rs) — Apresenta ao cenário principal os contratos HTTP de catálogo, identidade, sessão e revisão.
       - [revision.rs](../../services/backend/tests/http/contracts/revision.rs) — Exercita gravação editorial com revisão e rejeição de duas alterações concorrentes da mesma versão.
-      - [session.rs](../../services/backend/tests/http/contracts/session.rs) — Abre sessão editorial de teste, verifica cookies e prepara token CSRF para os demais contratos.
+      - [session.rs](../../services/backend/tests/http/contracts/session.rs) — Confere login, cookies e token CSRF, além da substituição da sessão após a troca de senha.
     - `host/`
       - [mod.rs](../../services/backend/tests/http/host/mod.rs) — Agrupa o processo local de testes e a interface HTTP usada pelos cenários Rust.
       - [process.rs](../../services/backend/tests/http/host/process.rs) — Inicia a hospedagem de fixtures em Bun, recebe os parâmetros por canal privado e encerra o processo.

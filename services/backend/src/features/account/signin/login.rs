@@ -47,7 +47,7 @@ pub async fn password(State(env): State<Env>, req: Request) -> Result<Response> 
     let user = db
         .one(
             "SELECT id,username,password_hash FROM admin_users WHERE id=?",
-            &[identity.id],
+            std::slice::from_ref(&identity.id),
         )
         .await?
         .ok_or_else(Failure::denied)?;
@@ -59,5 +59,5 @@ pub async fn password(State(env): State<Env>, req: Request) -> Result<Response> 
 
     let replacement = credentials::encode(field(&data, "newPassword", 512)?)?;
     let request = Request::from_parts(parts, axum::body::Body::empty());
-    session::issue(&db, &request, &user, Some(replacement)).await
+    session::issue(&db, &request, &user, Some((identity, replacement))).await
 }

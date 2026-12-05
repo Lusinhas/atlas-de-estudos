@@ -51,7 +51,7 @@ O navegador usa IndexedDB para o caderno e a leitura offline. Um Service Worker 
 
 ## Fronteiras de acesso
 
-A API editorial verifica as sessões e a expiração no backend. O servidor armazena o hash da senha e verifica a origem e o token CSRF nas gravações do navegador. Os registros sujeitos a edição concorrente usam revisões para detectar alterações.
+A API editorial verifica as sessões e a expiração no backend. O servidor armazena o hash da senha e verifica a origem e o token CSRF nas gravações do navegador. Na troca de senha, o mesmo lote D1 revalida a sessão que iniciou a operação, registra a ação na auditoria, atualiza o hash e substitui as sessões. Os registros sujeitos a edição concorrente usam revisões para detectar alterações.
 
 A chave AES-GCM e a credencial de acesso ao cofre são derivadas no navegador a partir da frase de sincronização. O serviço persiste os registros cifrados e controla o acesso por cofre e aparelho. A interface oferece ao titular uma ação explícita para revelar a frase.
 
