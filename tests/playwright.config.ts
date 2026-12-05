@@ -1,7 +1,7 @@
 import { availableParallelism } from "node:os";
 import { defineConfig } from "@playwright/test";
 import { chromiumOptions } from "./suites/appearance/visual/capture/browser";
-import { localOrigin } from "./suites/platform/hosting/local";
+import { fixtureReady, localOrigin } from "./suites/platform/hosting/local";
 
 const port = Bun.env.ATLAS_TEST_PORT || "8791";
 const baseURL = localOrigin(Bun.env.ATLAS_TEST_URL || `http://127.0.0.1:${port}`);
@@ -29,9 +29,8 @@ export default defineConfig({
     ? undefined
     : {
         command: "bun suites/platform/hosting/browser.ts",
-        url: `${baseURL}/api/health`,
+        wait: { stdout: new RegExp(`^${fixtureReady}$`, "m") },
         timeout: 90_000,
         env: { PORT: port },
-        reuseExistingServer: false,
       },
 });

@@ -1,3 +1,5 @@
+export const fixtureReady = "Atlas pronto para testes";
+
 export function localOrigin(address: string) {
   const url = URL.parse(address);
   const loopback =

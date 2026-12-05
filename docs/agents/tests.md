@@ -179,10 +179,10 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [students.ts](../../tests/suites/platform/fixtures/students.ts) — Prepara estudantes, sessões e confirmações descartáveis no D1 temporário dos contratos de acesso.
     - **hosting/**
 
-      - [browser.ts](../../tests/suites/platform/hosting/browser.ts) — Inicia o servidor local do Playwright na porta configurada e o encerra quando recebe um sinal do processo.
+      - [browser.ts](../../tests/suites/platform/hosting/browser.ts) — Inicia os Workers do Playwright, sinaliza prontidão depois de aplicar as migrações e preparar o acervo e encerra os serviços ao receber um sinal.
       - [http.ts](../../tests/suites/platform/hosting/http.ts) — Controla pela entrada e saída padrão a instância local solicitada pelos testes de contrato HTTP em Rust.
       - [index.ts](../../tests/suites/platform/hosting/index.ts) — Cria o estado temporário, aplica migrações, prepara a conta editorial, carrega o acervo quando solicitado e limpa os Workers e seus recursos ao terminar.
-      - [local.ts](../../tests/suites/platform/hosting/local.ts) — Valida a origem local permitida para as suítes que podem modificar dados.
+      - [local.ts](../../tests/suites/platform/hosting/local.ts) — Valida origens de loopback para suítes que gravam dados e define o sinal de prontidão aguardado pelo Playwright.
       - [schema.ts](../../tests/suites/platform/hosting/schema.ts) — Aplica os arquivos de migração em ordem pelo binding D1 da fixture e registra cada arquivo no mesmo lote.
     - **probe/**
 
