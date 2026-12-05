@@ -2,7 +2,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.32em;
   margin-block-start: 0.5rem;
   color: #475c7a;
   font-size: 0.9rem;
@@ -12,12 +12,12 @@
   align-items: center;
   min-height: 44px;
   font-weight: 650;
+  text-decoration-thickness: 1px;
+  text-decoration-color: #91a6ca;
+  text-underline-offset: 0.18em;
 }
-.identity .signup-link {
-  padding: 0.35rem 0.85rem;
-  border: 1px solid #859bbc;
-  color: #284e91;
-  box-shadow: 0 2px #c3d1e6;
+.identity-switch a:is(:hover, :focus-visible) {
+  text-decoration-color: currentColor;
 }
 .identity-switch a:focus-visible {
   outline: 3px solid var(--blue);

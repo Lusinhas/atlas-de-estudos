@@ -31,12 +31,14 @@ export function Inbox({ recipient }: { recipient?: string }) {
           </div>
         )}
       </div>
-      {sent && (
-        <Toast
-          message="Se o endereço ainda precisar de confirmação, você receberá outra mensagem."
-          dismiss={() => setSent(false)}
-        />
-      )}
+      <Toast
+        message={
+          sent
+            ? "Se o endereço ainda precisar de confirmação, você receberá outra mensagem."
+            : ""
+        }
+        dismiss={() => setSent(false)}
+      />
     </IdentityPanel>
   );
 }

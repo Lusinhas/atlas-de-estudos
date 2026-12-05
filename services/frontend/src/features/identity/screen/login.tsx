@@ -43,10 +43,7 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
       {state.registrationOpen && (
         <p className="identity-switch">
           Não tem conta?{" "}
-          <a
-            className="button signup-link"
-            href={state.accessRequired ? "/?conta=cadastro" : "/cadastro"}
-          >
+          <a href={state.accessRequired ? "/?conta=cadastro" : "/cadastro"}>
             Criar conta
           </a>
         </p>
