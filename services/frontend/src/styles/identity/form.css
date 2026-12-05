@@ -35,11 +35,34 @@
   justify-self: stretch;
 }
 .identity .forgot-password {
+  display: inline-flex;
+  align-items: center;
   justify-self: end;
-  margin-top: -0.3rem;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #90a5c6;
+  border-radius: 8px;
+  background: #f1f6ff;
+  box-shadow: 0 2px #becde2;
+  color: #263f76;
   font-size: 0.875rem;
   font-weight: 650;
-  text-underline-offset: 3px;
+  text-decoration: none;
+}
+@media (hover: hover) {
+  .identity .forgot-password:hover {
+    border-color: #566fa0;
+    background: #e3edff;
+  }
+}
+.identity .forgot-password:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+.identity .forgot-password:active {
+  background: #dbe7fb;
+  box-shadow: inset 0 1px #98adc9;
 }
 .identity-content .panel > a {
   display: inline-block;

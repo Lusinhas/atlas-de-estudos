@@ -3,6 +3,7 @@ import { navigate } from "~/features/identity/access";
 import { Action } from "~/features/identity/controls";
 import { MfaChallenge } from "~/features/identity/factors";
 import { destination, type StudentSession, submit } from "~/features/identity/session";
+import { Icon } from "~/ui/elements";
 import { Credentials } from "./register";
 
 export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
@@ -31,6 +32,7 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
       >
         <Credentials />
         <a className="forgot-password" href="/?conta=recuperar">
+          <Icon name="key" size={19} />
           Esqueci minha senha
         </a>
       </Action>
