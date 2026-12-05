@@ -57,6 +57,18 @@ test("rejects redirects and cancels their bodies when requested", async () => {
   }
 });
 
+test("reports the redirect even if cancelling its body fails", async () => {
+  const cancel = mock(() => Promise.reject(new Error("Cancel failed")));
+  const body = new ReadableStream({ cancel });
+  const redirect = new Response(body, { status: 302 });
+  const fetch = mock(async () => redirect);
+
+  const result = fetchService({ fetch }, "/api/anterior", { redirect: "error" });
+
+  await expect(result).rejects.toBeInstanceOf(TypeError);
+  expect(cancel).toHaveBeenCalledTimes(1);
+});
+
 test("allows a cache validation response with redirect errors enabled", async () => {
   const cached = new Response(null, { status: 304 });
   const fetch = mock(async () => cached);

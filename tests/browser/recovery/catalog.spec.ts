@@ -2,9 +2,7 @@ import { expect, test } from "../../inputs/browser";
 
 import { courseApi, courseTitle, enterCourse, library } from "./index";
 
-test("a leitura do curso se recupera após uma interrupção", async ({
-  page,
-}) => {
+test("a leitura do curso se recupera após uma interrupção", async ({ page }) => {
   const methods: string[] = [];
   await page.route(courseApi, (route) => {
     methods.push(route.request().method());
@@ -17,9 +15,7 @@ test("a leitura do curso se recupera após uma interrupção", async ({
   expect(methods).toEqual(["GET", "GET"]);
 });
 
-test("tentar novamente conserva o endereço e o histórico", async ({
-  page,
-}) => {
+test("tentar novamente conserva o endereço e o histórico", async ({ page }) => {
   let available = false;
   const methods: string[] = [];
   const redundant: string[] = [];

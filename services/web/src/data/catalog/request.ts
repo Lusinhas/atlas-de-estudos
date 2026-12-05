@@ -16,16 +16,17 @@ export async function retrieve<T>(
   } catch (error) {
     signal?.throwIfAborted();
 
-    const temporary = error instanceof Response
-      ? temporaryStatuses.has(error.status)
-      : error instanceof TypeError;
+    const temporary =
+      error instanceof Response
+        ? temporaryStatuses.has(error.status)
+        : error instanceof TypeError;
 
     if (!temporary) {
       throw error;
     }
   }
 
-  await new Promise<void>((resolve) => setTimeout(resolve, 150));
+  await retryDelay(signal);
   signal?.throwIfAborted();
 
   return read<T>(url, signal);
@@ -49,7 +50,7 @@ async function read<T>(url: string, signal?: AbortSignal): Promise<T> {
     }
 
     if (!response.bodyUsed) {
-      await response.body?.cancel();
+      void response.body?.cancel().catch(() => {});
     }
 
     const message =
@@ -60,6 +61,22 @@ async function read<T>(url: string, signal?: AbortSignal): Promise<T> {
   }
 
   return (await response.json()) as T;
+}
+
+function retryDelay(signal?: AbortSignal) {
+  return new Promise<void>((resolve, reject) => {
+    const timer = setTimeout(() => {
+      signal?.removeEventListener("abort", cancel);
+      resolve();
+    }, 150);
+
+    function cancel() {
+      clearTimeout(timer);
+      reject(signal?.reason);
+    }
+
+    signal?.addEventListener("abort", cancel, { once: true });
+  });
 }
 
 export function listing(
