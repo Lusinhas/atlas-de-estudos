@@ -1,15 +1,16 @@
 import { createHash } from "node:crypto";
 
 import { Comparison } from "./compare";
+import { references } from "./references";
 import { currentSources, priorSources } from "./repository";
 
 function digest(value: string) {
   return createHash("sha256").update(value).digest("hex");
 }
 
-export async function compareSources(references: string[]) {
+export async function compareSources(requested: string[]) {
   const current = currentSources();
-  const previous = references.length ? references : ["60151e7", "195645a"];
+  const previous = references(requested);
   const shared = new Map<string, string>();
   const inspected = new Set<string>();
 
