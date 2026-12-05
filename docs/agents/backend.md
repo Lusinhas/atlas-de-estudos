@@ -74,18 +74,26 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [verify.rs](../../services/backend/src/contracts/generator/verify.rs) — Confere as operações permitidas e exige que os esquemas sejam públicos e alcançáveis a partir das rotas.
     - `bank/`
       - [mod.rs](../../services/backend/src/contracts/bank/mod.rs) — Agrega operações e modelos do banco de questões e de provas.
-      - [models.rs](../../services/backend/src/contracts/bank/models.rs) — Define cartões, cadernos, metadados de questão, alternativas e resoluções exibidas.
+      - [exams.rs](../../services/backend/src/contracts/bank/exams.rs) — Especifica a listagem de provas e a leitura de um caderno com suas questões.
+      - [questions.rs](../../services/backend/src/contracts/bank/questions.rs) — Define o cartão e o detalhe público de uma questão.
+      - [components.rs](../../services/backend/src/contracts/bank/components.rs) — Descreve filtros, alternativas e partes da resolução.
       - [routes.rs](../../services/backend/src/contracts/bank/routes.rs) — Documenta os filtros, a paginação e a leitura de questões por ocorrência em caderno.
     - `catalog/`
       - [mod.rs](../../services/backend/src/contracts/catalog/mod.rs) — Registra os modelos e operações de descoberta do acervo.
-      - [models.rs](../../services/backend/src/contracts/catalog/models.rs) — Define saúde, contagens, filtros de instituições, busca e painel público.
+      - [models.rs](../../services/backend/src/contracts/catalog/models.rs) — Define saúde, instituições, assuntos, anos e áreas.
+      - [overview.rs](../../services/backend/src/contracts/catalog/overview.rs) — Define o inventário, os totais, a busca e o painel público.
       - [routes.rs](../../services/backend/src/contracts/catalog/routes.rs) — Registra saúde, inventário, instituições, busca e painel com os parâmetros aceitos.
     - `common/`
-      - [contract.rs](../../services/backend/src/contracts/common/contract.rs) — Constrói info, componentes, segurança por cookie e itens da especificação usando os modelos do Utoipa.
-      - [fields.rs](../../services/backend/src/contracts/common/fields.rs) — Cria referências locais, arrays tipados e objetos com campos obrigatórios.
       - [mod.rs](../../services/backend/src/contracts/common/mod.rs) — Expõe a montagem Utoipa e os auxiliares de campos e operações às famílias de contratos.
-      - [operation.rs](../../services/backend/src/contracts/common/operation.rs) — Acrescenta parâmetros de caminho, segurança e respostas HTTP comuns à operação publicada.
-      - [operations.rs](../../services/backend/src/contracts/common/operations.rs) — Reúne formatos de consulta, paginação e POST JSON compartilhados pelas rotas públicas.
+      - `document/`
+        - [mod.rs](../../services/backend/src/contracts/common/document/mod.rs) — Expõe a montagem do documento e os esquemas de campos reutilizáveis.
+        - [contract.rs](../../services/backend/src/contracts/common/document/contract.rs) — Constrói info, componentes, segurança por cookie e itens da especificação usando os modelos do Utoipa.
+        - [fields.rs](../../services/backend/src/contracts/common/document/fields.rs) — Cria referências locais, arrays tipados e objetos com campos obrigatórios.
+        - [operation.rs](../../services/backend/src/contracts/common/document/operation.rs) — Acrescenta parâmetros de caminho, segurança e respostas HTTP comuns à operação publicada.
+      - `operations/`
+        - [mod.rs](../../services/backend/src/contracts/common/operations/mod.rs) — Expõe os formatos compartilhados de requisição e parâmetros.
+        - [parameters.rs](../../services/backend/src/contracts/common/operations/parameters.rs) — Define consulta, filtros e paginação da coleção.
+        - [requests.rs](../../services/backend/src/contracts/common/operations/requests.rs) — Compõe as operações de leitura e envio de JSON e suas respostas.
     - `media/`
       - [mod.rs](../../services/backend/src/contracts/media/mod.rs) — Conecta a documentação da mídia e da própria referência OpenAPI ao documento público.
       - [routes.rs](../../services/backend/src/contracts/media/routes.rs) — Descreve a chave com barras, os intervalos, as requisições condicionais e a variante HEAD sem corpo.
@@ -97,10 +105,17 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [simulation.rs](../../services/backend/src/contracts/practice/simulation.rs) — Define itens sorteados, respostas com revisão e resultados de tentativa do simulado.
     - `reading/`
       - [mod.rs](../../services/backend/src/contracts/reading/mod.rs) — Reúne a especificação de cursos, aulas, suplementos e trilhas públicas.
-      - [models.rs](../../services/backend/src/contracts/reading/models.rs) — Define blocos, mídia, aula, curso, etapa e vizinhos da leitura.
-      - [routes.rs](../../services/backend/src/contracts/reading/routes.rs) — Documenta catálogos de aulas e estratégias, endereços de leitura, cursos, trilhas e treino surpresa.
-      - [supplement.rs](../../services/backend/src/contracts/reading/supplement.rs) — Define as formas públicas de exemplos, guias, conceitos e suplementos de aula.
-      - [training.rs](../../services/backend/src/contracts/reading/training.rs) — Descreve os totais de uma trilha, suas etapas e as referências a aulas, questões e redações.
+      - `publication/`
+        - [mod.rs](../../services/backend/src/contracts/reading/publication/mod.rs) — Agrega as rotas e os esquemas de leitura e treinamento.
+        - [documents.rs](../../services/backend/src/contracts/reading/publication/documents.rs) — Define os blocos de conteúdo e as referências de mídia.
+        - [models.rs](../../services/backend/src/contracts/reading/publication/models.rs) — Define aula, curso, etapa e vizinhos da leitura.
+        - [routes.rs](../../services/backend/src/contracts/reading/publication/routes.rs) — Documenta catálogos de aulas e estratégias, endereços de leitura, cursos, trilhas e treino surpresa.
+        - [training.rs](../../services/backend/src/contracts/reading/publication/training.rs) — Descreve os totais de uma trilha, suas etapas e as referências a aulas, questões e redações.
+      - `supplement/`
+        - [mod.rs](../../services/backend/src/contracts/reading/supplement/mod.rs) — Agrega os esquemas dos recursos complementares da aula.
+        - [examples.rs](../../services/backend/src/contracts/reading/supplement/examples.rs) — Descreve os exemplos, o plano da unidade e os modelos de frações.
+        - [guides.rs](../../services/backend/src/contracts/reading/supplement/guides.rs) — Define os guias, as fórmulas e as explicações de conceitos.
+        - [summary.rs](../../services/backend/src/contracts/reading/supplement/summary.rs) — Compõe o documento que reúne os suplementos de uma aula.
     - `types/`
       - [mod.rs](../../services/backend/src/contracts/types/mod.rs) — Registra os esquemas públicos do envelope de erro e do próprio documento OpenAPI.
       - [records.rs](../../services/backend/src/contracts/types/records.rs) — Reúne esquemas reutilizáveis de campos, paginação e referências opcionais.

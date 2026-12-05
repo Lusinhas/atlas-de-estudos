@@ -12,34 +12,58 @@ pub(super) fn register(doc: &mut Contract) {
     );
     media["description"] =
         json!("A chave pode conter barras. A resposta usa o tipo do arquivo.");
-    media["parameters"] = json!([
-        {"name":"key","in":"path","required":true,"schema":{"type":"string"}},
-        {"name":"Range","in":"header","required":false,"schema":{"type":"string"}},
-        {"name":"If-Match","in":"header","required":false,"schema":{"type":"string"}},
-        {"name":"If-None-Match","in":"header","required":false,"schema":{"type":"string"}},
-        {"name":"If-Modified-Since","in":"header","required":false,"schema":{"type":"string"}},
-        {"name":"If-Unmodified-Since","in":"header","required":false,"schema":{"type":"string"}},
-        {"name":"If-Range","in":"header","required":false,"schema":{"type":"string"}}
-    ]);
-    let content = json!({"*/*":{"schema":{"type":"string","format":"binary"}}});
+    media["parameters"] = [
+        ("key", "path", true),
+        ("Range", "header", false),
+        ("If-Match", "header", false),
+        ("If-None-Match", "header", false),
+        ("If-Modified-Since", "header", false),
+        ("If-Unmodified-Since", "header", false),
+        ("If-Range", "header", false),
+    ]
+    .into_iter()
+    .map(|(name, location, required)| {
+        json!({
+            "name": name,
+            "in": location,
+            "required": required,
+            "schema": {"type": "string"}
+        })
+    })
+    .collect();
+    let content = json!({
+        "*/*": {
+            "schema": {
+                "type": "string",
+                "format": "binary"
+            }
+        }
+    });
     let headers = json!({
-        "ETag":{"schema":{"type":"string"}},
-        "Last-Modified":{"schema":{"type":"string"}},
-        "Accept-Ranges":{"schema":{"type":"string"}},
-        "Content-Range":{"schema":{"type":"string"}}
+        "ETag": {"schema": {"type": "string"}},
+        "Last-Modified": {"schema": {"type": "string"}},
+        "Accept-Ranges": {"schema": {"type": "string"}},
+        "Content-Range": {"schema": {"type": "string"}}
     });
     media["responses"]["200"] = json!({
-        "description":"Objeto completo.","headers":headers,"content":content
+        "description": "Objeto completo.",
+        "headers": headers,
+        "content": content
     });
     media["responses"]["206"] = json!({
-        "description":"Intervalo solicitado.","headers":headers,"content":content
+        "description": "Intervalo solicitado.",
+        "headers": headers,
+        "content": content
     });
     for (code, description) in [
         ("304", "Objeto inalterado."),
         ("412", "Precondição incompatível."),
         ("416", "Intervalo indisponível."),
     ] {
-        media["responses"][code] = json!({"description":description,"headers":headers});
+        media["responses"][code] = json!({
+            "description": description,
+            "headers": headers
+        });
     }
 
     let mut head = media.clone();
@@ -49,8 +73,11 @@ pub(super) fn register(doc: &mut Contract) {
             fields.remove("content");
         }
     }
+
     doc.operation("get", "/api/assets/{key}", media);
+
     doc.operation("head", "/api/assets/{key}", head);
+
     doc.operation(
         "get",
         "/api/openapi.json",

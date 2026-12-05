@@ -1,7 +1,7 @@
 use serde_json::json;
 
-use super::super::types::{array, fields, items, object, optional, reference};
 use crate::openapi::Contract;
+use crate::openapi::types::{array, fields, items, object, optional, reference};
 
 pub(super) fn register(doc: &mut Contract) {
     let stage = fields(&["id", "slug", "title"], &["position"], &[]);
@@ -10,9 +10,10 @@ pub(super) fn register(doc: &mut Contract) {
         &["position", "stageCount", "itemCount"],
         &[],
     );
-    training["description"] = json!({"type":["string","null"]});
-    training["area"] = json!({"type":["string","null"]});
+    training["description"] = json!({"type": ["string", "null"]});
+    training["area"] = json!({"type": ["string", "null"]});
     training["cover"] = optional("Asset");
+
     doc.schema(
         "Training",
         object(
@@ -20,26 +21,42 @@ pub(super) fn register(doc: &mut Contract) {
             training,
         ),
     );
+
     doc.schema("TrainingList", items("Training"));
+
     doc.schema(
         "TrainingDetail",
         object(
             &["track", "stages"],
             json!({
-                "track":reference("Training"),"stages":array("TrainingStage")
+                "track": reference("Training"),
+                "stages": array("TrainingStage")
             }),
         ),
     );
     let mut training_stage = stage;
-    training_stage["description"] = json!({"type":["string","null"]});
+    training_stage["description"] = json!({"type": ["string", "null"]});
     training_stage["items"] = array("TrainingItem");
+
     doc.schema(
         "TrainingStage",
         object(&["id", "slug", "title", "items"], training_stage),
     );
-    doc.schema("TrainingItem",object(&["id","kind","position"],json!({
-        "id":{"type":"string"},"kind":{"type":"string"},"position":{"type":"integer"},
-        "stageId":{"type":"string"},"note":{"type":["string","null"]},"lesson":optional("Lesson"),
-        "question":optional("Question"),"essay":optional("Essay")
-    })));
+
+    doc.schema(
+        "TrainingItem",
+        object(
+            &["id", "kind", "position"],
+            json!({
+                "id": {"type": "string"},
+                "kind": {"type": "string"},
+                "position": {"type": "integer"},
+                "stageId": {"type": "string"},
+                "note": {"type": ["string", "null"]},
+                "lesson": optional("Lesson"),
+                "question": optional("Question"),
+                "essay": optional("Essay")
+            }),
+        ),
+    );
 }

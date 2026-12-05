@@ -1,4 +1,4 @@
-use super::super::{
+use crate::openapi::{
     Contract,
     common::{get, list, option, options},
 };

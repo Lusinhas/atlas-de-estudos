@@ -16,6 +16,7 @@ pub(super) fn register(doc: &mut Contract) {
     health["responses"]["503"] = health["responses"]["200"].clone();
     health["responses"]["503"]["description"] =
         json!("Um componente do serviço está indisponível.");
+
     doc.operation("get", "/api/health", health);
 
     for (path, summary, schema) in [
@@ -31,13 +32,28 @@ pub(super) fn register(doc: &mut Contract) {
     }
 
     let search = json!([
-        {"name":"search","in":"query","required":true,"schema":{
-            "type":"string","minLength":2,"maxLength":160
-        }},
-        query("limit", "Quantidade por categoria.", json!({
-            "type":"integer","minimum":1,"maximum":20,"default":12
-        }))
+        {
+            "name": "search",
+            "in": "query",
+            "required": true,
+            "schema": {
+                "type": "string",
+                "minLength": 2,
+                "maxLength": 160
+            }
+        },
+        query(
+            "limit",
+            "Quantidade por categoria.",
+            json!({
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 20,
+                "default": 12
+            })
+        )
     ]);
+
     doc.operation(
         "get",
         "/api/search",

@@ -1,13 +1,9 @@
-use super::Contract;
+use crate::openapi::Contract;
 
-mod models;
-mod routes;
+mod publication;
 mod supplement;
-mod training;
 
 pub(super) fn register(doc: &mut Contract) {
-    routes::register(doc);
-    models::register(doc);
+    publication::register(doc);
     supplement::register(doc);
-    training::register(doc);
 }

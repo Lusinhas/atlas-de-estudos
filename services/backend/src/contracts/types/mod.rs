@@ -8,19 +8,27 @@ pub(super) use records::{fields, items, nullable, optional, page};
 mod records;
 
 pub(super) fn register(doc: &mut Contract) {
-    doc.schema("UnknownObject", json!({"type":"object"}));
+    doc.schema("UnknownObject", json!({"type": "object"}));
     doc.schema(
         "OpenApiDocument",
         object(
             &["openapi", "info", "paths"],
             json!({
-                "openapi":{"type":"string"},"info":reference("UnknownObject"),
-                "servers":array("UnknownObject"),"paths":reference("UnknownObject"),
-                "components":reference("UnknownObject")
+                "openapi": {"type": "string"},
+                "info": reference("UnknownObject"),
+                "servers": array("UnknownObject"),
+                "paths": reference("UnknownObject"),
+                "components": reference("UnknownObject")
             }),
         ),
     );
-    doc.schema("Error", object(&["error"], json!({"error":object(
-        &["code","message","requestId"], fields(&["code","message","requestId"],&[],&[])
-    )})));
+    doc.schema(
+        "Error",
+        object(
+            &["error"],
+            json!({
+                "error": object(&["code", "message", "requestId"], fields(&["code", "message", "requestId"], &[], &[]))
+            }),
+        ),
+    );
 }

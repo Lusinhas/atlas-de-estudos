@@ -7,12 +7,25 @@ use super::super::{
 use crate::openapi::Contract;
 
 pub(super) fn register(doc: &mut Contract) {
-    doc.schema("Reviews",object(&["items"],json!({"items":{"type":"array","items":object(
-        &["skill","title","questions"], json!({
-            "skill":{"type":"string","enum":["fracoes","porcentagem"]},"title":{"type":"string"},
-            "questions":{"type":"array","items":object(&["id","title"],fields(&["id","title"],&[],&[]))}
-        })
-    )}})));
+    let question = object(&["id", "title"], fields(&["id", "title"], &[], &[]));
+    let group = object(
+        &["skill", "title", "questions"],
+        json!({
+            "skill": {
+                "type": "string",
+                "enum": ["fracoes", "porcentagem"]
+            },
+            "title": {"type": "string"},
+            "questions": {
+                "type": "array",
+                "items": question
+            }
+        }),
+    );
+
+    let reviews = json!({"items": {"type": "array", "items": group}});
+    doc.schema("Reviews", object(&["items"], reviews));
+
     doc.schema(
         "OfflineLesson",
         object(
@@ -24,16 +37,20 @@ pub(super) fn register(doc: &mut Contract) {
             ),
         ),
     );
+
     doc.schema("OfflineList", items("OfflineLesson"));
+
     doc.schema(
         "OfflinePacket",
         object(
             &["lesson", "questions"],
             json!({
-                "lesson":reference("LessonDetail"),"questions":array("QuestionDetail")
+                "lesson": reference("LessonDetail"),
+                "questions": array("QuestionDetail")
             }),
         ),
     );
+
     doc.schema(
         "SurpriseLesson",
         object(
@@ -41,41 +58,40 @@ pub(super) fn register(doc: &mut Contract) {
             fields(&["lessonId", "title", "urlSlug", "slug"], &[], &[]),
         ),
     );
+
     doc.schema("Surprise", items("SurpriseLesson"));
 }
 
 pub(super) fn routes(doc: &mut Contract) {
-    doc.operation(
-        "get",
-        "/api/reviews",
-        get(
-            "Caderno",
+    let routes = [
+        (
+            "/api/reviews",
             "Consultar grupos de revisão",
             "Reviews",
             vec![option("questionId")],
-            &[],
+            &[][..],
         ),
-    );
-    doc.operation(
-        "get",
-        "/api/offline",
-        get(
-            "Caderno",
+        (
+            "/api/offline",
             "Listar aulas disponíveis offline",
             "OfflineList",
             vec![],
             &[],
         ),
-    );
-    doc.operation(
-        "get",
-        "/api/offline/{id}",
-        get(
-            "Caderno",
+        (
+            "/api/offline/{id}",
             "Baixar conteúdo de uma aula",
             "OfflinePacket",
             vec![],
             &["404"],
         ),
-    );
+    ];
+
+    for (path, summary, schema, parameters, errors) in routes {
+        doc.operation(
+            "get",
+            path,
+            get("Caderno", summary, schema, parameters, errors),
+        );
+    }
 }

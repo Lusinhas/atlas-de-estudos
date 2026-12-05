@@ -21,16 +21,18 @@ pub(super) fn register(doc: &mut Contract) {
         query(
             "hasSolution",
             "Restringe a questões com resolução.",
-            json!({"type":"boolean"}),
+            json!({"type": "boolean"}),
         ),
         query(
             "sort",
             "A ordem padrão é a mais recente.",
             json!({
-                "type":"string","enum":["recent","oldest","difficulty"]
+                "type": "string",
+                "enum": ["recent", "oldest", "difficulty"]
             }),
         ),
     ]);
+
     doc.operation(
         "get",
         "/api/questions",
@@ -42,6 +44,7 @@ pub(super) fn register(doc: &mut Contract) {
             &["400"],
         ),
     );
+
     doc.operation(
         "get",
         "/api/questions/{id}",
@@ -52,7 +55,7 @@ pub(super) fn register(doc: &mut Contract) {
             vec![query(
                 "examId",
                 "Identificador do caderno da ocorrência.",
-                json!({"type":"string"}),
+                json!({"type": "string"}),
             )],
             &["404", "409"],
         ),
@@ -60,6 +63,7 @@ pub(super) fn register(doc: &mut Contract) {
 
     let mut exams = options(&["institutions", "years", "kinds", "phases"]);
     exams.push(option("search"));
+
     doc.operation(
         "get",
         "/api/exams",
@@ -71,6 +75,7 @@ pub(super) fn register(doc: &mut Contract) {
             &["400"],
         ),
     );
+
     doc.operation(
         "get",
         "/api/exams/{id}",

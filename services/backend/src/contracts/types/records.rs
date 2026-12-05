@@ -13,14 +13,14 @@ pub(in crate::openapi) fn fields(
         (booleans, "boolean"),
     ] {
         for key in keys {
-            map.insert((*key).into(), json!({"type":kind}));
+            map.insert((*key).into(), json!({"type": kind}));
         }
     }
     Value::Object(map)
 }
 
 pub(in crate::openapi) fn items(name: &str) -> Value {
-    object(&["items"], json!({"items":array(name)}))
+    object(&["items"], json!({"items": array(name)}))
 }
 
 pub(in crate::openapi) fn page(name: &str, extra: Value) -> Value {
@@ -34,7 +34,7 @@ pub(in crate::openapi) fn page(name: &str, extra: Value) -> Value {
 }
 
 pub(in crate::openapi) fn nullable(schema: Value) -> Value {
-    json!({"anyOf":[schema,{"type":"null"}]})
+    json!({"anyOf": [schema, {"type": "null"}]})
 }
 
 pub(in crate::openapi) fn optional(name: &str) -> Value {

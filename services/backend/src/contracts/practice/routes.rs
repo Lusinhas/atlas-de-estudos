@@ -11,9 +11,13 @@ pub(super) fn register(doc: &mut Contract) {
         "count",
         "Número máximo de questões sorteadas.",
         json!({
-            "type":"integer","minimum":1,"maximum":60,"default":10
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 60,
+            "default": 10
         }),
     ));
+
     doc.operation(
         "get",
         "/api/simulations",
@@ -25,6 +29,7 @@ pub(super) fn register(doc: &mut Contract) {
             &["400"],
         ),
     );
+
     doc.operation(
         "get",
         "/api/simulations/{id}",
@@ -36,6 +41,7 @@ pub(super) fn register(doc: &mut Contract) {
             &["404"],
         ),
     );
+
     doc.operation(
         "post",
         "/api/simulations",
@@ -60,6 +66,7 @@ pub(super) fn register(doc: &mut Contract) {
             &["404", "409"],
         ),
     );
+
     doc.operation(
         "post",
         "/api/assessments/{id}",

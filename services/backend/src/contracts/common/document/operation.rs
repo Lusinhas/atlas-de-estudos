@@ -4,7 +4,7 @@ use utoipa::openapi::path::HttpMethod;
 pub(super) fn complete(method: &str, path: &str, operation: &mut Value) {
     let authenticated = path != "/api/health";
     if authenticated {
-        operation["security"] = json!([{"studentSession":[]},{}]);
+        operation["security"] = json!([{"studentSession": []}, {}]);
     }
     parameters(path, operation);
 
@@ -32,8 +32,11 @@ pub(super) fn complete(method: &str, path: &str, operation: &mut Value) {
 
         let headers = fields.entry("headers").or_insert_with(|| json!({}));
         headers["X-Request-Id"] = json!({
-            "description":"Identificador de correlação criado pelo servidor.",
-            "schema":{"type":"string","format":"uuid"}
+            "description": "Identificador de correlação criado pelo servidor.",
+            "schema": {
+                "type": "string",
+                "format": "uuid"
+            }
         });
     }
 }
@@ -53,15 +56,20 @@ fn parameters(path: &str, operation: &mut Value) {
     }) {
         if !parameters.iter().any(|param| param["name"] == name) {
             parameters.push(json!({
-                "name":name,"in":"path","required":true,"schema":{"type":"string"}
+                "name": name,
+                "in": "path",
+                "required": true,
+                "schema": {"type": "string"}
             }));
         }
     }
 }
 
 fn error(description: &str) -> Value {
-    json!({"description":description,
-        "content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}})
+    json!({
+        "description": description,
+        "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+    })
 }
 
 pub(super) fn id(method: &str, path: &str) -> String {
