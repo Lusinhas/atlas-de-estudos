@@ -18,6 +18,12 @@ Quando o cadastro exige confirmação, o site abre **Confira seu e-mail**. Quem 
 
 Desmarque **Exigir login para acessar o acervo** para permitir leitura anônima. Nesse modo, o painel usa as credenciais editoriais próprias, definidas no provisionamento. Para voltar ao modo restrito, mantenha pelo menos um administrador ativo, com o e-mail confirmado se essa política estiver ligada. Antes de salvar, confirme que consegue entrar com essa conta.
 
+## Escolher uma nova senha
+
+Use uma frase única ou uma senha gerada pelo seu gerenciador. O Atlas pede pelo menos 15 caracteres, sem contar espaços nas extremidades, e aceita até 512 bytes em UTF-8. Você pode colar o texto e usar letras acentuadas, espaços e outros caracteres Unicode.
+
+O cadastro, a criação pelo painel, a troca e a recuperação usam a mesma verificação local. Evite senhas comuns com números no fim, sequências de teclado, repetições e o identificador da sua conta, incluindo o e-mail ou a parte antes do `@`. Sua senha atual continua funcionando até você trocá-la.
+
 ## Lembrar o login
 
 Na entrada, marque **Lembrar de mim** para manter a sessão ao fechar e reabrir o navegador, até completar oito horas após concluir o login. A opção começa desmarcada. Nesse caso, o navegador recebe um cookie de sessão e pode preservá-lo se tiver restauração de abas ativa. O limite de oito horas vale nos dois casos. Enquanto a segunda etapa estiver pendente, o login tem cinco minutos para ser concluído e o cookie continua sendo de sessão.

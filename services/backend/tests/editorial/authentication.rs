@@ -1,17 +1,48 @@
-use crate::features::account::{access::origin, signin::password};
+use crate::features::account::{
+    access::origin,
+    password::{Replacement, verify},
+};
 use axum::body::Body;
 use axum::extract::Request;
 
 #[test]
 fn passwords_use_salted_argon_and_verify_the_existing_account() {
-    let first = password::encode("a secure test password").unwrap();
-    let second = password::encode("a secure test password").unwrap();
+    let replacement =
+        || Replacement::validate("a secure test password", "editor").unwrap();
+    let first = replacement().encode().unwrap();
+    let second = replacement().encode().unwrap();
 
     assert_ne!(first, second);
     assert!(first.starts_with("$argon2id$"));
-    assert!(password::verify("a secure test password", &first));
-    assert!(!password::verify("an incorrect password", &first));
-    assert!(password::encode("short").is_err());
+    assert!(verify("a secure test password", &first));
+    assert!(!verify("an incorrect password", &first));
+}
+
+#[test]
+fn new_password_policy_rejects_predictable_values_and_accepts_unicode() {
+    let check =
+        |password| Replacement::validate(password, "pessoa-do-estudo@example.invalid");
+    for weak in [
+        "curta demais",
+        "     senha curta      ",
+        "PESSOA-DO-ESTUDO@EXAMPLE.INVALID",
+        "pessoa-do-estudo",
+        "Minha Senha123456!!",
+        "ｐａｓｓｗｏｒｄ123456789!",
+        "1234567890123456!",
+        "qwertyuiopasdfghjkl",
+        "13924azB13924azB",
+        "🔒🔒🔒🔒🔒🔒🔒🔒🔒🔒🔒🔒🔒🔒🔒",
+    ] {
+        assert!(matches!(check(weak), Err(failure) if failure.1 == "PASSWORD_POLICY"));
+    }
+
+    assert!(check("uma avó lê histórias ao pôr do sol").is_ok());
+    assert!(check("marfim pão sal").is_err());
+    let longest = format!("{} janela azul", "é".repeat(250));
+    assert_eq!(longest.len(), 512);
+    assert!(check(&longest).is_ok());
+    assert!(check(&format!("{longest}!")).is_err());
 }
 
 #[test]

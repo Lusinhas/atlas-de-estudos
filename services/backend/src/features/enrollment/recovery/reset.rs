@@ -6,9 +6,7 @@ use serde_json::{Value, json};
 use worker::{D1PreparedStatement, Env};
 
 use crate::{
-    features::{
-        account::signin::password, factors::recovery, student::policy::network_limit,
-    },
+    features::{account::password, factors::recovery, student::policy::network_limit},
     platform::store::Db,
     transport::{
         request::{field, json_body},
@@ -27,8 +25,7 @@ pub(super) async fn complete(State(env): State<Env>, req: Request) -> Result<Res
 
     let data = json_body(req, 32_768).await?;
     let reset = Reset::lookup(&db, &data).await?;
-    let replacement = field(&data, "password", 512)?;
-    password::validate(replacement)?;
+    let replacement = password::Replacement::read(&data, "password", &reset.email)?;
 
     let mut writes = vec![reset.guard(&db)?];
     writes.extend(
@@ -39,7 +36,7 @@ pub(super) async fn complete(State(env): State<Env>, req: Request) -> Result<Res
             .flatten(),
     );
 
-    let encoded = password::encode(replacement)?;
+    let encoded = replacement.encode()?;
     writes.push(db.sql(
         "UPDATE student_users SET password_hash=? WHERE id=?",
         &[json!(encoded), json!(reset.student)],

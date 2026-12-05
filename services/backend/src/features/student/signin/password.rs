@@ -8,7 +8,7 @@ use worker::Env;
 
 use crate::{
     features::{
-        account::{access::origin, signin::password},
+        account::{access::origin, password},
         student::{policy, session},
     },
     platform::store::Db,
@@ -34,7 +34,6 @@ pub(crate) async fn rotate(db: &Db, req: Request, editorial: bool) -> Result<Res
     let (parts, body) = req.into_parts();
     let data = json_body(Request::new(body), 4096).await?;
     let current = field(&data, "currentPassword", 512)?;
-    let replacement = field(&data, "newPassword", 512)?;
     policy::limit(db, &parts.headers, "password", &user.email).await?;
 
     let row = db
@@ -50,7 +49,8 @@ pub(crate) async fn rotate(db: &Db, req: Request, editorial: bool) -> Result<Res
         return Err(Failure::denied());
     }
 
-    let encoded = password::encode(replacement)?;
+    let encoded =
+        password::Replacement::read(&data, "newPassword", &user.email)?.encode()?;
     apply(db, &user, old, encoded, editorial).await?;
 
     let mut response = reply(200, json!({"ok":true}));

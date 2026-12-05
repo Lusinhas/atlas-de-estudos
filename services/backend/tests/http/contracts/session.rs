@@ -43,12 +43,24 @@ pub fn rotate(site: &crate::host::Site, session: &Session) {
         ("cookie", session.cookies.as_str()),
         ("x-csrf-token", session.csrf.as_str()),
     ];
+    let path = "/api/admin/password";
+    let weak = serde_json::json!({
+        "currentPassword": site.settings.password,
+        "newPassword": "qwertyuiopasdfghjkl"
+    });
+    let refused = site.write("POST", path, &headers, weak);
+    assert_eq!(refused.status(), 400);
+    assert_eq!(
+        crate::host::json_body(refused)["error"]["code"],
+        "PASSWORD_POLICY"
+    );
+
     let body = serde_json::json!({
         "currentPassword": site.settings.password,
-        "newPassword": site.settings.password.repeat(2)
+        "newPassword": "Mapa e bússola na biblioteca"
     });
 
-    let response = site.write("POST", "/api/admin/password", &headers, body);
+    let response = site.write("POST", path, &headers, body);
 
     assert_eq!(response.status(), 200);
     let fresh = cookie_header(response.headers());

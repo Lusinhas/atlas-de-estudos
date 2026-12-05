@@ -2,7 +2,7 @@ use axum::extract::Request;
 use serde_json::json;
 
 use crate::{
-    features::account::signin::password,
+    features::account::password,
     platform::store::Db,
     transport::response::{Failure, Result},
 };

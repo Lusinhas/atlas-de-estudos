@@ -39,6 +39,14 @@ fn resets_password_once_revokes_every_session_and_preserves_mfa() {
     assert_eq!(session::view(&site, &full)["authenticated"], true);
 
     let code = totp(&reset.totp_secret);
+    let weak = site.write(
+        "POST",
+        COMPLETE,
+        &[],
+        json!({"token":reset.active,"password":user.email,"code":code}),
+    );
+    assert_eq!(weak.status(), 400);
+    assert_eq!(json_body(weak)["error"]["code"], "PASSWORD_POLICY");
     let winner = race::replace(&site, &reset.active, &reset.sibling, &code);
     reject(&site, &reset.active);
     reject(&site, &reset.sibling);

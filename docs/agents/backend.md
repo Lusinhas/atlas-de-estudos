@@ -151,11 +151,14 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [identity.rs](../../services/backend/src/features/account/access/identity.rs) — Representa a identidade editorial, monta o resumo de sessão e prepara auditoria condicionada a sessão ainda ativa.
         - [mod.rs](../../services/backend/src/features/account/access/mod.rs) — Valida os cookies de sessão e, em mutações, exige origem válida e o token CSRF vinculado à sessão.
         - [origin.rs](../../services/backend/src/features/account/access/origin.rs) — Compara a origem HTTP com `WEB_ORIGIN` ou com a origem do endereço recebido na operação.
+      - `password/`
+        - [hash.rs](../../services/backend/src/features/account/password/hash.rs) — Confere credenciais existentes com Argon2 e cria hashes com salt aleatório para novas senhas aprovadas.
+        - [mod.rs](../../services/backend/src/features/account/password/mod.rs) — Expõe a verificação de credenciais e o tipo para estabelecer uma nova senha.
+        - [policy.rs](../../services/backend/src/features/account/password/policy.rs) — Valida localmente comprimento, valores previsíveis e coincidência com a identificação ao estabelecer senhas.
       - `signin/`
         - [limits.rs](../../services/backend/src/features/account/signin/limits.rs) — Calcula identificadores por janela, reaproveita tentativas ativas do contador anterior e poda contadores expirados.
         - [login.rs](../../services/backend/src/features/account/signin/login.rs) — Aplica o limite de tentativas, verifica o hash da conta e coordena login e troca de senha.
         - [mod.rs](../../services/backend/src/features/account/signin/mod.rs) — Declara os módulos de credenciais, login e emissão de cookies usados pelas rotas de conta.
-        - [password.rs](../../services/backend/src/features/account/signin/password.rs) — Valida senhas com Argon2 e cria novos hashes com salt aleatório dentro do limite aceito.
         - [session.rs](../../services/backend/src/features/account/signin/session.rs) — Emite sessões com expiração e cookies. Na troca de senha, revalida a sessão, registra a ação e revoga as sessões anteriores no mesmo lote.
     - `archive/`
       - [mod.rs](../../services/backend/src/features/archive/mod.rs) — Registra exportação por plano e volume e importação do acervo na área editorial.

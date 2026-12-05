@@ -25,10 +25,21 @@ pub(super) fn configure(site: &Site, editor: &[(&str, &str)]) {
 
     let email = "inscricao@example.invalid";
     let body = super::credentials(site, email);
-    let created = site.write("POST", "/api/student/register", &[], body);
+    let endpoint = "/api/student/register";
+    let weak = json!({"email":email,"password":"senha12345678901!"});
+    let refused = site.write("POST", endpoint, &[], weak);
+    assert_eq!(refused.status(), 400);
+    assert_eq!(json_body(refused)["error"]["code"], "PASSWORD_POLICY");
+    let created = site.write("POST", endpoint, &[], body);
     assert_eq!(created.status(), 202);
     assert_eq!(json_body(created), json!({"ok":true}));
     super::login(site, email, false);
+    let legacy = json!({"email":"legado@example.invalid","password":"123456789012"});
+    assert_eq!(
+        site.write("POST", "/api/student/login", &[], legacy)
+            .status(),
+        200
+    );
 
     let public = site.write("PATCH", path, editor, json!({"accessRequired":false}));
     assert_eq!(public.status(), 200);

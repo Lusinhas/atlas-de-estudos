@@ -6,10 +6,10 @@ use axum::response::Response;
 use serde_json::json;
 use worker::{Context, Env};
 
-use crate::features::account::{authorize_admin, signin::password};
+use crate::features::account::{authorize_admin, password};
 use crate::features::student::policy::{email, settings};
 use crate::platform::{crypto::random, store::Db};
-use crate::transport::request::{field, identifier, json_body};
+use crate::transport::request::{identifier, json_body};
 use crate::transport::response::{Result, reply};
 
 use super::super::delivery;
@@ -27,7 +27,8 @@ pub(super) async fn create(
     let data = json_body(req, 4096).await?;
     let address = email(&data)?;
     let role = roles::create(&data)?;
-    let password = password::encode(field(&data, "password", 512)?)?;
+    let password =
+        password::Replacement::read(&data, "password", &address)?.encode()?;
     let id = random(16);
 
     let result = db

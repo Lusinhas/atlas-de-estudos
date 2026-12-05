@@ -23,8 +23,18 @@ export async function students(host: Miniflare, verifyEmail: boolean) {
     SELECT ?,?,password_hash,1,? FROM admin_users WHERE username=?`);
   const admin = "administrador@example.invalid";
   const publisher = "editor@example.invalid";
+  const legacyHash = await Bun.password.hash("123456789012", {
+    algorithm: "argon2id",
+    memoryCost: 19456,
+    timeCost: 2,
+  });
 
   await db.batch([
+    db
+      .prepare(
+        "INSERT INTO student_users(id,email,password_hash,email_verified) VALUES(?,?,?,1)",
+      )
+      .bind(crypto.randomUUID(), "legado@example.invalid", legacyHash),
     staff.bind(crypto.randomUUID(), admin, "admin", editor),
     staff.bind(crypto.randomUUID(), publisher, "editor", editor),
     db

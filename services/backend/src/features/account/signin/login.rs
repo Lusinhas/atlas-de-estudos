@@ -3,8 +3,8 @@ use axum::response::Response;
 use serde_json::json;
 use worker::Env;
 
-use super::{limits, password as credentials, session};
-use crate::features::account::{access, authorize};
+use super::{limits, session};
+use crate::features::account::{access, authorize, password as credentials};
 use crate::platform::store::Db;
 use crate::transport::request::{field, header, json_body};
 use crate::transport::response::{Failure, Result};
@@ -70,7 +70,9 @@ pub async fn password(State(env): State<Env>, req: Request) -> Result<Response> 
         return Err(Failure::denied());
     }
 
-    let replacement = credentials::encode(field(&data, "newPassword", 512)?)?;
+    let username = user["username"].as_str().ok_or_else(Failure::denied)?;
+    let replacement =
+        credentials::Replacement::read(&data, "newPassword", username)?.encode()?;
     let request = Request::from_parts(parts, axum::body::Body::empty());
     session::issue(&db, &request, &user, Some((identity, replacement))).await
 }

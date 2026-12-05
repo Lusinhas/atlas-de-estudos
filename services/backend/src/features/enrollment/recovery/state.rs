@@ -25,6 +25,7 @@ pub(super) enum Method {
 pub(super) struct Reset {
     pub digest: String,
     pub student: String,
+    pub email: String,
     pub method: Method,
 }
 
@@ -36,12 +37,14 @@ impl Reset {
         }
 
         let digest = hash(token.as_bytes());
-        let query = format!("SELECT u.id,{TOTP} AS totp,{PASSKEY} AS passkey {ACTIVE}");
+        let query =
+            format!("SELECT u.id,u.email,{TOTP} AS totp,{PASSKEY} AS passkey {ACTIVE}");
         let row = db
             .one(&query, &[json!(digest)])
             .await?
             .ok_or_else(invalid)?;
         let student = row["id"].as_str().ok_or_else(invalid)?.to_owned();
+        let email = row["email"].as_str().ok_or_else(invalid)?.to_owned();
         let method = match (row["totp"] == 1, row["passkey"] == 1) {
             (true, _) => Method::Totp,
             (false, true) => Method::Passkey,
@@ -51,6 +54,7 @@ impl Reset {
         Ok(Self {
             digest,
             student,
+            email,
             method,
         })
     }

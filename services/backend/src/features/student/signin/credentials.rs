@@ -8,7 +8,7 @@ use worker::Env;
 
 use crate::{
     features::{
-        account::{access::origin, signin::password},
+        account::{access::origin, password},
         factors,
         student::{policy, session},
     },

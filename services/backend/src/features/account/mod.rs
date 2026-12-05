@@ -1,4 +1,5 @@
 pub(crate) mod access;
+pub(crate) mod password;
 pub(crate) mod signin;
 
 use signin::{login, session};

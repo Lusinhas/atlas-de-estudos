@@ -6,11 +6,11 @@ use axum::response::Response;
 use serde_json::json;
 use worker::{Context, Env};
 
-use crate::features::account::{access::origin, signin::password};
+use crate::features::account::{access::origin, password};
 use crate::features::student::policy::{email, limit, settings};
 use crate::platform::crypto::random;
 use crate::platform::store::Db;
-use crate::transport::request::{field, json_body};
+use crate::transport::request::json_body;
 use crate::transport::response::{Failure, Result, reply};
 
 use super::super::delivery;
@@ -43,7 +43,8 @@ pub(super) async fn register(
     let address = email(&data)?;
     limit(&db, &headers, "register", &address).await?;
 
-    let password = password::encode(field(&data, "password", 512)?)?;
+    let password =
+        password::Replacement::read(&data, "password", &address)?.encode()?;
     let id = random(16);
     let created = db
         .one(

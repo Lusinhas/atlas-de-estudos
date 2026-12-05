@@ -10,6 +10,10 @@ pub(super) fn lifecycle(site: &Site, headers: &[(&str, &str)]) {
     assert_eq!(json_body(register)["error"]["code"], "REGISTRATION_CLOSED");
 
     let users = "/api/admin/students";
+    let weak = json!({"email":email,"password":email.to_uppercase()});
+    let refused = site.write("POST", users, headers, weak);
+    assert_eq!(refused.status(), 400);
+    assert_eq!(json_body(refused)["error"]["code"], "PASSWORD_POLICY");
     let created = site.write("POST", users, headers, &body);
     assert_eq!(created.status(), 201);
     let person = json_body(created);
