@@ -54,7 +54,7 @@ O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute
     - [index.ts](../../scripts/origin/index.ts) — Conduz a conferência com revisões de referência e apresenta o número de coincidências.
     - [compare.ts](../../scripts/origin/compare.ts) — Compara o conteúdo e as sequências de tokens para identificar arquivos ou trechos iguais entre revisões.
     - [references.ts](../../scripts/origin/references.ts) — Indica as revisões de comparação e torna as fontes de referência disponíveis em clones rasos.
-    - [repository.ts](../../scripts/origin/repository.ts) — Lê arquivos autorais no diretório de trabalho e recupera os blobs históricos em lote pelo Git.
+    - [repository.ts](../../scripts/origin/repository.ts) — Lista os arquivos do projeto considerados pelo Git, lê as fontes atuais e recupera em lote o conteúdo das revisões históricas.
   - **release/**
     - [index.ts](../../scripts/release/index.ts) — Gera configurações temporárias específicas da instalação e chama o Wrangler para migrar, simular ou publicar os serviços na ordem correta.
     - [command.ts](../../scripts/release/command.ts) — Executa o Wrangler instalado pelo projeto com Bun e propaga falhas de saída.
@@ -62,7 +62,7 @@ O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute
     - [monitoring.ts](../../scripts/release/monitoring.ts) — Traduz a escolha de monitoramento em um binding explícito e nas opções de privacidade do Workers Logs.
   - **verify/**
     - [index.ts](../../scripts/verify/index.ts) — Aplica os verificadores às árvores dos serviços, scripts, testes e documentação.
-    - [layout.ts](../../scripts/verify/layout.ts) — Confere profundidade, índices, nomes e separação entre módulos finais e diretórios de agrupamento.
+    - [layout.ts](../../scripts/verify/layout.ts) — Confere profundidade, índices, nomes e diretórios de agrupamento. Detecta pastas versionáveis ao lado de suites/ na raiz dos testes.
     - [manual.ts](../../scripts/verify/manual.ts) — Compara os caminhos versionáveis da suíte, dos serviços e das ferramentas com as folhas descritas nos mapas para agentes.
     - [spacing.ts](../../scripts/verify/spacing.ts) — Encontra blocos de código e declarações que precisam do espaço previsto nas regras de legibilidade.
 

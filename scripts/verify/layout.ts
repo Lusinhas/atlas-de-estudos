@@ -5,6 +5,20 @@ const source = /\.(?:rs|ts|tsx|css|sql)$/;
 const indexes = /^(?:index\.(?:ts|tsx)|lib\.rs|mod\.rs)$/;
 const named = /^[a-z]+(?:\.(?:test|spec))?\.(?:rs|ts|tsx|css)$/;
 
+export function suiteDirectories(files: string[]) {
+  const siblings = new Set<string>();
+
+  for (const file of files) {
+    const [root, directory, child] = file.split("/", 3);
+
+    if (root === "tests" && child && directory !== "suites") {
+      siblings.add(`tests/${directory}/`);
+    }
+  }
+
+  return Array.from(siblings, (path) => `Mova ${path} para dentro de tests/suites/.`);
+}
+
 export function layout(
   path: string,
   issues: string[],

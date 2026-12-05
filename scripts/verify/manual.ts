@@ -1,26 +1,12 @@
-import { execFileSync } from "node:child_process";
-import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { basename, resolve } from "node:path";
+import { projectFiles } from "../origin/repository";
 
 const guide = "docs/agents";
 const leaf = /^\s*[-*] \[([^\]]+)\]\(([^)]+)\)\s+—\s+\S/gmu;
 
 export function inventory() {
-  const files = execFileSync("git", [
-    "ls-files",
-    "--cached",
-    "--others",
-    "--exclude-standard",
-    "-z",
-    "--",
-    ".github",
-    "scripts",
-    "services",
-    "tests",
-  ])
-    .toString()
-    .split("\0")
-    .filter((file) => file && existsSync(file));
+  const files = projectFiles(".github", "scripts", "services", "tests");
   const pending = new Set(files.map((file) => resolve(file)));
   const issues: string[] = [];
 

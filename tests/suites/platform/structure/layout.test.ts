@@ -2,7 +2,7 @@ import { expect, test } from "bun:test";
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
-import { layout } from "@scripts/verify/layout";
+import { layout, suiteDirectories } from "@scripts/verify/layout";
 
 function verify(paths: string[], needsIndex: boolean) {
   const root = mkdtempSync(join(tmpdir(), "atlas-layout-"));
@@ -22,6 +22,21 @@ function verify(paths: string[], needsIndex: boolean) {
     rmSync(root, { recursive: true, force: true });
   }
 }
+
+test("a paridade e seus arquivos de referência pertencem à árvore de suítes", () => {
+  expect(
+    suiteDirectories([
+      "tests/playwright.config.ts",
+      "tests/bun.lock",
+      "tests/suites/appearance/parity/index.ts",
+      "tests/suites/appearance/snapshots/celular/inicio.png",
+    ]),
+  ).toEqual([]);
+
+  expect(
+    suiteDirectories(["tests/parity/frame.ts", "tests/parity/captures/inicio.png"]),
+  ).toEqual(["Mova tests/parity/ para dentro de tests/suites/."]);
+});
 
 test("a dispensa de índice não permite misturar cenários e subdiretórios", () => {
   const issues = verify(["index.ts", "region.ts", "dom/text.ts"], false);

@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 
 export type Document = { path: string; body: string };
 
@@ -11,22 +11,33 @@ function authored(path: string) {
   return /\.(?:[cm]?[jt]sx?|rs|css|sql|html)$/.test(path);
 }
 
-export function currentSources(): Document[] {
-  return git(["ls-files", "--cached", "--others", "--exclude-standard", "-z"])
+export function projectFiles(...roots: string[]) {
+  return git([
+    "ls-files",
+    "--cached",
+    "--others",
+    "--exclude-standard",
+    "-z",
+    "--",
+    ...roots,
+  ])
     .toString()
     .split("\0")
-    .filter(authored)
-    .flatMap((path) => {
-      try {
-        return [{ path, body: readFileSync(path, "utf8") }];
-      } catch (error) {
-        if ((error as NodeJS.ErrnoException).code === "ENOENT") {
-          return [];
-        }
+    .filter((path) => path && existsSync(path));
+}
 
-        throw error;
+export function currentSources(files = projectFiles()): Document[] {
+  return files.filter(authored).flatMap((path) => {
+    try {
+      return [{ path, body: readFileSync(path, "utf8") }];
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+        return [];
       }
-    });
+
+      throw error;
+    }
+  });
 }
 
 export function priorSources(reference: string): Document[] {

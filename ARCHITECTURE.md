@@ -31,6 +31,8 @@ Cada serviço tem seu manifesto e lockfile. No frontend, `application/` compõe 
 
 A raiz de `tests/` reúne os manifestos e as configurações do Bun, Biome, TypeScript e Playwright. As suítes ficam em `tests/suites/`, agrupadas em três áreas.
 
+A comparação com produção começa em [`tests/suites/appearance/parity/`](tests/suites/appearance/parity/). O comando `make check-tree` verifica que `suites/` é o único subdiretório versionado de `tests/`.
+
 | Para trabalhar em… | Abra |
 | --- | --- |
 | Navegação, caderno, prática e estudo do ponto de vista do estudante | [Jornadas por funcionalidade](tests/suites/features/) |

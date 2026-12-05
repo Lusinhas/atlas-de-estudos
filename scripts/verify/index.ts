@@ -1,7 +1,7 @@
 import { relative } from "node:path";
 
-import { currentSources } from "../origin/repository";
-import { layout } from "./layout";
+import { currentSources, projectFiles } from "../origin/repository";
+import { layout, suiteDirectories } from "./layout";
 import { inventory } from "./manual";
 import { separation } from "./spacing";
 
@@ -33,7 +33,7 @@ export async function verify(part?: string) {
   }
 
   const errors: string[] = [];
-  const sources = currentSources();
+  const files = projectFiles();
 
   if (part !== "space") {
     for (const service of ["backend", "frontend"]) {
@@ -42,11 +42,12 @@ export async function verify(part?: string) {
     }
 
     layout("services/frontend/scripts", errors);
+    errors.push(...suiteDirectories(files));
     layout("tests/suites", errors, testIndex);
 
     const groups = new Set<string>();
 
-    for (const { path } of sources) {
+    for (const path of files) {
       const group = /^scripts\/[^/]+(?=\/)/.exec(path)?.[0];
 
       if (group) {
@@ -60,7 +61,7 @@ export async function verify(part?: string) {
   }
 
   if (part !== "tree") {
-    for (const { path, body } of sources) {
+    for (const { path, body } of currentSources(files)) {
       errors.push(...separation(body, path));
     }
   }

@@ -224,5 +224,5 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
     - **structure/**
 
-      - [layout.test.ts](../../tests/suites/platform/structure/layout.test.ts) — Exercita as regras de profundidade, índices de módulo, pastas de testes e separação entre arquivos e subdiretórios.
+      - [layout.test.ts](../../tests/suites/platform/structure/layout.test.ts) — Confere profundidade, índices e agrupamento. Exercita a regra que mantém as suítes e suas referências visuais dentro de tests/suites/.
       - [origin.test.ts](../../tests/suites/platform/structure/origin.test.ts) — Verifica quais endereços podem ser usados como origem local nas suítes com operações de escrita.
