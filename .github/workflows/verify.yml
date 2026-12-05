@@ -73,6 +73,8 @@ jobs:
 
   workers:
     name: Compilação dos Workers
+    outputs:
+      devices: ${{ steps.devices.outputs.projects }}
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -101,6 +103,12 @@ jobs:
           path: services/frontend/.atlas/assets
           key: atlas-art-${{ hashFiles('services/frontend/scripts/assets/catalog/**') }}
           restore-keys: atlas-art-
+      - name: Ler os dispositivos configurados no Playwright
+        id: devices
+        working-directory: tests
+        run: |
+          bun -e 'import config from "./playwright.config";
+            console.log("projects=" + JSON.stringify(config.projects.map(p => p.name)))' >> "$GITHUB_OUTPUT"
       - run: make -j2 build
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
@@ -148,7 +156,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        device: [computador, celular]
+        device: ${{ fromJSON(needs.workers.outputs.devices) }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
