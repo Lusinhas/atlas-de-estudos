@@ -1,4 +1,5 @@
-import type { Exam, Listing, Question } from "~/features/practice/data";
+import type { Listing } from "~/features/practice/catalog/bank";
+import type { Question } from "~/features/practice/question/reader";
 import {
   Badge,
   Banner,
@@ -10,6 +11,7 @@ import {
   snippet,
 } from "~/features/practice/ui";
 import { RichText } from "~/ui/content";
+import type { Exam } from "./booklet";
 
 export function Book({
   url,

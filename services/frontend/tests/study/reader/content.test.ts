@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
-import type { Block } from "~/features/study/data";
 import { partition } from "~/features/study/reader/content/chapters";
+import type { Block } from "~/features/study/reader/publication";
 
 test("separa leitura, exercícios e exemplos sem mostrar o comentário na teoria", () => {
   const blocks: Block[] = [
@@ -54,7 +54,7 @@ test("preserva coeficientes e resto durante a divisão sintética", async () => 
 test("abre uma publicação sem suplemento e preserva seu resumo", async () => {
   const { createElement } = await import("react");
   const { renderToStaticMarkup } = await import("react-dom/server");
-  const { Page } = await import("~/features/study/routing");
+  const { Page } = await import("~/features/study/screen");
   const lesson = {
     id: "id",
     title: "Períodos",

@@ -1,4 +1,4 @@
-import type { Exam, Label, Listing } from "~/features/practice/data";
+import type { Label, Listing } from "~/features/practice/catalog/bank";
 import {
   Banner,
   caption,
@@ -11,6 +11,7 @@ import {
   search,
 } from "~/features/practice/ui";
 import { Icon } from "~/ui/elements";
+import type { Exam } from "./booklet";
 
 export function Exams({
   url,

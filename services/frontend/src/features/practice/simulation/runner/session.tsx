@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import type { Catalog } from "~/features/practice/data";
+import type { Catalog } from "~/features/practice/catalog/bank";
 import { Result } from "~/features/practice/simulation/reading";
 import {
   gradeSession,

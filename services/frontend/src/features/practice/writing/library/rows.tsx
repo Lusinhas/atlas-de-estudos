@@ -1,5 +1,5 @@
-import type { Essay, Model, Reference } from "~/features/practice/data";
 import { Row } from "~/features/practice/ui";
+import type { Essay, Model, Reference } from "~/features/practice/writing/reader";
 import { ReferenceCard } from "./reference";
 
 export function writingRow(item: Essay | Model | Reference) {

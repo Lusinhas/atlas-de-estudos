@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { listAttempts, saveAttempt, setReview } from "~/features/notebook/local";
-import type { Question } from "~/features/practice/data";
 import { grade, propositions, sum } from "~/features/practice/question/answer/grading";
+import type { Question } from "~/features/practice/question/reader";
 
 export function useAttempt(q: Question) {
   const [choice, choose] = useState("");

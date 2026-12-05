@@ -1,4 +1,4 @@
-import type { Question } from "~/features/practice/data";
+import type { Question } from "~/features/practice/question/reader";
 import { Feedback, useAttempt, Written } from "~/features/practice/question/record";
 import { Alternatives, SumChoices } from "./choices";
 import { acceptedLetters } from "./grading";

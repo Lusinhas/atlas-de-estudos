@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { listRecords, setComplete } from "~/features/notebook/local";
-import type { Activity, Stage } from "~/features/study/data";
+import type { Activity, Stage } from "~/features/study/tracks/stages";
 import { target } from "~/features/study/tracks/stages/activity";
 
 export function useCourseProgress(stages: Stage[], path: string) {

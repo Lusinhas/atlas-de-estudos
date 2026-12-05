@@ -1,4 +1,4 @@
-import { type Collection, groups } from "~/features/study/data";
+import { type Collection, groups } from "~/features/study/course";
 import { Banner, Section, Trail } from "~/features/study/layout";
 import { Listing } from "./results";
 

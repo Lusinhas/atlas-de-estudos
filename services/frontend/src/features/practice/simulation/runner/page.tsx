@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { activeOwner, onOwnerChange } from "~/features/notebook/local";
-import type { Catalog } from "~/features/practice/data";
+import type { Catalog } from "~/features/practice/catalog/bank";
 import { Banner, Frame } from "~/features/practice/ui";
 import { Runner } from "./session";
 

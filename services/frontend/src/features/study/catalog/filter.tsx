@@ -1,4 +1,4 @@
-import { areas, type Collection, kinds } from "~/features/study/data";
+import { areas, type Collection, kinds } from "~/features/study/course";
 
 export function Filter({ url, facets }: { url: URL; facets: Collection["facets"] }) {
   const fields = [

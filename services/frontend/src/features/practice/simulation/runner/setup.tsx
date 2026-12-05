@@ -1,5 +1,5 @@
 import { type FormEvent, useState } from "react";
-import type { Catalog } from "~/features/practice/data";
+import type { Catalog } from "~/features/practice/catalog/bank";
 import { begin, draw, type Session } from "~/features/practice/simulation/session";
 import { Select } from "~/features/practice/ui";
 

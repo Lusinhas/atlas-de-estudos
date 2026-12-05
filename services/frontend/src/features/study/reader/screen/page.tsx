@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
-import { lessonLink, type Reading } from "~/features/study/data";
 import { Link } from "~/features/study/layout";
 import { Exercises, Notes, useProgress } from "~/features/study/reader/actions";
 import { Examples, Theory } from "~/features/study/reader/content";
 import { Contents, ReaderHeader, Sequence, Tabs } from "~/features/study/reader/layout";
 import { Circuit, Interest } from "~/features/study/reader/pilots";
+import type { Reading } from "~/features/study/reader/publication";
+import { lessonLink } from "~/features/study/routing";
 import { useReaderMode } from "./mode";
 import { Quick } from "./quick";
 

@@ -1,5 +1,6 @@
-import { areas, type Collection, updated } from "~/features/study/data";
+import { areas, type Collection } from "~/features/study/course";
 import { Banner, Section, Trail } from "~/features/study/layout";
+import { updated } from "~/features/study/routing";
 import { Filter } from "./filter";
 import { Results } from "./results";
 

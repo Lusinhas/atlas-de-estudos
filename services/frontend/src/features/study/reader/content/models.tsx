@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { Study } from "~/features/study/data";
+import type { Study } from "~/features/study/reader/publication";
 import { RichText } from "~/ui/content";
 
 export function Fractions({ model }: { model: NonNullable<Study["fractionModel"]> }) {

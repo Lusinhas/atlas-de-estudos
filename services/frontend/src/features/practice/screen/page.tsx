@@ -1,17 +1,9 @@
 import type { ReactElement } from "react";
 import { Bank, Book, Exams } from "~/features/practice/catalog";
-import type {
-  Catalog,
-  Counts,
-  Essay,
-  Exam,
-  Label,
-  Listing,
-  Model,
-  Question,
-  Reference,
-} from "~/features/practice/data";
+import type { Catalog, Label, Listing } from "~/features/practice/catalog/bank";
+import type { Exam } from "~/features/practice/catalog/exams";
 import { QuestionPage } from "~/features/practice/question";
+import type { Question } from "~/features/practice/question/reader";
 import { Simulation } from "~/features/practice/simulation";
 import { Frame } from "~/features/practice/ui";
 import {
@@ -22,6 +14,12 @@ import {
   ReferenceCard,
   Workshop,
 } from "~/features/practice/writing";
+import type {
+  Counts,
+  Essay,
+  Model,
+  Reference,
+} from "~/features/practice/writing/reader";
 
 interface Results<T> {
   listing: Listing<T>;

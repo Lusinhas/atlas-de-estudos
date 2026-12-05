@@ -1,4 +1,4 @@
-import type { Block } from "~/features/study/data";
+import type { Block } from "~/features/study/reader/publication";
 
 export interface Chapter {
   id: string;

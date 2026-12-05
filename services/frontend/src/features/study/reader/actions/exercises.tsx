@@ -1,5 +1,5 @@
-import type { Reading } from "~/features/study/data";
 import { type Chapter, partition } from "~/features/study/reader/content";
+import type { Reading } from "~/features/study/reader/publication";
 import { Assessment } from "~/features/study/reader/verification";
 import { RichText } from "~/ui/content";
 import { Notes } from "./notes";

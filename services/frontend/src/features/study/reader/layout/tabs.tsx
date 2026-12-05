@@ -1,5 +1,5 @@
-import type { Reading } from "~/features/study/data";
 import { partition } from "~/features/study/reader/content/chapters";
+import type { Reading } from "~/features/study/reader/publication";
 import { Icon } from "~/ui/elements";
 
 export const labels = {

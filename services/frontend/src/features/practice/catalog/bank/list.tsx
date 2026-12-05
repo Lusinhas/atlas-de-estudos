@@ -1,4 +1,4 @@
-import type { Listing, Question } from "~/features/practice/data";
+import type { Question } from "~/features/practice/question/reader";
 import {
   Badge,
   Banner,
@@ -9,6 +9,7 @@ import {
   Pages,
   Row,
 } from "~/features/practice/ui";
+import type { Listing } from "./facets";
 import { Filters } from "./filters";
 
 export function Bank({ url, listing }: { url: URL; listing: Listing<Question> }) {

@@ -1,6 +1,5 @@
-import type { Question } from "~/features/practice/data";
-
 import { answerKey } from "~/features/practice/question/answer/grading";
+import type { Question } from "~/features/practice/question/reader";
 
 export function Feedback({
   question: q,

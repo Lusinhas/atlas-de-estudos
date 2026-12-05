@@ -1,4 +1,5 @@
-import { type Activity, lessonLink } from "~/features/study/data";
+import { lessonLink } from "~/features/study/routing";
+import type { Activity } from "./outline";
 
 export function target(item: Activity) {
   if (item.lesson) {

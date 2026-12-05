@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { loadPage, matches, parameters } from "~/features/practice/data";
+import { loadPage, matches, parameters } from "~/features/practice/routing";
 
 const origin = "https://atlas.example";
 describe("practice navigation", () => {

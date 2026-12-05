@@ -1,11 +1,4 @@
-import type {
-  Counts,
-  Essay,
-  Label,
-  Listing,
-  Model,
-  Reference,
-} from "~/features/practice/data";
+import type { Label, Listing } from "~/features/practice/catalog/bank";
 import {
   Banner,
   Field,
@@ -16,6 +9,12 @@ import {
   search,
 } from "~/features/practice/ui";
 import { activityPath, activityTitle } from "~/features/practice/writing/activity";
+import type {
+  Counts,
+  Essay,
+  Model,
+  Reference,
+} from "~/features/practice/writing/reader";
 import { writingRow } from "./rows";
 import { sections, Tabs } from "./sections";
 

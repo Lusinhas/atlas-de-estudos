@@ -1,6 +1,7 @@
-import type { Exam, Listing } from "~/features/practice/data/schema";
+import type { Listing } from "~/features/practice/catalog/bank";
+import type { Exam } from "~/features/practice/catalog/exams";
+import { type Api, PracticeApi } from "~/features/practice/transport";
 import { parameters } from "./query";
-import { type Api, PracticeApi } from "./service";
 
 const collections: Record<string, string> = {
   questoes: "questions",

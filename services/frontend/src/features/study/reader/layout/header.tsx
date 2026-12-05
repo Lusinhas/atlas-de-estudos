@@ -1,5 +1,6 @@
-import { kinds, type Reading } from "~/features/study/data";
+import { kinds } from "~/features/study/course";
 import { Trail } from "~/features/study/layout";
+import type { Reading } from "~/features/study/reader/publication";
 import { Icon } from "~/ui/elements";
 
 export function ReaderHeader({ data, strategy }: { data: Reading; strategy: boolean }) {

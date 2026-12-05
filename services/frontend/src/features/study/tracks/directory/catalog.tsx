@@ -1,4 +1,4 @@
-import type { Course } from "~/features/study/data";
+import type { Course } from "~/features/study/course";
 import { Banner, Link, Section, Trail } from "~/features/study/layout";
 import { descriptions } from "./copy";
 

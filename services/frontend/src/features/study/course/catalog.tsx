@@ -1,11 +1,8 @@
-import {
-  type Course,
-  groups,
-  type Lesson,
-  lessonLink,
-  type Stage,
-} from "~/features/study/data";
 import { Banner, Link, Section, Trail } from "~/features/study/layout";
+import type { Lesson } from "~/features/study/reader/publication";
+import { lessonLink } from "~/features/study/routing";
+import type { Stage } from "~/features/study/tracks/stages";
+import { type Course, groups } from "./outline";
 import { Directory } from "./stage";
 
 export interface CourseData {

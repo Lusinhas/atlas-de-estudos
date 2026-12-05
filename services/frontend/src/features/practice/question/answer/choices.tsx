@@ -1,4 +1,4 @@
-import type { Choice, Question } from "~/features/practice/data";
+import type { Choice, Question } from "~/features/practice/question/reader";
 import { Reading } from "~/features/practice/ui/layout/blocks";
 import { propositions, sum } from "./grading";
 

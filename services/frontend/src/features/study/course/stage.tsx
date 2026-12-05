@@ -1,5 +1,6 @@
-import { type Lesson, lessonLink } from "~/features/study/data";
 import { Link } from "~/features/study/layout";
+import type { Lesson } from "~/features/study/reader/publication";
+import { lessonLink } from "~/features/study/routing";
 import { Icon } from "~/ui/elements";
 
 interface Props {

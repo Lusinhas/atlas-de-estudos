@@ -1,5 +1,5 @@
-import type { Block } from "~/features/practice/data";
 import { RichText } from "~/ui/content";
+import type { Block } from "./structure";
 
 export function Reading({ blocks }: { blocks?: Block[] }) {
   return (

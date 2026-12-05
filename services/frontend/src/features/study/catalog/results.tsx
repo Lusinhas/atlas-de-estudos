@@ -1,11 +1,7 @@
-import {
-  type Collection,
-  kinds,
-  type Lesson,
-  lessonLink,
-  updated,
-} from "~/features/study/data";
+import { type Collection, kinds } from "~/features/study/course";
 import { Section } from "~/features/study/layout";
+import type { Lesson } from "~/features/study/reader/publication";
+import { lessonLink, updated } from "~/features/study/routing";
 
 export function Listing({ lesson, strategy }: { lesson: Lesson; strategy?: boolean }) {
   return (

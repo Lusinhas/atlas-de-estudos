@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { endpoint, loadPage, matches, updated } from "~/features/study/data";
+import { endpoint, loadPage, matches, updated } from "~/features/study/routing";
 
 const address = (path: string) => new URL(path, "https://atlas.test");
 

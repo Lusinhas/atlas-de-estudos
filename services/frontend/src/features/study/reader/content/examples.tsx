@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { Example, Reading } from "~/features/study/data";
+import type { Example, Reading } from "~/features/study/reader/publication";
 import { RichText } from "~/ui/content";
 import { Icon } from "~/ui/elements";
 import { partition } from "./chapters";

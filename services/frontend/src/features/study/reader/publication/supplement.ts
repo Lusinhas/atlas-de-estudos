@@ -1,6 +1,8 @@
-import type { Lesson, Stage } from "./types";
+import type { Stage } from "~/features/study/tracks/stages";
+import type { Lesson } from "./lesson";
 
 type Pair = [string, string];
+
 export interface Example {
   title?: string;
   board?: string;
@@ -15,6 +17,7 @@ export interface Example {
   questionId?: string;
   sourceUrl?: string;
 }
+
 export interface Study {
   coursePosition?: number;
   courseTotal?: number;
@@ -58,6 +61,7 @@ export interface Study {
   };
   application?: { questionId: string; title: string; board: string };
 }
+
 export interface Reading {
   lesson: Lesson;
   stage?: Stage;

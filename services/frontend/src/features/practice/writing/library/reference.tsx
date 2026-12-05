@@ -1,5 +1,5 @@
-import type { Reference } from "~/features/practice/data";
 import { Outside } from "~/features/practice/ui";
+import type { Reference } from "~/features/practice/writing/reader";
 
 export function ReferenceCard({ item, open }: { item: Reference; open?: boolean }) {
   if (open) {

@@ -1,5 +1,4 @@
 import { expect, test } from "bun:test";
-import type { Question } from "~/features/practice/data";
 import {
   acceptedLetters,
   answerKey,
@@ -7,6 +6,7 @@ import {
   propositions,
   sum,
 } from "~/features/practice/question/answer/grading";
+import type { Question } from "~/features/practice/question/reader";
 
 const base: Question = {
   id: "q",

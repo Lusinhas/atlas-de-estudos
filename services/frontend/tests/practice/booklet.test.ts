@@ -3,7 +3,8 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 
 import { Book } from "~/features/practice/catalog";
-import type { Exam, Question } from "~/features/practice/data";
+import type { Exam } from "~/features/practice/catalog/exams";
+import type { Question } from "~/features/practice/question/reader";
 
 test("a booklet row preserves the selected variant when opening a question", () => {
   const exam: Exam = {

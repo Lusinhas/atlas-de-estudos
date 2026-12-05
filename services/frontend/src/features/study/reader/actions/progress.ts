@@ -5,7 +5,7 @@ import {
   saveRecord,
   setComplete,
 } from "~/features/notebook/local";
-import type { Lesson } from "~/features/study/data";
+import type { Lesson } from "~/features/study/reader/publication";
 
 export interface Progress {
   complete: boolean;

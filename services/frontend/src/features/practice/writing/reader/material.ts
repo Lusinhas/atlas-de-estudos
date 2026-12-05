@@ -1,4 +1,5 @@
-import type { Block, Label } from "./catalog";
+import type { Label } from "~/features/practice/catalog/bank";
+import type { Block } from "~/features/practice/ui/layout";
 
 export interface Essay {
   id: string;

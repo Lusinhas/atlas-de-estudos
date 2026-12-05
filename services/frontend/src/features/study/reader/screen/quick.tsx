@@ -1,7 +1,7 @@
-import type { Reading } from "~/features/study/data";
 import { Link } from "~/features/study/layout";
 import type { Progress } from "~/features/study/reader/actions";
 import { Formulas } from "~/features/study/reader/materials";
+import type { Reading } from "~/features/study/reader/publication";
 import { RichText } from "~/ui/content";
 import { Icon } from "~/ui/elements";
 

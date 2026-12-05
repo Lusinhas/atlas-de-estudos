@@ -1,4 +1,4 @@
-import type { Counts } from "~/features/practice/data";
+import type { Counts } from "~/features/practice/writing/reader";
 import { Icon } from "~/ui/elements";
 
 export const sections = [

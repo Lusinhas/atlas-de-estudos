@@ -1,8 +1,13 @@
 import { Library, Strategies } from "~/features/study/catalog";
 import { Guard } from "~/features/study/challenge";
-import { type CourseData, Curriculum } from "~/features/study/course";
-import type { Collection, Course, Reading } from "~/features/study/data";
+import {
+  type Collection,
+  type Course,
+  type CourseData,
+  Curriculum,
+} from "~/features/study/course";
 import { Reader } from "~/features/study/reader";
+import type { Reading } from "~/features/study/reader/publication";
 import { Track, type TrackData, Training } from "~/features/study/tracks";
 
 export function Page({ url, data }: { url: string; data: unknown }) {

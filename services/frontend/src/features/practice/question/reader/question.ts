@@ -1,4 +1,6 @@
-import type { Block, Exam, Label } from "./catalog";
+import type { Label } from "~/features/practice/catalog/bank";
+import type { Exam } from "~/features/practice/catalog/exams";
+import type { Block } from "~/features/practice/ui/layout";
 
 export interface Choice {
   letter: string;

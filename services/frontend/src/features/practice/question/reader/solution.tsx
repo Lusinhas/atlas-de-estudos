@@ -1,8 +1,8 @@
 import { useState } from "react";
-import type { Question } from "~/features/practice/data";
 import { answerKey, propositions } from "~/features/practice/question/answer/grading";
 import { Outside } from "~/features/practice/ui";
 import { Reading } from "~/features/practice/ui/layout/blocks";
+import type { Question } from "./question";
 
 export function Guidance({ q }: { q: Question }) {
   const [shown, reveal] = useState(0);
