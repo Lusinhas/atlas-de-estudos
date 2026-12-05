@@ -18,8 +18,7 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
     <Frame label="Banco de questões" back="/questoes">
       <header className="pr-question-head">
         <h1>
-          <span>Questão</span>{" "}
-          <strong>{q.code ?? q.number}</strong>
+          <span>Questão</span> <strong>{q.code ?? q.number}</strong>
         </h1>
         <div>
           <p>
