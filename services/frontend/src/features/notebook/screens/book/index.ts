@@ -1,1 +1,1 @@
-export * from "./page";
+export { Book } from "./overview";

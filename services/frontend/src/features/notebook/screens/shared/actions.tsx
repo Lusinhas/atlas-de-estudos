@@ -50,5 +50,9 @@ export function Notice({ text }: { text: string }) {
 }
 
 export function href(value: unknown) {
-  return typeof value === "string" && /^\/(?![\\/])/.test(value) ? value : undefined;
+  return typeof value === "string" &&
+    /^\/(?![\\/])/.test(value) &&
+    !/[\t\n\r]/.test(value)
+    ? value
+    : undefined;
 }

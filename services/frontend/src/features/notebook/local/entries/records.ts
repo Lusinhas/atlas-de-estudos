@@ -2,12 +2,18 @@ import type { Entry, Fields } from "~/features/notebook/local/database";
 import { read, transaction } from "~/features/notebook/local/database";
 import { active, database } from "~/features/notebook/local/profile";
 
-export async function entries(): Promise<Entry[]> {
+export async function snapshot(): Promise<{ owner: string; rows: Entry[] }> {
   const db = await database();
   return transaction(db, ["meta", "records"], false, async (tx) => {
-    await active(tx);
-    return read(tx.objectStore("records").getAll());
+    const { owner } = await active(tx);
+    const rows = await read(tx.objectStore("records").getAll());
+
+    return { owner, rows };
   });
+}
+
+export async function entries() {
+  return (await snapshot()).rows;
 }
 
 export type Change = (previous: Fields) => Fields | null;
@@ -24,6 +30,7 @@ export async function update(
     if (expectedOwner !== undefined && expectedOwner !== owner) {
       throw new Error("O caderno ativo mudou. Reabra esta página.");
     }
+
     const table = tx.objectStore("records");
     const prior: Entry | undefined = await read(table.get([collection, recordId]));
     const value = change(prior?.value ?? {});
@@ -62,6 +69,7 @@ export async function findEntry(
         return row;
       }
     }
+
     if (field && match) {
       const rows: Entry[] = await read(table.index("by-collection").getAll(collection));
       return rows.find((row) => !row.deletedAt && row.value[field] === match);
