@@ -7,6 +7,9 @@
   "workspaces": [
     "packages/*"
   ],
+  "resolutions": {
+    "@esbuild-kit/core-utils/esbuild": "0.25.12"
+  },
   "scripts": {
     "dev": "bun run dev:web",
     "dev:api": "bun run --cwd services/api dev",
