@@ -8,7 +8,7 @@ Plataforma em português para estudar para vestibulares com aulas, provas, quest
 
 ## Executar localmente
 
-Instale **Node.js 24**, **rustup** e **GNU Make**. Em Windows, os mesmos comandos funcionam em um terminal WSL. A compilação do Rust precisa de um compilador C e de um linker. [Node.js](https://nodejs.org/) · [Instalar Rust](https://www.rust-lang.org/tools/install)
+Instale **Bun 1.4.5**, **Node.js 24**, **rustup** e **GNU Make**. O Bun instala as dependências e executa os scripts do projeto. O Wrangler usa Node.js para servir os Workers localmente. Em Windows, os mesmos comandos funcionam em um terminal WSL. A compilação do Rust precisa de um compilador C e de um linker. [Instalar Bun](https://bun.com/docs/installation) · [Node.js](https://nodejs.org/) · [Instalar Rust](https://www.rust-lang.org/tools/install)
 
 ```sh
 git clone --branch rewrite/rust-api https://github.com/Lusinhas/atlas-de-estudos.git
@@ -48,10 +48,10 @@ O navegador acessa um único endereço. O Worker web entrega o HTML, carrega os 
 
 ```sh
 make check
-npm exec --prefix tests -- playwright install --only-shell chromium
+bun run --cwd tests playwright install --only-shell chromium
 make test
 ```
 
 `make check` executa as regras de estrutura e espaçamento, Biome, TypeScript, rustfmt e Clippy no alvo WebAssembly. `make test` compila os dois Workers, executa os testes da API e abre o Chromium em dois tamanhos de tela. Os testes criam seus próprios dados temporários.
 
-Para verificar dependências, instale o auditor Rust uma vez com `cargo install --locked --version 0.23.0 cargo-audit` e execute `make audit`. O comando consulta RustSec e os avisos do npm nos lockfiles das ferramentas e da aplicação. [CI no GitHub](.github/workflows/verify.yml)
+Para verificar dependências, instale o auditor Rust uma vez com `cargo install --locked --version 0.23.0 cargo-audit` e execute `make audit`. O comando consulta RustSec e executa `bun audit` para o site e os testes. [CI no GitHub](.github/workflows/verify.yml)
