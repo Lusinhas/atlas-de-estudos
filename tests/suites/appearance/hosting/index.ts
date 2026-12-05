@@ -5,7 +5,10 @@ import {
   Miniflare,
   Response as WorkerResponse,
 } from "@scripts/node_modules/miniflare";
+import { fixture } from "~/platform/hosting";
 import { PublicCatalog } from "./catalog";
+
+import type { PublishedPolicy } from "./policy";
 
 export { isPublicRead, production } from "./resources/contract";
 
@@ -56,6 +59,26 @@ export async function startCandidate() {
     };
   } catch (error) {
     await host.dispose();
+
+    throw error;
+  }
+}
+
+export async function startRestricted(policy: PublishedPolicy) {
+  const site = await fixture(0, false, true);
+
+  try {
+    const db = await site.host.getD1Database("DB", "atlas-backend");
+    await db
+      .prepare(
+        "UPDATE student_settings SET registration_open=?,email_verification_required=? WHERE id=1",
+      )
+      .bind(Number(policy.registrationOpen), Number(policy.emailVerificationRequired))
+      .run();
+
+    return { origin: site.origin, close: site.close };
+  } catch (error) {
+    await site.close();
 
     throw error;
   }

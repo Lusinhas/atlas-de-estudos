@@ -129,7 +129,7 @@ audit: ## Consultar os avisos de segurança das dependências.
 
 ifneq ($(PREBUILT),1)
 plan deploy test-recovery: build
-parity: build-frontend
+parity: build
 endif
 
 parity: ## Comparar no Chromium as regiões públicas inalteradas com a produção.

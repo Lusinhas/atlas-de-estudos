@@ -49,12 +49,18 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [study.test.ts](../../tests/suites/appearance/catalog/study/study.test.ts) — Testa a descoberta das três áreas e a rejeição de caminhos externos, aulas de outro curso ou materiais incompletos.
     - **hosting/**
 
-      - [index.ts](../../tests/suites/appearance/hosting/index.ts) — Inicia o frontend candidato em Miniflare com seus arquivos compilados e um binding de leitura do catálogo público.
+      - [index.ts](../../tests/suites/appearance/hosting/index.ts) — Inicia o candidato com a mesma superfície anônima, usando o catálogo remoto permitido no modo aberto e Workers com D1 local no modo restrito.
       - **catalog/**
 
         - [catalog.test.ts](../../tests/suites/appearance/hosting/catalog/catalog.test.ts) — Testa a adaptação dos dois contratos públicos e o bloqueio de métodos de escrita, rotas privadas e imagens alheias ao acervo.
         - [catalog.ts](../../tests/suites/appearance/hosting/catalog/catalog.ts) — Atende o binding de API do frontend em teste, identifica a versão publicada do contrato e encaminha somente leituras permitidas.
         - [index.ts](../../tests/suites/appearance/hosting/catalog/index.ts) — Exporta o catálogo público usado pelo Worker candidato durante a comparação.
+      - **policy/**
+
+        - [gate.ts](../../tests/suites/appearance/hosting/policy/gate.ts) — Confere a recusa do catálogo e do contrato OpenAPI e a navegação da biblioteca para o Início.
+        - [index.ts](../../tests/suites/appearance/hosting/policy/index.ts) — Expõe os auxiliares para ler a política publicada e conferir a recusa do acesso anônimo.
+        - [policy.test.ts](../../tests/suites/appearance/hosting/policy/policy.test.ts) — Exercita os modos aberto e restrito, a compatibilidade com a API anterior e respostas inconsistentes.
+        - [session.ts](../../tests/suites/appearance/hosting/policy/session.ts) — Consulta a política por GET anônimo, sem seguir redirecionamentos.
       - **resources/**
 
         - [contract.ts](../../tests/suites/appearance/hosting/resources/contract.ts) — Reconhece caminhos públicos em inglês e português e monta a URL correspondente à versão de API em produção.
@@ -64,7 +70,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [transport.ts](../../tests/suites/appearance/hosting/resources/transport.ts) — Carrega arquivos e respostas da API, reutiliza leituras e descobre imagens a partir dos documentos JSON retornados.
     - **parity/**
 
-      - [index.ts](../../tests/suites/appearance/parity/index.ts) — Executa a paridade com produção em duas larguras, grava o relatório JSON e sinaliza falhas quando há divergências.
+      - [index.ts](../../tests/suites/appearance/parity/index.ts) — Executa a paridade com produção em duas larguras e registra se o relatório cobre o acervo público ou a capa de uma instalação restrita.
       - **checks/**
 
         - [capture.spec.ts](../../tests/suites/appearance/parity/checks/capture.spec.ts) — Testa o detector de alterações de texto, estilo e acessibilidade, além da rejeição de regiões ausentes, ambíguas ou vazias.

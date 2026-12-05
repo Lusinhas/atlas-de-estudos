@@ -14,10 +14,32 @@ const chapter = {
 const lessonMode = { name: "conteudo-do-modo", selector: "main h2:visible >> nth=1" };
 const item = { name: "primeiro-item", selector: "main h3:visible >> nth=0" };
 
+const homeTitle = [heading, { name: "apresentacao", selector: "main h1:visible + p" }];
+
+export const publicHome: Region[] = [
+  ...homeTitle,
+  { name: "acoes-da-capa", selector: "main .welcome .actions" },
+  { name: "capa", selector: "main .welcome" },
+  { name: "navegacao", selector: 'nav[aria-label="Seções de estudo"]' },
+  { name: "entrada", selector: 'header a[href="/?conta=entrar"]' },
+  { name: "plataforma", selector: "main #plataforma > h2" },
+  { name: "cartao-aulas", selector: 'main #plataforma article:has(a[href="/aulas"])' },
+  {
+    name: "cartao-provas",
+    selector: 'main #plataforma article:has(a[href="/provas"])',
+  },
+  {
+    name: "cartao-redacao",
+    selector: 'main #plataforma article:has(a[href="/redacoes"])',
+  },
+  { name: "caderno", selector: "main .note-feature" },
+  { name: "perguntas-frequentes", selector: "main .faq-items" },
+  { name: "creditos", selector: "footer .credits-trigger" },
+];
+
 export const permanent: Partial<Record<Screen, Region[]>> = {
   inicio: [
-    heading,
-    { name: "apresentacao", selector: "main h1:visible + p" },
+    ...homeTitle,
     {
       name: "navegacao-aulas",
       selector: 'nav[aria-label="Seções de estudo"] a[href="/aulas"]',
