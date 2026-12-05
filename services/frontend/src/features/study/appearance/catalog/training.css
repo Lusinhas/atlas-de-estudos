@@ -7,42 +7,58 @@
   padding: 22px 24px;
 }
 .st-strategylink {
-  background: #eef4ff;
+  padding-block: 24px;
+  background: #edf4ff;
+  border-color: #acc4df;
+}
+.st-strategylink > svg {
+  color: #355c84;
+  flex: none;
+}
+.st-strategylink .st-btn {
+  align-self: center;
+  gap: 8.8px;
+  padding: 9.92px 17.6px;
+  font:
+    670 16px / 1.2 Inter,
+    sans-serif;
+  min-height: 42px;
 }
 .st-strategylink > div {
   flex: 1;
 }
 .st-strategylink h2 {
   font:
-    700 20px / 1.3 Inter,
+    710 20px / 1.3 Inter,
     sans-serif;
 }
 .st-strategylink p,
 .st-tracks p {
-  margin: 5px 0;
-  color: #46546d;
-  line-height: 1.5;
+  margin: 4px 0 0;
+  color: #415879;
+  line-height: 1.6;
 }
 .st-tracks {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  gap: 13.6px;
 }
 .st-tracks > a {
   display: flex;
   flex-direction: column;
-  padding: 15px 17px;
+  padding: 14.4px 16.8px;
+  gap: 8.8px;
   color: #243b59;
 }
 .st-tracks h3 {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 9.6px;
   margin: 0;
   border-bottom: 1px solid #dee6f2;
-  padding-bottom: 12px;
+  padding-bottom: 9.6px;
   font:
-    680 19px / 1.3 Inter,
+    690 20px / 1.3 Inter,
     sans-serif;
 }
 .st-tracks img {
@@ -52,8 +68,17 @@
 }
 .st-tracks p {
   flex: 1;
-  margin: 9px 0;
-  font-size: 15px;
+  margin: 0;
+  font:
+    460 14.88px / 1.48 Inter,
+    sans-serif;
+  color: #415875;
+}
+.st-tracks small {
+  font:
+    550 12.96px / 1.4 Inter,
+    sans-serif;
+  color: #506783;
 }
 .st-progress > div {
   flex: 1.25;
@@ -61,15 +86,23 @@
 .st-progress label {
   flex: 1;
 }
+.st-progress > div > strong {
+  font:
+    650 14.72px / 1.4 Inter,
+    sans-serif;
+}
 .st-progress small {
   float: right;
+  font:
+    620 13.6px / 1.4 Inter,
+    sans-serif;
 }
 .st-progress progress {
   display: block;
   appearance: none;
   width: 100%;
-  height: 14px;
-  margin-top: 17px;
+  height: 12px;
+  margin: 15.68px 0 8px;
   border: 1px solid #cfdeef;
   border-radius: 10px;
   overflow: hidden;
@@ -91,7 +124,10 @@
     sans-serif;
 }
 .st-activities h2 small {
-  font-size: 13px;
+  padding: 2.88px 8.8px;
+  font:
+    550 13.6px / 1.4 Inter,
+    sans-serif;
 }
 .st-activities h3 {
   margin: 15px 0 7px;
@@ -116,7 +152,18 @@
 .st-activities li div {
   flex: 1;
 }
+.st-activities li :is(a, button) {
+  gap: 8px;
+}
+.st-activities li strong {
+  font:
+    650 16px / 1.4 Inter,
+    sans-serif;
+}
 .st-activities li small {
+  font:
+    450 13.6px / 1.45 Inter,
+    sans-serif;
   display: block;
   margin-top: 3px;
 }
@@ -130,22 +177,34 @@
     flex-direction: column;
     padding: 16px;
   }
-  .st-strategylink > span {
-    display: none;
+  .st-strategylink .st-btn {
+    align-self: start;
   }
   .st-activities h2 {
     flex-wrap: wrap;
-    font-size: 23px;
+    gap: 8px;
+    font-size: 22.72px;
   }
   .st-activities h2 small {
     margin-left: 0;
   }
+  .st-activities ol {
+    padding: 0 10.4px;
+  }
   .st-activities li {
-    flex-wrap: wrap;
-    padding: 14px 0;
+    display: grid;
+    grid-template-columns: 23.2px auto 1fr;
+    gap: 8px 11.2px;
+    padding: 9.6px 0;
   }
   .st-activities li div {
-    min-width: 80%;
+    grid-column: 2 / -1;
+  }
+  .st-activities li a {
+    grid-column: 2;
+  }
+  .st-activities li button {
+    justify-self: start;
   }
 }
 .st-progress {
@@ -155,12 +214,31 @@
   .st-progress {
     padding-block: 16px;
   }
-  .st-strategylink > span {
-    display: block;
-    font-size: 22px;
-    line-height: 26px;
+  .st-strategylink > svg {
+    height: 26px;
   }
   .st-strategylink {
-    gap: 10px;
+    gap: 10.4px;
   }
+}
+@media (max-width: 720px) {
+  .st-tracks img {
+    width: 36px;
+    height: 36px;
+  }
+  .st-tracks h3 {
+    font-size: 18.4px;
+  }
+  .st-progress {
+    gap: 12.8px;
+  }
+}
+.st-study .st-progress label {
+  font:
+    720 14.24px Inter,
+    sans-serif;
+}
+.st-study .st-progress select {
+  padding: 11.84px 43.2px 11.84px 13.6px;
+  font-weight: 460;
 }

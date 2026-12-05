@@ -2,6 +2,7 @@ import { type Course, groups } from "~/features/study/course";
 import { Banner, Link, Trail } from "~/features/study/layout";
 import { descriptions } from "~/features/study/tracks/directory/copy";
 import { useCourseProgress } from "~/features/study/tracks/progress";
+import { Icon } from "~/ui/elements";
 import { target } from "./activity";
 import type { Stage } from "./outline";
 
@@ -39,7 +40,11 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
           <small>
             {done.length} de {track.itemCount} atividades
           </small>
-          <progress max={track.itemCount || 1} value={done.length} />
+          <progress
+            aria-label="Seu progresso"
+            max={track.itemCount || 1}
+            value={done.length}
+          />
         </div>
         <label>
           Escolher etapa
@@ -62,23 +67,30 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
         <section className="st-activities">
           <h2>
             {stage.title}
-            <small>{stage.items?.length} atividades</small>
+            <small>
+              <b>{stage.items?.length}</b> atividades
+            </small>
           </h2>
           {groups(stage.items ?? [], (i) => target(i).group).map(([title, items]) => (
             <section key={title}>
               <h3>{title}</h3>
               <ol className="st-box">
-                {items.map((item, i) => {
+                {items.map((item) => {
                   const v = target(item);
                   const complete = done.includes(item.id);
                   return (
                     <li key={item.id}>
-                      <b className="st-number">{i + 1}</b>
+                      <b className="st-number">
+                        {(stage.items?.indexOf(item) ?? 0) + 1}
+                      </b>
                       <div>
                         <strong>{v.title}</strong>
-                        <small>{v.detail}</small>
+                        {v.detail && <small>{v.detail}</small>}
                       </div>
-                      <Link href={v.href}>{v.label} →</Link>
+                      <Link href={v.href}>
+                        {v.label}
+                        <Icon name="arrow" size={15} />
+                      </Link>
                       <button
                         type="button"
                         className="st-btn st-primary"
@@ -92,7 +104,8 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
                         }
                         onClick={() => toggle(item)}
                       >
-                        ✓  {complete ? "Concluída" : "Concluir"}
+                        <Icon name="check" size={15} />
+                        {complete ? "Concluída" : "Concluir"}
                       </button>
                     </li>
                   );
