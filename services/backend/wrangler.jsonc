@@ -1,5 +1,5 @@
 {
-  "name": "atlas-rewrite-api",
+  "name": "atlas-rewrite-backend",
   "main": "build/index.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": false,

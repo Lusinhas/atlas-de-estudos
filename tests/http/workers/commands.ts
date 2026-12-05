@@ -5,11 +5,11 @@ import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
 
 const repository = fileURLToPath(new URL("../../../", import.meta.url));
-const wrangler = "services/web/node_modules/.bin/wrangler";
-const runtime = "services/web/runtime/index.ts";
+const wrangler = "services/frontend/node_modules/.bin/wrangler";
+const runtime = "services/frontend/runtime/index.ts";
 const exec = promisify(execFile);
 
-export const apiConfig = "services/api/wrangler.jsonc";
+export const apiConfig = "services/backend/wrangler.jsonc";
 
 export async function run(args: string[], logPath: string) {
   const options = {

@@ -14,7 +14,7 @@
   "include": [
     "./**/*.ts",
     "../scripts/**/*.ts",
-    "../services/web/vite.config.ts",
-    "../services/web/runtime/**/*.ts"
+    "../services/frontend/vite.config.ts",
+    "../services/frontend/runtime/**/*.ts"
   ]
 }

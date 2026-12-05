@@ -52,12 +52,12 @@ export async function provision(state: string) {
     execFileSync(
       process.execPath,
       [
-        "services/web/node_modules/wrangler/bin/wrangler.js",
+        "services/frontend/node_modules/wrangler/bin/wrangler.js",
         "d1",
         "execute",
         "DB",
         "--config",
-        "services/api/wrangler.jsonc",
+        "services/backend/wrangler.jsonc",
         "--local",
         "--persist-to",
         resolve(state),

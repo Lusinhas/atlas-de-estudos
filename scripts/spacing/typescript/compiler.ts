@@ -3,7 +3,7 @@ import { createRequire } from "node:module";
 import { Spacing } from "../source/index.ts";
 import { type CompilerAst, inspect, type Node } from "./syntax.ts";
 
-const manifest = new URL("../../../services/web/package.json", import.meta.url);
+const manifest = new URL("../../../services/frontend/package.json", import.meta.url);
 const resolve = createRequire(manifest);
 const { API } = await import(resolve.resolve("typescript/unstable/async"));
 const ast: CompilerAst = await import(resolve.resolve("typescript/unstable/ast"));

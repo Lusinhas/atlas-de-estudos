@@ -2,8 +2,8 @@ import { readdirSync } from "node:fs";
 import { join } from "node:path";
 
 const layers = {
-  "services/api/src": ["features", "platform"],
-  "services/web/src": ["application", "features", "ui"],
+  "services/backend/src": ["features", "platform"],
+  "services/frontend/src": ["application", "features", "ui"],
 };
 
 export function layersOf(root: string) {

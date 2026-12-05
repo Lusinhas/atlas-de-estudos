@@ -15,7 +15,7 @@ type Metadata = {
 };
 
 if (import.meta.main) {
-  const api = resolve(import.meta.dirname, "../../services/api");
+  const api = resolve(import.meta.dirname, "../../services/backend");
   const manifest = resolve(api, "Cargo.toml");
   const metadata = JSON.parse(
     execFileSync(

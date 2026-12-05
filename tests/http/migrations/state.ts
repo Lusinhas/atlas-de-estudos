@@ -4,7 +4,7 @@ import { DatabaseSync } from "node:sqlite";
 
 import { catalog } from "../fixtures/index.ts";
 
-const directory = new URL("../../../services/api/migrations/", import.meta.url);
+const directory = new URL("../../../services/backend/migrations/", import.meta.url);
 
 export function migrations() {
   const database = new DatabaseSync(":memory:");

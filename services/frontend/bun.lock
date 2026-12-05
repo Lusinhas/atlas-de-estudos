@@ -3,7 +3,7 @@
   "configVersion": 0,
   "workspaces": {
     "": {
-      "name": "@atlas/web",
+      "name": "@atlas/frontend",
       "dependencies": {
         "katex": "0.19.1",
         "react": "19.3.1",

@@ -1,8 +1,8 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
-export function required(key: string, pattern: RegExp) {
-  const value = process.env[key]?.trim();
+export function required(key: string, pattern: RegExp, previousKey = key) {
+  const value = (process.env[key] ?? process.env[previousKey])?.trim();
   if (!value || !pattern.test(value)) {
     throw new Error(`Configure ${key} antes da publicação.`);
   }

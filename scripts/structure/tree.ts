@@ -15,9 +15,10 @@ export function inspect(directory: string, root: string): string[] {
   const folders = entries.filter((e) => e.isDirectory() && !ignored.has(e.name));
   const files = entries.filter((e) => e.isFile()).map((e) => e.name);
   const index =
-    path === "services/api/src"
+    path === "services/backend/src"
       ? "lib.rs"
-      : path.startsWith("services/api/src/") || path.startsWith("services/api/tests")
+      : path.startsWith("services/backend/src/") ||
+          path.startsWith("services/backend/tests")
         ? "mod.rs"
         : "index.ts";
   const implementations = files.filter(

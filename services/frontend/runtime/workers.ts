@@ -9,13 +9,13 @@ import {
 } from "miniflare";
 import { unstable_getMiniflareWorkerOptions, unstable_readConfig } from "wrangler";
 
-const webConfig = new URL("../wrangler.jsonc", import.meta.url);
-const apiConfig = new URL("../../api/wrangler.jsonc", import.meta.url);
+const frontendConfig = new URL("../wrangler.jsonc", import.meta.url);
+const backendConfig = new URL("../../backend/wrangler.jsonc", import.meta.url);
 
 export function localWorkers(port: number, state: string): Miniflare {
   return new Miniflare(
     convertV4MiniflareOptions({
-      workers: [worker(webConfig), worker(apiConfig, "index_bg.wasm")],
+      workers: [worker(frontendConfig), worker(backendConfig, "index_bg.wasm")],
       host: "127.0.0.1",
       port,
       resourcePersistencePath: join(state, "v3"),

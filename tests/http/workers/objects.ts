@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { convertV4MiniflareOptions, Miniflare } from "miniflare";
 import { media } from "../fixtures/index.ts";
 
-const apiConfig = new URL("../../../services/api/wrangler.jsonc", import.meta.url);
+const apiConfig = new URL("../../../services/backend/wrangler.jsonc", import.meta.url);
 
 type Config = { r2_buckets: { binding: string; bucket_name?: string }[] };
 

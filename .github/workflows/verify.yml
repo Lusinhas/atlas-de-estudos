@@ -28,7 +28,7 @@ jobs:
       - run: make install
       - run: make check
       - run: cargo install --locked --version 0.23.0 cargo-audit
-        working-directory: services/api
+        working-directory: services/backend
       - run: make audit
       - run: bun run --cwd tests chromium --with-deps --only-shell
       - run: make test

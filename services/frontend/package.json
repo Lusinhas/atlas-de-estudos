@@ -1,5 +1,5 @@
 {
-  "name": "@atlas/web",
+  "name": "@atlas/frontend",
   "private": true,
   "type": "module",
   "engines": {

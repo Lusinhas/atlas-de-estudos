@@ -5,12 +5,12 @@ import { inspect } from "./tree.ts";
 const root = resolve(import.meta.dirname, "../..");
 const targets = [
   "scripts",
-  "services/api/src",
-  "services/api/tests",
-  "services/web/src",
-  "services/web/worker",
-  "services/web/offline",
-  "services/web/runtime",
+  "services/backend/src",
+  "services/backend/tests",
+  "services/frontend/src",
+  "services/frontend/worker",
+  "services/frontend/offline",
+  "services/frontend/runtime",
   "tests",
 ];
 
