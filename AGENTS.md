@@ -29,7 +29,7 @@
 ## Plataforma
 
 - Execute o site e a API exclusivamente em Cloudflare Workers. Use D1 para os dados relacionais e R2 para os arquivos. O desenvolvimento local usa o runtime de Workers.
-- Publique a plataforma a partir da raiz com `make deploy`. O domínio público pertence ao Worker web, que encaminha `/api/*` à API interna pelo binding de serviço.
+- Publique a plataforma a partir da raiz com `make deploy`. O domínio público pertence ao Worker do frontend, que encaminha `/api/*` ao Worker do backend pelo binding de serviço `API`.
 - Use variáveis do ambiente para configurar os dois Workers. Centralize a configuração de publicação em `scripts/release/` e mantenha tokens e credenciais S3 fora de configurações geradas e bundles.
 - Mantenha Docker e servidores alternativos fora do projeto.
 - Antes de uma reconstrução integral, crie e verifique um backup recuperável. Quando a solicitação for começar do zero, remova a implementação anterior em uma operação antes de construir a nova.
@@ -49,8 +49,8 @@
 
 ## Repositório
 
-- A pasta `services/` contém os serviços independentes `api/` e `web/`. Use Rust e Axum na API e mantenha o TypeScript do site no serviço web. Cada serviço tem seu manifesto e lockfile. O Makefile coordena builds e testes a partir da raiz.
-- Na API, mantenha as funcionalidades em `features/` e os mecanismos de HTTP e persistência em `platform/`. No site, separe a composição da aplicação em `application/`, as funcionalidades em `features/` e a apresentação compartilhada em `ui/`.
+- A pasta `services/` contém os serviços independentes `backend/` e `frontend/`. Use Rust e Axum no backend e mantenha o TypeScript do site no frontend. Cada serviço tem seu manifesto e lockfile. O Makefile coordena builds e testes a partir da raiz.
+- No backend, mantenha as funcionalidades em `features/` e os mecanismos de HTTP e persistência em `platform/`. No frontend, separe a composição da aplicação em `application/`, as funcionalidades em `features/` e a apresentação compartilhada em `ui/`.
 - No Rust, deixe referências qualificadas únicas no local e importe símbolos repetidos no início do módulo. Conte referências em todo o arquivo, inclusive em assinaturas, atributos, derives e macros. Mantenha imports agrupados e glob no início do módulo.
 - No Rust, execute rustfmt e Clippy para o alvo WebAssembly, com avisos tratados como erros. No TypeScript, verifique o Biome e os tipos. Use `make check` e `make test` para validar o conjunto.
 - Escreva testes de sistema independentes em `tests/` na raiz, inclusive fluxos Playwright em desktop e celular.

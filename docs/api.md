@@ -1,6 +1,6 @@
 # Referência HTTP da API
 
-O Worker web encaminha as requisições em `/api/` ao Worker Rust. Use o mesmo
+O Worker do frontend encaminha as requisições em `/api/` ao Worker do backend. Use o mesmo
 endereço que serve o site. No ambiente local iniciado com `make dev`, o
 endereço padrão é `http://127.0.0.1:8787`. Os caminhos e nomes de campos da API
 usam inglês. Slugs do acervo, como `matematica`, e caminhos de página, como
@@ -198,5 +198,5 @@ As respostas JSON usam `Cache-Control: no-store` por padrão. A mídia pode
 definir cache próprio. Os caminhos são exatos. Por exemplo, `/api/lessons`
 é o caminho da listagem e `/api/lessons/` retorna 404.
 
-[Registradores Axum](../services/api/src/platform/routes) ·
+[Registradores Axum](../services/backend/src/platform/routes) ·
 [Testes HTTP](../tests/http) · [Especificação](../SPEC.md)

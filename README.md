@@ -51,7 +51,7 @@ make check
 make test
 ```
 
-`make check` inclui Biome, TypeScript e Clippy para WebAssembly. `make test` compila o site e a API, verifica os contratos HTTP com D1 e R2 e percorre os fluxos de estudo em desktop e celular. [Executar um teste específico](docs/development.md#escolher-e-repetir-uma-verificação)
+`make check` inclui Biome, TypeScript e Clippy para WebAssembly. `make test` compila o frontend e o backend, verifica os contratos HTTP com D1 e R2 e percorre os fluxos de estudo em desktop e celular. [Executar um teste específico](docs/development.md#escolher-e-repetir-uma-verificação)
 
 ## Contribuir com o Atlas
 
@@ -59,4 +59,4 @@ make test
 - **Código.** Acompanhe uma requisição real da tela do simulado até o Axum e o D1. [Guia de desenvolvimento](docs/development.md) · [Convenções do projeto](AGENTS.md)
 - **Integração e operação.** Consulte os contratos da API, o armazenamento e a sequência de publicação dos Workers. [API](docs/api.md) · [Armazenamento](docs/storage.md) · [Operação](docs/operations.md)
 
-Ilustração da capa por Stickers, no Flaticon. [Créditos de arte e tipografia](services/web/public/art/credits.txt)
+Ilustração da capa por Stickers, no Flaticon. [Créditos de arte e tipografia](services/frontend/public/art/credits.txt)
