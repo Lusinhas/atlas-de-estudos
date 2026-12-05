@@ -1,7 +1,7 @@
 import { areaSchema, institutionSlugSchema } from "@atlas/core";
 import { first, invalid, now, type Row } from "../../../../runtime";
 import { insert } from "../../../editor/persistence";
-import type { Package } from "../format/manifest";
+import { type Package, parentFirst } from "../format";
 
 export class Registry {
   readonly writes: D1PreparedStatement[] = [];
@@ -75,12 +75,21 @@ export async function taxonomy(registry: Registry, content: Package) {
     });
   }
 
-  for (const row of content.subjects) {
+  for (const { row, parent } of parentFirst(content.subjects)) {
     if (!areaSchema.safeParse(row.area).success || typeof row.name !== "string") {
       invalid();
     }
 
-    const parentId = await registry.find("subjects", "slug", row.parentSlug);
+    const parentId = await registry.find("subjects", "slug", parent);
+
+    if (parent && !parentId) {
+      if (await registry.find("subjects", "slug", row.slug)) {
+        continue;
+      }
+
+      invalid("Assunto principal ausente no pacote e no acervo.");
+    }
+
     await registry.named("subjects", {
       slug: row.slug,
       name: row.name,

@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { untar } from "../../src/admin/transfer/archive/tar";
 import { type Client, confirm } from "../fixtures";
+import { restoreSubjects } from "./fixture";
 
 const part = z.object({
   number: z.int().positive(),
@@ -61,4 +62,39 @@ export async function parts(client: Client, plan: z.infer<typeof planSchema>) {
   }
 
   return archives;
+}
+
+export async function subjectHierarchy(client: Client) {
+  const subject = (slug: string, parentId: string | null = null) => ({
+    id: crypto.randomUUID(),
+    slug,
+    parentId,
+    name: "Física",
+    area: "natureza",
+    position: 0,
+    createdAt: "2026-01-01T00:00:00Z",
+  });
+  const root = subject("fisica");
+  const child = subject("ondas", root.id);
+  const plan = "admin/export/plan?types=subjects";
+
+  await restoreSubjects(client, [root], 200);
+  await restoreSubjects(client, [child], 200);
+  const before = await client.read(planSchema, plan);
+  const moved = { ...root, parentId: child.id };
+  await restoreSubjects(client, [moved, subject("movimento")], 409);
+  const after = await client.read(planSchema, plan);
+  confirm(
+    after.revision === before.revision &&
+      after.totals.subjects === before.totals.subjects,
+    "O lote inteiro é revertido",
+  );
+
+  await restoreSubjects(client, [{ ...child, parentId: null }], 200);
+  await restoreSubjects(client, [moved], 200);
+  const parent = client.env.DB.prepare("SELECT parent_id FROM subjects WHERE id=?");
+  confirm(
+    (await parent.bind(root.id).first("parent_id")) === child.id,
+    "Reordenação legítima",
+  );
 }

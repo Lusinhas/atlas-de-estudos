@@ -1,3 +1,5 @@
+import { tar, utf8 } from "../../src/admin/transfer/archive";
+import { manifest } from "../../src/admin/transfer/volumes/planning";
 import { type Client, confirm } from "../fixtures";
 import { courses, exams } from "../public/seed";
 import { reviewed, reviewedJson } from "../transcriptions/mark";
@@ -76,4 +78,16 @@ export async function clear(client: Client, keys: string[]) {
   for (const key of keys) {
     await client.env.R2.delete(key);
   }
+}
+
+export async function restoreSubjects(client: Client, rows: unknown[], status: number) {
+  const files = new Map([
+    ["manifest.json", utf8.encode(manifest("subjects", 1, `${"0".repeat(32)}-1`))],
+    ["content/subjects.json", utf8.encode(JSON.stringify(rows))],
+  ]);
+  const form = new FormData();
+  const blob = await new Response(tar(files)).blob();
+
+  form.set("file", blob, "atlas-00001-subjects.tar.gz");
+  await client.json("admin/import", "POST", form, status);
 }
