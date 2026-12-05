@@ -68,7 +68,6 @@ export function Questions({ restricted = false }: { restricted?: boolean }) {
           <a href="https://www.flaticon.com/authors/stickers">
             Ilustrações de Stickers no Flaticon
           </a>
-          {" · "}
           <a href="/art/credits.txt">Obras e licenças</a>
         </small>
       </div>
