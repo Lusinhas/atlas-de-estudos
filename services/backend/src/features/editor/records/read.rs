@@ -94,11 +94,9 @@ pub async fn detail(db: &Db, s: Section, id: &str) -> Result<Value> {
 
     if s.name == "questions" {
         row["choices"] =
-            super::children::list(db, id, "question_choices", "position,letter")
-                .await?;
+            children(db, id, "question_choices", "position,letter").await?;
         row["solutions"] =
-            super::children::list(db, id, "question_solutions", "created_at,id")
-                .await?;
+            children(db, id, "question_solutions", "created_at,id").await?;
         row["solution"] = row["solutions"][0].clone();
         row["hints"] = row["metadata"]["hints"]
             .as_array()
@@ -106,4 +104,15 @@ pub async fn detail(db: &Db, s: Section, id: &str) -> Result<Value> {
     }
 
     Ok(row)
+}
+
+async fn children(db: &Db, id: &str, table: &str, order: &str) -> Result<Value> {
+    let sql = format!("SELECT * FROM {table} WHERE question_id=? ORDER BY {order}");
+    Ok(json!(
+        db.rows(&sql, &[json!(id)])
+            .await?
+            .iter()
+            .map(decode)
+            .collect::<Vec<_>>()
+    ))
 }

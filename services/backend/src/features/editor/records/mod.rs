@@ -1,8 +1,7 @@
-mod children;
-mod read;
-mod review;
-mod write;
+pub(super) mod read;
+pub(super) mod review;
 
+use super::mutation;
 use axum::Router;
 use axum::routing::{get, patch};
 use worker::Env;
@@ -23,7 +22,7 @@ pub fn routes() -> Router<Env> {
         let mut list = get(read::list);
 
         if !matches!(name, "modules" | "assets") {
-            list = list.post(write::create);
+            list = list.post(mutation::create);
         }
 
         if name == "assets" {
@@ -35,7 +34,7 @@ pub fn routes() -> Router<Env> {
         let mut item = get(read::item);
 
         if name != "modules" {
-            item = item.put(write::edit).delete(write::remove);
+            item = item.put(mutation::edit).delete(mutation::remove);
         }
 
         router = router.route(&format!("{url}/{{id}}"), item);

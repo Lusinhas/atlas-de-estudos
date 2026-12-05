@@ -2,22 +2,10 @@ use serde_json::{Value, json};
 use std::collections::HashSet;
 use worker::D1PreparedStatement;
 
-use crate::features::editor::fields::decode;
 use crate::platform::crypto::random;
 use crate::platform::http::request::field;
 use crate::platform::http::response::{Failure, Result};
 use crate::platform::store::Db;
-
-pub async fn list(db: &Db, id: &str, table: &str, order: &str) -> Result<Value> {
-    let sql = format!("SELECT * FROM {table} WHERE question_id=? ORDER BY {order}");
-    Ok(json!(
-        db.rows(&sql, &[json!(id)])
-            .await?
-            .iter()
-            .map(decode)
-            .collect::<Vec<_>>()
-    ))
-}
 
 pub fn replace(db: &Db, id: &str, data: &Value) -> Result<Vec<D1PreparedStatement>> {
     let mut changes = vec![];
@@ -80,13 +68,28 @@ pub fn replace(db: &Db, id: &str, data: &Value) -> Result<Vec<D1PreparedStatemen
                 return Err(Failure::input());
             }
 
-            changes.push(db.sql("INSERT INTO question_solutions (id,question_id,title,
-                steps,why,parts,source_provider,source_url,source_page,author,kind,created_at)
-                VALUES (?,?,?,?,?,?,?,?,?,?,coalesce(?,'editorial'),strftime('%Y-%m-%dT%H:%M:%fZ','now'))",
-                &[json!(random(16)),json!(id),sol["title"].clone(),sol["steps"].clone(),
-                sol["why"].clone(),sol.get("parts").cloned().unwrap_or(json!([])),
-                sol["sourceProvider"].clone(),sol["sourceUrl"].clone(),sol["sourcePage"].clone(),
-                sol["author"].clone(),sol["kind"].clone()])?);
+            let bindings = [
+                json!(random(16)),
+                json!(id),
+                sol["title"].clone(),
+                sol["steps"].clone(),
+                sol["why"].clone(),
+                sol.get("parts").cloned().unwrap_or(json!([])),
+                sol["sourceProvider"].clone(),
+                sol["sourceUrl"].clone(),
+                sol["sourcePage"].clone(),
+                sol["author"].clone(),
+                sol["kind"].clone(),
+            ];
+
+            changes.push(db.sql(
+                "INSERT INTO question_solutions (
+                    id,question_id,title,steps,why,parts,source_provider,source_url,
+                    source_page,author,kind,created_at
+                ) VALUES (?,?,?,?,?,?,?,?,?,?,coalesce(?,'editorial'),
+                    strftime('%Y-%m-%dT%H:%M:%fZ','now'))",
+                &bindings,
+            )?);
         }
 
         changes.push(db.sql(
