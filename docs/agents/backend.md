@@ -262,6 +262,21 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [mod.rs](../../services/backend/tests/http/contracts/mod.rs) — Apresenta ao cenário principal os contratos HTTP de catálogo, identidade, sessão e revisão.
       - [revision.rs](../../services/backend/tests/http/contracts/revision.rs) — Exercita gravação editorial com revisão e rejeição de duas alterações concorrentes da mesma versão.
       - [session.rs](../../services/backend/tests/http/contracts/session.rs) — Confere login, cookies e token CSRF, além da substituição da sessão após a troca de senha.
+    - `openapi/`
+      - [mod.rs](../../services/backend/tests/http/openapi/mod.rs) — Lê a referência anônima pelo mesmo transporte usado pelos visitantes.
+      - `contract/`
+        - [coverage.rs](../../services/backend/tests/http/openapi/contract/coverage.rs) — Compara a lista permitida de caminhos e métodos públicos com o cabeçalho Allow das rotas Axum.
+        - [mod.rs](../../services/backend/tests/http/openapi/contract/mod.rs) — Reúne a validação estrutural e a conferência das operações publicadas.
+        - [paths.rs](../../services/backend/tests/http/openapi/contract/paths.rs) — Enumera as rotas de leitura e prática autorizadas para publicação.
+        - [privacy.rs](../../services/backend/tests/http/openapi/contract/privacy.rs) — Percorre dependências do documento e rejeita componentes órfãos, credenciais e referências privadas.
+        - [structure.rs](../../services/backend/tests/http/openapi/contract/structure.rs) — Valida o documento OpenAPI 3.1, os parâmetros de caminho e a política de autenticação.
+        - [schema.json](../../services/backend/tests/http/openapi/contract/schema.json) — Fornece o metaesquema oficial OpenAPI 3.1 de 23 de novembro de 2025 para verificação local.
+        - [LICENSE](../../services/backend/tests/http/openapi/contract/LICENSE) — Preserva a licença Apache do metaesquema fornecido pela OpenAPI Initiative.
+      - `samples/`
+        - [assessment.rs](../../services/backend/tests/http/openapi/samples/assessment.rs) — Confere a submissão válida e inválida de respostas e a correção devolvida ao estudante.
+        - [listing.rs](../../services/backend/tests/http/openapi/samples/listing.rs) — Compara listas, páginas de conteúdo e erros HTTP reais com os esquemas publicados.
+        - [media.rs](../../services/backend/tests/http/openapi/samples/media.rs) — Confere MIME, intervalo de bytes, cabeçalho e corpo da resposta parcial de uma imagem.
+        - [mod.rs](../../services/backend/tests/http/openapi/samples/mod.rs) — Compila os validadores das amostras com os componentes do próprio contrato.
     - `host/`
       - [mod.rs](../../services/backend/tests/http/host/mod.rs) — Agrupa o processo local de testes e a interface HTTP usada pelos cenários Rust.
       - [process.rs](../../services/backend/tests/http/host/process.rs) — Inicia a hospedagem de fixtures em Bun, recebe os parâmetros por canal privado e encerra o processo.

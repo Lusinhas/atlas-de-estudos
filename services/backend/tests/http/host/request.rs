@@ -41,6 +41,12 @@ impl Site {
         self.send(request, headers, ())
     }
 
+    pub fn options(&self, path: &str) -> Response {
+        let request = Request::options(format!("{}{path}", self.settings.origin));
+
+        self.send(request, &[], ())
+    }
+
     pub fn write(
         &self,
         method: &str,

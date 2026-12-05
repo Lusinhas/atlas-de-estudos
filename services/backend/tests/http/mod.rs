@@ -2,10 +2,12 @@
 
 mod contracts;
 mod host;
+mod openapi;
 
 #[test]
 fn local_workers_serve_the_public_catalog_and_protect_editorial_updates() {
     let (fixture, site) = host::Fixture::start();
+    openapi::verify(&site);
     contracts::catalog(&site);
     contracts::request_ids(&site);
 
