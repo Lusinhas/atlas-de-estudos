@@ -114,7 +114,7 @@ revisão enviada deixar de corresponder ao conteúdo elegível, o item recebe
 `429 RATE_LIMIT`.
 `GET /api/admin/me` consulta a sessão e `POST /api/admin/logout` a revoga.
 Envie o cookie da sessão nos endpoints editoriais. Nas operações de escrita,
-envie também `Origin` e `X-CSRF-Token`.
+envie também `Origin` e `X-CSRF-Token`. Para trocar a senha, envie `currentPassword` e `newPassword` a `POST /api/admin/password`. A resposta inicia uma nova sessão e revoga a anterior.
 
 - Para editar questões, aulas, provas ou propostas, use as coleções
   `/api/admin/questions`, `/api/admin/lessons`, `/api/admin/exams` e
@@ -122,16 +122,15 @@ envie também `Origin` e `X-CSRF-Token`.
   `GET /{id}` carrega o registro. `PUT /{id}` recebe os campos alterados
   e a `revision` lida no detalhe. Se a revisão estiver desatualizada, retorne
   ao detalhe para conciliar a alteração após o 409. A escrita aceita até
-  96 KiB de JSON.
+  96 KiB de JSON. Use `DELETE /{id}` para remover um registro. Um vínculo que impede a exclusão resulta em 409.
 - Listagens editoriais aceitam `page`, `pageSize` e `search` e incluem
   `pageCount`. O padrão é 25 itens, com máximo de 100 por página. Consulte
   `GET /api/admin/institutions` e `GET /api/admin/modules` para preencher os
   vínculos de provas e aulas.
 - Para atualizar pistas, use `PATCH /api/admin/questions/{id}/hints` com
   `{"hints":["Pista 1","Pista 2"]}`. Cada pista aceita até 500 caracteres.
-  Uma lista vazia limpa as pistas. Para mídia, envie `key` e `file` por
-  `multipart/form-data` em `POST /api/admin/assets`. O corpo do envio de
-  mídia aceita até 8 MiB.
+  Uma lista vazia limpa as pistas.
+- Em `POST /api/admin/assets`, envie `file` por `multipart/form-data`. Para uma imagem PNG, JPEG ou WebP, a API pode gerar uma chave. Use `key` para indicar a chave pública e `alt` para a descrição. O envio aceita até 8 MiB. Use `PUT /api/admin/assets/{id}` com a revisão lida no detalhe para editar descrição, legenda ou crédito.
 - Para transferir o acervo, consulte `GET /api/admin/export/plan` com
   `types=exams,questions,assets` ou omita `types` para todas as seções.
   Use as URLs em `parts[].url` para baixar os volumes TAR.GZ. Um 409 nessas

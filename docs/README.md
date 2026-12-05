@@ -17,6 +17,7 @@ Comece pelo que você quer fazer. Os guias de uso acompanham os nomes que aparec
 | Seguir uma requisição do navegador ao Worker do backend | [Arquitetura](../SPEC.md) · [Um simulado do React ao D1](development.md#da-página-do-simulado-ao-d1) |
 | Consumir endpoints, paginar resultados e interpretar erros | [Referência HTTP](api.md) |
 | Escolher o teste certo e preparar uma mudança para revisão | [Desenvolvimento](development.md) · [Convenções do repositório](../AGENTS.md) |
+| Conferir a aparência e o comportamento de duas versões | [Comparação visual](parity.md) |
 | Consultar as fontes por trás de uma decisão técnica | [Referências de implementação](references.md) |
 
 ## Operar e recuperar dados

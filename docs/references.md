@@ -12,7 +12,7 @@ As consultas usam instruções preparadas do D1 e valores vinculados quando rece
 
 ## Controles da interface
 
-Os componentes do GitHub Primer serviram de referência para usar botões em ações, links em navegação e nomes acessíveis nos controles que exibem apenas ícones. A busca e a navegação principal aplicam essas convenções. [Busca](../services/frontend/src/ui/shell/head/lookup/search.tsx) · [Navegação principal](../services/frontend/src/ui/shell/head/menu/navigation.tsx) · [Button do Primer](https://github.com/primer/react/blob/main/packages/react/src/Button/Button.tsx) · [ButtonBase do Primer](https://github.com/primer/react/blob/main/packages/react/src/Button/ButtonBase.tsx)
+Os componentes do GitHub Primer serviram de referência para usar botões em ações, links em navegação e nomes acessíveis nos controles que exibem apenas ícones. A busca e a navegação principal aplicam essas convenções. [Busca](../services/frontend/src/ui/shell/search) · [Navegação principal](../services/frontend/src/ui/shell/navigation) · [Button do Primer](https://github.com/primer/react/blob/main/packages/react/src/Button/Button.tsx) · [ButtonBase do Primer](https://github.com/primer/react/blob/main/packages/react/src/Button/ButtonBase.tsx)
 
 ## Encaminhamento e verificação de saúde
 
@@ -24,7 +24,7 @@ As rotas editoriais autenticadas carregam a sessão antes de executar a operaç�
 
 ## Renderização no servidor e hidratação
 
-O Worker do frontend renderiza o HTML inicial e incorpora os dados públicos do catálogo que conseguiu obter para a rota. O React hidrata esse HTML no navegador para ativar buscas, filtros e formulários. [Renderização no Worker](../services/frontend/worker/render.tsx) · [Hidratação no navegador](../services/frontend/src/application/client/render.tsx) · [Rendering on the web](https://web.dev/articles/rendering-on-the-web)
+O Worker do frontend renderiza o HTML inicial e envia os dados obtidos pelo carregador da rota. O React hidrata esse HTML no navegador para ativar buscas, filtros e formulários. [Renderização no Worker](../services/frontend/app/entry.server.tsx) · [Hidratação no navegador](../services/frontend/app/root.tsx) · [Rendering on the web](https://web.dev/articles/rendering-on-the-web)
 
 ## Interfaces Rust e verificações
 

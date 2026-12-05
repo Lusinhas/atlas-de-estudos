@@ -49,10 +49,12 @@ make audit
 
    | Variável | Valor |
    | --- | --- |
-   | `ATLAS_BACKEND_WORKER` | Nome do Worker do backend. Se ausente, usa `ATLAS_API_WORKER`. |
-   | `ATLAS_FRONTEND_WORKER` | Nome do Worker público do frontend. Se ausente, usa `ATLAS_WEB_WORKER`. |
-   | `ATLAS_D1_ID` | UUID do banco D1 de destino. |
-   | `ATLAS_R2_BUCKET` | Nome do bucket R2 de destino. |
+   | `ATLAS_BACKEND_WORKER` | Nome do Worker do backend. Aceita também `ATLAS_API_WORKER` e `API_WORKER_NAME`. |
+   | `ATLAS_FRONTEND_WORKER` | Nome do Worker público do frontend. Aceita também `ATLAS_WEB_WORKER` e `WEB_WORKER_NAME`. |
+   | `ATLAS_D1_ID` | UUID do banco D1 de destino. Aceita também `D1_DATABASE_ID`. |
+   | `ATLAS_R2_BUCKET` | Nome do bucket R2 de destino. Aceita também `R2_BUCKET`. |
+
+   A variável opcional `WEB_DOMAIN` define a origem HTTPS pública que o backend usa para conferir a origem das escritas.
 
 3. Execute `make plan` primeiro e confira o resumo dos bindings. O alvo gera os dois pacotes com `--dry-run`. Depois de confirmar a conta e o banco de destino, execute `make migrate-remote`. Com as migrações concluídas, `make deploy` publica primeiro o backend e depois o frontend. As migrações são uma operação separada da publicação. [Script de publicação](../scripts/release/index.ts)
 4. Aponte o domínio personalizado para o Worker do frontend. A publicação habilita o `workers.dev` do frontend e o binding `API` aponta para `ATLAS_BACKEND_WORKER`. O Worker do backend recebe as chamadas por esse binding, com `DB` e `MEDIA` associados aos recursos escolhidos. Confira `/api/health`, uma página pública e o acesso editorial no mesmo domínio HTTPS usado pelos visitantes. [Configuração do frontend](../services/frontend/wrangler.jsonc) · [Configuração do backend](../services/backend/wrangler.jsonc) · [Domínios personalizados](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)
@@ -71,4 +73,4 @@ make audit
 | A área editorial retorna 401 ou 403 | Confirme o `STATE` local ou o D1 de produção. A API exige uma sessão válida, a mesma origem e um token CSRF nas escritas. Use o mesmo esquema, host e porta no navegador. Se a API tiver `WEB_ORIGIN` configurado, confira se ele corresponde à origem pública completa. |
 | A interface abre, mas mídia ou acervo estão vazios | Confira se selecionou o D1 e o R2 da mesma instalação e se os itens estão publicados. Em um estado local novo, aplique as migrações antes de importar ou editar o acervo. |
 
-Se precisar reverter uma publicação parcial, confira as versões dos dois Workers e o binding `API`. A reversão do código dos Workers deixa as migrações já executadas no D1 aplicadas. [Reversão de Workers](https://developers.cloudflare.com/workers/configuration/versions-and-deployments/rollbacks/)
+Se precisar reverter uma publicação parcial, confira as versões dos dois Workers e o binding `API`. Confira também os agendamentos de Cron Triggers ativos na conta. A reversão do código dos Workers deixa as migrações já executadas no D1 aplicadas. [Reversão de Workers](https://developers.cloudflare.com/workers/configuration/versions-and-deployments/rollbacks/)

@@ -14,22 +14,21 @@ e leituras concluídas.
 
 ## Ler uma aula e praticar
 
+![Curso de Matemática com sua capa e as etapas que agrupam as aulas](images/mathematics.webp)
+
 1. Em **Aulas** (`/aulas`), escolha uma área em **Explore por área** ou use
    **Encontre uma aula**. Filtre por disciplina, formato ou área e clique em
    **Buscar aulas**.
 2. Ao terminar a leitura, clique em **Marcar aula como concluída**. Quando o
-   botão muda para **Desmarcar conclusão**, a leitura está registrada no
-   caderno. Se a aula oferecer **Aferição da aula**, responda às perguntas e
-   clique em **Corrigir aferição**.
+   botão muda para **Aula concluída**, a leitura está registrada no
+   caderno. Na aba de exercícios, responda à aferição quando ela estiver disponível e selecione **Corrigir respostas**.
 3. Em **Questões** (`/questoes`), abra uma questão. Selecione a alternativa ou
    escreva a resposta e clique em **Registrar resposta**. Confira o retorno
    abaixo do formulário.
 4. Quando houver pistas, use **Revelar primeira pista** e, se disponível,
-   **Revelar próxima pista**. **Ver resolução** fica disponível depois das
-   pistas quando o acervo inclui uma resolução.
+   **Revelar próxima pista**. Abra o painel de resolução para conferir o raciocínio disponível.
 
-Para guardar uma dúvida da leitura, abra **Meu caderno → Escrever uma
-anotação**, preencha **Título** e **Anotação** e clique em **Salvar anotação**.
+Para guardar uma dúvida junto do material, escreva no campo de anotação da aula ou da questão e selecione **Salvar anotação**.
 Na seção **Redações** (`/redacoes`), abra uma proposta e use **Salvar
 rascunho** para retomar seu texto mais tarde.
 
@@ -43,7 +42,7 @@ rascunho** para retomar seu texto mais tarde.
    registro em **Questões classificadas**. Se o assunto estiver cadastrado,
    use **Buscar outra questão do assunto** e, quando houver uma questão,
    **Resolver questão do mesmo assunto**.
-3. Clique em **Agendar revisão espaçada** para criar um plano a partir de
+3. Use a ação de agendamento da habilidade para criar um plano a partir de
    uma questão elegível de frações ou porcentagem. Conforme a
    disponibilidade de questões inéditas, o plano pode ter até três
    práticas, agendadas para 2, 7 e 14 dias.
@@ -73,15 +72,13 @@ rascunho** para retomar seu texto mais tarde.
 ## Preparar uma aula sem rede
 
 1. Com conexão, abra **Meu caderno → Estudar sem rede**
-   (`/caderno/sem-rede`). Em **Aulas disponíveis para baixar**, escolha uma
-   aula e clique em **Preparar download**.
-2. Confira a descrição do pacote e clique em **Baixar aula**. Aguarde o
-   título aparecer em **Aulas baixadas**. Cada pacote inclui a aula,
+   (`/caderno/sem-rede`). Em **Baixar um conjunto**, escolha uma **Aula disponível** e clique em **Consultar tamanho**.
+2. Confira a descrição do pacote e clique em **Confirmar download**. Aguarde o
+   título aparecer em **Neste aparelho**. Cada pacote inclui a aula,
    cinco questões com resolução e as mídias.
-3. Abra o título no mesmo navegador e confira se o texto e as figuras
+3. Selecione **Abrir sem rede** no mesmo navegador e confira se o texto e as figuras
    carregam. Você pode guardar o endereço do leitor para voltar sem rede.
-   Respostas registradas ficam em **Meu caderno**. Use **Remover material
-   baixado** para liberar espaço e conservar as respostas já registradas.
+   Respostas registradas ficam em **Meu caderno**. Use **Remover download** para liberar espaço e conservar as respostas já registradas.
 
 A lista só inclui aulas publicadas com uma seleção revisada de questões
 e conteúdo suficiente para o pacote. Baixe a aula em cada navegador em
