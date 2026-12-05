@@ -1,2 +1,2 @@
-export * from "./page";
+export * from "./library";
 export * from "./reader";

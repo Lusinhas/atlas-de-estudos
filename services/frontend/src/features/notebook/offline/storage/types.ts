@@ -1,10 +1,12 @@
 import type { Fields } from "~/features/notebook/local/database";
+import type { Study } from "~/features/study/reader/publication";
 
 export interface Asset {
   id: string;
   url: string;
   bytes: number;
   alt?: string;
+  key?: string;
 }
 
 export interface Item {
@@ -23,7 +25,12 @@ export interface Question {
   choices: { letter: string; content: unknown; asset?: Asset }[];
   answer: string;
   assets: Asset[];
-  solution?: { steps: unknown; parts?: unknown; why?: string };
+  solution?: {
+    title?: string;
+    steps: unknown;
+    parts?: { label?: string; blocks?: unknown; steps?: unknown }[];
+    why?: string;
+  };
   institution?: { shortName: string };
   exam?: { year: number };
   subject?: { name: string; slug: string };
@@ -41,7 +48,7 @@ export interface Packet {
       course?: { title: string };
     };
     assets: Asset[];
-    study?: Fields;
+    study?: Study;
   };
   questions: Question[];
 }

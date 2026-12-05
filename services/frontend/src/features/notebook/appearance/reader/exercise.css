@@ -1,0 +1,32 @@
+.nb-reader fieldset {
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.nb-reader .nb-option {
+  display: flex;
+  align-items: baseline;
+  gap: 0.7rem;
+  padding: 0.45rem 0;
+  cursor: pointer;
+}
+.nb-reader .nb-option .rich {
+  flex: 1;
+}
+.nb-reader .nb-option p {
+  margin: 0;
+}
+.nb-reader .nb-answer,
+.nb-reader .st-btn {
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #344f8a;
+  border-radius: 7px;
+  color: #203c73;
+  background: #e8f1ff;
+  font: inherit;
+  font-weight: 650;
+  box-shadow: none;
+}
+.nb-reader .nb-answer:disabled {
+  opacity: 0.65;
+}

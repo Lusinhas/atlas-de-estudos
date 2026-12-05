@@ -2,34 +2,38 @@ import { useState } from "react";
 import { saveAttempt } from "~/features/notebook/local";
 import type { Question } from "~/features/notebook/offline";
 import { Notice, useTask } from "~/features/notebook/screens/shared";
-import { Figures } from "~/features/notebook/screens/shared/figures";
-import { RichText } from "~/ui/content";
+import {
+  Figures,
+  type Gallery,
+  Material,
+  unplaced,
+} from "~/features/notebook/screens/shared/figures";
 
-export function Exercise({
-  item,
-  images,
-}: {
-  item: Question;
-  images: Map<string, string>;
-}) {
+export function Exercise({ item, images }: { item: Question; images: Gallery }) {
   const [choice, setChoice] = useState("");
   const task = useTask();
   const title = [item.institution?.shortName, item.exam?.year, "· Questão", item.number]
     .filter(Boolean)
     .join(" ");
+  const content = [
+    item.context,
+    item.statement,
+    ...item.choices.map((choice) => choice.content),
+  ];
+  const extraFigures = unplaced(item.assets ?? [], content);
   const correct = choice === item.answer;
 
   return (
-    <article className="panel" id={`questao-${item.id}`}>
+    <article className="nb-paper" id={`questao-${item.id}`}>
       <h3>{title}</h3>
       {item.context && (
         <details open>
           <summary>Material de apoio</summary>
-          <RichText value={item.context} />
+          <Material images={images} value={item.context} />
         </details>
       )}
-      <Figures assets={item.assets ?? []} images={images} />
-      <RichText value={item.statement} />
+      <Figures assets={extraFigures} images={images} />
+      <Material images={images} value={item.statement} />
       <form
         onSubmit={(e) => {
           e.preventDefault();
@@ -63,25 +67,28 @@ export function Exercise({
                 onChange={() => setChoice(option.letter)}
               />
               <strong>{option.letter}</strong>
-              <RichText value={option.content} />
+              <Material images={images} value={option.content} />
+              {option.asset && <Figures assets={[option.asset]} images={images} />}
             </label>
           ))}
         </fieldset>
-        <button
-          type="submit"
-          className="button primary"
-          disabled={!choice || task.busy}
-        >
+        <button type="submit" className="nb-answer" disabled={!choice || task.busy}>
           Registrar resposta
         </button>
       </form>
       <Notice text={task.message} />
-      <details className="nb-fold">
+      <details className="nb-solution">
         <summary>Conferir resolução</summary>
         <p>Gabarito: {item.answer}</p>
-        <RichText value={item.solution?.steps} />
-        <RichText value={item.solution?.parts} />
-        <RichText value={item.solution?.why} />
+        <h3>{item.solution?.title ?? "Como resolver"}</h3>
+        <Material images={images} value={item.solution?.steps} />
+        {item.solution?.parts?.map((part) => (
+          <section key={part.label ?? JSON.stringify(part)}>
+            {part.label && <strong>{part.label}</strong>}
+            <Material images={images} value={part.blocks ?? part.steps} />
+          </section>
+        ))}
+        <Material images={images} value={item.solution?.why} />
       </details>
     </article>
   );

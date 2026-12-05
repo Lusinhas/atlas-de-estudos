@@ -1,0 +1,51 @@
+.nb-reader .rich {
+  color: inherit;
+  line-height: inherit;
+}
+.nb-reader .rich :is(aside, blockquote) {
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+.nb-reader :is(img, table, pre) {
+  max-width: 100%;
+}
+.nb-passage .rich p {
+  white-space: pre-line;
+}
+.nb-reader .rich :is(td, th) p,
+.nb-reader li .rich p:only-child {
+  margin: 0;
+}
+.nb-reader img {
+  height: auto;
+  max-height: 22rem;
+  object-fit: contain;
+}
+.nb-reader figure {
+  margin: 1rem 0;
+  text-align: center;
+}
+.nb-reader dl > div + div {
+  margin-top: 0.6rem;
+}
+.nb-reader :is(.st-summary, .st-example, .st-paper, .st-box, .st-examplebody) {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+}
+.nb-reader .st-example header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+}
+.nb-reader .st-example header > svg {
+  display: none;
+}
+.nb-reader .nb-passage .rich p + p {
+  margin-block-start: 1.55em;
+}

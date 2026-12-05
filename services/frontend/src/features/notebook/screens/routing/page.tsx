@@ -1,6 +1,6 @@
 import { Book } from "~/features/notebook/screens/book";
 import type { Choice } from "~/features/notebook/screens/offline";
-import { Offline, Reader } from "~/features/notebook/screens/offline";
+import { Offline, Reader, readCatalog } from "~/features/notebook/screens/offline";
 import { Calendar, Errors } from "~/features/notebook/screens/review";
 import { Sync } from "~/features/notebook/screens/sync";
 import { readerPath } from "~/features/notebook/worker/policy";
@@ -37,13 +37,7 @@ export async function loadPage(
   api: (path: string, init?: RequestInit) => Promise<Response>,
 ): Promise<unknown> {
   if (url.pathname === "/caderno/sem-rede") {
-    const response = await api("/api/offline");
-
-    if (!response.ok) {
-      throw new Error("Não foi possível consultar as aulas para baixar.");
-    }
-
-    return response.json();
+    return readCatalog(() => api("/api/offline"));
   }
 
   return null;
@@ -53,7 +47,7 @@ export function Page({ url: input, data }: { url: string | URL; data: unknown })
   const url = new URL(input, "https://atlas.local");
 
   if (url.pathname === readerPath) {
-    return <Reader id={url.searchParams.get("aula") ?? ""} />;
+    return <Reader key={url.search} id={url.searchParams.get("aula") ?? ""} />;
   }
 
   const [title, description, image] = pages[url.pathname as keyof typeof pages];
@@ -81,7 +75,7 @@ export function Page({ url: input, data }: { url: string | URL; data: unknown })
       {url.pathname === "/caderno/revisao" && <Calendar />}
       {url.pathname === "/sincronizar" && <Sync />}
       {url.pathname === "/caderno/sem-rede" && (
-        <Offline choices={(data as { items?: Choice[] })?.items ?? []} />
+        <Offline initial={(data as { items?: Choice[] | null })?.items ?? null} />
       )}
     </div>
   );
