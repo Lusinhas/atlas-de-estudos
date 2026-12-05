@@ -14,7 +14,7 @@ const independentSuites = [
 ];
 
 function testIndex(path: string) {
-  const scope = relative("tests/src", path);
+  const scope = relative("tests/suites", path);
 
   return (
     scope.includes("/") &&
@@ -42,7 +42,7 @@ export async function verify(part?: string) {
     }
 
     layout("services/frontend/scripts", errors);
-    layout("tests/src", errors, testIndex);
+    layout("tests/suites", errors, testIndex);
 
     const groups = new Set<string>();
 

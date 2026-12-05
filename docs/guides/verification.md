@@ -64,7 +64,7 @@ A base de comparação indica quais arquivos mudaram. O roteiro sempre verifica 
 
 Um endereço inacessível, uma região ausente, uma mudança de texto visível ou de estrutura acessível ou um deslocamento horizontal superior a meio pixel faz a comparação falhar. A verificação de imagem admite até 1% de pixels diferentes por região. O Chromium suaviza as letras em tons de cinza nas capturas sem monitor físico. O comparador mede a geometria original e alinha os dois recortes à grade de pixels antes de fotografar. O relatório registra o caminho da página, o dispositivo e a região. As imagens de referência, as capturas da candidata e os mapas de diferença ficam em `.atlas/parity/`. Em caso de falha no CI, baixe o artefato **comparacao-producao-…** na página da execução.
 
-[Inventário das regiões](../../tests/src/appearance/parity/selection/) · [Descoberta de materiais](../../tests/src/appearance/catalog/) · [Leitura do acervo público](../../tests/src/appearance/hosting/)
+[Inventário das regiões](../../tests/suites/appearance/parity/selection/) · [Descoberta de materiais](../../tests/suites/appearance/catalog/) · [Leitura do acervo público](../../tests/suites/appearance/hosting/)
 
 ## Comparar duas interfaces por página inteira
 
@@ -79,4 +79,4 @@ Sem `VISUAL_SCREENS`, o comando percorre todas as páginas cadastradas na suíte
 
 O tamanho e o conteúdo dos catálogos afetam a comparação. Confira também a abertura e o fechamento dos painéis, a navegação por teclado e a leitura após desligar a rede. Esses comportamentos podem mudar mesmo com uma imagem estática idêntica.
 
-[Casos visuais](../../tests/src/appearance/visual/cases/) · [Jornadas dos estudantes](../../tests/src/features/) · [Verificadores de origem](../../scripts/origin)
+[Casos visuais](../../tests/suites/appearance/visual/cases/) · [Jornadas dos estudantes](../../tests/suites/features/) · [Verificadores de origem](../../scripts/origin)

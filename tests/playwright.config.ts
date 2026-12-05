@@ -1,12 +1,12 @@
 import { defineConfig } from "@playwright/test";
-import { chromiumOptions } from "./src/appearance/visual/capture/browser";
-import { localOrigin } from "./src/platform/hosting/local";
+import { chromiumOptions } from "./suites/appearance/visual/capture/browser";
+import { localOrigin } from "./suites/platform/hosting/local";
 
 const port = Bun.env.ATLAS_TEST_PORT || "8791";
 const baseURL = localOrigin(Bun.env.ATLAS_TEST_URL || `http://127.0.0.1:${port}`);
 
 export default defineConfig({
-  testDir: "src",
+  testDir: "suites",
   testMatch: "**/*.spec.ts",
   forbidOnly: Boolean(Bun.env.CI),
   snapshotPathTemplate: "{testDir}/appearance/snapshots/{projectName}/{arg}{ext}",
@@ -26,7 +26,7 @@ export default defineConfig({
   webServer: Bun.env.ATLAS_TEST_URL
     ? undefined
     : {
-        command: "bun src/platform/hosting/browser.ts",
+        command: "bun suites/platform/hosting/browser.ts",
         url: `${baseURL}/api/health`,
         timeout: 90_000,
         env: { PORT: port },

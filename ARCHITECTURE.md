@@ -29,15 +29,15 @@ Cada serviço tem seu manifesto e lockfile. No frontend, `application/` compõe 
 
 ## Organização dos testes de sistema
 
-A raiz de `tests/` reúne os manifestos e as configurações do Bun, Biome, TypeScript e Playwright. O código fica em três áreas.
+A raiz de `tests/` reúne os manifestos e as configurações do Bun, Biome, TypeScript e Playwright. As suítes ficam em `tests/suites/`, agrupadas em três áreas.
 
 | Para trabalhar em… | Abra |
 | --- | --- |
-| Navegação, caderno, prática e estudo do ponto de vista do estudante | [Jornadas por funcionalidade](tests/src/features/) |
-| Renderização, capturas de tela e comparação de regiões com a produção | [Verificação da aparência](tests/src/appearance/) |
-| Servidores locais, dados temporários, publicação e regras de estrutura | [Infraestrutura de testes](tests/src/platform/) |
+| Navegação, caderno, prática e estudo do ponto de vista do estudante | [Jornadas por funcionalidade](tests/suites/features/) |
+| Renderização, capturas de tela e comparação de regiões com a produção | [Verificação da aparência](tests/suites/appearance/) |
+| Servidores locais, dados temporários, publicação e regras de estrutura | [Infraestrutura de testes](tests/suites/platform/) |
 
-Nos serviços e na suíte de sistema, os caminhos de código têm até três diretórios abaixo de `src/`. A verificação de estrutura confere esse limite.
+O limite é de três diretórios abaixo de `src/` nos serviços e de `tests/suites/` na suíte de sistema. A verificação de estrutura confere esse limite.
 
 Os testes próprios de cada serviço continuam junto ao respectivo código. A suíte Rust do backend cobre os contratos HTTP, inclusive quando usa a infraestrutura local de Workers.
 

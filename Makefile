@@ -99,7 +99,7 @@ test-frontend: ## Rodar os testes do frontend com Bun.
 	cd $(WEB) && $(BUN) test ./tests
 
 test-operations: ## Conferir a publicação e a recuperação de erros do Wrangler.
-	$(BUN) test --path-ignore-patterns='**/*.spec.ts' ./tests/src
+	$(BUN) test --path-ignore-patterns='**/*.spec.ts' ./tests/suites
 
 test-http: ## Testar os contratos HTTP contra os Workers compilados.
 	$(CARGO_JOBSERVER)cd $(API) && cargo test --locked --test http
@@ -111,7 +111,7 @@ chromium: ## Instalar o Chromium usado pelos testes.
 	$(BUN) run --bun --cwd tests chromium --only-shell
 
 visual: ## Comparar as telas de duas instâncias do Atlas.
-	$(BUN) tests/src/appearance/visual/index.ts "$$VISUAL_REFERENCE" "$$VISUAL_CANDIDATE" \
+	$(BUN) tests/suites/appearance/visual/index.ts "$$VISUAL_REFERENCE" "$$VISUAL_CANDIDATE" \
 		"--position=$$VISUAL_POSITION" $$VISUAL_SCREENS
 
 audit: ## Consultar os avisos de segurança das dependências.
@@ -126,7 +126,7 @@ parity: build-frontend
 endif
 
 parity: ## Comparar no Chromium as regiões públicas inalteradas com a produção.
-	$(BUN) tests/src/appearance/parity/index.ts
+	$(BUN) tests/suites/appearance/parity/index.ts
 
 plan: ## Simular a publicação dos dois Workers.
 	$(BUN) scripts/index.ts plan
