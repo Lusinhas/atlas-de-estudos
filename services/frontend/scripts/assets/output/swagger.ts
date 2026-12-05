@@ -1,23 +1,15 @@
 import { dirname, join } from "node:path";
+import { swaggerNotices } from "../swagger";
 
 export async function copySwagger() {
   const root = dirname(Bun.resolveSync("swagger-ui-dist/package.json", process.cwd()));
   const { version } = await Bun.file(join(root, "package.json")).json();
   const bundle = Bun.file(join(root, "swagger-ui-bundle.js"));
-  const digest = new Bun.CryptoHasher("sha256")
-    .update(await bundle.arrayBuffer())
-    .digest("hex");
-  const notices = await Bun.file("licenses/swagger.txt").text();
-
-  if (
-    !notices.startsWith(
-      `swagger-ui-dist@${version}\nSHA-256 swagger-ui-bundle.js: ${digest}\n`,
-    )
-  ) {
-    throw new Error(
-      "Atualize os avisos das bibliotecas incorporadas ao novo Swagger UI.",
-    );
-  }
+  const notices = await swaggerNotices(
+    version,
+    bundle,
+    Bun.file(join(root, "log.bundle-sizes.swagger-ui.txt")),
+  );
 
   const files = {
     "swagger-ui-bundle.js": "swagger-ui-bundle.js",
