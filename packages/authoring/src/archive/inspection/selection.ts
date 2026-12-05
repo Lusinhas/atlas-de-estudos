@@ -4,7 +4,7 @@ import { volumeMetadata } from "./manifest";
 import { archivePrefix } from "./prefix";
 
 type Volume = NonNullable<ReturnType<typeof volumeMetadata>>;
-const inspected = new WeakMap<File, Volume>();
+const inspected = new WeakMap<File, Volume | null>();
 
 export async function inspectArchiveSelection(
   files: Iterable<File>,
@@ -18,6 +18,7 @@ export async function inspectArchiveSelection(
     const numbered =
       selection.length > 1 || /^atlas-\d{5,}-[a-z_]+\.tar\.gz$/.test(file.name);
     const volume = await inspectFile(file, numbered, signal);
+    signal?.throwIfAborted();
 
     if (volume) {
       if (file.name !== partName(volume.number, volume.section)) {
@@ -41,20 +42,24 @@ async function inspectFile(file: File, numbered: boolean, signal?: AbortSignal) 
   signal?.throwIfAborted();
   const known = inspected.get(file);
 
-  if (known) {
+  if (known !== undefined) {
+    requireVolume(known, numbered);
+
     return known;
   }
 
   const prefix = await archivePrefix(file, signal);
-  const volume = prefix && volumeMetadata(prefix, numbered);
+  const volume = (prefix && volumeMetadata(prefix, numbered)) ?? null;
 
   signal?.throwIfAborted();
-
-  if (volume) {
-    inspected.set(file, volume);
-  } else if (numbered) {
-    throw new TypeError("A parte numerada precisa de um manifesto de volume inicial.");
-  }
+  requireVolume(volume, numbered);
+  inspected.set(file, volume);
 
   return volume;
+}
+
+function requireVolume(volume: Volume | null, numbered: boolean) {
+  if (!volume && numbered) {
+    throw new TypeError("A parte numerada precisa de um manifesto de volume inicial.");
+  }
 }

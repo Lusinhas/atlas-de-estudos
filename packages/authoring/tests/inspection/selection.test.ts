@@ -42,7 +42,12 @@ test("accepts standalone legacy archives and manifests without a volume", async 
   ];
 
   for (const file of files) {
+    const read = spyOn(file, "slice");
+
     expect(await inspectArchiveSelection([file])).toEqual([file]);
+    expect(await inspectArchiveSelection([file])).toEqual([file]);
+    expect(read).toHaveBeenCalledTimes(1);
+    read.mockRestore();
   }
 });
 
@@ -64,4 +69,16 @@ test("reuses inspected files and checks replacements and revisions", async () =>
 
   await expect(inspectArchiveSelection([other, replaced])).rejects.toThrow("revisão");
   read.mockRestore();
+});
+
+test("honors cancellation while resolving a cached selection", async () => {
+  const file = archive("atlas-00001-assets.tar.gz", manifest(1, "assets"));
+  const controller = new AbortController();
+  const reason = new Error("Importação pausada.");
+  await inspectArchiveSelection([file]);
+
+  const pending = inspectArchiveSelection([file], { signal: controller.signal });
+  controller.abort(reason);
+
+  await expect(pending).rejects.toBe(reason);
 });
