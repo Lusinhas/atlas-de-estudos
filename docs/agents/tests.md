@@ -182,7 +182,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
       - [browser.ts](../../tests/suites/platform/hosting/browser.ts) — Inicia os Workers do Playwright, sinaliza prontidão depois de aplicar as migrações e preparar o acervo e encerra os serviços ao receber um sinal.
       - [http.ts](../../tests/suites/platform/hosting/http.ts) — Controla pela entrada e saída padrão a instância local solicitada pelos testes de contrato HTTP em Rust.
-      - [index.ts](../../tests/suites/platform/hosting/index.ts) — Cria o estado temporário, aplica migrações, prepara a conta editorial, carrega o acervo quando solicitado e limpa os Workers e seus recursos ao terminar.
+      - [index.ts](../../tests/suites/platform/hosting/index.ts) — Prepara o D1 temporário e o acervo dos testes e fecha a página do navegador antes de liberar os Workers e o disco.
       - [local.ts](../../tests/suites/platform/hosting/local.ts) — Valida origens de loopback para suítes que gravam dados e define o sinal de prontidão aguardado pelo Playwright.
       - [schema.ts](../../tests/suites/platform/hosting/schema.ts) — Aplica os arquivos de migração em ordem pelo binding D1 da fixture e registra cada arquivo no mesmo lote.
     - **probe/**
@@ -217,6 +217,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [identity.test.ts](../../tests/suites/platform/release/identity.test.ts) — Exercita a criação concorrente da chave local, permissões do arquivo e validação do remetente autorizado.
       - [workers.test.ts](../../tests/suites/platform/release/workers.test.ts) — Testa os parâmetros de migração e publicação, a ordem dos Workers, as opções de monitoramento e a limpeza da configuração temporária.
     - **tls/**
+      - [drain.test.ts](../../tests/suites/platform/tls/drain.test.ts) — Inicia o encerramento com uma leitura em curso e confere a entrega inteira da resposta antes de liberar os Workers.
       - [index.ts](../../tests/suites/platform/tls/index.ts) — Limita a confiança do Chromium à chave pública efêmera do certificado de loopback usado no cenário.
       - [certificate.ts](../../tests/suites/platform/tls/certificate.ts) — Emite com OpenSSL uma identidade temporária para 127.0.0.1 e obtém a impressão digital da chave pública.
       - [listener.ts](../../tests/suites/platform/tls/listener.ts) — Encaminha HTTPS ao Worker real e, ao encerrar, aguarda as requisições em curso e verifica se ocorreu alguma falha de transporte.

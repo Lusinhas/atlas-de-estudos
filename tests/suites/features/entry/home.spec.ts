@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-import { fixture } from "~/platform/hosting";
+import { closeBrowser, fixture } from "~/platform/hosting";
 
 test("o visitante conhece o Atlas e escolhe quando entrar", async ({ page }) => {
   const site = await fixture(0, true, true);
@@ -49,6 +49,6 @@ test("o visitante conhece o Atlas e escolhe quando entrar", async ({ page }) => 
     await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
     expect(new URL(page.url()).searchParams.get("next")).toBe("/aulas");
   } finally {
-    await site.close();
+    await closeBrowser(page, site);
   }
 });

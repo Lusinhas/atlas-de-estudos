@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { fixture } from "~/platform/hosting";
+import { closeBrowser, fixture } from "~/platform/hosting";
 import { signInManager } from "./manager";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
@@ -54,6 +54,6 @@ test("o editor criado pela administração entra no painel com a sessão de estu
         .first(),
     ).toBeVisible();
   } finally {
-    await site.close();
+    await closeBrowser(page, site);
   }
 });

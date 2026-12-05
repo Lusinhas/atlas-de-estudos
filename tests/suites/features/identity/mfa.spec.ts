@@ -1,4 +1,5 @@
 import { expect, type Page, test } from "@playwright/test";
+import { closeBrowser } from "~/platform/hosting";
 import { code, enrollTotp, passkeys } from "./authenticator";
 import { sessionCookie, signIn, signOut, studentSite } from "./fixture";
 
@@ -47,7 +48,7 @@ test("o estudante cadastra os dois fatores e escolhe um a cada acesso", async ({
     expect((await sessionCookie(page))?.expires).toBe(-1);
     await detach();
   } finally {
-    await site.close();
+    await closeBrowser(page, site);
   }
 });
 
@@ -74,7 +75,7 @@ test("o estudante confirma a remoção do último fator com a senha", async ({ p
     ).toBeVisible();
     await detach();
   } finally {
-    await site.close();
+    await closeBrowser(page, site);
   }
 });
 

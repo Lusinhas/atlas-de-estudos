@@ -1,4 +1,5 @@
 import { expect, type Page, test } from "@playwright/test";
+import { closeBrowser } from "~/platform/hosting";
 import { signIn, signOut, studentSite } from "./fixture";
 
 test.use({ trace: "off", screenshot: "off", video: "off" });
@@ -23,7 +24,7 @@ test("cada estudante recupera apenas as próprias anotações no mesmo navegador
     await expect(page.getByRole("button", { name: "Sair da conta" })).toBeVisible();
     await check(page, site.origin, first, second);
   } finally {
-    await site.close();
+    await closeBrowser(page, site);
   }
 });
 

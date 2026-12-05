@@ -3,6 +3,7 @@ import { mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
+import type { Page } from "@playwright/test";
 import { startLocal } from "@scripts/local/host";
 import { seed, seedEditor } from "~/platform/fixtures/catalog";
 import { migrate } from "./schema";
@@ -48,5 +49,13 @@ export async function fixture(
   } catch (error) {
     await close();
     throw error;
+  }
+}
+
+export async function closeBrowser(page: Page, site: { close(): Promise<void> }) {
+  try {
+    await page.close();
+  } finally {
+    await site.close();
   }
 }

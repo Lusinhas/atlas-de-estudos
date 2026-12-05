@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { expect, test } from "@playwright/test";
 import { sessionCookie } from "~/features/identity/fixture";
 import { editor, exam, question } from "~/platform/fixtures";
-import { fixture } from "~/platform/hosting";
+import { closeBrowser, fixture } from "~/platform/hosting";
 
 import { signInManager } from "./manager";
 
@@ -34,7 +34,7 @@ test("o acesso protegido retorna à questão da prova após autenticar o estudan
     expect((await sessionCookie(page))?.expires).toBe(-1);
     expect((await page.goto(`${site.origin}/admin`))?.status()).toBe(403);
   } finally {
-    await site.close();
+    await closeBrowser(page, site);
   }
 });
 
@@ -95,6 +95,6 @@ test("a administração abre o cadastro e a confirmação de e-mail usa o fragme
     expect(page.url()).not.toContain(token);
     expect(requested.every((url) => !url.includes(token))).toBe(true);
   } finally {
-    await site.close();
+    await closeBrowser(page, site);
   }
 });
