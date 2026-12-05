@@ -2,11 +2,10 @@ use serde::Deserialize;
 use subtle::ConstantTimeEq;
 
 #[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct Device {
     pub id: String,
-    #[serde(alias = "nome")]
     pub name: String,
-    #[serde(alias = "plataforma")]
     pub platform: Option<String>,
 }
 

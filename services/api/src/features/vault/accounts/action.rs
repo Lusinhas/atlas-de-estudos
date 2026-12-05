@@ -7,11 +7,9 @@ use crate::features::vault::identity::{self, Device};
 use crate::platform::{http::problem, input};
 
 #[derive(Deserialize)]
-#[serde(rename_all = "camelCase")]
+#[serde(rename_all = "camelCase", deny_unknown_fields)]
 struct Attach {
-    #[serde(alias = "cofreId")]
     vault_id: String,
-    #[serde(alias = "aparelho")]
     device: Device,
 }
 

@@ -16,10 +16,10 @@ pub async fn list(
     size: u32,
 ) -> Result<Value> {
     let mut filter = Filter::default();
-    filter.list(query, "instituicoes", "i.slug");
-    filter.list(query, "anos", "e.year");
-    filter.list(query, "tipos", "e.kind");
-    filter.list(query, "fases", "e.phase");
+    filter.list(query, "institutions", "i.slug");
+    filter.list(query, "years", "e.year");
+    filter.list(query, "kinds", "e.kind");
+    filter.list(query, "phases", "e.phase");
     if !query.search().is_empty() {
         filter.equal(
             "instr(lower(e.title||' '||i.name||' '||i.short_name||' '||e.year),lower(?))>0",

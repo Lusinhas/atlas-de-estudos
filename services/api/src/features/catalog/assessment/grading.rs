@@ -9,12 +9,14 @@ use crate::platform::{http, input};
 const MAX_BODY: usize = 4096;
 
 #[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
 struct Submission {
     version: String,
     answers: Vec<Answer>,
 }
 
 #[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
 pub(super) struct Answer {
     pub(super) id: String,
     pub(super) choice: String,

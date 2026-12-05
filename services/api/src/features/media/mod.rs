@@ -1,6 +1,6 @@
 use worker::{Env, Result};
 
-pub use reading::download;
+pub use reading::{download, rewrite_urls, url};
 pub use removal::remove;
 pub use writing::upload;
 pub(crate) use writing::{Upload, digest_matches, reserve};
@@ -18,13 +18,6 @@ pub fn valid_key(key: &str) -> bool {
                     b.is_ascii_alphanumeric() || matches!(b, b'-' | b'_' | b'.')
                 })
         })
-}
-
-pub fn url(key: &str) -> String {
-    match key.strip_prefix("media/") {
-        Some(path) => format!("/api/acervo/midia/{path}"),
-        None => format!("/api/acervo/{key}"),
-    }
 }
 
 pub fn mime(value: &str) -> &str {

@@ -6,7 +6,7 @@ use super::sections::{Section, camel};
 pub async fn projection(db: &D1Database, section: Section) -> Result<String> {
     let mut fields = columns(db, section.table, "e").await?;
     if section.name == "assets" {
-        fields.push("'path','midia/' || e.key".into());
+        fields.push("'path','media/' || e.key".into());
     }
     if section.name == "questions" {
         let choice = object(columns(db, "question_choices", "c").await?);

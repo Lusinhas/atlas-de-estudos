@@ -15,11 +15,11 @@ pub async fn list(req: &Request, env: &Env, name: &str) -> Result<Response> {
     let mut search = String::new();
     for (key, value) in req.url()?.query_pairs() {
         match key.as_ref() {
-            "pagina" => page = value.parse::<usize>().unwrap_or(1).clamp(1, 100_000),
-            "porPagina" => {
+            "page" => page = value.parse::<usize>().unwrap_or(1).clamp(1, 100_000),
+            "pageSize" => {
                 page_size = value.parse::<usize>().unwrap_or(25).clamp(1, 100)
             }
-            "busca" => search = value.trim().chars().take(120).collect(),
+            "search" => search = value.trim().chars().take(120).collect(),
             _ => {}
         }
     }

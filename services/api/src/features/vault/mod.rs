@@ -8,7 +8,7 @@ mod records;
 mod sync;
 
 pub async fn dispatch(req: Request, env: &Env, path: &[&str]) -> Result<Response> {
-    if path == ["cofres"] && req.method() == Method::Post {
+    if path == ["vaults"] && req.method() == Method::Post {
         return accounts::create(req, env).await;
     }
 
@@ -18,21 +18,19 @@ pub async fn dispatch(req: Request, env: &Env, path: &[&str]) -> Result<Response
     };
     let db = env.d1("DB")?;
     match (req.method(), path) {
-        (Method::Get, ["cofres", "meu"]) => accounts::status(&db, access).await,
-        (Method::Post, ["cofres", "autenticar"]) => accounts::status(&db, access).await,
-        (Method::Delete, ["cofres", "meu"]) => accounts::erase(&db, &access.id).await,
-        (Method::Post, ["cofres", "aparelhos"]) => {
+        (Method::Get, ["vaults", "me"]) => accounts::status(&db, access).await,
+        (Method::Post, ["vaults", "authenticate"]) => {
+            accounts::status(&db, access).await
+        }
+        (Method::Delete, ["vaults", "me"]) => accounts::erase(&db, &access.id).await,
+        (Method::Post, ["vaults", "devices"]) => {
             accounts::attach(req, &db, &access.id).await
         }
-        (Method::Delete, ["cofres", "aparelhos", id]) => {
+        (Method::Delete, ["vaults", "devices", id]) => {
             accounts::detach(&db, &access.id, id).await
         }
-        (Method::Get, ["sincronizacao", "receber"]) => {
-            sync::pull(&req, &db, &access.id).await
-        }
-        (Method::Post, ["sincronizacao", "enviar"]) => {
-            sync::push(req, &db, &access.id).await
-        }
+        (Method::Get, ["sync", "pull"]) => sync::pull(&req, &db, &access.id).await,
+        (Method::Post, ["sync", "push"]) => sync::push(req, &db, &access.id).await,
         _ => http::not_found(),
     }
 }

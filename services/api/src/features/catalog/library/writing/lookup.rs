@@ -14,9 +14,11 @@ pub async fn detail(db: &D1Database, kind: Kind, id: &str) -> Result<Option<Valu
         kind.fields(true),
         kind.source()
     );
-    let Some(item) = one(db, &sql, &[text(id)]).await? else {
+    let Some(mut item) = one(db, &sql, &[text(id)]).await? else {
         return Ok(None);
     };
+    crate::features::media::rewrite_urls(&mut item);
+
     match kind {
         Kind::Prompt => Ok(Some(
             json!({"assets":attachments(db,&item).await?,"essay":item}),

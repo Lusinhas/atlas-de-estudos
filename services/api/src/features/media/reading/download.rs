@@ -17,11 +17,7 @@ pub async fn download(req: Request, env: &Env, route: &[&str]) -> Result<Respons
     if !matches!(req.method(), Method::Get | Method::Head) {
         return not_found();
     }
-    let raw = route.join("/");
-    let key = match raw.strip_prefix("midia/") {
-        Some(suffix) => format!("media/{suffix}"),
-        None => raw,
-    };
+    let key = route.join("/");
     if !valid_key(&key) {
         return problem(400, "INVALID_INPUT", "Caminho de mídia inválido.");
     }

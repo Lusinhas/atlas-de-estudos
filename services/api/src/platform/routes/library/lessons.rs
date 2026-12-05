@@ -6,10 +6,10 @@ use crate::features::catalog::lessons;
 
 pub(super) fn router() -> Router<Env> {
     Router::new()
-        .merge(records("aulas", false))
-        .merge(records("estrategias", true))
+        .merge(records("lessons", false))
+        .merge(records("strategies", true))
         .route(
-            "/api/cursos/{slug}",
+            "/api/courses/{slug}",
             read(move |(db, _query, _page, _size), [slug]| async move {
                 output(lessons::outline(&db, &slug).await?)
             }),

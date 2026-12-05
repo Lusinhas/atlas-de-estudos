@@ -19,5 +19,7 @@ pub(super) fn decode(mut row: Value, name: &str) -> Value {
         row["url"] = Value::String(media::url(key));
     }
 
+    media::rewrite_urls(&mut row);
+
     row
 }

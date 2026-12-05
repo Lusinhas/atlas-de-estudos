@@ -44,6 +44,7 @@ pub async fn detail(db: &D1Database, id: &str) -> Result<Option<Value>> {
         metadata.remove("hints");
     }
     record["assets"] = json!(attachments(db, &record).await?);
+    crate::features::media::rewrite_urls(&mut record);
 
     Ok(Some(record))
 }

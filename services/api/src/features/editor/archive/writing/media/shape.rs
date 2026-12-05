@@ -18,7 +18,10 @@ pub(super) fn description<'a>(
         .get("path")
         .and_then(Value::as_str)
         .ok_or(Rejected::Invalid)?;
-    let suffix = path.strip_prefix("midia/").ok_or(Rejected::Invalid)?;
+    let suffix = path
+        .strip_prefix("media/")
+        .or_else(|| path.strip_prefix("midia/"))
+        .ok_or(Rejected::Invalid)?;
     let key = row
         .get("key")
         .and_then(Value::as_str)

@@ -55,5 +55,6 @@ pub async fn detail(
     result["assets"] = json!(attachments(db, &result).await?);
     result["previous"] = previous.cloned().unwrap_or(Value::Null);
     result["next"] = next.cloned().unwrap_or(Value::Null);
+    crate::features::media::rewrite_urls(&mut result);
     Ok(Some(result))
 }

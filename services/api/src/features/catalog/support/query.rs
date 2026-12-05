@@ -19,7 +19,7 @@ impl Query {
     }
 
     pub fn search(&self) -> &str {
-        self.get("busca").unwrap_or_default().trim()
+        self.get("search").unwrap_or_default().trim()
     }
 
     pub fn invalid(&self) -> bool {
@@ -29,18 +29,8 @@ impl Query {
     }
 
     pub fn pagination(&self) -> Option<(u32, u32)> {
-        let page = self
-            .get("pagina")
-            .or_else(|| self.get("page"))
-            .unwrap_or("1")
-            .parse()
-            .ok()?;
-        let size = self
-            .get("porPagina")
-            .or_else(|| self.get("pageSize"))
-            .unwrap_or("24")
-            .parse()
-            .ok()?;
+        let page = self.get("page").unwrap_or("1").parse().ok()?;
+        let size = self.get("pageSize").unwrap_or("24").parse().ok()?;
 
         ((1..=10_000).contains(&page) && (1..=100).contains(&size))
             .then_some((page, size))

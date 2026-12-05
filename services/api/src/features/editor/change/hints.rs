@@ -10,12 +10,13 @@ use crate::platform::{
 };
 
 #[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
 struct Hints {
     hints: Vec<String>,
 }
 
 #[derive(Deserialize)]
-#[serde(untagged)]
+#[serde(untagged, deny_unknown_fields)]
 enum QuestionEdit {
     Metadata { metadata: Hints },
     Hints(Hints),

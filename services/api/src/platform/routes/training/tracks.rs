@@ -8,22 +8,22 @@ use crate::features::catalog::training;
 pub(super) fn router() -> Router<Env> {
     Router::new()
         .route(
-            "/api/treinos",
+            "/api/training",
             read(move |(db, _query, _page, _size), []| async move {
                 Response::from_json(&json!({"items": training::tracks(&db).await?}))
             }),
         )
         .route(
-            "/api/treinos/{id}",
+            "/api/training/{id}",
             read(move |(db, _query, _page, _size), [id]| async move {
                 output(training::detail(&db, &id).await?)
             }),
         )
         .route(
-            "/api/revisoes",
+            "/api/reviews",
             read(move |(db, query, _page, _size), []| async move {
                 Response::from_json(
-                    &training::reviews(&db, query.get("questao")).await?,
+                    &training::reviews(&db, query.get("questionId")).await?,
                 )
             }),
         )

@@ -6,6 +6,7 @@ use super::issue::issue;
 use crate::platform::{http::problem, input};
 
 #[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
 struct Credentials {
     username: String,
     password: String,

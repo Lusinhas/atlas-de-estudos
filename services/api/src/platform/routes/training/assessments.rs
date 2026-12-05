@@ -13,9 +13,9 @@ use crate::platform::http;
 
 pub(super) fn router() -> Router<Env> {
     Router::new()
-        .route("/api/afericoes/{id}", get(instrument).post(instrument))
+        .route("/api/assessments/{id}", get(instrument).post(instrument))
         .route(
-            "/api/treinos-surpresa/{course}",
+            "/api/surprise-training/{course}",
             read(move |(db, _query, _page, _size), [course]| async move {
                 WorkerResponse::from_json(&assessment::surprise(&db, &course).await?)
             }),

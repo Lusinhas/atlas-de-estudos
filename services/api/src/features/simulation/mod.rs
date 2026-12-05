@@ -29,10 +29,10 @@ const ELIGIBLE: &str = "
 pub async fn dispatch(req: Request, env: &Env, path: &[&str]) -> Result<Response> {
     let db = env.d1("DB")?;
     match (req.method(), path) {
-        (Method::Get, ["simulados"]) => paper::draw(&db, req.url()?).await,
-        (Method::Get, ["simulados", id]) => paper::read(&db, id).await,
-        (Method::Post, ["simulados"]) => grading::grade(&db, req).await,
-        (_, ["simulados"] | ["simulados", _]) => {
+        (Method::Get, ["simulations"]) => paper::draw(&db, req.url()?).await,
+        (Method::Get, ["simulations", id]) => paper::read(&db, id).await,
+        (Method::Post, ["simulations"]) => grading::grade(&db, req).await,
+        (_, ["simulations"] | ["simulations", _]) => {
             http::problem(405, "METHOD_NOT_ALLOWED", "Método indisponível.")
         }
         _ => http::not_found(),

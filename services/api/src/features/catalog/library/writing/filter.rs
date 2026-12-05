@@ -5,8 +5,8 @@ impl Kind {
     pub(super) fn selection(self, query: &Query) -> Filter {
         let mut filter = Filter::default();
         if !matches!(self, Self::Repertoire) {
-            filter.list(query, "instituicoes", "i.slug");
-            filter.list(query, "anos", "e.year");
+            filter.list(query, "institutions", "i.slug");
+            filter.list(query, "years", "e.year");
         }
         match self {
             Self::Prompt => filter.match_fts(
@@ -14,7 +14,7 @@ impl Kind {
                 query.search(),
             ),
             Self::Model => {
-                filter.list(query, "bancas", "e.board");
+                filter.list(query, "boards", "e.board");
                 if !query.search().is_empty() {
                     filter.equal("instr(lower(e.title||' '||e.theme||' '||coalesce(e.author,'')),lower(?))>0",query.search());
                 }

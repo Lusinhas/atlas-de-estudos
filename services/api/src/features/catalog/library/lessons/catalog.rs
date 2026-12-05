@@ -16,9 +16,9 @@ fn selection(query: &Query, strategies: bool) -> Filter {
     } else {
         format!("NOT {STRATEGIES}")
     });
-    filter.list(query, "tipos", "l.kind");
-    filter.list(query, "area", "c.area");
-    if let Some(course) = query.get("curso") {
+    filter.list(query, "kinds", "l.kind");
+    filter.list(query, "areas", "c.area");
+    if let Some(course) = query.get("course") {
         let bind = filter.args.len() + 1;
         filter.equal(
             format!(

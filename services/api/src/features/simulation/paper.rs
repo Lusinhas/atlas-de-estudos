@@ -17,13 +17,13 @@ pub async fn draw(db: &D1Database, url: Url) -> Result<Response> {
     let mut seen = HashSet::new();
 
     for (name, value) in url.query_pairs() {
-        if matches!(name.as_ref(), "banca" | "disciplina" | "quantidade")
+        if matches!(name.as_ref(), "institution" | "subject" | "count")
             && !seen.insert(name.to_string())
         {
             return http::problem(400, "INVALID_FILTER", "Envie cada filtro uma vez.");
         }
 
-        if name == "quantidade" {
+        if name == "count" {
             let Some(n) = value
                 .parse::<u32>()
                 .ok()
@@ -39,8 +39,8 @@ pub async fn draw(db: &D1Database, url: Url) -> Result<Response> {
             continue;
         }
         let column = match name.as_ref() {
-            "banca" => "i.slug",
-            "disciplina" => "s.slug",
+            "institution" => "i.slug",
+            "subject" => "s.slug",
             _ => continue,
         };
 
@@ -87,5 +87,6 @@ pub async fn read(db: &D1Database, id: &str) -> Result<Response> {
         return http::not_found();
     };
     item["assets"] = json!(attachments(db, &item).await?);
+    crate::features::media::rewrite_urls(&mut item);
     Response::from_json(&item)
 }

@@ -7,7 +7,7 @@ use crate::features::editor::auth::Session;
 use crate::platform::{http::problem, input};
 
 #[derive(Deserialize)]
-#[serde(rename_all = "camelCase")]
+#[serde(rename_all = "camelCase", deny_unknown_fields)]
 struct Institution {
     slug: String,
     name: String,

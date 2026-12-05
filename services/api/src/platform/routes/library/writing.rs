@@ -6,11 +6,11 @@ use crate::features::catalog::writing::{self, Kind};
 
 pub(super) fn router() -> Router<Env> {
     Router::new()
-        .merge(records("redacoes", Kind::Prompt))
-        .merge(records("modelos", Kind::Model))
-        .merge(records("repertorios", Kind::Repertoire))
+        .merge(records("essays", Kind::Prompt))
+        .merge(records("models", Kind::Model))
+        .merge(records("repertoires", Kind::Repertoire))
         .route(
-            "/api/biblioteca-redacoes",
+            "/api/essay-library",
             read(move |(db, query, _page, _size), []| async move {
                 Response::from_json(&writing::library(&db, &query).await?)
             }),

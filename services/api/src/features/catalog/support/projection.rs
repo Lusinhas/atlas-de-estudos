@@ -8,8 +8,7 @@ use crate::platform::database::{rows, text};
 pub const INSTITUTION: &str =
     "json_object('id',i.id,'slug',i.slug,'name',i.name,'shortName',i.short_name)";
 pub const ASSET: &str = "json_object(
-    'id',a.id,'key',a.key,'url','/api/acervo/'||CASE WHEN a.key LIKE 'media/%'
-      THEN 'midia/'||substr(a.key,7) ELSE a.key END,
+    'id',a.id,'key',a.key,'url','/api/assets/'||a.key,
     'mime',a.mime,'width',a.width,'height',a.height,'bytes',a.bytes,'alt',a.alt,
     'caption',a.caption,'credit',a.credit,'blurhash',a.blurhash,'sourcePath',a.source_path)";
 

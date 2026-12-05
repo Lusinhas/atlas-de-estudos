@@ -9,7 +9,7 @@ use crate::features::vault::{identity, records::Record};
 use crate::platform::{http::problem, input};
 
 #[derive(Deserialize)]
-#[serde(rename_all = "camelCase")]
+#[serde(rename_all = "camelCase", deny_unknown_fields)]
 pub(super) struct Push {
     pub vault_id: String,
     pub device_id: String,

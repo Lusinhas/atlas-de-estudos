@@ -23,7 +23,7 @@ pub(crate) fn valid_parameter(value: &str) -> bool {
 #[send]
 pub(super) async fn access(State(env): State<Env>, mut request: Request) -> Response {
     if request.method() == Method::HEAD
-        && !request.uri().path().starts_with("/api/acervo/")
+        && !request.uri().path().starts_with("/api/assets/")
     {
         *request.method_mut() = Method::GET;
     }
@@ -51,9 +51,9 @@ async fn dispatch(request: Request, env: &Env) -> WorkerResult<WorkerResponse> {
 
     match path.as_slice() {
         ["admin", tail @ ..] => editor::dispatch(request, env, tail).await,
-        ["acervo", tail @ ..] => media::download(request, env, tail).await,
-        ["cofres" | "sincronizacao", ..] => vault::dispatch(request, env, &path).await,
-        ["simulados", ..] => simulation::dispatch(request, env, &path).await,
+        ["assets", tail @ ..] => media::download(request, env, tail).await,
+        ["vaults" | "sync", ..] => vault::dispatch(request, env, &path).await,
+        ["simulations", ..] => simulation::dispatch(request, env, &path).await,
         _ => not_found(),
     }
 }

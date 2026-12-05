@@ -7,27 +7,27 @@ use crate::platform::http;
 
 pub(in crate::platform::routes) fn router() -> Router<Env> {
     Router::new()
-        .route("/api/saude", get(health))
+        .route("/api/health", get(health))
         .route(
-            "/api/instituicoes",
+            "/api/institutions",
             read(move |(db, _query, _page, _size), []| async move {
                 Response::from_json(&directory::institutions(&db).await?)
             }),
         )
         .route(
-            "/api/catalogo",
+            "/api/catalog",
             read(move |(db, _query, _page, _size), []| async move {
                 Response::from_json(&directory::catalog(&db).await?)
             }),
         )
         .route(
-            "/api/painel",
+            "/api/dashboard",
             read(move |(db, query, _page, _size), []| async move {
                 Response::from_json(&directory::dashboard(&db, &query).await?)
             }),
         )
         .route(
-            "/api/busca",
+            "/api/search",
             read(move |(db, query, _page, _size), []| async move {
                 if query.search().chars().count() < 2 {
                     return http::problem(

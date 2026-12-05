@@ -11,7 +11,7 @@ pub async fn pull(req: &Request, db: &D1Database, id: &str) -> Result<Response> 
     let mut cursor = Cursor::default();
 
     for (key, value) in query.query_pairs() {
-        if key == "limite" {
+        if key == "limit" {
             let Some(count) = value
                 .parse::<usize>()
                 .ok()

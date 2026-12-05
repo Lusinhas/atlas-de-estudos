@@ -23,7 +23,7 @@ pub async fn dashboard(db: &D1Database, query: &Query) -> Result<Value> {
 
 pub async fn search(db: &D1Database, query: &Query) -> Result<Value> {
     let limit = query
-        .get("limite")
+        .get("limit")
         .and_then(|n| n.parse::<u32>().ok())
         .filter(|n| (1..=20).contains(n))
         .unwrap_or(12);

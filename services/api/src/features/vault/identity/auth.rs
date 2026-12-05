@@ -20,7 +20,7 @@ pub async fn authenticate(
     env: &Env,
 ) -> Result<StdResult<Vault, Response>> {
     let query = req.url()?;
-    let mut ids = query.query_pairs().filter(|(key, _)| key == "cofreId");
+    let mut ids = query.query_pairs().filter(|(key, _)| key == "vaultId");
     let id = ids.next().map(|(_, value)| value.into_owned());
     let auth = req.headers().get("authorization")?.unwrap_or_default();
     let token = auth

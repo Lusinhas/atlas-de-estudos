@@ -6,13 +6,10 @@ use crate::features::vault::identity::{self, Device, Vault};
 use crate::platform::{http::problem, input};
 
 #[derive(Deserialize)]
-#[serde(rename_all = "camelCase")]
+#[serde(rename_all = "camelCase", deny_unknown_fields)]
 struct Create {
-    #[serde(alias = "cofreId")]
     vault_id: String,
-    #[serde(alias = "chaveDeAcesso")]
     auth_hash: String,
-    #[serde(alias = "aparelho")]
     device: Device,
 }
 
