@@ -49,6 +49,8 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0113_phases.sql](../../services/backend/migrations/0113_phases.sql) — Unifica o rótulo de fase usado na navegação de questões, preservando os dias do caderno na apresentação.
   - [0114_login_retention.sql](../../services/backend/migrations/0114_login_retention.sql) — Indexa a janela dos contadores efêmeros para podar registros expirados em lotes.
   - [0115_students.sql](../../services/backend/migrations/0115_students.sql) — Cria políticas, contas, sessões e códigos de confirmação. Invalida códigos consumidos e sessões de contas desabilitadas.
+  - [0116_mfa.sql](../../services/backend/migrations/0116_mfa.sql) — Persiste fatores confirmados, desafios de uso único, passos TOTP já usados e tentativas por aluno.
+  - [0117_roles.sql](../../services/backend/migrations/0117_roles.sql) — Atribui cargos às contas, protege o último administrador ativo e revoga sessões após a troca de cargo.
 
 </details>
 
@@ -224,6 +226,30 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [accounts.rs](../../services/backend/src/features/enrollment/public/accounts.rs) — Confere origem, política e limites antes de aceitar cadastro sem expor contas existentes.
         - [mod.rs](../../services/backend/src/features/enrollment/public/mod.rs) — Registra cadastro, confirmação e reenvio.
         - [verification.rs](../../services/backend/src/features/enrollment/public/verification.rs) — Limita tentativas, aceita reenvio sem revelar a existência da conta e confirma códigos válidos.
+    - `factors/`
+      - [mod.rs](../../services/backend/src/features/factors/mod.rs) — Agrupa a configuração e a segunda etapa de login e expõe os métodos ativos ao serviço de sessões.
+      - `http/`
+        - [mod.rs](../../services/backend/src/features/factors/http/mod.rs) — Registra as rotas de configuração e verificação de fatores e protege a remoção com reautenticação.
+        - [enrollment.rs](../../services/backend/src/features/factors/http/enrollment.rs) — Exige senha e, quando já há um fator ativo, uma verificação recente antes de cadastrar outro.
+        - [login.rs](../../services/backend/src/features/factors/http/login.rs) — Aceita a verificação de uma sessão pendente por TOTP ou passkey e solicita a promoção da sessão.
+        - [origin.rs](../../services/backend/src/features/factors/http/origin.rs) — Valida a origem explícita, delimita a exceção de loopback local e deriva o identificador WebAuthn.
+      - `passkey/`
+        - [mod.rs](../../services/backend/src/features/factors/passkey/mod.rs) — Seleciona as credenciais de um aluno para as cerimônias de cadastro e login.
+        - [bridge.rs](../../services/backend/src/features/factors/passkey/bridge.rs) — Serializa as mensagens da biblioteca WebAuthn entre Rust Wasm e JavaScript no mesmo Worker.
+        - [ceremony.js](../../services/backend/src/features/factors/passkey/ceremony.js) — Gera opções e verifica cadastro e assinatura WebAuthn com a biblioteca SimpleWebAuthn.
+        - [enrollment.rs](../../services/backend/src/features/factors/passkey/enrollment.rs) — Confere a criação da passkey e grava a credencial somente depois de validar uma asserção assinada de posse.
+        - [login.rs](../../services/backend/src/features/factors/passkey/login.rs) — Verifica um desafio de login e atualiza o contador da credencial com controle de concorrência.
+      - `store/`
+        - [mod.rs](../../services/backend/src/features/factors/store/mod.rs) — Agrupa as transações de desafios, tentativas e registros de fatores.
+        - [attempts.rs](../../services/backend/src/features/factors/store/attempts.rs) — Limita as tentativas por aluno em uma janela fixa, inclusive quando há várias sessões.
+        - [challenge.rs](../../services/backend/src/features/factors/store/challenge.rs) — Vincula desafios à sessão, ao aluno, à origem e à finalidade e os consome de forma atômica.
+        - [management.rs](../../services/backend/src/features/factors/store/management.rs) — Lista os fatores e revisa inscrições e remoções no mesmo lote que revoga outras sessões.
+        - [tests.rs](../../services/backend/src/features/factors/store/tests.rs) — Exercita a expiração, o vínculo dos desafios, a proteção contra repetição e o limite de tentativas em SQLite.
+      - `totp/`
+        - [mod.rs](../../services/backend/src/features/factors/totp/mod.rs) — Configura a inscrição, confere a confirmação e vincula o segredo TOTP ao aluno.
+        - [code.rs](../../services/backend/src/features/factors/totp/code.rs) — Monta os dados para o autenticador e confere códigos RFC 6238 com tolerância de um intervalo.
+        - [login.rs](../../services/backend/src/features/factors/totp/login.rs) — Confirma o código de login e grava atomicamente o passo TOTP para impedir repetição.
+        - [secret.rs](../../services/backend/src/features/factors/totp/secret.rs) — Cifra os segredos TOTP com AES-GCM e os vincula à conta antes de persistir.
     - `library/`
       - [catalog.rs](../../services/backend/src/features/library/catalog.rs) — Agrupa totais, áreas, assuntos, anos e instituições, computando edições compartilhadas por banca.
       - [discovery.rs](../../services/backend/src/features/library/discovery.rs) — Atende saúde do Worker, busca multirrecurso e consulta de dados para o painel público.
