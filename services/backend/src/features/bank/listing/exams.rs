@@ -10,10 +10,6 @@ use crate::platform::{
     store::Store,
 };
 
-const EXAMS: &str = "(SELECT e.*, (SELECT count(*) FROM atlas_membership m
- JOIN atlas_question q ON q.id=m.questionId WHERE m.examId=e.id AND q._visible)
- questionCount FROM atlas_exam e)";
-
 pub async fn list(
     db: &Store,
     p: &Params,
@@ -21,17 +17,29 @@ pub async fn list(
 ) -> Result<Value, crate::platform::http::Error> {
     let mut f = crate::platform::store::Filter::default();
 
+    f.require("id NOT IN (SELECT examId FROM atlas_hidden_supplement)");
+
     for (key, column) in [
         ("years", "CAST(year AS TEXT)"),
-        ("institutions", "_board"),
         ("kinds", "kind"),
         ("phases", "phase"),
     ] {
         f.options(p, key, column);
     }
 
+    let boards = p.values("institutions");
+
+    if !boards.is_empty() {
+        f.bind(
+            "id IN (SELECT examId FROM atlas_exam_board
+                WHERE board IN (SELECT value FROM json_each(?)))",
+            &serde_json::to_string(&boards).unwrap(),
+        );
+    }
+
     f.search(p, "title");
-    db.list(EXAMS, &f, "year DESC,title,id", page).await
+    db.list("atlas_exam_inventory", &f, "year DESC,title,id", page)
+        .await
 }
 
 #[send]
@@ -48,13 +56,15 @@ pub async fn read(
 ) -> Reply {
     let db = Store::open(&env)?;
     let (page, size) = Params::new(raw.as_deref()).page()?;
-    let sql = format!("SELECT *,_metadata AS \"@metadata\" FROM {EXAMS} WHERE id=?");
-    let exam = db.one(&sql, &[&id]).await?;
+    let sql =
+        "SELECT *,_metadata AS \"@metadata\" FROM atlas_exam_inventory WHERE id=?";
+    let exam = db.one(sql, &[&id]).await?;
     let sql = format!(
         "SELECT q.*,m.number AS variantNumber,m.code AS variantCode,
         m.page AS variantPage,e._card AS \"@variantExam\" FROM atlas_membership m
         JOIN atlas_question q ON q.id=m.questionId JOIN atlas_exam e ON e.id=m.examId
-        WHERE e.id=? AND q._visible ORDER BY m.number,q.id LIMIT {size} OFFSET {}",
+        WHERE e.id IN (SELECT memberId FROM atlas_booklet_source WHERE examId=?)
+            AND q._visible ORDER BY m.number,q.id LIMIT {size} OFFSET {}",
         (page - 1) * size
     );
     let mut items = db.rows(&sql, &[&id]).await?;
