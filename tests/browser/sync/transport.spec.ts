@@ -87,6 +87,7 @@ test("mantém isolado o dono legado depois de vincular e desconectar outro cofre
     })
     .last();
   await recovered.getByRole("button", { name: "Abrir caderno local" }).click();
+  await expect(page.getByText("Caderno local aberto.", { exact: true })).toBeVisible();
   await page.goto("/caderno");
   await expect(page.getByText(privateNote)).toBeVisible();
 });
