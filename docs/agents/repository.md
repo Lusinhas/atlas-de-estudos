@@ -7,7 +7,7 @@ O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute
 - **.github/**
   - **actions/**
     - **bun/**
-      - [action.yml](../../.github/actions/bun/action.yml) — Prepara o Bun usado pelos scripts, pelo compilador do site e pela suíte de sistema.
+      - [action.yml](../../.github/actions/bun/action.yml) — Prepara o Bun e restaura seu cache de pacotes. O job de compilação alimenta o cache compartilhado a partir dos quatro lockfiles.
     - **nextest/**
       - [action.yml](../../.github/actions/nextest/action.yml) — Instala o executor que arquiva e roda os testes nativos Rust nos runners de compilação e integração.
     - **rust/**
