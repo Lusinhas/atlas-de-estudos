@@ -3,7 +3,10 @@ export const screens = {
   biblioteca: "/aulas",
   curso: "/aulas/matematica",
   leitura: "/aulas/matematica/fracoes-como-medida-e-reparticao",
+  exemplos: "/aulas/matematica/fracoes-como-medida-e-reparticao?modo=exemplos",
+  rapida: "/aulas/matematica/fracoes-como-medida-e-reparticao?modo=rapida",
   exercicios: "/aulas/matematica/fracoes-como-medida-e-reparticao?modo=exercicios",
+  etapa: "/treinos/matematica?etapa=matematica-fracoes-divisibilidade-e-proporcoes",
   treinos: "/treinos",
   matematica: "/treinos/matematica",
   estrategias: "/treinos/estrategias",
@@ -15,6 +18,7 @@ export const screens = {
   redacoes: "/redacoes",
   proposta: "/redacoes/ec0414e3-4597-529b-a097-fe9808fc76ea",
   modelos: "/redacoes/modelos",
+  modelo: "/redacoes/modelos/famema-2027-o-brasil-ainda-e-o-pais-do-futebol",
   repertorios: "/redacoes/repertorios",
   oficina: "/redacoes/atividades/convocacao-comunitaria",
   caderno: "/caderno",
@@ -23,6 +27,8 @@ export const screens = {
   aparelhos: "/sincronizar",
   equipe: "/admin",
   busca: "/busca?busca=frações",
+  historica: "/busca?busca=história",
+  vazia: "/busca",
   ausente: "/pagina-sem-registro",
 } as const;
 

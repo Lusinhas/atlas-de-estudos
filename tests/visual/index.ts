@@ -6,8 +6,11 @@ import { chromium } from "@playwright/test";
 import { photograph, session } from "./capture";
 import { screens, viewports } from "./cases";
 import { difference } from "./pixels";
+import { problems, selection } from "./review";
 
-const [before, after, ...names] = Bun.argv.slice(2);
+const [before, after, ...options] = Bun.argv.slice(2);
+const { pages, position, scrollRatio } = selection(options, screens);
+
 if (!before || !after) {
   throw new Error("Informe a origem de referência e a origem candidata.");
 }
@@ -30,18 +33,28 @@ const report = [];
 try {
   for (const [device, size] of Object.entries(viewports)) {
     const contexts = await Promise.all(roots.map(() => session(browser, size)));
-    for (const [screen, path] of Object.entries(screens)) {
-      if (names.length && !names.includes(screen)) {
-        continue;
-      }
 
+    for (const [screen, path] of pages) {
       const prefix = `${output}/${device}-${screen}`;
       const files = [`${prefix}-reference.png`, `${prefix}-candidate.png`];
       const states = await Promise.all(
-        roots.map((root, i) => photograph(contexts[i], new URL(path, root), files[i])),
+        roots.map((root, i) =>
+          photograph(contexts[i], new URL(path, root), files[i], scrollRatio),
+        ),
       );
       const result = await difference(files[0], files[1], `${prefix}-diff.png`);
-      report.push({ device, path, states, ...result });
+      const issues = states.flatMap((state, i) =>
+        problems(state, screen).map(
+          (issue) => `${i ? "candidata" : "referência"}: ${issue}`,
+        ),
+      );
+
+      if (issues.length) {
+        console.error(`${device} ${path}: ${issues.join(", ")}`);
+        process.exitCode = 1;
+      }
+
+      report.push({ device, path, position, states, issues, ...result });
       console.log(`${device} ${path}: ${result.changed}/${result.pixels} pixels`);
     }
     await Promise.all(contexts.map((context) => context.close()));

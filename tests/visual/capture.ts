@@ -38,7 +38,12 @@ export async function session(
   return context;
 }
 
-export async function photograph(context: BrowserContext, url: URL, filename: string) {
+export async function photograph(
+  context: BrowserContext,
+  url: URL,
+  filename: string,
+  scrollRatio: number,
+) {
   const page = await context.newPage();
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
@@ -65,8 +70,18 @@ export async function photograph(context: BrowserContext, url: URL, filename: st
         { timeout: 10_000 },
       )
       .catch(() => undefined);
-    const images = await page.evaluate(async () => {
+    await page.evaluate(async (ratio) => {
       await document.fonts.ready;
+
+      const distance = document.documentElement.scrollHeight - innerHeight;
+      scrollTo({ top: Math.round(ratio * distance), behavior: "instant" });
+
+      await new Promise<void>((done) =>
+        requestAnimationFrame(() => requestAnimationFrame(() => done())),
+      );
+    }, scrollRatio);
+
+    const images = await page.evaluate(async () => {
       const visible = [...document.images].filter((image) => {
         const rect = image.getBoundingClientRect();
         return rect.width && rect.height && rect.top < innerHeight && rect.bottom > 0;
