@@ -68,7 +68,7 @@
 }
 .st-banner p {
   margin: 12.8px 0 0;
-  max-width: 715px;
+  max-width: 65ch;
   color: #32476b;
   line-height: 1.6;
   font-size: clamp(16px, 1.25vw, 17.92px);

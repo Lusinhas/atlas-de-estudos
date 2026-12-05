@@ -39,7 +39,7 @@
   letter-spacing: -0.045em;
 }
 .hero p {
-  max-width: 715px;
+  max-width: 65ch;
   margin: 0.8rem 0 0;
   color: #32476b;
   font-size: clamp(1rem, 1.25vw, 1.12rem);
