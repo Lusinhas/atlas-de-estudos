@@ -379,6 +379,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [listing.rs](../../services/backend/tests/http/openapi/samples/listing.rs) — Compara listas, páginas de conteúdo e erros HTTP reais com os esquemas publicados.
         - [media.rs](../../services/backend/tests/http/openapi/samples/media.rs) — Confere MIME, intervalo de bytes, cabeçalho e corpo da resposta parcial de uma imagem.
         - [mod.rs](../../services/backend/tests/http/openapi/samples/mod.rs) — Compila os validadores das amostras com os componentes do próprio contrato.
+    - `recovery/`
+      - [mod.rs](../../services/backend/tests/http/recovery/mod.rs) — Corre solicitações concorrentes de redefinição, rejeita códigos expirados e repetidos e verifica a revogação das sessões.
+      - [session.rs](../../services/backend/tests/http/recovery/session.rs) — Confere as sessões antigas e os métodos MFA que a conta preserva após redefinir a senha.
     - `roles/`
       - [mod.rs](../../services/backend/tests/http/roles/mod.rs) — Abre o painel com a sessão estudantil, confere o cargo e identifica a conta sob administração.
       - [demotion.rs](../../services/backend/tests/http/roles/demotion.rs) — Confere preservação do último administrador e revogação das autorizações após mudança de cargo ou saída.

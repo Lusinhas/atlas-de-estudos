@@ -1,6 +1,7 @@
 import { createInterface } from "node:readline";
 
 import { editor, question } from "~/platform/fixtures";
+import { recovery } from "~/platform/fixtures/recovery";
 import { students } from "~/platform/fixtures/students";
 import { fixture } from "./index";
 
@@ -20,7 +21,18 @@ try {
     const student = restricted
       ? await students(server.host, Bun.env.ATLAS_TEST_VERIFY_EMAIL === "1")
       : undefined;
-    const frame = JSON.stringify({ origin, password, editor, question, student });
+    const reset =
+      student && Bun.env.ATLAS_TEST_PASSWORD_RESET === "1"
+        ? await recovery(server.host, student.email)
+        : undefined;
+    const frame = JSON.stringify({
+      origin,
+      password,
+      editor,
+      question,
+      student,
+      reset,
+    });
     await new Promise<void>((resolve, reject) => {
       process.stdout.write(`${frame}\n`, (error) => {
         if (error) {

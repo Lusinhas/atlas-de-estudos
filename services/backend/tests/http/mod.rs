@@ -4,6 +4,7 @@ mod access;
 mod contracts;
 mod host;
 mod openapi;
+mod recovery;
 mod roles;
 
 #[test]

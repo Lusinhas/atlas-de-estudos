@@ -15,6 +15,7 @@ pub struct Settings {
     pub password: String,
     pub question: String,
     pub student: Option<Student>,
+    pub reset: Option<Reset>,
 }
 
 #[derive(serde::Deserialize)]
@@ -25,6 +26,13 @@ pub struct Student {
     pub expired: String,
     pub session: String,
     pub verification: String,
+}
+
+#[derive(serde::Deserialize)]
+pub struct Reset {
+    pub active: String,
+    pub sibling: String,
+    pub expired: String,
 }
 
 impl Site {
