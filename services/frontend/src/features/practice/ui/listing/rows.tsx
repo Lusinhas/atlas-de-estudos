@@ -58,7 +58,7 @@ export function Row({
         </div>
         <span className="pr-row-action">
           {action}
-          <Icon name="arrow" size={15} />
+          <Icon name="arrow" size={16} />
         </span>
       </a>
     </li>

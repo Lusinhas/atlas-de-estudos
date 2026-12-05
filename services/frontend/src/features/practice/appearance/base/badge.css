@@ -22,9 +22,9 @@
 }
 .pr-badge i {
   display: flex;
-  gap: 1px;
+  gap: 2px;
   align-items: flex-end;
-  margin-right: 5px;
+  margin-right: 5.28px;
 }
 
 .pr-badge b {

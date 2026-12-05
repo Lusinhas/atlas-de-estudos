@@ -53,9 +53,14 @@
 }
 .pr-excerpt {
   color: #47577a;
-  line-height: 1.47;
+  line-height: 1.48;
+  font-weight: 430;
   margin-top: 4px;
   max-width: 765px;
+}
+.pr-excerpt > .pr-meta {
+  padding-top: 3.2px;
+  row-gap: 2.88px;
 }
 .pr-excerpt .rich p {
   margin: 0;
@@ -72,7 +77,7 @@
   border-radius: 8px;
   padding: 5.6px 12.8px;
   gap: 7.2px;
-  box-shadow: 0 2px 0 #adbfe0;
+  box-shadow: 0 2px 0 #adbfdf;
   flex: 0 0 auto;
 }
 .pr-count {
