@@ -1,22 +1,8 @@
-use std::{collections::BTreeSet, env, fs, path::PathBuf};
+use std::collections::BTreeSet;
 
 use serde_json::Value;
 
-#[path = "src/contracts/mod.rs"]
-mod openapi;
-
-fn main() {
-    println!("cargo:rerun-if-changed=src/contracts");
-    let output = PathBuf::from(env::var_os("OUT_DIR").expect("Cargo output directory"));
-    let document = openapi::document().to_json().expect("serialize OpenAPI");
-    let spec = serde_json::from_str(&document).expect("read compiled OpenAPI");
-    verify_public_operations(&spec);
-    verify_references(&spec);
-
-    fs::write(output.join("openapi.json"), document).expect("write OpenAPI");
-}
-
-fn verify_public_operations(spec: &Value) {
+pub(super) fn operations(spec: &Value) {
     let paths = spec["paths"].as_object().expect("path map");
     for (path, item) in paths {
         let domain = path
@@ -71,7 +57,7 @@ fn verify_public_operations(spec: &Value) {
     }
 }
 
-fn verify_references(spec: &Value) {
+pub(super) fn schemas(spec: &Value) {
     let schemas = spec["components"]["schemas"]
         .as_object()
         .expect("schema map");

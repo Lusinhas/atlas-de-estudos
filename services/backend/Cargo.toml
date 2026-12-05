@@ -2,6 +2,7 @@
 name = "atlas-api"
 version = "1.0.0"
 edition = "2024"
+build = "src/contracts/generator/mod.rs"
 license = "MIT"
 
 [lib]

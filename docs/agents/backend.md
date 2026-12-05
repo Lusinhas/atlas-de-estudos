@@ -19,7 +19,6 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 <summary>Configuração e build</summary>
 
 - [Cargo.lock](../../services/backend/Cargo.lock) — Fixa as revisões das dependências Rust para reproduzir a compilação com `--locked`.
-- [build.rs](../../services/backend/build.rs) — Constrói a referência pública via Utoipa e verifica operações e referências antes de gerar o JSON incorporado.
 - [bun.lock](../../services/backend/bun.lock) — Fixa a versão da biblioteca WebAuthn empacotada com o Worker.
 - [package.json](../../services/backend/package.json) — Declara a dependência JavaScript privada de WebAuthn.
 - [Cargo.toml](../../services/backend/Cargo.toml) — Define a crate `atlas-api`, os alvos dos testes nativos e as dependências de Axum, Workers, D1 e SQLite de teste.
@@ -55,6 +54,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0118_password_reset.sql](../../services/backend/migrations/0118_password_reset.sql) — Guarda hashes de links temporários e revoga sessões e desafios na troca de senha.
   - [0119_remember_login.sql](../../services/backend/migrations/0119_remember_login.sql) — Guarda a escolha de persistência do cookie durante a segunda etapa.
   - [0120_recovery_factors.sql](../../services/backend/migrations/0120_recovery_factors.sql) — Vincula desafios WebAuthn ao link de redefinição e invalida recuperações abertas quando os fatores da conta mudam.
+  - [0121_catalog_reads.sql](../../services/backend/migrations/0121_catalog_reads.sql) — Indexa as leituras de provas, questões e redações e separa as ocorrências adicionais do vínculo principal de cada questão.
 
 </details>
 
@@ -69,6 +69,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - [routing.rs](../../services/backend/src/application/routing.rs) — Combina roteadores de domínio, estado do Worker, resposta de rota ausente e middleware HTTP.
   - `contracts/`
     - [mod.rs](../../services/backend/src/contracts/mod.rs) — Reúne os contratos públicos permitidos e registra seus esquemas antes de construir a especificação.
+    - `generator/` — Criação e conferência do documento na compilação da API.
+      - [mod.rs](../../services/backend/src/contracts/generator/mod.rs) — Executa o Utoipa durante o build do Cargo e grava o JSON incorporado ao Worker.
+      - [verify.rs](../../services/backend/src/contracts/generator/verify.rs) — Confere as operações permitidas e exige que os esquemas sejam públicos e alcançáveis a partir das rotas.
     - `bank/`
       - [mod.rs](../../services/backend/src/contracts/bank/mod.rs) — Agrega operações e modelos do banco de questões e de provas.
       - [models.rs](../../services/backend/src/contracts/bank/models.rs) — Define cartões, cadernos, metadados de questão, alternativas e resoluções exibidas.
