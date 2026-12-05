@@ -45,6 +45,9 @@
   gap: 9.6px 19.2px;
   padding: 10.4px 0 4.8px;
 }
+.pr-list + .pr-pager {
+  margin-block-start: 14.4px;
+}
 .pr-pager > div {
   justify-content: center;
   gap: 4.8px;
@@ -56,6 +59,9 @@
   color: #465d7e;
 }
 .pr-pager :is(a, button) {
+  color: #395587;
+  background: #fcfdff;
+  border-color: #b8c9e2;
   min-width: 35px;
   min-height: 35px;
   padding: 4.8px 8.8px;
@@ -69,7 +75,7 @@
   border-color: #21419e;
 }
 .pr-pager button:disabled {
-  color: #7184a3;
+  opacity: 0.68;
   background: #eef2fa;
 }
 .pr-pager :is([rel="prev"], [data-previous="true"]) svg {

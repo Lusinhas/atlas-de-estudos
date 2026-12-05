@@ -57,7 +57,7 @@ export function Pages({ url, total, page, pageSize }: Props) {
 
 function Direction({ previous, href }: { previous?: boolean; href?: string }) {
   const label = previous ? "Página anterior" : "Próxima página";
-  const icon = <Icon name="next" size={16} />;
+  const icon = <Icon name="arrow" size={15} />;
 
   return href ? (
     <a aria-label={label} href={href} rel={previous ? "prev" : "next"}>
