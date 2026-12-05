@@ -6,11 +6,12 @@ BIOME := $(WEB)/node_modules/.bin/biome
 STATE ?= $(CURDIR)/.atlas/local
 PORT ?= 8787
 BUN ?= bun
+BUN_INSTALL := $(BUN) run --bun bun install --frozen-lockfile
 TARGET := wasm32-unknown-unknown
 RUST := cd $(API) &&
 
 .PHONY: help install setup migrate admin build build-api build-web serve dev check \
-        check-tree check-space check-rust check-web check-scripts check-node \
+        check-tree check-space check-rust check-web check-scripts \
         audit test test-api test-browser
 
 help:
@@ -22,8 +23,8 @@ help:
 	@echo 'make audit        Verificar os lockfiles contra avisos de segurança'
 
 install:
-	$(BUN) install --cwd $(WEB) --frozen-lockfile
-	$(BUN) install --cwd tests --frozen-lockfile
+	$(BUN_INSTALL) --cwd $(WEB)
+	$(BUN_INSTALL) --cwd tests
 	$(RUST) rustup target add $(TARGET)
 	$(RUST) rustup component add rustfmt clippy
 	$(RUST) cargo install --locked --version 0.9.0 worker-build
@@ -46,8 +47,7 @@ build-web:
 	$(BUN) run --bun --cwd $(WEB) build
 
 serve:
-	$(WRANGLER) dev --config $(WEB)/wrangler.jsonc --config $(API)/wrangler.jsonc \
-		--local --ip 127.0.0.1 --port $(PORT) --persist-to "$(STATE)"
+	$(BUN) $(WEB)/runtime/index.ts --port "$(PORT)" --persist-to "$(STATE)"
 
 dev: build migrate
 	$(MAKE) serve
@@ -68,10 +68,8 @@ check-rust:
 
 check-web:
 	$(BUN) $(BIOME) check scripts $(WEB)/src $(WEB)/worker $(WEB)/offline \
-		$(WEB)/vite.config.ts tests
+		$(WEB)/runtime $(WEB)/vite.config.ts tests
 	$(BUN) run --bun --cwd $(WEB) check
-
-check-node: check-scripts
 
 check-scripts:
 	$(BUN) $(WEB)/node_modules/.bin/tsc --project tests/tsconfig.json
@@ -86,10 +84,10 @@ test: build
 	$(MAKE) test-api test-browser
 
 test-api:
-	$(BUN) run --cwd tests http
+	$(BUN) run --bun --cwd tests http
 
 test-browser:
-	$(BUN) run --cwd tests browser
+	$(BUN) run --bun --cwd tests browser
 
 .PHONY: deploy plan
 deploy: build

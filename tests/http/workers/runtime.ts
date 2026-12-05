@@ -4,14 +4,14 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { setTimeout } from "node:timers/promises";
 
-import { apiConfig, selectPort, startWrangler, webConfig } from "./commands.ts";
+import { selectPort, startWorker } from "./commands.ts";
 import { fixtureCommands } from "./fixtures.ts";
 
-type Wrangler = ReturnType<typeof startWrangler>;
+type WorkerProcess = ReturnType<typeof startWorker>;
 
 export async function start(options: { port?: number; seed?: boolean } = {}) {
   const state = await mkdtemp(join(tmpdir(), "atlas-http-"));
-  let worker: Wrangler | undefined;
+  let worker: WorkerProcess | undefined;
 
   try {
     const fixtures = fixtureCommands(state);
@@ -24,22 +24,7 @@ export async function start(options: { port?: number; seed?: boolean } = {}) {
 
     const port = options.port ?? (await selectPort());
     const origin = `http://127.0.0.1:${port}`;
-    worker = startWrangler(
-      [
-        "dev",
-        "--config",
-        webConfig,
-        "--config",
-        apiConfig,
-        "--local",
-        ...fixtures.persist,
-        "--ip",
-        "127.0.0.1",
-        "--port",
-        String(port),
-      ],
-      fixtures.logPath,
-    );
+    worker = startWorker(port, fixtures.storage, fixtures.logPath);
     const logs = collectLogs(worker);
     await ready(worker, origin, logs);
 
@@ -50,7 +35,7 @@ export async function start(options: { port?: number; seed?: boolean } = {}) {
   }
 }
 
-function collectLogs(worker: Wrangler) {
+function collectLogs(worker: WorkerProcess) {
   const lines: string[] = [];
   for (const stream of [worker.stdout, worker.stderr]) {
     stream.setEncoding("utf8").on("data", (text) => {
@@ -63,7 +48,7 @@ function collectLogs(worker: Wrangler) {
   return () => lines.join("");
 }
 
-async function ready(worker: Wrangler, origin: string, logs: () => string) {
+async function ready(worker: WorkerProcess, origin: string, logs: () => string) {
   const deadline = Date.now() + 30_000;
   while (Date.now() < deadline && !worker.killed && worker.exitCode === null) {
     const response = await fetch(`${origin}/api/health`, {
@@ -79,7 +64,7 @@ async function ready(worker: Wrangler, origin: string, logs: () => string) {
   throw new Error(`Local Worker did not become ready.\n${logs()}`);
 }
 
-async function cleanup(worker: Wrangler | undefined, state: string) {
+async function cleanup(worker: WorkerProcess | undefined, state: string) {
   if (worker && worker.exitCode === null && worker.signalCode === null) {
     const exited = once(worker, "exit");
     worker.kill();

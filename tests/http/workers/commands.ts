@@ -6,10 +6,10 @@ import { promisify } from "node:util";
 
 const repository = fileURLToPath(new URL("../../../", import.meta.url));
 const wrangler = "services/web/node_modules/.bin/wrangler";
+const runtime = "services/web/runtime/index.ts";
 const exec = promisify(execFile);
 
 export const apiConfig = "services/api/wrangler.jsonc";
-export const webConfig = "services/web/wrangler.jsonc";
 
 export async function run(args: string[], logPath: string) {
   const options = {
@@ -17,11 +17,15 @@ export async function run(args: string[], logPath: string) {
     timeout: 20_000,
   };
 
-  await exec(wrangler, args, options);
+  await exec(process.execPath, [wrangler, ...args], options);
 }
 
-export function startWrangler(args: string[], logPath: string) {
-  return spawn(wrangler, args, environment(logPath));
+export function startWorker(port: number, state: string, logPath: string) {
+  return spawn(
+    process.execPath,
+    [runtime, "--port", String(port), "--persist-to", state],
+    environment(logPath),
+  );
 }
 
 function environment(logPath: string) {

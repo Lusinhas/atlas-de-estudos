@@ -11,5 +11,10 @@
     "allowImportingTsExtensions": true,
     "erasableSyntaxOnly": true
   },
-  "include": ["./**/*.ts", "../scripts/**/*.ts", "../services/web/vite.config.ts"]
+  "include": [
+    "./**/*.ts",
+    "../scripts/**/*.ts",
+    "../services/web/vite.config.ts",
+    "../services/web/runtime/**/*.ts"
+  ]
 }

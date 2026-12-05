@@ -5,10 +5,13 @@
   "type": "module",
   "scripts": {
     "browser": "bun ./node_modules/@playwright/test/cli.js test",
+    "chromium": "bun ./node_modules/@playwright/test/cli.js install chromium",
     "http": "bun test ./http/index.ts"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "5.20261203.1",
     "@playwright/test": "1.65.2",
-    "@types/node": "24.19.4"
+    "@types/node": "24.19.4",
+    "miniflare": "5.20261201.0-beta"
   }
 }
