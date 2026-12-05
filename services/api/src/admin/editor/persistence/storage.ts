@@ -1,6 +1,7 @@
 import { plainTextFromBlocks } from "@atlas/core";
 import { invalid, now } from "../../../runtime";
 import { type Changes, type Resource, table } from "../write/schemas";
+import { fullSearch, type SearchUpdate } from "../write/search";
 import { encoded, insert, snake } from "./columns";
 import { identity } from "./identity";
 
@@ -14,6 +15,7 @@ export function mutation(
   id: string,
   data: Changes,
   patch: boolean,
+  search?: SearchUpdate,
 ) {
   const { choices, solution, ...fields } = data;
 
@@ -21,12 +23,12 @@ export function mutation(
     fields.searchText = plainTextFromBlocks(fields.content);
   }
 
-  if (fields.statement) {
-    fields.statementText = plainTextFromBlocks(fields.statement);
-  }
-
   if (solution !== undefined) {
     fields.hasSolution = Number(!!solution);
+  }
+
+  if (resource === "questions" && fields.statement && !search) {
+    fields.statementText = fullSearch(data);
   }
 
   if (!patch) {
@@ -46,12 +48,13 @@ export function mutation(
     `id=${key.sql}`,
     ...pairs.map(([field]) => `${snake(field)}=?`),
     ...review.sql,
+    ...(search ? [search.sql] : []),
   ];
   const updates = pairs.map(([, value]) => encoded(value));
 
   return db
     .prepare(`UPDATE ${table(resource)} SET ${setters} WHERE id=?`)
-    .bind(...key.args, ...updates, ...review.values, id);
+    .bind(...key.args, ...updates, ...review.values, ...(search?.values ?? []), id);
 }
 
 export function children(db: D1Database, id: string, data: Changes) {

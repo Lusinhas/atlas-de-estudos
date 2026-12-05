@@ -7,6 +7,7 @@ import {
 import { type Client, confirm } from "../fixtures";
 import { seed } from "./seed";
 
+export { editorialSearch } from "./editorial";
 export { visibility } from "./visibility";
 
 type Lookup = (text: string, limit?: number) => Promise<SearchResultDto>;
