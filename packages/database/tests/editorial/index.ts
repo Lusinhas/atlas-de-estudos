@@ -1,5 +1,6 @@
 import {
   checkAtomic,
+  checkChunkedImport,
   checkQuestionLinks,
   checkRevision,
   checkRoundTrip,
@@ -10,4 +11,5 @@ export async function checkEditorial(db: D1Database, migrations: string[]) {
   await checkRoundTrip(db);
   await checkQuestionLinks(db);
   await checkAtomic(db);
+  await checkChunkedImport(db);
 }
