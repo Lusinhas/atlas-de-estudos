@@ -1,13 +1,18 @@
 import { createHash } from "node:crypto";
 import { mkdir, rename, rm } from "node:fs/promises";
 import { join } from "node:path";
+import { z } from "zod";
 import { absent, atomic, fingerprint } from "./cache";
 
-interface Download {
-  sha256: string;
-  etag: string | null;
-  modified: string | null;
-}
+const validator = z
+  .string()
+  .regex(/^[\t\x20-\x7e\x80-\xff]*$/u)
+  .nullish();
+const cachedDownload = z.object({
+  sha256: z.string().regex(/^[a-f0-9]{64}$/u),
+  etag: validator,
+  modified: validator,
+});
 
 export function online(path: string) {
   return /^https?:\/\//iu.test(path);
@@ -51,13 +56,11 @@ export async function source(path: string, directory: string) {
   return download(response, cache, metadata);
 }
 
-async function stored(metadata: string): Promise<Download | undefined> {
+async function stored(metadata: string) {
   try {
-    const value = await Bun.file(metadata).json();
+    const result = cachedDownload.safeParse(await Bun.file(metadata).json());
 
-    if (/^[a-f0-9]{64}$/.test(value?.sha256)) {
-      return value;
-    }
+    return result.data;
   } catch (cause) {
     if (!(absent(cause) || cause instanceof SyntaxError)) {
       throw cause;

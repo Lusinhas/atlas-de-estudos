@@ -1,4 +1,5 @@
 import { expect, test } from "bun:test";
+import { createHash } from "node:crypto";
 import { join } from "node:path";
 import { Extraction } from "./command";
 
@@ -35,6 +36,15 @@ test("um PDF remoto é revalidado e uma extração danificada é recomposta", as
     expect(restored.reused).toBe(false);
     expect(restored.directory).not.toBe(first.directory);
     expect(await job.result("remota")).toHaveLength(2);
+    expect(revalidated).toBe(2);
+
+    const id = createHash("sha256").update(service.url.href).digest("hex");
+    const cache = Bun.file(join(job.path, ".cache/documents", id + ".json"));
+    const original = await cache.json();
+    await Bun.write(cache, JSON.stringify({ ...original, etag: "valor\ninválido" }));
+
+    expect((await job.run()).completed[0].reused).toBe(true);
+    expect(await cache.json()).toEqual(original);
     expect(revalidated).toBe(2);
   } finally {
     service.stop(true);
