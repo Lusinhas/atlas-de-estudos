@@ -38,8 +38,7 @@ const INSTITUTIONS: &str = r#"WITH question_counts AS (
 
 const SUBJECTS: &str = "SELECT s.id,s.slug,s.name,s.area,s.parent_id parentId,
     count(q.id) AS questionCount FROM subjects s
-    LEFT JOIN questions q ON q.subject_id=s.id
-    WHERE q.id IS NULL OR json_extract(q.metadata,'$.transcription.status')='verified'
+    LEFT JOIN atlas_verified_question q ON q.subject_id=s.id
     GROUP BY s.id ORDER BY s.position,s.name";
 
 const YEARS: &str = "SELECT e.year,count(*) count,count(*) questionCount

@@ -1,3 +1,6 @@
+use serde_json::json;
+
+use super::session::Session;
 use crate::host::{Site, json_body};
 
 pub fn catalog(site: &Site) {
@@ -37,6 +40,23 @@ pub fn catalog(site: &Site) {
     exam_search(site);
 }
 
+pub fn unpublished_subject(site: &Site, session: &Session) {
+    let resource = format!("/api/admin/questions/{}", site.settings.question);
+    let headers = [
+        ("cookie", session.cookies.as_str()),
+        ("x-csrf-token", session.csrf.as_str()),
+    ];
+    let record = json_body(site.get(&resource, &headers));
+    let review = json!({ "revision": record["revision"], "verified": false });
+
+    assert_eq!(site.write("PUT", &resource, &headers, review).status(), 200);
+    let catalog = json_body(site.get("/api/catalog", &[]));
+
+    assert_eq!(catalog["totals"]["questions"], 0);
+    assert_eq!(catalog["subjects"][0]["slug"], "matematica");
+    assert_eq!(catalog["subjects"][0]["questionCount"], 0);
+}
+
 fn course_image(site: &Site) {
     let mut media = site.get("/art/courses/matematica.webp", &[]);
 
@@ -60,7 +80,7 @@ fn filters(site: &Site) {
     assert_eq!(facets["subjects"][0]["slug"], "matematica");
     assert_eq!(facets["institutions"][0]["shortName"], "BL");
     assert_eq!(facets["areas"][0]["count"], catalog["totals"]["questions"]);
-    assert_eq!(facets["phases"], serde_json::json!([]));
+    assert_eq!(facets["phases"], json!([]));
 }
 
 fn exam_search(site: &Site) {
