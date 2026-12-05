@@ -81,33 +81,37 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
 
                   return (
                     <li key={item.id}>
-                      <b className="st-number">
-                        {(stage.items?.indexOf(item) ?? 0) + 1}
-                      </b>
-                      <div>
-                        <strong>{v.title}</strong>
-                        {v.detail && <small>{v.detail}</small>}
+                      <div className="st-activity-name">
+                        <b className="st-number">
+                          {(stage.items?.indexOf(item) ?? 0) + 1}
+                        </b>
+                        <div>
+                          <strong>{v.title}</strong>
+                          {v.detail && <small>{v.detail}</small>}
+                        </div>
                       </div>
-                      <Link href={v.href}>
-                        {v.label}
-                        <Icon name="arrow" size={15} />
-                      </Link>
-                      <button
-                        type="button"
-                        className="st-btn st-primary"
-                        aria-pressed={complete}
-                        aria-label={
-                          (complete ? "Reabrir" : "Concluir") +
-                          ": " +
-                          v.label +
-                          " · " +
-                          v.title
-                        }
-                        onClick={() => toggle(item)}
-                      >
-                        <Icon name="check" size={15} />
-                        {complete ? "Concluída" : "Concluir"}
-                      </button>
+                      <div className="st-activity-actions">
+                        <Link href={v.href}>
+                          {v.label}
+                          <Icon name="arrow" size={15} />
+                        </Link>
+                        <button
+                          type="button"
+                          className="st-btn st-primary"
+                          aria-pressed={complete}
+                          aria-label={
+                            (complete ? "Reabrir" : "Concluir") +
+                            ": " +
+                            v.label +
+                            " · " +
+                            v.title
+                          }
+                          onClick={() => toggle(item)}
+                        >
+                          <Icon name="check" size={15} />
+                          {complete ? "Concluída" : "Concluir"}
+                        </button>
+                      </div>
                     </li>
                   );
                 })}

@@ -169,13 +169,39 @@
 .st-activities li + li {
   border-top: 1px solid #d6e1f2;
 }
-.st-activities li div {
+.st-activity-name {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
   flex: 1;
+  min-width: 0;
 }
-.st-activities li :is(a, button) {
+.st-activity-name .st-number {
+  align-self: start;
+  width: 26px;
+  height: 26px;
+  font-variant-numeric: tabular-nums;
+}
+.st-activity-actions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   gap: 8px;
 }
+.st-activity-actions .st-btn {
+  min-height: 44px;
+  border-width: 1px;
+  border-radius: 8px;
+  padding: 7px 12px;
+  gap: 6px;
+  box-shadow: 0 2px #a7bddb;
+}
+.st-activity-actions .st-primary {
+  box-shadow: 0 2px #1b3477;
+}
 .st-activities li strong {
+  display: block;
+  padding-top: 2px;
   font:
     650 16px / 1.4 Inter,
     sans-serif;
@@ -207,18 +233,14 @@
   }
   .st-activities li {
     display: grid;
-    grid-template-columns: 23.2px auto 1fr;
-    gap: 8px 11.2px;
-    padding: 9.6px 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 12px 0;
   }
-  .st-activities li div {
-    grid-column: 2 / -1;
-  }
-  .st-activities li a {
-    grid-column: 2;
-  }
-  .st-activities li button {
+  .st-activity-actions {
     justify-self: start;
+    margin-inline-start: 36px;
+    max-width: calc(100% - 36px);
   }
   .st-tracks img {
     width: 36px;
