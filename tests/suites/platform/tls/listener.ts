@@ -1,0 +1,49 @@
+import { CoreHeaders } from "@scripts/node_modules/miniflare";
+import type { Certificate } from "./certificate";
+
+export function listener(certificate: Certificate) {
+  let upstream: URL | undefined;
+  const socket = Bun.serve({
+    hostname: "127.0.0.1",
+    port: 0,
+    tls: { cert: certificate.cert, key: certificate.key },
+    async fetch(request) {
+      const external = new URL(request.url);
+      if (!upstream || external.origin !== socket.url.origin) {
+        return new Response(null, { status: 503 });
+      }
+
+      const target = new URL(upstream);
+      target.pathname = external.pathname;
+      target.search = external.search;
+      const headers = new Headers(request.headers);
+      headers.set(CoreHeaders.ORIGINAL_URL, external.href);
+      headers.delete("host");
+      const method = request.method;
+      const body =
+        method === "GET" || method === "HEAD" ? undefined : await request.arrayBuffer();
+
+      return fetch(target, {
+        method,
+        headers,
+        body,
+        redirect: "manual",
+        decompress: false,
+      });
+    },
+  });
+
+  return {
+    origin: socket.url.origin,
+    use(address: URL) {
+      if (address.protocol !== "http:" || address.hostname !== "127.0.0.1") {
+        throw new Error("O encaminhamento de teste deve terminar em loopback.");
+      }
+
+      upstream = address;
+    },
+    async [Symbol.asyncDispose]() {
+      await socket.stop(true);
+    },
+  };
+}

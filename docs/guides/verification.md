@@ -8,7 +8,7 @@ O workflow **Atlas** roda nas pull requests. Em um push na `master`, o workflow 
 | --- | --- |
 | Código e dependências | Validação dos workflows com actionlint, estrutura e espaçamento, rustfmt, Clippy nativo e WebAssembly, Biome, TypeScript, comparação de origem, auditorias de Cargo e dos quatro lockfiles Bun (backend, frontend, scripts e testes). |
 | Compilação dos testes da API | Nextest compila e arquiva os executáveis das suítes Rust descobertas pelo Cargo. O Cargo também executa os testes de documentação. |
-| Compilação dos Workers | Compila o backend WebAssembly em release, prepara o frontend e guarda os arquivos dos dois Workers. |
+| Compilação dos Workers | Compila o backend WebAssembly em release, prepara o frontend e guarda os arquivos dos dois Workers. As ilustrações são recuperadas nos runners que as usam. |
 | Contratos da API e testes Bun | Executa os binários Rust já compilados, os testes do frontend e da publicação, e recupera um acervo em outro banco D1 e bucket R2 locais. |
 | Navegador no computador e Navegador no celular | Os cenários de cada dispositivo são distribuídos em duas partes. Quatro runners executam a matriz em paralelo. Cada um usa até quatro processos, de acordo com os núcleos disponíveis, e todas as partes precisam passar. Um teste Playwright marcado com `.only` faz o CI falhar. |
 | Comparação com produção | Confere conteúdo, aparência, posição horizontal e semântica das regiões anônimas em duas larguras. Compara o acervo quando aberto e verifica a capa e a recusa do acervo quando restrito. |
@@ -16,7 +16,7 @@ O workflow **Atlas** roda nas pull requests. Em um push na `master`, o workflow 
 
 Os testes de renderização percorrem 33 telas e estados com um acervo temporário, incluindo as quatro abas da aula. Durante a rolagem, verificam o título, os erros de JavaScript, as requisições, as imagens e a largura da página. O botão de sincronização tem uma imagem de referência para cada tamanho de tela. Em caso de falha visual, o GitHub guarda as capturas para inspeção por sete dias.
 
-Entre execuções, o cache do Cargo reaproveita as dependências compatíveis com a toolchain e o perfil de cada job. Na mesma execução, os testes nativos viajam com suas bibliotecas já vinculadas no arquivo do Nextest. O runner de integração pode executá-los sem compilar Rust. O Worker usa bibliotecas geradas separadamente para WebAssembly. A compilação do frontend começa junto com a do backend e confere o SHA-256 das fontes e ilustrações recuperadas do cache. As auditorias consultam os avisos disponíveis a cada execução. O pacote aprovado é o que segue para a publicação na `master`.
+Entre execuções, o cache do Cargo reaproveita as dependências compatíveis com a toolchain e o perfil de cada job. Na mesma execução, os testes nativos viajam com suas bibliotecas já vinculadas no arquivo do Nextest. O runner de integração pode executá-los sem compilar Rust. O Worker usa bibliotecas geradas separadamente para WebAssembly. A compilação do frontend começa junto com a do backend. O cache compartilhado contém apenas os arquivos das fontes OFL. As ilustrações ficam fora do cache e do ZIP dos Workers. Os runners de integração, navegador, paridade, simulação e publicação recuperam as imagens das fontes oficiais e conferem o SHA-256 antes de usar o frontend. As auditorias consultam os avisos disponíveis a cada execução. O pacote aprovado é o que segue para a publicação na `master`.
 
 [Workflow de verificação](../../.github/workflows/verify.yml) · [Configuração da produção](operations.md)
 
@@ -43,6 +43,8 @@ O primeiro comando prepara o Chromium do Playwright. Em Linux sem as bibliotecas
 | Exportar, restaurar e verificar um acervo de teste em dois ambientes locais | `make test-recovery` |
 | Testar só um dispositivo | `bun run --cwd tests browser --project=celular` ou `--project=computador` |
 | Consultar avisos das dependências | `make audit`, com cargo-audit instalado |
+
+O cenário de recuperação de senha usa o executável `openssl` para emitir um certificado de curta duração para `127.0.0.1`. O navegador reconhece a chave desse cenário e o cliente da caixa de saída verifica o certificado. Os Workers e as mensagens do Miniflare ficam no computador do teste.
 
 ## Origem da implementação
 

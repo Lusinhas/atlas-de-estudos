@@ -1,15 +1,18 @@
-import { expect, test } from "@playwright/test";
+import { expect } from "@playwright/test";
 import { editor } from "~/platform/fixtures";
 import { fixture } from "~/platform/hosting";
-import { mailbox, recoveryLink } from "./mailbox";
+import { listener, test } from "~/platform/tls";
+import { mailHost, recoveryLink } from "./mailbox";
 
-test.use({ ignoreHTTPSErrors: true, trace: "off", video: "off", screenshot: "off" });
+test.use({ trace: "off", video: "off", screenshot: "off" });
 
 test("o estudante recupera a senha pelo endereço enviado e retorna à conta", async ({
   page,
+  localCertificate,
 }) => {
   test.setTimeout(90_000);
-  const site = await fixture(0, false, true);
+  await using socket = listener(localCertificate);
+  const site = await fixture(0, false, true, mailHost(socket));
   const email = `${crypto.randomUUID()}@example.invalid`;
   const replacement = crypto.randomUUID();
 
@@ -21,8 +24,7 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
       .bind(crypto.randomUUID(), email, editor)
       .run();
 
-    await using secure = await mailbox(site.host);
-    const { origin } = secure;
+    const { origin } = socket;
     await page.goto(origin);
     await page.getByRole("link", { name: "Entrar", exact: true }).click();
     await page.getByRole("link", { name: "Esqueci minha senha" }).click();
@@ -36,7 +38,7 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     await page.getByRole("link", { name: "Voltar ao início" }).click();
     await expect(page).toHaveURL(`${origin}/`);
 
-    const link = await recoveryLink(page.request, origin, email);
+    const link = await recoveryLink(localCertificate.cert, origin, email);
     const token = link.hash.slice(1);
     let disclosed = false;
     page.on("request", (request) => {

@@ -138,7 +138,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
     - **entry/**
       - [home.spec.ts](../../tests/suites/features/entry/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público e segue os caminhos voluntário e protegido de entrada.
-      - [mailbox.ts](../../tests/suites/features/entry/mailbox.ts) — Configura HTTPS e caixa de saída do Miniflare para capturar apenas mensagens de teste na máquina local.
+      - [mailbox.ts](../../tests/suites/features/entry/mailbox.ts) — Liga os Workers à caixa de saída do Miniflare e verifica o certificado ao ler a mensagem capturada.
       - [recovery.spec.ts](../../tests/suites/features/entry/recovery.spec.ts) — Solicita uma recuperação pela interface, abre o link emitido e conclui o login com a nova senha nos Workers.
 
     - **identity/**
@@ -215,6 +215,11 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [database.ts](../../tests/suites/platform/release/database.ts) — Aplica em memória as migrações utilizadas para conferir o provisionamento das identidades.
       - [identity.test.ts](../../tests/suites/platform/release/identity.test.ts) — Exercita a criação concorrente da chave local, permissões do arquivo e validação do remetente autorizado.
       - [workers.test.ts](../../tests/suites/platform/release/workers.test.ts) — Testa os parâmetros de migração e publicação, a ordem dos Workers, as opções de monitoramento e a limpeza da configuração temporária.
+    - **tls/**
+      - [index.ts](../../tests/suites/platform/tls/index.ts) — Limita a confiança do Chromium à chave pública efêmera do certificado de loopback usado no cenário.
+      - [certificate.ts](../../tests/suites/platform/tls/certificate.ts) — Emite com OpenSSL uma identidade temporária para 127.0.0.1 e obtém a impressão digital da chave pública.
+      - [listener.ts](../../tests/suites/platform/tls/listener.ts) — Encerra TLS na porta local do cenário e preserva a URL, o corpo e as respostas do Worker real.
+
     - **structure/**
 
       - [layout.test.ts](../../tests/suites/platform/structure/layout.test.ts) — Exercita as regras de profundidade, índices de módulo, pastas de testes e separação entre arquivos e subdiretórios.
