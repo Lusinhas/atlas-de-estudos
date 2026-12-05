@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test";
-import { accumulate, fromRecord } from "~/features/study/challenge/model";
+import { accumulate, fromRecord } from "~/features/study/challenge/attempt/model";
 import { target } from "~/features/study/tracks/stages/activity";
 
 test("uma conclusão distinta aumenta a chance uma vez e respeita o limite", () => {

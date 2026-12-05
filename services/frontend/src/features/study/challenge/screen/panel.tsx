@@ -1,7 +1,7 @@
 import { useState } from "react";
+import type { Challenge, CourseState } from "~/features/study/challenge/attempt/model";
+import type { TrainingSession } from "~/features/study/challenge/attempt/session";
 import { QuestionGroup } from "~/features/study/questions";
-import type { Challenge, CourseState } from "./model";
-import type { TrainingSession } from "./session";
 
 export function ChallengePanel({
   challenge,

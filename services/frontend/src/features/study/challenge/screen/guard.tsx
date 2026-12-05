@@ -1,7 +1,7 @@
 import { type ReactNode, useEffect, useMemo, useState } from "react";
-import { type CourseState, fromRecord } from "./model";
+import { type CourseState, fromRecord } from "~/features/study/challenge/attempt/model";
+import { TrainingSession } from "~/features/study/challenge/attempt/session";
 import { ChallengePanel } from "./panel";
-import { TrainingSession } from "./session";
 
 export function Guard({
   course,
