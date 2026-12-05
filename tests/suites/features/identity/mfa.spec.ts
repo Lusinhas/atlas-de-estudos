@@ -1,7 +1,8 @@
-import { expect, type Page, test } from "@playwright/test";
+import { expect, test } from "@playwright/test";
 import { closeBrowser } from "~/platform/hosting";
-import { code, enrollTotp, passkeys } from "./authenticator";
+import { code, passkeys } from "./authenticator";
 import { sessionCookie, signIn, signOut, studentSite } from "./fixture";
+import { enrollPasskey, enrollTotp } from "./index";
 
 test.use({ trace: "off", screenshot: "off", video: "off" });
 
@@ -78,21 +79,3 @@ test("o estudante confirma a remoção do último fator com a senha", async ({ p
     await closeBrowser(page, site);
   }
 });
-
-async function enrollPasskey(page: Page, password: string) {
-  await page.getByRole("button", { name: "Cadastrar passkey" }).click();
-  const dialog = page.getByRole("dialog", { name: "Configurar passkey" });
-  await dialog.getByLabel("Nome da passkey").fill("Chave local");
-  await dialog.getByLabel("Senha atual").fill(password);
-  await dialog.getByRole("button", { name: "Continuar" }).click();
-  await expect(dialog.getByText(/mesma passkey/)).toBeVisible();
-  const response = await page.request.get(new URL("/api/student/mfa", page.url()).href);
-  expect(response.status()).toBe(200);
-  const registry = await response.json();
-  expect(registry.passkeys).toEqual([]);
-  await expect(page.getByRole("button", { name: "Remover Chave local" })).toHaveCount(
-    0,
-  );
-  await dialog.getByRole("button", { name: "Confirmar e ativar" }).click();
-  await expect(page.getByRole("button", { name: "Remover Chave local" })).toBeVisible();
-}

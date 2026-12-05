@@ -138,14 +138,12 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
     - **entry/**
       - [home.spec.ts](../../tests/suites/features/entry/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público e segue os caminhos voluntário e protegido de entrada.
-      - [mailbox.ts](../../tests/suites/features/entry/mailbox.ts) — Lê a mensagem da caixa de saída do Miniflare por HTTPS e valida o certificado e a origem do link.
-      - [recovery.spec.ts](../../tests/suites/features/entry/recovery.spec.ts) — Redefine a senha por e-mail, valida a leitura dos fatores e as proteções do cookie persistente por HTTPS e encerra a sessão.
-      - [workers.ts](../../tests/suites/features/entry/workers.ts) — Prepara os Workers com envio local de e-mail e aguarda a conclusão das requisições HTTPS antes de encerrar o Miniflare.
 
     - **identity/**
 
       - [authenticator.ts](../../tests/suites/features/identity/authenticator.ts) — Instala um autenticador CTAP2 virtual no Chromium e gera códigos TOTP a partir da chave temporária do teste.
       - [fixture.ts](../../tests/suites/features/identity/fixture.ts) — Prepara estudantes sintéticos em um D1 isolado e facilita o login e o encerramento de sessão pela interface.
+      - [index.ts](../../tests/suites/features/identity/index.ts) — Cadastra o aplicativo autenticador e a passkey pela interface e verifica os métodos efetivamente registrados.
       - [mfa.spec.ts](../../tests/suites/features/identity/mfa.spec.ts) — Confere as duas cerimônias de cadastro de passkey, a provisão TOTP, a rejeição de código reutilizado e a duração do cookie antes e depois da segunda etapa.
       - [privacy.spec.ts](../../tests/suites/features/identity/privacy.spec.ts) — Alterna dois estudantes no mesmo navegador e verifica a separação e recuperação das anotações pessoais.
     - **navigation/**
@@ -161,6 +159,13 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
     - **practice/**
 
       - [bank.spec.ts](../../tests/suites/features/practice/bank.spec.ts) — Testa o filtro de fase, as pistas e os erros no caderno, e a retomada e correção de um simulado.
+    - **recovery/**
+      - [email.spec.ts](../../tests/suites/features/recovery/email.spec.ts) — Redefine a senha por e-mail, valida a leitura dos fatores e as proteções do cookie persistente por HTTPS e encerra a sessão.
+      - [factors.spec.ts](../../tests/suites/features/recovery/factors.spec.ts) — Redefine a senha com TOTP e passkey reais e confere a preservação da senha, da sessão e do link quando falta a comprovação.
+      - [index.ts](../../tests/suites/features/recovery/index.ts) — Abre o link entregue por e-mail, lê os métodos exigidos e verifica no D1 o estado da conta após cada tentativa.
+      - [mailbox.ts](../../tests/suites/features/recovery/mailbox.ts) — Lê a mensagem da caixa de saída do Miniflare por HTTPS e valida o certificado e a origem do link.
+      - [workers.ts](../../tests/suites/features/recovery/workers.ts) — Prepara os Workers com envio local de e-mail e aguarda a conclusão das requisições HTTPS antes de encerrar o Miniflare.
+
     - **study/**
 
       - [reader.spec.ts](../../tests/suites/features/study/reader.spec.ts) — Confere se concluir a leitura e passar na verificação libera a aula rápida no mesmo aparelho.

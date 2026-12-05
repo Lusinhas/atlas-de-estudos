@@ -24,9 +24,11 @@ export function listener(certificate: Certificate) {
     },
   });
 
+  const origin = `https://localhost:${socket.port}`;
+
   async function forward(request: Request): Promise<Response> {
     const external = new URL(request.url);
-    if (!upstream || external.origin !== socket.url.origin) {
+    if (!upstream || external.origin !== origin) {
       return new Response(null, { status: 503 });
     }
 
@@ -50,7 +52,7 @@ export function listener(certificate: Certificate) {
   }
 
   return {
-    origin: socket.url.origin,
+    origin,
     use(address: URL) {
       if (address.protocol !== "http:" || address.hostname !== "127.0.0.1") {
         throw new Error("O encaminhamento de teste deve terminar em loopback.");

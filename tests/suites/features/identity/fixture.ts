@@ -18,7 +18,7 @@ export async function studentSite(catalog = false) {
   }
 }
 
-async function learner(site: Site) {
+export async function learner(site: Pick<Site, "host">) {
   const db = await site.host.getD1Database("DB", "atlas-backend");
   const email = `${crypto.randomUUID()}@example.test`;
   const password = crypto.randomUUID();

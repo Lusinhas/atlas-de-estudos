@@ -25,7 +25,7 @@ export async function certificate() {
         "-subj",
         "/CN=127.0.0.1",
         "-addext",
-        "subjectAltName=IP:127.0.0.1",
+        "subjectAltName=DNS:localhost,IP:127.0.0.1",
         "-addext",
         "extendedKeyUsage=serverAuth",
         "-keyout",
