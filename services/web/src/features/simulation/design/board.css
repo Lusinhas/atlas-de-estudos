@@ -1,0 +1,80 @@
+.atlas-sim-clock {
+  border: 1px solid var(--atlas-line);
+  background: #fff;
+  color: var(--atlas-heading);
+  padding: 6px 12px;
+  border-radius: 10px;
+  font: 750 1.2rem var(--atlas-body-font);
+  font-variant-numeric: tabular-nums;
+}
+
+.atlas-sim-progress {
+  margin: 14px 0 8px;
+  color: var(--atlas-muted);
+}
+
+.atlas-sim-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 16px;
+}
+
+.atlas-sim-navigation button {
+  width: 41px;
+  height: 40px;
+  border: 1px solid var(--atlas-line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--atlas-secondary);
+}
+
+.atlas-sim-navigation [data-answered="true"] {
+  background: #dbe8ff;
+  font-weight: 700;
+}
+
+.atlas-sim-navigation [aria-current="step"] {
+  background: var(--atlas-primary);
+  color: #fff;
+}
+
+.atlas-sim-question h3 {
+  margin: 0;
+}
+
+.atlas-sim-options {
+  display: grid;
+  gap: 8px;
+  padding: 0;
+  margin: 15px 0;
+  border: 0;
+}
+
+.atlas-sim-options legend {
+  font-weight: 700;
+  padding-bottom: 8px;
+}
+
+.atlas-sim-options label {
+  display: grid;
+  grid-template-columns: auto 1.5rem minmax(0, 1fr);
+  align-items: start;
+  gap: 9px;
+  border: 1px solid var(--atlas-line);
+  border-radius: 8px;
+  padding: 10px 13px;
+}
+
+.atlas-sim-options label:has(input:checked) {
+  background: #eff5ff;
+  border-color: var(--atlas-primary);
+}
+
+.atlas-sim-options p {
+  margin: 0;
+}
+
+.atlas-sim-actions {
+  margin: 16px 0;
+}

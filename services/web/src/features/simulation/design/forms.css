@@ -1,0 +1,56 @@
+.atlas-sim-setup {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 16px;
+}
+
+.atlas-sim-setup > button {
+  justify-self: start;
+}
+
+.atlas-sim-setup + p {
+  margin-top: 18px;
+}
+
+.atlas-sim-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(132px, 1fr));
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.atlas-sim-summary > div {
+  background: #fff;
+  border: 1px solid var(--atlas-line);
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.atlas-sim-summary dd {
+  color: var(--atlas-heading);
+  font-size: 2rem;
+  font-weight: 750;
+  margin: 3px 0 0;
+}
+
+.atlas-sim-results {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 15px;
+}
+
+.atlas-sim-results h3 {
+  margin: 0 0 9px;
+}
+
+.atlas-sim-results .atlas-cause {
+  margin-top: 18px;
+}
+
+@media (max-width: 560px) {
+  .atlas-sim-setup {
+    grid-template-columns: 1fr;
+  }
+}
