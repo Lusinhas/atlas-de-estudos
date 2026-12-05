@@ -14,6 +14,14 @@ O desenvolvimento usa dois Cloudflare Workers ligados entre si. O endereço do f
 
 Para mudar a porta, use `make dev PORT=8800`. O caderno pertence à origem do site no navegador. Use a mesma combinação de protocolo, domínio e porta para reabri-lo.
 
+## Fontes e ilustrações
+
+Na primeira compilação, o frontend baixa os arquivos identificados pelo catálogo de arte e confere cada SHA-256. Os arquivos originais ficam em `services/frontend/.atlas/assets`. A distribuição inclui as imagens e as fontes em `services/frontend/dist`.
+
+Depois da primeira compilação, execute `ATLAS_ASSET_OFFLINE=1 make build-frontend` para usar apenas o cache. Use `ATLAS_ASSET_CACHE` para compartilhar um diretório de cache entre checkouts.
+
+[Catálogo das ilustrações](../services/frontend/scripts/assets/catalog/stickers.tsv) · [Fontes e licenças](../services/frontend/scripts/assets/catalog/fonts.ts)
+
 ## Separar uma experiência dos seus estudos
 
 Use um caminho de estado exclusivo para manter a conta, o catálogo e os arquivos de um ensaio separados.
