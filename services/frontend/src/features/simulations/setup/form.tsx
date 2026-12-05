@@ -87,6 +87,8 @@ export function Setup({
             <label className="sim-unlimited">
               <input
                 type="checkbox"
+                role="switch"
+                aria-checked={unlimited}
                 checked={unlimited}
                 onChange={(event) => {
                   toggle(event.target.checked);

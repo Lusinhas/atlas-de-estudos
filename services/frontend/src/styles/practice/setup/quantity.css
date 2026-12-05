@@ -1,27 +1,8 @@
-.sim-unlimited {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  min-height: 46px;
-  width: fit-content;
-  color: #304b73;
-  font:
-    650 0.92rem / 1.35 Inter,
-    sans-serif;
-  cursor: pointer;
-}
-.sim-unlimited input {
-  width: 18px;
-  height: 18px;
-  margin: 0;
-  accent-color: #2c4fb8;
-  cursor: pointer;
-}
 .sim-quantities {
   display: flex;
   align-items: end;
   flex-wrap: wrap;
-  gap: 12px clamp(16px, 3vw, 40px);
+  gap: 12px clamp(16px, 2.4vw, 30px);
 }
 .sim-quantity {
   display: grid;

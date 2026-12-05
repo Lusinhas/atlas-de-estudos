@@ -58,7 +58,7 @@ test("a prova sem limite retoma a aba e aguarda a correção manual", async ({
 }) => {
   await page.clock.install();
   await page.goto("/simulados");
-  const choice = page.getByRole("checkbox", { name: "Sem limite de tempo" });
+  const choice = page.getByRole("switch", { name: "Sem limite de tempo" });
   const duration = page.getByRole("spinbutton", { name: "Duração (minutos)" });
 
   await duration.fill("1");
