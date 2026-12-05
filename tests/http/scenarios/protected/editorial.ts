@@ -37,6 +37,10 @@ export async function editorial(api: Client, origin: string) {
 
   const headers = { cookie, origin, "x-csrf-token": session.csrfToken };
 
+  const head = await api(sessionPath, { method: "HEAD", headers: { cookie } });
+  assert.equal(head.status, 200);
+  assert.equal(await head.text(), "");
+
   await editHints(api, headers);
   await records(api, headers);
   await logout(api, origin, cookies, cookie, session.csrfToken);

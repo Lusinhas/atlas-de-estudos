@@ -48,6 +48,7 @@ export async function transport(api: Client) {
   const allowed = allow?.split(",").map((part) => part.trim());
   assert.ok(allowed?.includes("GET"));
   assert.ok(allowed?.includes("HEAD"));
+  await error(await api("/api/lessons/"), 404);
   await error(await api("/api/saude"), 404);
   await error(await api("/api/rota-de-teste-inexistente"), 404);
 }
