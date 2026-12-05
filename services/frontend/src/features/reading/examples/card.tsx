@@ -1,11 +1,11 @@
 import { Check, Compass } from "lucide-react";
-import { useId } from "react";
 import type { Example } from "~/features/reading/publication";
+import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
+import { Prose } from "~/ui/content/prose";
 import { Icon } from "~/ui/elements";
 
 export function ExampleCard({ example }: { example: Example }) {
-  const answer = useId();
   const source = example.questionId
     ? `/questoes/${example.questionId}`
     : example.sourceUrl;
@@ -58,21 +58,18 @@ export function ExampleCard({ example }: { example: Example }) {
         </summary>
         <div className="st-reasoning">
           <ol className="st-steps">
-            {example.steps.map((step, index) => (
-              <li key={step}>
-                <span className="st-step-number" aria-hidden="true">
-                  {index + 1}
-                </span>
-                <RichText value={step} />
+            {keyed(example.steps).map(({ key, value }) => (
+              <li key={key}>
+                <Prose compact text={value} />
               </li>
             ))}
           </ol>
-          <section className="st-answer" aria-labelledby={answer}>
-            <h3 id={answer}>
+          <div className="st-answer">
+            <h3>
               <Check aria-hidden="true" size={17} /> Resposta
             </h3>
             <RichText value={example.answer} />
-          </section>
+          </div>
         </div>
       </details>
     </div>

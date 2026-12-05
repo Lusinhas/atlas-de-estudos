@@ -1,5 +1,5 @@
 import { partition } from "~/features/reading/content/chapters";
-import type { Lesson } from "~/features/reading/publication";
+import type { Block, Lesson } from "~/features/reading/publication";
 
 interface Label {
   anchor: string;
@@ -70,7 +70,23 @@ export function prompts(lesson: Lesson) {
         ...label,
         id: chapter.id,
         intro: intro.length ? intro : chapter.blocks,
-        solution,
+        solution: reasoning(solution),
       };
     });
+}
+
+function reasoning(blocks: Block[]) {
+  const arranged: Block[] = [];
+
+  for (const block of blocks) {
+    const previous = arranged.at(-1);
+
+    if (block.type === "list" && block.ordered && previous?.text?.includes("\uFFF9")) {
+      arranged.splice(arranged.length - 1, 0, block);
+    } else {
+      arranged.push(block);
+    }
+  }
+
+  return arranged;
 }

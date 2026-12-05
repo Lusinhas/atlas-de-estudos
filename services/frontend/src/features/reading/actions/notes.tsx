@@ -55,33 +55,40 @@ export function Notes({ id, title, url, exercise }: Props) {
 
   const form = (
     <div className={exercise ? "st-notes" : "st-notes st-lesson-note"} aria-busy={busy}>
-      <label>
-        {exercise && "Sua resposta"}
-        <textarea
-          value={draft ?? ""}
-          readOnly={draft === null || busy}
-          aria-label={exercise ? undefined : "Sua anotação"}
-          onChange={(e) => {
-            setDraft(e.target.value);
-            setMessage("");
-          }}
-          placeholder={
-            exercise
-              ? "Escreva seu raciocínio."
-              : "Registre uma ideia ou dúvida desta aula."
-          }
-        />
-      </label>
-      <button
-        type="button"
-        className="st-btn"
-        disabled={!draft?.trim() || busy}
-        onClick={save}
-      >
-        <Save size={16} aria-hidden="true" />
-        {busy ? "Salvando…" : exercise ? "Salvar resposta" : "Salvar anotação"}
-      </button>
-      <span role="status">{message}</span>
+      <fieldset className="st-entry">
+        <label>
+          <span>
+            {exercise
+              ? "Sua resposta"
+              : url.startsWith("/treinos/estrategias")
+                ? "Anotação sobre a estratégia"
+                : "Anotação sobre a aula"}
+          </span>
+          <textarea
+            value={draft ?? ""}
+            readOnly={draft === null || busy}
+            onChange={(e) => {
+              setDraft(e.target.value);
+              setMessage("");
+            }}
+            placeholder={
+              exercise
+                ? "Escreva seu raciocínio."
+                : "Registre uma ideia ou dúvida desta aula."
+            }
+          />
+        </label>
+        <button
+          type="button"
+          className="st-btn"
+          disabled={!draft?.trim() || busy}
+          onClick={save}
+        >
+          <Save size={16} aria-hidden="true" />
+          {busy ? "Salvando…" : exercise ? "Salvar resposta" : "Salvar anotação"}
+        </button>
+        <span role="status">{message}</span>
+      </fieldset>
     </div>
   );
 

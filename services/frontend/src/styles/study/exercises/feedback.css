@@ -1,15 +1,20 @@
 .st-exercise .st-summary {
-  padding: 10.4px 13.6px;
-  background: #f5f8fd;
-  border: 1px solid #bdcde2;
-  border-radius: 8px;
+  padding: 0;
+  min-width: 0;
 }
 .st-exercise .st-summary summary {
   display: flex;
   align-items: center;
   gap: 8.8px;
   list-style: none;
-  color: #315583;
+  min-height: 43px;
+  padding: 8.8px 12.8px;
+  border: 1px solid #a2b9dc;
+  border-radius: 8px;
+  background: #f3f7fc;
+  box-shadow: 0 2px #a6bad7;
+  cursor: pointer;
+  color: #244574;
   font:
     645 14.88px / 1.4 Inter,
     sans-serif;
@@ -23,6 +28,56 @@
 .st-exercise details:not([open]) summary span:nth-child(3),
 .st-exercise details[open] summary span:nth-child(2) {
   display: none;
+}
+.st-exercise .st-summary[open] > summary {
+  background: #e8f0fc;
+}
+.st-exercise .st-summary > .rich {
+  padding: 4.48px 1.28px 0;
+  margin-block-start: 12.8px;
+  color: #2b3e57;
+  font-weight: 440;
+  line-height: 1.65;
+}
+.st-exercise .st-summary .rich > ol {
+  margin-block: 0;
+  padding-inline-start: 1.65em;
+}
+.st-exercise .st-summary .rich :where(p) {
+  font: inherit;
+}
+.st-exercise .st-summary .rich li > p {
+  margin-block: 0;
+}
+.st-exercise .st-summary .rich > ol + p {
+  margin-block-start: 0.82em;
+  margin-block-end: 0;
+}
+.st-exercise .st-summary .rich > ol > li {
+  padding-inline-start: 0.32em;
+}
+.st-exercise .st-summary .rich > ol > li + li {
+  margin-block-start: 0.72em;
+}
+.st-exercise .st-summary .rich > ol > li::marker {
+  color: #3e648a;
+  font-weight: 680;
+  font-variant-numeric: tabular-nums;
+}
+.st-exercise .st-summary .katex {
+  white-space: nowrap;
+}
+.st-exercise .st-summary .katex-display {
+  margin-block: 0.65em;
+  padding: 0.55em 17.6px;
+  border: 1px solid #c6d5ea;
+  border-radius: 10px;
+  color: #254670;
+  background: #f1f6fc;
+  text-align: left;
+}
+.st-exercise .st-summary .katex-display > .katex {
+  text-align: left;
 }
 .st-exercise .st-review {
   margin-bottom: 12.8px;

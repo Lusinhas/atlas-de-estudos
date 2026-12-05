@@ -5,13 +5,15 @@ export function Panel({
   title,
   icon,
   children,
+  id,
 }: {
   title: string;
   icon: string;
   children: ReactNode;
+  id?: string;
 }) {
   return (
-    <details className="st-readingpanel st-box">
+    <details id={id} className="st-readingpanel st-box">
       <summary>
         <span className="st-book">
           <Icon name={icon} size={16} />

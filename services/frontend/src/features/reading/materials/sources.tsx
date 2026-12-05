@@ -13,7 +13,7 @@ export function Sources({ data }: { data: Reading }) {
 
   return (
     works.size > 0 && (
-      <Panel title="Fontes da aula" icon="book">
+      <Panel title="Fontes da aula" icon="book" id={sourceAnchor(data)}>
         <ul className="st-bibliography">
           {Array.from(works, ([key, work]) => (
             <li key={key}>
@@ -34,6 +34,17 @@ export function Sources({ data }: { data: Reading }) {
       </Panel>
     )
   );
+}
+
+export function sourceAnchor({ lesson, study }: Reading) {
+  const index = lesson.content?.findIndex(
+    (block) => block.type === "source" && block.text,
+  );
+  if (index !== undefined && index >= 0) {
+    return `aula-fontes-${index + 1}`;
+  }
+
+  return study.guided?.refs?.length ? "fontes-da-aula" : undefined;
 }
 
 function bibliography({ lesson, study }: Reading) {

@@ -2,6 +2,7 @@ import { useEffect, useId, useMemo, useRef } from "react";
 import { prompts } from "~/features/reading/actions/prompts";
 import { partition } from "~/features/reading/content/chapters";
 import { availableExamples } from "~/features/reading/examples";
+import { sourceAnchor } from "~/features/reading/materials";
 import type { Reading } from "~/features/reading/publication";
 import { Icon } from "~/ui/elements";
 import type { Mode } from "./tabs";
@@ -11,6 +12,8 @@ function entries(
   mode: Mode,
 ): { id: string; title: string; level?: number }[] {
   const { lesson, study } = data;
+  const sources = sourceAnchor(data);
+  const end = sources ? [{ id: sources, title: "Fontes da aula" }] : [];
   const { theory, examples } = partition(
     lesson.content ?? [],
     study.fractionModel?.caption,
@@ -20,6 +23,7 @@ function entries(
     return [
       { id: "verificacao", title: "Verificação da aula" },
       ...prompts(lesson).map((task) => ({ id: task.anchor, title: task.title })),
+      ...end,
     ];
   }
 
@@ -38,7 +42,7 @@ function entries(
       links.push({ id: "exemplo-formula", title: "Aplicando a fórmula" });
     }
 
-    return [...links, ...examples];
+    return [...links, ...examples, ...end];
   }
 
   const links = theory.map(({ id, title, level }) => ({ id, title, level }));
@@ -60,14 +64,14 @@ function entries(
   }
 
   if (study.concept) {
-    links.push({ id: "conceito-da-aula", title: "O assunto em detalhes", level: 2 });
+    links.push({ id: "materia-em-detalhe", title: "O assunto em detalhes", level: 2 });
   }
 
   if (study.unit?.terms?.length) {
     links.push({ id: "conceitos-da-unidade", title: "Conceitos da unidade", level: 2 });
   }
 
-  return links;
+  return [...links, ...end];
 }
 
 export function Contents({ data, mode }: { data: Reading; mode: Mode }) {
@@ -81,24 +85,25 @@ export function Contents({ data, mode }: { data: Reading; mode: Mode }) {
     const panel = menu.current;
     const button = trigger.current;
 
-    if (!panel || !button) {
+    if (!panel || !button || CSS.supports("top", "anchor(bottom)")) {
       return;
     }
 
     const position = () => {
       const bounds = button.getBoundingClientRect();
       const width = Math.min(384, innerWidth - 48);
-      const below = innerHeight - bounds.bottom - 18;
-      const above = bounds.top - 18;
-      const upward = below < 160 && above > below;
+      const height = Math.min(432, innerHeight * 0.56);
+      const narrow = innerWidth <= 720;
+      const left = narrow ? bounds.left : bounds.right - width;
+      const top = bounds.bottom + 6.4;
+      const alternate = bounds.top - height - 6.4;
+      const fitted =
+        top + height <= innerHeight || alternate < 0
+          ? Math.max(8, Math.min(top, innerHeight - height - 8))
+          : alternate;
 
-      panel.style.left = `${Math.max(12, Math.min(bounds.left, innerWidth - width - 12))}px`;
-      panel.style.top = upward ? "auto" : `${bounds.bottom + 6}px`;
-      panel.style.bottom = upward ? `${innerHeight - bounds.top + 6}px` : "auto";
-      panel.style.setProperty(
-        "--contents-space",
-        `${Math.max(0, upward ? above : below)}px`,
-      );
+      panel.style.left = `${Math.max(12, Math.min(left, innerWidth - width - 12))}px`;
+      panel.style.top = `${fitted}px`;
     };
 
     const follow = () => {
@@ -120,7 +125,12 @@ export function Contents({ data, mode }: { data: Reading; mode: Mode }) {
 
   return (
     <>
-      <button type="button" ref={trigger} popoverTarget={id}>
+      <button
+        type="button"
+        className="st-contents-trigger"
+        ref={trigger}
+        popoverTarget={id}
+      >
         <Icon name="exam" size={14} />
         Sumário
       </button>
@@ -131,17 +141,16 @@ export function Contents({ data, mode }: { data: Reading; mode: Mode }) {
         className="st-contents"
         aria-label="Sumário da aula"
       >
-        {links.map(({ id: anchor, title, level }, i) => (
-          <a
-            key={anchor}
-            data-depth={level}
-            href={`#${anchor}`}
-            onClick={() => menu.current?.hidePopover()}
-          >
-            <small>{String(i + 1).padStart(2, "0")}</small>
-            <span>{title}</span>
-          </a>
-        ))}
+        <ol>
+          {links.map(({ id: anchor, title, level }, i) => (
+            <li key={anchor} data-depth={level}>
+              <a href={`#${anchor}`} onClick={() => menu.current?.hidePopover()}>
+                <small aria-hidden="true">{String(i + 1).padStart(2, "0")}</small>
+                <span>{title}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
       </nav>
     </>
   );

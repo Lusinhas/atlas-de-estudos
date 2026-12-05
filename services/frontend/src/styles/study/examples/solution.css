@@ -11,7 +11,7 @@
   min-height: 48px;
   padding: 11.2px var(--example-inset);
   list-style: none;
-  color: #294674;
+  color: #244574;
   background: #eff5fc;
   cursor: pointer;
   font:
@@ -22,7 +22,7 @@
   display: none;
 }
 .st-examplebody details[open] summary {
-  background: #e9f2fb;
+  background: #e8f0fc;
   border-bottom: 1px solid #d0deed;
 }
 .st-examplebody details[open] summary span:first-child,
@@ -35,31 +35,40 @@
 .st-reasoning {
   display: grid;
   gap: 14.4px;
-  padding: 16px var(--example-inset) 20px;
+  padding: 17px var(--example-inset) 20px;
 }
 .st-steps {
   display: grid;
   gap: 0.68em;
+  counter-reset: step;
   list-style: decimal;
   padding: 0;
   margin: 0;
 }
 .st-steps li {
-  display: grid;
-  grid-template-columns: 1.5em minmax(0, 1fr);
-  align-items: start;
-  gap: 0.8em;
+  display: block;
+  position: relative;
+  padding-inline-start: 2.3em;
+  counter-increment: step;
+  line-height: 1.6;
 }
-.st-step-number {
+.st-steps li::before {
+  content: counter(step) / "";
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-start: 0.14em;
   display: grid;
   place-items: center;
+  width: 1.5em;
   aspect-ratio: 1;
-  margin-block-start: 0.14em;
   border-radius: 100%;
   color: #2b5685;
   background: #e4eefb;
   font-weight: 700;
   line-height: 1;
+}
+.st-reasoning .katex {
+  white-space: nowrap;
 }
 .st-answer {
   padding: 0.9em 1em;

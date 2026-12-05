@@ -41,7 +41,7 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
   const summary = page.getByText("Ver resolução e resposta", { exact: true });
   await summary.click();
   await expect(page.getByText("Multiplique pela escala.", { exact: true })).toBeVisible();
-  const answer = page.getByRole("region", { name: "Resposta" });
+  const answer = page.locator(".st-answer").filter({ has: page.getByRole("heading", { name: "Resposta" }) });
   await expect(answer.getByText("Dez metros.", { exact: true })).toBeVisible();
   await page.getByText("Recolher resolução", { exact: true }).click();
   await expect(answer).not.toBeVisible();
@@ -63,7 +63,7 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
   await expect(contents).not.toBeVisible();
 
   const notes = page.locator("summary").filter({ hasText: "Minhas anotações" });
-  const draft = page.getByRole("textbox", { name: "Sua anotação" });
+  const draft = page.getByRole("textbox", { name: "Anotação sobre a aula" });
   await notes.click();
   await draft.fill("Rever a razão entre centímetros e metros.");
   await page.getByRole("button", { name: "Salvar anotação" }).click();

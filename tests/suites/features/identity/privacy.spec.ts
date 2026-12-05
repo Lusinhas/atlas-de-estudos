@@ -32,7 +32,7 @@ async function write(page: Page, origin: string, note: string) {
   await expect(page.getByRole("button", { name: "Sair da conta" })).toBeVisible();
   await page.goto(`${origin}/aulas/matematica/unidades`);
   await page.locator("summary").filter({ hasText: "Minhas anotações" }).click();
-  await page.getByRole("textbox", { name: "Sua anotação" }).fill(note);
+  await page.getByRole("textbox", { name: "Anotação sobre a aula" }).fill(note);
   await page.getByRole("button", { name: "Salvar anotação", exact: true }).click();
   await expect(page.getByText("Anotação salva.", { exact: true })).toBeVisible();
 }

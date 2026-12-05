@@ -68,7 +68,8 @@ export function Theory({ data }: { data: Reading }) {
       )}
       <Formulas study={study} />
       {study.concept && (
-        <section id="conceito-da-aula" className="st-paper st-concept">
+        <section id="materia-em-detalhe" className="st-paper st-concept">
+          <span id="conceito-da-aula" />
           <h2>
             <Icon name="lesson" />O assunto em detalhes
           </h2>
