@@ -34,7 +34,7 @@ install-bun: ## Instalar as dependências JavaScript dos serviços, scripts e te
 	$(INSTALL) --cwd tests --frozen-lockfile
 
 install-worker: ## Instalar o compilador do Worker com a toolchain do backend.
-	cd $(API) && rustup toolchain install
+	cd $(API) && rustup toolchain install --component rust-docs
 	$(CARGO_JOBSERVER)cd $(API) && cargo install --locked --debug --version 0.9.0 worker-build
 
 setup: install migrate ## Instalar as dependências e preparar o banco local.
@@ -58,6 +58,7 @@ build: build-backend build-frontend ## Compilar o backend e o frontend.
 
 build-backend: ## Compilar a API Rust para WebAssembly.
 	$(CARGO_JOBSERVER)cd $(API) && worker-build --release --locked
+	$(BUN) scripts/notices/index.ts
 
 build-frontend: ## Compilar o site e preparar fontes e ilustrações.
 	$(BUN) run --bun --cwd $(WEB) build

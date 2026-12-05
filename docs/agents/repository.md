@@ -45,6 +45,11 @@ O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute
     - [config.ts](../../scripts/local/config.ts) — Lê e valida os descritores dos Workers e resolve o diretório de persistência e a porta local.
     - [host.ts](../../scripts/local/host.ts) — Conecta os dois Workers, o binding de serviço, os assets, D1 e R2 dentro do Miniflare.
     - [service.ts](../../scripts/local/service.ts) — Localiza o bundle de cada Worker, inclui os módulos WebAssembly e prepara as opções usadas pelo runtime.
+  - **notices/**
+    - [index.ts](../../scripts/notices/index.ts) — Reúne o aviso de dependências, a licença do Atlas e os avisos da biblioteca padrão no artefato do backend.
+    - [cargo.ts](../../scripts/notices/cargo.ts) — Seleciona as dependências normais do grafo Cargo para WebAssembly e localiza seus manifestos fixados no lockfile.
+    - [npm.ts](../../scripts/notices/npm.ts) — Percorre os módulos JavaScript em produção e confere as versões exatas com o lockfile do backend.
+    - [text.ts](../../scripts/notices/text.ts) — Agrupa os textos de licença e os avisos idênticos sem remover suas atribuições a cada pacote.
   - **origin/**
     - [index.ts](../../scripts/origin/index.ts) — Conduz a conferência com revisões de referência e apresenta o número de coincidências.
     - [compare.ts](../../scripts/origin/compare.ts) — Compara o conteúdo e as sequências de tokens para identificar arquivos ou trechos iguais entre revisões.

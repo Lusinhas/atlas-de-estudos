@@ -12,6 +12,12 @@ Ao usar o mesmo catálogo em outro site, mantenha a atribuição visível. Para 
 
 O Atlas usa Inter e distribui a fonte modificada Atlas Incisa, derivada de Bricolage Grotesque. A SIL Open Font License 1.1 permite incorporar e distribuir essas fontes com o aviso de autoria e a licença. Os arquivos correspondentes ficam em `/fonts/inter/OFL.txt` e `/fonts/incisa/OFL.txt`. Preserve também os avisos das bibliotecas e das fontes matemáticas ao distribuir os pacotes compilados. [Origem das fontes](../../services/frontend/scripts/assets/catalog/fonts.ts) · [Texto oficial da OFL](https://openfontlicense.org/open-font-license-official-text/)
 
+## Worker do backend
+
+`make build-backend` cria `services/backend/build/notices/`. A pasta acompanha o Worker compilado no artefato de CI. Inclua-a ao redistribuir o JavaScript e o WebAssembly. A licença autoral do Atlas fica em `LICENSE-ATLAS`. As licenças e atribuições das crates do grafo WebAssembly e dos pacotes JavaScript incorporados, incluindo SimpleWebAuthn, ficam em `THIRD_PARTY_NOTICES.txt`. Os avisos da biblioteca padrão seguem na pasta `rust/`. A pasta de avisos acompanha o artefato e fica fora dos módulos usados pelo Worker.
+
+O gerador usa as dependências instaladas nas versões registradas em `Cargo.lock` e `bun.lock` e lê os avisos da biblioteca padrão no componente `rust-docs`, instalado por `make install-worker`. O gerador Utoipa é usado no build. O metaesquema OpenAPI usado nos testes mantém sua própria atribuição e licença. [Gerador de avisos](../../scripts/notices/index.ts) · [Proveniência do OpenAPI](api.md)
+
 ## Ao publicar material de estudo
 
 As aulas, as questões, as imagens de enunciados e os anexos inseridos pelo painel ficam no acervo da instalação. A licença do software não concede direitos sobre esse material. Antes de publicar conteúdo de terceiros, registre a fonte, o titular e a permissão ou licença aplicável ao uso pretendido. Guarde esse registro com o material editorial.
