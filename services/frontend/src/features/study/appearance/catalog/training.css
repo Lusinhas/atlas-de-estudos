@@ -1,22 +1,21 @@
-.st-strategylink,
-.st-progress {
+.st-strategylink {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 18px;
-  padding: 22px 24px;
-}
-.st-strategylink {
-  padding-block: 24px;
+  gap: 10.4px 16px;
+  padding: 24px;
   background: #edf4ff;
   border-color: #acc4df;
 }
 .st-strategylink > svg {
-  color: #355c84;
+  color: #365e96;
   flex: none;
 }
 .st-strategylink .st-btn {
   align-self: center;
+  color: #284e91;
+  border-color: #9fb5d5;
+  box-shadow: 0 3px #a7bbda;
   gap: 8.8px;
   padding: 9.92px 17.6px;
   font:
@@ -28,12 +27,12 @@
   flex: 1;
 }
 .st-strategylink h2 {
+  color: #243e67;
   font:
     710 20px / 1.3 Inter,
     sans-serif;
 }
-.st-strategylink p,
-.st-tracks p {
+.st-strategylink p {
   margin: 4px 0 0;
   color: #415879;
   line-height: 1.6;
@@ -80,11 +79,21 @@
     sans-serif;
   color: #506783;
 }
-.st-progress > div {
-  flex: 1.25;
+.st-progress {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 12.8px 32px;
+  padding: 16px 24px;
 }
-.st-progress label {
-  flex: 1;
+.st-progress label,
+.st-progress > div {
+  display: grid;
+  gap: 7.68px;
+}
+.st-progress > div {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
 }
 .st-progress > div > strong {
   font:
@@ -92,7 +101,6 @@
     sans-serif;
 }
 .st-progress small {
-  float: right;
   font:
     620 13.6px / 1.4 Inter,
     sans-serif;
@@ -102,7 +110,8 @@
   appearance: none;
   width: 100%;
   height: 12px;
-  margin: 15.68px 0 8px;
+  grid-column: 1 / -1;
+  margin: 8px 0;
   border: 1px solid #cfdeef;
   border-radius: 10px;
   overflow: hidden;
@@ -114,16 +123,27 @@
 .st-progress progress::-webkit-progress-value {
   background: #355ac1;
 }
-.st-activities h2 {
+.st-activities > header {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 8px 16px;
+}
+.st-activities h2 {
   font:
     730 clamp(23px, 2.4vw, 32px) / 1.24 Inter,
     sans-serif;
 }
-.st-activities h2 small {
+.st-activities > header small {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.32em;
+  color: #49617b;
+  background: #f1f6fc;
+  border: 1px solid #c1d2e5;
+  border-radius: 6px;
+  white-space: nowrap;
   padding: 2.88px 8.8px;
   font:
     550 13.6px / 1.4 Inter,
@@ -171,8 +191,7 @@
   .st-tracks {
     grid-template-columns: 1fr;
   }
-  .st-strategylink,
-  .st-progress {
+  .st-strategylink {
     align-items: stretch;
     flex-direction: column;
     padding: 16px;
@@ -181,12 +200,7 @@
     align-self: start;
   }
   .st-activities h2 {
-    flex-wrap: wrap;
-    gap: 8px;
     font-size: 22.72px;
-  }
-  .st-activities h2 small {
-    margin-left: 0;
   }
   .st-activities ol {
     padding: 0 10.4px;
@@ -206,22 +220,6 @@
   .st-activities li button {
     justify-self: start;
   }
-}
-.st-progress {
-  padding-block: 17px;
-}
-@media (max-width: 720px) {
-  .st-progress {
-    padding-block: 16px;
-  }
-  .st-strategylink > svg {
-    height: 26px;
-  }
-  .st-strategylink {
-    gap: 10.4px;
-  }
-}
-@media (max-width: 720px) {
   .st-tracks img {
     width: 36px;
     height: 36px;
@@ -230,7 +228,8 @@
     font-size: 18.4px;
   }
   .st-progress {
-    gap: 12.8px;
+    grid-template-columns: 1fr;
+    padding: 16px;
   }
 }
 .st-study .st-progress label {
@@ -238,7 +237,9 @@
     720 14.24px Inter,
     sans-serif;
 }
-.st-study .st-progress select {
+.st-study .st-progress label > select {
+  height: 2.75rem;
+  margin: 0;
   padding: 11.84px 43.2px 11.84px 13.6px;
   font-weight: 460;
 }

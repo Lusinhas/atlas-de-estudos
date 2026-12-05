@@ -14,17 +14,17 @@ export function Training({ items }: { items: Course[] }) {
         image="/art/sections/tracks.png"
         description="Pratique por disciplina com aulas, questões e redações em sequência."
       />
-      <section className="st-strategylink st-box">
-        <Compass size={24} aria-hidden="true" />
+      <aside className="st-strategylink st-box">
+        <Compass size={26} aria-hidden="true" />
         <div>
           <h2>Estratégias de prova</h2>
           <p>Pratique a leitura dos enunciados e a escolha de métodos de resolução.</p>
         </div>
         <Link href="/treinos/estrategias">
           Explorar estratégias
-          <Icon name="arrow" size={16} />
+          <Icon name="arrow" size={15} />
         </Link>
-      </section>
+      </aside>
       <Section title="Escolha seu treino">
         <div className="st-tracks">
           {items.map((t) => (

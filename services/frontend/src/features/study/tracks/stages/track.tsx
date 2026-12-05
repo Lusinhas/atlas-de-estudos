@@ -65,12 +65,12 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
       {error && <p role="status">{error}</p>}
       {stage && (
         <section className="st-activities">
-          <h2>
-            {stage.title}
+          <header>
+            <h2>{stage.title}</h2>
             <small>
               <b>{stage.items?.length}</b> atividades
             </small>
-          </h2>
+          </header>
           {groups(stage.items ?? [], (i) => target(i).group).map(([title, items]) => (
             <section key={title}>
               <h3>{title}</h3>
