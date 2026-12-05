@@ -36,7 +36,8 @@
   }
   ::view-transition-new(atlas-page),
   .arriving main {
-    animation: atlas-arrive var(--atlas-arrival-time) cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    animation: atlas-arrive var(--atlas-arrival-time) cubic-bezier(0.2, 0.8, 0.2, 1)
+      both;
   }
   .arriving .selected-face {
     transform-origin: left;
