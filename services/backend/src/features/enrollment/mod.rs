@@ -6,6 +6,8 @@ mod recovery;
 use axum::Router;
 use worker::Env;
 
+pub(crate) use recovery::available as password_recovery_available;
+
 pub fn routes() -> Router<Env> {
     public::routes()
         .merge(admin::routes())

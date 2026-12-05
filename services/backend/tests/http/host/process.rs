@@ -9,18 +9,22 @@ pub struct Fixture(process::Child);
 
 impl Fixture {
     pub fn start() -> (Self, Site) {
-        Self::launch(false, false, false)
+        Self::launch(false, false, "none")
     }
 
     pub fn restricted(verify_email: bool) -> (Self, Site) {
-        Self::launch(true, verify_email, false)
+        Self::launch(true, verify_email, "none")
     }
 
     pub fn recovery() -> (Self, Site) {
-        Self::launch(true, false, true)
+        Self::launch(true, false, "enabled")
     }
 
-    fn launch(restricted: bool, verify_email: bool, recovery: bool) -> (Self, Site) {
+    pub fn recovery_without_sender() -> (Self, Site) {
+        Self::launch(true, false, "disabled")
+    }
+
+    fn launch(restricted: bool, verify_email: bool, recovery: &str) -> (Self, Site) {
         let bun = std::env::var_os("BUN").unwrap_or_else(|| "bun".into());
         let child = process::Command::new(bun)
             .arg("tests/suites/platform/hosting/http.ts")
@@ -29,10 +33,7 @@ impl Fixture {
                 "ATLAS_TEST_VERIFY_EMAIL",
                 if verify_email { "1" } else { "0" },
             )
-            .env(
-                "ATLAS_TEST_PASSWORD_RESET",
-                if recovery { "1" } else { "0" },
-            )
+            .env("ATLAS_TEST_PASSWORD_RESET", recovery)
             .current_dir("../..")
             .stdin(Stdio::piped())
             .stdout(Stdio::piped())

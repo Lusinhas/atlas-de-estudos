@@ -37,7 +37,9 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
             <input name="rememberMe" type="checkbox" />
             Lembrar de mim
           </label>
-          <a href="/?conta=recuperar">Esqueci minha senha</a>
+          {state.passwordRecoveryAvailable && (
+            <a href="/?conta=recuperar">Esqueci minha senha</a>
+          )}
         </div>
       </Action>
       {state.registrationOpen && (

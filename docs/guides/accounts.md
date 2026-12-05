@@ -39,7 +39,9 @@ Se a confirmação estiver ativa e faltar o binding, o remetente ou a origem, o 
 
 ## Recuperar a senha
 
-Use **Esqueci minha senha** na entrada e informe o e-mail da conta. A solicitação tem a mesma resposta mesmo que o endereço não tenha uma conta ativa. A recuperação precisa da configuração de envio acima, mesmo com a confirmação de e-mail desligada.
+Com o envio de e-mail configurado, use **Esqueci minha senha** na entrada e informe o endereço da conta. A tela confirma o pedido da mesma forma para qualquer endereço, inclusive se houver falha temporária no envio. Se a mensagem não chegar, aguarde alguns minutos antes de pedir um novo link.
+
+Sem a configuração de envio, a opção some da tela de entrada, e os links já emitidos ficam suspensos. A recuperação volta a funcionar se o envio for restaurado, dentro do prazo original de cada link. Isso vale mesmo com a confirmação de e-mail desligada.
 
 1. Abra a mensagem **Redefina sua senha no Atlas** e siga o link em até 15 minutos.
 2. Escolha a nova senha. Se você cadastrou um aplicativo autenticador, abra-o e informe o código de seis dígitos do Atlas. Isso também vale para quem tem uma passkey além do aplicativo. Se cadastrou apenas uma passkey, confirme com ela quando o navegador pedir. Quem usa somente e-mail e senha pode prosseguir direto.

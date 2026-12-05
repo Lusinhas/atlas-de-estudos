@@ -1,9 +1,8 @@
-use serde_json::json;
-use url::Url;
 use worker::{Env, SendEmail, SendEmailBuilder};
 
-use crate::features::student::policy::email;
 use crate::transport::response::{Failure, Result};
+
+use super::settings;
 
 pub(in super::super) struct Sender {
     address: String,
@@ -16,20 +15,10 @@ pub(in super::super) fn configured(env: &Env) -> Result<()> {
 }
 
 pub(in super::super) fn sender(env: &Env) -> Result<Sender> {
-    let address = env.var("STUDENT_EMAIL_FROM").map_err(|_| unavailable())?;
-    let address =
-        email(&json!({"email":address.to_string()})).map_err(|_| unavailable())?;
-    let raw = env
-        .var("WEB_ORIGIN")
-        .map_err(|_| unavailable())?
-        .to_string();
-    let url = Url::parse(&raw).map_err(|_| unavailable())?;
-    let origin = url.origin().ascii_serialization();
-
-    if url.scheme() != "https" || url.as_str() != format!("{origin}/") {
-        return Err(unavailable());
-    }
-
+    let sender = env.var("STUDENT_EMAIL_FROM").map_err(|_| unavailable())?;
+    let raw = env.var("WEB_ORIGIN").map_err(|_| unavailable())?;
+    let (address, origin) = settings::validate(&sender.to_string(), &raw.to_string())
+        .ok_or_else(unavailable)?;
     let binding = env.send_email("STUDENT_EMAIL").map_err(|_| unavailable())?;
 
     Ok(Sender {

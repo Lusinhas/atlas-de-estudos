@@ -34,7 +34,7 @@ test("a recuperação distingue falha de rede de um link que deixou de valer", a
     await retry.click();
     const password = page.getByLabel("Nova senha", { exact: true });
     await expect(password).toBeVisible();
-    await expect(password).toHaveAccessibleDescription("Mínimo de 12 caracteres");
+    await expect(password).toHaveAccessibleDescription(/15 caracteres ou mais/i);
 
     const db = await site.host.getD1Database("DB", "atlas-backend");
     await db

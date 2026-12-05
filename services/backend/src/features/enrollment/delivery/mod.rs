@@ -1,4 +1,5 @@
 mod email;
+mod settings;
 mod token;
 
 use std::sync::Arc;

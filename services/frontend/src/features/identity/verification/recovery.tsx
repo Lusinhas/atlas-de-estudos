@@ -81,3 +81,17 @@ export function RecoveryPending() {
     </p>
   );
 }
+
+export function RecoveryUnavailable() {
+  return (
+    <>
+      <RecoveryStatus heading="Recuperação indisponível">
+        A recuperação por e-mail não está disponível nesta instalação. Se precisar de
+        ajuda, fale com a equipe responsável.
+      </RecoveryStatus>
+      <a className="button primary" href="/?conta=entrar">
+        Voltar para o login
+      </a>
+    </>
+  );
+}

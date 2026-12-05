@@ -1,6 +1,6 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 
-export function useFragment() {
+export function useFragment(store = true) {
   const [token, setToken] = useState<string>();
 
   useEffect(() => {
@@ -9,16 +9,18 @@ export function useFragment() {
 
       if (fragment) {
         history.replaceState(history.state, "", location.pathname + location.search);
-        setToken(fragment);
+        setToken(store ? fragment : "");
       } else {
-        setToken((previous) => previous ?? "");
+        setToken((previous) => (store ? (previous ?? "") : ""));
       }
     };
 
     receive();
     window.addEventListener("hashchange", receive);
     return () => window.removeEventListener("hashchange", receive);
-  }, []);
+  }, [store]);
 
-  return [token, () => setToken("")] as const;
+  const clear = useCallback(() => setToken(""), []);
+
+  return [token, clear] as const;
 }

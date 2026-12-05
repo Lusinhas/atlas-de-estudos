@@ -20,6 +20,7 @@ use super::state::{Method, Reset, neutral};
 
 #[worker::send]
 pub(super) async fn complete(State(env): State<Env>, req: Request) -> Result<Response> {
+    super::require_delivery(&env)?;
     let origin = recovery::Origin::require(&req, &env)?;
     let db = Db::open(&env)?;
     network_limit(&db, req.headers(), "reset-complete").await?;

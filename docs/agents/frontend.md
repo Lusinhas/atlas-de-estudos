@@ -222,6 +222,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/identity/access/](../../services/frontend/src/features/identity/access/)**
 
 - [index.ts](../../services/frontend/src/features/identity/access/index.ts) — Expõe navegação após autenticação e sincronização do estado de acesso entre abas.
+- [fragment.ts](../../services/frontend/src/features/identity/access/fragment.ts) — Retira o token da URL e só guarda o fragmento em memória quando o fluxo pode usá-lo.
 - [browser.ts](../../services/frontend/src/features/identity/access/browser.ts) — Comunica login e saída às demais abas, invalida páginas restauradas e retira caches de leitura pública no modo privado.
 
 **[features/identity/layout/](../../services/frontend/src/features/identity/layout/)**
@@ -256,11 +257,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/identity/recovery/](../../services/frontend/src/features/identity/recovery/)**
 
-- [index.ts](../../services/frontend/src/features/identity/recovery/index.ts) — Expõe o pedido de link, a redefinição da senha e a leitura local do fragmento.
+- [index.ts](../../services/frontend/src/features/identity/recovery/index.ts) — Expõe o pedido de link e a redefinição da senha.
 - [request.tsx](../../services/frontend/src/features/identity/recovery/request.tsx) — Envia o e-mail informado e apresenta a mesma confirmação para todos os endereços.
 - [challenge.ts](../../services/frontend/src/features/identity/recovery/challenge.ts) — Consulta o método exigido pelo link, obtém a prova correspondente e renova o desafio de passkey quando o estudante tenta novamente.
-- [reset.tsx](../../services/frontend/src/features/identity/recovery/reset.tsx) — Mostra a senha nova e a confirmação por autenticador ou passkey quando necessária e devolve o estudante ao login depois da troca.
-- [token.ts](../../services/frontend/src/features/identity/recovery/token.ts) — Extrai o token localmente e remove o fragmento do histórico visível assim que o formulário carrega.
+- [reset.tsx](../../services/frontend/src/features/identity/recovery/reset.tsx) — Mostra a disponibilidade do fluxo e encaminha um token presente ao formulário de redefinição.
+- [form.tsx](../../services/frontend/src/features/identity/recovery/form.tsx) — Mostra a senha nova e a prova exigida, confirma a troca e encaminha ao login.
 
 **[features/identity/controls/](../../services/frontend/src/features/identity/controls/)**
 

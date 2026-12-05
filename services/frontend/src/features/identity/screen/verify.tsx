@@ -2,7 +2,7 @@ import { Mail, MailCheck } from "lucide-react";
 import { useState } from "react";
 import { Action } from "~/features/identity/controls";
 import { IdentityPanel } from "~/features/identity/layout/status";
-import { useFragment } from "~/features/identity/recovery/token";
+import { useFragment } from "~/features/identity/access";
 import { submit } from "~/features/identity/session";
 
 export function Verify() {

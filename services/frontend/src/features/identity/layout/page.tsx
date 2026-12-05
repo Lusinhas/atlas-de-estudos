@@ -44,8 +44,12 @@ export function Identity({ url: address, data }: PageProps) {
           <h1 id="identity-title" tabIndex={-1}>
             {titles[screen]}
           </h1>
-          {screen === "recuperar" && <Recover />}
-          {screen === "redefinir" && <Reset />}
+          {screen === "recuperar" && (
+            <Recover available={state.passwordRecoveryAvailable} />
+          )}
+          {screen === "redefinir" && (
+            <Reset available={state.passwordRecoveryAvailable} />
+          )}
           {screen === "entrar" && <Login initial={state} url={url} />}
         </section>
       </div>

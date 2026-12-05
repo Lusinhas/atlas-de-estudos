@@ -4,4 +4,5 @@ export {
   RecoveryPending,
   RecoveryProblem,
   RecoveryStatus,
+  RecoveryUnavailable,
 } from "./recovery";

@@ -9,6 +9,7 @@ export interface StudentSession {
   accessRequired: boolean;
   registrationOpen: boolean;
   emailVerificationRequired: boolean;
+  passwordRecoveryAvailable: boolean;
   pendingMfa: boolean;
   methods: Factor[];
   id?: string;
@@ -28,6 +29,8 @@ export function session(value: unknown): StudentSession {
   if (
     !row ||
     flags.some((flag) => typeof flag !== "boolean") ||
+    (row.passwordRecoveryAvailable !== undefined &&
+      typeof row.passwordRecoveryAvailable !== "boolean") ||
     !Array.isArray(row.methods) ||
     row.methods.some((method) => method !== "passkey" && method !== "totp") ||
     (row.authenticated &&
@@ -39,5 +42,8 @@ export function session(value: unknown): StudentSession {
     throw new TypeError("Não foi possível confirmar a sessão de estudante.");
   }
 
-  return row as StudentSession;
+  return {
+    ...row,
+    passwordRecoveryAvailable: row.passwordRecoveryAvailable === true,
+  } as StudentSession;
 }

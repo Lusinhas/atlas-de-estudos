@@ -31,8 +31,8 @@ pub(super) async fn send(
     context: Option<Extension<Arc<Context>>>,
     req: Request,
 ) -> Result<Response> {
+    super::require_delivery(&env)?;
     origin::require(&req, &env)?;
-    delivery::configured(&env)?;
 
     let db = Db::open(&env)?;
     let headers = req.headers().clone();

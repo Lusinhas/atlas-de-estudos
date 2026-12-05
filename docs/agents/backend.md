@@ -229,6 +229,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `delivery/`
         - [email.rs](../../services/backend/src/features/enrollment/delivery/email.rs) — Valida remetente e domínio e envia links de confirmação e recuperação pelo binding de e-mail do Worker.
         - [mod.rs](../../services/backend/src/features/enrollment/delivery/mod.rs) — Bloqueia a criação se a política exigir confirmação e faltar configuração. Falhas de entrega preservam a conta pendente para reenvio.
+        - [settings.rs](../../services/backend/src/features/enrollment/delivery/settings.rs) — Confere o endereço do remetente e a origem HTTPS usada pelos links de confirmação e recuperação.
         - [token.rs](../../services/backend/src/features/enrollment/delivery/token.rs) — Emite códigos aleatórios, conserva apenas o hash e confere permissões antes de preparar o envio.
       - `public/`
         - [accounts.rs](../../services/backend/src/features/enrollment/public/accounts.rs) — Confere origem, política e limites antes de aceitar cadastro sem expor contas existentes.
@@ -395,7 +396,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [mod.rs](../../services/backend/tests/http/openapi/samples/mod.rs) — Compila os validadores das amostras com os componentes do próprio contrato.
     - `recovery/`
       - [mod.rs](../../services/backend/tests/http/recovery/mod.rs) — Confere TOTP prioritário, rejeição de links e provas inválidos, consumo do código e revogação das sessões no Worker.
-      - [budget.rs](../../services/backend/tests/http/recovery/budget.rs) — Verifica que provas fora do formato não esgotam o limite por estudante e que um TOTP válido continua aceito.
+      - [budget.rs](../../services/backend/tests/http/recovery/budget.rs) — Confere o limite das provas de recuperação e a recusa uniforme de pedidos, consultas e trocas quando falta remetente.
       - [race.rs](../../services/backend/tests/http/recovery/race.rs) — Exercita a concorrência entre dois links e o mesmo passo TOTP e verifica que só uma senha pode vencer.
       - [session.rs](../../services/backend/tests/http/recovery/session.rs) — Confere as sessões antigas e os métodos MFA que a conta preserva após redefinir a senha.
     - `roles/`

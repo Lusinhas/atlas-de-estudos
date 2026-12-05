@@ -54,7 +54,7 @@ pub(in crate::features::student) async fn login(
         return Err(Failure::denied());
     }
 
-    let policy = policy::settings(&db).await?;
+    let policy = super::status::settings(&db, &env).await?;
     if policy["emailVerificationRequired"] == true && user["email_verified"] != 1 {
         return Err(Failure(
             403,

@@ -9,7 +9,9 @@ pub struct Site {
 }
 
 #[derive(serde::Deserialize)]
+#[serde(rename_all = "camelCase")]
 pub struct Settings {
+    pub web_origin: Option<String>,
     pub origin: String,
     pub editor: String,
     pub password: String,
@@ -78,7 +80,13 @@ impl Site {
         let request = Request::builder()
             .method(method)
             .uri(format!("{}{path}", self.settings.origin))
-            .header("origin", &self.settings.origin)
+            .header(
+                "origin",
+                self.settings
+                    .web_origin
+                    .as_ref()
+                    .unwrap_or(&self.settings.origin),
+            )
             .header("content-type", "application/json");
         let body = serde_json::to_vec(&value).expect("serialize request body");
 

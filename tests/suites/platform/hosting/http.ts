@@ -5,6 +5,7 @@ import { startLocal } from "@scripts/local/host";
 import { editor, question } from "~/platform/fixtures";
 import { recovery } from "~/platform/fixtures/recovery";
 import { students } from "~/platform/fixtures/students";
+import { startMailHost } from "~/platform/mail";
 import { fixture } from "./index";
 
 const commands = createInterface({ input: process.stdin });
@@ -16,13 +17,16 @@ try {
   }
 
   const restricted = Bun.env.ATLAS_TEST_RESTRICTED === "1";
+  const recoveryMode = Bun.env.ATLAS_TEST_PASSWORD_RESET;
+  const webOrigin =
+    recoveryMode === "enabled" ? "https://recovery.example.invalid" : undefined;
   let recoveryKey: string | undefined;
   const server = await fixture(0, true, restricted, async (options) => {
-    if (Bun.env.ATLAS_TEST_PASSWORD_RESET === "1") {
+    if (recoveryMode === "enabled" || recoveryMode === "disabled") {
       recoveryKey = await localKey(options.state);
     }
 
-    return startLocal(options);
+    return webOrigin ? startMailHost(options, webOrigin) : startLocal(options);
   });
 
   try {
@@ -36,6 +40,7 @@ try {
         : undefined;
     const frame = JSON.stringify({
       origin,
+      webOrigin,
       password,
       editor,
       question,
