@@ -1,5 +1,6 @@
 import type { Device, Entry, Vault } from "../database";
 import { read, transaction } from "../database";
+import { announceOwner } from "./events";
 import { adoptOwner, database, ensureOwner } from "./state";
 
 export async function changeOwner(
@@ -41,5 +42,9 @@ export async function changeOwner(
       meta.delete("vault");
     }
   });
-  adoptOwner(vault?.vaultId ?? "offline");
+  const next = vault?.vaultId ?? "offline";
+  adoptOwner(next);
+  if (next !== expected) {
+    announceOwner(next);
+  }
 }

@@ -13,20 +13,25 @@ export interface Attempt extends Fields {
   reviewLater?: boolean;
 }
 
-export async function saveAttempt(attempt: Attempt) {
+export async function saveAttempt(attempt: Attempt, expectedOwner?: string) {
   const { questionId, title, url } = attempt;
-  await update("answer", questionId, (prior) => ({
-    ...prior,
-    ...attempt,
-    questionTitle: title ?? prior.questionTitle,
-    href: url ?? `/questoes/${encodeURIComponent(questionId)}`,
-    review: attempt.reviewLater ?? prior.review ?? false,
-    answeredAt: new Date().toISOString(),
-    firstAttemptAt:
-      prior.firstAttemptAt ?? prior.answeredAt ?? new Date().toISOString(),
-  }));
+  await update(
+    "answer",
+    questionId,
+    (prior) => ({
+      ...prior,
+      ...attempt,
+      questionTitle: title ?? prior.questionTitle,
+      href: url ?? `/questoes/${encodeURIComponent(questionId)}`,
+      review: attempt.reviewLater ?? prior.review ?? false,
+      answeredAt: new Date().toISOString(),
+      firstAttemptAt:
+        prior.firstAttemptAt ?? prior.answeredAt ?? new Date().toISOString(),
+    }),
+    expectedOwner,
+  );
   if (attempt.reason) {
-    await saveReason(questionId, attempt.reason);
+    await saveReason(questionId, attempt.reason, expectedOwner);
   }
 }
 
@@ -58,17 +63,22 @@ export async function listAttempts(): Promise<Attempt[]> {
     });
 }
 
-export async function saveReason(id: string, reason: string) {
+export async function saveReason(id: string, reason: string, expectedOwner?: string) {
   const attempt = (await listAttempts()).find((item) => item.questionId === id);
-  await update("setting", `question-error:${id}`, (prior) => ({
-    ...prior,
-    id,
-    reason,
-    title: attempt?.title,
-    href: attempt?.url,
-    subject: attempt?.subject,
-    subjectId: attempt?.subjectSlug,
-  }));
+  await update(
+    "setting",
+    `question-error:${id}`,
+    (prior) => ({
+      ...prior,
+      id,
+      reason,
+      title: attempt?.title,
+      href: attempt?.url,
+      subject: attempt?.subject,
+      subjectId: attempt?.subjectSlug,
+    }),
+    expectedOwner,
+  );
 }
 
 export async function setReview(

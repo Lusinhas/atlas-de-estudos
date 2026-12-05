@@ -1,6 +1,6 @@
 import { afterAll, beforeAll, expect, test } from "bun:test";
 import "fake-indexeddb/auto";
-import { entries, getNote, saveNote } from "../../src/local";
+import { activeOwner, entries, getNote, saveAttempt, saveNote } from "../../src/local";
 import { openStore, read, transaction } from "../../src/local/database";
 import { changeOwner, database, profile } from "../../src/local/profile";
 
@@ -61,6 +61,11 @@ test("recupera cada proprietário e impede uma gravação em aba desatualizada",
   const vault = { vaultId: "vault-qa", phrase: "synthetic", createdAt: "2026-07-01" };
   await changeOwner("offline", vault, offline.device);
   expect(await getNote("question", "77")).toBe("Anotação do cofre");
+  expect(await activeOwner()).toBe("vault-qa");
+  await expect(
+    saveAttempt({ questionId: "simulada", choice: "D", correct: true }, offline.owner),
+  ).rejects.toThrow("mudou");
+  expect((await entries()).some((entry) => entry.collection === "answer")).toBe(false);
   await saveNote("question", "77", "Rascunho do cofre");
   await changeOwner(vault.vaultId);
   expect(await getNote("question", "77")).toBe("Anotação local");

@@ -12,10 +12,18 @@ export async function entries(): Promise<Entry[]> {
 
 export type Change = (previous: Fields) => Fields | null;
 
-export async function update(collection: string, recordId: string, change: Change) {
+export async function update(
+  collection: string,
+  recordId: string,
+  change: Change,
+  expectedOwner?: string,
+) {
   const db = await database();
   await transaction(db, ["meta", "records"], true, async (tx) => {
-    const { device } = await active(tx);
+    const { device, owner } = await active(tx);
+    if (expectedOwner !== undefined && expectedOwner !== owner) {
+      throw new Error("O caderno ativo mudou. Reabra esta página.");
+    }
     const table = tx.objectStore("records");
     const prior: Entry | undefined = await read(table.get([collection, recordId]));
     const value = change(prior?.value ?? {});
