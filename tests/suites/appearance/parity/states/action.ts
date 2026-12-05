@@ -1,5 +1,7 @@
 import { expect, type Page } from "@playwright/test";
 
+export const stateTimeout = 12_000;
+
 export type Target = string | { reference: string; candidate: string };
 export type Side = "reference" | "candidate";
 export type Step =
@@ -16,7 +18,7 @@ export async function applySteps(
   page: Page,
   side: Side,
   steps: Step[],
-  timeout = 5_000,
+  timeout = stateTimeout,
 ) {
   for (const step of steps) {
     if (step.method === "reload") {

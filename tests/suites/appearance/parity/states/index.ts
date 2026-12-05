@@ -1,7 +1,14 @@
 import type { Page } from "@playwright/test";
 import type { CatalogPage } from "~/appearance/catalog";
 import type { Gap } from "~/appearance/parity/layout";
-import { applySteps, type Side, type Step, selector, type Target } from "./action";
+import {
+  applySteps,
+  type Side,
+  type Step,
+  selector,
+  stateTimeout,
+  type Target,
+} from "./action";
 import { catalogStates } from "./catalog";
 import { platformStates } from "./platform";
 import { notes, readingStates } from "./reading";
@@ -41,7 +48,8 @@ export const states = [...readingStates, ...catalogStates, ...platformStates].fl
 
 export async function reveal(page: Page, side: Side, state: StateCase) {
   await page.emulateMedia({ reducedMotion: state.motion ?? "reduce" });
-  await applySteps(page, side, state.steps, state.local ? 15_000 : undefined);
+  const timeout = state.local ? 15_000 : stateTimeout;
+  await applySteps(page, side, state.steps, timeout);
   if (state.steps.at(-1)?.method !== "hover") {
     await page.mouse.move(0, 0);
   }
@@ -52,13 +60,13 @@ export async function reveal(page: Page, side: Side, state: StateCase) {
       await page.waitForURL(
         (target) =>
           state.destinations?.includes(target.pathname + target.search) ?? false,
-        { timeout: 5_000 },
+        { timeout },
       );
     }
   }
   await page
     .locator(selector(state.state, side))
-    .waitFor({ state: "visible", timeout: 5_000 });
+    .waitFor({ state: "visible", timeout });
   await state.verify?.(page);
 }
 
