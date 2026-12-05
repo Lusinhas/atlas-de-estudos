@@ -1,7 +1,7 @@
 import type { ReactElement } from "react";
 import type { Exam } from "~/features/exams";
 import { Book, Exams } from "~/features/exams";
-import type { Catalog, Label, Listing } from "~/features/practice/transport";
+import type { Catalog, Institution, Listing } from "~/features/practice/transport";
 import { QuestionPage } from "~/features/questions";
 import { Bank } from "~/features/questions/bank";
 import type { Question } from "~/features/questions/reader";
@@ -19,7 +19,7 @@ import { Frame } from "~/ui/practice";
 
 interface Results<T> {
   listing: Listing<T>;
-  boards: { items: Label[] };
+  boards: { items: Institution[] };
   library: { counts: Counts };
 }
 

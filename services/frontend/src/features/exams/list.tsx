@@ -1,5 +1,4 @@
-import type { Label, Listing } from "~/features/practice/transport";
-import { Icon } from "~/ui/elements";
+import type { Institution, Listing } from "~/features/practice/transport";
 import {
   Banner,
   caption,
@@ -12,6 +11,7 @@ import {
   SectionTitle,
 } from "~/ui/practice";
 import type { Exam } from "./booklet";
+import { Institutions } from "./institutions";
 
 export function Exams({
   url,
@@ -20,7 +20,7 @@ export function Exams({
 }: {
   url: URL;
   listing: Listing<Exam>;
-  boards: { items: Label[] };
+  boards: { items: Institution[] };
 }) {
   const selected = url.searchParams.get("instituicoes");
 
@@ -31,34 +31,7 @@ export function Exams({
         art="exams.webp"
         description="Consulte cadernos e gabaritos de cada edição do vestibular."
       />
-      <section className="pr-boards" aria-label="Escolha uma instituição">
-        <div>
-          <i>
-            <Icon name="exam" size={20} />
-          </i>
-          <div>
-            <h2>Escolha uma instituição</h2>
-            <p>{boards.items.length} bancas no acervo</p>
-          </div>
-        </div>
-        <nav aria-label="Escolha uma instituição">
-          {boards.items.map((item) => (
-            <a
-              className="pr-button"
-              key={item.slug}
-              aria-current={selected === item.slug ? "true" : undefined}
-              href={
-                selected === item.slug ? "/provas" : `/provas?instituicoes=${item.slug}`
-              }
-            >
-              {item.shortName}
-              <span aria-hidden="true">
-                {selected === item.slug && <Icon name="check" size={12} />}
-              </span>
-            </a>
-          ))}
-        </nav>
-      </section>
+      <Institutions url={url} items={boards.items} />
       <form action="/provas" className="pr-form pr-fields" data-catalog-filter>
         {selected && <input type="hidden" name="instituicoes" value={selected} />}
         <Field
@@ -97,7 +70,7 @@ export function Exams({
         ))}
       </ul>
       <Pages url={url} {...listing} />
-      <a className="pr-button" href="/simulados">
+      <a href="/simulados" className="pr-button">
         Explorar simulados
       </a>
     </Frame>

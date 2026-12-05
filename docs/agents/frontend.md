@@ -181,6 +181,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [book.tsx](../../services/frontend/src/features/exams/book.tsx) — Apresenta uma edição de prova, os links do caderno e gabarito originais e a lista de questões disponíveis.
 - [booklet.ts](../../services/frontend/src/features/exams/booklet.ts) — Define `Exam`, o contrato de edição com instituição, fase, ano, links e metadados do caderno.
 - [index.ts](../../services/frontend/src/features/exams/index.ts) — Expõe o arquivo de provas, o leitor de caderno e o contrato de uma edição.
+- [institutions.tsx](../../services/frontend/src/features/exams/institutions.tsx) — Apresenta as bancas disponíveis e alterna a instituição selecionada, mantendo a busca e o ano do arquivo.
 - [list.tsx](../../services/frontend/src/features/exams/list.tsx) — Exibe o arquivo de provas, aplica filtros de banca e ano e encaminha à edição selecionada.
 
 </details>

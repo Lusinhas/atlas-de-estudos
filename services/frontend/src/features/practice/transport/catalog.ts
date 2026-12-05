@@ -1,3 +1,8 @@
+export interface Institution {
+  slug: string;
+  shortName: string;
+}
+
 export interface Label {
   slug?: string;
   name?: string;

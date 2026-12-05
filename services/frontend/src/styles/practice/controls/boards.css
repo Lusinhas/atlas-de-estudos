@@ -1,8 +1,10 @@
 .pr-boards {
   display: grid;
-  gap: clamp(19.2px, 3vw, 40px);
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  gap: 16px 24px;
   align-items: center;
-  padding: clamp(17.6px, 2.6vw, 32px);
+  padding: clamp(15px, 2vw, 22px);
   margin-bottom: var(--pr-gap);
   border-color: #aabfdd;
   border-radius: 15px;
@@ -26,9 +28,10 @@
   font-size: 13.6px;
   color: #47577a;
 }
-.pr-boards i {
+.pr-boards > div > i {
   display: grid;
   place-items: center;
+  flex: none;
   width: 36px;
   height: 36px;
   border-radius: 9px;
@@ -36,13 +39,17 @@
   color: #35589b;
 }
 .pr-boards nav {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  min-inline-size: 0;
   gap: 8px;
 }
 .pr-boards nav .pr-button {
   justify-content: space-between;
-  min-height: 38px;
+  min-inline-size: min(74px, 100%);
+  max-inline-size: 100%;
+  min-height: 44px;
+  text-align: start;
   padding: 10.4px 11.2px;
   gap: 12px;
   border-radius: 8px;
@@ -59,6 +66,9 @@
   color: white;
 }
 .pr-boards nav a span {
+  overflow-wrap: anywhere;
+}
+.pr-boards nav a i {
   display: grid;
   place-items: center;
   flex: 0 0 15px;
@@ -66,17 +76,13 @@
   border-radius: 50%;
   border: 1.5px solid #b6c6df;
 }
-.pr-boards nav [aria-current] span {
+.pr-boards nav [aria-current] i {
   color: #234695;
   background: white;
 }
-.pr-session nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
-}
-@media (max-width: 540px) {
-  .pr-boards nav {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+@media (max-width: 800px) {
+  .pr-boards:has(nav > :only-child) {
+    grid-template-columns: minmax(0, auto) fit-content(42%);
+    column-gap: 10px;
   }
 }
