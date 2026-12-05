@@ -1,0 +1,81 @@
+.note-feature {
+  display: grid;
+  grid-template-columns: 1.16fr 1fr;
+  align-items: center;
+  gap: clamp(36px, 6vw, 87px);
+  min-height: 446px;
+  padding: clamp(26px, 4.5vw, 64px);
+  background: linear-gradient(110deg, #243a7f, #2d4996);
+  color: white;
+  border: 1px solid #4b64a2;
+  border-radius: 21px;
+  box-shadow: 0 3px #9db1cd;
+}
+.note-icon {
+  width: 46px;
+  height: 44px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 8px;
+  color: #294895;
+  background: #dbe7ff;
+  transform: rotate(-5deg);
+  box-shadow: 1px 3px #18285e;
+}
+.note-intro h2 {
+  margin-top: 20px;
+}
+.note-intro p {
+  color: #e1eaff;
+  margin: 16px 0 24px;
+}
+.note-intro .button {
+  font-weight: 760;
+}
+.note-sheet {
+  padding: clamp(20px, 2.8vw, 40px);
+  color: var(--ink);
+  background: #fbfdff;
+  border-radius: 12px;
+  border: 2px solid #152963;
+  box-shadow:
+    5px 7px #b0c5ea,
+    7px 9px #172b68;
+}
+.note-sheet h3 {
+  font-size: clamp(1.2rem, 1.9vw, 1.7rem);
+  line-height: 1.16;
+  margin: 0 0 14px;
+}
+.note-sheet > div {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 11px 4px;
+  min-height: 63px;
+}
+.note-sheet > div + div {
+  border-top: 1px dashed #b4c5e3;
+}
+.note-sheet svg {
+  color: #334fd7;
+}
+.note-sheet small,
+.note-sheet strong {
+  display: block;
+}
+.note-sheet small {
+  font-size: 0.83rem;
+  color: #4a5d83;
+}
+@media (max-width: 720px) {
+  .note-feature {
+    grid-template-columns: 1fr;
+    min-height: 0;
+    gap: 26px;
+    padding: 27px 18px;
+  }
+  .note-sheet {
+    padding: 18px;
+  }
+}

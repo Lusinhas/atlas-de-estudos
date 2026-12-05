@@ -1,0 +1,38 @@
+.mast {
+  position: relative;
+  background: #243caa;
+  color: white;
+  z-index: 5;
+}
+.mast-row {
+  display: flex;
+  gap: clamp(15px, 2.2vw, 32px);
+  align-items: center;
+  min-height: 78px;
+}
+.brand {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+}
+.brand img {
+  width: 43px;
+  height: 43px;
+  filter: drop-shadow(0 3px 0 #162858);
+}
+.brand span {
+  display: flex;
+  flex-direction: column;
+  font: 780 30px / 0.88 var(--display);
+  letter-spacing: -0.025em;
+}
+.brand small {
+  font:
+    680 10px / 1.15 Inter,
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-top: 4px;
+}

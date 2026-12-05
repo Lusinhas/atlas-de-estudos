@@ -1,0 +1,25 @@
+@media (max-width: 680px) {
+  .welcome-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 0;
+    gap: 31px;
+    padding-block: 31px 39px;
+  }
+  .welcome .actions {
+    margin-top: 19px;
+  }
+  .poster {
+    width: min(92%, 396px);
+    height: min(240px, calc((100vw - 36px) * 0.56));
+    aspect-ratio: auto;
+    padding: 9px;
+    align-self: center;
+  }
+  .poster::before,
+  .poster::after {
+    width: 54px;
+    height: 18px;
+  }
+}

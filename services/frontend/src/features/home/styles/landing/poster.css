@@ -1,0 +1,51 @@
+.poster {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.35;
+  padding: 12px;
+  background: #fcfcff;
+  border: 1px solid #7e9bc7;
+  border-radius: 19px;
+  box-shadow: 5px 7px #c2d5ee;
+  transform: rotate(2.4deg);
+}
+.poster > div {
+  width: 100%;
+  height: 100%;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  background: radial-gradient(
+    ellipse at center,
+    #eef6ff 0 43%,
+    #d8eaff 43.3% 65%,
+    #bfdbf9 65.4%
+  );
+}
+.poster img {
+  filter: drop-shadow(4px 6px 0 #29497526);
+  width: 78%;
+  height: 90%;
+  object-fit: contain;
+}
+.poster::before,
+.poster::after {
+  content: "";
+  position: absolute;
+  border: 1px solid #98b5dd;
+  width: 69px;
+  height: 22px;
+  background: #d9ebff;
+  transform: rotate(-9deg);
+}
+.poster::before {
+  left: 11%;
+  top: -10px;
+}
+.poster::after {
+  right: 4%;
+  bottom: -8px;
+  background: #a5baff;
+  transform: rotate(-15deg);
+}

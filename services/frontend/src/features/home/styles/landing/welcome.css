@@ -1,0 +1,38 @@
+.welcome {
+  overflow: clip;
+  background-color: #d5e9ff;
+  background-image:
+    radial-gradient(ellipse at 85% 20%, #d8e9ff 2%, transparent 63%),
+    linear-gradient(105deg, #fff 0%, #f7faff 38%, #e7f1ff 100%);
+  border-bottom: 1px solid #bacce6;
+}
+.welcome-grid {
+  min-height: 420px;
+  padding-block: clamp(40px, 4vw, 58px);
+  display: grid;
+  grid-template-columns: 1.11fr 1fr;
+  gap: 6%;
+  align-items: center;
+}
+.welcome h1 {
+  font: 790 clamp(3.6rem, 6vw, 5.4rem) / 0.99 var(--display);
+  letter-spacing: -0.042em;
+  color: var(--text);
+}
+.welcome em {
+  font-style: normal;
+  color: #294bd0;
+}
+.welcome p {
+  margin-top: 18px;
+  max-width: 557px;
+  font-size: clamp(1rem, 1.34vw, 1.2rem);
+  color: #33466a;
+}
+.welcome .actions {
+  margin-top: 26px;
+}
+.welcome .button {
+  min-height: 48px;
+  padding: 12px 18px;
+}

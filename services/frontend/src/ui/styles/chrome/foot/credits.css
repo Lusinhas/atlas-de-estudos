@@ -1,0 +1,40 @@
+.credit-wrap {
+  position: relative;
+}
+.credits {
+  position: absolute;
+  z-index: 4;
+  bottom: calc(100% + 8px);
+  right: 0;
+  width: min(288px, calc(100vw - 36px));
+  padding: 20px 16px 16px;
+  border: 1px solid #a1bae8;
+  border-radius: 13px;
+  color: var(--ink);
+  background: white;
+  box-shadow:
+    0 4px #99afce,
+    0 9px 20px #19346822;
+}
+.credits h2 {
+  font:
+    730 1rem / 1.4 Inter,
+    sans-serif;
+  letter-spacing: -0.025em;
+}
+.credits p {
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
+.credits button {
+  float: right;
+  border: 0;
+  background: #edf2ff;
+  color: #405a94;
+  border-radius: 6px;
+  padding: 5px;
+}
+.credits a {
+  color: #294eac;
+  font-weight: 600;
+}

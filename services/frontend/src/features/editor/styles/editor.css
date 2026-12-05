@@ -1,0 +1,74 @@
+.editor {
+  padding-top: clamp(28px, 4.8vw, 69px);
+}
+.editor-form {
+  display: grid;
+  gap: 16px;
+  border: 2px solid #3c508b;
+  border-radius: 14px;
+  padding: 26px;
+  box-shadow: 1px 4px #a6b8d8;
+}
+.editor > .hero {
+  margin-bottom: 32px;
+}
+.editor .panel + .panel {
+  margin-top: 24px;
+}
+.editor-form label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+.editor-form input,
+.editor-form textarea {
+  font-weight: 430;
+}
+.editor-form input:not([type="checkbox"]) {
+  min-height: 43px;
+  width: 100%;
+}
+.editor-form label.check {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.editor-form fieldset {
+  border: 1px solid #b6c9e8;
+  border-radius: 8px;
+  padding: 16px;
+}
+.editor-form > button {
+  justify-self: start;
+  font-weight: 760;
+}
+.editor-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.editor-tabs [aria-current="page"] {
+  background: #2648cc;
+  color: white;
+}
+.editor-list ul {
+  padding: 0;
+  list-style: none;
+}
+.editor-list li {
+  padding: 12px 4px;
+  border-bottom: 1px solid #c5d5e8;
+}
+.editor-block > button {
+  margin-top: 8px;
+}
+.editor-block .rich {
+  margin-top: 12px;
+}
+@media (max-width: 640px) {
+  .editor-form {
+    padding: 17px;
+  }
+}

@@ -1,0 +1,57 @@
+.mast-tools {
+  display: flex;
+  gap: 9px;
+}
+.mast-tools a,
+.sections a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 10px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.mast-tools a {
+  background: white;
+  color: #1c368e;
+  border: 1px solid #152c82;
+  min-height: 43px;
+  padding: 0 14px;
+  font-size: 0.88rem;
+  font-weight: 760;
+  box-shadow: 0 3px #142258;
+}
+.mast-tools .devices {
+  background: #c6e4ff;
+}
+.mast-tools [aria-current] {
+  color: white;
+  background: #253d7d;
+}
+.sections {
+  background: #314cc2;
+  border-top: 1px solid #536bc9;
+}
+.sections > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 57px;
+  padding-bottom: 4px;
+}
+.sections a {
+  background: #3b55c5;
+  color: white;
+  padding: 0 15px;
+  min-height: 40px;
+  column-gap: 7px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.2;
+  box-shadow: 0 2px #283e9d;
+}
+.sections a[aria-current] {
+  color: var(--blue);
+  background: white;
+}

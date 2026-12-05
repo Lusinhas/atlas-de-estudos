@@ -1,0 +1,77 @@
+.editor:not(.editor-login) {
+  padding-top: 24px;
+}
+.editor:not(.editor-login) .hero:not(:has(.hero-image)) {
+  min-height: auto;
+}
+.editor:not(.editor-login) .hero:not(:has(.hero-image)) .hero-copy {
+  padding-block: 28px;
+}
+.editor:not(.editor-login) .hero:not(:has(.hero-image)) h1 {
+  font-size: clamp(42px, 4vw, 56px);
+}
+.editor:not(.editor-login) .editor-form {
+  border: 1px solid var(--border);
+  box-shadow: 0 2px #b5c8e1;
+}
+.editor h2 {
+  padding-bottom: 10px;
+  border-bottom: 1px solid #c6d6ec;
+  margin: 34px 0 16px;
+  font-size: clamp(26px, 2.4vw, 34px);
+}
+.editor h3 {
+  font:
+    700 1.12rem / 1.3 Inter,
+    sans-serif;
+}
+.editor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 16px;
+}
+.editor-account p {
+  margin-block: 16px;
+}
+.editor-list article p,
+.editor-grid .panel p {
+  margin-block: 16px;
+  line-height: 1.35;
+}
+.editor .panel article,
+.editor-list .panel {
+  margin-block: 12px;
+}
+.editor > .button {
+  display: flex;
+}
+.editor-list article .actions {
+  gap: 0;
+  margin-top: 12px;
+}
+.editor-account {
+  margin-top: 24px;
+}
+.editor-form fieldset label + label {
+  margin-top: 12px;
+}
+.editor-form button:disabled {
+  opacity: 0.57;
+  cursor: default;
+}
+
+@media (max-width: 680px) {
+  .editor,
+  .editor:not(.editor-login) {
+    padding-top: 16px;
+  }
+  .editor > .hero {
+    margin-bottom: 24px;
+  }
+  .editor-login .editor-form {
+    padding: 16px;
+  }
+  .editor-login {
+    padding-bottom: 21px;
+  }
+}

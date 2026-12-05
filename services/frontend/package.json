@@ -1,0 +1,26 @@
+{
+  "name": "@atlas/frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun run scripts/index.ts",
+    "check": "tsc --noEmit",
+    "test": "bun test tests"
+  },
+  "dependencies": {
+    "@atlas/study": "link:../../packages/study",
+    "@atlas/practice": "link:../../packages/practice",
+    "@atlas/notebook": "link:../../packages/notebook",
+    "@atlas/view": "link:../../packages/view",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.468.0",
+    "fflate": "^0.8.2"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.9.0"
+  }
+}

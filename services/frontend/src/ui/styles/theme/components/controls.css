@@ -1,0 +1,92 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 42px;
+  padding: 9px 18px;
+  border: 1px solid #a8bfeb;
+  border-radius: 11px;
+  background: white;
+  color: #284e91;
+  font-weight: 670;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: 0 3px #a6bce2;
+  text-align: center;
+}
+.button.primary {
+  color: white;
+  border-color: #273e91;
+  background: var(--blue);
+  box-shadow: 0 4px #1a2d6a;
+}
+.button,
+.sections a,
+.mast-tools a,
+.foot nav > a,
+.credit-wrap > button {
+  transition:
+    transform 135ms,
+    box-shadow 135ms,
+    background-color 135ms;
+}
+.button:hover,
+.sections a:hover,
+.mast-tools a:hover,
+.foot :where(nav) > a:hover,
+.credit-wrap > button:hover {
+  transform: translateY(-2px);
+}
+.button:active,
+.mast-tools a:active,
+.sections a:active {
+  transform: translateY(2px);
+}
+:where(
+  input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+  select,
+  textarea
+) {
+  max-width: 100%;
+  min-width: 0;
+  border: 1px solid #a1b5d7;
+  border-radius: 9px;
+  background: #fff;
+  padding: 10px 13px;
+  color: var(--text);
+}
+input::placeholder,
+textarea::placeholder {
+  color: #526587;
+  opacity: 1;
+}
+textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+.actions,
+.chips {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.stack {
+  display: grid;
+  align-items: start;
+  gap: 24px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 20px;
+}
+.muted {
+  color: var(--muted);
+}
+.eyebrow {
+  font-weight: 720;
+  font-size: 0.82rem;
+  color: #354e87;
+}

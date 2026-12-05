@@ -1,0 +1,59 @@
+import { ButtonLink } from "@atlas/view";
+import { type EditorState, request, resources, useAction } from "../session";
+
+export const descriptions: Record<string, string> = {
+  aulas: "Consulte os materiais da Biblioteca.",
+  questoes: "Confira o banco e as pistas de cada questão.",
+  redacoes: "Consulte as propostas da Oficina de redação.",
+  provas: "Consulte as edições e os cadernos publicados.",
+  instituicoes: "Cadastre e consulte as bancas e instituições.",
+  arquivos: "Consulte e envie os arquivos públicos do acervo.",
+};
+
+export function Dashboard({ state }: { state: EditorState }) {
+  const action = useAction();
+  return (
+    <>
+      <h2>Coleções editoriais</h2>
+      <div className="editor-grid">
+        {Object.entries(resources)
+          .filter(([key]) => key !== "arquivos")
+          .map(([key, [, name]]) => (
+            <article className="panel" key={key}>
+              <h3>{name}</h3>
+              <p>{descriptions[key]}</p>
+              <ButtonLink href={`/admin/${key}`}>
+                Abrir {name.toLocaleLowerCase("pt-BR")}
+              </ButtonLink>
+            </article>
+          ))}
+      </div>
+      <h2>Ferramentas do acervo</h2>
+      <div className="actions">
+        <ButtonLink href="/admin/arquivos">Arquivos</ButtonLink>
+        <ButtonLink href="/admin/transferir">Importação e exportação</ButtonLink>
+      </div>
+      <details className="panel editor-account">
+        <summary>Conta editorial</summary>
+        <p>Usuário conectado: {state.username}</p>
+        <div className="actions">
+          <button
+            type="button"
+            className="button"
+            onClick={() =>
+              action.run(async () => {
+                await request("logout", "POST", state.token ?? "");
+                location.assign("/admin");
+                return undefined;
+              })
+            }
+          >
+            Sair da administração
+          </button>
+          <ButtonLink href="/admin/conta">Alterar senha</ButtonLink>
+        </div>
+        {action.message && <p role="status">{action.message}</p>}
+      </details>
+    </>
+  );
+}

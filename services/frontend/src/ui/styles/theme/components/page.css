@@ -1,0 +1,78 @@
+.page {
+  padding-block: 24px 60px;
+}
+.crumb {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 0.86rem;
+  color: #49618c;
+  margin-bottom: 20px;
+}
+.crumb a {
+  text-decoration: none;
+  color: #243f9e;
+  font-weight: 670;
+}
+.hero {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  overflow: hidden;
+  border: 2px solid #2c4786;
+  background: #c9e2ff;
+  border-radius: 17px;
+  box-shadow: 2px 5px #283e79;
+  min-height: 216px;
+}
+.hero-copy {
+  padding: clamp(24px, 3.4vw, 49px);
+  align-self: center;
+  min-width: 0;
+}
+.hero h1,
+.missing h1 {
+  font: 800 clamp(2.5rem, 5vw, 4.5rem) / 0.99 var(--display);
+  letter-spacing: -0.045em;
+}
+.hero p {
+  margin: 14px 0 0;
+  color: #33466a;
+  font-size: 1.13rem;
+}
+.hero-image {
+  flex: 0 0 27.5%;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(#89afe5 1px, transparent 1.5px) 0 0 / 12px 12px,
+    #add3ff;
+  border-left: 2px solid #2c4786;
+}
+.hero-image img {
+  width: 76%;
+  height: 184px;
+  object-fit: contain;
+}
+.panel,
+.result {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 2px #bacedf;
+  background: white;
+}
+.panel h2,
+.result-group h2 {
+  font-size: clamp(1.6rem, 2.5vw, 2.1rem);
+}
+.panel h2 + *,
+.missing p {
+  margin-top: 16px;
+}
+.missing .actions {
+  margin-top: 24px;
+}
+.empty {
+  text-align: center;
+}

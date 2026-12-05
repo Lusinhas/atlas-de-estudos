@@ -1,0 +1,37 @@
+.foot {
+  margin-top: auto;
+  background: #203977;
+  border-top: 2px solid #557ac0;
+  color: white;
+}
+.foot-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 78px;
+}
+.foot nav {
+  display: flex;
+  gap: 8px;
+}
+.foot nav > a,
+.credit-wrap > button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  min-height: 42px;
+  border-radius: 9px;
+  background: #365591;
+  border: 1px solid #7792c0;
+  box-shadow: 0 2px #192e60;
+  color: white;
+  font:
+    630 0.9rem / 1.25 Inter,
+    sans-serif;
+  text-decoration: none;
+}
+.foot nav > .devices {
+  background: #4265a5;
+}
