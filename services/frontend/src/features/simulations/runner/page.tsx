@@ -35,11 +35,14 @@ export function Simulation({ catalog }: { catalog: Catalog }) {
 
   return (
     <Frame label="Arquivo de provas" back="/provas">
-      <Banner
-        title="Simulados"
-        description="Pratique com questões do acervo e confira seu desempenho."
-        art="exams.webp"
-      />
+      <div className="sim-header">
+        <Banner
+          compact
+          title="Simulados"
+          description="Pratique com questões do acervo e confira seu desempenho."
+          art="exams.webp"
+        />
+      </div>
       {owner && <Runner key={owner} owner={owner} catalog={catalog} />}
       {message && (
         <p role="status">

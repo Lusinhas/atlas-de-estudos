@@ -29,7 +29,8 @@
 @import "~/styles/practice/response/solution.css";
 @import "~/styles/practice/response/explanation.css";
 @import "~/styles/practice/response/grade.css";
-@import "~/styles/practice/simulation/setup.css";
+@import "~/styles/practice/setup/form.css";
+@import "~/styles/practice/setup/quantity.css";
 @import "~/styles/practice/simulation/navigation.css";
 @import "~/styles/practice/simulation/session.css";
 @import "~/styles/practice/simulation/result.css";

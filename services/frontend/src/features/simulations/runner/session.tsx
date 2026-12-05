@@ -9,8 +9,8 @@ import {
   restore,
   type Session,
 } from "~/features/simulations/session";
+import { Setup } from "~/features/simulations/setup";
 import { Active } from "./active";
-import { Setup } from "./setup";
 
 export function Runner({ catalog, owner }: { catalog: Catalog; owner: string }) {
   const [session, set] = useState<Session | null>(() => restore(owner));

@@ -1,0 +1,74 @@
+.sim-header .pr-banner {
+  flex-direction: row;
+  min-height: 0;
+  margin-bottom: 0;
+}
+.sim-header .pr-banner > div {
+  padding: clamp(16px, 2.4vw, 31px);
+}
+.sim-header .pr-banner figure {
+  flex: 0 0 21%;
+  width: auto;
+  min-height: 0;
+  border: 0;
+  border-inline-start: 2px solid #29417d;
+}
+.sim-header .pr-banner img {
+  width: 100%;
+  height: clamp(85px, 10vw, 125px);
+  padding: 4px;
+}
+.sim-setup.pr-form {
+  padding: 0;
+  overflow: clip;
+}
+.sim-filters,
+.sim-plan {
+  padding: clamp(16px, 2vw, 25px);
+}
+.sim-filters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 20px;
+  max-width: 850px;
+}
+.sim-plan {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  background: #f3f7fd;
+  border-top: 1px solid #cddbed;
+}
+.sim-setup .pr-button {
+  min-width: 165px;
+}
+.sim-setup > p {
+  margin: 0;
+  padding: 14px 18px;
+}
+@media (max-width: 680px) {
+  .sim-header .pr-banner figure {
+    flex-basis: 23%;
+    align-items: center;
+  }
+  .sim-header .pr-banner p {
+    margin-top: 7px;
+    font-size: 0.93rem;
+  }
+  .sim-filters {
+    grid-template-columns: 1fr;
+  }
+  .practice .sim-filters label {
+    display: grid;
+    grid-template-columns: minmax(72px, 0.32fr) minmax(0, 1fr);
+    align-items: center;
+  }
+  .sim-plan {
+    align-items: stretch;
+  }
+  .sim-plan > .pr-button {
+    width: 100%;
+  }
+}

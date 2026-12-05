@@ -62,3 +62,20 @@
     padding-inline: 7px;
   }
 }
+.sim-session {
+  min-width: 0;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.sim-submit {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 16px;
+  border-top: 1px solid #d4dfef;
+}
+@media (max-width: 680px) {
+  .sim-submit > .pr-button {
+    width: 100%;
+  }
+}

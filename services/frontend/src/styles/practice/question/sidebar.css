@@ -31,8 +31,7 @@
   background: #fafcff;
   box-shadow: none;
 }
-.pr-sidebar [role="status"]:empty,
-.pr-sim-setup [role="status"]:empty {
+.pr-sidebar [role="status"]:empty {
   display: none;
 }
 .pr-exam-note {

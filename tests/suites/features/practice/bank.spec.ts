@@ -68,7 +68,23 @@ test("as pistas e o motivo do erro acompanham a questão até o caderno", async 
 
 test("o simulado retoma a resposta e a corrige no servidor", async ({ page }) => {
   await page.goto("/simulados");
-  await page.getByLabel("Número de questões").fill("1");
+  const count = page.getByRole("spinbutton", { name: "Número de questões" });
+  const duration = page.getByRole("spinbutton", { name: "Duração (minutos)" });
+  const fewer = page.getByRole("button", { name: "Reduzir o número de questões" });
+  const longer = page.getByRole("button", { name: "Aumentar a duração" });
+
+  await count.fill("2");
+  await fewer.press("Enter");
+  await expect(count).toHaveValue("1");
+  await expect(fewer).toBeDisabled();
+  await duration.fill("299");
+  await longer.click();
+  await expect(duration).toHaveValue("300");
+  await expect(longer).toBeDisabled();
+  await duration.fill("301");
+  await page.getByRole("button", { name: "Iniciar simulado" }).click();
+  await expect(duration).toBeFocused();
+  await duration.fill("30");
   await page.getByRole("button", { name: "Iniciar simulado" }).click();
 
   const answer = page.getByRole("radio", { name: /B Dois/ });

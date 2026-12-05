@@ -185,13 +185,18 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [grade.css](../../services/frontend/src/styles/practice/response/grade.css) — Distingue acerto e erro no resultado da correção e dá destaque ao resumo das escolhas.
 - [solution.css](../../services/frontend/src/styles/practice/response/solution.css) — Desenha o cabeçalho expansível de resolução e seu botão de abrir ou recolher, inclusive a versão compacta.
 
+### [practice/setup/](../../services/frontend/src/styles/practice/setup/)
+
+- [index.ts](../../services/frontend/src/styles/practice/setup/index.ts) — Reúne os estilos do formulário de simulado e dos ajustes numéricos.
+- [form.css](../../services/frontend/src/styles/practice/setup/form.css) — Compacta a identificação do simulado e alinha os filtros de acervo e o botão de início em cada largura.
+- [quantity.css](../../services/frontend/src/styles/practice/setup/quantity.css) — Dimensiona o valor e os botões de ajuste de questões e minutos, distinguindo foco, ponteiro e limite atingido.
+
 ### [practice/simulation/](../../services/frontend/src/styles/practice/simulation/)
 
-- [index.ts](../../services/frontend/src/styles/practice/simulation/index.ts) — Agrupa a preparação, o progresso, a leitura da prova e a correção do simulado.
+- [index.ts](../../services/frontend/src/styles/practice/simulation/index.ts) — Agrupa o progresso, a leitura da prova e a correção do simulado.
 - [navigation.css](../../services/frontend/src/styles/practice/simulation/navigation.css) — Desenha o relógio, a barra de progresso e os índices da questão atual, respondida ou em branco.
 - [result.css](../../services/frontend/src/styles/practice/simulation/result.css) — Distribui os totais de acertos, erros, omissões e alterações e alinha as respostas na correção por questão.
 - [session.css](../../services/frontend/src/styles/practice/simulation/session.css) — Organiza a folha de questão, o enunciado, a limpeza da resposta e as ações de avançar e retroceder.
-- [setup.css](../../services/frontend/src/styles/practice/simulation/setup.css) — Agrupa banca e disciplina, quantidade e duração da prova e posiciona a ação de início no formulário.
 
 ### [practice/writing/](../../services/frontend/src/styles/practice/writing/)
 

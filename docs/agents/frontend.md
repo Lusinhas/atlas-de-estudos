@@ -657,7 +657,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/simulations/runner/index.ts) — Expõe a página que alterna entre configuração, prova e resultado.
 - [page.tsx](../../services/frontend/src/features/simulations/runner/page.tsx) — Recupera a sessão existente ou abre a configuração de um novo simulado.
 - [session.tsx](../../services/frontend/src/features/simulations/runner/session.tsx) — Coordena a execução da sessão, o carregamento dos itens e sua conclusão.
-- [setup.tsx](../../services/frontend/src/features/simulations/runner/setup.tsx) — Coleta banca, disciplina, quantidade e duração para iniciar um simulado.
 
 **[features/simulations/session/](../../services/frontend/src/features/simulations/session/)**
 
@@ -665,6 +664,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [service.ts](../../services/frontend/src/features/simulations/session/service.ts) — Sorteia itens pela API, consulta seus detalhes e registra os resultados corrigidos no caderno.
 - [state.ts](../../services/frontend/src/features/simulations/session/state.ts) — Define o estado da prova e calcula a navegação entre itens e o relógio da sessão.
 - [storage.ts](../../services/frontend/src/features/simulations/session/storage.ts) — Persiste a sessão do simulado e a recupera após recarregar a página.
+
+**[features/simulations/setup/](../../services/frontend/src/features/simulations/setup/)**
+
+- [index.ts](../../services/frontend/src/features/simulations/setup/index.ts) — Expõe o formulário de preparação do simulado.
+- [form.tsx](../../services/frontend/src/features/simulations/setup/form.tsx) — Reúne os filtros de acervo e os limites de tempo e quantidade e solicita o sorteio para iniciar a sessão.
+- [quantity.tsx](../../services/frontend/src/features/simulations/setup/quantity.tsx) — Mantém o campo numérico editável e permite aumentar e reduzir o valor com os limites da prova.
 
 </details>
 
