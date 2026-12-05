@@ -1,7 +1,11 @@
 .wrap.page.st-study {
   --ink: #203652;
   --edge: #adc6eb;
-  --faint: #edf4ff;
+  --faint: #edf3ff;
+  --panel: #f6f9fe;
+  --banner: #c9e2ff;
+  --banner-art: #9ecaff;
+  --banner-edge: #29417d;
   --incisa: "Atlas Incisa", Inter, sans-serif;
   color: var(--ink);
   width: min(1224px, calc(100% - 80px));
@@ -44,10 +48,10 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) 27.5%;
   min-height: 216px;
-  background: #cbe2fd;
-  border: 2px solid #284286;
+  background: var(--banner);
+  border: 2px solid var(--banner-edge);
   border-radius: 17px;
-  box-shadow: 3px 5px 0 #293f7d;
+  box-shadow: 3px 5px 0 var(--banner-edge);
   overflow: hidden;
 }
 .st-banner > div {
@@ -75,9 +79,9 @@
 .st-banner figure {
   align-content: center;
   padding: 0 16px;
-  border-left: 2px solid #365394;
-  background-color: #a2cafa;
-  background-image: radial-gradient(#79a8e8 1px, transparent 1px);
+  border-left: 2px solid var(--banner-edge);
+  background-color: var(--banner-art);
+  background-image: radial-gradient(#80afe9 1px, transparent 1px);
   background-size: 12px 12px;
 }
 .st-banner img {
@@ -137,7 +141,7 @@
   }
   .st-banner figure {
     border-left: 0;
-    border-top: 2px solid #365394;
+    border-top: 2px solid var(--banner-edge);
     padding: 8px 12px;
   }
   .st-banner img {

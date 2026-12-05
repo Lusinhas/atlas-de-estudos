@@ -54,7 +54,7 @@
   transform: rotate(225deg);
 }
 .st-directory[open] summary {
-  background: #ecf3ff;
+  background: var(--faint);
   border-bottom: 1px solid #cfdef4;
 }
 .st-directory ol {
@@ -89,7 +89,7 @@
     sans-serif;
 }
 .st-directory footer {
-  background: #f6f9fd;
+  background: var(--panel);
   border-top: 1px solid #cfdeef;
   padding: 10px 20px 12px;
 }
