@@ -24,7 +24,7 @@ export function Exams({
   const selected = url.searchParams.get("instituicoes");
 
   return (
-    <Frame label="Provas">
+    <Frame wide label="Provas">
       <Banner
         title="Arquivo de provas"
         art="exams.webp"

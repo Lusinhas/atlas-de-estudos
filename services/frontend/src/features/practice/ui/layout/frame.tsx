@@ -4,12 +4,13 @@ import { Icon } from "~/ui/elements";
 interface FrameProps {
   label: string;
   back?: string;
+  wide?: boolean;
   children: ReactNode;
 }
 
-export function Frame({ label, back, children }: FrameProps) {
+export function Frame({ label, back, wide, children }: FrameProps) {
   return (
-    <div className="wrap page practice">
+    <div className={`wrap page practice${wide ? " pr-wide" : ""}`}>
       <nav className="pr-breadcrumb" aria-label="Caminho da página">
         <a href="/">Início</a>
         <span>/</span>

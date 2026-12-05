@@ -6,7 +6,7 @@ export const activityPath = "/redacoes/atividades/convocacao-comunitaria";
 export const activityTitle = content.title;
 export function Activity() {
   return (
-    <Frame label="Oficina de redação" back="/redacoes">
+    <Frame wide label="Oficina de redação" back="/redacoes">
       <Banner
         compact
         title={content.title}

@@ -1,0 +1,73 @@
+@media (min-width: 721px) {
+  .pr-wide .pr-tabs {
+    gap: 12.8px;
+  }
+  .pr-wide .pr-tabs a {
+    padding: 13.6px clamp(12px, 1.6vw, 18.4px);
+    gap: clamp(8.8px, 1.3vw, 16px);
+    min-height: 74.4px;
+    border-radius: 14px;
+  }
+  .pr-wide .pr-tabs a[aria-current] {
+    border-color: #192c78;
+    background: #293fa0;
+    box-shadow: 0 3px 0 #192c78;
+  }
+  .pr-wide .pr-tabs strong {
+    font:
+      680 18.56px / 1.25 Inter,
+      sans-serif;
+  }
+  .pr-wide .pr-tabs small {
+    font-size: 13.6px;
+    line-height: normal;
+  }
+  .pr-wide .pr-writing-title {
+    margin-block: 0 16px;
+    padding-block: 2.4px 6.4px;
+  }
+  .pr-wide .pr-writing-title h2 {
+    font:
+      720 32px / 1.2 Inter,
+      sans-serif;
+    letter-spacing: -0.04em;
+  }
+  .pr-wide .pr-writing-title a {
+    min-height: 40px;
+    padding: 7.2px 12.8px;
+    gap: 7.2px;
+    font-size: 14.4px;
+    line-height: 1.3;
+    box-shadow: 0 2px 0 #9fb6d6;
+  }
+  .pr-wide .pr-activity {
+    padding-block: clamp(16px, 1.6vw, 20.8px);
+    border-color: #bbcbe1;
+  }
+  .pr-wide .pr-activity > h3 {
+    margin: 0 0 14.4px;
+    padding-bottom: 10.4px;
+    font:
+      670 17.92px / 1.3 Inter,
+      sans-serif;
+    letter-spacing: -0.02em;
+  }
+  .pr-wide .pr-activity p,
+  .pr-wide .pr-activity li {
+    font-size: 16.32px;
+    line-height: 1.6;
+  }
+  .pr-wide .pr-activity p {
+    margin: 0 0 16px;
+  }
+  .pr-wide .pr-activity ol {
+    margin: 0;
+    padding-left: 32px;
+  }
+  .pr-wide .pr-activity li {
+    padding-block: 0 8px;
+  }
+  .pr-wide .pr-activity li + li {
+    padding-top: 8px;
+  }
+}
