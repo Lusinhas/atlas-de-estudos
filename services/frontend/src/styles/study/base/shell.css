@@ -158,13 +158,3 @@
 .st-banner img {
   padding: 10px;
 }
-
-main:has(.st-directory, .st-module) + .foot {
-  margin-top: clamp(40px, 5vw, 64px);
-}
-main:has(.st-reader) + .foot {
-  margin-top: 0;
-}
-main:has(.st-progress) + .foot {
-  margin-top: 8.8px;
-}

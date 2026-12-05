@@ -32,9 +32,6 @@ test("o visitante conhece o Atlas e escolhe quando entrar", async ({ page }) => 
       page.getByRole("heading", { name: "Como você quer estudar hoje?" }),
     ).toBeVisible();
     await expect(page.getByLabel("Senha", { exact: true })).toHaveCount(0);
-    const footer = page.getByRole("contentinfo");
-    await expect(footer.getByRole("button")).toHaveText("Créditos das artes");
-    await expect(footer.getByRole("link")).toHaveCount(0);
 
     const html = await response.text();
     const dom = await page.content();

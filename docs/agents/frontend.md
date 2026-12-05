@@ -65,7 +65,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[application/client/](../../services/frontend/src/application/client/)**
 
-- [app.tsx](../../services/frontend/src/application/client/app.tsx) — Monta a página com cabeçalho e rodapé ou abre o leitor independente com seu próprio conteúdo principal.
+- [app.tsx](../../services/frontend/src/application/client/app.tsx) — Monta a página com cabeçalho e conteúdo principal ou abre o leitor independente com seu próprio conteúdo principal.
 - [arrival.ts](../../services/frontend/src/application/client/arrival.ts) — Transfere entre documentos da mesma aba os índices das seções de saída e chegada e os remove após a leitura.
 - [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial do documento, carrega a tela da rota e hidrata o HTML com React.
 - [motion.ts](../../services/frontend/src/application/client/motion.ts) — Aplica a animação de entrada da página conforme as preferências de movimento do visitante.
@@ -194,7 +194,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/home/about/index.ts) — Expõe as seções de apresentação do caderno e de perguntas frequentes da página inicial.
 - [notebook.tsx](../../services/frontend/src/features/home/about/notebook.tsx) — Apresenta na página inicial os tipos de estudo que podem ser guardados no caderno.
-- [questions.tsx](../../services/frontend/src/features/home/about/questions.tsx) — Renderiza as perguntas frequentes como itens expansíveis da página inicial.
+- [questions.tsx](../../services/frontend/src/features/home/about/questions.tsx) — Renderiza as perguntas frequentes e oferece os créditos das ilustrações na seção Sobre o Atlas.
 
 **[features/home/landing/](../../services/frontend/src/features/home/landing/)**
 
@@ -844,7 +844,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/](../../services/frontend/src/ui/)**
 
-- [index.ts](../../services/frontend/src/ui/index.ts) — Reúne os elementos compartilhados de marca, mensagens, cabeçalho e rodapé.
+- [index.ts](../../services/frontend/src/ui/index.ts) — Reúne os elementos compartilhados de marca, mensagens e cabeçalho.
 
 **[ui/common/](../../services/frontend/src/ui/common/)**
 
@@ -868,12 +868,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Seleciona o desenho ou ícone Lucide correspondente ao nome pedido pela tela.
 - [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página e o seletor de ícones compartilhados.
 - [symbols.tsx](../../services/frontend/src/ui/elements/symbols.tsx) — Define os traços dos pictogramas próprios do Atlas e os apresenta como SVG.
-
-**[ui/footer/](../../services/frontend/src/ui/footer/)**
-
-- [credits.tsx](../../services/frontend/src/ui/footer/credits.tsx) — Exibe a autoria e as licenças das ilustrações em um painel que pode ser fechado pelo teclado.
-- [footer.tsx](../../services/frontend/src/ui/footer/footer.tsx) — Apresenta o botão de créditos como a única ação da barra inferior.
-- [index.ts](../../services/frontend/src/ui/footer/index.ts) — Expõe o rodapé da interface principal.
 
 **[ui/header/](../../services/frontend/src/ui/header/)**
 

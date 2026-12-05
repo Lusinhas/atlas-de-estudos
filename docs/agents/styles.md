@@ -224,7 +224,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [ui/](../../services/frontend/src/styles/ui/)
 
-- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Reúne os estilos do documento, dos componentes compartilhados, do cabeçalho, do rodapé e de suas interações.
+- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Reúne os estilos do documento, dos componentes compartilhados, do cabeçalho e de suas interações.
 
 ### [ui/components/](../../services/frontend/src/styles/ui/components/)
 
@@ -242,12 +242,6 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais Inter normal e itálica e Atlas Incisa com pesos variáveis.
 - [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Define as transições entre páginas e os estados animados de navegação quando o movimento está habilitado.
 
-### [ui/footer/](../../services/frontend/src/styles/ui/footer/)
-
-- [index.ts](../../services/frontend/src/styles/ui/footer/index.ts) — Carrega os estilos da barra inferior e do painel de créditos.
-- [credits.css](../../services/frontend/src/styles/ui/footer/credits.css) — Posiciona o painel de autoria e licenças acima do botão e estiliza seus links, sua abertura e seu controle de fechamento.
-- [footer.css](../../services/frontend/src/styles/ui/footer/footer.css) — Centraliza o botão de créditos na faixa azul, realça o foco e reserva espaço para o indicador de gestos do celular.
-
 ### [ui/header/](../../services/frontend/src/styles/ui/header/)
 
 - [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega as duas faixas do cabeçalho, os estados dos links e suas versões móveis e compactas.
@@ -258,5 +252,5 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [ui/interaction/](../../services/frontend/src/styles/ui/interaction/)
 
-- [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Aplica os estados interativos após a composição das faixas de navegação e do rodapé em `ui/index.ts`.
-- [controls.css](../../services/frontend/src/styles/ui/interaction/controls.css) — Desenha as faces dos controles do cabeçalho e do botão de créditos nos estados de seleção, passagem do ponteiro e pressão.
+- [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Aplica os estados interativos após a composição das faixas de navegação em `ui/index.ts`.
+- [controls.css](../../services/frontend/src/styles/ui/interaction/controls.css) — Desenha as faces dos controles do cabeçalho nos estados de seleção, passagem do ponteiro e pressão.

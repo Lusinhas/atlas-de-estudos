@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import type { Snapshot } from "~/application/routing";
 import { readerPath } from "~/features/notebook/worker/policy";
-import { Footer, Header, Missing } from "~/ui";
+import { Header, Missing } from "~/ui";
 
 export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) {
   const url = new URL(page.url);
@@ -37,7 +37,6 @@ export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) 
       <main id="conteudo" tabIndex={-1}>
         {page.status >= 400 ? <Missing status={page.status} /> : screen}
       </main>
-      <Footer />
     </>
   );
 }
