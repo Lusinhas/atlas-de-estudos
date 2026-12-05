@@ -66,20 +66,26 @@ pub async fn read(
 #[send]
 pub async fn library(State(env): State<Env>) -> Reply {
     let db = Store::open(&env)?;
-    let p = Params::default();
-    let models = Collection::Models.list(&db, &p, (1, 6)).await?;
-    let reps = Collection::Repertoires.list(&db, &p, (1, 6)).await?;
-    let prompts = db
-        .one("SELECT count(*) n FROM atlas_essay WHERE _visible", &[])
+    let (model, model_order) = Collection::Models.source();
+    let (repertoire, repertoire_order) = Collection::Repertoires.source();
+    let counts = "SELECT
+        (SELECT count(*) FROM atlas_model) AS models,
+        (SELECT count(*) FROM atlas_essay WHERE _visible) AS prompts,
+        (SELECT count(*) FROM atlas_repertoire) AS repertoires";
+    let models = format!("SELECT * FROM {model} ORDER BY {model_order} LIMIT 6");
+    let repertoires =
+        format!("SELECT * FROM {repertoire} ORDER BY {repertoire_order} LIMIT 6");
+    let [totals, recent_models, recent_repertoires] = db
+        .batch([(counts, &[]), (&models, &[]), (&repertoires, &[])])
         .await?;
+    let totals = totals
+        .into_iter()
+        .next()
+        .ok_or_else(crate::transport::Error::missing)?;
 
     Ok(Json(json!({
-        "counts": {
-            "models": models["total"],
-            "prompts": prompts["n"],
-            "repertoires": reps["total"]
-        },
-        "recentModels": models["items"],
-        "recentRepertoires": reps["items"]
+        "counts": totals,
+        "recentModels": recent_models,
+        "recentRepertoires": recent_repertoires,
     })))
 }

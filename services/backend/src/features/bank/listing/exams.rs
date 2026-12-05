@@ -29,7 +29,7 @@ pub async fn list(
     search::institutions(&mut f, &p.values("institutions"));
     search::exams(db, p, &mut f).await?;
 
-    db.list("atlas_exam_inventory", &f, "year DESC,title,id", page)
+    super::cards::projected(db, "atlas_exam_inventory", &f, "year DESC,title,id", page)
         .await
 }
 
@@ -47,10 +47,8 @@ pub async fn read(
 ) -> Reply {
     let db = Store::open(&env)?;
     let (page, size) = Params::new(raw.as_deref()).page()?;
-    let sql =
+    let detail =
         "SELECT *,_metadata AS \"@metadata\" FROM atlas_exam_inventory WHERE id=?";
-    let mut exam = db.one(sql, &[&id]).await?;
-    exam["metadata"] = super::super::metadata::exam(&exam["metadata"]);
     let sql = format!(
         "SELECT q.*,m.number AS variantNumber,m.code AS variantCode,
         m.page AS variantPage,e._card AS \"@variantExam\" FROM atlas_membership m
@@ -59,7 +57,13 @@ pub async fn read(
             AND q._visible ORDER BY m.number,q.id LIMIT {size} OFFSET {}",
         (page - 1) * size
     );
-    let mut items = db.rows(&sql, &[&id]).await?;
+    let args = [id.as_str()];
+    let [exams, mut items] = db.batch([(detail, &args), (&sql, &args)]).await?;
+    let mut exam = exams
+        .into_iter()
+        .next()
+        .ok_or_else(crate::transport::Error::missing)?;
+    exam["metadata"] = super::super::metadata::exam(&exam["metadata"]);
 
     for row in &mut items {
         apply_variant(row);

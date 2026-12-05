@@ -28,6 +28,21 @@ impl Filter {
         }
     }
 
+    pub fn integer_options(&mut self, params: &Params, key: &str, column: &str) {
+        let values = params.values(key);
+
+        if !values.is_empty() {
+            let list = serde_json::to_string(&values).unwrap();
+            self.bind(
+                &format!(
+                    "{column} IN (SELECT CAST(value AS INTEGER) FROM json_each(?)
+                    WHERE value=CAST(CAST(value AS INTEGER) AS TEXT))"
+                ),
+                &list,
+            );
+        }
+    }
+
     pub fn search(&mut self, params: &Params, column: &str) {
         if let Some(value) = params.one("search").filter(|s| !s.trim().is_empty()) {
             let escaped = value

@@ -182,9 +182,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - `bank/`
       - [mod.rs](../../services/backend/src/features/bank/mod.rs) — Registra as rotas públicas de listagem e detalhe de questões e provas.
       - `listing/`
-        - [cards.rs](../../services/backend/src/features/bank/listing/cards.rs) — Constrói a seleção de questões verificadas com filtros de banca, ano, assunto e demais dimensões.
-        - [exams.rs](../../services/backend/src/features/bank/listing/exams.rs) — Lista provas e carrega os membros do caderno, aplicando os números e códigos próprios de cada edição.
-        - [facets.rs](../../services/backend/src/features/bank/listing/facets.rs) — Agrega as categorias de filtro do banco a partir da seleção comum de questões verificadas.
+        - [cards.rs](../../services/backend/src/features/bank/listing/cards.rs) — Filtra questões verificadas, conta os resultados e seleciona a página antes de montar os cartões.
+        - [exams.rs](../../services/backend/src/features/bank/listing/exams.rs) — Lista provas e lê a edição e os membros do caderno no mesmo lote, aplicando os números e códigos da edição.
+        - [facets.rs](../../services/backend/src/features/bank/listing/facets.rs) — Agrupa as questões verificadas antes de consultar bancas, assuntos e fases para montar os filtros do banco.
         - [mod.rs](../../services/backend/src/features/bank/listing/mod.rs) — Reúne cartões, provas, filtros agregados e busca sob a interface de listagem do banco.
         - [search.rs](../../services/backend/src/features/bank/listing/search.rs) — Reconhece bancas e anos na busca de provas e vincula os filtros ao inventário de edições.
       - `metadata/`
@@ -270,7 +270,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [login.rs](../../services/backend/src/features/factors/totp/login.rs) — Confirma o código de login e grava atomicamente o passo TOTP para impedir repetição.
         - [secret.rs](../../services/backend/src/features/factors/totp/secret.rs) — Cifra os segredos TOTP com AES-GCM e os vincula à conta antes de persistir.
     - `library/`
-      - [catalog.rs](../../services/backend/src/features/library/catalog.rs) — Agrupa totais, áreas, assuntos, anos e instituições, computando edições compartilhadas por banca.
+      - [catalog.rs](../../services/backend/src/features/library/catalog.rs) — Agrupa as questões por banca, ano, área ou assunto, com contagens intermediárias por prova ou assunto.
       - [discovery.rs](../../services/backend/src/features/library/discovery.rs) — Atende saúde do Worker, busca multirrecurso e consulta de dados para o painel público.
       - [mod.rs](../../services/backend/src/features/library/mod.rs) — Registra saúde, descoberta, busca, totais do catálogo e instituições.
     - `media/`
@@ -322,7 +322,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - `writing/`
       - [collection.rs](../../services/backend/src/features/writing/collection.rs) — Mapeia cada coleção de redação a sua projeção e aos filtros de catálogo suportados.
       - [mod.rs](../../services/backend/src/features/writing/mod.rs) — Registra propostas, modelos, repertórios e o resumo público da biblioteca de redações.
-      - [works.rs](../../services/backend/src/features/writing/works.rs) — Monta listas e detalhes das coleções, condicionando o contexto de propostas à publicação verificada.
+      - [works.rs](../../services/backend/src/features/writing/works.rs) — Monta listas e detalhes das coleções e lê totais e itens recentes da oficina em um lote. Só entrega o contexto de propostas verificadas.
 
 </details>
 

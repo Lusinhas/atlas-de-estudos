@@ -1,6 +1,13 @@
 use crate::platform::store::Filter;
 use crate::transport::params::Params;
 
+const QUESTION: &str = "atlas_question";
+const QUESTION_COUNT: &str = "WITH counts AS MATERIALIZED (
+        SELECT exam_id,count(*) n FROM atlas_verified_question GROUP BY exam_id
+    )
+    SELECT coalesce(sum(q.n),0) AS n FROM counts q
+    JOIN exams e ON e.id=q.exam_id JOIN institutions i ON i.id=e.institution_id";
+
 pub fn selection(p: &Params) -> Filter {
     let mut f = Filter::default();
     f.require("_visible");
@@ -59,5 +66,32 @@ pub async fn list(
         }
         _ => "_year DESC,_exam,number,id",
     };
-    db.list("atlas_question", &selection(p), order, page).await
+    projected(db, QUESTION, &selection(p), order, page).await
+}
+
+pub(super) async fn projected(
+    db: &crate::platform::store::Store,
+    table: &str,
+    filter: &Filter,
+    order: &str,
+    page: (u32, u32),
+) -> Result<serde_json::Value, crate::transport::Error> {
+    let condition = filter.condition();
+    let (number, size) = page;
+    let offset = (number - 1) * size;
+    let count = if table == QUESTION && condition == "_visible" {
+        QUESTION_COUNT.into()
+    } else {
+        format!("SELECT count(*) AS n FROM {table} WHERE {condition}")
+    };
+    let sql = format!(
+        "WITH selected AS MATERIALIZED (
+            SELECT id AS selectedId FROM {table}
+            WHERE {condition} ORDER BY {order} LIMIT {size} OFFSET {offset}
+        )
+        SELECT q.* FROM selected s CROSS JOIN {table} q ON q.id=s.selectedId
+        ORDER BY {order}"
+    );
+
+    db.page(&count, &sql, filter, page).await
 }

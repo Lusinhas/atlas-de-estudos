@@ -3,33 +3,36 @@ use crate::transport::Error;
 
 pub async fn questions(db: &Store) -> Result<serde_json::Value, Error> {
     let sql = r#"
-        WITH visible AS MATERIALIZED (
+        WITH counts AS MATERIALIZED (
+            SELECT exam_id,subject_id,kind,difficulty,count(*) n
+            FROM atlas_verified_question GROUP BY subject_id,exam_id,kind,difficulty
+        ), visible AS MATERIALIZED (
             SELECT q.kind,q.difficulty,e.label phase,e.year,
                 i.slug board,i.name boardName,i.short_name shortName,
-                s.slug subject,s.area,s.id subjectId,s.name subjectName
-            FROM atlas_verified_question q JOIN atlas_exam_phase e ON e.id=q.exam_id
+                s.slug subject,s.area,s.id subjectId,s.name subjectName,q.n
+            FROM counts q JOIN atlas_exam_phase e ON e.id=q.exam_id
             JOIN institutions i ON i.id=e.institution_id
             LEFT JOIN subjects s ON s.id=q.subject_id
         ), areas AS (
-            SELECT area,count(*) n FROM visible WHERE area<>''
+            SELECT area,sum(n) n FROM visible WHERE area<>''
             GROUP BY area ORDER BY area
         ), difficulties AS (
-            SELECT difficulty,count(*) n FROM visible WHERE difficulty<>''
+            SELECT difficulty,sum(n) n FROM visible WHERE difficulty<>''
             GROUP BY difficulty ORDER BY difficulty
         ), boards AS (
-            SELECT board,boardName,shortName,count(*) n FROM visible WHERE board<>''
+            SELECT board,boardName,shortName,sum(n) n FROM visible WHERE board<>''
             GROUP BY board ORDER BY shortName
         ), kinds AS (
-            SELECT kind,count(*) n FROM visible WHERE kind<>''
+            SELECT kind,sum(n) n FROM visible WHERE kind<>''
             GROUP BY kind ORDER BY kind
         ), phases AS (
-            SELECT phase,count(*) n FROM visible WHERE phase<>''
+            SELECT phase,sum(n) n FROM visible WHERE phase<>''
             GROUP BY phase ORDER BY phase
         ), subject_counts AS (
-            SELECT subject,area,subjectId,subjectName,count(*) n FROM visible
+            SELECT subject,area,subjectId,subjectName,sum(n) n FROM visible
             WHERE subject<>'' GROUP BY subject ORDER BY subject
         ), years AS (
-            SELECT year,count(*) n FROM visible WHERE year<>''
+            SELECT year,sum(n) n FROM visible WHERE year<>''
             GROUP BY year ORDER BY year DESC
         )
         SELECT

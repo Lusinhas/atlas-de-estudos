@@ -14,13 +14,18 @@ const TOTALS: &str = "SELECT
         THEN metadata ->> '$.transcription.status' END='verified') essays,
     (SELECT count(*) FROM training_tracks) trainingTracks";
 
-const AREAS: &str = "SELECT s.area,count(DISTINCT s.id) subjectCount,
-    count(q.id) questionCount FROM subjects s
-    LEFT JOIN atlas_verified_question q ON q.subject_id=s.id
+const AREAS: &str = "WITH counts AS MATERIALIZED (
+        SELECT subject_id,count(*) n FROM atlas_verified_question
+        WHERE subject_id IS NOT NULL GROUP BY subject_id
+    )
+    SELECT s.area,count(*) subjectCount,coalesce(sum(q.n),0) questionCount
+    FROM subjects s LEFT JOIN counts q ON q.subject_id=s.id
     GROUP BY s.area ORDER BY s.area";
 
-const INSTITUTIONS: &str = r#"WITH question_counts AS (
-        SELECT b.board,count(*) total FROM atlas_verified_question q
+const INSTITUTIONS: &str = r#"WITH by_exam AS MATERIALIZED (
+        SELECT exam_id,count(*) n FROM atlas_verified_question GROUP BY exam_id
+    ), question_counts AS (
+        SELECT b.board,sum(q.n) total FROM by_exam q
         JOIN atlas_exam_board b ON b.examId=q.exam_id GROUP BY b.board
     ), editions AS MATERIALIZED (
         SELECT b.board,e.year FROM atlas_listed_exam e
@@ -34,13 +39,20 @@ const INSTITUTIONS: &str = r#"WITH question_counts AS (
     FROM institutions i LEFT JOIN question_counts q ON q.board=i.slug
     ORDER BY i.short_name COLLATE NOCASE"#;
 
-const SUBJECTS: &str = "SELECT s.id,s.slug,s.name,s.area,s.parent_id parentId,
-    count(q.id) AS questionCount FROM subjects s
-    LEFT JOIN atlas_verified_question q ON q.subject_id=s.id
-    GROUP BY s.id ORDER BY s.position,s.name";
+const SUBJECTS: &str = "WITH counts AS MATERIALIZED (
+        SELECT subject_id,count(*) n FROM atlas_verified_question
+        WHERE subject_id IS NOT NULL GROUP BY subject_id
+    )
+    SELECT s.id,s.slug,s.name,s.area,s.parent_id parentId,
+        coalesce(q.n,0) AS questionCount
+    FROM subjects s LEFT JOIN counts q ON q.subject_id=s.id
+    ORDER BY s.position,s.name";
 
-const YEARS: &str = "SELECT e.year,count(*) count,count(*) questionCount
-    FROM atlas_verified_question q JOIN exams e ON e.id=q.exam_id
+const YEARS: &str = "WITH counts AS MATERIALIZED (
+        SELECT exam_id,count(*) n FROM atlas_verified_question GROUP BY exam_id
+    )
+    SELECT e.year,sum(q.n) count,sum(q.n) questionCount
+    FROM counts q JOIN exams e ON e.id=q.exam_id
     GROUP BY e.year ORDER BY e.year DESC";
 
 pub async fn summary(db: &Store) -> Result<(Value, Vec<Value>), Error> {

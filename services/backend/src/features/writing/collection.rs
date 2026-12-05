@@ -22,37 +22,34 @@ impl Collection {
         params: &Params,
         page: (u32, u32),
     ) -> Result<serde_json::Value, crate::transport::Error> {
-        let (table, sort) = match self {
+        let (table, sort) = self.source();
+
+        db.list(table, &self.select(params), sort, page).await
+    }
+
+    pub(super) fn source(&self) -> (&'static str, &'static str) {
+        match self {
             Self::Essays => ("atlas_essay", "year DESC,slug,id"),
             Self::Models => ("atlas_model", "year DESC,slug,id"),
             Self::Repertoires => ("atlas_repertoire", "name,id"),
-        };
-
-        db.list(table, &self.select(params), sort, page).await
+        }
     }
 
     pub fn select(&self, params: &Params) -> Filter {
         let mut filter = Filter::default();
 
         if !matches!(self, Self::Repertoires) {
-            filter.options(params, "years", "CAST(year AS TEXT)");
+            filter.integer_options(params, "years", "year");
         }
 
         match self {
             Self::Essays => {
                 filter.require("_visible");
-                filter.options(
-                    params,
-                    "institutions",
-                    "json_extract(\"@institution\",'$.slug')",
-                );
+                institutions(&mut filter, params);
                 filter.full_text(params, "essay_prompts");
             }
             Self::Models => {
-                let institution = "(SELECT i.slug FROM essay_models m
-                    JOIN institutions i ON i.id=m.institution_id
-                    WHERE m.id=atlas_model.id)";
-                filter.options(params, "institutions", institution);
+                institutions(&mut filter, params);
                 filter.options(params, "boards", "board");
                 filter.search(
                     params,
@@ -68,5 +65,17 @@ impl Collection {
         }
 
         filter
+    }
+}
+
+fn institutions(filter: &mut Filter, params: &Params) {
+    let boards = params.values("institutions");
+
+    if !boards.is_empty() {
+        filter.bind(
+            "_institution IN (SELECT id FROM institutions
+                WHERE slug IN (SELECT value FROM json_each(?)))",
+            &serde_json::to_string(&boards).unwrap(),
+        );
     }
 }

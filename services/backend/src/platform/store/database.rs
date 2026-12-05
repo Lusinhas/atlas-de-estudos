@@ -69,9 +69,19 @@ impl Store {
         let sql = format!(
             "SELECT * {selection} ORDER BY {order} LIMIT {size} OFFSET {offset}"
         );
+        self.page(&count, &sql, filter, (page, size)).await
+    }
+
+    pub(crate) async fn page(
+        &self,
+        count: &str,
+        sql: &str,
+        filter: &super::Filter,
+        (page, size): (u32, u32),
+    ) -> Result<Value, Error> {
         let args = filter.bindings();
 
-        let [counts, items] = self.batch([(&count, &args), (&sql, &args)]).await?;
+        let [counts, items] = self.batch([(count, &args), (sql, &args)]).await?;
 
         Ok(serde_json::json!({
             "items": items,

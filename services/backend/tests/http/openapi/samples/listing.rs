@@ -48,6 +48,7 @@ pub(super) fn verify(site: &Site, doc: &Value) {
 
     assert!(mismatches.is_empty(), "{}", mismatches.join("\n"));
     pagination(doc);
+    catalog_pages(site);
 }
 
 fn pagination(doc: &Value) {
@@ -64,4 +65,34 @@ fn pagination(doc: &Value) {
     assert!(validate.is_valid(&json!(100)));
     assert!(!validate.is_valid(&json!(0)));
     assert!(!validate.is_valid(&json!(101)));
+}
+
+fn catalog_pages(site: &Site) {
+    let question = json_body(site.get("/api/questions?page=2&pageSize=1", &[]));
+    assert_eq!(question["items"], json!([]));
+    assert_eq!(question["total"], 1);
+    assert_eq!(question["page"], 2);
+
+    let exams = json_body(site.get("/api/exams?pageSize=1", &[]));
+    assert_eq!(exams["items"][0]["questionCount"], 1);
+    let query = "/api/essays?institutions=banca-local&years=2026";
+    let essays = json_body(site.get(query, &[]));
+    assert_eq!(essays["total"], 1);
+    assert_eq!(essays["items"][0]["id"], "espaco");
+    assert!(essays["items"][0].get("_institution").is_none());
+
+    for query in [
+        "/api/essays?institutions=missing&years=2026",
+        "/api/essays?years=02026",
+    ] {
+        assert_eq!(json_body(site.get(query, &[]))["total"], 0);
+    }
+
+    let library = json_body(site.get("/api/essay-library", &[]));
+    assert_eq!(
+        library["counts"],
+        json!({"models": 1, "prompts": 1, "repertoires": 1})
+    );
+    assert_eq!(library["recentModels"][0]["id"], "trajeto");
+    assert_eq!(library["recentRepertoires"][0]["id"], "mapas");
 }
