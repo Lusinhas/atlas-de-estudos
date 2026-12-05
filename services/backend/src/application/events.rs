@@ -46,8 +46,25 @@ fn unavailable(id: &RequestId) -> web_sys::Response {
 }
 
 #[event(scheduled)]
-async fn scheduled(_: worker::ScheduledEvent, env: Env, _: worker::ScheduleContext) {
-    if crate::features::editor::media::cleanup(&env).await.is_err() {
+async fn scheduled(
+    event: worker::ScheduledEvent,
+    env: Env,
+    _: worker::ScheduleContext,
+) {
+    let failed =
+        if event.cron() == crate::features::account::signin::limits::CLEANUP_CRON {
+            expire_login_counters(&env).await.is_err()
+        } else {
+            crate::features::editor::media::cleanup(&env).await.is_err()
+        };
+
+    if failed {
         Incident::maintenance().emit(&env);
     }
+}
+
+async fn expire_login_counters(env: &Env) -> crate::transport::response::Result<()> {
+    let db = crate::platform::store::Db::open(env)?;
+
+    crate::features::account::signin::limits::cleanup(&db).await
 }

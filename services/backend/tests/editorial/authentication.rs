@@ -53,3 +53,63 @@ fn configured_frontend_origin_controls_requests_on_the_service_host() {
     );
     assert!(origin::check(&prepare(allowed), Some("")).is_err());
 }
+
+#[cfg(not(target_arch = "wasm32"))]
+#[test]
+fn login_window_retains_the_active_budget_and_purges_only_expired_counters() {
+    use crate::features::account::signin::limits::{
+        BUMP, PURGE, WINDOW, actor_key, over_limit,
+    };
+
+    let db = rusqlite::Connection::open_in_memory().unwrap();
+    db.execute_batch(include_str!("../../migrations/0101_operations.sql"))
+        .unwrap();
+    db.execute_batch(include_str!("../../migrations/0114_login_retention.sql"))
+        .unwrap();
+    db.execute_batch("CREATE TABLE fixture_note(value TEXT); INSERT INTO fixture_note VALUES ('preserve');
+        INSERT INTO admin_users(id,username,created_at) VALUES ('editor','synthetic','2026-01-01');")
+        .unwrap();
+
+    let window: i64 = db.query_row(WINDOW, [], |row| row.get(0)).unwrap();
+    let key = actor_key(window, "ip", "192.0.2.1");
+    assert_ne!(key, actor_key(window + 1, "ip", "192.0.2.1"));
+    assert_ne!(key, actor_key(window, "user", "192.0.2.1"));
+
+    db.execute(
+        "INSERT INTO admin_login_limits VALUES ('legacy',?1,10),('expired',?2,7)",
+        [window, window - 1],
+    )
+    .unwrap();
+
+    for count in 11..=13 {
+        let actual: u32 = db
+            .query_row(BUMP, rusqlite::params![key, window, "legacy"], |row| {
+                row.get(0)
+            })
+            .unwrap();
+        assert_eq!(actual, count);
+        assert_eq!(over_limit(u64::from(actual)), count == 13);
+    }
+
+    assert_eq!(db.execute(PURGE, []).unwrap(), 1);
+    let rows: u32 = db
+        .query_row(
+            "SELECT count(*) FROM admin_login_limits WHERE window_start=?",
+            [window],
+            |row| row.get(0),
+        )
+        .unwrap();
+    assert_eq!(rows, 2);
+    assert_eq!(
+        db.query_row("SELECT value FROM fixture_note", [], |row| row
+            .get::<_, String>(0))
+            .unwrap(),
+        "preserve"
+    );
+    assert_eq!(
+        db.query_row("SELECT username FROM admin_users", [], |row| row
+            .get::<_, String>(0))
+            .unwrap(),
+        "synthetic",
+    );
+}

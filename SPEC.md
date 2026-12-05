@@ -39,6 +39,8 @@ Remover um aparelho desfaz seu vínculo no cadastro. Quem conserva a frase de si
 
 A área editorial exige uma sessão válida. Operações de escrita no navegador verificam origem e CSRF. Quando um registro usa revisão editorial, envie a revisão recebida no detalhe para atualizar o registro. Se outra edição já mudou a revisão, a API rejeita a alteração.
 
+O login admite até 12 tentativas por janela de dez minutos, com contadores separados por endereço de rede e nome de usuário. Os identificadores dos contadores mudam a cada janela, e uma tarefa agendada remove os contadores vencidos em lotes, preservando o limite em vigor.
+
 Ao exportar, o plano informa os nomes e a ordem dos volumes. Baixe os volumes a partir desse plano e conserve a ordem na importação. O formato é TAR.GZ. O leitor de importação aceita até 32 MiB descompactados e até 8.192 arquivos por volume. Veja o procedimento operacional para preparar uma instalação ou recuperar dados. [Operação](docs/guides/operations.md)
 
 A mídia registrada no acervo fica disponível pela sua chave em `/api/assets/{key}` assim que o envio ou a importação é concluído, inclusive quando vinculada a um rascunho. A API pública devolve os dados necessários para exibir a mídia e reserva o caminho de origem do arquivo para a transferência editorial autenticada.

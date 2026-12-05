@@ -22,7 +22,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 - [Cargo.toml](../../services/backend/Cargo.toml) — Define a crate `atlas-api`, os alvos dos testes nativos e as dependências de Axum, Workers, D1 e SQLite de teste.
 - [rust-toolchain.toml](../../services/backend/rust-toolchain.toml) — Seleciona a toolchain e os componentes usados para compilar em WebAssembly e verificar o Rust.
 - [rustfmt.toml](../../services/backend/rustfmt.toml) — Define as regras de formatação do código Rust do serviço.
-- [wrangler.jsonc](../../services/backend/wrangler.jsonc) — Configura o Worker do backend, os bindings `DB` e `MEDIA`, o diretório de migrações e a tarefa de limpeza agendada.
+- [wrangler.jsonc](../../services/backend/wrangler.jsonc) — Configura o Worker do backend, os bindings `DB` e `MEDIA`, o diretório de migrações e os cronogramas de limpeza de mídia e de contadores de login.
 
 </details>
 
@@ -44,6 +44,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0111_previews.sql](../../services/backend/migrations/0111_previews.sql) — Gera a prévia de questão com até quatro fragmentos legíveis do enunciado e prioridade para legendas.
   - [0112_indexing.sql](../../services/backend/migrations/0112_indexing.sql) — Restringe a atualização dos índices FTS a alterações nos campos que realmente alimentam a busca.
   - [0113_phases.sql](../../services/backend/migrations/0113_phases.sql) — Unifica o rótulo de fase usado na navegação de questões, preservando os dias do caderno na apresentação.
+  - [0114_login_retention.sql](../../services/backend/migrations/0114_login_retention.sql) — Indexa a janela dos contadores efêmeros para podar registros expirados em lotes.
 
 </details>
 
@@ -53,7 +54,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 - `src/`
   - [lib.rs](../../services/backend/src/lib.rs) — Expõe aplicação, domínios, infraestrutura e transporte, e registra os testes que usam funções internas da crate.
   - `application/`
-    - [events.rs](../../services/backend/src/application/events.rs) — Recebe eventos HTTP, despacha o roteador e executa a coleta agendada de mídia, com registro restrito de falhas.
+    - [events.rs](../../services/backend/src/application/events.rs) — Recebe eventos HTTP, despacha o roteador e executa as limpezas agendadas de mídia e contadores, com registro restrito de falhas.
     - [mod.rs](../../services/backend/src/application/mod.rs) — Conecta os eventos do Worker e disponibiliza o construtor do roteador da aplicação.
     - [routing.rs](../../services/backend/src/application/routing.rs) — Combina roteadores de domínio, estado do Worker, resposta de rota ausente e middleware HTTP.
   - `platform/`
@@ -97,7 +98,8 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [mod.rs](../../services/backend/src/features/account/access/mod.rs) — Valida os cookies de sessão e, em mutações, exige origem válida e o token CSRF vinculado à sessão.
         - [origin.rs](../../services/backend/src/features/account/access/origin.rs) — Compara a origem HTTP com `WEB_ORIGIN` ou com a origem do endereço recebido na operação.
       - `signin/`
-        - [login.rs](../../services/backend/src/features/account/signin/login.rs) — Limita tentativas por ator, verifica o hash da conta e coordena login e troca de senha.
+        - [limits.rs](../../services/backend/src/features/account/signin/limits.rs) — Calcula identificadores por janela, reaproveita tentativas ativas do contador anterior e poda contadores expirados.
+        - [login.rs](../../services/backend/src/features/account/signin/login.rs) — Aplica o limite de tentativas, verifica o hash da conta e coordena login e troca de senha.
         - [mod.rs](../../services/backend/src/features/account/signin/mod.rs) — Declara os módulos de credenciais, login e emissão de cookies usados pelas rotas de conta.
         - [password.rs](../../services/backend/src/features/account/signin/password.rs) — Valida senhas com Argon2 e cria novos hashes com salt aleatório dentro do limite aceito.
         - [session.rs](../../services/backend/src/features/account/signin/session.rs) — Emite sessões com expiração e cookies, e revoga sessões anteriores no lote de troca de senha.
@@ -246,7 +248,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [upgrade.rs](../../services/backend/tests/database/storage/upgrade.rs) — Simula um banco anterior e confere remoção de gatilhos duplicados e preservação das guardas de mídia.
   - `editorial/`
     - [archives.rs](../../services/backend/tests/editorial/archives.rs) — Verifica a ida e volta dos volumes binários, as medidas do TAR e a lista de tabelas transferíveis.
-    - [authentication.rs](../../services/backend/tests/editorial/authentication.rs) — Confere o hash de senha com Argon2 e comparação exata de origem por esquema, host e porta.
+    - [authentication.rs](../../services/backend/tests/editorial/authentication.rs) — Confere o hash Argon2, a origem editorial e a transição e limpeza dos limites temporários de login.
     - [mod.rs](../../services/backend/tests/editorial/mod.rs) — Reúne testes que acessam internamente transferência, autenticação, documentos e sincronização.
     - [records.rs](../../services/backend/tests/editorial/records.rs) — Testa edição de documentos persistidos e rejeição de tipos ou vínculos inválidos.
     - [sync.rs](../../services/backend/tests/editorial/sync.rs) — Testa equivalência de reenvios cifrados, avanço de revisão e retomada de registros pelo cursor.
