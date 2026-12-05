@@ -66,8 +66,13 @@ function measure(rail: Element) {
       range.selectNodeContents(node);
       const [line, extra] = range.getClientRects();
 
-      return !!line && !extra && line.width > 0 &&
-        line.left >= box.left - 1 && line.right <= box.right + 1;
+      return (
+        !!line &&
+        !extra &&
+        line.width > 0 &&
+        line.left >= box.left - 1 &&
+        line.right <= box.right + 1
+      );
     });
   });
 
