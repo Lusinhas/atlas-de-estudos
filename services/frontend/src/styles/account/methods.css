@@ -77,12 +77,12 @@
 }
 @media (max-width: 560px) {
   .account-section {
-    flex-wrap: wrap;
-  }
-  .account-section > div {
-    flex: 1;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
   }
   .account-section .account-status {
+    grid-column: 2;
+    justify-self: start;
     margin-inline-start: 0;
   }
   .account-method {

@@ -119,9 +119,17 @@
   text-underline-offset: 0.2em;
 }
 @media (max-width: 480px) {
-  .account-profile,
-  .account-password > summary {
+  .account-profile {
     flex-wrap: wrap;
+  }
+  .account-password > summary {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+  }
+  .account-summary-action {
+    grid-column: 2;
+    justify-self: start;
   }
   .account-profile > a,
   .account-summary-action {
