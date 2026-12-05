@@ -33,7 +33,7 @@ Com os dois endereços abertos sobre acervos equivalentes, execute na raiz:
 bun tests/visual/index.ts http://127.0.0.1:8800 http://127.0.0.1:8787 inicio curso
 ```
 
-Omitir os nomes no final percorre todas as páginas cadastradas na suíte. O comparador abre cada tela em 1440 × 900 e 390 × 844. Ele espera as fontes e as imagens visíveis e captura a janela com movimento reduzido. As imagens de referência, a página candidata, os mapas de diferença e o relatório JSON ficam em `.atlas/visual`. O relatório separa pixels alterados de diferenças maiores que 16 níveis em algum canal de cor. Ele registra ainda o status HTTP, os títulos, os erros de execução e o transbordamento horizontal.
+Omitir os nomes no final percorre todas as páginas cadastradas na suíte. O comparador abre cada tela em 1440 × 900 e 390 × 844. Ele espera as fontes e as imagens visíveis e captura a janela com movimento reduzido. As imagens de referência, a página candidata, os mapas de diferença e o relatório JSON ficam em `.atlas/visual`. O relatório separa pixels alterados de diferenças maiores que 16 níveis em algum canal de cor. Ele registra ainda o status HTTP, os títulos, os erros de execução, as imagens visíveis decodificadas e o transbordamento horizontal.
 
 O tamanho e o conteúdo dos catálogos afetam a comparação. Confira também a abertura e o fechamento dos painéis, a navegação por teclado e a leitura após desligar a rede. Esses comportamentos podem mudar mesmo com uma imagem estática idêntica.
 

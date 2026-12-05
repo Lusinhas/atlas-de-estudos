@@ -1,0 +1,65 @@
+# Arquitetura do Atlas
+
+O estudante entra em um único domínio. O Worker do frontend entrega HTML com os títulos, os textos e os links da página. O navegador hidrata a interface para registrar respostas, abrir o caderno e editar materiais. O frontend consulta o Worker Rust por um binding de serviço. As duas aplicações usam o mesmo caminho público `/api/`.
+
+```text
+Navegador ── HTTPS ── Frontend ── binding API ── Backend Rust / Axum
+    │                   │                              ├── DB   · Cloudflare D1
+    │                   └── assets, fontes e arte      └── MEDIA · Cloudflare R2
+    ├── IndexedDB · caderno e leituras
+    └── Service Worker · leitor sem rede
+```
+
+## Onde fazer uma mudança
+
+| Necessidade | Código responsável |
+| --- | --- |
+| Navegação, página inicial, busca ou painel editorial | [Frontend](services/frontend/src) |
+| Markdown, matemática ou componentes compartilhados | [Apresentação](packages/view/src) |
+| Curso, leitura, exercícios e treino | [Estudo](packages/study/src) |
+| Provas, questões, correção e redação | [Prática](packages/practice/src) |
+| Anotações, revisão, leituras sem rede e aparelhos | [Caderno](packages/notebook/src) |
+| Consultas públicas e validação das respostas de simulado | [Funcionalidades do backend](services/backend/src/features) |
+| HTTP, persistência e respostas de erro | [Infraestrutura do backend](services/backend/src/platform) |
+| Sessões editoriais, importação, arquivos e sincronização | [Operações privadas](packages/private/src) |
+| Desenvolvimento local e publicação dos Workers | [Comandos do Bun](scripts) |
+
+## Interface HTTP
+
+As URLs de estudo e os textos seguem em português. A API usa nomes e chaves JSON em inglês. Os filtros aceitos dependem do recurso. Listagens paginadas devolvem `items`, `page`, `pageSize` e `total`. A camada HTTP identifica as requisições com o cabeçalho `X-Request-Id`.
+
+| Operação | Contrato |
+| --- | --- |
+| Consultar o catálogo ou pesquisar | `GET /api/catalog`, `GET /api/search?search=frações` |
+| Ler uma aula por endereço ou consultar um curso | `GET /api/lessons/{course}/{slug}`, `GET /api/courses/{slug}` |
+| Encontrar questões de uma banca | `GET /api/questions?institutions=fuvest&pageSize=10` |
+| Gerar um simulado e enviar as escolhas | `GET /api/simulations?count=10`, `POST /api/simulations` |
+| Entrar no painel e consultar a sessão | `POST /api/admin/login`, `GET /api/admin/me` |
+| Planejar a exportação e importar um volume | `GET /api/admin/export/plan`, `POST /api/admin/import` |
+| Enviar registros cifrados e receber atualizações | `POST /api/sync/push`, `GET /api/sync/pull` |
+
+O sorteio entrega o identificador e a revisão de cada questão. Na correção, cada item de `answers` traz `id`, `revision` e `choice`. Uma questão modificada após o sorteio recebe um estado próprio. As aferições de aula usam outro contrato e vinculam as respostas à versão da atividade.
+
+## Dados e acesso
+
+O D1 guarda o acervo, as relações entre provas e questões, as contas editoriais e os registros cifrados de sincronização. O R2 guarda os bytes dos arquivos de mídia. As migrações usam as tabelas e os identificadores persistidos para abrir um acervo existente. A instalação local começa vazia. Os dados pequenos de integração são criados pela suíte em armazenamento temporário.
+
+A conta editorial usa um hash de senha e uma sessão com expiração. As gravações autenticadas no navegador passam pela verificação de origem e de CSRF. As revisões permitem rejeitar alterações concorrentes no mesmo registro. O editor pode baixar um plano de exportação e os volumes que o compõem. Para importar em outra instalação, conserve a ordem dos volumes indicada no plano.
+
+O navegador guarda o caderno no IndexedDB da origem. A frase de sincronização permite derivar a chave AES-GCM e a credencial de acesso ao cofre. Uma tela pode revelar a frase ao titular. Guarde-a em lugar privado. O leitor sem rede usa um Service Worker restrito ao seu caminho e armazena os recursos de leitura no aparelho.
+
+## Verificação e limites
+
+Os testes executam uma instalação local com Workers, D1 e R2 e abrem o frontend em Chromium. O comparador visual usa duas origens e registra a imagem de cada janela junto com o estado HTTP, as imagens carregadas e os erros do navegador. Mudanças no acervo, na largura da janela ou na preferência de movimento alteram o resultado. A evidência de uma execução vale para os dados, páginas e estados verificados.
+
+[Comandos e método de comparação](docs/verification.md) · [Publicação e recuperação](docs/operations.md)
+
+## Referências de implementação
+
+| Referência | Decisão relacionada |
+| --- | --- |
+| [Axum, mantido pelo projeto Tokio](https://github.com/tokio-rs/axum) | Rotas por domínio e estado da aplicação nas fronteiras HTTP. |
+| [Workers Rust SDK da Cloudflare](https://github.com/cloudflare/workers-rs) | Execução da API em WebAssembly e acesso aos bindings D1 e R2. |
+| [Cloudflare Service Bindings](https://developers.cloudflare.com/workers/runtime-apis/bindings/service-bindings/) | Comunicação interna entre o frontend e o backend. |
+| [React DOM Server](https://react.dev/reference/react-dom/server) | HTML inicial com conteúdo antes da hidratação. |
+| [web.dev sobre movimento reduzido](https://web.dev/articles/prefers-reduced-motion) | Respeito à preferência de movimento do sistema. |
