@@ -41,6 +41,7 @@
 .st-modes {
   position: relative;
   isolation: isolate;
+  min-width: 0;
 }
 .st-modes a {
   position: relative;
@@ -55,6 +56,7 @@
   position: absolute;
   border-radius: 7px;
   background: #28498e;
+  box-shadow: 0 2px 0 #192f61;
   width: var(--ink-width, 0);
   height: var(--ink-height, 0);
   top: 0;
@@ -62,10 +64,12 @@
   transform: translate(var(--ink-left, 0), var(--ink-top, 0));
   transition:
     transform 200ms ease,
-    width 200ms ease;
+    width 200ms ease,
+    height 200ms ease;
 }
 .st-modes[style] a[aria-current] {
   background: transparent;
+  box-shadow: none;
 }
 @media (prefers-reduced-motion: reduce) {
   .st-modes::before {
@@ -75,6 +79,23 @@
 @media (max-width: 1010px) {
   .st-tabs {
     flex-wrap: wrap;
+    justify-content: center;
+  }
+  .st-tabs > .st-modes {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .st-modes a {
+    min-width: 0;
+    text-align: center;
+    white-space: normal;
+  }
+}
+@media (max-width: 840px) {
+  .st-tabs > .st-modes {
+    display: grid;
+    flex-basis: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (max-width: 720px) {
@@ -85,14 +106,8 @@
   .st-tabs > div {
     flex-wrap: wrap;
   }
-  .st-tabs a {
-    padding: 8px;
-  }
-  .st-tabs > div:first-child {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .st-tabs a {
+  .st-modes a {
+    padding: 8px 4px;
     font-size: 13.76px;
   }
 }

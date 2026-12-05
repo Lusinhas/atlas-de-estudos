@@ -40,8 +40,12 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
   await page.goto(routes.exemplos);
   const summary = page.getByText("Ver resolução e resposta", { exact: true });
   await summary.click();
-  await expect(page.getByText("Multiplique pela escala.", { exact: true })).toBeVisible();
-  const answer = page.locator(".st-answer").filter({ has: page.getByRole("heading", { name: "Resposta" }) });
+  await expect(
+    page.getByText("Multiplique pela escala.", { exact: true }),
+  ).toBeVisible();
+  const answer = page
+    .locator(".st-answer")
+    .filter({ has: page.getByRole("heading", { name: "Resposta" }) });
   await expect(answer.getByText("Dez metros.", { exact: true })).toBeVisible();
   await page.getByText("Recolher resolução", { exact: true }).click();
   await expect(answer).not.toBeVisible();
@@ -71,4 +75,42 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
   await page.reload();
   await notes.click();
   await expect(draft).toHaveValue("Rever a razão entre centímetros e metros.");
+});
+
+test("as abas se realinham ao trocar o modo e reduzir a largura", async ({ page }) => {
+  await page.goto(routes.exemplos);
+  const tabs = page.getByRole("navigation", { name: "Abas da aula" });
+
+  for (const width of [1440, 900, 780, 390, 320]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.evaluate(() => document.fonts.ready);
+    await tabs.getByRole("link", { name: "Teoria", exact: true }).click();
+    await tabs.getByRole("link", { name: "Exemplos resolvidos", exact: true }).click();
+    await expect
+      .poll(() =>
+        tabs.evaluate((nav) => {
+          const modes = nav.querySelector(".st-modes");
+          const active = nav.querySelector("[data-mode=exemplos][aria-current=page]");
+
+          if (!modes || !active) {
+            return false;
+          }
+
+          const rail = modes.getBoundingClientRect();
+          const tab = active.getBoundingClientRect();
+          const highlight = getComputedStyle(modes, "::before");
+          const offset = new DOMMatrix(highlight.transform);
+
+          return (
+            nav.scrollWidth <= nav.clientWidth + 1 &&
+            modes.scrollWidth <= modes.clientWidth + 1 &&
+            Math.abs(rail.left + offset.e - tab.left) < 0.5 &&
+            Math.abs(rail.top + offset.f - tab.top) < 0.5 &&
+            Math.abs(Number.parseFloat(highlight.width) - tab.width) < 0.5 &&
+            Math.abs(Number.parseFloat(highlight.height) - tab.height) < 0.5
+          );
+        }),
+      )
+      .toBe(true);
+  }
 });

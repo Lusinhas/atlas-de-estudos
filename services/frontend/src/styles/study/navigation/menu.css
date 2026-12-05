@@ -100,7 +100,8 @@
   .st-options {
     padding-top: 8px;
     border-top: 1px solid #d0ddec;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 12px;
   }
 }
 .st-options button[aria-pressed="true"] {

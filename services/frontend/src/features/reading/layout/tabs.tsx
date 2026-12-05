@@ -37,14 +37,19 @@ export function Tabs(p: Props) {
     }
 
     const measure = () => {
-      container.style.setProperty("--ink-left", `${current.offsetLeft}px`);
-      container.style.setProperty("--ink-top", `${current.offsetTop}px`);
-      container.style.setProperty("--ink-width", `${current.offsetWidth}px`);
-      container.style.setProperty("--ink-height", `${current.offsetHeight}px`);
+      const railBox = container.getBoundingClientRect();
+      const tab = current.getBoundingClientRect();
+
+      container.style.setProperty("--ink-left", `${tab.left - railBox.left}px`);
+      container.style.setProperty("--ink-top", `${tab.top - railBox.top}px`);
+      container.style.setProperty("--ink-width", `${tab.width}px`);
+      container.style.setProperty("--ink-height", `${tab.height}px`);
     };
     const observation = new ResizeObserver(measure);
-    observation.observe(container);
-    observation.observe(current);
+    for (const element of [container, ...container.children]) {
+      observation.observe(element);
+    }
+
     measure();
 
     return () => observation.disconnect();

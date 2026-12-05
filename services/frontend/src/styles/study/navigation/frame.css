@@ -11,8 +11,9 @@
   min-width: 0;
 }
 .st-pages {
+  --reader-content-gap: 16px;
   display: grid;
-  gap: 16px;
+  gap: var(--reader-content-gap);
   margin-top: 16px;
 }
 .st-pages > button {
@@ -131,8 +132,18 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 12px 10.4px;
-  margin-top: 16px;
+  --lesson-divider-space: clamp(28px, 3vw, 32px);
+  position: relative;
+  margin-block-start: calc(var(--lesson-divider-space) - var(--reader-content-gap));
   padding-bottom: 2px;
+}
+.st-lessonactions::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  inset-block-start: calc(var(--lesson-divider-space) / -2);
+  border-block-start: 1px solid #c0cde0;
+  pointer-events: none;
 }
 .st-study .st-lessonactions .st-btn {
   min-height: 46px;
@@ -153,9 +164,6 @@
   flex-basis: 100%;
 }
 @media (max-width: 720px) {
-  .st-lessonactions {
-    margin-top: 12px;
-  }
   .st-lessonactions .st-btn {
     width: 100%;
   }
