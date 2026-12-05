@@ -200,6 +200,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
       - [admin.test.ts](../../tests/suites/platform/release/admin.test.ts) — Verifica credenciais independentes, arquivo privado e preservação de cadastros existentes ao aplicar o plano inicial.
       - [database.ts](../../tests/suites/platform/release/database.ts) — Aplica em memória as migrações utilizadas para conferir o provisionamento das identidades.
+      - [identity.test.ts](../../tests/suites/platform/release/identity.test.ts) — Exercita a criação concorrente da chave local, permissões do arquivo e validação do remetente autorizado.
       - [workers.test.ts](../../tests/suites/platform/release/workers.test.ts) — Testa os parâmetros de migração e publicação, a ordem dos Workers, as opções de monitoramento e a limpeza da configuração temporária.
     - **structure/**
 

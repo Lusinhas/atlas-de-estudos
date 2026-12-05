@@ -6,10 +6,10 @@ O workflow **Atlas** roda nas pull requests. Em um push na `master`, o workflow 
 
 | Etapa | O que precisa passar |
 | --- | --- |
-| Código e dependências | Validação dos workflows com actionlint, estrutura e espaçamento, rustfmt, Clippy nativo e WebAssembly, Biome, TypeScript, comparação de origem, auditorias de Cargo e dos três lockfiles Bun. |
+| Código e dependências | Validação dos workflows com actionlint, estrutura e espaçamento, rustfmt, Clippy nativo e WebAssembly, Biome, TypeScript, comparação de origem, auditorias de Cargo e dos quatro lockfiles Bun (backend, frontend, scripts e testes). |
 | Compilação dos testes da API | Nextest compila e arquiva os executáveis das suítes Rust descobertas pelo Cargo. O Cargo também executa os testes de documentação. |
 | Compilação dos Workers | Compila o backend WebAssembly em release, prepara o frontend e guarda os arquivos dos dois Workers. |
-| Contratos da API e testes Bun | Executa os binários Rust já compilados contra os Workers com D1 e R2 locais, os testes do frontend e os dos comandos de publicação. |
+| Contratos da API e testes Bun | Executa os binários Rust já compilados, os testes do frontend e da publicação, e recupera um acervo em outro banco D1 e bucket R2 locais. |
 | Navegador no computador e Navegador no celular | Cada runner percorre a suíte Playwright completa de um dispositivo. As duas execuções rodam em paralelo e ambas precisam passar. Um teste Playwright marcado com `.only` faz o CI falhar. |
 | Comparação com produção | Abre o Atlas publicado e o frontend desta revisão com o mesmo acervo público. Confere conteúdo, aparência, posição horizontal e semântica das regiões selecionadas em duas larguras de tela. |
 | Pacotes de produção | Exige o sucesso de todas as etapas, baixa os mesmos Workers em um runner limpo e executa `wrangler deploy --dry-run` para o backend e o frontend. |
@@ -40,6 +40,7 @@ O primeiro comando prepara o Chromium do Playwright. Em Linux sem as bibliotecas
 | Testar a API via HTTP em Rust e a interface em Chromium após compilar | `make test-http`, `make test-browser` |
 | Conferir a sintaxe e as expressões do GitHub Actions | `make check-workflows`, com actionlint instalado |
 | Testar a ordem de publicação, os bindings e a interrupção após falha | `make test-operations` |
+| Exportar, restaurar e verificar um acervo de teste em dois ambientes locais | `make test-recovery` |
 | Testar só um dispositivo | `bun run --cwd tests browser --project=celular` ou `--project=computador` |
 | Consultar avisos das dependências | `make audit`, com cargo-audit instalado |
 
@@ -58,7 +59,7 @@ make chromium
 make parity PARITY_BASE=origin/master
 ```
 
-O Chromium abre o frontend compilado localmente e a versão publicada em `atlas.lucinhas.workers.dev`. Ambos consultam o acervo público da mesma instalação. O roteiro percorre cada página selecionada em 1440 × 900 e 390 × 844, espera o carregamento das fontes e usa a preferência por movimento reduzido. Os fluxos que gravam dados, como entrar no painel e sincronizar um caderno, são exercitados por `make test` com serviços locais.
+O Chromium abre o frontend compilado localmente e a versão publicada em `atlas.lucinhas.workers.dev`. Ambos consultam o acervo público da mesma instalação. A referência precisa permitir consulta anônima para esse comparador. Para uma instalação restrita, use as suítes locais para verificar comportamento autenticado e a sonda opcional para verificar disponibilidade publicada. O roteiro percorre cada página selecionada em 1440 × 900 e 390 × 844, espera o carregamento das fontes e usa a preferência por movimento reduzido. Os fluxos que gravam dados, como entrar no painel e sincronizar um caderno, são exercitados por `make test` com serviços locais.
 
 A base de comparação indica quais arquivos mudaram. O roteiro sempre verifica regiões protegidas, como a navegação para aulas, as etapas de curso e o texto de um capítulo. Ele também verifica as regiões cadastradas dos componentes que a mudança preserva. Além das rotas fixas, a verificação consulta o catálogo para escolher cursos e aulas de Linguagens, Ciências Humanas e Ciências da Natureza, cadernos de bancas diferentes, questões e propostas de redação. Confere trechos do material nas duas páginas, o que permite identificar uma aula errada mesmo que o layout seja igual. Para executar **todo o inventário**, inclusive as regiões de componentes modificados, use `make parity` sem indicar uma base.
 

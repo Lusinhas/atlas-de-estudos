@@ -19,7 +19,8 @@ export WRANGLER_SEND_METRICS := false
 
 .PHONY: help install install-bun install-worker setup build build-frontend build-backend dev serve admin admin-plan migrate \
         check check-tree check-space check-docs check-origin check-rust check-ts check-workflows test test-unit \
-        test-http test-browser test-frontend test-operations chromium visual parity audit plan deploy migrate-remote alerts alerts-plan
+        test-http test-browser test-frontend test-operations test-recovery chromium visual parity probe \
+        audit plan deploy migrate-remote alerts alerts-plan
 
 help: ## Listar todos os comandos disponíveis.
 	@awk -F ' ## ' '/^[a-z][a-z-]*:/ { sub(/:.*/, "", $$1); printf "  make %-16s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
@@ -28,6 +29,7 @@ install: install-bun install-worker ## Instalar as dependências do Bun e as fer
 
 install-bun: ## Instalar as dependências JavaScript dos serviços, scripts e testes.
 	$(INSTALL) --cwd $(WEB) --frozen-lockfile
+	$(INSTALL) --cwd $(API) --frozen-lockfile
 	$(INSTALL) --cwd scripts --frozen-lockfile
 	$(INSTALL) --cwd tests --frozen-lockfile
 
@@ -90,7 +92,7 @@ check-workflows: ## Validar os workflows do GitHub Actions com actionlint.
 
 test: build ## Compilar e rodar as suítes de backend, frontend e navegador.
 	$(CARGO_JOBSERVER)cd $(API) && cargo test --locked
-	$(MAKE) test-frontend test-operations test-browser
+	$(MAKE) PREBUILT=1 test-frontend test-operations test-recovery test-browser
 
 test-unit: test-frontend ## Testar domínio, migrações e componentes com Rust e Bun.
 	$(CARGO_JOBSERVER)cd $(API) && cargo test --locked --lib --test catalog --test database
@@ -99,7 +101,11 @@ test-frontend: ## Rodar os testes do frontend com Bun.
 	cd $(WEB) && $(BUN) test ./tests
 
 test-operations: ## Conferir a publicação e a recuperação de erros do Wrangler.
-	$(BUN) test --path-ignore-patterns='**/*.spec.ts' ./tests/suites
+	$(BUN) test --path-ignore-patterns='**/*.spec.ts' \
+		--path-ignore-patterns='**/recovery/*.test.ts' ./tests/suites
+
+test-recovery: ## Recuperar um acervo de teste em outro D1 e R2 locais.
+	cd tests && $(BUN) test ./suites/platform/recovery
 
 test-http: ## Testar os contratos HTTP contra os Workers compilados.
 	$(CARGO_JOBSERVER)cd $(API) && cargo test --locked --test http
@@ -117,16 +123,20 @@ visual: ## Comparar as telas de duas instâncias do Atlas.
 audit: ## Consultar os avisos de segurança das dependências.
 	$(CARGO_JOBSERVER)cd $(API) && cargo audit
 	$(BUN) audit --cwd $(WEB)
+	$(BUN) audit --cwd $(API)
 	$(BUN) audit --cwd scripts
 	$(BUN) audit --cwd tests
 
 ifneq ($(PREBUILT),1)
-plan deploy: build
+plan deploy test-recovery: build
 parity: build-frontend
 endif
 
 parity: ## Comparar no Chromium as regiões públicas inalteradas com a produção.
 	$(BUN) tests/suites/appearance/parity/index.ts
+
+probe: ## Conferir uma aula e o caderno em um navegador temporário.
+	$(BUN) tests/suites/platform/probe/index.ts
 
 plan: ## Simular a publicação dos dois Workers.
 	$(BUN) scripts/index.ts plan

@@ -38,3 +38,30 @@ As consultas retornam uma contagem agregada. O aviso pode trazer nome do monitor
 Rode `make test-operations` para conferir configuração, colisões e respostas da API com transporte simulado. `make test` acrescenta os contratos locais dos Workers e os fluxos de uso no navegador. O deploy não chama `make alerts`. O token de notificações e a URL do destinatário ficam fora dos bundles dos Workers.
 
 [Verificações do projeto](verification.md) · [Índice dos guias](README.md)
+
+## Conferir se um estudante consegue ler e anotar
+
+O endpoint de saúde verifica o acesso do backend ao D1 e a configuração do binding de mídia. Uma aula pode responder com HTTP 200 e ainda ter um leitor que falha ao abrir ou um botão que perdeu a capacidade de salvar. A sonda verifica esses dois comportamentos com o Chromium e funciona com os registros dos Workers desligados.
+
+Para conferir uma instalação com pelo menos uma aula publicada, execute a partir da raiz. Substitua a origem pelo endereço do seu Atlas, sem caminho, consulta nem credenciais.
+
+```sh
+make chromium
+ATLAS_PROBE_ORIGIN=https://estudos.example.org make probe
+```
+
+O Chromium abre a biblioteca, escolhe um curso e uma aula, grava uma anotação de teste e a procura depois de recarregar o caderno. A anotação fica no perfil temporário, que é descartado no fim. A sonda usa a rota da sessão para identificar se a instalação aceita acesso anônimo. Uma instalação anterior à política de contas continua sendo consultada pelo fluxo público.
+
+Em uma instalação restrita, use uma conta de teste dedicada com papel `student`, sem segundo fator e com e-mail confirmado quando exigido. Configure `ATLAS_PROBE_EMAIL` e `ATLAS_PROBE_PASSWORD` no `.env` local ou no ambiente do comando. A sonda confere o papel e a ausência de uma etapa pendente antes de abrir uma aula. O login e a saída ocorrem na mesma origem. O cookie fica em memória e as etapas do navegador só acessam os métodos e endereços de leitura permitidos.
+
+| Resultado | Código de saída | Interpretação |
+| --- | --- | --- |
+| `ok` | 0 | A aula e a anotação passaram. |
+| `disabled` | 0 | A origem da sonda está vazia. |
+| `restricted` | 1 | A instalação exige login e as credenciais opcionais estão ausentes. |
+| `failed` | 1 | Uma etapa ou a preparação falhou. Confira `lesson` e `notebook` para identificar a etapa. |
+| `configuration` | 2 | A origem é inválida, só uma credencial foi fornecida, a conta foi recusada ou exige segundo fator. |
+
+Uma aula publicada é necessária para a verificação. Em um teste manual no próprio computador, use uma origem de loopback como `http://127.0.0.1:8787`. No CI, a origem precisa ser HTTPS.
+
+**Para agendar pelo GitHub**, crie a variável de repositório `ATLAS_PROBE_ORIGIN` em **Settings → Secrets and variables → Actions → Variables**. Se o acervo for restrito, cadastre `ATLAS_PROBE_EMAIL` e `ATLAS_PROBE_PASSWORD` separadamente em **Secrets**, usando apenas a conta de teste. Em **Actions → Disponibilidade do Atlas**, use **Run workflow** para conferir a primeira execução. O GitHub agenda a sonda uma vez por hora. Remova a variável de origem para desligar o agendamento. O resultado inclui apenas o estado das etapas, sem endereço, credenciais ou capturas do navegador. [Workflow de disponibilidade](../../.github/workflows/monitor.yml)

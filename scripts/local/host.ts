@@ -2,6 +2,7 @@ import { join } from "node:path";
 
 import { convertV4MiniflareOptions, Miniflare } from "miniflare";
 
+import { localKey } from "../identity";
 import { location } from "./config";
 import { worker } from "./service";
 
@@ -23,6 +24,11 @@ export async function startLocal() {
     run_worker_first: true,
     routerConfig: { has_user_worker: true, invoke_user_worker_ahead_of_assets: true },
     assetConfig: { html_handling: files.html_handling ?? "auto-trailing-slash" },
+  };
+  back.options.bindings = {
+    ...back.options.bindings,
+    ATLAS_STUDENT_MFA_KEY: await localKey(state),
+    ATLAS_STUDENT_LOCAL: "1",
   };
   back.options.d1Databases = { DB: database.database_id || database.database_name };
   back.options.r2Buckets = { MEDIA: Bun.env.ATLAS_LOCAL_BUCKET || bucket.bucket_name };

@@ -9,6 +9,7 @@ O Worker público atende o domínio do Atlas. Seu binding `API` chama o backend.
 | `ATLAS_D1_ID` | Identificador do D1. Também aceita `D1_DATABASE_ID`. |
 | `ATLAS_R2_BUCKET` | Nome do bucket. Também aceita `R2_BUCKET`. |
 | `WEB_DOMAIN` | Domínio HTTPS do frontend para as verificações de origem. |
+| `STUDENT_EMAIL_FROM` | Remetente opcional autorizado no Cloudflare Email Service para as confirmações. |
 
 Para seguir o processo do início ao fim, use o guia ilustrado por comandos e pelos nomes das telas da Cloudflare e do GitHub. [Publicação passo a passo](deployment.md)
 
@@ -21,7 +22,7 @@ Configure o ambiente **production** em *Settings → Environments* do repositór
 | Em `production` | O que cadastrar |
 | --- | --- |
 | Environment secrets | `CLOUDFLARE_API_TOKEN` com acesso para publicar os Workers e aplicar as migrações no D1 da instalação |
-| Environment variables | `CLOUDFLARE_ACCOUNT_ID` e as cinco variáveis da tabela acima, com os nomes `ATLAS_*` e `WEB_DOMAIN` |
+| Environment variables | `CLOUDFLARE_ACCOUNT_ID` e os nomes dos Workers, do D1 e do R2, `WEB_DOMAIN` e, se usados, `STUDENT_EMAIL_FROM` e `ATLAS_MONITORING` |
 
 Antes da primeira publicação, confirme que o ID do D1 e o nome do R2 apontam para o acervo existente. Se o ambiente exigir aprovação, o GitHub aguarda a liberação antes de entregar o token ao job. Uma revisão que já saiu da ponta da `master` é recusada antes da migração.
 
@@ -39,18 +40,38 @@ Preencha `.env` com os destinos da sua instalação. O Bun lê esse arquivo ao e
 
 [Modelo de configuração](../../.env.example)
 
-1. Autentique o Wrangler na conta de destino. Anote as versões ativas dos Workers e confirme a janela de recuperação do D1. Preserve uma cópia dos objetos de mídia do R2 correspondente ao catálogo.
+1. Autentique o Wrangler na conta de destino. Anote as versões ativas dos Workers e registre o marcador e a janela de recuperação do D1. Preserve cópias separadas das mídias do R2 e dos arquivos estáticos adicionais da versão anterior.
 2. Aplique as migrações em uma cópia local do banco existente. Abra uma aula, uma prova e uma imagem conhecida nessa cópia. Use o mesmo domínio público ao atualizar a instalação para conservar o acesso ao armazenamento do navegador.
 3. Execute `make plan`. O Wrangler empacota os Workers em modo de simulação. Confira os bindings e os nomes dos recursos.
 4. Com o destino confirmado, `make migrate-remote` aplica o esquema e `make deploy` publica os serviços na ordem backend, frontend. O domínio personalizado aponta para o frontend.
 
 Para habilitar registros de falhas ou receber avisos agregados em um webhook, consulte as opções de monitoramento. [Monitoramento e avisos](monitoring.md)
 
+## Configurar o e-mail e o segundo fator
+
+Para confirmar endereços de e-mail, configure o Cloudflare Email Service para a origem remetente e publique com `STUDENT_EMAIL_FROM`. O Wrangler vincula o serviço de envio apenas ao Worker do backend e limita o remetente ao endereço configurado. No painel de estudantes, habilite a confirmação depois de validar a entrega. [Cloudflare Email Service](https://developers.cloudflare.com/email-service/)
+
+Para permitir TOTP, gere 32 bytes aleatórios em hexadecimal, totalizando 64 caracteres, e salve o valor como segredo `ATLAS_STUDENT_MFA_KEY` no Worker do backend. Use **Settings → Variables and Secrets** no painel da Cloudflare ou a entrada padrão de `wrangler secret put`. Guarde uma cópia privada da chave junto das instruções de recuperação do ambiente. O deploy preserva o segredo configurado no Worker. Ao recuperar um D1 que contém autenticadores TOTP, restaure a chave original. [Segredos do Worker](https://developers.cloudflare.com/workers/configuration/secrets/) · [Configuração de contas](accounts.md)
+
+O ambiente local gera uma chave própria no diretório de estado. Se quiser preservar os autenticadores de uma instalação local ao restaurar esse estado, guarde `student-mfa.key` com as cópias privadas. A primeira conta administrativa é provisionada separadamente da publicação. [Criar o primeiro administrador](deployment.md#8-criar-o-primeiro-administrador)
+
 ## Recuperação
 
 Uma reversão de Worker troca a versão que atende as requisições. Verifique também os agendamentos ativos do backend. A reversão de código mantém as migrações aplicadas e os objetos do bucket. Para restaurar dados, use um ponto de D1 e um conjunto de objetos R2 compatíveis.
 
 [Versões e reversão de Workers](https://developers.cloudflare.com/workers/configuration/versions-and-deployments/rollbacks/) · [Recuperação do D1](https://developers.cloudflare.com/d1/reference/time-travel/) · [Bindings de serviço](https://developers.cloudflare.com/workers/runtime-apis/bindings/service-bindings/)
+
+### Ensaiar a recuperação de um acervo
+
+Após `make install`, execute o ensaio a partir da raiz.
+
+```sh
+make test-recovery
+```
+
+O comando compila os Workers e prepara dois ambientes locais temporários com bancos D1 e buckets R2 distintos. No primeiro há um acervo fictício. O ensaio entra pela API editorial, baixa o plano e seus volumes, importa os arquivos no segundo ambiente e confere os registros, os vínculos e os bytes da mídia por SHA-256. Também abre os materiais restaurados pela API pública. A verificação falha se uma parte do acervo estiver ausente ou se o conteúdo da mídia mudar, mesmo que o tamanho continue igual.
+
+Um resultado positivo demonstra que essa versão consegue recuperar o acervo de teste pelo formato de transferência editorial. Para recuperar uma instalação real, você ainda precisa de cópias correspondentes do seu D1 e do seu R2, inclusive para os dados que ficam fora da exportação editorial. [Preservar e recuperar os dados da instalação](deployment.md)
 
 ## Manter arquivos estáticos entre publicações
 

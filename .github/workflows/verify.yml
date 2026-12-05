@@ -147,6 +147,8 @@ jobs:
             --workspace-remap "$PWD"
       - name: Testar o frontend e os comandos de publicação
         run: make test-frontend test-operations
+      - name: Recuperar um acervo em outro banco e bucket
+        run: make PREBUILT=1 test-recovery
 
   browser:
     name: Navegador no ${{ matrix.device }}
@@ -241,4 +243,5 @@ jobs:
           ATLAS_D1_ID: 41000000-0000-4000-8000-000000000001
           ATLAS_R2_BUCKET: atlas-plan-media
           WEB_DOMAIN: https://atlas.example.org
+          STUDENT_EMAIL_FROM: confirmacao@atlas.example.org
         run: make PREBUILT=1 plan

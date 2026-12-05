@@ -15,6 +15,7 @@ O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute
     - **site/**
       - [action.yml](../../.github/actions/site/action.yml) — Recupera o artefato dos Workers da execução corrente e instala as dependências Bun necessárias para exercitá-lo.
   - **workflows/**
+    - [monitor.yml](../../.github/workflows/monitor.yml) — Quando a instalação habilita a sonda, abre uma aula e verifica a gravação local do caderno em navegador temporário, com conta de teste opcional para acervo restrito.
     - [verify.yml](../../.github/workflows/verify.yml) — Coordena lint, compilação, testes de contratos, Playwright, comparação pública e simulação de publicação. Une os resultados antes de aprovar o pacote.
     - [deploy.yml](../../.github/workflows/deploy.yml) — Em um push na branch principal, verifica o commit, confere se ele ainda é a ponta da branch e publica os pacotes aprovados com os destinos do ambiente de produção.
 
@@ -34,6 +35,10 @@ O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute
     - [account.ts](../../scripts/bootstrap/account.ts) — Valida o endereço, gera credenciais com Argon2id e define as inserções condicionais das contas.
     - [identities.ts](../../scripts/bootstrap/identities.ts) — Prepara identificadores, senhas e parâmetros independentes das identidades administrativa e editorial.
     - [plan.ts](../../scripts/bootstrap/plan.ts) — Grava o SQL condicionado em arquivo privado novo para aplicação manual no D1 de destino.
+  - **identity/**
+    - [index.ts](../../scripts/identity/index.ts) — Expõe a configuração de e-mail de produção e a chave de proteção usada pelo ambiente local.
+    - [key.ts](../../scripts/identity/key.ts) — Cria atomicamente uma chave aleatória no diretório de estado local e a reutiliza nas próximas execuções.
+    - [sender.ts](../../scripts/identity/sender.ts) — Valida o remetente configurado e restringe o binding de envio a esse endereço.
   - **local/**
     - [index.ts](../../scripts/local/index.ts) — Inicia os serviços ou despacha o provisionamento editorial e as migrações conforme o comando local solicitado.
     - [account.ts](../../scripts/local/account.ts) — Aplica a criação inicial das identidades em um lote atômico no D1 local e conduz as migrações desse banco.

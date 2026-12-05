@@ -1,0 +1,35 @@
+name: Disponibilidade do Atlas
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: atlas-monitor
+  cancel-in-progress: false
+
+jobs:
+  study:
+    name: Abrir uma aula e recuperar uma anotação
+    if: vars.ATLAS_PROBE_ORIGIN != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/bun
+      - name: Preparar o Chromium
+        run: |
+          bun run --bun bun install --cwd tests --frozen-lockfile
+          bun run --cwd tests chromium --with-deps --only-shell
+      - name: Conferir a jornada no site configurado
+        env:
+          ATLAS_PROBE_ORIGIN: ${{ vars.ATLAS_PROBE_ORIGIN }}
+          ATLAS_PROBE_EMAIL: ${{ secrets.ATLAS_PROBE_EMAIL }}
+          ATLAS_PROBE_PASSWORD: ${{ secrets.ATLAS_PROBE_PASSWORD }}
+        run: make probe

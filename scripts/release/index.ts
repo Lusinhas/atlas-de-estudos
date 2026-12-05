@@ -1,5 +1,6 @@
 import { unlink } from "node:fs/promises";
 
+import { sender } from "../identity";
 import { wrangler } from "./command";
 import { monitoring } from "./monitoring";
 import { target } from "./options";
@@ -8,6 +9,7 @@ type Operation = "plan" | "deploy" | "migrate-remote";
 
 export async function release(action: Operation, execute = wrangler) {
   const setup = target();
+  const email = sender();
   const { flag, observability } = monitoring();
   const cleanup: string[] = [];
 
@@ -17,8 +19,10 @@ export async function release(action: Operation, execute = wrangler) {
       {
         name: setup.backend,
         keep_vars: true,
+        ...(email.binding && { send_email: [email.binding] }),
         vars: {
           ATLAS_MONITORING: flag,
+          ...(email.address && { STUDENT_EMAIL_FROM: email.address }),
           ...(setup.origin && { WEB_ORIGIN: setup.origin }),
         },
         observability,
