@@ -1,5 +1,6 @@
 import { Database } from "bun:sqlite";
-import { expect, test } from "bun:test";
+import { expect } from "bun:test";
+import { catalogDatabaseTest as test, catalogTest } from "../../inputs/bun";
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { Deployment, migrate } from "../fixtures";
@@ -52,7 +53,7 @@ function fixture(job: Deployment) {
   return { models: join(cwd, "services/api/data/models/item.json"), run, persist };
 }
 
-test("a CLI mantém o SQL publicado quando a próxima geração falha", () => {
+catalogTest("a CLI mantém o SQL publicado quando a próxima geração falha", () => {
   using job = new Deployment();
   const { run, models } = fixture(job);
   const first = run("--file-only");

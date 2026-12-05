@@ -1,6 +1,7 @@
 import { expect, test } from "bun:test";
 import { renderToStaticMarkup } from "react-dom/server";
 
+import { artworkTest } from "../../../../tests/inputs/bun";
 import { courseCover, sectionCover } from "../../src/ui/art";
 import { Art, Page } from "../../src/ui/layout";
 import { renderRoute } from "./index";
@@ -34,9 +35,6 @@ test("public catalogs keep a two-panel mast and their own illustration", async (
     expect(html).toContain(`src="${url}"`);
 
     if (url.startsWith("/")) {
-      const file = new URL(`../../public${url}`, import.meta.url);
-
-      expect(await Bun.file(file).exists()).toBe(true);
       expect(cover?.fallback).toStartWith("https://cdn-icons-png.flaticon.com/512/");
     } else {
       expect(url).toStartWith("https://cdn-icons-png.flaticon.com/512/");
@@ -74,16 +72,31 @@ test("courses keep the intrinsic cover and unknown artwork is omitted", () => {
   );
 });
 
-test("strategies and writing proposals serve distinct transparent local illustrations", async () => {
-  for (const slot of ["strategy", "proposal"]) {
-    const url = sectionCover(slot)?.url;
-    expect(url).toBe(`/art/sections/${slot}.png`);
+artworkTest(
+  "the local catalog illustrations exist and the writing covers are transparent",
+  async () => {
+    for (const [, slot] of catalogs) {
+      const url = sectionCover(slot)?.url;
 
-    const file = Bun.file(new URL(`../../public${url}`, import.meta.url));
-    const header = new Uint8Array(await file.slice(0, 26).arrayBuffer());
-    expect(header[25]).toBe(6);
-  }
+      if (url?.startsWith("/")) {
+        expect(
+          await Bun.file(new URL(`../../public${url}`, import.meta.url)).exists(),
+        ).toBe(true);
+      }
+    }
 
+    for (const slot of ["strategy", "proposal"]) {
+      const url = sectionCover(slot)?.url;
+      expect(url).toBe(`/art/sections/${slot}.png`);
+
+      const file = Bun.file(new URL(`../../public${url}`, import.meta.url));
+      const header = new Uint8Array(await file.slice(0, 26).arrayBuffer());
+      expect(header[25]).toBe(6);
+    }
+  },
+);
+
+test("a writing proposal uses its own cover with the section artwork as fallback", () => {
   const html = renderToStaticMarkup(
     <Art name="section/proposal" cover={{ url: "/api/acervo/midia/capa.webp" }} />,
   );

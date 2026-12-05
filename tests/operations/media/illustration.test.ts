@@ -1,5 +1,6 @@
 import { Database } from "bun:sqlite";
-import { expect, test } from "bun:test";
+import { expect } from "bun:test";
+import { catalogDatabaseTest as test } from "../../inputs/bun";
 import type { ContentBlock } from "@atlas/core";
 import { Deployment, migrate } from "../fixtures";
 

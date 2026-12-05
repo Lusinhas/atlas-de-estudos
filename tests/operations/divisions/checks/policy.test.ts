@@ -1,5 +1,6 @@
 import { Database } from "bun:sqlite";
-import { expect, test } from "bun:test";
+import { expect } from "bun:test";
+import { catalogDatabaseTest as test } from "../../../inputs/bun";
 import { migrate } from "../../fixtures";
 import { dividedSource, seedDivision } from "../fixtures";
 

@@ -1,4 +1,4 @@
-import { test } from "bun:test";
+import { databaseTest as test } from "../../../../tests/inputs/bun";
 
 import { run } from "../harness";
 

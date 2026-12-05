@@ -1,5 +1,6 @@
 import { Database } from "bun:sqlite";
-import { expect, test } from "bun:test";
+import { expect } from "bun:test";
+import { databaseTest as test } from "../../../../tests/inputs/bun";
 import { migrationStatements } from "../runtime/migrations";
 
 test("a migração mantém a chave física original dos assets antigos e do deploy", () => {
