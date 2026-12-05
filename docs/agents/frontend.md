@@ -251,7 +251,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/identity/recovery/index.ts) — Expõe o pedido de link, a redefinição da senha e a leitura local do fragmento.
 - [request.tsx](../../services/frontend/src/features/identity/recovery/request.tsx) — Envia o e-mail informado e apresenta a mesma confirmação para todos os endereços.
-- [reset.tsx](../../services/frontend/src/features/identity/recovery/reset.tsx) — Confirma uma senha nova com o token recebido e devolve o estudante ao login.
+- [challenge.ts](../../services/frontend/src/features/identity/recovery/challenge.ts) — Consulta o método exigido pelo link, obtém a prova correspondente e renova o desafio de passkey quando o estudante tenta novamente.
+- [reset.tsx](../../services/frontend/src/features/identity/recovery/reset.tsx) — Mostra a senha nova e a confirmação por autenticador ou passkey quando necessária e devolve o estudante ao login depois da troca.
 - [token.ts](../../services/frontend/src/features/identity/recovery/token.ts) — Extrai o token localmente e remove o fragmento do histórico visível assim que o formulário carrega.
 
 **[features/identity/controls/](../../services/frontend/src/features/identity/controls/)**
@@ -277,7 +278,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/identity/webauthn/](../../services/frontend/src/features/identity/webauthn/)**
 
-- [index.ts](../../services/frontend/src/features/identity/webauthn/index.ts) — Expõe criação, prova de posse e autenticação de passkeys.
+- [index.ts](../../services/frontend/src/features/identity/webauthn/index.ts) — Expõe criação, prova de posse, autenticação e assinatura de um desafio de recuperação com passkey.
 - [credential.ts](../../services/frontend/src/features/identity/webauthn/credential.ts) — Executa as cerimônias WebAuthn com o autenticador do aparelho e entrega as respostas à API da mesma origem.
 
 </details>

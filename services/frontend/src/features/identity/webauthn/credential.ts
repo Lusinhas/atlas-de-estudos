@@ -28,8 +28,13 @@ export async function enrollPasskey(
   return confirmation.publicKey;
 }
 
+export function assertPasskey(optionsJSON: Assertion, signal: AbortSignal) {
+  requireSupport();
+  return ceremony(signal, () => startAuthentication({ optionsJSON }));
+}
+
 export async function confirmPasskey(optionsJSON: Assertion, signal: AbortSignal) {
-  const credential = await ceremony(signal, () => startAuthentication({ optionsJSON }));
+  const credential = await assertPasskey(optionsJSON, signal);
   await submit("mfa/passkeys/confirm", { credential });
 }
 
@@ -38,9 +43,7 @@ export async function verifyPasskey(signal: AbortSignal) {
   const { publicKey } = await submit<{
     publicKey: PublicKeyCredentialRequestOptionsJSON;
   }>("mfa/login/passkeys/start");
-  const credential = await ceremony(signal, () =>
-    startAuthentication({ optionsJSON: publicKey }),
-  );
+  const credential = await assertPasskey(publicKey, signal);
   await submit("mfa/login/passkeys/finish", { credential });
 }
 
