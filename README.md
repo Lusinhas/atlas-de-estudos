@@ -1,18 +1,40 @@
-# ![Atlas de Estudos](docs/images/cover.webp)
+<h1 align="center">
+  <a href="https://atlas.lucinhas.workers.dev/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/images/cover-dark.webp">
+      <img src="docs/images/cover.webp" alt="Atlas de Estudos" width="100%">
+    </picture>
+  </a>
+</h1>
 
-**[Abrir o Atlas](https://atlas.lucinhas.workers.dev/)** · [Guia de estudo](docs/study.md) · [Instalação local](#rodar-no-seu-computador) · [Toda a documentação](docs/README.md)
+<p align="center">
+  <strong>Aulas, questões comentadas e provas dos vestibulares brasileiros.</strong><br>
+  Resolva um simulado, entenda seus erros e retome a revisão no seu caderno.
+</p>
 
-O Atlas reúne aulas, questões comentadas, provas e propostas de redação dos vestibulares brasileiros. Monte um simulado por banca, descubra por que errou uma questão e leve esse assunto para a próxima revisão.
+<p align="center">
+  <a href="https://atlas.lucinhas.workers.dev/"><strong>Abrir a plataforma</strong></a> ·
+  <a href="docs/study.md">Guia de estudo</a> ·
+  <a href="#rodar-no-seu-computador">Instalação local</a> ·
+  <a href="docs/README.md">Documentação</a>
+</p>
 
-## Seu espaço de estudo
+## Do simulado à revisão
 
-- **Pratique com uma prova.** Escolha a banca, a disciplina e o tempo disponível. A correção mostra seus acertos, as omissões e o tempo gasto em cada questão. [Fazer um simulado](docs/study.md#fazer-um-simulado-por-banca)
-- **Retome o que faltou entender.** Registre a causa de um erro no caderno e procure outra questão do mesmo assunto. [Revisar um erro](docs/study.md#rever-um-erro-e-agendar-revisão)
-- **Leve uma aula com você.** Baixe o texto, cinco questões com resolução e as mídias antes de ficar sem internet. [Preparar uma aula sem rede](docs/study.md#preparar-uma-aula-sem-rede)
+Em **Provas → Explorar simulados**, escolha a banca, a disciplina, o número de questões e a duração. Você pode deixar itens em branco. Ao corrigir, o Atlas mostra os acertos, as omissões e o tempo por questão. Se errar, registre o motivo e volte ao assunto pelo **Caderno de erros**.
+
+<picture>
+  <source media="(max-width: 540px)" srcset="docs/images/simulation-mobile.webp">
+  <img src="docs/images/simulation.webp" alt="Formulário do simulado com filtros de banca e disciplina, dez questões e duração de trinta minutos" width="100%">
+</picture>
+
+[Passo a passo do simulado](docs/study.md#fazer-um-simulado-por-banca) · [Agendar uma revisão](docs/study.md#rever-um-erro-e-agendar-revisão)
+
+**Para estudar sem internet**, baixe uma aula com cinco questões, resoluções e mídias. **Para continuar o caderno em outro aparelho**, conecte os dois navegadores com a frase de sincronização. [Leitura sem rede](docs/study.md#preparar-uma-aula-sem-rede) · [Sincronizar aparelhos](docs/study.md#levar-o-caderno-a-outro-aparelho)
 
 ## Rodar no seu computador
 
-Use **Bun 1.4.5**, **rustup**, **GNU Make** e um compilador C com linker. No Windows, use o WSL. [Instalar Bun](https://bun.com/docs/installation) · [Instalar Rust](https://www.rust-lang.org/tools/install)
+Você precisa de **Bun 1.4.5**, **rustup**, **GNU Make** e um compilador C com linker. No Windows, use o WSL. [Instalar Bun](https://bun.com/docs/installation) · [Instalar Rust](https://www.rust-lang.org/tools/install)
 
 ```sh
 git clone --branch rewrite/rust-api https://github.com/Lusinhas/atlas-de-estudos.git
@@ -21,12 +43,20 @@ make setup
 make dev
 ```
 
-Abra **[127.0.0.1:8787](http://127.0.0.1:8787)**. O primeiro build compila as ferramentas Rust e pode levar alguns minutos.
+Quando o terminal mostrar `Ready on http://127.0.0.1:8787`, abra **[o Atlas local](http://127.0.0.1:8787)**. Para conferir a comunicação entre os dois Workers, execute o comando abaixo em outro terminal.
+
+```sh
+curl -fsS http://127.0.0.1:8787/api/health
+```
+
+Com o D1 acessível e o binding R2 configurado, a resposta traz `"status":"ok"`. O primeiro build pode levar alguns minutos.
 
 > [!TIP]
-> **O acervo local começa vazio.** Em outro terminal, na raiz do projeto, rode `make admin`. Entre no painel com a senha exibida para publicar seu primeiro material ou importar um acervo. [Abrir o painel local](http://127.0.0.1:8787/admin) · [Guia editorial](docs/editorial.md)
+> **O acervo local começa vazio.** Rode `make admin` na raiz do projeto e entre no painel com a senha exibida. Você pode cadastrar seu primeiro material ou importar um acervo do Atlas. [Painel local](http://127.0.0.1:8787/admin) · [Guia editorial](docs/editorial.md)
 
 ## Verificar uma alteração
+
+Prepare o Chromium uma vez. Depois, use os mesmos alvos de verificação e teste do CI.
 
 ```sh
 bun run --cwd tests chromium --only-shell
@@ -34,10 +64,12 @@ make check
 make test
 ```
 
-O primeiro comando prepara o Chromium. As verificações cobrem TypeScript, Biome, Rust e Clippy para WebAssembly. Os testes exercitam a API em D1 e R2 locais e o site em desktop e celular. [Rodar um teste específico](docs/development.md#escolher-e-repetir-uma-verificação)
+`make check` inclui Biome, TypeScript e Clippy para WebAssembly. `make test` compila o site e a API, verifica os contratos HTTP com D1 e R2 e percorre os fluxos de estudo em desktop e celular. [Executar um teste específico](docs/development.md#escolher-e-repetir-uma-verificação)
 
-**Para trabalhar no Atlas**
+## Contribuir com o Atlas
 
-[Arquitetura](SPEC.md) · [Desenvolvimento](docs/development.md) · [API](docs/api.md) · [Armazenamento](docs/storage.md) · [Operação](docs/operations.md)
+- **Conteúdo escolar.** Consulte o fluxo de conferência antes de publicar questões, pistas ou propostas. [Guia editorial](docs/editorial.md)
+- **Código.** Acompanhe uma requisição real da tela do simulado até o Axum e o D1. [Guia de desenvolvimento](docs/development.md) · [Convenções do projeto](AGENTS.md)
+- **Integração e operação.** Consulte os contratos da API, o armazenamento e a sequência de publicação dos Workers. [API](docs/api.md) · [Armazenamento](docs/storage.md) · [Operação](docs/operations.md)
 
 Ilustração da capa por Stickers, no Flaticon. [Créditos de arte e tipografia](services/web/public/art/credits.txt)
