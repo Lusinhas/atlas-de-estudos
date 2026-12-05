@@ -39,11 +39,16 @@ export async function authorize(url: URL, api: Api) {
     return { redirect: destination(url) };
   }
 
-  const landing =
-    path === "/" &&
-    ["entrar", "cadastro", "verificar", "recuperar", "redefinir"].includes(entry ?? "");
+  return { student, landing: accountEntry(url) };
+}
 
-  return { student, landing };
+export function accountEntry(url: URL) {
+  const entry = url.searchParams.get("conta");
+
+  return (
+    url.pathname === "/" &&
+    ["entrar", "cadastro", "verificar", "recuperar", "redefinir"].includes(entry ?? "")
+  );
 }
 
 export function privateRedirect(location: string) {

@@ -1,2 +1,2 @@
 export { credentials, publicRequest } from "./headers";
-export { authorize, privateRedirect } from "./session";
+export { accountEntry, authorize, privateRedirect } from "./session";

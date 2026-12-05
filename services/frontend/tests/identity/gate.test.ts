@@ -122,3 +122,18 @@ test("a sessao de estudante só chega ao catálogo e à API de conta", async () 
     site.requests.every((call) => call.cookie === `atlas_student_session=${id}`),
   ).toBe(true);
 });
+
+test("a capa pública continua disponível quando a sessão não responde", async () => {
+  const origin = "https://atlas.test";
+  const visit = (path: string) =>
+    worker.fetch(new Request(new URL(path, origin)), bindings);
+  const home = await visit("/");
+
+  expect(home.status).toBe(200);
+  const html = await home.text();
+  expect(html).toContain("Seu mundo");
+  expect(html).not.toContain('type="password"');
+
+  expect((await visit("/?conta=entrar")).status).toBe(503);
+  expect((await visit("/aulas")).status).toBe(503);
+});

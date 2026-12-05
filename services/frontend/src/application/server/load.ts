@@ -1,4 +1,4 @@
-import { authorize, privateRedirect } from "~/application/access";
+import { accountEntry, authorize, privateRedirect } from "~/application/access";
 import { pageTitle, route, type Snapshot, UnknownPage } from "~/application/routing";
 import type { WorkerRuntime } from "~/application/worker";
 import { accountScreen, titles } from "~/features/identity/layout/route";
@@ -76,6 +76,13 @@ export async function load(request: Request, runtime: WorkerRuntime) {
       }
     }
   } catch (error) {
+    if (!state.student && url.pathname === "/" && !accountEntry(url)) {
+      state.student = { restricted: true, editorial: false };
+      state.data = { accessRequired: true };
+      state.title = pageTitle(url, 200);
+      return state;
+    }
+
     const code = Number((error as { status?: number })?.status);
 
     if (Number.isInteger(code) && code >= 400 && code < 600) {
