@@ -1,12 +1,25 @@
+import { relative } from "node:path";
+
 import { currentSources } from "../origin/repository";
 import { layout } from "./layout";
 import { separation } from "./spacing";
 
-const independentSuites = new Set([
-  "tests/browser",
-  "tests/release",
-  "tests/structure",
-]);
+const independentSuites = [
+  "features",
+  "appearance/rendering",
+  "appearance/parity/checks",
+  "platform/release",
+  "platform/structure",
+];
+
+function testIndex(path: string) {
+  const scope = relative("tests/src", path);
+
+  return (
+    scope.includes("/") &&
+    !independentSuites.some((suite) => scope === suite || scope.startsWith(`${suite}/`))
+  );
+}
 
 export async function verify(part?: string) {
   const errors: string[] = [];
@@ -15,15 +28,16 @@ export async function verify(part?: string) {
   if (part !== "space") {
     for (const service of ["backend", "frontend"]) {
       layout(`services/${service}/src`, errors);
-      layout(`services/${service}/tests`, errors, false);
+      layout(`services/${service}/tests`, errors, () => false);
     }
 
     layout("services/frontend/scripts", errors);
+    layout("tests/src", errors, testIndex);
 
     const groups = new Set<string>();
 
     for (const { path } of sources) {
-      const group = /^(?:scripts|tests)\/[^/]+(?=\/)/.exec(path)?.[0];
+      const group = /^scripts\/[^/]+(?=\/)/.exec(path)?.[0];
 
       if (group) {
         groups.add(group);
@@ -31,7 +45,7 @@ export async function verify(part?: string) {
     }
 
     for (const group of groups) {
-      layout(group, errors, !independentSuites.has(group));
+      layout(group, errors);
     }
   }
 

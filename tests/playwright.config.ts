@@ -5,9 +5,11 @@ const baseURL = Bun.env.ATLAS_TEST_URL || `http://127.0.0.1:${port}`;
 const executablePath = Bun.env.ATLAS_CHROMIUM;
 
 export default defineConfig({
-  testDir: "browser",
+  testDir: "src",
+  testMatch: "**/*.spec.ts",
   forbidOnly: Boolean(Bun.env.CI),
-  snapshotPathTemplate: "{testDir}/../visual/snapshots/{projectName}/{arg}{ext}",
+  snapshotPathTemplate:
+    "{testDir}/appearance/visual/snapshots/{projectName}/{arg}{ext}",
   updateSnapshots: "none",
   workers: 2,
   use: {
@@ -24,7 +26,7 @@ export default defineConfig({
   webServer: Bun.env.ATLAS_TEST_URL
     ? undefined
     : {
-        command: "bun browser/host/server.ts",
+        command: "bun src/platform/hosting/browser.ts",
         url: `${baseURL}/api/health`,
         timeout: 90_000,
         env: { PORT: port },

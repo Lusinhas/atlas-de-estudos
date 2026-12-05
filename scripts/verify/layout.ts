@@ -5,7 +5,11 @@ const source = /\.(?:rs|ts|tsx|css|sql)$/;
 const indexes = /^(?:index\.(?:ts|tsx)|lib\.rs|mod\.rs)$/;
 const named = /^[a-z]+(?:\.(?:test|spec))?\.(?:rs|ts|tsx|css)$/;
 
-export function layout(path: string, issues: string[], needsIndex = true): boolean {
+export function layout(
+  path: string,
+  issues: string[],
+  needsIndex: (path: string) => boolean = () => true,
+): boolean {
   const entries = readdirSync(path, { withFileTypes: true });
   const modules = entries.filter((entry) => entry.isFile() && source.test(entry.name));
   const code = modules.filter((entry) => !indexes.test(entry.name));
@@ -18,7 +22,7 @@ export function layout(path: string, issues: string[], needsIndex = true): boole
     return false;
   }
 
-  if (needsIndex && !modules.some((entry) => indexes.test(entry.name))) {
+  if (needsIndex(path) && !modules.some((entry) => indexes.test(entry.name))) {
     issues.push(`${path} precisa de uma entrada de módulo.`);
   }
 

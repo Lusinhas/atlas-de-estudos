@@ -11,7 +11,7 @@ impl Fixture {
     pub fn start() -> (Self, Site) {
         let bun = std::env::var_os("BUN").unwrap_or_else(|| "bun".into());
         let child = process::Command::new(bun)
-            .arg("tests/support/http.ts")
+            .arg("tests/src/platform/hosting/http.ts")
             .current_dir("../..")
             .stdin(Stdio::piped())
             .stdout(Stdio::piped())

@@ -3,6 +3,10 @@
     "target": "ES2022",
     "module": "Preserve",
     "moduleResolution": "Bundler",
+    "paths": {
+      "~/*": ["./src/*"],
+      "@scripts/*": ["../scripts/*"]
+    },
     "lib": ["ES2023", "DOM", "DOM.Iterable"],
     "types": ["bun"],
     "strict": true,
@@ -10,5 +14,5 @@
     "skipLibCheck": true,
     "noEmit": true
   },
-  "include": ["./**/*.ts", "../scripts/**/*.ts"]
+  "include": ["src/**/*.ts", "playwright.config.ts", "../scripts/**/*.ts"]
 }

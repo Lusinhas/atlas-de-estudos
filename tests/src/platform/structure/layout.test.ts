@@ -1,0 +1,46 @@
+import { expect, test } from "bun:test";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join } from "node:path";
+import { layout } from "@scripts/verify/layout";
+
+function verify(paths: string[], needsIndex: boolean) {
+  const root = mkdtempSync(join(tmpdir(), "atlas-layout-"));
+
+  try {
+    for (const path of paths) {
+      const file = join(root, path);
+      mkdirSync(dirname(file), { recursive: true });
+      writeFileSync(file, "");
+    }
+
+    const issues: string[] = [];
+    layout(root, issues, () => needsIndex);
+
+    return issues.map((issue) => issue.replace(root, "suite"));
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+}
+
+test("a dispensa de índice não permite misturar cenários e subdiretórios", () => {
+  const issues = verify(["index.ts", "region.ts", "dom/text.ts"], false);
+
+  expect(issues).toEqual(["suite precisa agrupar seus módulos por responsabilidade."]);
+});
+
+test("suítes descobertas pelo executor podem agrupar testes sem índices", () => {
+  expect(verify(["capture/region.spec.ts", "catalog/phase.test.ts"], false)).toEqual(
+    [],
+  );
+  expect(verify(["capture/region.spec.ts"], true)).toEqual([
+    "suite/capture precisa de uma entrada de módulo.",
+    "suite precisa de uma entrada de módulo.",
+  ]);
+});
+
+test("pastas que guardam apenas capturas geradas não contam como módulos", () => {
+  expect(verify(["index.ts", "region.ts", "snapshots/reader/page.png"], true)).toEqual(
+    [],
+  );
+});
