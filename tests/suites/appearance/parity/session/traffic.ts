@@ -27,7 +27,9 @@ export class Traffic {
           (next) => this.access.resource(next, navigation, type) === kind,
         );
       const result =
-        kind === "document" || kind === "json" ? load() : this.cached(url, load);
+        kind === "document" || kind === "json" || kind === "router"
+          ? load()
+          : this.cached(url, load);
       await route.fulfill(await result);
     } catch {
       await route.abort("failed").catch(() => {});

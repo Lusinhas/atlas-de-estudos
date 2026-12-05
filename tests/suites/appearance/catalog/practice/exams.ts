@@ -56,6 +56,7 @@ export async function book(
         name: "banca-selecionada",
         selector: 'main a[aria-current="true"][href="/provas"]',
         expected: label,
+        kind: "institution-link" as const,
       },
       { name: "caderno", selector: `main a[href="${path}"] h3`, expected: printed },
     ],

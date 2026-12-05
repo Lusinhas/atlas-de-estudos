@@ -23,7 +23,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - **frame/**
 
         - [index.ts](../../tests/suites/appearance/capture/frame/index.ts) — Reúne as operações de preparar a região, capturar o recorte e comparar sua estrutura e seus pixels.
-        - [alignment.ts](../../tests/suites/appearance/capture/frame/alignment.ts) — Alinha o documento à grade de pixels durante a captura e verifica a geometria da região antes e depois de restaurá-lo.
+        - [alignment.ts](../../tests/suites/appearance/capture/frame/alignment.ts) — Alinha o documento ou o popover fixo à grade de pixels e verifica a geometria antes e depois da restauração.
         - [pixels.ts](../../tests/suites/appearance/capture/frame/pixels.ts) — Compara as cores dos recortes em PNG e trata a suavização de bordas em coordenadas fracionárias.
         - [region.ts](../../tests/suites/appearance/capture/frame/region.ts) — Localiza uma única região visível, valida seu conteúdo, calcula o retângulo de captura e rejeita imagens vazias ou cortadas.
         - [semantics.ts](../../tests/suites/appearance/capture/frame/semantics.ts) — Compara os papéis de acessibilidade, seus estados, o texto, as dimensões e, quando exigida, a posição horizontal.
@@ -75,9 +75,11 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
         - [capture.spec.ts](../../tests/suites/appearance/parity/checks/capture.spec.ts) — Testa o detector de alterações de texto, estilo e acessibilidade, além da rejeição de regiões ausentes, ambíguas ou vazias.
         - [colors.spec.ts](../../tests/suites/appearance/parity/checks/colors.spec.ts) — Testa cores, bordas suavizadas e deslocamento horizontal com elementos em posições fracionárias e páginas de alturas diferentes.
+        - [states.spec.ts](../../tests/suites/appearance/parity/checks/states.spec.ts) — Compara o sumário aberto, verifica a restauração da geometria e detecta texto alterado dentro do popover.
         - [surface.ts](../../tests/suites/appearance/parity/checks/surface.ts) — Abre páginas locais simuladas com um controle de dimensões conhecidas para os testes do comparador.
       - **run/**
 
+        - [board.ts](../../tests/suites/appearance/parity/run/board.ts) — Confere nome, destino, foco e dimensões da banca selecionada no painel remodelado.
         - [device.ts](../../tests/suites/appearance/parity/run/device.ts) — Abre as sessões de referência e da candidata em uma largura, percorre os casos e identifica os resultados por tela e dispositivo.
         - [index.ts](../../tests/suites/appearance/parity/run/index.ts) — Seleciona a comparação integral ou calcula no Git os arquivos alterados desde a revisão indicada em PARITY_BASE.
         - [page.ts](../../tests/suites/appearance/parity/run/page.ts) — Valida a navegação nas duas sessões, aguarda os controles iniciais e as fontes e compara as regiões da página.
@@ -88,6 +90,13 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [regions.ts](../../tests/suites/appearance/parity/selection/regions.ts) — Define os seletores e os nomes das regiões permanentes e das regiões de conteúdo de cada tela.
         - [selection.test.ts](../../tests/suites/appearance/parity/selection/selection.test.ts) — Confere o inventário de rotas e verifica quais regiões continuam em comparação diante de mudanças em diferentes módulos.
         - [study.ts](../../tests/suites/appearance/parity/selection/study.ts) — Mapeia módulos de biblioteca, curso, leitura e treinamento às páginas que suas alterações podem afetar.
+      - **states/**
+
+        - [index.ts](../../tests/suites/appearance/parity/states/index.ts) — Monta os estados internos fixos e os descobertos no acervo e aguarda cada estado nas duas origens.
+        - [action.ts](../../tests/suites/appearance/parity/states/action.ts) — Executa ações de teclado, ponteiro, formulário, navegação e verificação dos valores.
+        - [catalog.ts](../../tests/suites/appearance/parity/states/catalog.ts) — Abre filtros, etapas, resoluções e comentários de itens públicos.
+        - [platform.ts](../../tests/suites/appearance/parity/states/platform.ts) — Confere as perguntas frequentes, o foco de busca e caderno e o hover da capa.
+        - [reading.ts](../../tests/suites/appearance/parity/states/reading.ts) — Exercita os controles internos de leitura e, em loopback, persiste e reabre uma anotação descartável.
       - **session/**
 
         - [access.ts](../../tests/suites/appearance/parity/session/access.ts) — Decide quais documentos, respostas de API e ativos a sessão pode acessar segundo sua origem, caminho e tipo.

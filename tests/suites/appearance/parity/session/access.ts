@@ -1,5 +1,5 @@
 import { isPublicRead, production } from "~/appearance/hosting/resources/contract";
-import { art, asset, type Kind } from "./assets";
+import { art, asset, type Kind, routerManifest } from "./assets";
 
 const sections = new Set([
   "aulas",
@@ -58,6 +58,23 @@ export class Access {
 
     if (navigation) {
       return this.pages.has(address(url)) ? "document" : undefined;
+    }
+
+    if ((type === "fetch" || type === "xhr") && routerManifest(url, this.pages)) {
+      return "json";
+    }
+
+    if (url.pathname.endsWith(".data") && (type === "fetch" || type === "xhr")) {
+      const page = new URL(url);
+      page.pathname = page.pathname.slice(0, -5);
+      const routes = page.searchParams.get("_routes");
+
+      if (routes && !/^[a-z0-9_,-]{1,180}$/i.test(routes)) {
+        return;
+      }
+
+      page.searchParams.delete("_routes");
+      return this.pages.has(address(page)) ? "router" : undefined;
     }
 
     if (url.pathname.startsWith("/api/")) {

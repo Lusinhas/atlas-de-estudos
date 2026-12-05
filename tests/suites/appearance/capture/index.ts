@@ -12,7 +12,11 @@ export async function compareRegion(
   reference: Locator,
   candidate: Locator,
   prefix: string,
-  options: { horizontal?: boolean; expected?: string } = {},
+  options: {
+    horizontal?: boolean;
+    expected?: string;
+    motion?: "reduce" | "no-preference";
+  } = {},
 ): Promise<Comparison> {
   const files = ["reference", "candidate", "diff"].map(
     (side) => `${prefix}-${side}.png`,
@@ -30,8 +34,8 @@ export async function compareRegion(
   }
 
   const preparation = await pair(
-    prepare(reference, options.expected),
-    prepare(candidate, options.expected),
+    prepare(reference, options.expected, options.motion),
+    prepare(candidate, options.expected, options.motion),
   );
   if ("issues" in preparation) {
     return preparation;

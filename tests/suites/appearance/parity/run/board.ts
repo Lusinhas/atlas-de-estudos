@@ -1,0 +1,104 @@
+import { expect, type Locator, type Page } from "@playwright/test";
+
+export async function compareBoard(
+  reference: Locator,
+  candidate: Page,
+  expected: string | undefined,
+  destination: string,
+) {
+  if (!expected) {
+    return {
+      issues: ["a verificação da banca exige seu nome publicado"],
+      pixels: null,
+    };
+  }
+
+  const checks = await Promise.allSettled([
+    inspectReference(reference, expected, destination),
+    inspectGroup(candidate, expected, destination),
+  ]);
+
+  return {
+    issues: checks.flatMap((check, side) =>
+      check.status === "rejected"
+        ? [`${side ? "candidata" : "referência"}: ${check.reason}`]
+        : [],
+    ),
+    pixels: null,
+  };
+}
+
+async function inspectReference(
+  reference: Locator,
+  expected: string,
+  destination: string,
+) {
+  const page = reference.page();
+  if (await page.getByRole("group", { name: "Instituição", exact: true }).count()) {
+    return inspectGroup(page, expected, destination);
+  }
+
+  if (expected === "Todas") {
+    await expect(reference).toHaveCount(1);
+    await expect(
+      reference.getByRole("heading", { name: "Escolha uma instituição" }),
+    ).toBeVisible();
+    await expect(reference.locator("a[aria-current]")).toHaveCount(0);
+  } else {
+    await inspectLink(reference, expected, "/provas");
+  }
+}
+
+async function inspectGroup(page: Page, expected: string, destination: string) {
+  const group = page.getByRole("group", { name: "Instituição", exact: true });
+  await expect(group).toHaveCount(1);
+  await expect(group.locator('a[aria-current="true"]')).toHaveCount(1);
+  const selected = group.getByRole("link", { name: expected, exact: true });
+  const filtered = new URL(destination, page.url());
+  filtered.searchParams.delete("instituicoes");
+  filtered.searchParams.delete("pagina");
+  const cleared = filtered.pathname + filtered.search;
+  await inspectLink(selected, expected, cleared);
+  await expect(group.getByRole("link", { name: "Todas", exact: true })).toHaveAttribute(
+    "href",
+    cleared,
+  );
+
+  if (expected === "Todas") {
+    await expect(
+      group.locator('a[href^="/provas?instituicoes="]').first(),
+    ).toBeVisible();
+  }
+
+  const dimensions = await selected.evaluate((node) => {
+    const panel = node.closest("fieldset");
+    const wrap = panel?.getBoundingClientRect();
+    const bounds = node.getBoundingClientRect();
+
+    return {
+      width: bounds.width,
+      height: bounds.height,
+      inside:
+        !!wrap &&
+        bounds.left >= wrap.left &&
+        bounds.right <= wrap.right &&
+        bounds.top >= wrap.top &&
+        bounds.bottom <= wrap.bottom &&
+        wrap.left >= 0 &&
+        wrap.right <= innerWidth,
+    };
+  });
+  expect(dimensions.width).toBeGreaterThanOrEqual(44);
+  expect(dimensions.height).toBeGreaterThanOrEqual(44);
+  expect(dimensions.inside).toBe(true);
+}
+
+async function inspectLink(link: Locator, label: string, destination: string) {
+  await expect(link).toHaveCount(1);
+  await expect(link).toBeVisible();
+  await expect(link).toHaveAccessibleName(label);
+  await expect(link).toHaveAttribute("href", destination);
+  await expect(link).toHaveAttribute("aria-current", "true");
+  await link.focus();
+  await expect(link).toBeFocused();
+}

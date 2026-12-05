@@ -7,6 +7,7 @@ const accepts: Record<Kind, string> = {
   style: "text/css",
   font: "*/*",
   json: "application/json",
+  router: "text/x-script",
 };
 
 export type Download = {
@@ -64,6 +65,10 @@ async function download(response: Response, kind: Kind): Promise<Download> {
     if (value) {
       headers[key] = value;
     }
+  }
+
+  if (kind === "router" && headers["content-type"]?.split(";")[0] !== "text/x-script") {
+    throw new Error("O roteador devolveu um tipo de conteúdo inesperado.");
   }
 
   if (kind === "document") {

@@ -2,7 +2,12 @@ import type { screens } from "~/appearance/visual/cases";
 
 export type Screen = keyof typeof screens;
 export type Domain = { screens: Screen[]; source: RegExp; regions?: string[] };
-export type Region = { name: string; selector: string };
+export type Region = {
+  name: string;
+  selector: string;
+  expected?: string;
+  kind?: "institution-link";
+};
 
 const heading = { name: "titulo", selector: "main h1:visible" };
 const introduction = { name: "introducao", selector: "main p:visible >> nth=0" };
@@ -71,7 +76,15 @@ export const content: Partial<Record<Screen, Region[]>> = {
   etapa: [section],
   estrategias: [section, item],
   estrategia: [heading, chapter],
-  provas: [heading, section],
+  provas: [
+    heading,
+    {
+      name: "banca-padrao",
+      selector: 'main section[aria-labelledby="exam-boards"]',
+      expected: "Todas",
+      kind: "institution-link",
+    },
+  ],
   prova: [heading, section],
   questoes: [section, item],
   questao: [heading, section],

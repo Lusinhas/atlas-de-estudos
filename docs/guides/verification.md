@@ -89,11 +89,22 @@ A comparação não usa cookies, login ou segredos da versão publicada. Erros d
 
 No escopo `public-catalog`, a base de comparação indica quais arquivos mudaram. O roteiro sempre verifica regiões protegidas, como a navegação para aulas, as etapas de curso e o texto de um capítulo. Ele também verifica as regiões cadastradas dos componentes que a mudança preserva. Além das rotas fixas, a verificação consulta o catálogo para escolher cursos e aulas de Linguagens, Ciências Humanas e Ciências da Natureza, cadernos de bancas diferentes, questões e propostas de redação. Confere trechos do material nas duas páginas, o que permite identificar uma aula errada mesmo que o layout seja igual. Para executar **todo o inventário**, inclusive as regiões de componentes modificados, use `make parity` sem indicar uma base.
 
+Depois de abrir a página, o roteiro também aciona os controles cadastrados de cada lado e espera o estado resultante. Ele inclui o sumário, exemplos, raciocínio de exercício, anotações, Aula rápida bloqueada, filtros, etapas de curso e treino, resolução de questão, comentários de modelo e ajuda de sincronização. A capa inclui uma pergunta frequente aberta e os estados de ponteiro em telas de desktop. A busca, o caderno e a estante offline têm verificações de foco.
+
+Para incluir a gravação e a reabertura de uma anotação sintética, forneça a interface antiga já executando em uma origem de loopback. O relatório identifica essa etapa local. Ela trabalha com o armazenamento descartável de um contexto do Chromium e mantém a restrição de tráfego a GET.
+
+```sh
+make parity PARITY_LOCAL_REFERENCE=http://127.0.0.1:8788
+```
+
+Os fluxos de conta, a documentação OpenAPI e o caderno de erros têm verificações das próprias telas. As jornadas que precisam de sessão, rede desativada ou escrita no servidor usam as suítes locais equivalentes. No painel redesenhado do Arquivo de provas, o seletor de banca mantém o nome, o destino, o foco e o estado selecionado nas duas versões. O novo controle tem área mínima de 44 × 44 px dentro do painel. Os cadernos e as regiões preservadas continuam na comparação de imagem.
+
 Um endereço inacessível, uma região ausente, uma mudança de texto visível ou de estrutura acessível ou um deslocamento horizontal superior a meio pixel faz a comparação falhar. A verificação de imagem admite até 1% de pixels diferentes por região. O Chromium suaviza as letras em tons de cinza nas capturas sem monitor físico. O comparador mede a geometria original e alinha os dois recortes à grade de pixels antes de fotografar. O relatório registra o caminho da página, o dispositivo e a região. As imagens de referência, as capturas da candidata e os mapas de diferença ficam em `.atlas/parity/`. Em caso de falha no CI, baixe o artefato **comparacao-producao-…** na página da execução.
 
 | Comparação com produção | O que verificar |
 | --- | --- |
 | [Inventário das regiões](../../tests/suites/appearance/parity/selection/) | Quais partes de cada tela entram na comparação. |
+| [Estados internos](../../tests/suites/appearance/parity/states/) | Quais ações precisam ser executadas antes de comparar a região. |
 | [Descoberta de materiais](../../tests/suites/appearance/catalog/) | Como o roteiro seleciona cursos, aulas, provas, questões e redações. |
 | [Leitura do acervo público](../../tests/suites/appearance/hosting/) | Como a versão em teste consulta o acervo público da versão de referência. |
 | [Monitoramento](monitoring.md) | Como executar a sonda opcional de leitura e anotação na versão publicada. |

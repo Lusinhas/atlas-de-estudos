@@ -4,6 +4,7 @@ import { catalogCases } from "~/appearance/catalog";
 import { startCandidate, startRestricted } from "~/appearance/hosting";
 import { publishedPolicy } from "~/appearance/hosting/policy";
 import { publicHome } from "~/appearance/parity/selection/regions";
+import { catalogReadingStates, states } from "~/appearance/parity/states";
 import { chromiumOptions } from "~/appearance/visual/capture";
 import { viewports } from "~/appearance/visual/cases";
 import { inspectDevice, testCases } from "./run";
@@ -15,9 +16,13 @@ const publicHost = policy.accessRequired ? undefined : await startCandidate();
 const host = publicHost ?? (await startRestricted(policy));
 
 try {
-  const cases = publicHost
-    ? [...testCases(Bun.env.PARITY_BASE), ...(await catalogCases(publicHost.read))]
+  const catalog = publicHost ? await catalogCases(publicHost.read) : [];
+  const pages = publicHost
+    ? [...testCases(Bun.env.PARITY_BASE), ...catalog]
     : [{ name: "inicio", path: "/", regions: publicHome }];
+  const interactive = publicHost
+    ? [...states.filter((state) => !state.local), ...catalogReadingStates(catalog)]
+    : [];
   const browser = await chromium.launch(chromiumOptions);
 
   try {
@@ -26,22 +31,43 @@ try {
         inspectDevice(
           browser,
           host.origin,
-          cases,
+          [...pages, ...interactive],
           { name, viewport },
           output,
-          policy.accessRequired,
+          { restricted: policy.accessRequired },
         ),
       ),
     );
-    const regions = results.flat();
+    const reference = Bun.env.PARITY_LOCAL_REFERENCE;
+    const localCases = states.filter((state) => state.local);
+    const local =
+      publicHost && reference
+        ? await Promise.all(
+            Object.entries(viewports).map(([name, viewport]) =>
+              inspectDevice(
+                browser,
+                host.origin,
+                localCases,
+                { name, viewport },
+                output,
+                { reference },
+              ),
+            ),
+          )
+        : [];
+    const regions = [...results.flat(), ...local.flat()];
     const failures = regions.filter((region) => region.issues.length);
     await Bun.write(
       `${output}/report.json`,
-      JSON.stringify({ scope, regions }, null, 2),
+      JSON.stringify(
+        { scope, local: local.length ? "loopback" : undefined, regions },
+        null,
+        2,
+      ),
     );
 
     console.log(
-      `${cases.length} páginas e ${regions.length} verificações com produção. Escopo: ${scope}.`,
+      `${pages.length} páginas, ${interactive.length} estados internos e ${regions.length} verificações com produção. Escopo: ${scope}.`,
     );
     console.log(`Relatório em ${output}.`);
 

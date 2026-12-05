@@ -3,11 +3,16 @@ import { PNG } from "pngjs";
 import { inspect, RegionError, visibleText } from "~/appearance/capture/dom";
 import { pending } from "~/appearance/visual/capture";
 import { aligned } from "./alignment";
+import { painted } from "./pixels";
 import { semantics } from "./semantics";
 
 const timeout = 12_000;
 
-export async function prepare(region: Locator, expected?: string) {
+export async function prepare(
+  region: Locator,
+  expected?: string,
+  motion: "reduce" | "no-preference" = "reduce",
+) {
   await region.first().waitFor({ state: "visible", timeout });
 
   if ((await region.count()) !== 1) {
@@ -15,7 +20,7 @@ export async function prepare(region: Locator, expected?: string) {
   }
 
   const page = region.page();
-  await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
+  await page.emulateMedia({ colorScheme: "light", reducedMotion: motion });
   await region
     .getByText(pending)
     .filter({ visible: true })
@@ -61,17 +66,26 @@ export async function capture(shot: Region, other: Region, file: string) {
     width: edge(dom.width, other.dom.width),
     height: edge(dom.height, other.dom.height),
   };
-  const bytes = await aligned(shot, () =>
-    region.page().screenshot({
+  const bytes = await aligned(shot, async () => {
+    const fixed = await region.evaluate((node) => {
+      if (getComputedStyle(node).position !== "fixed") {
+        return null;
+      }
+
+      const { left, top } = node.getBoundingClientRect();
+      return { x: Math.round(left), y: Math.round(top) };
+    });
+
+    return region.page().screenshot({
       path: file,
-      clip,
-      fullPage: true,
+      clip: fixed ? { ...clip, ...fixed } : clip,
+      fullPage: !fixed,
       scale: "css",
       animations: "disabled",
       caret: "hide",
       timeout,
-    }),
-  );
+    });
+  });
   const image = PNG.sync.read(bytes);
 
   if (image.width !== clip.width || image.height !== clip.height || !painted(image)) {
@@ -83,16 +97,4 @@ export async function capture(shot: Region, other: Region, file: string) {
 
 function edge(own: number, paired: number) {
   return Math.round(Math.abs(own - paired) <= 0.5 ? Math.min(own, paired) : own);
-}
-
-function painted({ data }: PNG) {
-  for (let pixel = 4; pixel < data.length; pixel += 4) {
-    for (let channel = 0; channel < 3; channel++) {
-      if (Math.abs(data[pixel + channel] - data[channel]) > 16) {
-        return true;
-      }
-    }
-  }
-
-  return false;
 }

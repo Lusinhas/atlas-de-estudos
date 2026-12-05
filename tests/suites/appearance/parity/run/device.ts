@@ -3,6 +3,8 @@ import type { CatalogPage } from "~/appearance/catalog";
 import { production } from "~/appearance/hosting";
 import { verifyRestriction } from "~/appearance/hosting/policy";
 import { openPage } from "~/appearance/parity/session";
+import type { StateCase } from "~/appearance/parity/states";
+import { localOrigin } from "~/platform/hosting/local";
 import { inspectScreen } from "./page";
 
 type Device = { name: string; viewport: { width: number; height: number } };
@@ -10,14 +12,22 @@ type Device = { name: string; viewport: { width: number; height: number } };
 export async function inspectDevice(
   browser: Browser,
   candidate: string,
-  cases: CatalogPage[],
+  cases: (CatalogPage | StateCase)[],
   device: Device,
   output: string,
-  restricted = false,
+  { restricted = false, reference = production } = {},
 ) {
-  const paths = cases.map(({ path }) => path);
+  if (cases.some((entry) => "local" in entry && entry.local)) {
+    localOrigin(reference);
+    localOrigin(candidate);
+  }
+
+  const paths = cases.flatMap((entry) => [
+    entry.path,
+    ...("destinations" in entry ? (entry.destinations ?? []) : []),
+  ]);
   const sessions = await Promise.all(
-    [production, candidate].map(async (origin) => ({
+    [reference, candidate].map(async (origin) => ({
       ...(await openPage(browser, origin, device.viewport, paths)),
       origin,
     })),
@@ -44,6 +54,14 @@ export async function inspectDevice(
     }
 
     for (const screen of cases) {
+      if (
+        "only" in screen &&
+        screen.only !== undefined &&
+        screen.only !== device.name
+      ) {
+        continue;
+      }
+
       const prefix = `${output}/${device.name}-${screen.name}`;
       const regions = await inspectScreen(sessions, screen, prefix);
 

@@ -49,3 +49,15 @@ function flatChanges(a: PNG, b: PNG, mask: PNG) {
 
   return changed;
 }
+
+export function painted({ data }: PNG) {
+  for (let pixel = 4; pixel < data.length; pixel += 4) {
+    for (let channel = 0; channel < 3; channel++) {
+      if (Math.abs(data[pixel + channel] - data[channel]) > 16) {
+        return true;
+      }
+    }
+  }
+
+  return false;
+}

@@ -75,3 +75,27 @@ export function inspect(region: Locator) {
     { timeout: 12_000 },
   );
 }
+
+export async function verifyAlignedGeometry(
+  dom: Awaited<ReturnType<typeof inspect>>,
+  region: Locator,
+  x: number,
+  y: number,
+) {
+  const expected = [
+    dom.x + dom.fractionX + x,
+    dom.y + dom.fractionY + y,
+    dom.width,
+    dom.height,
+  ];
+  const matches = await region.evaluate((node, expected) => {
+    const box = node.getBoundingClientRect();
+    const actual = [box.left + scrollX, box.top + scrollY, box.width, box.height];
+
+    return actual.every((value, i) => Math.abs(value - expected[i]) < 0.001);
+  }, expected);
+
+  if (!matches) {
+    throw new RegionError("a geometria da região mudou ao alinhar a captura");
+  }
+}

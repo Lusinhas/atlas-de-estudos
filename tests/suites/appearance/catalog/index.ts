@@ -6,7 +6,12 @@ export type ReadCatalog = (path: string) => Promise<unknown>;
 export type CatalogPage = {
   name: string;
   path: string;
-  regions: { name: string; selector: string; expected?: string }[];
+  regions: {
+    name: string;
+    selector: string;
+    expected?: string;
+    kind?: "institution-link";
+  }[];
 };
 
 export async function catalogCases(read: ReadCatalog): Promise<CatalogPage[]> {

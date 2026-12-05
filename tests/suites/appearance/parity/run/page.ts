@@ -1,34 +1,53 @@
 import type { Page } from "@playwright/test";
 import { compareRegion } from "~/appearance/capture";
 import type { CatalogPage } from "~/appearance/catalog";
+import { reveal, type StateCase, stateRegion } from "~/appearance/parity/states";
+
+import { compareBoard } from "./board";
 
 type Session = { page: Page; origin: string };
 
 export async function inspectScreen(
   sessions: Session[],
-  screen: CatalogPage,
+  screen: CatalogPage | StateCase,
   prefix: string,
 ) {
   const status = await Promise.allSettled(
-    sessions.map(({ page, origin }) => navigate(page, origin, screen.path)),
+    sessions.map(async ({ page, origin }, side) => {
+      await navigate(page, origin, screen.path);
+      if ("steps" in screen) {
+        await reveal(page, side ? "candidate" : "reference", screen);
+      }
+    }),
   );
   const issues = status.flatMap((side, index) =>
     side.status === "rejected"
-      ? [`Falha ao abrir ${sessions[index].origin}${screen.path}: ${side.reason}`]
+      ? [
+          `Falha na ${index ? "candidata" : "referência"} em ${screen.path}: ${side.reason}`,
+        ]
       : [],
   );
 
   if (issues.length) {
-    return [{ name: "rota", issues, pixels: null }];
+    return [{ name: "steps" in screen ? "estado" : "rota", issues, pixels: null }];
   }
 
   const results = [];
-  for (const { name, selector, expected } of screen.regions) {
-    const [left, right] = sessions.map(({ page }) => page.locator(selector));
-    const comparison = await compareRegion(left, right, `${prefix}-${name}`, {
-      horizontal: true,
-      expected,
-    });
+  for (const region of screen.regions) {
+    const { name, expected } = region;
+    const [left, right] = sessions.map(({ page }, side) =>
+      "target" in region
+        ? stateRegion(page, side ? "candidate" : "reference", region.target)
+        : page.locator(region.selector),
+    );
+    const comparison =
+      "kind" in region && region.kind === "institution-link"
+        ? await compareBoard(left, right.page(), expected, screen.path)
+        : await compareRegion(left, right, `${prefix}-${name}`, {
+            horizontal: true,
+            expected,
+            motion: "motion" in screen ? screen.motion : undefined,
+          });
 
     results.push({ name, ...comparison });
   }
@@ -37,6 +56,7 @@ export async function inspectScreen(
 }
 
 async function navigate(page: Page, origin: string, path: string) {
+  await page.mouse.move(0, 0);
   const url = new URL(path, origin);
   const response = await page.goto(url.href, { waitUntil: "load", timeout: 30_000 });
 

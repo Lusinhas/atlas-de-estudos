@@ -1,4 +1,11 @@
-export type Kind = "document" | "image" | "script" | "style" | "font" | "json";
+export type Kind =
+  | "document"
+  | "image"
+  | "script"
+  | "style"
+  | "font"
+  | "json"
+  | "router";
 
 const files: [Kind, RegExp][] = [
   ["script", /^\/(?:app\.js|(?:modules|assets)\/[\w.-]+\.js)$/],
@@ -21,5 +28,29 @@ export function art(url: URL) {
     url.origin === "https://cdn-icons-png.flaticon.com" &&
     !url.search &&
     /^\/512\/\d{1,6}\/\d{1,10}\.png$/.test(url.pathname)
+  );
+}
+
+export function routerManifest(url: URL, pages: Set<string>) {
+  const version = url.searchParams.get("version");
+  const paths = url.searchParams.get("paths")?.split(",");
+
+  if (
+    url.pathname !== "/__manifest" ||
+    url.searchParams.size !== 2 ||
+    !version ||
+    !/^[a-f0-9]{8,64}$/i.test(version) ||
+    !paths?.length ||
+    paths.length > 8
+  ) {
+    return false;
+  }
+
+  return paths.every((path) =>
+    [...pages].some((entry) => {
+      const approved = entry.split("?")[0];
+
+      return path === approved || approved.startsWith(`${path}/`);
+    }),
   );
 }

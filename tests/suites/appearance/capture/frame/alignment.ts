@@ -1,4 +1,4 @@
-import { RegionError } from "~/appearance/capture/dom";
+import { verifyAlignedGeometry } from "~/appearance/capture/dom";
 import type { Region } from "./region";
 
 export async function aligned<T>(shot: Region, paint: () => Promise<T>) {
@@ -10,58 +10,78 @@ export async function aligned<T>(shot: Region, paint: () => Promise<T>) {
     return paint();
   }
 
-  const sheet = await region.page().evaluateHandle(
-    ({ x, y }) => {
-      const root = getComputedStyle(document.documentElement);
-      const position = root.position === "static" ? "relative" : root.position;
-      const shift = (start: string, delta: number) =>
-        (root.position === "static" ? 0 : Number.parseFloat(start) || 0) + delta;
-      const left = shift(root.left, x);
-      const top = shift(root.top, y);
-      const style = new CSSStyleSheet();
-      style.replaceSync(`:root {
-        position: ${position} !important;
-        left: ${left}px !important;
-        top: ${top}px !important;
-      }`);
-      document.adoptedStyleSheets.push(style);
+  const shift = await region.evaluateHandle(
+    (node, { x, y }) => {
+      const fixed = getComputedStyle(node).position === "fixed";
+      const element = fixed ? (node as HTMLElement) : document.documentElement;
+      const before = element.getBoundingClientRect();
+      const computed = getComputedStyle(element);
+      let sheet: CSSStyleSheet | undefined;
+      let original: [string, string] | undefined;
 
-      return style;
+      if (fixed) {
+        const { style } = element;
+        original = [
+          style.getPropertyValue("transform"),
+          style.getPropertyPriority("transform"),
+        ];
+        const matrix = computed.transform === "none" ? "" : ` ${computed.transform}`;
+        style.setProperty(
+          "transform",
+          `translate(${x}px, ${y}px)${matrix}`,
+          "important",
+        );
+      } else {
+        const position =
+          computed.position === "static" ? "relative" : computed.position;
+        const shiftBy = (start: string, delta: number) =>
+          (computed.position === "static" ? 0 : Number.parseFloat(start) || 0) + delta;
+        sheet = new CSSStyleSheet();
+        sheet.replaceSync(`:root {
+        position: ${position} !important;
+        left: ${shiftBy(computed.left, x)}px !important;
+        top: ${shiftBy(computed.top, y)}px !important;
+      }`);
+        document.adoptedStyleSheets.push(sheet);
+      }
+
+      const after = element.getBoundingClientRect();
+
+      return {
+        original,
+        sheet,
+        element,
+        x: after.left - before.left,
+        y: after.top - before.top,
+      };
     },
     { x, y },
   );
 
   try {
-    await geometry(shot, x, y);
+    const move = await shift.evaluate(({ x, y }) => ({ x, y }));
+    await verifyAlignedGeometry(dom, region, move.x, move.y);
+
     return await paint();
   } finally {
-    await sheet
-      .evaluate((style) => {
-        document.adoptedStyleSheets = document.adoptedStyleSheets.filter(
-          (current) => current !== style,
-        );
+    await shift
+      .evaluate(({ element, original, sheet }) => {
+        if (original) {
+          const [value, priority] = original;
+          if (value) {
+            element.style.setProperty("transform", value, priority);
+          } else {
+            element.style.removeProperty("transform");
+          }
+        }
+
+        if (sheet) {
+          document.adoptedStyleSheets = document.adoptedStyleSheets.filter(
+            (current) => current !== sheet,
+          );
+        }
       })
-      .finally(() => sheet.dispose());
-    await geometry(shot, 0, 0);
-  }
-}
-
-async function geometry(shot: Region, x: number, y: number) {
-  const { dom, region } = shot;
-  const expected = [
-    dom.x + dom.fractionX + x,
-    dom.y + dom.fractionY + y,
-    dom.width,
-    dom.height,
-  ];
-  const matches = await region.evaluate((node, expected) => {
-    const box = node.getBoundingClientRect();
-    const actual = [box.left + scrollX, box.top + scrollY, box.width, box.height];
-
-    return actual.every((value, i) => Math.abs(value - expected[i]) < 0.001);
-  }, expected);
-
-  if (!matches) {
-    throw new RegionError("a geometria da região mudou ao alinhar a captura");
+      .finally(() => shift.dispose());
+    await verifyAlignedGeometry(dom, region, 0, 0);
   }
 }
