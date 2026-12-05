@@ -73,7 +73,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [home/about/](../../services/frontend/src/styles/home/about/)
 
 - [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega cartões de estudo, apresentação do caderno, ilustração das dúvidas e itens do acordeão do início.
-- [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Posiciona a ilustração das perguntas frequentes e anima a abertura das respostas quando a preferência de movimento permite.
+- [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Posiciona a ilustração das perguntas frequentes.
 - [notebook.css](../../services/frontend/src/styles/home/about/notebook.css) — Formata a chamada para o caderno, o botão de acesso e a folha ilustrada que demonstra os registros.
 - [paths.css](../../services/frontend/src/styles/home/about/paths.css) — Distribui os cartões de caminhos de estudo e ajusta as cores, ilustrações e ações de cada cartão.
 - [questions.css](../../services/frontend/src/styles/home/about/questions.css) — Desenha os itens de perguntas frequentes, seus ícones e os controles de abrir e fechar cada resposta.
@@ -314,4 +314,5 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Aplica os estados interativos após a composição das faixas de navegação em `ui/index.ts`.
 - [controls.css](../../services/frontend/src/styles/ui/interaction/controls.css) — Desenha as faces dos controles do cabeçalho nos estados de seleção, passagem do ponteiro e pressão.
+- [disclosure.css](../../services/frontend/src/styles/ui/interaction/disclosure.css) — Anima a altura, a opacidade e a seta dos painéis nativos da FAQ, da prática e da leitura nos dois sentidos.
 - [toast.css](../../services/frontend/src/styles/ui/interaction/toast.css) — Posiciona o aviso transitório, indica o foco e respeita áreas seguras e movimento reduzido.

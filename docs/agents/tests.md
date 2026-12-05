@@ -197,7 +197,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
       - [bank.spec.ts](../../tests/suites/features/practice/bank.spec.ts) — Testa o filtro de fase e acompanha a revelação de pistas e a classificação de erros até o caderno.
       - [simulation.spec.ts](../../tests/suites/features/practice/simulation.spec.ts) — Verifica limites e correção automática do modo cronometrado, retomada e entrega manual após seis horas no modo sem prazo.
-      - [catalog.spec.ts](../../tests/suites/features/practice/catalog.spec.ts) — Usa a busca global e envia filtros do catálogo com espaços e opções vazias no Chromium.
+      - [catalog.spec.ts](../../tests/suites/features/practice/catalog.spec.ts) — Verifica a busca global, o envio dos filtros e a abertura das opções adicionais pelo teclado com JavaScript desativado.
     - **recovery/**
       - [email.spec.ts](../../tests/suites/features/recovery/email.spec.ts) — Redefine a senha por e-mail, valida a leitura dos fatores e as proteções do cookie persistente por HTTPS e encerra a sessão.
       - [factors.spec.ts](../../tests/suites/features/recovery/factors.spec.ts) — Redefine a senha com TOTP e passkey reais e confere a preservação da senha, da sessão e do link quando falta a comprovação.

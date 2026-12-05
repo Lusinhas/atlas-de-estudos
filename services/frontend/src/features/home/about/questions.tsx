@@ -68,7 +68,7 @@ export function Questions({ access }: { access?: Access }) {
       <div className="faq-items">
         <h3>Dúvidas frequentes</h3>
         {items.map(([icon, title, text, link, href]) => (
-          <details key={icon}>
+          <details key={icon} className="disclosure">
             <summary>
               <span className="faq-label">
                 <span className="faq-icon">
@@ -78,9 +78,11 @@ export function Questions({ access }: { access?: Access }) {
               </span>
               <Icon name="down" size={16} />
             </summary>
-            <div>
-              <p>{text}</p>
-              <ButtonLink href={href}>{link}</ButtonLink>
+            <div className="disclosure-content">
+              <div className="faq-answer">
+                <p>{text}</p>
+                <ButtonLink href={href}>{link}</ButtonLink>
+              </div>
             </div>
           </details>
         ))}

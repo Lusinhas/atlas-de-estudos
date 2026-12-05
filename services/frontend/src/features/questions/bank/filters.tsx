@@ -56,6 +56,7 @@ export function Filters({
         {selects.slice(0, 2)}
       </div>
       <details
+        className="disclosure"
         open={
           fields.slice(2).some((f) => get(f[1])) ||
           !!get("ordem") ||
@@ -67,25 +68,27 @@ export function Filters({
           Mais filtros
           <Icon name="down" size={16} />
         </summary>
-        <div className="pr-filter-grid">
-          {selects.slice(2)}
-          <Select
-            label="Ordenação"
-            name="ordem"
-            initial={get("ordem")}
-            options={[
-              { value: "recentes", label: "Mais recentes" },
-              { value: "antigas", label: "Mais antigas" },
-              { value: "dificuldade", label: "Dificuldade" },
-            ]}
-          />
-          <Select
-            label="Resolução"
-            name="comResolucao"
-            empty="Todas as questões"
-            initial={get("comResolucao")}
-            options={[{ value: "true", label: "Com resolução" }]}
-          />
+        <div className="disclosure-content">
+          <div className="pr-filter-grid">
+            {selects.slice(2)}
+            <Select
+              label="Ordenação"
+              name="ordem"
+              initial={get("ordem")}
+              options={[
+                { value: "recentes", label: "Mais recentes" },
+                { value: "antigas", label: "Mais antigas" },
+                { value: "dificuldade", label: "Dificuldade" },
+              ]}
+            />
+            <Select
+              label="Resolução"
+              name="comResolucao"
+              empty="Todas as questões"
+              initial={get("comResolucao")}
+              options={[{ value: "true", label: "Com resolução" }]}
+            />
+          </div>
         </div>
       </details>
       <div className="pr-actions">

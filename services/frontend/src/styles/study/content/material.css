@@ -32,6 +32,8 @@
   margin: 8px 0;
 }
 .st-readingpanel {
+  --disclosure-duration: 320ms;
+  --disclosure-easing: ease-in-out;
   background: #fbfcfe;
   border-color: #c5d0de;
   overflow: hidden;
@@ -50,21 +52,18 @@
     680 16px / 1.4 Inter,
     sans-serif;
 }
-.st-readingpanel summary svg:last-child {
-  transition: transform 180ms ease;
-}
 .st-readingpanel[open] summary > svg {
   transform: rotate(180deg);
 }
-.st-readingpanel > div {
+.st-reading-body {
   padding: 14.4px;
   border-top: 1px solid #d7e1ed;
 }
-.st-readingpanel > div a {
+.st-reading-body a {
   display: block;
   margin: 8px 0;
 }
-.st-readingpanel:has(.st-bibliography) > div {
+.st-reading-body:has(.st-bibliography) {
   padding: 0 12px;
 }
 .st-bibliography {

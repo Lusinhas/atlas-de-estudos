@@ -1,11 +1,9 @@
-import { useState } from "react";
 import type { Question } from "~/features/questions/reader";
 import { Icon } from "~/ui/elements";
 import { Solution } from "./explanation";
 import { Hints } from "./hints";
 
 export function Guidance({ q }: { q: Question }) {
-  const [expanded, expand] = useState(false);
   const hints = q.hints ?? [];
 
   return (
@@ -13,7 +11,7 @@ export function Guidance({ q }: { q: Question }) {
       {hints.length > 0 && <Hints items={hints} />}
       {(q.solution || q.hasSolution) && (
         <section className="pr-card pr-solution" aria-label="Resolução do Atlas">
-          <details onToggle={(event) => expand(event.currentTarget.open)}>
+          <details className="disclosure">
             <summary>
               <h2>
                 <i>
@@ -23,11 +21,19 @@ export function Guidance({ q }: { q: Question }) {
               </h2>
               <span className="pr-solution-toggle">
                 <Icon name="down" size={16} />
-                <span>{expanded ? "Recolher resolução" : "Conferir resolução"}</span>
-                <span aria-hidden="true">{expanded ? "Recolher" : "Ver"}</span>
+                <span data-state="closed">
+                  <span>Conferir resolução</span>
+                  <span aria-hidden="true">Ver</span>
+                </span>
+                <span data-state="open">
+                  <span>Recolher resolução</span>
+                  <span aria-hidden="true">Recolher</span>
+                </span>
               </span>
             </summary>
-            <Solution q={q} />
+            <div className="disclosure-content">
+              <Solution q={q} />
+            </div>
           </details>
         </section>
       )}

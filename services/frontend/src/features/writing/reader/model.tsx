@@ -21,18 +21,20 @@ export function ModelPage({ model: m }: { model: Model }) {
           </div>
         </article>
         <aside className="pr-sidebar">
-          <details open className="pr-card">
+          <details open className="pr-card disclosure">
             <summary>
               Comentários <Icon name="down" size={16} />
             </summary>
-            <ol>
-              {m.comments?.map((c) => (
-                <li key={c.texto ?? c.text}>
-                  <strong>{c.foco ?? c.focus}</strong>
-                  <p>{c.texto ?? c.text}</p>
-                </li>
-              ))}
-            </ol>
+            <div className="disclosure-content">
+              <ol>
+                {m.comments?.map((c) => (
+                  <li key={c.texto ?? c.text}>
+                    <strong>{c.foco ?? c.focus}</strong>
+                    <p>{c.texto ?? c.text}</p>
+                  </li>
+                ))}
+              </ol>
+            </div>
           </details>
           <section className="pr-card" aria-label="Fontes do modelo">
             <h2>Fontes</h2>

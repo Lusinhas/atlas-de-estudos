@@ -45,8 +45,13 @@
     645 14.88px / 1.4 Inter,
     sans-serif;
 }
+.pr-solution-toggle [data-state="open"],
+.pr-solution [open] .pr-solution-toggle [data-state="closed"],
 .pr-solution-toggle span[aria-hidden="true"] {
   display: none;
+}
+.pr-solution [open] .pr-solution-toggle [data-state="open"] {
+  display: inline;
 }
 .practice .pr-solution summary::after {
   content: none;
@@ -68,7 +73,7 @@
     min-width: 105.6px;
     padding-inline: 8.8px;
   }
-  .pr-solution-toggle span:first-of-type {
+  .pr-solution-toggle [data-state] > span:first-child {
     position: absolute;
     width: 1px;
     height: 1px;

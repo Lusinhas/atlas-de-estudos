@@ -13,7 +13,7 @@ export function Panel({
   id?: string;
 }) {
   return (
-    <details id={id} className="st-readingpanel st-box">
+    <details id={id} className="st-readingpanel st-box disclosure">
       <summary>
         <span className="st-book">
           <Icon name={icon} size={16} />
@@ -21,7 +21,9 @@ export function Panel({
         <strong>{title}</strong>
         <Icon name="down" size={16} />
       </summary>
-      <div>{children}</div>
+      <div className="disclosure-content">
+        <div className="st-reading-body">{children}</div>
+      </div>
     </details>
   );
 }
