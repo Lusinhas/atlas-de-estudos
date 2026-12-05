@@ -1,70 +1,100 @@
 import type { TrainingTrackDetailDto } from "@atlas/core";
-import { useState } from "react";
+import { EntryConflict, readRevision, refresh } from "@atlas/notebook";
 import { useSearchParams } from "react-router";
 
 import { route } from "@/data";
+import { useOperation } from "@/data/controls";
 import { object, useRecord, writeEntry } from "@/data/notebook";
 
-export function useProgress({ track, stages }: TrainingTrackDetailDto) {
+export function useProgress(data: TrainingTrackDetailDto) {
+  const { track, stages } = data;
   const [query] = useSearchParams();
   const entry = useRecord("training", track.slug);
-  const stored = object(entry?.value);
   const available = new Set(
     stages.flatMap((stage) => stage.items.map((item) => item.id)),
   );
-  const finished = new Set(
-    Array.isArray(stored.completedItems)
-      ? stored.completedItems.filter(
-          (id): id is string => typeof id === "string" && available.has(id),
-        )
-      : [],
-  );
+  const finished = completedItems(entry?.value, available);
   const stage =
     stages.find((item) => item.slug === query.get("etapa")) ??
     stages.find((item) => item.items.some((action) => !finished.has(action.id))) ??
     stages[0];
-  const [feedback, setFeedback] = useState("");
-  const [busy, setBusy] = useState(false);
+  const { busy, message: feedback, run } = useOperation();
   const href = route("treinos", track.slug);
   const stagePath = (slug: string) => `${href}?${new URLSearchParams({ etapa: slug })}`;
 
   async function update(id: string) {
-    setBusy(true);
-    const next = new Set(finished);
-
-    if (next.has(id)) {
-      next.delete(id);
-    } else {
-      next.add(id);
+    if (!available.has(id)) {
+      return;
     }
 
-    const completedStages = stages
-      .filter(
-        (item) =>
-          item.items.length && item.items.every((action) => next.has(action.id)),
-      )
-      .map((item) => item.slug);
+    const done = !finished.has(id);
 
-    try {
-      await writeEntry({
-        collection: "training",
-        recordId: track.slug,
-        value: {
-          title: track.title,
-          href,
-          completedItems: [...next],
-          completedStages,
-          completedAt:
-            completedStages.length === stages.length ? new Date().toISOString() : null,
-        },
-      });
-      setFeedback("Progresso salvo no caderno.");
-    } catch {
-      setFeedback("Não foi possível salvar a etapa.");
-    } finally {
-      setBusy(false);
-    }
+    await run(async () => {
+      try {
+        const revision = await readRevision("training", track.slug);
+        const next = completedItems(revision.entry?.value, available);
+
+        if (next.has(id) === done) {
+          await refresh();
+
+          return;
+        }
+
+        if (done) {
+          next.add(id);
+        } else {
+          next.delete(id);
+        }
+
+        await writeEntry(
+          {
+            collection: "training",
+            recordId: track.slug,
+            value: progress(next, data, href),
+          },
+          revision.token,
+        );
+      } catch (error) {
+        if (error instanceof EntryConflict) {
+          await refresh().catch(() => {});
+          throw new Error(
+            "O progresso mudou no caderno. Confira a atividade e tente novamente.",
+          );
+        }
+
+        throw new Error("Não foi possível salvar a etapa.");
+      }
+    }, "Progresso salvo no caderno.");
   }
 
   return { finished, total: available.size, stage, busy, feedback, stagePath, update };
+}
+
+function completedItems(value: unknown, available: Set<string>) {
+  const { completedItems: ids } = object(value);
+
+  return new Set(
+    Array.isArray(ids)
+      ? ids.filter((id): id is string => typeof id === "string" && available.has(id))
+      : [],
+  );
+}
+
+function progress(items: Set<string>, data: TrainingTrackDetailDto, href: string) {
+  const { stages, track } = data;
+  const completedStages = stages
+    .filter(
+      ({ items: actions }) =>
+        actions.length && actions.every(({ id }) => items.has(id)),
+    )
+    .map((stage) => stage.slug);
+
+  return {
+    title: track.title,
+    href,
+    completedItems: [...items],
+    completedStages,
+    completedAt:
+      completedStages.length === stages.length ? new Date().toISOString() : null,
+  };
 }
