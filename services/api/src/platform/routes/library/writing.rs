@@ -1,42 +1,47 @@
 use axum::Router;
-use worker::{Env, Response};
+use worker::{Env, Response, Result};
 
-use super::super::support::{output, published, read};
+use super::super::support::{Context, output, published, read, read_path};
 use crate::features::catalog::writing::{self, Kind};
 
 pub(super) fn router() -> Router<Env> {
     Router::new()
-        .merge(records("essays", Kind::Prompt))
-        .merge(records("models", Kind::Model))
-        .merge(records("repertoires", Kind::Repertoire))
+        .nest("/essays", records(Kind::Prompt))
+        .nest("/models", records(Kind::Model))
+        .nest("/repertoires", records(Kind::Repertoire))
+        .route("/essay-library", read(library))
+}
+
+fn records(kind: Kind) -> Router<Env> {
+    Router::new()
+        .route("/", read(move |context| list(context, kind)))
         .route(
-            "/api/essay-library",
-            read(move |(db, query, _page, _size), []| async move {
-                Response::from_json(&writing::library(&db, &query).await?)
-            }),
+            "/{id}",
+            read_path(move |context, [id]| detail(context, kind, id)),
         )
 }
 
-fn records(resource: &str, kind: Kind) -> Router<Env> {
-    Router::new()
-        .route(
-            &format!("/api/{resource}"),
-            read(move |(db, query, page, size), []| async move {
-                Response::from_json(
-                    &writing::list(&db, kind, &query, page, size).await?,
-                )
-            }),
-        )
-        .route(
-            &format!("/api/{resource}/{{id}}"),
-            read(move |(db, _query, _page, _size), [id]| async move {
-                let result = writing::detail(&db, kind, &id).await?;
+async fn library(context: Context) -> Result<Response> {
+    Response::from_json(&writing::library(&context.db, &context.query).await?)
+}
 
-                if matches!(kind, Kind::Prompt) {
-                    published(&db, result, &id, "essay_prompts").await
-                } else {
-                    output(result)
-                }
-            }),
-        )
+async fn list(context: Context, kind: Kind) -> Result<Response> {
+    let Context {
+        db,
+        query,
+        page,
+        page_size,
+    } = context;
+
+    Response::from_json(&writing::list(&db, kind, &query, page, page_size).await?)
+}
+
+async fn detail(context: Context, kind: Kind, id: String) -> Result<Response> {
+    let item = writing::detail(&context.db, kind, &id).await?;
+
+    if matches!(kind, Kind::Prompt) {
+        published(&context.db, item, &id, "essay_prompts").await
+    } else {
+        output(item)
+    }
 }

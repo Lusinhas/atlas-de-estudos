@@ -13,12 +13,11 @@ struct Asset {
     location: String,
 }
 
-pub async fn download(req: Request, env: &Env, route: &[&str]) -> Result<Response> {
+pub async fn download(req: Request, env: &Env, key: &str) -> Result<Response> {
     if !matches!(req.method(), Method::Get | Method::Head) {
         return not_found();
     }
-    let key = route.join("/");
-    if !valid_key(&key) {
+    if !valid_key(key) {
         return problem(400, "INVALID_INPUT", "Caminho de mídia inválido.");
     }
 

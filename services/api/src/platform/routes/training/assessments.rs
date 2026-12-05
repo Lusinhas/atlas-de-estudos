@@ -1,44 +1,35 @@
-use axum::{
-    Router,
-    extract::{Path, Request, State},
-    http::Method,
-    response::Response,
-    routing::get,
-};
+use axum::{Router, response::Response, routing::get};
 use worker::{Env, Request as WorkerRequest, Response as WorkerResponse, Result, send};
 
-use super::super::support::read;
+use super::super::support::{Context, read_path};
 use crate::features::catalog::assessment;
-use crate::platform::http;
+use crate::platform::http::{Call, reply};
 
 pub(super) fn router() -> Router<Env> {
     Router::new()
-        .route("/api/assessments/{id}", get(instrument).post(instrument))
-        .route(
-            "/api/surprise-training/{course}",
-            read(move |(db, _query, _page, _size), [course]| async move {
-                WorkerResponse::from_json(&assessment::surprise(&db, &course).await?)
-            }),
-        )
+        .route("/assessments/{id}", get(instrument).post(instrument))
+        .route("/surprise-training/{course}", read_path(surprise))
+}
+
+async fn surprise(context: Context, [course]: [String; 1]) -> Result<WorkerResponse> {
+    WorkerResponse::from_json(&assessment::surprise(&context.db, &course).await?)
 }
 
 #[send]
 async fn instrument(
-    State(env): State<Env>,
-    Path(id): Path<String>,
-    mut request: Request,
+    Call {
+        env,
+        request,
+        params: [id],
+    }: Call<1>,
 ) -> Response {
-    if !http::valid_parameter(&id) {
-        return http::reply(http::not_found());
-    }
-
-    if request.method() == Method::HEAD {
-        *request.method_mut() = Method::GET;
-    }
-
-    http::reply(evaluate(request, &env, &id).await)
+    reply(evaluate(request, &env, &id).await)
 }
 
-async fn evaluate(request: Request, env: &Env, id: &str) -> Result<WorkerResponse> {
-    assessment::route(WorkerRequest::try_from(request)?, &env.d1("DB")?, id).await
+async fn evaluate(
+    request: WorkerRequest,
+    env: &Env,
+    id: &str,
+) -> Result<WorkerResponse> {
+    assessment::route(request, &env.d1("DB")?, id).await
 }

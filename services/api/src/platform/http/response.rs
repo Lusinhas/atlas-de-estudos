@@ -4,7 +4,35 @@ use axum::{
     response::{IntoResponse, Response as AxumResponse},
 };
 use serde_json::json;
-use worker::{HttpResponse, Response, Result};
+use worker::{Error, HttpResponse, Response, Result};
+
+pub(crate) type HttpResult = std::result::Result<AxumResponse, WorkerFailure>;
+
+pub(crate) struct WorkerFailure(Error);
+
+impl From<Error> for WorkerFailure {
+    fn from(error: Error) -> Self {
+        Self(error)
+    }
+}
+
+impl IntoResponse for WorkerFailure {
+    fn into_response(self) -> AxumResponse {
+        worker::console_error!("Atlas API: {}", self.0);
+        problem(500, "INTERNAL", "Não foi possível concluir a operação.")
+            .and_then(HttpResponse::try_from)
+            .map(|response| response.map(Body::new))
+            .unwrap_or_else(|_| StatusCode::INTERNAL_SERVER_ERROR.into_response())
+    }
+}
+
+pub(crate) fn respond(result: Result<Response>) -> HttpResult {
+    Ok(HttpResponse::try_from(result?)?.map(Body::new))
+}
+
+pub(crate) fn reply(result: Result<Response>) -> AxumResponse {
+    respond(result).unwrap_or_else(WorkerFailure::into_response)
+}
 
 pub fn problem(status: u16, code: &str, message: &str) -> Result<Response> {
     let id = uuid::Uuid::new_v4().to_string();
@@ -19,18 +47,4 @@ pub fn problem(status: u16, code: &str, message: &str) -> Result<Response> {
 
 pub fn not_found() -> Result<Response> {
     problem(404, "NOT_FOUND", "Conteúdo não encontrado.")
-}
-
-pub(crate) fn reply(result: Result<Response>) -> AxumResponse {
-    match result.and_then(HttpResponse::try_from) {
-        Ok(response) => response.map(Body::new),
-        Err(error) => {
-            worker::console_error!("Atlas API: {}", error);
-
-            problem(500, "INTERNAL", "Não foi possível concluir a operação.")
-                .and_then(HttpResponse::try_from)
-                .map(|response| response.map(Body::new))
-                .unwrap_or_else(|_| StatusCode::INTERNAL_SERVER_ERROR.into_response())
-        }
-    }
 }

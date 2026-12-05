@@ -1,6 +1,5 @@
-use worker::{Env, Method, Request, Response, Result};
-
-use crate::platform::http;
+pub(crate) use grading::grade;
+pub(crate) use paper::{draw, read};
 
 #[cfg(test)]
 pub(crate) use grading::valid_submission;
@@ -25,16 +24,3 @@ const ELIGIBLE: &str = "
     AND EXISTS (SELECT 1 FROM question_choices c
                 WHERE c.question_id=q.id AND c.letter<>upper(trim(q.answer)))
     AND (q.source_key IS NULL OR q.source_key NOT IN (SELECT key FROM reserved))";
-
-pub async fn dispatch(req: Request, env: &Env, path: &[&str]) -> Result<Response> {
-    let db = env.d1("DB")?;
-    match (req.method(), path) {
-        (Method::Get, ["simulations"]) => paper::draw(&db, req.url()?).await,
-        (Method::Get, ["simulations", id]) => paper::read(&db, id).await,
-        (Method::Post, ["simulations"]) => grading::grade(&db, req).await,
-        (_, ["simulations"] | ["simulations", _]) => {
-            http::problem(405, "METHOD_NOT_ALLOWED", "Método indisponível.")
-        }
-        _ => http::not_found(),
-    }
-}

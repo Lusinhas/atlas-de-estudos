@@ -4,10 +4,7 @@ use subtle::ConstantTimeEq;
 use worker::{Env, Request, Response, Result};
 
 use super::cookie::cookie;
-use crate::platform::{
-    http::problem,
-    input::{digest, epoch, instant, same_origin},
-};
+use crate::platform::input::{digest, epoch, instant, same_origin};
 
 #[derive(Deserialize)]
 pub struct Session {
@@ -65,10 +62,6 @@ pub async fn load(req: &Request, env: &Env) -> Result<Option<Session>> {
 }
 
 pub async fn logout(req: &Request, env: &Env, session: &Session) -> Result<Response> {
-    if !session.permits(req, env)? {
-        return problem(403, "CSRF", "A autorização da operação expirou.");
-    }
-
     let db = env.d1("DB")?;
     db.prepare(
         "UPDATE admin_sessions SET revoked_at=? WHERE id=? AND revoked_at IS NULL",

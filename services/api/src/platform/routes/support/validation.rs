@@ -5,7 +5,12 @@ use worker::{D1Database, Env, Response, Result};
 use crate::features::catalog::support::Query;
 use crate::platform::http;
 
-pub(super) type Context = (D1Database, Query, u32, u32);
+pub(in crate::platform::routes) struct Context {
+    pub db: D1Database,
+    pub query: Query,
+    pub page: u32,
+    pub page_size: u32,
+}
 
 pub(crate) fn context(
     env: &Env,
@@ -18,10 +23,15 @@ pub(crate) fn context(
             .map(Err);
     }
 
-    let Some((page, size)) = query.pagination() else {
+    let Some((page, page_size)) = query.pagination() else {
         return http::problem(400, "INVALID_INPUT", "Informe uma página válida.")
             .map(Err);
     };
 
-    Ok(Ok((env.d1("DB")?, query, page, size)))
+    Ok(Ok(Context {
+        db: env.d1("DB")?,
+        query,
+        page,
+        page_size,
+    }))
 }

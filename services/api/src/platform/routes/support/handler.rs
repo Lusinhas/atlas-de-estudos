@@ -1,15 +1,23 @@
 use std::future::Future;
 
 use axum::{
-    extract::{Path, RawQuery, State},
+    extract::{RawQuery, State},
     routing::{MethodRouter, get},
 };
 use worker::{Env, Response, Result, send::SendFuture};
 
 use super::validation::{Context, context};
-use crate::platform::http::{not_found, reply, valid_parameter};
+use crate::platform::http::{Params, reply};
 
-pub(in crate::platform::routes) fn read<const N: usize, F, R>(
+pub(in crate::platform::routes) fn read<F, R>(action: F) -> MethodRouter<Env>
+where
+    F: Fn(Context) -> R + Clone + Send + Sync + 'static,
+    R: Future<Output = Result<Response>> + 'static,
+{
+    read_path(move |context, []| action(context))
+}
+
+pub(in crate::platform::routes) fn read_path<const N: usize, F, R>(
     action: F,
 ) -> MethodRouter<Env>
 where
@@ -19,12 +27,11 @@ where
     get(
         move |State(env): State<Env>,
               RawQuery(raw): RawQuery,
-              path: Option<Path<Vec<String>>>| {
+              Params(params): Params<N>| {
             let action = action.clone();
-            SendFuture::new(async move {
-                let params = path.map(|path| path.0).unwrap_or_default();
-                reply(dispatch(env, raw, params, action).await)
-            })
+            SendFuture::new(
+                async move { reply(dispatch(env, raw, params, action).await) },
+            )
         },
     )
 }
@@ -32,20 +39,13 @@ where
 async fn dispatch<const N: usize, F, R>(
     env: Env,
     raw: Option<String>,
-    params: Vec<String>,
+    params: [String; N],
     action: F,
 ) -> Result<Response>
 where
     F: FnOnce(Context, [String; N]) -> R,
     R: Future<Output = Result<Response>>,
 {
-    let Ok(params) = <[String; N]>::try_from(params) else {
-        return not_found();
-    };
-    if !params.iter().all(|value| valid_parameter(value)) {
-        return not_found();
-    }
-
     match context(&env, raw)? {
         Ok(context) => action(context, params).await,
         Err(response) => Ok(response),
