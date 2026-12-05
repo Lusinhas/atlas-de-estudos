@@ -25,5 +25,5 @@ export function useOperation() {
     }
   }
 
-  return { busy, message, run };
+  return { busy, message, run, clear: () => setMessage("") };
 }

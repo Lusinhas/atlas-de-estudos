@@ -1,7 +1,14 @@
-import { type NotebookEntry, removeEntry, writeEntry } from "@atlas/notebook";
+import {
+  EntryConflict,
+  type NotebookEntry,
+  readRevision,
+  removeEntry,
+  removeEntryRevision,
+  writeEntry,
+  writeEntryRevision,
+} from "@atlas/notebook";
 
 import { canonicalReading } from "../navigation/reading";
-import { useNotebook } from "./hooks";
 
 export { removeEntry, writeEntry };
 
@@ -15,14 +22,6 @@ export function words(value: unknown) {
   return typeof value === "string" ? value : "";
 }
 
-export function useRecord(collection: Parameters<typeof removeEntry>[0], id: string) {
-  const entries = useNotebook();
-
-  return entries.find(
-    (entry) => entry.collection === collection && entry.recordId === id,
-  );
-}
-
 interface Writing {
   collection: "note" | "essay";
   id: string;
@@ -33,15 +32,11 @@ interface Writing {
 export async function saveText(
   { collection, id, href, title }: Writing,
   text: string,
-  previous?: NotebookEntry,
-  revision?: string,
+  previous: NotebookEntry | undefined,
+  revision: string,
 ) {
   if (!text.trim()) {
-    if (previous || revision !== undefined) {
-      await removeEntry(collection, id, revision);
-    }
-
-    return;
+    return removeEntryRevision(collection, id, revision);
   }
 
   const updatedAt = new Date().toISOString();
@@ -51,7 +46,33 @@ export async function saveText(
       ? { slug: id, title, text, href, updatedAt }
       : { id, anchorLabel: title, body: text, href, createdAt, updatedAt };
 
-  await writeEntry({ collection, recordId: id, value }, revision);
+  return writeEntryRevision({ collection, recordId: id, value }, revision);
+}
+
+export async function saveNote(
+  props: Writing,
+  text: string,
+  owner: string | null,
+  base?: string,
+) {
+  const revision = await readRevision(props.collection, props.id);
+
+  if (
+    owner !== revision.owner ||
+    (base !== revision.token && (base || revision.entry))
+  ) {
+    throw new EntryConflict(revision);
+  }
+
+  if (revision.entry || text.trim()) {
+    await saveText(props, text, revision.entry, revision.token);
+  }
+}
+
+export function entryText(value: unknown) {
+  const fields = object(value);
+
+  return words(fields.text ?? fields.body);
 }
 
 export function localHref(value: unknown) {

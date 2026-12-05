@@ -8,7 +8,7 @@ import {
   ScrollRestoration,
   useRouteLoaderData,
 } from "react-router";
-import { NotebookRuntime } from "@/data/notebook/runtime";
+import { NotebookRuntime } from "@/data/notebook/hooks";
 
 import { editorSession } from "@/pages/editor/resources/session";
 import { Problem } from "@/pages/missing/error";
@@ -17,9 +17,7 @@ import "@/theme";
 
 import { nonceContext } from "./index";
 
-export {
-  readingShellRevalidation as shouldRevalidate,
-} from "@/data/navigation/directory";
+export { readingShellRevalidation as shouldRevalidate } from "@/data/navigation/directory";
 
 export async function loader({ request, context }: LoaderFunctionArgs) {
   const session = await editorSession(request, context).catch((error: unknown) => {
