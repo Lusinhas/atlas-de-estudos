@@ -30,7 +30,8 @@ type Lesson = z.infer<typeof schemas.lessons>;
 
 export type Changes = Record<string, unknown> &
   Partial<
-    Pick<Lesson, "content"> & Pick<Question, "statement" | "choices" | "solution">
+    Pick<Lesson, "content"> &
+      Pick<Question, "statement" | "context" | "choices" | "solution">
   >;
 
 export const schemas = {

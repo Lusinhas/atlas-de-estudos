@@ -1,7 +1,8 @@
-import { type Context, invalid, type Row } from "../../../runtime";
+import { type Context, Failure, invalid, type Row } from "../../../runtime";
 import { audit } from "../../session";
 import { children, mutation } from "../persistence";
 import { type Changes, type Resource, schemas } from "./schemas";
+import { questionSearch } from "./search";
 
 export async function save(
   ctx: Context,
@@ -29,12 +30,31 @@ export async function save(
     }
   }
 
-  const statements = [mutation(db, name, id, data, patch)];
+  const search =
+    patch && name === "questions" ? await questionSearch(db, id, data) : undefined;
+  const statements = [mutation(db, name, id, data, patch, search)];
 
   if (name === "questions") {
     statements.push(...children(db, id, data));
   }
 
   statements.push(audit(ctx, user, patch ? "update" : "create", name, id));
-  await db.batch(statements);
+
+  try {
+    await db.batch(statements);
+  } catch (error) {
+    if (
+      search &&
+      error instanceof Error &&
+      error.message.includes("NOT NULL constraint failed: questions.statement_text")
+    ) {
+      throw new Failure(
+        409,
+        "QUESTION_CHANGED",
+        "A questão mudou durante a edição. Reabra a ficha e tente novamente.",
+      );
+    }
+
+    throw error;
+  }
 }

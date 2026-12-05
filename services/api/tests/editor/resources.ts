@@ -4,6 +4,7 @@ import { type Client, confirm } from "../fixtures";
 import { login } from "../fixtures/credentials";
 import { assetResponse, essayResponse } from "../fixtures/schemas";
 import { courses, exams } from "../public/seed";
+import { editorialSearch } from "../search";
 import { audit } from "./audit";
 
 const page = z.object({ total: z.int(), items: z.array(z.object({ id: z.uuid() })) });
@@ -59,6 +60,7 @@ export async function resources(client: Client) {
   confirm(actions.total >= 2, "Auditoria pela ação registrada");
 
   await audit(client);
+  await editorialSearch(client, exam);
 }
 
 async function exact(client: Client, type: string, id: string) {

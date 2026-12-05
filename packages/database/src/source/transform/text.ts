@@ -5,9 +5,11 @@ export function plainText(blocks: ContentBlock[] | null): string {
   return plainTextFromBlocks(blocks ?? []);
 }
 
-export function questionText(
-  question: Pick<Question, "statement" | "context" | "choices">,
-) {
+type SearchableQuestion = Pick<Question, "statement" | "context"> & {
+  choices: readonly Pick<Question["choices"][number], "content">[];
+};
+
+export function questionText(question: SearchableQuestion) {
   const choices = question.choices.map((choice) => choice.content);
 
   return [question.statement, question.context, ...choices]
