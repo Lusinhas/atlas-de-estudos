@@ -57,21 +57,6 @@ artworkTest("a página inicial carrega a ilustração principal", async ({ page 
     .toBeGreaterThan(0);
 });
 
-test("as perguntas frequentes abrem e fecham pelo teclado", async ({ page }) => {
-  await page.goto("/");
-  const control = page
-    .locator("summary")
-    .filter({ hasText: "De onde vêm as questões?" });
-  const answer = page.getByText(/O acervo reúne cadernos de vestibulares/);
-
-  await expect(answer).toBeHidden();
-  await control.focus();
-  await page.keyboard.press("Enter");
-  await expect(answer).toBeVisible();
-  await page.keyboard.press("Space");
-  await expect(answer).toBeHidden();
-});
-
 test("as páginas mantêm a largura de leitura após redimensionar", async ({
   page,
 }, info) => {

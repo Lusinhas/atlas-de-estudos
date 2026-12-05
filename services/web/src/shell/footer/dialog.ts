@@ -4,6 +4,7 @@ export function useCredits() {
   const [open, setOpen] = useState(false);
   const anchor = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
+  const dismiss = useRef<HTMLButtonElement>(null);
 
   const close = useCallback(() => {
     setOpen(false);
@@ -14,6 +15,8 @@ export function useCredits() {
     if (!open) {
       return;
     }
+
+    dismiss.current?.focus({ preventScroll: true });
 
     function outside(event: Event) {
       if (event.target instanceof Node && !anchor.current?.contains(event.target)) {
@@ -39,5 +42,12 @@ export function useCredits() {
     };
   }, [open, close]);
 
-  return { anchor, trigger, open, close, toggle: () => setOpen((value) => !value) };
+  return {
+    anchor,
+    trigger,
+    dismiss,
+    open,
+    close,
+    toggle: () => setOpen((value) => !value),
+  };
 }
