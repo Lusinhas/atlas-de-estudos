@@ -64,6 +64,13 @@
       "when": 1796234489998,
       "tag": "0008_transcription",
       "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1796434260949,
+      "tag": "0009_media_journal",
+      "breakpoints": true
     }
   ]
 }

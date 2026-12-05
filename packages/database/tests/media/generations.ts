@@ -12,21 +12,31 @@ const pending = "WHERE asset_id='media-id' AND retired IS NOT NULL";
 
 export async function checkGenerations(db: D1Database) {
   const legacy = db.prepare(asset).bind(key, null);
+  const media = db.prepare("SELECT version FROM asset_catalog_revision WHERE id=1");
+  const version = await media.first<number>("version");
+  assert.ok(version !== null);
   await legacy.run();
   assert.equal(await db.prepare(lookup).bind(key).first("location"), key);
+  assert.equal(await media.first("version"), version);
 
   await db.batch([
     db.prepare("DELETE FROM assets WHERE key=?").bind(key),
     db.prepare(generation).bind(key, location, key),
   ]);
+  assert.equal(await media.first("version"), version + 1);
   await assert.rejects(legacy.run(), /media removal in progress/);
 
   await db.prepare(asset).bind(key, location).run();
+  await db.prepare("UPDATE assets SET alt='Descrição' WHERE key=?").bind(key).run();
+  assert.equal(await media.first("version"), version + 1);
+  await db.prepare("UPDATE assets SET mime='image/png' WHERE key=?").bind(key).run();
+  assert.equal(await media.first("version"), version + 2);
   const revert = db.prepare("UPDATE assets SET object_key=NULL WHERE key=?").bind(key);
   await assert.rejects(revert.run(), /media removal in progress/);
   assert.equal(await db.prepare(lookup).bind(key).first("location"), location);
 
   await checkHistory(db);
+  assert.equal(await media.first("version"), version + 3);
   await checkIndexes(db);
 }
 
