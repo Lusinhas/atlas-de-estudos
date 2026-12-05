@@ -5,7 +5,7 @@ import { target } from "./options";
 
 type Operation = "plan" | "deploy" | "migrate-remote";
 
-export async function release(action: Operation) {
+export async function release(action: Operation, execute = wrangler) {
   const setup = target();
   const cleanup: string[] = [];
 
@@ -25,7 +25,7 @@ export async function release(action: Operation) {
     );
 
     if (action === "migrate-remote") {
-      await wrangler([
+      await execute([
         "d1",
         "migrations",
         "apply",
@@ -50,7 +50,7 @@ export async function release(action: Operation) {
 
     for (const config of [backend, frontend]) {
       const flags = action === "plan" ? ["--dry-run"] : [];
-      await wrangler(["deploy", "--config", config, ...flags]);
+      await execute(["deploy", "--config", config, ...flags]);
     }
   } finally {
     await Promise.all(cleanup.map((path) => unlink(path)));

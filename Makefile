@@ -16,7 +16,7 @@ export WRANGLER_SEND_METRICS := false
 
 .PHONY: help install install-bun install-worker setup build build-frontend build-backend dev serve admin migrate \
         check check-tree check-space check-origin check-rust check-ts check-workflows test test-unit \
-        test-http test-browser chromium visual audit plan deploy migrate-remote
+        test-http test-browser test-operations chromium visual audit plan deploy migrate-remote
 
 help: ## Listar todos os comandos disponíveis.
 	@awk -F ' ## ' '/^[a-z][a-z-]*:/ { sub(/:.*/, "", $$1); printf "  make %-16s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
@@ -71,8 +71,8 @@ check-rust: ## Executar rustfmt e Clippy em código nativo e WebAssembly.
 	cd $(API) && cargo clippy --locked --target $(TARGET) --all-targets -- -D warnings
 
 check-ts: ## Executar Biome e verificar os tipos com TypeScript.
-	cd $(WEB) && $(BUN) "$(LINT)" check .
-	cd tests && $(BUN) "$(LINT)" check . ../scripts
+	cd $(WEB) && $(BUN) "$(LINT)" check --error-on-warnings .
+	cd tests && $(BUN) "$(LINT)" check --error-on-warnings . ../scripts
 	cd $(WEB) && $(BUN) ./node_modules/typescript/bin/tsc --noEmit
 	cd tests && $(BUN) ./node_modules/typescript/bin/tsc --noEmit
 
@@ -82,11 +82,14 @@ check-workflows: ## Validar os workflows do GitHub Actions com actionlint.
 test: build ## Compilar e rodar as suítes de backend, frontend e navegador.
 	cd $(API) && cargo test --locked
 	cd $(WEB) && $(BUN) test ./tests
-	$(MAKE) test-browser
+	$(MAKE) test-operations test-browser
 
 test-unit: ## Testar domínio, migrações e componentes com Rust e Bun.
 	cd $(API) && cargo test --locked --lib --test catalog --test database
 	cd $(WEB) && $(BUN) test ./tests
+
+test-operations: ## Conferir a publicação e a recuperação de erros do Wrangler.
+	$(BUN) test --path-ignore-patterns='**/*.spec.ts' ./tests
 
 test-http: ## Testar os contratos HTTP contra os Workers compilados.
 	cd $(API) && cargo test --locked --test http
@@ -107,10 +110,14 @@ audit: ## Consultar os avisos de segurança das dependências.
 	$(BUN) audit --cwd scripts
 	$(BUN) audit --cwd tests
 
-plan: $(if $(PREBUILT),,build) ## Simular a publicação dos dois Workers.
+ifneq ($(PREBUILT),1)
+plan deploy: build
+endif
+
+plan: ## Simular a publicação dos dois Workers.
 	$(BUN) scripts/index.ts plan
 
-deploy: $(if $(PREBUILT),,build) ## Publicar os dois Workers no ambiente configurado.
+deploy: ## Publicar os dois Workers no ambiente configurado.
 	$(BUN) scripts/index.ts deploy
 
 migrate-remote: ## Aplicar as migrações ao D1 remoto configurado.

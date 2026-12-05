@@ -4,6 +4,7 @@ import { separation } from "./spacing";
 
 export async function verify(part?: string) {
   const errors: string[] = [];
+  const sources = currentSources();
 
   if (part !== "space") {
     for (const service of ["backend", "frontend"]) {
@@ -13,17 +14,23 @@ export async function verify(part?: string) {
 
     layout("services/frontend/scripts", errors);
 
-    for (const group of ["local", "release", "verify", "origin"]) {
-      layout(`scripts/${group}`, errors);
+    const groups = new Set<string>();
+
+    for (const { path } of sources) {
+      const group = /^(?:scripts|tests)\/[^/]+(?=\/)/.exec(path)?.[0];
+
+      if (group) {
+        groups.add(group);
+      }
     }
 
-    layout("tests/browser", errors, true);
-    layout("tests/visual", errors, true);
-    layout("tests/support", errors, true);
+    for (const group of groups) {
+      layout(group, errors, group.startsWith("tests/"));
+    }
   }
 
   if (part !== "tree") {
-    for (const { path, body } of currentSources()) {
+    for (const { path, body } of sources) {
       errors.push(...separation(body, path));
     }
   }

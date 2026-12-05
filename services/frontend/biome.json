@@ -7,7 +7,8 @@
       "!**/dist",
       "!**/.atlas",
       "!**/test-results",
-      "!**/playwright-report"
+      "!**/playwright-report",
+      "!**/wrangler.task.*.json"
     ]
   },
   "formatter": {
