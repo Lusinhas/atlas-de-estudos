@@ -12,10 +12,14 @@ export function deferred(control: Control, mode: "public" | "disposable") {
     return "entrada sensível exige dados de teste específicos";
   }
 
+  const read =
+    (control.tag === "a" && Boolean(control.destination)) ||
+    /^get$/i.test(control.formMethod);
+
   if (
     mode === "public" &&
     ((control.formMethod && !/^get$/i.test(control.formMethod)) ||
-      mutation.test(control.name) ||
+      (!read && mutation.test(control.name)) ||
       /\/(?:api|conta|cadastro|entrar|verificar-email)(?:[/?#]|$)/.test(
         control.destination,
       ))

@@ -149,7 +149,11 @@ test("a exploração pública segue os controles exclusivos e mantém a gravaç�
         const button = exclusive
           ? `<button onclick="this.textContent='Detalhe exclusivo'; this.onclick=() => { this.remove(); fetch('/mudanca',{method:'POST'}).catch(() => {}) }">Ver opções</button>`
           : "";
-        return new Response(`<!doctype html><main><h1>Leitura</h1>${button}</main>`, {
+        const markup =
+          new URL(request.url).pathname === "/admin"
+            ? "<h1>Administração</h1>"
+            : `<h1>Leitura</h1><a href="/admin">Entrar</a>${button}`;
+        return new Response(`<!doctype html><main>${markup}</main>`, {
           headers: { "content-type": "text/html; charset=utf-8" },
         });
       },
@@ -193,6 +197,16 @@ test("a exploração pública segue os controles exclusivos e mantém a gravaç�
           operation: "click",
           candidate: expect.objectContaining({ name: "Detalhe exclusivo" }),
         }),
+      }),
+    );
+    expect(report.actions).toContainEqual(
+      expect.objectContaining({
+        outcome: "compared",
+        step: expect.objectContaining({
+          operation: "click",
+          candidate: expect.objectContaining({ name: "Entrar" }),
+        }),
+        routes: { reference: "/admin", candidate: "/admin" },
       }),
     );
     expect(report.deferred).toContain(
