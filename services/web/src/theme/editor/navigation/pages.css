@@ -1,9 +1,6 @@
 .actions.examPageActions {
   gap: 0.5rem 0;
 }
-.examPageActions > .button + .button {
-  margin-inline-start: 0.6rem;
-}
 .examPageAction {
   display: inline-grid;
   grid-template-columns: 0fr;
@@ -23,6 +20,9 @@
 .examPageAction .button {
   margin-inline: 3px 0.6rem;
   white-space: nowrap;
+}
+.examPageActions > .button + .button {
+  margin-inline-start: 0.6rem;
 }
 @media (prefers-reduced-motion: no-preference) {
   .examPageAction {
