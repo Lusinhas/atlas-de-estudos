@@ -1,14 +1,12 @@
 import { Eye, EyeOff } from "lucide-react";
-import { type ReactNode, useId, useState } from "react";
+import { useId, useState } from "react";
 
 export function Secret({
   label,
-  action,
   name = "password",
   creating = false,
 }: {
   label: string;
-  action?: ReactNode;
   name?: string;
   creating?: boolean;
 }) {
@@ -18,10 +16,7 @@ export function Secret({
 
   return (
     <div className="secret-field">
-      <div className="secret-label">
-        <label htmlFor={id}>{label}</label>
-        {action}
-      </div>
+      <label htmlFor={id}>{label}</label>
       <div>
         <input
           id={id}

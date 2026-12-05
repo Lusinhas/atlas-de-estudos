@@ -1,10 +1,9 @@
 import { useState } from "react";
 import { navigate } from "~/features/identity/access";
-import { Action, Secret } from "~/features/identity/controls";
+import { Action } from "~/features/identity/controls";
 import { MfaChallenge } from "~/features/identity/factors";
 import { destination, type StudentSession, submit } from "~/features/identity/session";
-import { Icon } from "~/ui/elements";
-import { Email } from "./register";
+import { Credentials } from "./register";
 
 export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
   const [state, update] = useState(initial);
@@ -21,8 +20,21 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
       )}
       <Action
         label="Entrar"
+        afterSubmit={
+          <div className="login-options">
+            <label>
+              <input name="rememberMe" type="checkbox" />
+              Lembrar de mim
+            </label>
+            <a href="/?conta=recuperar">Esqueci minha senha</a>
+          </div>
+        }
         perform={async (form) => {
-          const next = await submit<StudentSession>("login", Object.fromEntries(form));
+          const next = await submit<StudentSession>("login", {
+            email: form.get("email"),
+            password: form.get("password"),
+            rememberMe: form.has("rememberMe"),
+          });
           if (next.authenticated) {
             complete();
           } else {
@@ -30,18 +42,7 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
           }
         }}
       >
-        <Email />
-        <Secret
-          label="Senha"
-          action={
-            <a className="forgot-password" href="/?conta=recuperar">
-              <span>
-                <Icon name="key" size={16} />
-                Esqueci minha senha
-              </span>
-            </a>
-          }
-        />
+        <Credentials />
       </Action>
       {state.registrationOpen && (
         <a href={state.accessRequired ? "/?conta=cadastro" : "/cadastro"}>

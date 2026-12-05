@@ -34,43 +34,45 @@
 .identity-content .editor-form > .primary {
   justify-self: stretch;
 }
-.identity .forgot-password {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: #263f76;
-  font-size: 0.83rem;
-  font-weight: 650;
-  text-decoration: none;
-}
-.identity .forgot-password span {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0.28rem 0.55rem;
-  border: 1px solid #90a5c6;
-  border-radius: 8px;
-  background: #f1f6ff;
-  box-shadow: 0 2px #becde2;
-}
-@media (hover: hover) {
-  .identity .forgot-password:hover span {
-    border-color: #566fa0;
-    background: #e3edff;
-  }
-}
-.identity .forgot-password:focus-visible {
-  border-radius: 8px;
-  outline: 3px solid var(--blue);
-  outline-offset: 3px;
-}
-.identity .forgot-password:active span {
-  background: #dbe7fb;
-  box-shadow: inset 0 1px #98adc9;
-}
 .identity-content .panel > a {
   display: inline-block;
   margin-block: 0.45rem;
+}
+.login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  margin-top: -0.35rem;
+  font-size: clamp(0.72rem, 2.9vw, 0.9rem);
+}
+.identity .login-options label,
+.identity .login-options a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: inherit;
+  white-space: nowrap;
+}
+.identity .login-options label {
+  gap: 0.35rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.identity .login-options input[type="checkbox"] {
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  accent-color: var(--blue);
+}
+.identity .login-options a {
+  text-align: right;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.login-options a:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
 }
 .identity [role="alert"] {
   color: #912d38;
