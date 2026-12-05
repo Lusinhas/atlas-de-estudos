@@ -9,6 +9,8 @@ import {
   unplaced,
 } from "~/features/notebook/screens/shared/figures";
 
+import { Support } from "./support";
+
 export function Exercise({ item, images }: { item: Question; images: Gallery }) {
   const [choice, setChoice] = useState("");
   const task = useTask();
@@ -26,10 +28,10 @@ export function Exercise({ item, images }: { item: Question; images: Gallery }) 
   return (
     <article className="nb-paper" id={`questao-${item.id}`}>
       <h3>{title}</h3>
-      {item.context && (
+      {Array.isArray(item.context) && item.context.length > 0 && (
         <details open>
           <summary>Material de apoio</summary>
-          <Material images={images} value={item.context} />
+          <Support blocks={item.context} images={images} />
         </details>
       )}
       <Figures assets={extraFigures} images={images} />

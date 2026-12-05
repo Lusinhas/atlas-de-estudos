@@ -1,5 +1,5 @@
+import { Exercise } from "~/features/notebook/screens/offline/questions";
 import { Chapters } from "./chapters";
-import { Exercise } from "./exercise";
 import { usePacket } from "./packet";
 
 export function Reader({ id }: { id: string }) {
@@ -25,7 +25,7 @@ export function Reader({ id }: { id: string }) {
               <p>{lesson.subtitle}</p>
               <Chapters packet={packet} images={images} />
             </article>
-            <section aria-label="Questões da aula">
+            <section className="nb-paper" aria-label="Questões da aula">
               <h2>Pratique com cinco questões</h2>
               {packet.questions.map((item) => (
                 <Exercise item={item} images={images} key={item.id} />

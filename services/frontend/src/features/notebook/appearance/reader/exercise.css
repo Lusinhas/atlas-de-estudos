@@ -1,20 +1,20 @@
 .nb-reader fieldset {
-  padding: 0;
-  border: 0;
+  margin: 1rem 0;
+  padding: 0.75rem;
+  border: 1px solid #bdcce1;
+  border-radius: 8px;
   min-width: 0;
 }
 .nb-reader .nb-option {
-  display: flex;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
   align-items: baseline;
-  gap: 0.7rem;
+  column-gap: 0.65rem;
   padding: 0.45rem 0;
   cursor: pointer;
 }
-.nb-reader .nb-option .rich {
-  flex: 1;
-}
-.nb-reader .nb-option p {
-  margin: 0;
+.nb-reader .nb-option > :not(input) {
+  grid-column: 2;
 }
 .nb-reader .nb-answer,
 .nb-reader .st-btn {
