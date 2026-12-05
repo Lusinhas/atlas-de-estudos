@@ -26,4 +26,11 @@ test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ p
   await expect(page).toHaveURL(/\/art\/credits\.txt$/);
   await expect(page.locator("body")).toContainText("Stickers no Flaticon");
   await expect(page.locator("body")).toContainText("SIL Open Font License");
+
+  for (const font of ["inter", "incisa"]) {
+    const license = await page.request.get(`/fonts/${font}/OFL.txt`);
+
+    expect(license.status()).toBe(200);
+    expect(await license.text()).toContain("SIL OPEN FONT LICENSE");
+  }
 });

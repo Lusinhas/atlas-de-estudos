@@ -8,6 +8,7 @@ import { documentResponse } from "./render";
 
 const staticPath =
   /^\/(?:art|math|fonts|modules)\/.+\.(?:js|css|woff2?|png|jpe?g|webp|gif|svg|avif)$/i;
+const licenseFile = /^\/(?:art\/credits|fonts\/[^/]+\/OFL)\.txt$/;
 const staticRoot = /^\/(?:app\.(?:css|js)|sw\.js|favicon\.svg)$/;
 
 export default {
@@ -36,6 +37,7 @@ export default {
     if (
       staticRoot.test(url.pathname) ||
       staticPath.test(url.pathname) ||
+      licenseFile.test(url.pathname) ||
       /^\/art\/[a-z0-9_-]+$/i.test(url.pathname)
     ) {
       return runtime.forward("ASSETS", request);
