@@ -28,7 +28,7 @@ export function ModelPage({ model: m }: { model: Model }) {
             <ol>
               {m.comments?.map((c) => (
                 <li key={c.texto ?? c.text}>
-                  <b>{c.foco ?? c.focus}</b>
+                  <strong>{c.foco ?? c.focus}</strong>
                   <p>{c.texto ?? c.text}</p>
                 </li>
               ))}

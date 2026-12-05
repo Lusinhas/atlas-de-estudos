@@ -41,7 +41,7 @@
 .pr-model-grid aside li {
   counter-increment: comment;
   position: relative;
-  padding: 0 0 10.24px 29.2px;
+  padding: 0 0 10.24px 28.24px;
   font:
     440 15.04px / 1.55 Inter,
     sans-serif;
@@ -50,8 +50,15 @@
   border-top: 1px solid #d5e0ee;
   padding-top: 10.24px;
 }
+.pr-model-grid aside li:last-child {
+  padding-bottom: 0;
+}
+.pr-model-grid aside li strong {
+  display: block;
+  font-weight: 700;
+}
 .pr-model-grid aside li::before {
-  content: counter(comment);
+  content: counter(comment) "." / "";
   position: absolute;
   left: 0;
   color: #365780;
