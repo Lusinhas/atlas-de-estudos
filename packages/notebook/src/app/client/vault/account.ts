@@ -51,8 +51,7 @@ async function leave(permanent: boolean) {
     if (permanent) {
       const { remote, device, credentials } = await unlock(db);
 
-      await remote.membership(device.id);
-      await remote.erase();
+      await remote.erase(device.id);
       await unlinkDeletedVault(db, credentials.vaultId);
     } else {
       await unlink(db);
