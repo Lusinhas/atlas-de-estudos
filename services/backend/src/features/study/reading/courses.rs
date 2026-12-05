@@ -32,46 +32,20 @@ pub async fn detail(
             &[slug],
         )
         .await?;
-    let query = "SELECT l.*,coalesce(o.key,cl.position) sequence
+    let query = "SELECT l.*,coalesce(o.key,cl.position) sequence,
+        (SELECT json_group_array(DISTINCT s.id) FROM training_items i
+            JOIN training_stages s ON s.id=i.stage_id
+            JOIN training_tracks t ON t.id=s.track_id
+            WHERE i.lesson_id=l.id AND t.slug=?2) AS \"@stageIds\"
         FROM atlas_lesson l LEFT JOIN course_lessons cl ON cl.lesson_id=l.id
-            AND cl.course_id=?
-        LEFT JOIN course_study_orders seq ON seq.course_slug=?
+            AND cl.course_id=?1
+        LEFT JOIN course_study_orders seq ON seq.course_slug=?2
         LEFT JOIN json_each(seq.lessons) o ON o.value=l.slug
-        WHERE l.courseSlug=? OR cl.course_id IS NOT NULL OR o.key IS NOT NULL
+        WHERE l.courseSlug=?2 OR cl.course_id IS NOT NULL OR o.key IS NOT NULL
         ORDER BY sequence IS NULL,sequence,l._modulePosition,l.position,l.id";
-    let rows = db.rows(query, &[text(&course, "id"), slug, slug]).await?;
-    let complements = arrange(&mut stages, rows);
+    let rows = db.rows(query, &[text(&course, "id"), slug]).await?;
+    let complements = super::stages::arrange(&mut stages, rows);
     Ok(json!({"course":course,"stages":stages,"complements":complements}))
-}
-
-fn arrange(stages: &mut [Value], rows: Vec<Value>) -> Vec<Value> {
-    let endings: Value =
-        serde_json::from_str(include_str!("../../../../data/curriculum.json")).unwrap();
-    let mut stage_index = 0;
-    let mut complements = Vec::new();
-    for stage in stages.iter_mut() {
-        stage["lessons"] = json!([]);
-    }
-    for mut row in rows {
-        let selected = !crate::platform::store::field(&mut row, "sequence").is_null();
-        let Some(stage) = stages.get_mut(stage_index).filter(|_| selected) else {
-            complements.push(row);
-            continue;
-        };
-        let end = &endings[text(stage, "slug")];
-        let last = if end.is_string() {
-            row["slug"] == *end
-        } else {
-            text(stage, "description")
-                .trim_end_matches('.')
-                .ends_with(text(&row, "title"))
-        };
-        stage["lessons"].as_array_mut().unwrap().push(row);
-        if last {
-            stage_index += 1;
-        }
-    }
-    complements
 }
 
 pub fn sequence(course: &Value) -> Vec<(&Value, Option<&Value>)> {
