@@ -1,4 +1,7 @@
 import { describe, expect, test } from "bun:test";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { Library } from "~/features/study/catalog";
 import { endpoint, loadPage, matches, updated } from "~/features/study/routing";
 
 const address = (path: string) => new URL(path, "https://atlas.test");
@@ -14,6 +17,52 @@ describe("pesquisa no catálogo", () => {
     );
     expect(updated(url, "area", null)).toBe(
       "/aulas?busca=ra%C3%ADzes&curso=matematica",
+    );
+  });
+
+  test("preserva o formato dos links antigos e usa o nome atual na paginação", () => {
+    for (const kind of ["advanced", "base", "exam", "extension", "sub", "unit"]) {
+      const legacy = address(`/aulas?tipos=${kind}`);
+      expect(endpoint(legacy)).toBe(`/api/lessons?kinds=${kind}`);
+      expect(updated(legacy, "pagina", "2")).toBe(`/aulas?formato=${kind}&pagina=2`);
+    }
+
+    expect(endpoint(address("/aulas?tipos=base,exam"))).toBe(
+      "/api/lessons?kinds=base%2Cexam",
+    );
+    expect(endpoint(address("/aulas?tipos=base&tipos=unit"))).toBe(
+      "/api/lessons?kinds=base",
+    );
+  });
+
+  test("dá preferência ao formato atual, inclusive quando o filtro foi limpo", () => {
+    expect(endpoint(address("/aulas?tipos=base&formato=sub"))).toBe(
+      "/api/lessons?kinds=sub",
+    );
+    expect(endpoint(address("/aulas?formato=&tipos=exam&curso=matematica"))).toBe(
+      "/api/lessons?course=matematica",
+    );
+  });
+
+  test("restaura o formato selecionado e os resultados ao abrir um link antigo", () => {
+    const data = {
+      items: [],
+      total: 0,
+      page: 1,
+      pageSize: 24,
+      facets: { areas: [], courses: [], kinds: [{ kind: "exam" }] },
+    };
+    const render = (url: URL) =>
+      renderToStaticMarkup(createElement(Library, { url, data }));
+    const legacy = render(address("/aulas?tipos=exam"));
+
+    expect(legacy).toBe(render(address("/aulas?formato=exam")));
+    expect(legacy).toContain(
+      '<option value="exam" selected="">Problemas de prova</option>',
+    );
+    expect(legacy).toContain("Nenhuma aula nesta página.");
+    expect(render(address("/aulas?formato=&tipos=exam"))).toContain(
+      "Cursos por disciplina",
     );
   });
 

@@ -4,7 +4,7 @@ O Atlas reúne aulas, exercícios, treinos, provas, redações e ferramentas de 
 
 ## Estudo e prática
 
-- A biblioteca reúne aulas e estratégias. O curso organiza as aulas publicadas por etapa e exibe o material complementar separadamente. O leitor apresenta a sequência do curso, referências, exemplos e atividades quando o acervo oferece esses dados.
+- A biblioteca reúne aulas e estratégias. Em `/aulas`, o filtro de formato aceita `formato` e o nome antigo `tipos`. Se ambos estiverem no endereço, `formato` prevalece, inclusive quando estiver vazio. O curso organiza as aulas publicadas por etapa e exibe o material complementar separadamente. O leitor apresenta a sequência do curso, referências, exemplos e atividades quando o acervo oferece esses dados.
 - O banco permite buscar e filtrar questões por banca, ano, fase, assunto, área, dificuldade e tipo. A leitura de uma prova usa as questões do caderno selecionado. Ao abrir uma questão no contexto de um caderno, a navegação conserva esse contexto.
 - A paginação da biblioteca de aulas apresenta todas as páginas até sete. Em acervos maiores, oferece a primeira, a última e as vizinhas da página atual, preservando os filtros.
 - O simulado permite escolher de 1 a 60 questões e, por padrão, dura 30 minutos. Uma duração de 1 a 300 minutos encerra a tentativa ao vencer. Com **Sem limite de tempo**, a entrega é manual. Recarregar a aba conserva o modo, as respostas e o tempo por questão. A correção e o registro no caderno seguem o mesmo fluxo nos dois modos.

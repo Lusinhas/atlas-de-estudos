@@ -1,8 +1,13 @@
 import { areas, type Collection, kinds } from "~/features/study/course";
-
 import { Icon } from "~/ui/elements";
 
-export function Filter({ url, facets }: { url: URL; facets: Collection["facets"] }) {
+export function Filter({
+  params,
+  facets,
+}: {
+  params: URLSearchParams;
+  facets: Collection["facets"];
+}) {
   const fields = [
     ["Disciplina", "curso", facets.courses.map((c) => [c.slug, c.title])],
     ["Formato", "formato", facets.kinds.map((k) => [k.kind, kinds[k.kind]])],
@@ -17,14 +22,14 @@ export function Filter({ url, facets }: { url: URL; facets: Collection["facets"]
           type="search"
           name="busca"
           placeholder="Termo ou título da aula"
-          defaultValue={url.searchParams.get("busca") ?? ""}
+          defaultValue={params.get("busca") ?? ""}
         />
       </label>
       {fields.map(([title, name, options]) => (
         <label key={name}>
           {title}
           <span className="pr-select">
-            <select name={name} defaultValue={url.searchParams.get(name) ?? ""}>
+            <select name={name} defaultValue={params.get(name) ?? ""}>
               <option value="">Todas as opções</option>
               {options.map(([value, text]) => (
                 <option key={value} value={value}>
@@ -43,9 +48,7 @@ export function Filter({ url, facets }: { url: URL; facets: Collection["facets"]
         <a
           className="st-btn"
           href="/aulas"
-          data-applied={
-            Array.from(url.searchParams.values()).some(Boolean) || undefined
-          }
+          data-applied={Array.from(params.values()).some(Boolean) || undefined}
         >
           Limpar filtros
         </a>

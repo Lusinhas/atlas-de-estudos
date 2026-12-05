@@ -1,13 +1,14 @@
 import { areas, type Collection } from "~/features/study/course";
 import { Banner, Section, Trail } from "~/features/study/layout";
-import { updated } from "~/features/study/routing";
+import { libraryFilters, updated } from "~/features/study/routing";
 import { Icon } from "~/ui/elements";
 import { Filter } from "./filter";
 import { Results } from "./results";
 
 export function Library({ url, data }: { url: URL; data: Collection }) {
-  const area = url.searchParams.get("area");
-  const filtered = ["busca", "curso", "formato"].some((k) => url.searchParams.get(k));
+  const filters = libraryFilters(url);
+  const area = filters.get("area");
+  const filtered = ["busca", "curso", "formato"].some((key) => filters.get(key));
   const courses = data.facets.courses.filter((c) => !area || c.area === area);
 
   return (
@@ -45,7 +46,7 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
         </div>
       </Section>
       <Section title="Encontre uma aula">
-        <Filter url={url} facets={data.facets} />
+        <Filter params={filters} facets={data.facets} />
       </Section>
       {filtered ? (
         <Results url={url} data={data} />

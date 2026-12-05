@@ -1,3 +1,5 @@
+import { libraryFilters } from "./links";
+
 export type Api = (path: string, init?: RequestInit) => Promise<Response>;
 const parameters = {
   busca: "search",
@@ -38,10 +40,11 @@ export function endpoint(url: URL) {
     return entry ? `/api/lessons/${group}/${entry}` : `/api/courses/${group}`;
   }
 
+  const filters = libraryFilters(url);
   const query = new URLSearchParams();
 
   for (const [publicName, apiName] of Object.entries(parameters)) {
-    const value = url.searchParams.get(publicName);
+    const value = filters.get(publicName);
 
     if (value) {
       query.set(apiName, value);

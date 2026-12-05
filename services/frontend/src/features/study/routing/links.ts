@@ -10,8 +10,20 @@ export function lessonLink(lesson: Lesson, course?: string) {
   return `${prefix}/${encodeURIComponent(lesson.urlSlug || lesson.slug)}`;
 }
 
-export function updated(url: URL, key: string, value?: string | null) {
+export function libraryFilters(url: URL) {
   const params = new URLSearchParams(url.search);
+  const legacyKind = params.get("tipos");
+
+  if (legacyKind !== null && !params.has("formato")) {
+    params.set("formato", legacyKind);
+  }
+  params.delete("tipos");
+
+  return params;
+}
+
+export function updated(url: URL, key: string, value?: string | null) {
+  const params = libraryFilters(url);
   params.delete("pagina");
 
   if (value) {
