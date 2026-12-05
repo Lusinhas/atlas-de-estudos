@@ -10,6 +10,8 @@ O Worker público atende o domínio do Atlas. Seu binding `API` chama o backend.
 | `ATLAS_R2_BUCKET` | Nome do bucket. Também aceita `R2_BUCKET`. |
 | `WEB_DOMAIN` | Domínio HTTPS do frontend para as verificações de origem. |
 
+Para seguir o processo do início ao fim, use o guia ilustrado por comandos e pelos nomes das telas da Cloudflare e do GitHub. [Publicação passo a passo](deployment.md)
+
 ## Publicação automática pelo GitHub
 
 Um push na `master`, inclusive o merge de uma pull request, executa a verificação completa. Após o sucesso de **Pacotes de produção**, o job **Publicação na Cloudflare** baixa os mesmos arquivos, aplica as migrações pendentes ao D1 e publica o backend seguido do frontend. Pull requests chegam até a simulação do Wrangler. O GitHub guarda os pacotes por sete dias.

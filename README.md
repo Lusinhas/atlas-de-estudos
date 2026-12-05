@@ -29,7 +29,7 @@ Abra **[o Atlas local](http://127.0.0.1:8787)**. No primeiro build, o frontend b
 | Conhecer o código | [Arquitetura dos Workers](ARCHITECTURE.md) |
 | Consultar contratos e limites | [Especificação do Atlas](SPEC.md) |
 | Verificar uma mudança | [Guia de testes](docs/guides/verification.md) |
-| Publicar | [Operação na Cloudflare](docs/guides/operations.md) |
+| Publicar | [Publicação passo a passo](docs/guides/deployment.md) |
 
 [Índice da documentação](docs/README.md)
 
