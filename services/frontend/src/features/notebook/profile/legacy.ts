@@ -19,7 +19,31 @@ export async function legacyRows() {
   }
 }
 
-export async function legacyLink() {
+export function legacyLink() {
+  return metadata(false, async (store) => {
+    const rows = await read(store.getAll());
+
+    return rows.find((row) => row?.vaultId && row?.device?.id && row?.phrase);
+  });
+}
+
+export async function forgetLegacyLink(id: string) {
+  await metadata(true, async (store) => {
+    for (const key of await read(store.getAllKeys())) {
+      const row = await read(store.get(key));
+
+      if (row?.vaultId === id && typeof row.phrase === "string") {
+        delete row.phrase;
+        await read(store.keyPath === null ? store.put(row, key) : store.put(row));
+      }
+    }
+  });
+}
+
+async function metadata<T>(
+  write: boolean,
+  action: (store: IDBObjectStore) => Promise<T>,
+) {
   const db = await existing("atlas-caderno");
 
   if (!db) {
@@ -27,11 +51,11 @@ export async function legacyLink() {
   }
 
   try {
-    const rows = await transaction(db, ["meta"], false, async (tx) =>
-      read(tx.objectStore("meta").getAll()),
-    );
-
-    return rows.find((row) => row?.vaultId && row?.device?.id && row?.phrase);
+    if (db.objectStoreNames.contains("meta")) {
+      return await transaction(db, ["meta"], write, (tx) =>
+        action(tx.objectStore("meta")),
+      );
+    }
   } finally {
     db.close();
   }

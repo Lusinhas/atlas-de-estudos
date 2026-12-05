@@ -12,10 +12,23 @@ export function useSync() {
   const current = local.value;
   const linked = !!current?.vault;
   useEffect(() => {
-    legacyLink()
-      .then((value) => setPrevious(!!value))
-      .catch(() => {});
-  }, []);
+    let active = true;
+    setPrevious(false);
+
+    if (!linked) {
+      legacyLink()
+        .then((value) => {
+          if (active) {
+            setPrevious(!!value);
+          }
+        })
+        .catch(() => {});
+    }
+
+    return () => {
+      active = false;
+    };
+  }, [linked]);
   useEffect(() => {
     let active = true;
 

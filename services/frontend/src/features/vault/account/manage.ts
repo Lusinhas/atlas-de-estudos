@@ -1,6 +1,11 @@
 import type { Device, Profile } from "~/features/notebook/database";
 import { transaction } from "~/features/notebook/database";
-import { changeOwner, database, ensureOwner } from "~/features/notebook/profile";
+import {
+  changeOwner,
+  database,
+  ensureOwner,
+  forgetLegacyLink,
+} from "~/features/notebook/profile";
 import { connected } from "./links";
 
 export async function rename(local: Profile, target: Device, name: string) {
@@ -42,6 +47,7 @@ export async function remove(local: Profile, confirm: string) {
   }
 
   if (["delete", "local", local.device.id].includes(confirm)) {
+    await forgetLegacyLink(local.owner);
     await changeOwner(local.owner);
   }
 }
