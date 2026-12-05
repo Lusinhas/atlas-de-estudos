@@ -21,12 +21,14 @@ export function useDraft(initial?: Row) {
         revision: baseline?.revision,
       });
       replace(result.item);
+
       return result;
     } catch (error) {
       if ((error as { status?: number })?.status === 409 && initial) {
         const latest = await request(path, "GET", token);
         setRemote(latest.item);
       }
+
       throw error;
     }
   }
@@ -36,5 +38,6 @@ export function useDraft(initial?: Row) {
       replace(remote, local);
     }
   }
+
   return { fields, baseline, remote, version, save, reconcile };
 }

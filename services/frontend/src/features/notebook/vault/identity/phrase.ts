@@ -4,8 +4,10 @@ export async function createPhrase(
   secret = crypto.getRandomValues(new Uint8Array(32)),
 ) {
   const bytes = new Uint8Array(34);
+
   bytes.set(secret);
   bytes.set((await hash(secret)).slice(0, 2), 32);
+
   return (
     "ATLAS1-" +
     base32(bytes)
@@ -23,6 +25,7 @@ export async function decodePhrase(phrase: string) {
     version === "ATLAS2"
       ? base32(seed) + base32(await hash(seed)).slice(0, 5)
       : (await createPhrase(seed)).replaceAll("-", "").slice(6);
+
   if (
     !["ATLAS1", "ATLAS2"].includes(version) ||
     seed.length !== 32 ||
@@ -30,5 +33,6 @@ export async function decodePhrase(phrase: string) {
   ) {
     throw new Error("Confira a frase de sincronização completa.");
   }
+
   return seed;
 }

@@ -21,7 +21,9 @@ export class VaultClient {
 
   async request<T>(path: string, method = "GET", body?: unknown, search = "") {
     const query = new URLSearchParams(search);
+
     query.set("vaultId", this.identity.vaultId);
+
     const response = await fetch(`/api/${path}?${query}`, {
       method,
       headers: {
@@ -32,12 +34,14 @@ export class VaultClient {
       cache: "no-store",
     });
     const result = await response.json();
+
     if (!response.ok) {
       throw new RemoteError(
         response.status,
         result.error?.message ?? "Não foi possível acessar o cofre.",
       );
     }
+
     return result as T;
   }
 

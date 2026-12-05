@@ -49,6 +49,7 @@ export function begin(
 export function move(session: Session, index: number, now: number) {
   const id = session.items[session.index].id;
   const elapsed = Math.max(0, Math.min(session.deadline, now) - session.entered);
+
   return {
     ...session,
     index,

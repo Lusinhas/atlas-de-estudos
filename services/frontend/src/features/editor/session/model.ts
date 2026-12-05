@@ -43,50 +43,63 @@ export async function loadEditor(url: URL, api: Api): Promise<EditorState> {
     term: url.searchParams.get("busca") ?? "",
   };
   const auth = await api("/api/admin/me");
+
   if (!auth.ok) {
     if (auth.status !== 401 && auth.status !== 403) {
       throw Object.assign(new Error(), { status: auth.status });
     }
+
     return state;
   }
+
   const session = await auth.json();
   state.token = session.csrfToken;
   state.username = session.admin?.username;
+
   const resource = resources[section]?.[0];
+
   if (!resource) {
     return state;
   }
 
   const base = `/api/admin/${resource}`;
+
   if (!id) {
     const query = new URLSearchParams({
       page: url.searchParams.get("pagina") ?? "1",
       search: url.searchParams.get("busca") ?? "",
     });
     Object.assign(state, await json(api, `${base}?${query}`));
+
     return state;
   }
+
   if (!["novo", "nova", "criar"].includes(id)) {
     state.item = (await json(api, `${base}/${encodeURIComponent(id)}`)).item;
   }
+
   const links: Record<string, string> = {
     questions: "exams",
     exams: "institutions",
     lessons: "modules",
     essays: "institutions",
   };
+
   if (links[resource]) {
     state.options = (
       await json(api, `/api/admin/${links[resource]}?pageSize=100`)
     ).items;
   }
+
   return state;
 }
 
 async function json(api: Api, path: string) {
   const response = await api(path);
+
   if (!response.ok) {
     throw Object.assign(new Error(), { status: response.status });
   }
+
   return response.json();
 }

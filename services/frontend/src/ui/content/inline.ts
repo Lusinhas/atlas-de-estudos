@@ -14,14 +14,18 @@ export function inline() {
       if (node.tagName === "code" || !node.children) {
         return;
       }
+
       node.children = node.children.flatMap((child) => {
         if (child.type === "text") {
           return split(child.value ?? "");
         }
+
         visit(child);
+
         return [child];
       });
     }
+
     visit(tree);
   };
 }
@@ -30,6 +34,7 @@ function split(text: string): Element[] {
   const result: Element[] = [];
   const pattern = /\[(b|i|sup|sub)\]([\s\S]*?)\[\/\1\]/gi;
   let offset = 0;
+
   for (const match of text.matchAll(pattern)) {
     result.push({ type: "text", value: text.slice(offset, match.index) });
     result.push({
@@ -40,6 +45,7 @@ function split(text: string): Element[] {
     });
     offset = (match.index ?? 0) + match[0].length;
   }
+
   result.push({ type: "text", value: text.slice(offset) });
 
   return result;

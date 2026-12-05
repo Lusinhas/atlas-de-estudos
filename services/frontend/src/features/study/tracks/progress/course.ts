@@ -18,6 +18,7 @@ export function useCourseProgress(stages: Stage[], path: string) {
         .filter((row) => row.value.completed !== false)
         .map((row) => String(row.value.trainingId ?? row.id.replace(/^training:/, "")))
         .filter((key) => ids.has(key));
+
       if (active) {
         setDone(selected);
       }
@@ -27,6 +28,7 @@ export function useCourseProgress(stages: Stage[], path: string) {
     };
     check();
     window.addEventListener("atlas-notebook", check);
+
     return () => {
       active = false;
       window.removeEventListener("atlas-notebook", check);
@@ -46,5 +48,6 @@ export function useCourseProgress(stages: Stage[], path: string) {
       setError("Não foi possível salvar o progresso.");
     }
   }
+
   return { done, error, toggle };
 }

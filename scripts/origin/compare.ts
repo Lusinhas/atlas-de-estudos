@@ -17,9 +17,11 @@ export class Comparison {
   constructor(current: Document[]) {
     for (const { path, body } of current) {
       const words = tokens(body);
+
       for (let i = 0; i + windowSize <= words.length; i++) {
         const hash = key(words, i);
         const paths = this.candidates.get(hash) ?? new Set();
+
         paths.add(path);
         this.candidates.set(hash, paths);
       }
@@ -31,12 +33,14 @@ export class Comparison {
 
     for (let i = 0; i + windowSize <= words.length; i++) {
       const paths = this.candidates.get(key(words, i));
+
       if (!paths) {
         continue;
       }
 
       for (const path of paths) {
         const sources = this.matches.get(path) ?? new Set();
+
         sources.add(reference.path);
         this.matches.set(path, sources);
       }

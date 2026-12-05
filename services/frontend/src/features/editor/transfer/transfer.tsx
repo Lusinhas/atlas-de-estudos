@@ -25,6 +25,7 @@ export function Transfer({ token }: { token: string }) {
             action.run(async () => {
               const plan = await request("export/plan", "GET", token);
               setParts(plan.parts);
+
               return plan.parts.length ? undefined : "Nenhum volume disponível.";
             })
           }

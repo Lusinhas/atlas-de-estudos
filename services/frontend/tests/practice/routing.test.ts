@@ -9,6 +9,7 @@ describe("practice navigation", () => {
       origin,
     );
     const query = parameters(url);
+
     expect(query.getAll("areas")).toEqual(["humanas", "natureza"]);
     expect(query.get("sort")).toBe("oldest");
     expect(query.get("page")).toBe("2");
@@ -24,6 +25,7 @@ describe("practice navigation", () => {
       calls.push(path);
       return Response.json({ exam: { id: "segundo" } });
     });
+
     expect(calls).toEqual(["/api/exams/segundo?pageSize=30&page=2"]);
   });
 
@@ -33,6 +35,7 @@ describe("practice navigation", () => {
       called = path;
       return Response.json({ id: "q" });
     });
+
     expect(called).toBe("/api/questions/q?examId=b");
   });
 
@@ -44,6 +47,7 @@ describe("practice navigation", () => {
         path.startsWith("/api/exams?") ? { items: [{ id: "primeiro" }] } : {},
       );
     });
+
     expect(urls).toEqual([
       "/api/exams?institutions=uem&years=2024&pageSize=1",
       "/api/exams/primeiro?pageSize=30",

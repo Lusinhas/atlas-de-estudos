@@ -10,6 +10,7 @@ export function database() {
     opening = undefined;
     throw error;
   });
+
   return opening;
 }
 
@@ -19,32 +20,38 @@ async function initialize() {
     db.close();
     opening = undefined;
   };
+
   const marker = await read(
     db.transaction("meta").objectStore("meta").get("independent-import"),
   );
   const previous = marker ? [] : await legacyRows();
   await transaction(db, ["meta", "records", "archives"], true, async (tx) => {
     const meta = tx.objectStore("meta");
+
     if (!(await read(meta.get("device")))) {
       const device: Device = {
         id: crypto.randomUUID(),
         name: "Meu aparelho",
         platform: navigator.platform,
       };
+
       meta.put({ key: "device", value: device });
     }
+
     if (!marker && !(await read(meta.get("independent-import")))) {
       await migrate(tx, previous, (await state(tx)).owner);
       meta.put({ key: "independent-import", value: true });
     }
   });
   expectedOwner = (await transaction(db, ["meta"], false, state)).owner;
+
   return db;
 }
 
 export async function state(tx: IDBTransaction): Promise<Profile> {
   const rows = await read(tx.objectStore("meta").getAll());
   const values = Object.fromEntries(rows.map(({ key, value }) => [key, value]));
+
   return {
     ...values,
     owner: values.owner ?? values.vault?.vaultId ?? "offline",
@@ -66,8 +73,10 @@ export function adoptOwner(owner: string) {
 
 export async function ensureOwner(tx: IDBTransaction, owner: string) {
   const current = await state(tx);
+
   if (current.owner !== owner) {
     throw new Error("O caderno ativo mudou. Reabra esta página.");
   }
+
   return current;
 }

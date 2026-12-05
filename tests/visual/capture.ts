@@ -24,10 +24,12 @@ export async function session(
       redirect: "error",
       signal: AbortSignal.timeout(10_000),
     }).catch(() => null);
+
     if (!file) {
       await route.abort();
       return;
     }
+
     await route.fulfill({
       status: file.status,
       contentType: file.headers.get("content-type") || "image/png",
@@ -52,6 +54,7 @@ export async function photograph(
     const response = await page.goto(url.href, { waitUntil: "load", timeout: 45_000 });
 
     await page.locator("main").waitFor({ state: "visible" });
+
     const idle = await page.waitForLoadState("networkidle", { timeout: 4_000 }).then(
       () => true,
       () => false,

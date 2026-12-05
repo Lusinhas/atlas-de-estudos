@@ -10,12 +10,15 @@ export function useMatches(text: string, visible: boolean) {
     if (basic || !visible) {
       return;
     }
+
     const controller = new AbortController();
     setItems([]);
     setLabel("Buscando…");
+
     const timer = setTimeout(async () => {
       try {
         const next = await search(text, fetch, 3, controller.signal);
+
         if (!controller.signal.aborted) {
           setItems(next);
           setLabel(
@@ -28,6 +31,7 @@ export function useMatches(text: string, visible: boolean) {
         }
       }
     }, 160);
+
     return () => {
       clearTimeout(timer);
       controller.abort();

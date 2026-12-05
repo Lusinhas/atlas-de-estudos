@@ -16,9 +16,11 @@ export function Exercises({
 }) {
   const { lesson } = data;
   const exercises = partition(lesson.content ?? []).exercises;
+
   if (lesson.urlSlug === "fracoes-como-medida-e-reparticao") {
     exercises.sort((a, b) => rank(a) - rank(b));
   }
+
   return (
     <>
       <Assessment id={lesson.id} progress={progress} />
@@ -31,6 +33,7 @@ export function Exercises({
         const solution = c.blocks.filter(
           (b) => !intro.includes(b) && b.role !== "question",
         );
+
         return (
           <section className="st-exercise st-box" key={c.id} id={c.id}>
             <header>
@@ -62,8 +65,10 @@ function rank(c: Chapter) {
   if (c.title === "Resolução comentada") {
     return 0;
   }
+
   if (c.title === "Dois sucos na mesma jarra") {
     return 1;
   }
+
   return c.title.includes("aprofundamento") ? 3 : 2;
 }

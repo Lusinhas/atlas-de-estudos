@@ -31,15 +31,18 @@ export function useProgress(lesson: Lesson, path: string): Progress {
         if (!r.ok) {
           return;
         }
+
         const v = (await r.json()).version;
         const passed =
           (await readRecord("setting", `assessment:${lesson.id}`))?.version === v;
+
         if (active) {
           setVersion(v);
           setApproved(passed);
         }
       })
       .catch(() => {});
+
     return () => {
       active = false;
     };
@@ -57,5 +60,6 @@ export function useProgress(lesson: Lesson, path: string): Progress {
     setVersion(current);
     setApproved(true);
   }
+
   return { complete, approved, version, toggle, approve };
 }

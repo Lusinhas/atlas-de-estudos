@@ -3,6 +3,7 @@ import { RichText } from "~/ui/content";
 export function Formulas({ study }: { study: Study }) {
   const guide = study.formulaGuide;
   const relation = study.formulaRelation;
+
   return (
     <>
       {relation && (

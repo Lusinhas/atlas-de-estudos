@@ -30,6 +30,7 @@ export async function saveAttempt(attempt: Attempt, expectedOwner?: string) {
     }),
     expectedOwner,
   );
+
   if (attempt.reason) {
     await saveReason(questionId, attempt.reason, expectedOwner);
   }
@@ -44,11 +45,13 @@ export async function listAttempts(): Promise<Attempt[]> {
       )
       .map((r) => [r.value.id, r.value]),
   );
+
   return rows
     .filter((r) => r.collection === "answer")
     .map((row) => {
       const value = row.value;
       const reason = reasons.get(row.recordId);
+
       return {
         ...value,
         questionId: row.recordId,

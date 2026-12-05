@@ -30,6 +30,7 @@ export function ItemReader({
           warn("Questão indisponível.");
         }
       });
+
     return () => {
       active = false;
     };

@@ -33,6 +33,7 @@ export function accumulate(state: CourseState, completed: Candidate[]) {
   const fresh = completed
     .map((c) => c.lessonId)
     .filter((id) => !state.seen.includes(id));
+
   return {
     ...state,
     seen: [...state.seen, ...fresh],

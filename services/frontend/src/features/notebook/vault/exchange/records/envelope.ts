@@ -25,6 +25,7 @@ export async function seal(identity: Identity, row: Entry): Promise<Envelope> {
   const serialized = utf8.encode(JSON.stringify(row.value));
   const encrypted = await crypto.subtle.encrypt(algorithm, identity.key, serialized);
   const { collection, recordId, version, deviceId, updatedAt, deletedAt } = row;
+
   return {
     collection,
     recordId,
@@ -50,6 +51,7 @@ export async function unseal(identity: Identity, row: Envelope): Promise<Entry> 
   );
   const value: Fields = JSON.parse(new TextDecoder().decode(decrypted)) ?? {};
   const { collection, recordId, version, deviceId, updatedAt, deletedAt } = row;
+
   return {
     collection,
     recordId,

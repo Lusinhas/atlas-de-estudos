@@ -38,6 +38,7 @@ beforeAll(async () => {
     configurable: true,
     value: new EventTarget(),
   });
+
   const db = await openStore("atlas-caderno", 1, (target) => {
     target.createObjectStore("meta");
     target
@@ -48,6 +49,7 @@ beforeAll(async () => {
   });
   await transaction(db, ["records"], true, async (tx) => {
     const store = tx.objectStore("records");
+
     store.add(localNote);
     await read(
       store.add({
@@ -62,10 +64,12 @@ beforeAll(async () => {
 
 test("recupera cada proprietário e impede uma gravação em aba desatualizada", async () => {
   const offline = await profile();
+
   expect(offline.owner).toBe("offline");
   expect(await getNote("question", "77")).toBe("Anotação local");
   const vault = { vaultId: "vault-qa", phrase: "synthetic", createdAt: "2026-07-01" };
   await changeOwner("offline", vault, offline.device);
+
   expect(await getNote("question", "77")).toBe("Anotação do cofre");
   expect(await activeOwner()).toBe("vault-qa");
   await expect(
@@ -74,9 +78,11 @@ test("recupera cada proprietário e impede uma gravação em aba desatualizada",
   expect((await entries()).some((entry) => entry.collection === "answer")).toBe(false);
   await saveNote("question", "77", "Rascunho do cofre");
   await changeOwner(vault.vaultId);
+
   expect(await getNote("question", "77")).toBe("Anotação local");
   expect((await entries()).length).toBe(1);
   await changeOwner("offline", vault, offline.device);
+
   expect(await getNote("question", "77")).toBe("Rascunho do cofre");
   const db = await database();
   await transaction(db, ["meta"], true, async (tx) => {
@@ -84,5 +90,6 @@ test("recupera cada proprietário e impede uma gravação em aba desatualizada",
       tx.objectStore("meta").put({ key: "owner", value: "switched-elsewhere" }),
     );
   });
+
   await expect(saveNote("question", "99", "Outra conta")).rejects.toThrow("mudou");
 });

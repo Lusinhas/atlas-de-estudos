@@ -32,12 +32,15 @@ export function EssayPage({ essay }: { essay: Essay }) {
 
 function sections(blocks: Block[]) {
   const result: { title: string; blocks: Block[] }[] = [];
+
   for (const block of blocks) {
     if (block.type === "heading") {
       result.push({ title: block.text ?? "", blocks: [] });
       continue;
     }
+
     let section = result.at(-1);
+
     if (
       !section ||
       (section.blocks.at(-1)?.type === "source" && block.type === "paragraph")
@@ -45,7 +48,9 @@ function sections(blocks: Block[]) {
       section = { title: "Orientação de escrita", blocks: [] };
       result.push(section);
     }
+
     section.blocks.push(block);
   }
+
   return result;
 }

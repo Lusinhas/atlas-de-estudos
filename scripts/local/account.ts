@@ -12,6 +12,7 @@ function literal(value: string) {
 
 export async function provision() {
   const username = (Bun.env.ATLAS_ADMIN_USER || "editor").trim();
+
   if (!username || username.length > 64 || /[\p{C}]/u.test(username)) {
     throw new Error("Informe um nome editorial de até 64 caracteres.");
   }

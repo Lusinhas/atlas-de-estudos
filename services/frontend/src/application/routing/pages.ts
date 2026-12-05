@@ -21,6 +21,7 @@ export function route(path: string): Route {
       return domain;
     }
   }
+
   switch (path) {
     case "/":
       return { Page: Home, loadPage: empty };

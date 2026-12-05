@@ -5,8 +5,10 @@ import { cacheable, readerUrl } from "~/features/notebook/worker/policy";
 
 test("endereça o leitor por aula e só guarda recursos públicos da aplicação", () => {
   const origin = "https://teste.example";
+
   expect(readerUrl("a&b")).toBe("/caderno/sem-rede/leitor.html?aula=a%26b");
   expect(cacheable(new URL(readerUrl("a"), origin), origin)).toBe(true);
+
   for (const path of [
     "/api/sync/pull",
     "/sincronizar",
@@ -29,5 +31,6 @@ test("reúne as figuras usadas nas alternativas e remove repetições", () => {
       },
     ],
   };
+
   expect(media(packet as unknown as Packet)).toEqual([image]);
 });

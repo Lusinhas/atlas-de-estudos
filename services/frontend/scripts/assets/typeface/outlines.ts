@@ -30,11 +30,13 @@ const cuts: Record<string, [number, number, number][]> = {
 export function cutLetters(glyphs: TTF.Glyph[]) {
   for (const [name, edits] of Object.entries(cuts)) {
     const glyph = glyphs.find((entry) => entry.name === name);
+
     if (!glyph) {
       throw new Error(`A matriz não contém a letra ${name}.`);
     }
 
     const points = glyph.contours.flat();
+
     for (const [index, dx, dy] of edits) {
       points[index].x += dx;
       points[index].y += dy;

@@ -10,12 +10,14 @@ test("resumes a numbered ZIP at the interrupted volume", async () => {
   const files = [new File([new Uint8Array(packed)], "volumes.zip")];
   const batch = new ImportBatch();
   await batch.prepare(files);
+
   const sent: string[] = [];
 
   await expect(
     batch.resume(
       async (file) => {
         sent.push(await file.text());
+
         if (sent.length === 2) {
           throw new Error("interrupted");
         }
@@ -31,6 +33,7 @@ test("resumes a numbered ZIP at the interrupted volume", async () => {
     },
     () => {},
   );
+
   expect(sent).toEqual(["first", "second", "second"]);
   expect(batch.completed).toBe(2);
 });

@@ -22,11 +22,13 @@ function Block({ value }: { value: unknown }) {
       </>
     );
   }
+
   if (!value || typeof value !== "object") {
     return <Prose text={value} />;
   }
 
   const item = value as Data;
+
   switch (item.type) {
     case "formula":
       return <Prose text={`$$\n${item.tex ?? item.text ?? ""}\n$$`} />;

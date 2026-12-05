@@ -2,6 +2,7 @@ export async function download(url: string) {
   for (let attempt = 1; ; attempt++) {
     try {
       const response = await fetch(url, { signal: AbortSignal.timeout(20000) });
+
       if (!response.ok) {
         throw new Error(`HTTP ${response.status}`);
       }
@@ -11,6 +12,7 @@ export async function download(url: string) {
       if (attempt >= 3) {
         throw new Error(`Não foi possível obter ${url}.`, { cause });
       }
+
       await Bun.sleep(attempt * 400);
     }
   }

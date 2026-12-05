@@ -12,11 +12,13 @@ export async function fixture(port = 0) {
   const state = await mkdtemp(join(tmpdir(), "atlas-suite-"));
   Bun.env.STATE = state;
   Bun.env.PORT = String(port);
+
   let host: Awaited<ReturnType<typeof startLocal>> | undefined;
 
   const close = async () => {
     await host?.dispose();
     await rm(state, { force: true, recursive: true });
+
     for (const [key, value] of Object.entries(previous)) {
       if (value === undefined) {
         delete Bun.env[key];
@@ -33,11 +35,13 @@ export async function fixture(port = 0) {
       stderr: "inherit",
       env: Bun.env,
     });
+
     if (await migrations.exited) {
       throw new Error("As migrações locais da suíte falharam.");
     }
 
     host = await startLocal();
+
     const password = randomBytes(20).toString("hex");
     await seed(host, password);
 

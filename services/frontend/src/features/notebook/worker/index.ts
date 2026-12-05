@@ -23,6 +23,7 @@ worker.addEventListener("message", (event) => {
   if (event.data?.type !== "prepare-reader" || typeof event.data.id !== "string") {
     return;
   }
+
   const port = event.ports[0];
   const run = async () => {
     const cache = await caches.open(cacheName);
@@ -33,12 +34,14 @@ worker.addEventListener("message", (event) => {
 });
 worker.addEventListener("fetch", (event) => {
   const { request } = event;
+
   if (
     request.method !== "GET" ||
     !cacheable(new URL(request.url), worker.location.origin)
   ) {
     return;
   }
+
   event.respondWith(
     fetch(request).catch(async () => {
       const cache = await caches.open(cacheName);

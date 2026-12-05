@@ -4,6 +4,7 @@ import { prepareReader, readerUrl } from "./prepare";
 
 async function ready(id: string) {
   const url = readerUrl(id);
+
   if (
     "serviceWorker" in navigator &&
     (await caches.match(url)) &&
@@ -11,6 +12,7 @@ async function ready(id: string) {
   ) {
     return;
   }
+
   await prepareReader(id);
 }
 
@@ -23,14 +25,17 @@ export function useCached(items: Item[]) {
         setCached((prior) => new Map(prior).set(id, ok));
       }
     };
+
     for (const item of items) {
       ready(item.id)
         .then(() => mark(item.id, true))
         .catch(() => mark(item.id, false));
     }
+
     return () => {
       active = false;
     };
   }, [items]);
+
   return cached;
 }

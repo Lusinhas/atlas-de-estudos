@@ -7,6 +7,7 @@ async function sheet(collection: string, kind: string, id: string, url?: string)
     (kind === "lesson" && id.includes("--")
       ? `/aulas/${id.replace("--", "/")}`
       : undefined);
+
   return (
     (await findEntry(collection, ids, `${kind}Id`, id)) ??
     (anchor ? await findEntry(collection, [], "href", anchor) : undefined)
@@ -74,6 +75,7 @@ async function draft(id: string, url?: string) {
     "href",
     url || `/redacoes/${encodeURIComponent(id)}`,
   );
+
   return canonical ?? (await findEntry("draft", [id, `essay:${id}`], "essayId", id));
 }
 

@@ -11,6 +11,7 @@ export function ReferenceCard({ item, open }: { item: Reference; open?: boolean 
       </section>
     );
   }
+
   return (
     <details className="pr-card pr-reference">
       <summary>

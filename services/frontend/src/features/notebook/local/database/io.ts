@@ -18,22 +18,26 @@ export function openStore(
       request.transaction?.abort();
     }
   };
+
   return read(request);
 }
 
 export async function existing(name: string) {
   if (indexedDB.databases) {
     const databases = await indexedDB.databases();
+
     if (!databases.some((item) => item.name === name)) {
       return undefined;
     }
   }
+
   try {
     return await openStore(name);
   } catch (error) {
     if (error instanceof DOMException && error.name === "AbortError") {
       return undefined;
     }
+
     throw error;
   }
 }
@@ -50,6 +54,7 @@ export async function transaction<T>(
     tx.onabort = () => reject(tx.error ?? new Error("Gravação interrompida."));
     tx.onerror = () => reject(tx.error);
   });
+
   try {
     const [result] = await Promise.all([operation(tx), done]);
     return result;
@@ -57,6 +62,7 @@ export async function transaction<T>(
     try {
       tx.abort();
     } catch {}
+
     throw error;
   }
 }

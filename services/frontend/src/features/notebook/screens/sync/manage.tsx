@@ -19,6 +19,7 @@ export function Manage({
 }) {
   const [open, setOpen] = useState(false);
   const [confirm, setConfirm] = useState("");
+
   return (
     <>
       <div className="nb-columns">

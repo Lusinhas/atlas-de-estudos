@@ -19,6 +19,7 @@ export function Resources({ q }: { q: Question }) {
         }
       })
       .catch(() => show("Não foi possível abrir a anotação."));
+
     return () => {
       active = false;
     };
@@ -39,6 +40,7 @@ export function Resources({ q }: { q: Question }) {
       show("Não foi possível salvar a anotação.");
     }
   }
+
   return (
     <aside aria-label="Caderno e prova" className="pr-sidebar">
       <section className="pr-card">

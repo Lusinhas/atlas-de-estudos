@@ -6,6 +6,7 @@ export function Badge({ value }: { value: string }) {
   if (!value) {
     return null;
   }
+
   const level = caption(value);
 
   return (

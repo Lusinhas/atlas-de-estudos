@@ -31,6 +31,7 @@ export function Quick({
       </>
     );
   }
+
   return (
     <section className="st-paper st-quick">
       <span className="st-book">

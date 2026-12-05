@@ -57,6 +57,7 @@ try {
       report.push({ device, path, position, states, issues, ...result });
       console.log(`${device} ${path}: ${result.changed}/${result.pixels} pixels`);
     }
+
     await Promise.all(contexts.map((context) => context.close()));
   }
 } finally {

@@ -36,6 +36,7 @@ export function documentResponse(page: Snapshot, method: string) {
   }
 
   const body = method === "HEAD" ? null : `<!doctype html>${markup}`;
+
   return new Response(body, { status: page.status, headers });
 }
 

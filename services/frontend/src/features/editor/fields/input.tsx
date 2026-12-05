@@ -14,6 +14,7 @@ export function Input({ name, value, options, section }: Field) {
   const id = useId();
   const label =
     name === "context" && section === "redacoes" ? "Textos motivadores" : labels[name];
+
   if (name === "choices") {
     const list: Row[] = Array.isArray(value) ? value : [];
     const letters = new Set([
@@ -24,6 +25,7 @@ export function Input({ name, value, options, section }: Field) {
       "E",
       ...list.map((c) => String(c.letter)),
     ]);
+
     return (
       <fieldset>
         <legend>Alternativas</legend>
@@ -40,6 +42,7 @@ export function Input({ name, value, options, section }: Field) {
       </fieldset>
     );
   }
+
   if (structured.includes(name)) {
     return (
       <label>
@@ -48,6 +51,7 @@ export function Input({ name, value, options, section }: Field) {
       </label>
     );
   }
+
   if (["kind", "answer", "publication"].includes(name)) {
     const publication = name === "publication";
     const choices = publication
@@ -62,6 +66,7 @@ export function Input({ name, value, options, section }: Field) {
             ["discursiva", "discursiva"],
           ]
         : [["", "Sem gabarito"], ...["A", "B", "C", "D", "E"].map((key) => [key, key])];
+
     return (
       <label>
         {label}
@@ -77,6 +82,7 @@ export function Input({ name, value, options, section }: Field) {
   }
 
   const relation = ["examId", "moduleId", "institutionId"].includes(name);
+
   return (
     <>
       <label>

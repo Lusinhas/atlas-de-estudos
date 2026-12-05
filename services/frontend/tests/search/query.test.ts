@@ -13,6 +13,7 @@ test("retains per-kind destinations for identically titled results", async () =>
       expect(new URL(path, "https://atlas.test").searchParams.get("search")).toBe(
         "fusão",
       );
+
       return Response.json(data);
     },
     3,

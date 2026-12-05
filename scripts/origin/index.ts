@@ -25,6 +25,7 @@ export async function compareSources(references: string[]) {
   for (const ref of previous) {
     for (const file of priorSources(ref)) {
       const hash = digest(file.body);
+
       if (!inspected.has(hash)) {
         comparison.inspect(file);
         inspected.add(hash);
@@ -43,6 +44,7 @@ export async function compareSources(references: string[]) {
   for (const { path, body } of equal) {
     console.log(`Igual: ${path} ↔ ${shared.get(digest(body))}`);
   }
+
   for (const line of overlaps) {
     console.log(line);
   }

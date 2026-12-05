@@ -26,6 +26,7 @@ export function gradeSession(s: Session) {
     revision,
     choice: s.choices[id] || null,
   }));
+
   return api.read<Score>("simulations", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -38,6 +39,7 @@ export async function recordScore(s: Session, score: Score, owner: string) {
     if (!result.choice || !["incorrect", "correct"].includes(result.status)) {
       continue;
     }
+
     const item = s.items.find((i) => i.id === result.id);
     await saveAttempt(
       {

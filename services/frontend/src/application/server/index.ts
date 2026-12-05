@@ -16,9 +16,11 @@ export default {
     if (url.pathname.startsWith("/api/")) {
       return env.API.fetch(request);
     }
+
     if (!["GET", "HEAD"].includes(request.method)) {
       return new Response(null, { status: 405, headers: { Allow: "GET, HEAD" } });
     }
+
     if (
       /^\/(?:art|math|fonts)\/|^\/(?:app\.(?:css|js)|sw\.js|favicon\.svg)$/.test(
         url.pathname,
@@ -28,11 +30,13 @@ export default {
     }
 
     const location = redirect(url);
+
     if (location) {
       return Response.redirect(location, 308);
     }
 
     const page = await load(request, env.API);
+
     return documentResponse(page, request.method);
   },
 };

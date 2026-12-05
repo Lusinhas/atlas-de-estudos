@@ -25,24 +25,31 @@ export async function incisa(source: Uint8Array) {
   const edited = font.write({ type: "ttf", hinting: true, toBuffer: true });
   const changed = readSfntOtf(edited).tables;
   const tables = sfnt.tables;
+
   for (const tag of ["glyf", "loca"]) {
     tables.set(tag, required(changed, tag));
   }
+
   const indexFormat = required(changed, "head").readUInt16BE(50);
   required(tables, "head").writeUInt16BE(indexFormat, 50);
+
   const colon = glyphs.findIndex((glyph) => glyph.name === "colon");
+
   if (colon < 0) {
     throw new Error("Falta o glifo de dois-pontos na matriz de Atlas Incisa.");
   }
+
   required(tables, "hmtx").writeInt16BE(17, 4 * colon + 2);
   tables.set("name", familyNames(required(tables, "name")));
 
   await woff2.init();
+
   return woff2.encode(writeSfntOtf(sfnt));
 }
 
 function required(tables: Map<string, Buffer>, tag: string) {
   const table = tables.get(tag);
+
   if (!table) {
     throw new Error(`A matriz tipográfica não contém a tabela ${tag}.`);
   }

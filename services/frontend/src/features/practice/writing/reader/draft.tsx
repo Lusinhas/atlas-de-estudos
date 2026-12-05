@@ -29,6 +29,7 @@ export function Draft({ id, title }: { id: string; title: string }) {
         }
       })
       .catch(() => show("Não foi possível abrir o rascunho."));
+
     return () => {
       active = false;
     };
@@ -43,6 +44,7 @@ export function Draft({ id, title }: { id: string; title: string }) {
       show("Não foi possível salvar o rascunho.");
     }
   }
+
   return (
     <section className="pr-card pr-pad pr-draft" id="rascunho">
       <h2>Seu rascunho</h2>

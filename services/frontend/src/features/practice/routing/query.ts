@@ -18,10 +18,12 @@ export function parameters(url: URL, size = 18) {
 
   for (const [name, value] of url.searchParams) {
     const key = names[name] ?? name;
+
     if (value && Object.values(names).includes(key)) {
       query.append(key, translate(key, value));
     }
   }
+
   return query;
 }
 
@@ -36,6 +38,7 @@ function translate(key: string, value: string) {
       )[value] ?? value
     );
   }
+
   return key === "hasSolution" && value === "1" ? "true" : value;
 }
 

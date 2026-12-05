@@ -48,6 +48,7 @@ export function problems(state: Capture, screen: string) {
   }
 
   const missing = state.images.filter((image) => !image.loaded);
+
   issues.push(...missing.map((image) => `imagem ausente: ${image.source}`));
   issues.push(...state.errors, ...state.loading);
 

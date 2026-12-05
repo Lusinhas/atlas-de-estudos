@@ -7,6 +7,7 @@ export async function connect(name: string, supplied?: string) {
   if (!name.trim()) {
     throw new Error("Informe o nome deste aparelho.");
   }
+
   const before = await profile();
   const phrase = supplied === undefined ? await createPhrase() : supplied.trim();
   const identity = await derive(phrase);
@@ -23,6 +24,7 @@ export async function connect(name: string, supplied?: string) {
     await client.request("vaults/authenticate", "POST", { vaultId: identity.vaultId });
     await client.register(device);
   }
+
   const vault = {
     vaultId: identity.vaultId,
     phrase,
@@ -34,17 +36,21 @@ export async function connect(name: string, supplied?: string) {
 export async function restoreLink() {
   const before = await profile();
   const legacy = await legacyLink();
+
   if (!legacy) {
     throw new Error("Nenhum vínculo anterior foi encontrado.");
   }
+
   const client = new VaultClient(await derive(legacy.phrase));
   const remote = await client.current();
+
   if (
     remote.vaultId !== legacy.vaultId ||
     !remote.devices.some((device) => device.id === legacy.device.id)
   ) {
     throw new Error("Este aparelho já não está vinculado ao cofre.");
   }
+
   await changeOwner(
     before.owner,
     {
@@ -58,12 +64,16 @@ export async function restoreLink() {
 
 export async function connected() {
   const local = await profile();
+
   if (!local.vault) {
     throw new Error("Conecte o caderno a um cofre.");
   }
+
   const client = new VaultClient(await derive(local.vault.phrase));
+
   if (client.identity.vaultId !== local.owner || local.vault.vaultId !== local.owner) {
     throw new Error("Confira o vínculo deste aparelho antes de sincronizar.");
   }
+
   return { local, client };
 }

@@ -49,6 +49,7 @@ export function Dashboard({ state }: { state: EditorState }) {
               action.run(async () => {
                 await request("logout", "POST", state.token ?? "");
                 location.assign("/admin");
+
                 return undefined;
               })
             }

@@ -17,6 +17,7 @@ export async function compile(
     conditions: server ? ["worker", "workerd", "browser"] : ["browser"],
     drop: ["debugger"],
   });
+
   if (!result.success) {
     throw new AggregateError(result.logs, `Falha ao compilar ${entry}`);
   }

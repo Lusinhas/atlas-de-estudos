@@ -41,6 +41,7 @@ export function Review({
 }) {
   const status = (metadata as { transcription?: { status?: string } })?.transcription
     ?.status;
+
   return (
     <>
       <p>Transcrição: {status === "verified" ? "Verificada" : "Pendente"}</p>

@@ -13,6 +13,7 @@ type Props = {
 export function DeviceCard({ device, local, busy, onRemove, execute }: Props) {
   const [name, setName] = useState(device.name);
   const current = local.device.id === device.id;
+
   return (
     <section className="panel">
       <h3>{device.name}</h3>

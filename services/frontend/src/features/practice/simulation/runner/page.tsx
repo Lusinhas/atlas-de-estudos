@@ -26,6 +26,7 @@ export function Simulation({ catalog }: { catalog: Catalog }) {
           show("Não foi possível abrir o caderno. Reabra o simulado para continuar.");
         }
       });
+
     return () => {
       active = false;
       unsubscribe();

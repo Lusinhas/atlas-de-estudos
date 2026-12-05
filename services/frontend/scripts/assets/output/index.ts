@@ -8,5 +8,6 @@ export async function emit(path: string, bytes: Uint8Array) {
   const contents = path.endsWith(".webp")
     ? await webp(bytes, path.startsWith("art/tracks/"))
     : bytes;
+
   await Bun.write(join("dist", path), contents);
 }

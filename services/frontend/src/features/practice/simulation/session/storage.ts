@@ -11,6 +11,7 @@ export function restore(owner: string, storage?: Store): Session | null {
     const s = JSON.parse(
       (storage ?? sessionStorage).getItem(storageKey(owner)) ?? "null",
     ) as Session | null;
+
     if (
       !s ||
       !Array.isArray(s.items) ||
@@ -25,6 +26,7 @@ export function restore(owner: string, storage?: Store): Session | null {
     ) {
       return null;
     }
+
     return s;
   } catch {
     return null;

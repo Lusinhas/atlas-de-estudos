@@ -22,13 +22,17 @@ export function useAttempt(q: Question) {
     listAttempts()
       .then((records) => {
         const record = records.find((row) => row.questionId === q.id);
+
         if (!record || !active) {
           return;
         }
+
         mark(!!record.reviewLater);
+
         if (!record.choice) {
           return;
         }
+
         choose(record.choice);
         select(
           propositions(q)
@@ -41,6 +45,7 @@ export function useAttempt(q: Question) {
         report({ value: record.choice, correct: record.correct });
       })
       .catch(() => warn("Não foi possível consultar a resposta anterior."));
+
     return () => {
       active = false;
     };
@@ -49,6 +54,7 @@ export function useAttempt(q: Question) {
   async function submit() {
     const correct = grade(q, value, self);
     busy(true);
+
     try {
       await saveAttempt({
         questionId: q.id,

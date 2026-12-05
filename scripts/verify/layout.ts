@@ -14,6 +14,7 @@ export function layout(path: string, issues: string[], tests = false) {
   if (!tests && !modules.some((entry) => indexes.test(entry.name))) {
     issues.push(`${path} precisa de uma entrada de módulo.`);
   }
+
   if (code.length > 4 || (!tests && code.length && directories.length)) {
     issues.push(`${path} precisa agrupar seus módulos por responsabilidade.`);
   }

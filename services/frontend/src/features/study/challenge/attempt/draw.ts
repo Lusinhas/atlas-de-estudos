@@ -23,6 +23,7 @@ export async function enterCourse(course: string, state: CourseState, draw: bool
   }
 
   const response = await fetch(`/api/surprise-training/${encodeURIComponent(course)}`);
+
   if (!response.ok) {
     return state;
   }

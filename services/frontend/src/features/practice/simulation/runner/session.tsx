@@ -31,7 +31,9 @@ export function Runner({ catalog, owner }: { catalog: Catalog; owner: string }) 
     if (!session || session.locked) {
       return;
     }
+
     const id = setInterval(() => tick(Date.now()), 500);
+
     return () => clearInterval(id);
   }, [session]);
 
@@ -40,14 +42,18 @@ export function Runner({ catalog, owner }: { catalog: Catalog; owner: string }) 
       if (lock.current || s.score) {
         return;
       }
+
       lock.current = true;
       busy(true);
       show("");
+
       const settled = s.locked ? s : { ...move(s, s.index, Date.now()), locked: true };
       set(settled);
+
       try {
         const score = await gradeSession(settled);
         set({ ...settled, score });
+
         try {
           await recordScore(settled, score, owner);
         } catch {

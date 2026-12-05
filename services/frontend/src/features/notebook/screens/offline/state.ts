@@ -27,13 +27,17 @@ export function useDownloads(choices: Choice[]) {
   const cached = useCached(saved.value);
   const consult = async () => {
     const response = await fetch(`/api/offline/${encodeURIComponent(id)}`);
+
     if (!response.ok) {
       throw new Error("Não foi possível consultar o conjunto.");
     }
+
     const packet: Packet = await response.json();
+
     if (packet.lesson?.lesson?.id !== id || packet.questions?.length !== 5) {
       throw new Error("Este conjunto está incompleto.");
     }
+
     setPreview(packet);
   };
   const confirm = async () => {
@@ -45,6 +49,7 @@ export function useDownloads(choices: Choice[]) {
     }
   };
   const assets = preview ? media(preview) : [];
+
   return {
     cached,
     id,

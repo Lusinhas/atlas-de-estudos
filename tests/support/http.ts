@@ -11,6 +11,7 @@ try {
   }
 
   const server = await fixture();
+
   try {
     const { origin, password } = server;
     const frame = JSON.stringify({ origin, password, editor, question });

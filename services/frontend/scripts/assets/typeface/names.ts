@@ -17,6 +17,7 @@ export function familyNames(original: Buffer) {
   for (let entry = 0; entry < count; entry++) {
     const record = 6 + entry * 12;
     const updated = replacements.get(table.readUInt16BE(record + 6));
+
     if (updated) {
       const bytes = Buffer.from(updated, "utf16le").swap16();
       table.writeUInt16BE(bytes.length, record + 8);

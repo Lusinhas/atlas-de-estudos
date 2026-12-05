@@ -6,6 +6,7 @@ test("unchanged rich blocks and choice metadata survive unrelated edits", () => 
   const choices = [{ letter: "A", content, assetId: "recurso" }];
   const item = { title: "Questão", statement: content, choices };
   const form = new FormData();
+
   form.set("title", "Revisão da questão");
   form.set("statement", display(item.statement));
   form.set("choice-A", display(content));
@@ -17,6 +18,7 @@ test("unchanged rich blocks and choice metadata survive unrelated edits", () => 
 
 test("clearing a publication date sends an explicit null", () => {
   const form = new FormData();
+
   form.set("publication", "draft");
 
   expect(

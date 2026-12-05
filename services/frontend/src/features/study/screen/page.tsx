@@ -28,15 +28,18 @@ function Content({ url, data }: { url: URL; data: unknown }) {
       </section>
     );
   }
+
   if ("lesson" in data) {
     const response = data as Reading;
     const reading = { ...response, study: response.study ?? {} };
+
     return (
       <Guard course={reading.lesson.course?.slug ?? ""} lesson={reading.lesson.slug}>
         <Reader url={url} data={reading} />
       </Guard>
     );
   }
+
   if ("course" in data) {
     const course = data as CourseData;
     return (
@@ -45,6 +48,7 @@ function Content({ url, data }: { url: URL; data: unknown }) {
       </Guard>
     );
   }
+
   if ("track" in data) {
     const track = data as TrackData;
     return (
@@ -53,11 +57,14 @@ function Content({ url, data }: { url: URL; data: unknown }) {
       </Guard>
     );
   }
+
   if (/\/estrategias(?:-de-prova)?\/?$/.test(url.pathname)) {
     return <Strategies data={data as Collection} />;
   }
+
   if (url.pathname.startsWith("/treinos")) {
     return <Training items={(data as { items: Course[] }).items} />;
   }
+
   return <Library url={url} data={data as Collection} />;
 }

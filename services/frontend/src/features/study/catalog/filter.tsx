@@ -6,6 +6,7 @@ export function Filter({ url, facets }: { url: URL; facets: Collection["facets"]
     ["Formato", "formato", facets.kinds.map((k) => [k.kind, kinds[k.kind]])],
     ["Área", "area", Object.entries(areas)],
   ] as [string, string, [string, string][]][];
+
   return (
     <form action="/aulas" className="st-form st-box">
       <label>

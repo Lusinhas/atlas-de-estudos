@@ -11,11 +11,14 @@ export function useQuiz(id: string, progress: Progress) {
   async function start() {
     working(true);
     setError("");
+
     try {
       const response = await fetch(url);
+
       if (!response.ok) {
         throw new Error("Não foi possível abrir a verificação.");
       }
+
       setQuiz(await response.json());
       select({});
       setScore(undefined);
@@ -30,8 +33,10 @@ export function useQuiz(id: string, progress: Progress) {
     if (!quiz) {
       return;
     }
+
     working(true);
     setError("");
+
     try {
       const response = await fetch(url, {
         method: "POST",
@@ -44,17 +49,22 @@ export function useQuiz(id: string, progress: Progress) {
           })),
         }),
       });
+
       if (response.status === 409) {
         setQuiz(undefined);
         throw new Error("A verificação mudou. Abra uma nova tentativa.");
       }
+
       if (!response.ok) {
         throw new Error("Não foi possível corrigir. Tente novamente.");
       }
+
       const result: Score = await response.json();
+
       if (result.passed) {
         await progress.approve(quiz.version);
       }
+
       setScore(result);
     } catch (failure) {
       setError((failure as Error).message);
@@ -62,5 +72,6 @@ export function useQuiz(id: string, progress: Progress) {
       working(false);
     }
   }
+
   return { quiz, score, answers, select, error, busy, start, submit };
 }

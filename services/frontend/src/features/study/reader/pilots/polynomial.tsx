@@ -5,10 +5,13 @@ const terms = ["2x³", "−3x²", "−8x", "+12"];
 
 export function syntheticDivision(values: number[], root: number) {
   const sums: number[] = [];
+
   for (const value of values) {
     const previous = sums.at(-1) ?? 0;
+
     sums.push(value + previous * root);
   }
+
   return sums;
 }
 
@@ -17,6 +20,7 @@ export function Polynomial() {
   const sums = syntheticDivision(coefficients, 2);
   const previous = sums[step - 1];
   const value = coefficients[step];
+
   return (
     <figure className="st-fractions st-polynomial">
       <h3>Briot–Ruffini</h3>

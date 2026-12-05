@@ -38,20 +38,26 @@ export async function loadPage(
 ): Promise<unknown> {
   if (url.pathname === "/caderno/sem-rede") {
     const response = await api("/api/offline");
+
     if (!response.ok) {
       throw new Error("Não foi possível consultar as aulas para baixar.");
     }
+
     return response.json();
   }
+
   return null;
 }
 
 export function Page({ url: input, data }: { url: string | URL; data: unknown }) {
   const url = new URL(input, "https://atlas.local");
+
   if (url.pathname === readerPath) {
     return <Reader id={url.searchParams.get("aula") ?? ""} />;
   }
+
   const [title, description, image] = pages[url.pathname as keyof typeof pages];
+
   return (
     <div className="wrap page notebook">
       <nav className="nb-breadcrumb" aria-label="Caminho da página">

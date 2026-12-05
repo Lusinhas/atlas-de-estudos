@@ -11,6 +11,7 @@ export function Interest({ id }: { id: string }) {
     readRecord("setting", `diagnostic:${id}`)
       .then((v) => {
         const time = Number(v?.due);
+
         if (time > 0) {
           setDate(time);
           advance(Date.now() >= time ? 4 : 5);
@@ -29,16 +30,20 @@ export function Interest({ id }: { id: string }) {
       explain(true);
       return;
     }
+
     if (step === 0 || step === 2) {
       move(1);
       return;
     }
+
     const due = step === 4 ? Number.MAX_SAFE_INTEGER : Date.now() + 7 * 86400000;
     await saveRecord("setting", `diagnostic:${id}`, { due });
     setDate(due);
     move(5);
   }
+
   const q = questions[step];
+
   return (
     <section className="st-paper st-pilot">
       <h2>Antes de estudar juros compostos</h2>

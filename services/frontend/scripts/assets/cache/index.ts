@@ -17,21 +17,27 @@ export class AssetCache {
   async read({ url, hash }: Source) {
     const path = join(this.root, hash);
     const file = Bun.file(path);
+
     if (await file.exists()) {
       const bytes = await file.bytes();
+
       if (digest(bytes) === hash) {
         return bytes;
       }
     }
+
     if (process.env.ATLAS_ASSET_OFFLINE === "1") {
       throw new Error(`O cache precisa de uma cópia verificada de ${url}.`);
     }
 
     const bytes = await download(url);
+
     if (digest(bytes) !== hash) {
       throw new Error(`Os bytes de ${url} diferem do SHA-256 registrado.`);
     }
+
     const temporary = `${path}.${crypto.randomUUID()}.tmp`;
+
     try {
       await Bun.write(temporary, bytes);
       await rename(temporary, path);

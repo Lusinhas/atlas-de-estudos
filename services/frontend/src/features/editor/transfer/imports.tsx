@@ -22,10 +22,12 @@ export function Imports({ token }: { token: string }) {
               await batch.current.prepare(files);
               setBegan(true);
             }
+
             await batch.current.resume(
               (file) => sendVolume(file, token),
               () => setCompleted(batch.current.completed),
             );
+
             return "Pacote importado.";
           });
         }}

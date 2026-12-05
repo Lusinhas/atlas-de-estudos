@@ -20,18 +20,23 @@ test("limita cada lote pela quantidade e pelos bytes após cifrar", async () => 
     recordId: String(id),
   }));
   const sizes = [];
+
   for await (const batch of batches(identity, records, "qa")) {
     sizes.push(batch.length);
   }
+
   expect(sizes).toEqual([500, 1]);
   const large = records
     .slice(0, 16)
     .map((r) => ({ ...r, value: { text: "á".repeat(50_000) } }));
   const lengths = [];
+
   for await (const batch of batches(identity, large, "qa")) {
     const bytes = new Blob([JSON.stringify(batch.map((r) => r.record))]).size;
+
     expect(bytes).toBeLessThan(1_500_000);
     lengths.push(batch.length);
   }
+
   expect(lengths).toEqual([11, 5]);
 });

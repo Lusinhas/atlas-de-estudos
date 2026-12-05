@@ -35,6 +35,7 @@ export function priorSources(reference: string): Document[] {
     const [entry, path] = line.split("\t");
     return path && authored(path) ? [{ path, oid: entry.split(" ")[2] }] : [];
   });
+
   if (!files.length) {
     throw new Error(`Sem fontes de referência em ${reference}.`);
   }

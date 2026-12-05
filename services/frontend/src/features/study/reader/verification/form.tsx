@@ -2,9 +2,11 @@ import { QuestionGroup } from "~/features/study/questions";
 import type { useQuiz } from "./controller";
 export function QuizForm({ state }: { state: ReturnType<typeof useQuiz> }) {
   const { quiz, score, answers, select, busy, submit } = state;
+
   if (!quiz) {
     return null;
   }
+
   return (
     <form
       onSubmit={(e) => {

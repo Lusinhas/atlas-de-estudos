@@ -24,6 +24,7 @@ const base: Question = {
 };
 test("objective letters are compared against the answer", () => {
   const q = { ...base, answer: "B", choices: [{ letter: "B", content: [] }] };
+
   expect(grade(q, "b", "later")).toBe(true);
   expect(grade(q, "A", "correct")).toBe(false);
 });
@@ -37,12 +38,14 @@ test("sum selection checks the complete set, regardless of order", () => {
       { type: "subitems", items: values.map((label) => ({ label, blocks: [] })) },
     ],
   };
+
   expect(propositions(q)).toHaveLength(5);
   expect(grade(q, String(sum(["16", "02", "01"])), "later")).toBe(true);
   expect(grade(q, String(sum(["16", "02"])), "later")).toBe(false);
 });
 test("discursive self-assessment retains the deferred state", () => {
   const q = { ...base, kind: "discursiva", answer: "Uma justificativa." };
+
   expect(grade(q, "Minha resposta", "later")).toBeNull();
   expect(grade(q, "Minha resposta", "incorrect")).toBe(false);
 });
@@ -70,6 +73,7 @@ test("annulled and disputed questions can be recorded without grading", () => {
   for (const metadata of flags) {
     expect(grade({ ...q, metadata }, "A", "later")).toBeNull();
   }
+
   expect(grade({ ...q, answer: "Anulada" }, "A", "later")).toBeNull();
 });
 

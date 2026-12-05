@@ -11,6 +11,7 @@ export function ConnectForm({
 }) {
   const [name, setName] = useState("Meu aparelho");
   const [phrase, setPhrase] = useState("");
+
   return (
     <form
       className="panel"

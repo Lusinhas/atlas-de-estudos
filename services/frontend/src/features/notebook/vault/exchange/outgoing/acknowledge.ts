@@ -26,13 +26,17 @@ export async function acknowledge(
 ) {
   const accepted = new Set([...result.applied, ...result.unchanged].map(key));
   const conflicts = new Map<string, Entry>();
+
   for (const item of result.conflicts) {
     conflicts.set(key(item), await unseal(identity, item.server));
   }
+
   await transaction(await database(), ["meta", "records"], true, async (tx) => {
     await ensureOwner(tx, identity.vaultId);
+
     for (const { entry } of batch) {
       const conflict = conflicts.get(key(entry));
+
       if (conflict) {
         await receive(tx, conflict, deviceId);
       } else if (accepted.has(key(entry))) {
@@ -46,9 +50,11 @@ export async function acknowledge(
 
 async function mark(table: IDBObjectStore, entry: Entry) {
   const active: Entry = await read(table.get([entry.collection, entry.recordId]));
+
   if (!active?.dirty) {
     return;
   }
+
   const same =
     active.updatedAt === entry.updatedAt &&
     active.deletedAt === entry.deletedAt &&

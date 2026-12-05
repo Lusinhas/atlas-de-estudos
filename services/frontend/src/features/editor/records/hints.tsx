@@ -17,9 +17,11 @@ export function Hints({ state }: { state: EditorState }) {
 
   function save(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+
     const values = new FormData(event.currentTarget).getAll("hint");
     action.run(async () => {
       const lines = values.map((v) => String(v).trim()).filter(Boolean);
+
       try {
         const result = await request(`${path}/hints`, "PATCH", token, {
           hints: lines,
@@ -31,8 +33,10 @@ export function Hints({ state }: { state: EditorState }) {
           const latest = await request(path, "GET", token);
           setRemote(latest.item);
         }
+
         throw error;
       }
+
       return "Pistas salvas.";
     });
   }

@@ -37,6 +37,7 @@ export async function search(
   if (term.trim().length < 2) {
     return [];
   }
+
   const query = new URLSearchParams({ search: term.trim(), limit: String(limit) });
   const response = await api(`/api/search?${query}`, { signal });
 
@@ -45,7 +46,9 @@ export async function search(
       status: response.status,
     });
   }
+
   const data: Record<string, Item[]> = await response.json();
+
   return ["lessons", "questions", "essays", "strategies"].flatMap((kind) =>
     (data[kind] ?? []).map((item) => result(kind, item)),
   );

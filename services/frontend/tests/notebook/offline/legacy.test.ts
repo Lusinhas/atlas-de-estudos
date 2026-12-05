@@ -26,6 +26,7 @@ test("migra apenas pacotes completos e remove a mídia das duas bases", async ()
       setItem: (k: string, v: string) => markers.set(k, v),
     },
   });
+
   const db = await openStore("atlas-leituras", 1, (target) => {
     target.createObjectStore("packets", { keyPath: "id" });
     target.createObjectStore("media", { keyPath: ["lesson", "url"] });
@@ -46,6 +47,7 @@ test("migra apenas pacotes completos e remove a mídia das duas bases", async ()
         savedAt: "2026-05-01",
       });
     }
+
     await read(
       tx.objectStore("media").add({
         lesson: "available",
@@ -54,9 +56,11 @@ test("migra apenas pacotes completos e remove a mídia das duas bases", async ()
       }),
     );
   });
+
   expect((await downloads()).map((row) => row.id)).toEqual(["available"]);
   expect(await (await loadPacket("available")).images.get("pic")?.text()).toBe("abc");
   await removePacket("available");
+
   expect(await downloads()).toEqual([]);
   expect(await read(db.transaction("media").objectStore("media").count())).toBe(0);
   expect(

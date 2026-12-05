@@ -12,6 +12,7 @@ export class Sender {
   async send(batch: Prepared[]): Promise<void> {
     const identity = this.client.identity;
     let result: Receipt;
+
     try {
       result = await this.client.request<Receipt>("sync/push", "POST", {
         vaultId: identity.vaultId,
@@ -22,11 +23,15 @@ export class Sender {
       if (!(error instanceof RemoteError && error.status === 413 && batch.length > 1)) {
         throw error;
       }
+
       const midpoint = Math.ceil(batch.length / 2);
+
       await this.send(batch.slice(0, midpoint));
       await this.send(batch.slice(midpoint));
+
       return;
     }
+
     await acknowledge(identity, this.deviceId, batch, result);
   }
 }

@@ -19,6 +19,7 @@ export function ChallengePanel({
   async function choose(id: string, letter: string) {
     setPending({ id, letter });
     setMessage("");
+
     try {
       update(await session.answer(challenge.id, id, letter));
     } catch {
@@ -30,6 +31,7 @@ export function ChallengePanel({
 
   async function correct() {
     setBusy(true);
+
     try {
       update(await session.finish(challenge.id));
     } catch (error) {
@@ -38,6 +40,7 @@ export function ChallengePanel({
       setBusy(false);
     }
   }
+
   return (
     <section className="st-paper st-assessment">
       <h1>Treino surpresa</h1>

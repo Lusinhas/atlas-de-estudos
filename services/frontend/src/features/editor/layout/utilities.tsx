@@ -7,6 +7,7 @@ export function Utilities({ state }: { state: EditorState }) {
   const institution = state.section === "instituicoes";
   const action = useAction();
   const [saved, setSaved] = useState("");
+
   if (!upload && !institution) {
     return (
       <ButtonLink href={`/admin/${state.section}/novo`} primary>
@@ -17,10 +18,13 @@ export function Utilities({ state }: { state: EditorState }) {
 
   function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
+
     const body = new FormData(e.currentTarget);
+
     if (upload && !String(body.get("key") ?? "").trim()) {
       body.delete("key");
     }
+
     action.run(async () => {
       const result = await request(
         upload ? "assets" : "institutions",
@@ -29,10 +33,13 @@ export function Utilities({ state }: { state: EditorState }) {
         upload ? body : Object.fromEntries(body),
       );
       setSaved(result.id);
+
       return upload ? "Arquivo enviado." : "Instituição cadastrada.";
     });
   }
+
   const title = upload ? "Enviar arquivo" : "Cadastrar instituição";
+
   return (
     <>
       <h2>{title}</h2>

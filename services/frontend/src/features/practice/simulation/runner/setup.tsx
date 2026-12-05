@@ -15,19 +15,25 @@ export function Setup({
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+
     const fields = new FormData(event.currentTarget);
     const count = Number(fields.get("count"));
     const duration = Number(fields.get("duration"));
     const query = new URLSearchParams({ count: String(count) });
+
     for (const key of ["institution", "subject"]) {
       const value = String(fields.get(key) ?? "");
+
       if (value) {
         query.set(key, value);
       }
     }
+
     busy(true);
+
     try {
       const { items } = await draw(query);
+
       if (!items.length) {
         warn("Nenhuma questão disponível para esses filtros.");
       } else {
@@ -39,6 +45,7 @@ export function Setup({
       busy(false);
     }
   }
+
   return (
     <form className="pr-form pr-sim-setup" onSubmit={submit}>
       <h2>Monte seu simulado</h2>

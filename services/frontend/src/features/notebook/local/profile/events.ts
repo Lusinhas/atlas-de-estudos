@@ -24,9 +24,12 @@ export function onOwnerChange(listener: (owner: string) => void) {
         listener(event.data);
       }
     };
+
     return () => channel.close();
   }
+
   const handler = (event: Event) => listener((event as CustomEvent<string>).detail);
   window.addEventListener(name, handler);
+
   return () => window.removeEventListener(name, handler);
 }

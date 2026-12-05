@@ -10,6 +10,7 @@ export async function scheduleReview(questionId: string) {
   const response = await fetch(
     `/api/reviews?questionId=${encodeURIComponent(questionId)}`,
   );
+
   if (!response.ok) {
     throw new Error("Não foi possível consultar as habilidades.");
   }
@@ -17,6 +18,7 @@ export async function scheduleReview(questionId: string) {
   const group = (await response.json()).items?.[0];
   const days = [2, 7, 14];
   const saved = (await entries()).filter((row) => !row.deletedAt);
+
   if (
     saved.some(
       (row) =>
@@ -27,20 +29,26 @@ export async function scheduleReview(questionId: string) {
   ) {
     return 0;
   }
+
   const used = new Set(
     saved.filter((row) => row.collection === "answer").map((row) => row.recordId),
   );
+
   for (const row of saved) {
     for (const step of Array.isArray(row.value.steps) ? row.value.steps : []) {
       used.add(step.id);
     }
   }
+
   used.add(questionId);
+
   const steps: Step[] = [];
+
   for (const item of group?.questions ?? group?.items ?? []) {
     if (!item?.id || used.has(item.id) || steps.length >= 3) {
       continue;
     }
+
     const due = new Date();
     due.setDate(due.getDate() + days[steps.length]);
     steps.push({
@@ -50,6 +58,7 @@ export async function scheduleReview(questionId: string) {
     });
     used.add(item.id);
   }
+
   if (steps.length) {
     await update("setting", `review:${questionId}`, (prior) => ({
       ...prior,
@@ -59,5 +68,6 @@ export async function scheduleReview(questionId: string) {
       steps: [...((prior.steps as Step[]) ?? []), ...steps],
     }));
   }
+
   return steps.length;
 }

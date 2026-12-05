@@ -15,17 +15,22 @@ function Mistake({ attempt }: { attempt: Attempt }) {
       pageSize: "24",
     });
     const response = await fetch(`/api/questions?${q}`);
+
     if (!response.ok) {
       throw new Error("Não foi possível consultar o banco de questões.");
     }
+
     const item = (await response.json()).items?.find(
       (item: { id: string }) => item.id !== attempt.questionId,
     );
+
     if (!item) {
       throw new Error("Nenhuma outra questão disponível para este assunto.");
     }
+
     setNext(`/questoes/${encodeURIComponent(item.id)}`);
   };
+
   return (
     <article className="panel">
       <h3>{attempt.title}</h3>
@@ -69,6 +74,7 @@ function Mistake({ attempt }: { attempt: Attempt }) {
 export function Errors() {
   const { value, error } = useLoad(listAttempts, []);
   const marked = value.filter((row) => row.reason);
+
   return (
     <section>
       <Notice text={error} />

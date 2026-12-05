@@ -6,6 +6,7 @@ export function useTask() {
   const run = async (operation: () => Promise<void>, success = "") => {
     setBusy(true);
     setMessage("");
+
     try {
       await operation();
       setMessage(success);
@@ -15,6 +16,7 @@ export function useTask() {
       setBusy(false);
     }
   };
+
   return { busy, message, run };
 }
 
@@ -32,8 +34,10 @@ export function useLoad<T>(reader: () => Promise<T>, initial: T) {
   useEffect(() => {
     void refresh();
     window.addEventListener("atlas-notebook", refresh);
+
     return () => window.removeEventListener("atlas-notebook", refresh);
   }, [refresh]);
+
   return { value, refresh, error };
 }
 

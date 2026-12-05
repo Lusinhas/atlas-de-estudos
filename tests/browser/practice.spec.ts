@@ -6,19 +6,24 @@ test("as pistas e o motivo do erro acompanham a questão até o caderno", async 
   page,
 }) => {
   await page.goto(`/questoes/${question}`);
+
   await expect(page.getByText("Divida vinte por dez.")).toHaveCount(0);
   await page.getByRole("button", { name: /revelar primeira pista/i }).click();
+
   await expect(page.getByText("Identifique os dois valores.")).toBeVisible();
   await page.getByRole("button", { name: /próxima pista/i }).click();
+
   await expect(page.getByText("Divida vinte por dez.")).toBeVisible();
 
   await page.getByRole("radio", { name: /A Um/ }).check();
   await page.getByRole("button", { name: "Registrar resposta" }).click();
   await page.getByRole("radio", { name: "Cálculo" }).check();
   await page.getByRole("button", { name: "Salvar motivo" }).click();
+
   await expect(page.getByText("Motivo salvo.")).toBeVisible();
 
   await page.goto("/caderno/erros");
+
   await expect(
     page
       .getByRole("link", { name: /questão/i, exact: false })
@@ -30,12 +35,14 @@ test("o simulado retoma a resposta e a corrige no servidor", async ({ page }) =>
   await page.goto("/simulados");
   await page.getByLabel("Número de questões").fill("1");
   await page.getByRole("button", { name: "Iniciar simulado" }).click();
+
   const answer = page.getByRole("radio", { name: /B Dois/ });
   await answer.check();
   await page.reload();
 
   await expect(answer).toBeChecked();
   await page.getByRole("button", { name: "Corrigir simulado" }).click();
+
   await expect(
     page.getByRole("heading", { name: "Resultado do simulado" }),
   ).toBeVisible();

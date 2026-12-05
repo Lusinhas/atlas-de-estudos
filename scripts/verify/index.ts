@@ -10,10 +10,13 @@ export async function verify(part?: string) {
       layout(`services/${service}/src`, errors);
       layout(`services/${service}/tests`, errors, true);
     }
+
     layout("services/frontend/scripts", errors);
+
     for (const group of ["local", "release", "verify", "origin"]) {
       layout(`scripts/${group}`, errors);
     }
+
     layout("tests/browser", errors, true);
     layout("tests/visual", errors, true);
     layout("tests/support", errors, true);

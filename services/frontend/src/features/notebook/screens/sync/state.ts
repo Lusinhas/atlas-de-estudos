@@ -18,6 +18,7 @@ export function useSync() {
   }, []);
   useEffect(() => {
     let active = true;
+
     if (current?.vault) {
       connected()
         .then(({ client }) => client.current())
@@ -28,10 +29,12 @@ export function useSync() {
         })
         .catch(() => {});
     }
+
     return () => {
       active = false;
     };
   }, [current]);
+
   const act = (op: () => Promise<void>, message: string) => {
     void task.run(async () => {
       try {

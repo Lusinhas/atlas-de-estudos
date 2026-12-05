@@ -18,6 +18,7 @@ export function Exercise({
     .filter(Boolean)
     .join(" ");
   const correct = choice === item.answer;
+
   return (
     <article className="panel" id={`questao-${item.id}`}>
       <h3>{title}</h3>

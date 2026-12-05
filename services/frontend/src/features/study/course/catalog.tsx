@@ -15,6 +15,7 @@ export function Curriculum({ url, data }: { url: URL; data: CourseData }) {
   const { course, stages, complements } = data;
   const first = stages.flatMap((s) => s.lessons ?? [])[0] ?? complements[0];
   const active = url.searchParams.get("etapa") || stages[0]?.slug;
+
   return (
     <>
       <Trail

@@ -21,12 +21,14 @@ test("returning to a question adds each visit to its elapsed time", () => {
   const second = move(started, 1, 13_000);
   const first = move(second, 0, 15_000);
   const ended = move(first, 0, 21_000);
+
   expect(ended.elapsed).toEqual({ um: 9_000, dois: 2_000 });
   expect(ended.requested).toBe(3);
 });
 test("expiry caps the timer even if the browser resumes late", () => {
   const started = begin(items, 2, 1, 1_000);
   const ended = move(started, 0, 300_000);
+
   expect(ended.elapsed.um).toBe(60_000);
   expect(clock(59_200)).toBe("01:00");
   expect(clock(-1)).toBe("00:00");
@@ -47,9 +49,12 @@ test("each notebook restores only its own simulation in the same tab", () => {
   session.choices.um = "B";
 
   persist("primeiro", session, storage);
+
   expect(restore("segundo", storage)).toBeNull();
   persist("segundo", null, storage);
+
   expect(restore("primeiro", storage)?.choices).toEqual({ um: "B" });
   persist("primeiro", null, storage);
+
   expect(restore("primeiro", storage)).toBeNull();
 });

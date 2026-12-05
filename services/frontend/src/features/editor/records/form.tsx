@@ -22,13 +22,16 @@ export function RecordForm({ state }: { state: EditorState }) {
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+
     const form = new FormData(event.currentTarget);
     action.run(async () => {
       const changes = values(form, fields, draft.baseline);
       const result = await draft.save(path, token, changes);
+
       if (!item) {
         location.assign(`${back}/${encodeURIComponent(result.id)}`);
       }
+
       return "Registro salvo.";
     });
   }
@@ -37,9 +40,11 @@ export function RecordForm({ state }: { state: EditorState }) {
     if (!window.confirm("Excluir este registro do acervo?")) {
       return;
     }
+
     action.run(async () => {
       await request(path, "DELETE", token);
       location.assign(back);
+
       return undefined;
     });
   }

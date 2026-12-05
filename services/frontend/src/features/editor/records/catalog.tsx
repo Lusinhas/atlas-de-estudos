@@ -31,6 +31,7 @@ export function Catalog({ state }: { state: EditorState }) {
           const transcription = (
             item.metadata as { transcription?: { status?: string } }
           )?.transcription;
+
           return (
             <article key={href} className="panel">
               <h3>{titleOf(item)}</h3>

@@ -34,6 +34,7 @@ export async function release(action: Operation) {
         "--config",
         backend,
       ]);
+
       return;
     }
 
@@ -59,10 +60,13 @@ export async function release(action: Operation) {
 async function stage(service: string, changes: object, cleanup: string[]) {
   const folder = `services/${service}`;
   const config = Bun.JSONC.parse(await Bun.file(`${folder}/wrangler.jsonc`).text());
+
   if (!config || typeof config !== "object" || Array.isArray(config)) {
     throw new Error(`A configuração do Worker ${service} é inválida.`);
   }
+
   const path = `${folder}/wrangler.task.${crypto.randomUUID()}.json`;
+
   await Bun.write(path, JSON.stringify({ ...config, ...changes }));
   cleanup.push(path);
 

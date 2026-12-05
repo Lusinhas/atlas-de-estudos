@@ -7,12 +7,14 @@ function schema(db: IDBDatabase) {
     });
     entries.createIndex("by-collection", "collection");
   }
+
   if (!db.objectStoreNames.contains("archives")) {
     const entries = db.createObjectStore("archives", {
       keyPath: ["owner", "collection", "recordId"],
     });
     entries.createIndex("owner", "owner");
   }
+
   if (!db.objectStoreNames.contains("meta")) {
     db.createObjectStore("meta", { keyPath: "key" });
   }

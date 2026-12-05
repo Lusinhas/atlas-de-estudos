@@ -27,11 +27,13 @@ export function Guard({
       ref.origin === location.origin &&
       /^\/aulas\/[^/]+\/[^/]+\/?$/.test(ref.pathname)
     );
+
     if (lesson) {
       sessionStorage.setItem(key, lesson);
     } else {
       sessionStorage.removeItem(key);
     }
+
     const refresh = (tryDraw: boolean) => {
       session
         .enter(tryDraw)
@@ -43,13 +45,17 @@ export function Guard({
         .catch(() => {});
     };
     refresh(draw);
+
     const check = () => refresh(false);
     window.addEventListener("atlas-notebook", check);
     window.addEventListener("focus", check);
+
     const channel = new BroadcastChannel("atlas-study");
     channel.onmessage = check;
+
     const notify = () => channel.postMessage("changed");
     window.addEventListener("atlas-notebook", notify);
+
     return () => {
       active = false;
       window.removeEventListener("atlas-notebook", check);
@@ -60,20 +66,25 @@ export function Guard({
   }, [session, lesson]);
   useEffect(() => {
     const remain = state.pauseUntil - Date.now();
+
     if (remain <= 0) {
       return;
     }
+
     const timer = window.setTimeout(
       () => update((s) => ({ ...s, pauseUntil: 0 })),
       remain,
     );
+
     return () => clearTimeout(timer);
   }, [state.pauseUntil]);
+
   if (state.challenge) {
     return (
       <ChallengePanel update={update} session={session} challenge={state.challenge} />
     );
   }
+
   if (state.pauseUntil > Date.now()) {
     return (
       <section className="st-paper">
@@ -90,5 +101,6 @@ export function Guard({
       </section>
     );
   }
+
   return <>{children}</>;
 }

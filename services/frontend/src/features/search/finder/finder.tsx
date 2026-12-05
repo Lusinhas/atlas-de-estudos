@@ -13,9 +13,11 @@ export function Finder({ initial }: { initial: string }) {
   useEffect(() => {
     function shortcut(event: globalThis.KeyboardEvent) {
       const el = event.target as HTMLElement;
+
       if (el.matches("input,textarea,select") || el.isContentEditable) {
         return;
       }
+
       if (
         event.key === "/" ||
         ((event.ctrlKey || event.metaKey) && event.key === "k")
@@ -24,7 +26,9 @@ export function Finder({ initial }: { initial: string }) {
         input.current?.focus();
       }
     }
+
     window.addEventListener("keydown", shortcut);
+
     return () => window.removeEventListener("keydown", shortcut);
   }, []);
 
@@ -36,6 +40,7 @@ export function Finder({ initial }: { initial: string }) {
     } else if (event.key === "ArrowDown" || event.key === "ArrowUp") {
       event.preventDefault();
       setOpen(true);
+
       const forward = event.key === "ArrowDown";
       setActive((i) =>
         forward ? Math.min(i + 1, items.length - 1) : Math.max(0, i - 1),

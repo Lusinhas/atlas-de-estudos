@@ -36,29 +36,37 @@ export function Page({
 }): ReactElement {
   const url = new URL(input);
   const [section, sub, id] = url.pathname.split("/").filter(Boolean);
+
   if (section === "simulados") {
     return <Simulation catalog={data as Catalog} />;
   }
+
   if (section === "questoes") {
     if (sub) {
       return <QuestionPage url={url} q={data as Question} />;
     }
+
     return <Bank url={url} {...(data as Results<Question>)} />;
   }
+
   if (section === "provas") {
     if (sub) {
       return (
         <Book url={url} {...(data as { exam: Exam; questions: Listing<Question> })} />
       );
     }
+
     return <Exams url={url} {...(data as Results<Exam>)} />;
   }
+
   if (url.pathname === activityPath) {
     return <Activity />;
   }
+
   if (sub === "modelos" && id) {
     return <ModelPage model={data as Model} />;
   }
+
   if (sub === "repertorios" && id) {
     return (
       <Frame label="Repertórios de redação" back="/redacoes/repertorios">
@@ -66,6 +74,7 @@ export function Page({
       </Frame>
     );
   }
+
   if (sub === "atividades") {
     return (
       <Frame label="Oficina de redação" back="/redacoes">
@@ -73,8 +82,10 @@ export function Page({
       </Frame>
     );
   }
+
   if (sub && sub !== "modelos" && sub !== "repertorios") {
     return <EssayPage essay={(data as { essay: Essay }).essay} />;
   }
+
   return <Workshop url={url} {...(data as Results<Essay | Model | Reference>)} />;
 }

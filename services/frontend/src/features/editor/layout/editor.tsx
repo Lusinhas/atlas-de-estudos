@@ -66,12 +66,15 @@ function heading(state: EditorState) {
   if (state.mode === "pistas") {
     return `Questão ${String(state.item?.number ?? "")}`;
   }
+
   if (state.id) {
     return state.item ? "Editar registro" : "Criar registro";
   }
+
   if (state.section === "transferir") {
     return "Importação e exportação";
   }
+
   return (
     resources[state.section]?.[1] ??
     (state.section ? "Conta editorial" : "Área editorial")

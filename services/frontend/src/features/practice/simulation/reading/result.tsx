@@ -16,9 +16,11 @@ export function Result({
   restart: () => void;
 }) {
   const score = session.score;
+
   if (!score) {
     return null;
   }
+
   return (
     <section className="pr-card pr-pad">
       <h2>Resultado do simulado</h2>

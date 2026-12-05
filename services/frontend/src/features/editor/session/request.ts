@@ -8,9 +8,11 @@ export async function request(
 ) {
   const data = body instanceof FormData ? body : JSON.stringify(body);
   const headers = new Headers({ "X-CSRF-Token": token });
+
   if (data && typeof data === "string") {
     headers.set("Content-Type", "application/json");
   }
+
   const res = await fetch(`/api/admin/${path}`, {
     method,
     credentials: "same-origin",
@@ -18,6 +20,7 @@ export async function request(
     body: data,
   });
   const result = await res.json();
+
   if (!res.ok) {
     throw Object.assign(
       new Error(result.error?.message || "Não foi possível concluir a ação."),
@@ -26,6 +29,7 @@ export async function request(
       },
     );
   }
+
   return result;
 }
 
@@ -38,9 +42,11 @@ export function useAction() {
     if (busy.current) {
       return;
     }
+
     busy.current = true;
     setPending(true);
     setMessage("");
+
     try {
       setMessage((await action()) ?? "");
     } catch (error) {
@@ -52,5 +58,6 @@ export function useAction() {
       setPending(false);
     }
   }
+
   return { run, pending, message };
 }

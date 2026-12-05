@@ -11,6 +11,7 @@ export function library() {
     pending = undefined;
     throw error;
   });
+
   return pending;
 }
 
@@ -24,10 +25,12 @@ async function initialize() {
     db.close();
     pending = undefined;
   };
+
   const ids = await read(db.transaction("items").objectStore("items").getAllKeys());
   await importOld(new Set(ids), (packet, images, date) =>
     store(db, packet, images, date, true),
   );
+
   return db;
 }
 
@@ -38,13 +41,17 @@ export async function downloads(): Promise<Item[]> {
 
 export async function savePacket(packet: Packet) {
   const images = new Map<string, Blob>();
+
   for (const asset of media(packet)) {
     const response = await fetch(asset.url);
+
     if (!response.ok) {
       throw new Error("Uma figura não foi baixada. Tente novamente.");
     }
+
     images.set(asset.id, await response.blob());
   }
+
   await store(await library(), packet, images, new Date().toISOString(), false);
   localStorage.removeItem(`atlas-download-removed:${packet.lesson.lesson.id}`);
 }
@@ -65,14 +72,17 @@ export async function loadPacket(id: string) {
   return transaction(db, names, false, async (tx) => {
     const packet: Packet | undefined = await read(tx.objectStore("packets").get(id));
     const images = new Map<string, Blob>();
+
     if (packet) {
       for (const asset of media(packet)) {
         const blob = await read(tx.objectStore("figures").get([id, asset.id]));
+
         if (blob instanceof Blob) {
           images.set(asset.id, blob);
         }
       }
     }
+
     return { packet, images };
   });
 }

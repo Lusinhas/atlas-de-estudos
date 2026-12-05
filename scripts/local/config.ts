@@ -37,6 +37,7 @@ export async function configFor(name: "frontend" | "backend") {
   const folder = resolve(root, "services", name);
   const path = resolve(folder, "wrangler.jsonc");
   const parsed = Bun.JSONC.parse(await Bun.file(path).text());
+
   if (
     !parsed ||
     typeof parsed !== "object" ||
@@ -45,6 +46,7 @@ export async function configFor(name: "frontend" | "backend") {
   ) {
     throw new Error(`Configuração de Worker inválida em ${path}.`);
   }
+
   const value = parsed as Descriptor;
 
   return { folder, path, value };

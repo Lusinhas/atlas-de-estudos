@@ -18,20 +18,25 @@ export function Reader({ id }: { id: string }) {
     loadPacket(id)
       .then(async (saved) => {
         const blocked = await restriction(saved.packet?.lesson.lesson.courseSlug);
+
         if (!valid) {
           return;
         }
+
         if (!saved.packet) {
           setError("Este conjunto não está baixado neste aparelho.");
           return;
         }
+
         if (blocked) {
           setError(blocked);
           return;
         }
+
         for (const [key, blob] of saved.images) {
           urls.set(key, URL.createObjectURL(blob));
         }
+
         setImages(urls);
         setPacket(saved.packet);
       })
@@ -40,14 +45,18 @@ export function Reader({ id }: { id: string }) {
           setError("Não foi possível abrir este conjunto.");
         }
       });
+
     return () => {
       valid = false;
+
       for (const url of urls.values()) {
         URL.revokeObjectURL(url);
       }
     };
   }, [id]);
+
   const lesson = packet?.lesson.lesson;
+
   return (
     <div className="wrap page notebook nb-reader">
       <ButtonLink href="/caderno/sem-rede">Estudar sem rede</ButtonLink>

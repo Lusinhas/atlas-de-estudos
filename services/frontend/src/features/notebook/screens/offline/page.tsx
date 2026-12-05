@@ -17,6 +17,7 @@ export function Offline({ choices }: { choices: Choice[] }) {
     confirm,
     assets,
   } = useDownloads(choices);
+
   return (
     <>
       <div className="nb-columns nb-downloads">

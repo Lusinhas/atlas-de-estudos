@@ -52,7 +52,9 @@ export function media(packet: Packet) {
     if (!node || typeof node !== "object") {
       return;
     }
+
     const value = node as Asset;
+
     if (
       typeof value.url === "string" &&
       typeof value.id === "string" &&
@@ -60,10 +62,13 @@ export function media(packet: Packet) {
     ) {
       found.set(value.id, value);
     }
+
     for (const child of Object.values(node)) {
       visit(child);
     }
   }
+
   visit(packet);
+
   return [...found.values()];
 }

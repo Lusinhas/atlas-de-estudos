@@ -19,14 +19,19 @@ const wire = {
 
 test("as duas frases identificam o mesmo cofre e decifram o mesmo registro", async () => {
   const seed = Uint8Array.from({ length: 32 }, (_, i) => i);
+
   expect(await createPhrase(seed)).toBe(phrase);
+
   for (const text of [phrase, alternate]) {
     const identity = await derive(text);
+
     expect(identity.vaultId).toBe("P46B2HYQ44HQGJ2JZXTDS8A083");
     expect(identity.token).toBe("3Ck0onO3chdBjR78J2Rfh8xR0UlPO6AGuLwTNnd0cp8");
     const entry = await unseal(identity, wire);
+
     expect(entry.value).toEqual({ body: "Ficha A" });
     const encoded = await seal(identity, entry);
+
     expect(encoded.ciphertext).not.toBe(wire.ciphertext);
     expect((await unseal(identity, encoded)).value).toEqual(entry.value);
   }

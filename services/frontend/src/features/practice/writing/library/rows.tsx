@@ -10,6 +10,7 @@ export function writingRow(item: Essay | Model | Reference) {
       </li>
     );
   }
+
   if ("board" in item) {
     return (
       <Row
@@ -23,6 +24,7 @@ export function writingRow(item: Essay | Model | Reference) {
       </Row>
     );
   }
+
   return (
     <Row
       key={item.id}

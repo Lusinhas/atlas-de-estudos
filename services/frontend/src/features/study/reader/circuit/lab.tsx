@@ -43,6 +43,7 @@ function Experiment({
       setError("Não foi possível guardar a experiência. Tente novamente.");
     }
   }
+
   return (
     <section className="st-paper st-pilot">
       <h2>Experimente a lei de Ohm</h2>

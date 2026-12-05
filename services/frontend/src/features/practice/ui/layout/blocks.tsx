@@ -7,9 +7,11 @@ export function Reading({ blocks }: { blocks?: Block[] }) {
       {groups(blocks ?? []).map((group) => {
         const block = group[0];
         const key = block.asset?.key ?? block.text ?? JSON.stringify(block);
+
         if (block.type === "quote" || group.at(-1)?.type === "source") {
           const source =
             group.at(-1)?.type === "source" ? group.at(-1)?.text : undefined;
+
           return (
             <figure key={key}>
               {group
@@ -34,6 +36,7 @@ export function Reading({ blocks }: { blocks?: Block[] }) {
             </figure>
           );
         }
+
         if (block.type === "subitems") {
           return (
             <dl key={key}>
@@ -48,6 +51,7 @@ export function Reading({ blocks }: { blocks?: Block[] }) {
             </dl>
           );
         }
+
         return <RichText key={key} value={block} />;
       })}
     </div>
@@ -56,9 +60,11 @@ export function Reading({ blocks }: { blocks?: Block[] }) {
 
 function groups(blocks: Block[]) {
   const result: Block[][] = [];
+
   for (const block of blocks) {
     const previous = result.at(-1);
     const last = previous?.at(-1)?.type;
+
     if (
       previous &&
       (block.type === "source" || (block.type === "quote" && last === "quote"))
@@ -68,5 +74,6 @@ function groups(blocks: Block[]) {
       result.push([block]);
     }
   }
+
   return result;
 }
