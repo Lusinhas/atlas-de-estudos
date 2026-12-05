@@ -6,8 +6,8 @@ import { join, resolve } from "node:path";
 import { promisify } from "node:util";
 
 export async function provision(state: string) {
-  const username = process.env.ATLAS_ADMIN_USER ?? "editor";
-  if (!/^[a-zA-Z0-9._-]{3,64}$/.test(username)) {
+  const username = (process.env.ATLAS_ADMIN_USER ?? "editor").trim().toLowerCase();
+  if (!/^[a-z0-9._-]{3,64}$/.test(username)) {
     throw new Error("Use um nome editorial de 3 a 64 letras, números ou ._-.");
   }
 
