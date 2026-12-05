@@ -65,6 +65,9 @@ export async function enrollTotp(page: Page, password: string) {
     throw new Error("A provisão local precisa informar o endereço do autenticador.");
   }
 
+  const registry = await page.request.get(new URL("/api/student/mfa", page.url()).href);
+  expect(registry.status()).toBe(200);
+  expect((await registry.json()).totp).toBe(false);
   const used = await code(uri, -1);
   await dialog.getByLabel("Código de seis dígitos").fill(used);
   await dialog.getByRole("button", { name: "Confirmar e ativar" }).click();
