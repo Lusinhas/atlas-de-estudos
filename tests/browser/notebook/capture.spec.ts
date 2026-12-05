@@ -1,4 +1,5 @@
 import { expect, test } from "../../inputs/browser";
+import { connectFirst } from "../devices";
 import { lesson } from "../study";
 
 test("uma anotação alterada em outra aba exige revisão antes de substituir", async ({
@@ -33,4 +34,63 @@ test("uma anotação alterada em outra aba exige revisão antes de substituir", 
   await other.reload();
   await other.getByText("Minhas anotações", { exact: true }).click();
   await expect(field).toHaveValue("Rascunho da segunda aba.");
+});
+
+test("novas anotações e redações permanecem no caderno de origem", async ({
+  context,
+  page,
+}) => {
+  const settings = await context.newPage();
+  const essay = await context.newPage();
+  await settings.emulateMedia({ reducedMotion: "reduce" });
+  const original = await connectFirst(settings);
+  await page.goto(lesson);
+  await page.getByText("Minhas anotações", { exact: true }).click();
+  const field = page.getByLabel("Anotação sobre a aula");
+  const save = page.getByRole("button", { name: "Salvar anotação" });
+  const text = "Rascunho iniciado no caderno anterior.";
+  await field.fill(text);
+
+  await essay.goto("/redacoes/211523d0-8587-47fc-ab9a-d312d4f69a0b");
+  const essayField = essay.getByLabel("Texto da redação");
+  const essaySave = essay.getByRole("button", { name: "Salvar rascunho" });
+  const essayText = "A redação foi iniciada no primeiro caderno.";
+  await essayField.fill(essayText);
+  await expect(essaySave).toBeEnabled();
+
+  await settings.bringToFront();
+  await settings.getByText("Gerenciar vínculo e cofre", { exact: true }).click();
+  const disconnect = "Desconectar este aparelho";
+  await settings.getByRole("button", { name: disconnect }).click();
+  const dialog = settings.getByRole("alertdialog", {
+    name: "Desconectar este navegador?",
+  });
+  await expect(dialog).toBeVisible();
+  await dialog.getByRole("button", { name: disconnect }).click();
+  await expect(settings.getByText("Este é meu primeiro aparelho")).toBeVisible();
+  const current = await connectFirst(settings);
+  expect(current).not.toBe(original);
+
+  await save.click();
+  await expect(
+    page.getByText("O caderno ativo mudou.", { exact: false }),
+  ).toBeVisible();
+  await expect(field).toHaveValue(text);
+  await expect(
+    page.getByRole("button", { name: "Manter meu texto para salvar" }),
+  ).toHaveCount(0);
+
+  await essaySave.click();
+  await expect(
+    essay.getByText("O caderno ativo mudou.", { exact: false }),
+  ).toBeVisible();
+  await expect(essayField).toHaveValue(essayText);
+  await expect(
+    essay.getByRole("button", { name: "Juntar os dois textos" }),
+  ).toHaveCount(0);
+
+  await settings.goto("/caderno");
+  await expect(
+    settings.getByRole("heading", { name: "Comece seu caderno" }),
+  ).toBeVisible();
 });

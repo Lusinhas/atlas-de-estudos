@@ -3,8 +3,6 @@ import { type DraftState, DraftStatus } from "./status";
 
 export { type DraftState, pending } from "./status";
 
-const conflict = "Já existe outra versão deste rascunho no caderno.";
-
 export class DraftSession {
   private readonly document: DraftDocument;
   private readonly status: DraftStatus;
@@ -26,12 +24,9 @@ export class DraftSession {
     this.status.report("loading");
 
     try {
-      this.review(await this.document.open());
-    } catch {
-      this.status.report(
-        "error",
-        "Não foi possível ler o caderno. Seu texto continua aqui.",
-      );
+      this.status.review(await this.document.open());
+    } catch (error) {
+      this.status.failure("open", error);
     }
   }
 
@@ -41,10 +36,10 @@ export class DraftSession {
     }
 
     try {
-      this.review(await this.document.observe());
-    } catch {
+      this.status.review(await this.document.observe());
+    } catch (error) {
       if (this.status.phase === "ready") {
-        this.status.report("ready", "Não foi possível conferir a versão do caderno.");
+        this.status.failure("observe", error);
       }
     }
   }
@@ -80,26 +75,17 @@ export class DraftSession {
         ? "Alterações salvas no caderno."
         : "Registro removido do caderno.";
 
-      this.review(
+      this.status.review(
         different,
         this.buffer.changed ? "Há alterações por salvar." : message,
       );
-    } catch {
-      this.status.report("ready", "Não foi possível salvar. Seu texto continua aqui.");
+    } catch (error) {
+      this.status.failure("save", error);
     }
   }
 
   close() {
     this.document.invalidate();
     this.status.close();
-  }
-
-  private review(different?: boolean, message = "") {
-    if (different !== undefined) {
-      this.status.report(
-        different ? "conflict" : "ready",
-        different ? conflict : message,
-      );
-    }
   }
 }

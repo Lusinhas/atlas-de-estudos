@@ -1,7 +1,7 @@
 import { EntryConflict, type EntryRevision } from "@atlas/notebook";
 
 import { DraftBuffer } from "./buffer";
-import { type DraftStore, entryText } from "./storage";
+import { DraftOwnerChanged, type DraftStore, entryText } from "./storage";
 
 export class DraftDocument {
   readonly buffer: DraftBuffer;
@@ -23,6 +23,10 @@ export class DraftDocument {
       return;
     }
 
+    if (this.base && this.buffer.changed && this.base.owner !== revision.owner) {
+      throw new DraftOwnerChanged();
+    }
+
     this.base = revision;
 
     return this.buffer.open(entryText(revision.entry));
@@ -38,6 +42,11 @@ export class DraftDocument {
     }
 
     const editing = this.buffer.changed;
+
+    if (editing && base.owner !== revision.owner) {
+      throw new DraftOwnerChanged();
+    }
+
     this.buffer.observe(entryText(revision.entry));
     this.base = revision;
 
@@ -58,6 +67,10 @@ export class DraftDocument {
       revision = await this.store.write(text, base);
     } catch (error) {
       if (error instanceof EntryConflict) {
+        if (error.current.owner !== base.owner) {
+          throw new DraftOwnerChanged();
+        }
+
         this.base = error.current;
         this.buffer.refresh(entryText(error.current.entry));
 
@@ -65,6 +78,10 @@ export class DraftDocument {
       }
 
       throw error;
+    }
+
+    if (revision.owner !== base.owner) {
+      throw new DraftOwnerChanged();
     }
 
     this.base = revision;

@@ -18,16 +18,19 @@ export interface DraftStore {
   write(text: string, base: EntryRevision): Promise<EntryRevision>;
 }
 
+export class DraftOwnerChanged extends Error {
+  constructor() {
+    super("O caderno ativo mudou. Volte ao caderno anterior para salvar.");
+  }
+}
+
 export function draftStore(props: DraftProps): DraftStore {
   const read = () => readRevision("essay", props.id);
 
   return {
     read,
-    async write(text, base) {
-      await saveText({ ...props, collection: "essay" }, text, base.entry, base.token);
-
-      return read();
-    },
+    write: (text, base) =>
+      saveText({ ...props, collection: "essay" }, text, base.entry, base.token),
   };
 }
 
