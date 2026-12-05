@@ -1,3 +1,5 @@
+import { parseHttpDate } from "./dates";
+
 const conditions = [
   "if-match",
   "if-unmodified-since",
@@ -21,14 +23,21 @@ export function conditionalStatus(headers: Headers, object: Validator): number {
   const match = headers.get("if-match");
   const none = headers.get("if-none-match");
   const modified = Math.floor(object.uploaded.getTime() / 1000) * 1000;
-  const before = Date.parse(headers.get("if-unmodified-since") ?? "");
-  const after = Date.parse(headers.get("if-modified-since") ?? "");
+  const failed =
+    match !== null
+      ? !matchesTag(match, object.httpEtag, false)
+      : modified > parseHttpDate(headers.get("if-unmodified-since"));
 
-  if (match !== null ? !matchesTag(match, object.httpEtag, false) : modified > before) {
+  if (failed) {
     return 412;
   }
 
-  if (none !== null ? matchesTag(none, object.httpEtag, true) : modified <= after) {
+  const cached =
+    none !== null
+      ? matchesTag(none, object.httpEtag, true)
+      : modified <= parseHttpDate(headers.get("if-modified-since"));
+
+  if (cached) {
     return 304;
   }
 
