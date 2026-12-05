@@ -1,0 +1,51 @@
+import type { Route } from "@playwright/test";
+import type { Access } from "./access";
+import { type Download, read } from "./read";
+
+export class Traffic {
+  private readonly staticFiles = new Map<string, Promise<Download>>();
+
+  constructor(private readonly access: Access) {}
+
+  async handle(route: Route) {
+    const request = route.request();
+    const url = new URL(request.url());
+    const navigation = request.isNavigationRequest();
+    const type = request.resourceType();
+    const kind = this.access.resource(url, navigation, type);
+    if (request.method() !== "GET" || !kind) {
+      await route.abort("blockedbyclient");
+
+      return;
+    }
+
+    try {
+      const load = () =>
+        read(
+          url,
+          kind,
+          (next) => this.access.resource(next, navigation, type) === kind,
+        );
+      const result =
+        kind === "document" || kind === "json" ? load() : this.cached(url, load);
+      await route.fulfill(await result);
+    } catch {
+      await route.abort("failed").catch(() => {});
+    }
+  }
+
+  private cached(url: URL, load: () => Promise<Download>) {
+    const key = url.href;
+    let result = this.staticFiles.get(key);
+    if (!result) {
+      result = load().catch((error) => {
+        this.staticFiles.delete(key);
+
+        throw error;
+      });
+      this.staticFiles.set(key, result);
+    }
+
+    return result;
+  }
+}

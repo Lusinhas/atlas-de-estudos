@@ -1,0 +1,71 @@
+import type { Kind } from "./assets";
+
+const accepts: Record<Kind, string> = {
+  document: "text/html",
+  image: "image/*",
+  script: "*/*",
+  style: "text/css",
+  font: "*/*",
+  json: "application/json",
+};
+
+export type Download = {
+  status: number;
+  headers: Record<string, string>;
+  body: Buffer;
+};
+
+export async function read(start: URL, kind: Kind, permitted: (next: URL) => boolean) {
+  let url = start;
+  for (let hop = 0; hop < 5; hop++) {
+    const response = await fetch(url, {
+      method: "GET",
+      credentials: "omit",
+      redirect: "manual",
+      headers: { Accept: accepts[kind], "Accept-Language": "pt-BR,pt;q=0.9" },
+      signal: AbortSignal.timeout(15_000),
+    });
+    const location = response.headers.get("location");
+    if (response.status < 300 || response.status >= 400 || !location) {
+      return download(response, kind);
+    }
+
+    await response.body?.cancel();
+    url = new URL(location, url);
+    if (url.origin !== start.origin || !permitted(url)) {
+      throw new Error("Redirecionamento fora dos recursos autorizados.");
+    }
+  }
+
+  throw new Error("Redirecionamentos demais na comparação.");
+}
+
+async function download(response: Response, kind: Kind): Promise<Download> {
+  const headers: Record<string, string> = {};
+  for (const key of [
+    "content-type",
+    "content-security-policy",
+    "x-content-type-options",
+    "access-control-allow-origin",
+  ]) {
+    const value = response.headers.get(key);
+    if (value) {
+      headers[key] = value;
+    }
+  }
+
+  if (kind === "document") {
+    const policy =
+      "connect-src 'self'; form-action 'none'; frame-src 'none'; object-src 'none'";
+    headers["content-security-policy"] = [headers["content-security-policy"], policy]
+      .filter(Boolean)
+      .join(", ");
+    headers["x-dns-prefetch-control"] = "off";
+  }
+
+  return {
+    status: response.status,
+    headers,
+    body: Buffer.from(await response.arrayBuffer()),
+  };
+}
