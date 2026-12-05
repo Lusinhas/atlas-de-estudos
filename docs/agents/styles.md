@@ -53,10 +53,18 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ## [editor/](../../services/frontend/src/styles/editor/)
 
 - [index.ts](../../services/frontend/src/styles/editor/index.ts) — Carrega os estilos dos formulários editoriais, do catálogo do painel e da tela de entrada.
-- [access.css](../../services/frontend/src/styles/editor/access.css) — Organiza as políticas de acesso, o diretório de estudantes e o formulário de pistas em telas grandes e pequenas.
-- [catalog.css](../../services/frontend/src/styles/editor/catalog.css) — Ajusta a faixa de título, os divisores de seção e a moldura dos formulários do painel após o login.
-- [editor.css](../../services/frontend/src/styles/editor/editor.css) — Dispõe campos de edição, caixas de seleção, grupos de campos e ações nos formulários editoriais.
-- [login.css](../../services/frontend/src/styles/editor/login.css) — Define a largura do formulário de login, a posição da ilustração e o tamanho dos campos e do botão em cada largura de tela.
+### Painéis, formulários e navegação
+
+- [index.ts](../../services/frontend/src/styles/editor/layout/index.ts) — Carrega a estrutura dos painéis editoriais, a apresentação das coleções e o acesso da equipe.
+- [catalog.css](../../services/frontend/src/styles/editor/layout/catalog.css) — Ajusta a faixa de título, os divisores de seção e a moldura dos formulários do painel após o login.
+- [editor.css](../../services/frontend/src/styles/editor/layout/editor.css) — Dispõe campos de edição, caixas de seleção, grupos de campos e ações nos formulários editoriais.
+- [login.css](../../services/frontend/src/styles/editor/layout/login.css) — Define a largura do formulário de login, a posição da ilustração e o tamanho dos campos e do botão em cada largura de tela.
+
+### Ferramentas da equipe
+
+- [index.ts](../../services/frontend/src/styles/editor/tools/index.ts) — Reúne os estilos das ferramentas de gestão de contas e de pistas.
+- [access.css](../../services/frontend/src/styles/editor/tools/access.css) — Organiza as políticas de acesso, o diretório de estudantes e o formulário de pistas em telas grandes e pequenas.
+- [hints.css](../../services/frontend/src/styles/editor/tools/hints.css) — Apresenta o enunciado e a sequência de escrita das pistas em uma única folha.
 
 ## [home/](../../services/frontend/src/styles/home/)
 
@@ -189,6 +197,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/practice/setup/index.ts) — Reúne os estilos do formulário de simulado e dos ajustes numéricos.
 - [form.css](../../services/frontend/src/styles/practice/setup/form.css) — Compacta a identificação do simulado e alinha os filtros de acervo e o botão de início em cada largura.
+- [timer.css](../../services/frontend/src/styles/practice/setup/timer.css) — Apresenta o interruptor do cronômetro, o foco por teclado e as preferências de acessibilidade.
 - [quantity.css](../../services/frontend/src/styles/practice/setup/quantity.css) — Dimensiona o valor e os botões de ajuste de questões e minutos, distinguindo foco, ponteiro e limite atingido.
 
 ### [practice/simulation/](../../services/frontend/src/styles/practice/simulation/)

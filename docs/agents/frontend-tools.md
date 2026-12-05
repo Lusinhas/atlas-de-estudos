@@ -140,6 +140,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [gate.test.ts](../../services/frontend/tests/identity/gate.test.ts) — Confere as políticas de SSR, as rotas e os recursos restritos, o retorno seguro à prova e o isolamento dos cookies.
 
+- [password.test.ts](../../services/frontend/tests/identity/password.test.ts) — Confere o tamanho de senha em caracteres Unicode e bytes e as orientações do campo de nova senha.
 - [recovery.test.ts](../../services/frontend/tests/identity/recovery.test.ts) — Confere que a consulta usa o token apenas no corpo do POST e rejeita métodos desconhecidos ou passkeys sem desafio.
 
 ### [tests/worker/](../../services/frontend/tests/worker/)

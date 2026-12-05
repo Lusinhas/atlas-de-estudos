@@ -134,6 +134,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [catalog.tsx](../../services/frontend/src/features/editor/records/catalog.tsx) — Apresenta registros editoriais e encaminha o mantenedor à edição do item escolhido.
 - [form.tsx](../../services/frontend/src/features/editor/records/form.tsx) — Monta o formulário de cadastro ou alteração de um registro e envia os campos ao recurso correto.
+- [steps.tsx](../../services/frontend/src/features/editor/records/steps.tsx) — Reúne os campos para orientar o estudante na primeira pista e sugerir o próximo passo na segunda.
 - [hints.tsx](../../services/frontend/src/features/editor/records/hints.tsx) — Edita as pistas de uma questão e trata conflito com a revisão disponível no servidor.
 - [index.ts](../../services/frontend/src/features/editor/records/index.ts) — Expõe a listagem, o formulário de registros e a edição de pistas.
 
@@ -223,8 +224,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/identity/access/](../../services/frontend/src/features/identity/access/)**
 
 - [index.ts](../../services/frontend/src/features/identity/access/index.ts) — Expõe navegação após autenticação e sincronização do estado de acesso entre abas.
-- [fragment.ts](../../services/frontend/src/features/identity/access/fragment.ts) — Retira o token da URL e só guarda o fragmento em memória quando o fluxo pode usá-lo.
 - [browser.ts](../../services/frontend/src/features/identity/access/browser.ts) — Comunica login e saída às demais abas, invalida páginas restauradas e retira caches de leitura pública no modo privado.
+- [fragment.ts](../../services/frontend/src/features/identity/access/fragment.ts) — Retira o token da URL e só guarda o fragmento em memória quando o fluxo pode usá-lo.
 
 **[features/identity/layout/](../../services/frontend/src/features/identity/layout/)**
 
@@ -239,6 +240,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/identity/account/index.ts) — Expõe a tela da conta autenticada.
 - [account.tsx](../../services/frontend/src/features/identity/account/account.tsx) — Apresenta o e-mail e o cargo, encerra a sessão e reúne os controles de senha e fatores.
 - [password.tsx](../../services/frontend/src/features/identity/account/password.tsx) — Envia a alteração de senha e volta ao login após a revogação das sessões.
+
+**[features/identity/password/](../../services/frontend/src/features/identity/password/)**
+
+- [index.ts](../../services/frontend/src/features/identity/password/index.ts) — Expõe o campo de senha compartilhado pelas telas de conta.
+- [field.tsx](../../services/frontend/src/features/identity/password/field.tsx) — Permite revelar e ocultar a senha informada com um botão associado ao campo.
+- [requirement.tsx](../../services/frontend/src/features/identity/password/requirement.tsx) — Mostra os requisitos de uma senha nova conforme a digitação avança e considera o tamanho máximo aceito.
 
 **[features/identity/screen/](../../services/frontend/src/features/identity/screen/)**
 
@@ -271,7 +278,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [dialog.tsx](../../services/frontend/src/features/identity/controls/dialog.tsx) — Abre uma janela modal nativa e devolve o foco ao controle de origem ao fechar.
 
 - [notice.tsx](../../services/frontend/src/features/identity/controls/notice.tsx) — Consome a confirmação de troca de senha da URL e a anuncia uma vez.
-- [secret.tsx](../../services/frontend/src/features/identity/controls/secret.tsx) — Permite revelar e ocultar a senha informada com um botão associado ao campo.
 
 **[features/identity/factors/](../../services/frontend/src/features/identity/factors/)**
 
@@ -359,6 +365,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/notebook/screens/](../../services/frontend/src/features/notebook/screens/)**
 
 - [index.ts](../../services/frontend/src/features/notebook/screens/index.ts) — Expõe a correspondência de rotas, o carregador e o componente de página do caderno.
+- [connection.tsx](../../services/frontend/src/features/notebook/screens/connection.tsx) — Explica o acesso offline em uma instalação protegida e oferece as rotas do caderno e da biblioteca.
 - [page.tsx](../../services/frontend/src/features/notebook/screens/page.tsx) — Resolve a tela solicitada entre coleções, revisão, sincronização, leitura offline e visão geral.
 
 **[features/notebook/shared/](../../services/frontend/src/features/notebook/shared/)**
