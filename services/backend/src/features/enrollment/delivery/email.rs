@@ -5,7 +5,7 @@ use worker::{Env, SendEmail, SendEmailBuilder};
 use crate::features::student::policy::email;
 use crate::transport::response::{Failure, Result};
 
-pub(super) struct Sender {
+pub(in super::super) struct Sender {
     address: String,
     origin: String,
     binding: SendEmail,
@@ -15,7 +15,7 @@ pub(in super::super) fn configured(env: &Env) -> Result<()> {
     sender(env).map(drop)
 }
 
-pub(super) fn sender(env: &Env) -> Result<Sender> {
+pub(in super::super) fn sender(env: &Env) -> Result<Sender> {
     let address = env.var("STUDENT_EMAIL_FROM").map_err(|_| unavailable())?;
     let address =
         email(&json!({"email":address.to_string()})).map_err(|_| unavailable())?;
@@ -48,13 +48,25 @@ impl Sender {
             ),
             self.origin, token,
         );
-        let message = SendEmailBuilder::builder(
-            &self.address,
-            to,
-            "Confirme seu e-mail no Atlas",
-        )
-        .text(&text)
-        .build();
+        self.send(to, "Confirme seu e-mail no Atlas", &text).await
+    }
+
+    pub(in super::super) async fn reset(&self, to: &str, token: &str) -> Result<()> {
+        let text = format!(
+            concat!(
+                "Redefina sua senha em {}/?conta=redefinir#{}\n\n",
+                "O link expira em 15 minutos e pode ser usado uma vez."
+            ),
+            self.origin, token,
+        );
+
+        self.send(to, "Redefina sua senha no Atlas", &text).await
+    }
+
+    async fn send(&self, to: &str, subject: &str, text: &str) -> Result<()> {
+        let message = SendEmailBuilder::builder(&self.address, to, subject)
+            .text(text)
+            .build();
 
         self.binding
             .send_with_builder(&message)

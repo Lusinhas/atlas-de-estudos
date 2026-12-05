@@ -29,6 +29,12 @@ Se a confirmação estiver ativa e faltar o binding, o remetente ou a origem, o 
 [Ajustar o envio de e-mails na Cloudflare](https://developers.cloudflare.com/email-service/)
 [Planos e limites de envio](https://developers.cloudflare.com/email-service/platform/pricing/)
 
+## Recuperar a senha
+
+Use **Esqueci minha senha** na entrada e informe o e-mail da conta. A solicitação tem a mesma resposta mesmo que o endereço não tenha uma conta ativa. A recuperação precisa da configuração de envio acima, mesmo com a confirmação de e-mail desligada.
+
+Abra o link recebido em até 15 minutos e escolha uma nova senha. Ao salvar, o Atlas encerra as sessões anteriores, inclusive as que aguardavam a segunda etapa, e invalida os outros links de recuperação. Entre novamente com a nova senha e conclua a segunda etapa se seus fatores estiverem ativos.
+
 ## Habilitar a segunda etapa
 
 Em **Minha conta**, cadastre uma passkey ou um autenticador que gere códigos TOTP. Uma conta aceita os dois métodos ao mesmo tempo. Nos próximos logins, digite primeiro a senha e depois conclua a entrada com um dos métodos ativos.

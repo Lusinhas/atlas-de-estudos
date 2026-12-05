@@ -51,6 +51,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0115_students.sql](../../services/backend/migrations/0115_students.sql) — Cria políticas, contas, sessões e códigos de confirmação. Invalida códigos consumidos e sessões de contas desabilitadas.
   - [0116_mfa.sql](../../services/backend/migrations/0116_mfa.sql) — Persiste fatores confirmados, desafios de uso único, passos TOTP já usados e tentativas por aluno.
   - [0117_roles.sql](../../services/backend/migrations/0117_roles.sql) — Atribui cargos às contas, protege o último administrador elegível e revoga sessões após a troca de cargo.
+  - [0118_password_reset.sql](../../services/backend/migrations/0118_password_reset.sql) — Guarda hashes de links temporários e revoga sessões e desafios na troca de senha.
 
 </details>
 
@@ -220,13 +221,17 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [read.rs](../../services/backend/src/features/enrollment/admin/read.rs) — Lista contas e projeta os campos administrativos sem credenciais.
         - [roles.rs](../../services/backend/src/features/enrollment/admin/roles.rs) — Valida cargos e alterações parciais nas contas geridas pelo administrador.
       - `delivery/`
-        - [email.rs](../../services/backend/src/features/enrollment/delivery/email.rs) — Valida remetente e domínio e envia o link de confirmação pelo binding de e-mail do Worker.
+        - [email.rs](../../services/backend/src/features/enrollment/delivery/email.rs) — Valida remetente e domínio e envia links de confirmação e recuperação pelo binding de e-mail do Worker.
         - [mod.rs](../../services/backend/src/features/enrollment/delivery/mod.rs) — Bloqueia a criação se a política exigir confirmação e faltar configuração. Falhas de entrega preservam a conta pendente para reenvio.
         - [token.rs](../../services/backend/src/features/enrollment/delivery/token.rs) — Emite códigos aleatórios, conserva apenas o hash e confere permissões antes de preparar o envio.
       - `public/`
         - [accounts.rs](../../services/backend/src/features/enrollment/public/accounts.rs) — Confere origem, política e limites antes de aceitar cadastro sem expor contas existentes.
         - [mod.rs](../../services/backend/src/features/enrollment/public/mod.rs) — Registra cadastro, confirmação e reenvio.
         - [verification.rs](../../services/backend/src/features/enrollment/public/verification.rs) — Limita tentativas, aceita reenvio sem revelar a existência da conta e confirma códigos válidos.
+      - `recovery/`
+        - [mod.rs](../../services/backend/src/features/enrollment/recovery/mod.rs) — Registra a solicitação e a conclusão da redefinição.
+        - [request.rs](../../services/backend/src/features/enrollment/recovery/request.rs) — Solicita envio em segundo plano, limita tentativas e preserva a privacidade do cadastro.
+        - [reset.rs](../../services/backend/src/features/enrollment/recovery/reset.rs) — Troca a senha com um código temporário de uso único sem iniciar sessão.
     - `factors/`
       - [mod.rs](../../services/backend/src/features/factors/mod.rs) — Agrupa a configuração e a segunda etapa de login e expõe os métodos ativos ao serviço de sessões.
       - `http/`

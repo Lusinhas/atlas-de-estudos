@@ -10,7 +10,7 @@ use crate::transport::response::Result;
 
 use crate::platform::store::Db;
 
-pub(super) use email::configured;
+pub(super) use email::{configured, sender};
 
 pub(super) fn readiness(env: &Env, policy: &Value) -> Result<bool> {
     let ready = configured(env);
