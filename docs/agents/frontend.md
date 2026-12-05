@@ -228,6 +228,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/identity/layout/index.ts) — Expõe o componente de identidade para o navegador e o Worker.
 - [route.ts](../../services/frontend/src/features/identity/layout/route.ts) — Resolve o título e a etapa de conta exibidos na página inicial e nas rotas de identidade.
+- [navigation.ts](../../services/frontend/src/features/identity/layout/navigation.ts) — Mantém o endereço de confirmação em memória e acompanha a mudança de etapa na aba.
+- [status.tsx](../../services/frontend/src/features/identity/layout/status.tsx) — Compõe o painel de cadastro e estados de confirmação com título e ações acessíveis.
 - [page.tsx](../../services/frontend/src/features/identity/layout/page.tsx) — Seleciona o formulário de entrada, cadastro, confirmação de e-mail ou recuperação de senha e monta a área ilustrada da conta.
 
 **[features/identity/account/](../../services/frontend/src/features/identity/account/)**
@@ -239,6 +241,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/identity/screen/](../../services/frontend/src/features/identity/screen/)**
 
 - [index.ts](../../services/frontend/src/features/identity/screen/index.ts) — Expõe os formulários de login, cadastro e verificação ao componente de página.
+- [inbox.tsx](../../services/frontend/src/features/identity/screen/inbox.tsx) — Apresenta instruções para confirmar o e-mail e permite reenvio depois do cadastro na mesma aba.
 - [login.tsx](../../services/frontend/src/features/identity/screen/login.tsx) — Autentica com e-mail e senha e abre o desafio de segundo fator quando a API exige.
 - [register.tsx](../../services/frontend/src/features/identity/screen/register.tsx) — Renderiza os campos de credenciais e o cadastro de estudante conforme a política da instalação.
 - [verify.tsx](../../services/frontend/src/features/identity/screen/verify.tsx) — Retira o token do fragmento da URL e confirma sob ação explícita ou solicita novo e-mail.

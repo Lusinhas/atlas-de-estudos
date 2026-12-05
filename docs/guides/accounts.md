@@ -14,6 +14,8 @@ No modo restrito, entre pelo **Início** com o e-mail e a senha da sua conta. A 
 
 Em **Acesso à plataforma**, marque **Permitir que estudantes criem contas** para abrir o cadastro no site. Todo cadastro feito pelo visitante recebe o cargo **Estudante**. Com o cadastro fechado, use **Criar conta de estudante** no painel para cadastrar uma pessoa. A troca de cargo ou a desativação encerra as sessões daquela conta.
 
+Quando o cadastro exige confirmação, o site abre **Confira seu e-mail**. Quem acabou de se cadastrar pode solicitar outro envio nessa tela. O endereço fica apenas na memória da aba até sair desse fluxo ou recarregar a página.
+
 Desmarque **Exigir login para acessar o acervo** para permitir leitura anônima. Nesse modo, o painel usa as credenciais editoriais próprias, definidas no provisionamento. Para voltar ao modo restrito, mantenha pelo menos um administrador ativo, com o e-mail confirmado se essa política estiver ligada. Antes de salvar, confirme que consegue entrar com essa conta.
 
 ## Lembrar o login

@@ -30,6 +30,19 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [recovery.css](../../services/frontend/src/styles/verification/recovery.css) — Agrupa campos, estados da recuperação e ações principais ou secundárias de cada estado.
 - [provision.css](../../services/frontend/src/styles/verification/provision.css) — Estiliza o QR do autenticador, o guia de vínculo e a chave exibida apenas na seção manual.
 
+## [account/](../../services/frontend/src/styles/account/)
+
+- [index.ts](../../services/frontend/src/styles/account/index.ts) — Reúne as folhas da página Minha conta.
+- [settings.css](../../services/frontend/src/styles/account/settings.css) — Organiza o cabeçalho, os dados da conta e a alteração de senha.
+- [methods.css](../../services/frontend/src/styles/account/methods.css) — Apresenta os métodos de segurança disponíveis e cadastrados.
+- [dialog.css](../../services/frontend/src/styles/account/dialog.css) — Posiciona o conteúdo e as ações dos diálogos de segurança.
+
+## [enrollment/](../../services/frontend/src/styles/enrollment/)
+
+- [index.ts](../../services/frontend/src/styles/enrollment/index.ts) — Carrega os estilos do cadastro e da confirmação do e-mail.
+- [forms.css](../../services/frontend/src/styles/enrollment/forms.css) — Alinha as ações de entrada e cadastro e seus estados de foco.
+- [status.css](../../services/frontend/src/styles/enrollment/status.css) — Apresenta o formulário de cadastro e os estados da confirmação por e-mail.
+
 ## [identity/](../../services/frontend/src/styles/identity/)
 
 - [index.ts](../../services/frontend/src/styles/identity/index.ts) — Carrega o cartão de acesso e os controles de conta.
@@ -40,6 +53,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ## [editor/](../../services/frontend/src/styles/editor/)
 
 - [index.ts](../../services/frontend/src/styles/editor/index.ts) — Carrega os estilos dos formulários editoriais, do catálogo do painel e da tela de entrada.
+- [access.css](../../services/frontend/src/styles/editor/access.css) — Organiza as políticas de acesso, o diretório de estudantes e o formulário de pistas em telas grandes e pequenas.
 - [catalog.css](../../services/frontend/src/styles/editor/catalog.css) — Ajusta a faixa de título, os divisores de seção e a moldura dos formulários do painel após o login.
 - [editor.css](../../services/frontend/src/styles/editor/editor.css) — Dispõe campos de edição, caixas de seleção, grupos de campos e ações nos formulários editoriais.
 - [login.css](../../services/frontend/src/styles/editor/login.css) — Define a largura do formulário de login, a posição da ilustração e o tamanho dos campos e do botão em cada largura de tela.
