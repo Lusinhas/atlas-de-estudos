@@ -2,7 +2,7 @@ import { z } from "zod";
 import { contentSchema } from "../../content";
 import { assetDtoSchema } from "../catalog";
 import { id } from "../fields";
-import { distinctItems, identity, itemCount, itemId, letter } from "./fields";
+import { distinctItems, identity, itemCount, itemId, letter, unique } from "./fields";
 
 const richChoice = z
   .object({
@@ -42,7 +42,3 @@ export const lessonAssessmentDtoSchema = z.object({
 });
 
 export type LessonAssessmentDto = z.infer<typeof lessonAssessmentDtoSchema>;
-
-function unique(values: string[]) {
-  return new Set(values).size === values.length;
-}

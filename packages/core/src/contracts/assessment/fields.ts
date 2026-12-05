@@ -8,5 +8,9 @@ export const letter = z.enum(["A", "B", "C", "D", "E"]);
 export const itemCount = 3;
 
 export function distinctItems(items: { id: string }[]) {
-  return new Set(items.map((item) => item.id)).size === items.length;
+  return unique(items.map((item) => item.id));
+}
+
+export function unique(values: string[]) {
+  return new Set(values).size === values.length;
 }
