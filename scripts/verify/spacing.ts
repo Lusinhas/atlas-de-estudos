@@ -1,5 +1,4 @@
-const functionStart =
-  /^(?:export |pub(?:\([^)]*\))? )?(?:async )?(?:function |fn )/;
+const functionStart = /^(?:export |pub(?:\([^)]*\))? )?(?:async )?(?:function |fn )/;
 const methodStart =
   /^(?:(?:private|protected|public|static|async|get|set) )*[\w$]+\([^;]*\)(?:\s*:[^{]+)?\s*\{$/;
 const nextPhase = /^(?:let |const |if\b|for\b|while\b|return\b|Ok\(|Err\()/;
