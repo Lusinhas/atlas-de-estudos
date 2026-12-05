@@ -70,7 +70,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [app.tsx](../../services/frontend/src/application/client/app.tsx) — Monta a página com cabeçalho e conteúdo principal ou abre o leitor independente com seu próprio conteúdo principal.
 - [arrival.ts](../../services/frontend/src/application/client/arrival.ts) — Transfere entre documentos da mesma aba os índices das seções de saída e chegada e os remove após a leitura.
-- [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial do documento, carrega a tela da rota e hidrata o HTML com React.
+- [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial e hidrata a busca das listagens ou a tela interativa da rota.
 - [motion.ts](../../services/frontend/src/application/client/motion.ts) — Aplica a animação de entrada da página conforme as preferências de movimento do visitante.
 - [view.ts](../../services/frontend/src/application/client/view.ts) — Seleciona o módulo de tela por seção e o carrega sob demanda durante a hidratação.
 
@@ -84,6 +84,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[application/routing/](../../services/frontend/src/application/routing/)**
 
 - [index.ts](../../services/frontend/src/application/routing/index.ts) — Reúne a seleção de rotas, o contrato de dados da página e a geração do título.
+- [catalog.ts](../../services/frontend/src/application/routing/catalog.ts) — Identifica as listagens e os cadernos de prova que entregam os resultados inteiramente em HTML.
 - [pages.ts](../../services/frontend/src/application/routing/pages.ts) — Associa cada domínio ao carregador e componente que atendem o caminho solicitado.
 - [request.ts](../../services/frontend/src/application/routing/request.ts) — Define o estado inicial da página e calcula o título do documento para uma rota.
 - [section.ts](../../services/frontend/src/application/routing/section.ts) — Converte o primeiro segmento da URL no nome da seção usado pelo cliente e pelo pré-carregamento.
@@ -871,6 +872,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/](../../services/frontend/src/ui/)**
 
 - [index.ts](../../services/frontend/src/ui/index.ts) — Reúne os elementos compartilhados de marca, mensagens e cabeçalho.
+
+**[ui/catalog/](../../services/frontend/src/ui/catalog/)**
+
+- [index.ts](../../services/frontend/src/ui/catalog/index.ts) — Reúne a inicialização dos catálogos no navegador e as páginas próximas na navegação.
+- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca global e envia os filtros preenchidos dos catálogos de prática.
+- [pagination.ts](../../services/frontend/src/ui/catalog/pagination.ts) — Seleciona os extremos e a vizinhança da página atual em tempo constante.
 
 **[ui/common/](../../services/frontend/src/ui/common/)**
 

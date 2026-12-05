@@ -2,6 +2,8 @@
 
 O estudante entra em um único domínio. O Worker do frontend entrega HTML com os títulos, os textos e os links da página. O navegador hidrata a interface para registrar respostas, abrir o caderno e editar materiais. O frontend consulta o Worker Rust por um binding de serviço. Os clientes usam `/api/*` no domínio público do frontend.
 
+Nas listagens de aulas, busca, questões, provas e redações, o Worker entrega os resultados em HTML. O navegador hidrata a busca do cabeçalho e usa os formulários e links da página. As telas de leitura, resolução, edição e registro recebem o estado necessário para suas interações.
+
 ```text
 Navegador ── HTTPS ── Frontend ── binding API ── Backend Rust / Axum
     │                   │                              ├── DB   · Cloudflare D1

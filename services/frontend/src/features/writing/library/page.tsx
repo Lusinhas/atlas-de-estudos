@@ -1,16 +1,7 @@
 import type { Label, Listing } from "~/features/practice/transport";
 import { activityPath, activityTitle } from "~/features/writing/activity";
 import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
-import {
-  Banner,
-  Field,
-  Frame,
-  Pages,
-  Row,
-  SectionTitle,
-  Select,
-  search,
-} from "~/ui/practice";
+import { Banner, Field, Frame, Pages, Row, SectionTitle, Select } from "~/ui/practice";
 import { writingRow } from "./rows";
 import { sections, Tabs } from "./sections";
 
@@ -42,7 +33,7 @@ export function Workshop({ url, listing, boards, library }: Props) {
       <Banner {...tab} />
       <Tabs tab={tab} counts={library.counts} />
       <SectionTitle>{tab.heading}</SectionTitle>
-      <form className="pr-form pr-fields" action={tab.path} onSubmit={search}>
+      <form className="pr-form pr-fields" action={tab.path} data-catalog-filter>
         <Field name="busca" label="Pesquisar" initial={term} placeholder={tab.search} />
         {first && (
           <>

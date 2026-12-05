@@ -1,4 +1,5 @@
 import { Fragment } from "react";
+import { pageWindow } from "~/ui/catalog/pagination";
 import { Icon } from "~/ui/elements";
 import { formatCount } from "~/ui/practice/layout";
 
@@ -24,9 +25,7 @@ export function Pages({ url, total, page, pageSize }: Props) {
     return `${url.pathname}?${query}`;
   }
 
-  const numbers = [...new Set([1, page - 1, page, page + 1, last])]
-    .filter((n) => n > 0 && n <= last)
-    .sort((a, b) => a - b);
+  const numbers = pageWindow(page, last);
 
   return (
     <nav className="pr-pager" aria-label="Paginação">

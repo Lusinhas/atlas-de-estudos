@@ -74,6 +74,10 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 ## [tests/](../../services/frontend/tests/)
 
 
+### [tests/catalog/](../../services/frontend/tests/catalog/)
+
+- [render.test.ts](../../services/frontend/tests/catalog/render.test.ts) — Verifica a entrega única dos resultados, o cache privado e os links de uma biblioteca com milhares de páginas.
+
 ### [tests/content/](../../services/frontend/tests/content/)
 
 - [content.test.ts](../../services/frontend/tests/content/content.test.ts) — Verifica tabelas, fórmulas, valores monetários e escape de marcação, além da hierarquia dos títulos e dos parágrafos, listas e links do texto simples.

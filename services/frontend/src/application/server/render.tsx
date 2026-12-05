@@ -1,6 +1,7 @@
 import { renderToString } from "react-dom/server.edge";
 import { Atlas } from "~/application/client/app";
 import { route, type Snapshot } from "~/application/routing";
+import { isListing } from "~/application/routing/catalog";
 import { documentHeaders } from "~/application/worker";
 import { Identity } from "~/features/identity/layout";
 import { readerPath } from "~/features/notebook/worker/policy";
@@ -28,7 +29,9 @@ export function documentResponse(page: Snapshot, method: string) {
 
 function Document({ page }: { page: Snapshot }) {
   const Page = page.landing ? Identity : route(new URL(page.url).pathname).Page;
-  const payload = JSON.stringify(page).replace(/</g, "\\u003c");
+  const listing = isListing(page);
+  const snapshot = listing ? { ...page, data: null } : page;
+  const payload = JSON.stringify(snapshot).replace(/</g, "\\u003c");
 
   return (
     <html lang="pt-BR" data-student={page.student?.id}>
@@ -39,7 +42,7 @@ function Document({ page }: { page: Snapshot }) {
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="stylesheet" href="/math/katex.min.css" />
         <link rel="stylesheet" href="/app.css" />
-        <Preload page={page} />
+        <Preload page={page} listing={listing} />
       </head>
       <body>
         <div id="atlas">

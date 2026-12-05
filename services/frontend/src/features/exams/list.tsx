@@ -10,7 +10,6 @@ import {
   Pages,
   Row,
   SectionTitle,
-  search,
 } from "~/ui/practice";
 import type { Exam } from "./booklet";
 
@@ -60,7 +59,7 @@ export function Exams({
           ))}
         </nav>
       </section>
-      <form action="/provas" className="pr-form pr-fields" onSubmit={search}>
+      <form action="/provas" className="pr-form pr-fields" data-catalog-filter>
         {selected && <input type="hidden" name="instituicoes" value={selected} />}
         <Field
           name="busca"

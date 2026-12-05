@@ -3,9 +3,10 @@ import { section } from "~/application/routing/section";
 
 declare const ATLAS_PAGE_MODULES: Record<string, string[]>;
 
-export function Preload({ page }: { page: Snapshot }) {
+export function Preload({ page, listing }: { page: Snapshot; listing: boolean }) {
   const view =
     page.status < 400 &&
+    !listing &&
     (page.landing ? "identity" : section(new URL(page.url).pathname));
   const assets = typeof ATLAS_PAGE_MODULES === "undefined" ? {} : ATLAS_PAGE_MODULES;
   const modules = assets[view || "shell"] ?? ["/app.js"];

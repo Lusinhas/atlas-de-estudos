@@ -17,12 +17,14 @@ export function Header({
     <header className="mast">
       <div className="wrap mast-row">
         <Brand />
-        <Finder
-          locked={locked}
-          initial={
-            url.pathname === "/busca" ? (url.searchParams.get("busca") ?? "") : ""
-          }
-        />
+        <search className="global-search">
+          <Finder
+            locked={locked}
+            initial={
+              url.pathname === "/busca" ? (url.searchParams.get("busca") ?? "") : ""
+            }
+          />
+        </search>
         <div className="mast-tools">
           <Links
             path={url.pathname}

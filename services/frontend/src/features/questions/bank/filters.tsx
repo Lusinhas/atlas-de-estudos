@@ -1,7 +1,7 @@
 import { SlidersHorizontal } from "lucide-react";
 import type { Label } from "~/features/practice/transport";
 import { Icon } from "~/ui/elements";
-import { caption, Field, Select, search } from "~/ui/practice";
+import { caption, Field, Select } from "~/ui/practice";
 
 const fields = [
   ["Instituição", "instituicoes", "institutions"],
@@ -45,7 +45,7 @@ export function Filters({
   ));
 
   return (
-    <form action="/questoes" className="pr-form pr-filter" onSubmit={search}>
+    <form action="/questoes" className="pr-form pr-filter" data-catalog-filter>
       <div className="pr-fields">
         <Field
           name="busca"

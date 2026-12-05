@@ -62,60 +62,56 @@ export function Finder({
   }
 
   return (
-    <search className="global-search">
-      <form
-        action="/busca"
-        className="finder"
-        onBlur={(e) => {
-          if (!e.currentTarget.contains(e.relatedTarget)) {
-            setOpen(false);
-            setActive(-1);
-          }
+    <form
+      action="/busca"
+      className="finder"
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget)) {
+          setOpen(false);
+          setActive(-1);
+        }
+      }}
+    >
+      <input
+        type="search"
+        role="combobox"
+        ref={input}
+        aria-label="Buscar em todo o Atlas"
+        aria-expanded={open}
+        aria-controls="search-list"
+        aria-autocomplete="list"
+        aria-activedescendant={
+          open && active >= 0 ? `search-result-${active}` : undefined
+        }
+        autoComplete="off"
+        disabled={locked}
+        name="busca"
+        placeholder={
+          locked ? "Entre para pesquisar no acervo" : "Encontre aulas, temas e questões"
+        }
+        value={term}
+        onChange={(e) => {
+          setTerm(e.target.value);
+          setActive(-1);
+          setOpen(true);
         }}
-      >
-        <input
-          type="search"
-          role="combobox"
-          ref={input}
-          aria-label="Buscar em todo o Atlas"
-          aria-expanded={open}
-          aria-controls="search-list"
-          aria-autocomplete="list"
-          aria-activedescendant={
-            open && active >= 0 ? `search-result-${active}` : undefined
-          }
-          autoComplete="off"
-          disabled={locked}
-          name="busca"
-          placeholder={
-            locked
-              ? "Entre para pesquisar no acervo"
-              : "Encontre aulas, temas e questões"
-          }
-          value={term}
-          onChange={(e) => {
-            setTerm(e.target.value);
-            setActive(-1);
-            setOpen(true);
-          }}
-          maxLength={160}
-          onFocus={() => setOpen(true)}
-          onKeyDown={navigate}
+        maxLength={160}
+        onFocus={() => setOpen(true)}
+        onKeyDown={navigate}
+      />
+      {!locked && <kbd>/</kbd>}
+      <button disabled={locked} aria-label="Buscar no acervo" type="submit">
+        <Icon name="search" size={20} />
+      </button>
+      {open && (
+        <Options
+          items={items}
+          label={label}
+          active={active}
+          setActive={setActive}
+          term={term}
         />
-        {!locked && <kbd>/</kbd>}
-        <button disabled={locked} aria-label="Buscar no acervo" type="submit">
-          <Icon name="search" size={20} />
-        </button>
-        {open && (
-          <Options
-            items={items}
-            label={label}
-            active={active}
-            setActive={setActive}
-            term={term}
-          />
-        )}
-      </form>
-    </search>
+      )}
+    </form>
   );
 }
