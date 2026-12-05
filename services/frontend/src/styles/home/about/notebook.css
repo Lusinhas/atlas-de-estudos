@@ -53,13 +53,18 @@
   line-height: 1.16;
   margin-bottom: 12px;
 }
-.note-sheet > div {
+.note-sheet ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.note-sheet li {
   display: flex;
   align-items: center;
   gap: 14px;
   padding: 0.8rem 0;
 }
-.note-sheet > div:not(:last-child) {
+.note-sheet li:not(:last-child) {
   border-bottom: 1px dashed #abb9db;
 }
 .note-sheet svg {
