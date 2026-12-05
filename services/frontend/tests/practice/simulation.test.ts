@@ -1,12 +1,7 @@
 import { expect, test } from "bun:test";
-import {
-  begin,
-  clock,
-  type Item,
-  move,
-} from "~/features/practice/simulation/session/state";
+import { begin, clock, type Item, move } from "~/features/simulations/session/state";
 
-import { persist, restore } from "~/features/practice/simulation/session/storage";
+import { persist, restore } from "~/features/simulations/session/storage";
 
 const items: Item[] = ["um", "dois"].map((id, i) => ({
   id,

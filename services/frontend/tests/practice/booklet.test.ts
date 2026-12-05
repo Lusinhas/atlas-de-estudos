@@ -1,10 +1,9 @@
 import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-
-import { Book } from "~/features/practice/catalog";
-import type { Exam } from "~/features/practice/catalog/exams";
-import type { Question } from "~/features/practice/question/reader";
+import type { Exam } from "~/features/exams";
+import { Book } from "~/features/exams";
+import type { Question } from "~/features/questions/reader";
 
 test("a booklet row preserves the selected variant when opening a question", () => {
   const exam: Exam = {

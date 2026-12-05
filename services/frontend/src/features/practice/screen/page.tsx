@@ -1,11 +1,11 @@
 import type { ReactElement } from "react";
-import { Bank, Book, Exams } from "~/features/practice/catalog";
-import type { Catalog, Label, Listing } from "~/features/practice/catalog/bank";
-import type { Exam } from "~/features/practice/catalog/exams";
-import { QuestionPage } from "~/features/practice/question";
-import type { Question } from "~/features/practice/question/reader";
-import { Simulation } from "~/features/practice/simulation";
-import { Frame } from "~/features/practice/ui";
+import type { Exam } from "~/features/exams";
+import { Book, Exams } from "~/features/exams";
+import type { Catalog, Label, Listing } from "~/features/practice/transport";
+import { QuestionPage } from "~/features/questions";
+import { Bank } from "~/features/questions/bank";
+import type { Question } from "~/features/questions/reader";
+import { Simulation } from "~/features/simulations";
 import {
   Activity,
   activityPath,
@@ -13,13 +13,9 @@ import {
   ModelPage,
   ReferenceCard,
   Workshop,
-} from "~/features/practice/writing";
-import type {
-  Counts,
-  Essay,
-  Model,
-  Reference,
-} from "~/features/practice/writing/reader";
+} from "~/features/writing";
+import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
+import { Frame } from "~/ui/practice";
 
 interface Results<T> {
   listing: Listing<T>;

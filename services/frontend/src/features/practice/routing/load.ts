@@ -1,5 +1,5 @@
-import type { Listing } from "~/features/practice/catalog/bank";
-import type { Exam } from "~/features/practice/catalog/exams";
+import type { Exam } from "~/features/exams";
+import type { Listing } from "~/features/practice/transport";
 import { type Api, PracticeApi } from "~/features/practice/transport";
 import { parameters } from "./query";
 

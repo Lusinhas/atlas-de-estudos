@@ -5,8 +5,8 @@ import {
   grade,
   propositions,
   sum,
-} from "~/features/practice/question/answer/grading";
-import type { Question } from "~/features/practice/question/reader";
+} from "~/features/questions/answer/grading";
+import type { Question } from "~/features/questions/reader";
 
 const base: Question = {
   id: "q",

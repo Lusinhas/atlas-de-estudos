@@ -1,4 +1,4 @@
-import "./appearance/entry/style.css";
+import "~/styles/practice/entry/style.css";
 
 export { loadPage, matches } from "./routing";
 
