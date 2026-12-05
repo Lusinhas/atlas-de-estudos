@@ -1,8 +1,8 @@
 import { Database } from "bun:sqlite";
 import { expect } from "bun:test";
-import { catalogDatabaseTest as test, catalogTest } from "../../inputs/bun";
-import { readFileSync, writeFileSync } from "node:fs";
+import { writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { catalogTest, catalogDatabaseTest as test } from "../../inputs/bun";
 import { Deployment, migrate } from "../fixtures";
 import { isolatedCatalog } from "./catalog";
 import { external } from "./source";
@@ -16,23 +16,7 @@ test("a substituição de uma resolução externa exige autorização explícita
   job.apply(db);
 
   const cwd = isolatedCatalog(job, entry);
-  const config = join(job.root, "wrangler.json");
-  const out = join(job.root, "incremental");
-  const command = Bun.spawnSync({
-    cwd,
-    cmd: [
-      process.execPath,
-      "scripts/deploy/index.ts",
-      "editions",
-      "--file-only",
-      "--config",
-      config,
-      "--out",
-      out,
-    ],
-  });
-  expect(command.exitCode, command.stderr.toString()).toBe(0);
-  db.exec(readFileSync(join(out, "editions.sql"), "utf8"));
+  db.exec(job.editionSql(cwd));
 
   const current = db
     .query(`SELECT s.kind,s.author,s.steps,q.metadata->'$.solutionHistory' AS history
@@ -65,19 +49,7 @@ catalogTest("o catálogo recusa atribuir a mesma explicação externa ao Atlas",
   };
   const path = join(cwd, "services/api/data/transcripts/sample.json");
   writeFileSync(path, JSON.stringify([sample]));
-  const command = Bun.spawnSync({
-    cwd,
-    cmd: [
-      process.execPath,
-      "scripts/deploy/index.ts",
-      "editions",
-      "--file-only",
-      "--config",
-      join(job.root, "wrangler.json"),
-      "--out",
-      job.out,
-    ],
-  });
+  const command = job.generateEditions(cwd);
 
   expect(command.exitCode).toBe(1);
   expect(command.stderr.toString()).toContain("Conferência inválida");

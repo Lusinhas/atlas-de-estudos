@@ -14,7 +14,7 @@ test("a edição incremental retoma a ordem e os vínculos sem duplicação", ()
   db.query("DELETE FROM course_lessons WHERE lesson_id=?").run(child.id);
   db.query("DELETE FROM lessons WHERE id=?").run(child.id);
   db.query("UPDATE lessons SET position=5 WHERE source_key=?").run(next);
-  const original = pair.before[0]!;
+  const original = pair.before[0];
   db.query("UPDATE lessons SET title=?,content=?,subtitle=?,kind=? WHERE id=?").run(
     original.title,
     JSON.stringify(original.content),
@@ -57,11 +57,16 @@ test("reconcilia todas as associações preservando os intervalos de posição",
   db.exec(`INSERT INTO courses(id,slug,title,area,description,level,position,created_at)
     VALUES('outro','outro','Outro','exatas','','livre',5,'2020-01-01')`);
   const append = db.query("INSERT INTO course_lessons VALUES('outro',?,?)");
-  const nextId = db
+  const nextLesson = db
     .query<{ id: string }, [string]>("SELECT id FROM lessons WHERE source_key=?")
-    .get(next)!.id;
+    .get(next);
+
+  if (!nextLesson) {
+    throw new Error("A aula posterior está ausente na base de teste.");
+  }
+
   append.run(parent.id, 10);
-  append.run(nextId, 20);
+  append.run(nextLesson.id, 20);
 
   archive.increment(db);
 
@@ -75,6 +80,6 @@ test("reconcilia todas as associações preservando os intervalos de posição",
   ).toEqual([
     [parent.id, 10],
     [child.id, 11],
-    [nextId, 20],
+    [nextLesson.id, 20],
   ]);
 }, 120_000);

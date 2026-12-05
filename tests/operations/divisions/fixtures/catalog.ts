@@ -24,7 +24,7 @@ type Part = Pick<
 };
 
 export interface Division {
-  before: Version[];
+  before: [Version, ...Version[]];
   parts: [Part, Part];
   course: string;
 }
@@ -32,6 +32,10 @@ export interface Division {
 export function dividedCourse() {
   const path = resolve(import.meta.dir, "../../../../services/api/data/divisions");
   const [division] = JSON.parse(readFileSync(resolve(path, "matematica.json"), "utf8"));
+
+  if (!Array.isArray(division?.before) || !division.before.length) {
+    throw new Error("A divisão precisa de uma versão original.");
+  }
 
   return { ...division, course: "matematica" } as Division;
 }

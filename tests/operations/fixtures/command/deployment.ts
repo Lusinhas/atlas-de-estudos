@@ -1,15 +1,8 @@
 import type { Database } from "bun:sqlite";
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import {
-  answers,
-  directory,
-  exams,
-  questions,
-} from "../../../../scripts/deploy/content/catalog";
-import { References } from "../../../../scripts/deploy/content/schema";
-import { literal } from "../../../../scripts/deploy/database/sql";
+import { catalog } from "../database";
 import { source } from "../source";
 
 export class Deployment {
@@ -18,22 +11,34 @@ export class Deployment {
   readonly archive = source(join(this.root, "source"));
 
   apply(db: Database) {
-    const bank = this.archive;
-    const refs = new References(bank);
-    const tables = [
-      ...directory(bank, refs),
-      exams(bank, refs),
-      questions(bank, refs),
-      ...answers(bank),
-    ];
+    catalog(db, this.archive);
+  }
 
-    for (const table of tables) {
-      for (const row of table.rows) {
-        const names = Object.keys(row).join(",");
-        const values = Object.values(row).map(literal).join(",");
-        db.exec(`INSERT INTO ${table.name} (${names}) VALUES (${values})`);
-      }
+  generateEditions(cwd: string) {
+    return Bun.spawnSync({
+      cwd,
+      cmd: [
+        process.execPath,
+        "scripts/deploy/index.ts",
+        "editions",
+        "--file-only",
+        "--local",
+        "--config",
+        join(this.root, "wrangler.json"),
+        "--out",
+        this.out,
+      ],
+    });
+  }
+
+  editionSql(cwd: string) {
+    const result = this.generateEditions(cwd);
+
+    if (result.exitCode) {
+      throw new Error(result.stderr.toString());
     }
+
+    return readFileSync(join(this.out, "editions.sql"), "utf8");
   }
 
   [Symbol.dispose]() {

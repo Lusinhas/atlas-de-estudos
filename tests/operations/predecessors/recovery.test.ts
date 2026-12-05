@@ -1,10 +1,10 @@
 import { Database } from "bun:sqlite";
 import { expect } from "bun:test";
-import { catalogDatabaseTest as test } from "../../inputs/bun";
 import { writeFileSync } from "node:fs";
+import { catalogDatabaseTest as test } from "../../inputs/bun";
 import { Deployment, migrate } from "../fixtures";
 import { read } from "../history/source";
-import { incremental, scenario } from "./fixture";
+import { scenario } from "./fixture";
 
 test("retoma a alternativa anterior e preserva conteúdo desconhecido", () => {
   using job = new Deployment();
@@ -20,7 +20,7 @@ test("retoma a alternativa anterior e preserva conteúdo desconhecido", () => {
   using db = new Database(":memory:");
   migrate(db);
   job.apply(db);
-  const sql = incremental(job, cwd);
+  const sql = job.editionSql(cwd);
   const prior = read(db, review.key);
   const changed = db.query(
     "UPDATE question_choices SET content=? WHERE question_id=? AND letter=?",
@@ -71,11 +71,11 @@ test("exige o histórico externo para atualizar a resolução anterior", () => {
       },
     ]),
   );
-  db.exec(incremental(job, cwd));
+  db.exec(job.editionSql(cwd));
   const staged = read(db, review.key);
   expect(staged.history).toHaveLength(1);
   writeFileSync(path, JSON.stringify([{ ...review, solution: patch }]));
-  const sql = incremental(job, cwd);
+  const sql = job.editionSql(cwd);
   db.exec("SAVEPOINT archived");
   db.exec(sql);
   db.exec(sql);

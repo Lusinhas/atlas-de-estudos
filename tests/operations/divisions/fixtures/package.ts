@@ -27,25 +27,7 @@ export class DivisionPackage extends Deployment {
   }
 
   increment(db: Database) {
-    const build = Bun.spawnSync({
-      cwd: this.project,
-      cmd: [
-        process.execPath,
-        "scripts/deploy/index.ts",
-        "editions",
-        "--file-only",
-        "--out",
-        this.out,
-        "--config",
-        join(this.root, "wrangler.json"),
-      ],
-    });
-
-    if (build.exitCode !== 0) {
-      throw new Error(build.stderr.toString());
-    }
-
-    db.exec(readFileSync(join(this.out, "editions.sql"), "utf8"));
+    db.exec(this.editionSql(this.project));
   }
 
   private media(data: string, pair: Division) {

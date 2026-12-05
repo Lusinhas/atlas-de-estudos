@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync } from "node:fs";
+import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { ContentBlock } from "@atlas/core";
 import type { Deployment } from "../fixtures";
@@ -45,31 +45,4 @@ export function scenario(job: Deployment) {
   writeFileSync(path, JSON.stringify([review]));
 
   return { cwd, path, review, question, external: sample.older };
-}
-
-export function generate(job: Deployment, cwd: string) {
-  return Bun.spawnSync({
-    cwd,
-    cmd: [
-      process.execPath,
-      "scripts/deploy/index.ts",
-      "editions",
-      "--file-only",
-      "--local",
-      "--config",
-      join(job.root, "wrangler.json"),
-      "--out",
-      job.out,
-    ],
-  });
-}
-
-export function incremental(job: Deployment, cwd: string) {
-  const result = generate(job, cwd);
-
-  if (result.exitCode) {
-    throw new Error(result.stderr.toString());
-  }
-
-  return readFileSync(join(job.out, "editions.sql"), "utf8");
 }
