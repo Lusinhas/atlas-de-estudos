@@ -1,59 +1,53 @@
-# Especificação do Atlas
+# Arquitetura do Atlas de Estudos
 
-## Execução
+O Atlas tem um único endereço para o navegador. O Worker web renderiza a interface React e encaminha as chamadas de `/api` para o Worker Rust pelo binding `API`. O roteador Axum associa cada método e caminho a um handler. Os dados do acervo ficam no D1 e o conteúdo dos arquivos, no R2.
 
-O Worker web é o ponto de entrada público. Ele entrega o HTML em português, hidrata a aplicação React e encaminha `/api/*` por um binding de serviço. O Worker Rust usa Axum para registrar métodos e caminhos, Tower para atender a requisição e o SDK da Cloudflare para D1 e R2. A saída de produção da API contém o módulo WebAssembly e o adaptador JavaScript gerado pelo compilador. [Roteamento do Worker](services/api/src/platform) · [Configuração web](services/web/wrangler.jsonc)
+```mermaid
+flowchart LR
+    browser["Navegador"] --> web["Worker web · React"]
+    browser --> local["IndexedDB · caderno e aulas baixadas"]
+    web -->|ASSETS| files["HTML, fontes, estilos e bundles"]
+    web -->|API| api["Worker da API · Rust e Axum"]
+    api -->|DB| d1["D1 · catálogo, sessões e registros de sincronização"]
+    api -->|MEDIA| r2["R2 · arquivos do acervo"]
+```
 
-## Organização por responsabilidade
+## Da página à resposta
 
-| Camada | Conteúdo |
+1. Ao abrir `/questoes`, o Worker web reconhece a rota e renderiza a página a partir do template. Para páginas de catálogo, ele pode buscar até quatro recursos públicos em paralelo. Cada resposta tem limite de 512 KiB e prazo de três segundos. O HTML inclui os dados obtidos para o navegador reaproveitá-los na hidratação. [Renderização e pré-carregamento](services/web/worker)
+2. Ao consultar `/api/questions`, o Worker web repassa a requisição à API. O Worker Rust usa Tower para executar o roteador Axum. O handler valida os parâmetros e chama o módulo que consulta a projeção pública no D1. Os endereços das páginas estão em português. As rotas, os parâmetros e os campos JSON da API estão em inglês. [Entrada Rust](services/api/src/lib.rs) · [Rotas HTTP](services/api/src/platform/routes) · [Referência da API](docs/api.md)
+3. Fontes, estilos e scripts vêm do binding `ASSETS`. Arquivos com hash em `/assets/` recebem cache imutável de um ano. Para uma mídia do acervo, a API confere a referência no catálogo antes de buscar o objeto no R2. [Entrega de estáticos](services/web/worker/delivery.ts) · [Leitura de mídia](services/api/src/features/media/reading)
+
+## Onde alterar o código
+
+| Responsabilidade | Ponto de entrada |
 | --- | --- |
-| `services/api/src/features` | Catálogo e avaliações, mídia, edição, cofres e simulados |
-| `services/api/src/platform` | Protocolo HTTP, rotas Axum, limites de entrada e primitivas de consulta |
-| `services/web/src/application` | Composição do roteador e inicialização do cliente |
-| `services/web/src/features` | Início, estudo, caderno, leitor offline, área editorial e simulados |
-| `services/web/src/ui` | Navegação, componentes acessíveis, tipografia e estilos |
-| `tests/http` e `tests/browser` | Comportamento integrado com armazenamento temporário e nos navegadores |
+| Registrar telas, navegação e componentes compartilhados | [Roteador web](services/web/src/application/router) · [Interface](services/web/src/ui) |
+| Implementar uma interação de estudo, caderno ou edição | [Funcionalidades web](services/web/src/features) |
+| Mudar o HTML inicial ou a entrega de páginas | [Template](services/web/templates/index.html) · [Worker web](services/web/worker) |
+| Mudar uma rota, extração de parâmetros ou resposta HTTP | [Rotas por área](services/api/src/platform/routes) · [Adaptador HTTP](services/api/src/platform/http) |
+| Mudar uma regra do catálogo, do editor, de mídia, de cofre ou de simulado | [Funcionalidades da API](services/api/src/features) |
+| Evoluir o esquema, as projeções públicas ou os gatilhos do banco | [Migrações SQL](services/api/migrations) |
 
-O índice dos módulos Rust é `mod.rs`, com `lib.rs` na raiz da crate. No TypeScript é `index.ts`. Cada grupo contém o índice e subdiretórios. Cada folha contém o índice e de um a quatro arquivos de implementação. O CI verifica essas regras e a separação entre imports, funções e métodos. [Convenções](AGENTS.md)
+Os serviços têm manifestos e lockfiles próprios. O Makefile da raiz coordena a compilação e os testes. Consulte as convenções antes de criar ou mover módulos. [Makefile](Makefile) · [Convenções](AGENTS.md)
 
-## Dados e contratos
+## Acervo e área editorial
 
-As migrações criam as tabelas e as projeções públicas no D1. As questões e propostas de redação para estudantes passam pela conferência da transcrição. Os arquivos do catálogo são resolvidos pela API no R2. A carga inicial de desenvolvimento começa vazia. As massas sintéticas da suíte HTTP são inseridas exclusivamente em um estado temporário. [Migrações](services/api/migrations) · [Verificações dos contratos](tests/http)
+A instalação local aplica as migrações a um banco vazio. O editor cadastra o material no painel ou importa uma exportação do Atlas. Questões e propostas de redação passam pela conferência da transcrição antes de aparecerem para o estudante. Se o editor alterar o enunciado, as alternativas ou o gabarito de uma questão já conferida, ela volta à revisão. [Painel](services/web/src/features/admin) · [Fluxo de revisão testado](tests/http/editor/review.ts)
 
-| Endpoint | Contrato |
+A senha editorial é verificada com Argon2id. O navegador recebe um cookie de sessão `HttpOnly`. As escritas autenticadas conferem a origem e o token CSRF. A revisão enviada ao salvar detecta edições concorrentes. A exportação do acervo usa volumes TAR.GZ com manifesto. Ao editar material importado, o painel preserva os blocos ricos que o formulário omite. [Sessões](services/api/src/features/editor/auth) · [Formato de transferência](services/api/src/features/editor/archive) · [Testes de edição](tests/http/editor)
+
+## O que cada fluxo de estudo guarda
+
+| Fluxo | Persistência e comportamento |
 | --- | --- |
-| `GET /api/health` | Disponibilidade da API e de seus bindings |
-| `GET /api/catalog` | Instituições, assuntos, anos e contagens do acervo |
-| `GET /api/lessons`, `/api/questions`, `/api/exams`, `/api/essays` | Listagens paginadas com filtros e leitura dos itens publicados |
-| `GET /api/simulations` | Sorteio de até 60 questões objetivas elegíveis, com filtros opcionais `institution`, `subject` e `count`. Retorna as referências e suas revisões. |
-| `GET /api/simulations/:id` | Enunciado, contexto, alternativas e arquivos necessários à leitura |
-| `POST /api/simulations` | Recebe IDs, revisões e alternativas. Cada resultado identifica acerto, erro, omissão ou alteração editorial. |
-| `PATCH /api/admin/questions/:id/hints` | Atualiza até duas pistas editoriais de uma questão com autenticação e proteção CSRF. |
-| `GET /api/offline` e `/api/offline/:id` | Seleção de aulas elegíveis e seus pacotes de estudo com questões conferidas. |
+| **Caderno pessoal** | Anotações, respostas, causas de erro e rascunhos ficam em IndexedDB, no navegador. O caderno pode ser usado antes de conectar um aparelho ao cofre. [Caderno](services/web/src/features/personal) |
+| **Sincronização** | A frase de recuperação permite ao navegador derivar uma chave com HKDF e cifrar os registros com AES-GCM de 256 bits. O cliente gera frases `ATLAS1` e aceita `ATLAS1` e `ATLAS2`. A API verifica a autorização do aparelho e a revisão de cada registro na gravação. O servidor conserva os registros cifrados e os metadados necessários à sincronização. [Cifra no cliente](services/web/src/features/personal/sync/cipher) · [Cofre na API](services/api/src/features/vault) |
+| **Aula sem rede** | A API seleciona aulas publicadas com cinco questões elegíveis e resoluções. O leitor baixa as mídias e grava o pacote em IndexedDB. O service worker atende o leitor em `/caderno/sem-rede`. Remover o pacote preserva as tentativas no caderno. [Seleção das aulas](services/api/src/features/catalog/training/offline.rs) · [Leitor](services/web/src/features/offline) · [Service worker](services/web/offline) |
+| **Simulado por banca** | O sorteio admite até 60 questões objetivas com gabarito verificável e exclui as reservadas às aferições. A sessão sobrevive a uma recarga na mesma aba. Na correção, o cliente envia as escolhas e a revisão de cada questão. A API distingue acerto, erro, omissão e item alterado. [Seleção e correção](services/api/src/features/simulation) · [Sessão no navegador](services/web/src/features/simulation) |
 
-Rotas, parâmetros e nomes de campos da API usam inglês. O corpo de `POST /api/simulations` usa `answers`, com `id`, `revision` e `choice` por questão. Para uma questão omitida, envie `choice: null`. Em `POST /api/assessments/:id`, a revisão da aferição vai em `version` e cada item de `answers` contém `id` e `choice`. As rotas de página continuam em português, por exemplo, `/questoes` consulta `/api/questions`. Aplicações que consumiam os antigos caminhos precisam usar os novos.
+## Como verificar
 
-A área privada usa `/api/vaults` para criar o cofre, `/api/vaults/devices` para vincular aparelhos e `/api/sync/push` e `/api/sync/pull` para as alterações cifradas. Uma gravação usa os campos `vaultId`, `deviceId` e `records`. As coleções públicas aceitam paginação em `page` e `pageSize`. [Rotas do catálogo](services/api/src/platform/routes) · [Área editorial](services/api/src/platform/routes/editor) · [Estudo e sincronização](services/api/src/platform/routes/student)
+A suíte HTTP inicia os Workers compilados com um D1 e um R2 locais. Ela começa pelo acervo vazio, carrega dados temporários e verifica a publicação, os controles de acesso e os contratos de leitura e escrita. O Playwright navega pelo site com perfis de desktop e celular. [Testes HTTP](tests/http) · [Testes de navegador](tests/browser)
 
-O Worker web pode buscar até quatro recursos públicos durante a renderização de uma página de catálogo. Os dados da primeira resposta são reaproveitados na hidratação. O limite de 512 KiB por recurso e o prazo de três segundos preservam a navegação quando a API demora. Os arquivos de build com hash têm cache imutável.
-
-O caderno do simulado usa questões com gabarito objetivo verificável. Referências reservadas a aferições ficam fora do sorteio. As versões por questão são opacas. Uma mudança de alternativa ou de gabarito durante a sessão invalida o item para pontuação. A API recebe a escolha do estudante quando ele encerra o simulado. As causas de erro são registros do caderno pessoal.
-
-### Caderno e sincronização
-
-O caderno usa IndexedDB no navegador. A frase de recuperação permite derivar as chaves e abrir o mesmo cofre em outro aparelho. O cliente usa HKDF e AES-GCM de 256 bits para os registros antes de enviá-los. A API verifica o acesso do aparelho e a revisão na gravação. A frase no formato `ATLAS1` continua válida. [Criptografia no navegador](services/web/src/features/personal/sync/cipher) · [Cofres no Worker](services/api/src/features/vault)
-
-O estudante escolhe quais aulas baixar. O leitor confirma as mídias antes de gravar o pacote em uma transação IndexedDB. A remoção de um pacote preserva as tentativas já registradas no caderno. O service worker atende o leitor no escopo `/caderno/sem-rede`. [Leitor](services/web/src/features/offline) · [Service worker](services/web/offline)
-
-### Área editorial
-
-A sessão usa senha Argon2id e cookie de sessão. As escritas exigem origem correspondente e token CSRF. A edição de uma questão, aula, prova ou proposta usa sua revisão para detectar conflitos entre editores. Uma alteração do enunciado ou do gabarito exige nova conferência antes da exibição pública. O acervo pode ser transferido com os arquivos TAR.GZ da área editorial. O importador aceita os volumes com manifesto. Ao editar um registro importado, o painel preserva os blocos ricos omitidos na gravação. [API editorial](services/api/src/features/editor) · [Painel](services/web/src/features/admin)
-
-## Operação
-
-`make dev` compila os serviços, aplica as migrações locais e inicia o ambiente. `make serve` inicia os Workers já compilados. Use `PORT` para escolher a porta e `STATE` para escolher o diretório local de persistência. O WebAssembly da API é gerado em `services/api/build`. O Vite emite os arquivos públicos em `services/web/dist` e o Worker web em `services/web/build`.
-
-Para preparar uma publicação, informe os nomes dos dois Workers em `ATLAS_API_WORKER` e `ATLAS_WEB_WORKER`, o identificador do D1 em `ATLAS_D1_ID` e o bucket R2 em `ATLAS_R2_BUCKET`. O Wrangler usa as credenciais Cloudflare do operador. O comando `make plan` empacota com `--dry-run`. `make migrate-remote` aplica migrações ao D1 escolhido. `make deploy` publica a API e depois o Worker web, com o binding apontando para o nome da API. Em uma instalação nova, o operador provisiona o banco e o bucket antes da publicação.
-
-`make check` e `make test` executam as verificações do projeto. O auditor Rust consulta a base RustSec e o Bun verifica os arquivos `bun.lock` do site e dos testes. A suíte HTTP usa os Workers compilados, testa o banco vazio, carrega registros de teste no D1 e no R2 temporários e remove o estado ao terminar. [CI](.github/workflows/verify.yml) · [Referências técnicas](docs/references.md)
+Para reproduzir as verificações, diagnosticar um Worker ou publicar uma versão, siga o guia de operação. Os comandos partem da raiz e usam os mesmos alvos do CI. [Guia de operação](docs/operations.md) · [Workflow do GitHub](.github/workflows/verify.yml) · [Referências de implementação](docs/references.md)

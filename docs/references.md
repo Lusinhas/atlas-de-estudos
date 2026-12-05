@@ -1,13 +1,37 @@
 # Referências da reescrita
 
-O ponto de partida visual foi a instância indicada pelo proprietário. As referências técnicas abaixo orientaram decisões de implementação. [Atlas publicado](https://atlas.lucinhas.workers.dev/)
+A instância indicada pelo proprietário serviu de referência visual para a navegação e as páginas de estudo. A captura no repositório registra a apresentação do Atlas. [Instância de referência](https://atlas.lucinhas.workers.dev/) · [Captura da página inicial](inicio.jpg)
 
-| Fonte consultada | Decisão no Atlas |
-| --- | --- |
-| Código do Axum, mantido pelo projeto Tokio | Registrar caminhos e métodos no roteador e injetar os bindings por requisição. O adaptador usa o serviço Tower no runtime da Cloudflare. [Roteador Axum](https://github.com/tokio-rs/axum/tree/main/axum/src/routing) · [Exemplo oficial](https://github.com/tokio-rs/axum/tree/main/examples/hello-world) |
-| Código do SDK Rust da Cloudflare | Usar as operações preparadas do D1 para filtros, IDs e gravações. O Worker recebe os arquivos pelo binding R2. [Implementação do D1](https://github.com/cloudflare/workers-rs/blob/main/worker/src/d1/mod.rs) · [Rust em Workers](https://developers.cloudflare.com/workers/languages/rust/) |
-| Código do GitHub Primer | Usar botões nativos para ações, links para navegação e rótulos acessíveis nos controles que só exibem ícones. [Button](https://github.com/primer/react/blob/main/packages/react/src/Button/Button.tsx) · [ButtonBase](https://github.com/primer/react/blob/main/packages/react/src/Button/ButtonBase.tsx) |
-| Código do Cloudflare Pingora | A separação entre verificação de saúde e descoberta de serviços orientou a inspeção da API. No Atlas, a plataforma entrega a requisição à API pelo binding de serviço. [Pingora](https://github.com/cloudflare/pingora/blob/main/pingora-load-balancing/src/lib.rs) · [Service bindings](https://developers.cloudflare.com/workers/runtime-apis/bindings/service-bindings/) |
-| Guia de prevenção de CSRF da OWASP | As operações editoriais autenticadas conferem a origem e exigem um token nas mutações. O teste de integração verifica a rejeição antes da escrita. [Guia da OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html) |
-| Artigo *Rendering on the web*, do web.dev | Entregar HTML navegável na primeira resposta e hidratar no navegador os filtros, formulários e estados privados. O navegador carrega os dados usados pelas páginas interativas. [Artigo](https://web.dev/articles/rendering-on-the-web) |
-| Rust API Guidelines e Clippy | Expor interfaces pequenas entre transporte e funcionalidades e executar as verificações no alvo WebAssembly distribuído ao Worker. [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/checklist.html) · [Clippy](https://doc.rust-lang.org/clippy/) |
+## Roteamento e execução da API
+
+O ponto de entrada Rust entrega a requisição do Worker ao serviço Tower com `oneshot`. O roteador Axum agrupa as rotas sob `/api`, associa os métodos a handlers e fornece os bindings por meio de `Env`. [Entrada do Worker](../services/api/src/lib.rs) · [Roteador do Atlas](../services/api/src/platform/http/routes.rs) · [Código do roteador Axum](https://github.com/tokio-rs/axum/tree/main/axum/src/routing) · [Exemplo oficial do Axum](https://github.com/tokio-rs/axum/tree/main/examples/hello-world)
+
+## Banco de dados e arquivos
+
+As consultas usam instruções preparadas do D1 e valores vinculados quando recebem parâmetros. O upload grava os arquivos no R2 pelo binding `MEDIA`. [Acesso ao D1 no Atlas](../services/api/src/platform/database/records.rs) · [Upload de mídia](../services/api/src/features/media/writing/upload.rs) · [Implementação do D1 no SDK Rust](https://github.com/cloudflare/workers-rs/blob/main/worker/src/d1/mod.rs) · [Rust em Workers](https://developers.cloudflare.com/workers/languages/rust/)
+
+## Controles da interface
+
+Os componentes do GitHub Primer serviram de referência para usar botões em ações, links em navegação e nomes acessíveis nos controles que exibem apenas ícones. A busca e a navegação principal aplicam essas convenções. [Busca](../services/web/src/ui/shell/head/lookup/search.tsx) · [Navegação principal](../services/web/src/ui/shell/head/menu/navigation.tsx) · [Button do Primer](https://github.com/primer/react/blob/main/packages/react/src/Button/Button.tsx) · [ButtonBase do Primer](https://github.com/primer/react/blob/main/packages/react/src/Button/ButtonBase.tsx)
+
+## Encaminhamento e verificação de saúde
+
+O Pingora foi uma referência para distinguir a verificação de saúde da descoberta de serviços. No Atlas, o Worker web encaminha `/api` e seus subcaminhos pelo binding `API`. A rota `/api/health` executa uma consulta simples no D1 e verifica se o binding de R2 está configurado. [Encaminhamento no Worker web](../services/web/worker/index.ts) · [Verificação de saúde](../services/api/src/platform/routes/support/health.rs) · [Código do Pingora](https://github.com/cloudflare/pingora/blob/main/pingora-load-balancing/src/lib.rs) · [Service bindings da Cloudflare](https://developers.cloudflare.com/workers/runtime-apis/bindings/service-bindings/)
+
+## Sessão editorial e proteção contra CSRF
+
+As rotas editoriais autenticadas carregam a sessão antes de executar a operação. Nas escritas, conferem também a origem e o token de proteção contra CSRF. A suíte HTTP verifica a rejeição de requisições sem essas condições. [Extractor editorial](../services/api/src/platform/routes/editor/support/access.rs) · [Validação da sessão](../services/api/src/features/editor/auth/session.rs) · [Cenário de integração](../tests/http/scenarios/protected/editorial.ts) · [Guia da OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html)
+
+## Renderização no servidor e hidratação
+
+O Worker web renderiza o HTML inicial e incorpora os dados públicos do catálogo que conseguiu obter para a rota. O React hidrata esse HTML no navegador para ativar buscas, filtros e formulários. [Renderização no Worker](../services/web/worker/render.tsx) · [Hidratação no navegador](../services/web/src/application/client/render.tsx) · [Rendering on the web](https://web.dev/articles/rendering-on-the-web)
+
+## Interfaces Rust e verificações
+
+As diretrizes da API Rust orientaram a separação entre o transporte e as funcionalidades. O Makefile executa o Clippy para o mesmo alvo WebAssembly usado pelo build do Worker e trata avisos como erros. [Módulos de rotas](../services/api/src/platform/routes/mod.rs) · [Makefile](../Makefile) · [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/checklist.html) · [Clippy](https://doc.rust-lang.org/clippy/)
+
+## Bun, Wrangler e execução local
+
+O Bun instala as dependências e executa os scripts de build, a suíte HTTP e o Playwright. O servidor local do Atlas usa o Miniflare para conectar os dois Workers em `workerd` com os bindings de serviço, arquivos estáticos, D1 e R2. A suíte HTTP usa esse mesmo servidor e prepara sua mídia pelo binding local de R2. [Servidor local](../services/web/runtime/index.ts) · [Fixtures HTTP](../tests/http/workers/fixtures.ts) · [Miniflare na documentação da Cloudflare](https://developers.cloudflare.com/workers/testing/miniflare/) · [Código do workerd](https://github.com/cloudflare/workerd)
+
+Com Bun 1.4.5 e Wrangler 4.171.0, o encaminhamento de requisições pelo servidor de `wrangler dev` devolveu HTTP 503 em `/api/health`. O Wrangler identifica a incompatibilidade entre o `fetch` do Bun e o `dispatcher` do Undici que esse caminho usa. O servidor local do Atlas abre a conexão HTTP com o `workerd` pelo Miniflare. O Wrangler atende aos comandos de migração D1 e publicação. [Makefile](../Makefile) · [Verificação de runtime no Wrangler 4.171.0](https://github.com/cloudflare/workers-sdk/blob/wrangler%404.171.0/packages/wrangler/src/utils/is-bun.ts) · [Ocorrência no repositório do Bun](https://github.com/oven-sh/bun/issues/39247)
