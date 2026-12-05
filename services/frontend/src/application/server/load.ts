@@ -1,4 +1,6 @@
 import { pageTitle, route, type Snapshot, UnknownPage } from "~/application/routing";
+import type { WorkerRuntime } from "~/application/worker";
+import { pageApi } from "./subrequest";
 
 export function redirect(url: URL) {
   const prefix = "/aulas/estrategias-de-prova";
@@ -13,28 +15,13 @@ export function redirect(url: URL) {
   return null;
 }
 
-export async function load(
-  request: Request,
-  api: { fetch(r: Request): Promise<Response> },
-) {
+export async function load(request: Request, runtime: WorkerRuntime) {
   const url = new URL(request.url);
   const handler = route(url.pathname);
   const state: Snapshot = { url: url.href, data: null, status: 200, title: "" };
 
   try {
-    state.data = await handler.loadPage(url, (path, init) => {
-      const target = new URL(path, url);
-
-      if (target.origin !== url.origin || !target.pathname.startsWith("/api/")) {
-        throw new TypeError("Endereço de API incompatível.");
-      }
-
-      const headers = new Headers(init?.headers);
-
-      headers.set("cookie", request.headers.get("cookie") ?? "");
-
-      return api.fetch(new Request(target, { ...init, headers }));
-    });
+    state.data = await handler.loadPage(url, pageApi(request, runtime));
 
     if (handler.Page === UnknownPage) {
       state.status = 404;
@@ -48,7 +35,12 @@ export async function load(
   } catch (error) {
     const code = Number((error as { status?: number })?.status);
 
-    state.status = code >= 400 && code < 600 ? code : 503;
+    if (Number.isInteger(code) && code >= 400 && code < 600) {
+      state.status = code;
+    } else {
+      state.status = 503;
+      runtime.failure("ssr_data", state.status);
+    }
   }
 
   state.title = pageTitle(url, state.status, state.data);

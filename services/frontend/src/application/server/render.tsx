@@ -1,45 +1,15 @@
 import { renderToString } from "react-dom/server.edge";
 import { Atlas } from "~/application/client/app";
 import { route, type Snapshot } from "~/application/routing";
+import { documentHeaders } from "~/application/worker";
 
 import { Preload } from "./preload";
 
 export function documentResponse(page: Snapshot, method: string) {
-  const headers = {
-    "content-type": "text/html; charset=utf-8",
-    "cache-control": "no-store",
-    "x-content-type-options": "nosniff",
-    "referrer-policy": "strict-origin-when-cross-origin",
-    "x-frame-options": "DENY",
-    "content-security-policy": [
-      "default-src 'self'",
-      "script-src 'self'",
-      "style-src 'self' 'unsafe-inline'",
-      "img-src 'self' https: data: blob:",
-      "font-src 'self'",
-      "media-src 'self' blob:",
-      "worker-src 'self' blob:",
-      "object-src 'none'",
-      "base-uri 'none'",
-      "frame-ancestors 'none'",
-      "form-action 'self'",
-    ].join("; "),
-  };
-  let markup = "";
+  const markup = method === "HEAD" ? null : renderToString(<Document page={page} />);
+  const body = markup === null ? null : `<!doctype html>${markup}`;
 
-  if (method === "GET") {
-    try {
-      markup = renderToString(<Document page={page} />);
-    } catch {
-      page.status = 503;
-      page.data = null;
-      markup = renderToString(<Document page={page} />);
-    }
-  }
-
-  const body = method === "HEAD" ? null : `<!doctype html>${markup}`;
-
-  return new Response(body, { status: page.status, headers });
+  return new Response(body, { status: page.status, headers: documentHeaders });
 }
 
 function Document({ page }: { page: Snapshot }) {
