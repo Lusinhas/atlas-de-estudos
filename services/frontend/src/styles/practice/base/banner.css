@@ -50,3 +50,10 @@
   padding: 10px;
   object-fit: contain;
 }
+.practice .pr-banner-action {
+  align-self: start;
+  min-height: 44px;
+  margin-top: 16px;
+  border-color: #718fc4;
+  box-shadow: 0 2px 0 #7997c4;
+}

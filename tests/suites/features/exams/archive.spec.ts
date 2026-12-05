@@ -76,6 +76,14 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
       false,
     ]);
 
+    const banner = page.locator("header").filter({
+      has: page.getByRole("heading", { name: "Arquivo de provas" }),
+    });
+    const simulations = banner.getByRole("link", { name: "Explorar simulados" });
+    await expect(simulations).toBeInViewport();
+    await simulations.click();
+    await expect(page).toHaveURL(new URL("/simulados", site.origin).href);
+    await expect(page.getByRole("button", { name: "Iniciar simulado" })).toBeVisible();
   } finally {
     await closeBrowser(page, site);
   }

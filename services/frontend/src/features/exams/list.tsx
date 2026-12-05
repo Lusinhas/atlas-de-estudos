@@ -1,4 +1,5 @@
 import type { Institution, Listing } from "~/features/practice/transport";
+import { Icon } from "~/ui/elements";
 import {
   Banner,
   caption,
@@ -30,7 +31,11 @@ export function Exams({
         title="Arquivo de provas"
         art="exams.webp"
         description="Consulte cadernos e gabaritos de cada edição do vestibular."
-      />
+      >
+        <a className="pr-button pr-banner-action" href="/simulados">
+          Explorar simulados <Icon name="arrow" size={17} />
+        </a>
+      </Banner>
       <Institutions url={url} items={boards.items} />
       <form action="/provas" className="pr-form pr-fields" data-catalog-filter>
         {selected && <input type="hidden" name="instituicoes" value={selected} />}
@@ -70,9 +75,6 @@ export function Exams({
         ))}
       </ul>
       <Pages url={url} {...listing} />
-      <a href="/simulados" className="pr-button">
-        Explorar simulados
-      </a>
     </Frame>
   );
 }
