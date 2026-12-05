@@ -7,7 +7,7 @@ test("conserva o rascunho quando outro editor salva primeiro", async ({
   page,
 }, testInfo) => {
   const headers = await editorialSession(page);
-  const id = questionId(testInfo.project.name === "mobile" ? 21 : 20);
+  const id = questionId(testInfo.project.name === "mobile" ? 41 : 40);
   const endpoint = `/api/admin/questions/${id}`;
   await page.goto(`/admin/questoes?id=${id}`);
   const statement = page.getByRole("textbox", { name: "Enunciado" });

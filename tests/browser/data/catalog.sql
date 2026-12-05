@@ -15,7 +15,9 @@ VALUES
   ('84000000-0000-4000-8000-000000000001', '81000000-0000-4000-8000-000000000001',
    2025, 'Caderno A de Matemática', 'A', '{}', '2025-01-01T00:00:00.000Z'),
   ('84000000-0000-4000-8000-000000000002', '81000000-0000-4000-8000-000000000001',
-   2025, 'Caderno B de Matemática', 'B', '{}', '2025-01-01T00:00:00.000Z');
+   2025, 'Caderno B de Matemática', 'B', '{}', '2025-01-01T00:00:00.000Z'),
+  ('84000000-0000-4000-8000-000000000003', '81000000-0000-4000-8000-000000000001',
+   2024, 'Caderno de edição concorrente', 'A', '{}', '2024-01-01T00:00:00.000Z');
 
 INSERT INTO subjects (id, slug, name, area, created_at)
 VALUES ('85000000-0000-4000-8000-000000000001', 'fracoes', 'Frações', 'matematica',
@@ -34,17 +36,19 @@ VALUES ('86000000-0000-4000-8000-000000000001', 'browser-proporcoes',
 INSERT INTO questions (id, source_key, exam_id, number, code, subject_id, statement,
   statement_text, context, answer, metadata, has_solution, created_at)
 SELECT printf('87000000-0000-4000-8000-%012d', value), 'browser-question-'||value,
-  '84000000-0000-4000-8000-000000000002', value, 'BB-'||value,
+  CASE WHEN value >= 40 THEN '84000000-0000-4000-8000-000000000003'
+       ELSE '84000000-0000-4000-8000-000000000002' END,
+  value, 'BB-'||value,
   CASE WHEN value <= 6 THEN '85000000-0000-4000-8000-000000000001' END,
   json_array(json_object('type','paragraph','text','Enunciado da questão '||value||'.')),
   'Enunciado da questão '||value||'.',
-  CASE WHEN value BETWEEN 20 AND 21 THEN '[{"type":"formula","tex":"z^2","display":true}]' END,
+  CASE WHEN value >= 40 THEN '[{"type":"formula","tex":"z^2","display":true}]' END,
   CASE WHEN value <= 6 THEN 'B' END,
   CASE WHEN value = 1 THEN
     '{"transcription":{"status":"verified"},"hints":["Isole a incógnita.","Substitua o valor encontrado."]}'
   ELSE '{"transcription":{"status":"verified"}}' END,
   value <= 6, '2025-01-01T00:00:00.000Z'
-FROM json_each('[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]');
+FROM json_each('[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,40,41]');
 
 INSERT INTO question_choices (id, question_id, letter, content, position)
 SELECT printf('88000000-0000-4000-8000-%012d', q.number*10+letter.key), q.id, letter.value,
