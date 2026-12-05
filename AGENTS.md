@@ -1,10 +1,14 @@
-# Atlas de Estudos
+# Instruções para agentes de IA
 
-## Responsabilidade dos serviços
+## Antes de qualquer mudança
+
+- Leia [SPEC.md](SPEC.md) e [ARCHITECTURE.md](ARCHITECTURE.md) antes de alterar código, testes, configuração ou documentação. Use a especificação para identificar o comportamento esperado e a arquitetura para localizar a responsabilidade e as dependências.
+- Inspecione os módulos que serão alterados e as fronteiras que a mudança afeta. Confirme os contratos e formatos persistidos antes de implementar.
+
+## Planejar e executar
 
 - Atribua cada serviço de `services/` a um subagente responsável. Quando dividir o trabalho entre domínios do mesmo serviço, mantenha um responsável por domínio e coordene a integração com o responsável pelo serviço.
 - Comece uma reescrita integral com fontes e testes novos. Consulte contratos públicos, formatos persistidos, migrações e comportamento esperado para manter compatibilidade. Não restaure implementações e suítes descartadas.
-- Antes de entregar cada serviço, execute a verificação estrutural, a checagem de tipos e os testes próprios. Registre o que foi executado e seus resultados. A integração testa os serviços em conjunto.
 - A regra de diretórios cobre fontes, testes e scripts escritos pela equipe. Manifestos de workspace, configuração de ferramenta na raiz do serviço, dados, ativos estáticos e artefatos gerados conservam a organização exigida por suas ferramentas.
 
 ## Organização do código
@@ -23,8 +27,6 @@
 - Em classes, apresente o estado e o construtor, os métodos públicos na sequência em que o consumidor os usa e os auxiliares privados relacionados. Em testes, ordene os cenários para apresentar o fluxo principal e depois as variações.
 - Antes de prosseguir com novas funcionalidades, revise todo o código já existente do domínio. Corrija primeiro o respiro, a organização das funções e os casos concretos de encapsulamento em classes. Registre as verificações e aplique os mesmos critérios aos novos arquivos.
 - Priorize segurança, velocidade e facilidade de manutenção. Centralize regras repetidas e valide entradas nas fronteiras do sistema. Verifique autorização, persistência, concorrência e desempenho pelos fluxos que as pessoas usam.
-- Escreva os testes de cada serviço em `tests/`, ao lado de `src/`. Na suíte de sistema em `tests/` da raiz, deixe o Bun e o Playwright descobrirem os arquivos `.test.ts` e `.spec.ts`. Agrupe os cenários e seus auxiliares por funcionalidade, com até quatro arquivos de código por pasta. Essas pastas podem conter subdiretórios e dispensam índices de agrupamento. Rode `make check-tree` e `make check-space` antes de encerrar uma entrega.
-- Depois da implementação e da integração, faça uma revisão independente de todo o repositório. Verifique estrutura, responsabilidades, ordem, legibilidade, segurança, consultas, compatibilidade e fluxos de uso. Corrija os problemas encontrados e repita as verificações relevantes.
 
 ## Plataforma
 
@@ -47,12 +49,19 @@
 - Faça transições intencionais nas mudanças de página, abertura de painéis, cliques, seleção e redimensionamento. Respeite a preferência por movimento reduzido.
 - Confira navegação, foco, contraste, legibilidade e dimensões no celular e no desktop.
 
-## Repositório
+## Convenções dos serviços
 
 - A pasta `services/` contém os serviços independentes `backend/` e `frontend/`. Use Rust e Axum no backend e mantenha o TypeScript do site no frontend. Cada serviço tem seu manifesto e lockfile. O Makefile coordena builds e testes a partir da raiz.
 - No backend, mantenha as funcionalidades em `features/` e os mecanismos de HTTP e persistência em `platform/`. No frontend, separe a composição da aplicação em `application/`, as funcionalidades em `features/` e a apresentação compartilhada em `ui/`.
 - No frontend, use `~/` para importar ou reexportar módulos de outra parte de `src/`. Use `./` para arquivos do mesmo diretório e seus descendentes.
 - No Rust, deixe referências qualificadas únicas no local e importe símbolos repetidos no início do módulo. Conte referências em todo o arquivo, inclusive em assinaturas, atributos, derives e macros. Mantenha imports agrupados e glob no início do módulo.
+
+## Verificar e entregar
+
+- Antes de entregar cada serviço, execute a verificação estrutural, a checagem de tipos e os testes próprios. Registre o que foi executado e seus resultados. A integração testa os serviços em conjunto.
+- Escreva os testes de cada serviço em `tests/`, ao lado de `src/`. Na suíte de sistema em `tests/` da raiz, deixe o Bun e o Playwright descobrirem os arquivos `.test.ts` e `.spec.ts`. Agrupe os cenários e seus auxiliares por funcionalidade, com até quatro arquivos de código por pasta. Essas pastas podem conter subdiretórios e dispensam índices de agrupamento. Rode `make check-tree` e `make check-space` antes de encerrar uma entrega.
+- Depois da implementação e da integração, faça uma revisão independente de todo o repositório. Verifique estrutura, responsabilidades, ordem, legibilidade, segurança, consultas, compatibilidade e fluxos de uso. Corrija os problemas encontrados e repita as verificações relevantes.
 - No Rust, execute rustfmt e Clippy para o alvo WebAssembly, com avisos tratados como erros. No TypeScript, verifique o Biome e os tipos. Use `make check` e `make test` para validar o conjunto.
 - Escreva testes de sistema independentes em `tests/` na raiz, inclusive fluxos Playwright em desktop e celular.
-- Registre a arquitetura, contratos, armazenamento, comandos de verificação e limitações confirmadas no `SPEC.md` da raiz após concluir o site.
+- Atualize [SPEC.md](SPEC.md) quando mudar um comportamento, contrato ou limite. Atualize [ARCHITECTURE.md](ARCHITECTURE.md) quando mudar o fluxo entre serviços, as responsabilidades, a persistência ou os controles de acesso. Use os guias em `docs/` para comandos operacionais e verificações.
+- Use [Conventional Commits](https://www.conventionalcommits.org/pt-br/) em todos os commits. Escreva o prefixo `tipo(escopo):` ou `tipo:` seguido de um assunto breve em português, com verbo no infinitivo. Depois do assunto, insira uma linha em branco e escreva um corpo detalhado em português que explique o que mudou e por quê.
