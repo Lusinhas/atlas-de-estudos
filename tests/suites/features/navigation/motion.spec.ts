@@ -86,6 +86,7 @@ test("a entrada alternativa contém o deslocamento e libera a largura ao termina
       animation.pause();
       animation.currentTime = 0;
     }
+
     const moving = main.getBoundingClientRect().right > innerWidth;
     const horizontal = root.scrollWidth > innerWidth;
     for (const animation of animations) {
