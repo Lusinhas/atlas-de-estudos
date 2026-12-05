@@ -5,8 +5,9 @@
   box-shadow: none;
 }
 .identity .editor-form {
+  --field-gap: 1rem;
   margin-block: 1rem;
-  gap: 1rem;
+  gap: var(--field-gap);
 }
 .identity .editor-form label {
   font-weight: 650;
@@ -43,8 +44,8 @@
   align-items: center;
   justify-content: space-between;
   gap: 4px;
-  margin-top: -0.35rem;
-  font-size: clamp(0.72rem, 2.9vw, 0.9rem);
+  margin-block: calc(2px - var(--field-gap));
+  font-size: clamp(0.8125rem, 3vw, 0.875rem);
 }
 .identity .login-options label,
 .identity .login-options a {
@@ -66,9 +67,11 @@
   accent-color: var(--blue);
 }
 .identity .login-options a {
-  text-align: right;
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: #91a6ca;
+}
+.login-options a:is(:hover, :focus-visible) {
+  text-decoration-color: currentColor;
 }
 .login-options a:focus-visible {
   outline: 3px solid var(--blue);
