@@ -46,6 +46,7 @@ export function Confirm({
       aria-describedby={details}
       onCancel={(event) => {
         event.preventDefault();
+
         if (!busy) {
           cancel();
         }

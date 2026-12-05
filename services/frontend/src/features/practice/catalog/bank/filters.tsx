@@ -22,6 +22,7 @@ function option(item: Label) {
       item.kind ??
       "",
   );
+
   return { value, label: item.shortName ?? item.name ?? caption(value) };
 }
 

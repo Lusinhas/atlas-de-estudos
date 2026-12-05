@@ -27,6 +27,7 @@ export async function update(
   const db = await database();
   await transaction(db, ["meta", "records"], true, async (tx) => {
     const { device, owner } = await active(tx);
+
     if (expectedOwner !== undefined && expectedOwner !== owner) {
       throw new Error("O caderno ativo mudou. Reabra esta página.");
     }
@@ -62,9 +63,12 @@ export async function findEntry(
 ) {
   return transaction(await database(), ["meta", "records"], false, async (tx) => {
     await active(tx);
+
     const table = tx.objectStore("records");
+
     for (const id of ids) {
       const row: Entry | undefined = await read(table.get([collection, id]));
+
       if (row && !row.deletedAt) {
         return row;
       }

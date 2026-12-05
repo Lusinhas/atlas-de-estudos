@@ -78,6 +78,7 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
                 {items.map((item) => {
                   const v = target(item);
                   const complete = done.includes(item.id);
+
                   return (
                     <li key={item.id}>
                       <b className="st-number">

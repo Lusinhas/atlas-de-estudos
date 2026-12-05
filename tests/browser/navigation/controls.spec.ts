@@ -13,6 +13,7 @@ test("o atalho de sincronização usa um símbolo no celular e um rótulo no des
 
   for (const width of widths) {
     await page.setViewportSize({ width, height: 844 });
+
     await expect(shortcut).toBeVisible();
     await expect(shortcut).toHaveAttribute("title", name);
     await expect(shortcut.locator("path:visible")).toHaveCount(1);
@@ -25,14 +26,17 @@ test("o atalho de sincronização usa um símbolo no celular e um rótulo no des
 
     if (width <= 720) {
       const bounds = await shortcut.boundingBox();
+
       expect(bounds?.width).toBe(39);
       expect(bounds?.height).toBe(39);
     }
   }
 
   await shortcut.focus();
+
   await expect(shortcut).toBeFocused();
   await page.keyboard.press("Enter");
+
   await expect(page).toHaveURL(/\/sincronizar$/);
   await expect(shortcut).toHaveAttribute("aria-current", "page");
 });

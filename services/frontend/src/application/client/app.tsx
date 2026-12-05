@@ -11,6 +11,7 @@ export function Atlas({ page }: { page: Snapshot }) {
     </a>
   );
   const screen = <Page url={page.url} data={page.data} />;
+
   if (url.pathname === readerPath && page.status < 400) {
     return (
       <>

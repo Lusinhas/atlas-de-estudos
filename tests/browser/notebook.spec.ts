@@ -11,28 +11,35 @@ test("o caderno conserva uma anotação e permite encontrá-la e removê-la", as
     .getByRole("textbox", { name: "Anotação sobre a questão" })
     .fill("Conferir a escala.");
   await page.getByRole("button", { name: "Salvar anotação" }).click();
+
   await expect(page.getByText("Anotação salva.")).toBeVisible();
   await page.close();
 
   const reopened = await context.newPage();
   await reopened.goto(new URL("/caderno", baseURL).href);
+
   const note = reopened.getByRole("article").filter({ hasText: "Conferir a escala." });
+
   await expect(note.getByRole("link", { name: "Abrir conteúdo" })).toHaveAttribute(
     "href",
     `/questoes/${question}`,
   );
   await reopened.getByLabel("Coleção").selectOption("review");
+
   await expect(
     reopened.getByText("Nenhum registro corresponde à seleção."),
   ).toBeVisible();
   await reopened.getByRole("button", { name: "Limpar filtros" }).click();
   await reopened.getByRole("searchbox", { name: "Procurar no caderno" }).fill("ESCALA");
   await note.getByRole("button", { name: "Remover registro" }).click();
+
   const confirmation = reopened.getByRole("alertdialog");
   await confirmation.getByRole("button", { name: "Cancelar" }).click();
+
   await expect(note).toBeVisible();
   await note.getByRole("button", { name: "Remover registro" }).click();
   await confirmation.getByRole("button", { name: "Remover registro" }).click();
+
   await expect(
     reopened.getByRole("heading", { name: "Comece seu caderno" }),
   ).toBeVisible();
@@ -41,24 +48,30 @@ test("o caderno conserva uma anotação e permite encontrá-la e removê-la", as
 test("o cofre exige confirmação antes da exclusão", async ({ page }) => {
   await page.goto("/sincronizar");
   await page.getByRole("button", { name: "Criar cofre de sincronização" }).click();
+
   await expect(
     page.getByRole("heading", { name: "Aparelhos conectados" }),
   ).toBeVisible();
   await expect(page.getByRole("button", { name: "Sincronizar agora" })).toBeVisible();
 
   await page.getByText("Gerenciar vínculo e cofre", { exact: true }).click();
+
   const erase = page.getByRole("button", { name: "Excluir cofre remoto", exact: true });
   await erase.click();
+
   const confirmation = page.getByRole("alertdialog", {
     name: "Excluir o cofre deste caderno?",
   });
+
   await expect(confirmation.getByRole("button", { name: "Cancelar" })).toBeFocused();
   await page.keyboard.press("Escape");
+
   await expect(confirmation).toHaveCount(0);
   await expect(erase).toBeFocused();
 
   await erase.click();
   await confirmation.getByRole("button", { name: "Excluir cofre remoto" }).click();
+
   await expect(
     page.getByRole("heading", { name: "Conectar seu caderno" }),
   ).toBeVisible();

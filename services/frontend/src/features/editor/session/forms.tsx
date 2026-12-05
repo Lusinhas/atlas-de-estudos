@@ -6,6 +6,7 @@ export function Login() {
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+
     const form = new FormData(event.currentTarget);
     action.run(async () => {
       await request("login", "POST", "", {
@@ -13,6 +14,7 @@ export function Login() {
         password: form.get("senha"),
       });
       location.reload();
+
       return undefined;
     });
   }
@@ -40,10 +42,12 @@ export function Account({ token }: { token: string }) {
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+
     const form = new FormData(event.currentTarget);
     action.run(async () => {
       await request("password", "POST", token, Object.fromEntries(form));
       location.reload();
+
       return undefined;
     });
   }

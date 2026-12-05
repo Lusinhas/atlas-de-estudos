@@ -26,6 +26,7 @@ export function Activity() {
 
 function Material({ section }: { section: (typeof content.sections)[number] }) {
   const paragraphs = section.paragraphs.map((text) => <p key={text}>{text}</p>);
+
   if (section.source) {
     return (
       <article className="pr-card pr-source">

@@ -22,16 +22,20 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
   });
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto("/aulas");
+
   const navigation = page.getByRole("navigation", { name: "Seções de estudo" });
 
   await navigation.getByRole("link", { name: "Treinos" }).click();
+
   await expect.poll(() => movement(page)).toBe("0.23s|0.245s|36px");
   await expect(navigation.getByRole("link", { name: "Treinos" })).toBeInViewport();
   await navigation.getByRole("link", { name: "Aulas" }).click();
+
   await expect.poll(() => movement(page)).toBe("0.23s|0.245s|-36px");
 
   await page.emulateMedia({ reducedMotion: "reduce" });
   await navigation.getByRole("link", { name: "Treinos" }).click();
+
   await expect.poll(() => movement(page)).toBe("0s|0s|36px");
 });
 
@@ -40,6 +44,7 @@ function movement(page: Page) {
     const root = document.documentElement;
     const screen = document.querySelector("main");
     const marker = document.querySelector(".sections .selected-face");
+
     if (!screen || !marker) {
       return "";
     }

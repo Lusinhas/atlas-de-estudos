@@ -63,13 +63,16 @@ export function Field({
 
 export function search(event: FormEvent<HTMLFormElement>) {
   event.preventDefault();
+
   const form = event.currentTarget;
   const destination = new URL(form.action || location.href);
   destination.search = "";
+
   for (const [key, value] of new FormData(form)) {
     if (typeof value === "string" && value.trim()) {
       destination.searchParams.append(key, value.trim());
     }
   }
+
   location.assign(destination.href);
 }

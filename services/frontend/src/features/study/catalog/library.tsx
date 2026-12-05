@@ -9,6 +9,7 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
   const area = url.searchParams.get("area");
   const filtered = ["busca", "curso", "formato"].some((k) => url.searchParams.get(k));
   const courses = data.facets.courses.filter((c) => !area || c.area === area);
+
   return (
     <>
       <Trail items={[["Início", "/"], ["Biblioteca"]]} />

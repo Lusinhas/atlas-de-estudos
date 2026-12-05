@@ -11,13 +11,16 @@ interface Props {
 
 export function Pages({ url, total, page, pageSize }: Props) {
   const last = Math.ceil(total / pageSize);
+
   if (last < 2) {
     return null;
   }
 
   function href(number: number) {
     const query = new URLSearchParams(url.search);
+
     query.set("pagina", String(number));
+
     return `${url.pathname}?${query}`;
   }
 

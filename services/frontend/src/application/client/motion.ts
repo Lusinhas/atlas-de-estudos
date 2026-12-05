@@ -2,8 +2,10 @@ import { alignSelection, carryRailPosition, sectionOrder } from "~/ui/header";
 
 export function entryMotion() {
   carryRailPosition();
+
   const departing = window.navigation?.activation?.from?.url || document.referrer;
   const previous = departing && new URL(departing);
+
   if (!previous || previous.origin !== location.origin) {
     return;
   }
