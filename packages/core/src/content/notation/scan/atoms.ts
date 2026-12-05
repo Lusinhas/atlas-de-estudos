@@ -86,15 +86,20 @@ export function symbol(token: string, math: boolean) {
 export function script(token: string) {
   const upper = elevated.includes(token[0] ?? " ");
   const alphabet = upper ? elevated : lowered;
+  const ascii = "0123456789+-nm";
+  let value = "";
 
-  if (!token || ![...token].every((ch) => alphabet.includes(ch))) {
-    return "";
+  for (const character of token) {
+    const index = alphabet.indexOf(character);
+
+    if (index < 0) {
+      return "";
+    }
+
+    value += ascii.charAt(index);
   }
 
-  const ascii = "0123456789+-nm";
-  const value = [...token].map((ch) => ascii[alphabet.indexOf(ch)]).join("");
-
-  return `${upper ? "^" : "_"}{${value}}`;
+  return value ? `${upper ? "^" : "_"}{${value}}` : "";
 }
 
 export function unitTex(text: string) {

@@ -3,7 +3,7 @@ import { parseAtlasMarkup } from "../../markup";
 export function rawEquation(value: string) {
   const text = value.trim();
 
-  if (!text.startsWith("\\(") && !text.startsWith("\\[")) {
+  if (!/^\\{1,2}[[(]/u.test(text)) {
     return value;
   }
 

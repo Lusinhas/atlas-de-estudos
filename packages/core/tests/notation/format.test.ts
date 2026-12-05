@@ -25,3 +25,30 @@ test("fórmulas existentes e tuplas permanecem estáveis na segunda passagem", (
   expect(notation(tuple, "matematica")).toBe(result);
   expect(notation(result, "matematica")).toBe(result);
 });
+
+test("variáveis isoladas exigem o termo completo no contexto imediato", () => {
+  const text = "Use a VARIÁVEL   x, o subíndice y e z divisor do número.";
+  const formatted =
+    "Use a VARIÁVEL   \\(x\\), o subíndice y e \\(z\\) divisor do número.";
+
+  expect(notation(text, "matematica")).toBe(formatted);
+  expect(notation("subvariável x", "matematica")).toBe("subvariável x");
+  expect(notation("variável a - 2", "matematica")).toBe("variável \\(a-2\\)");
+});
+
+test("índice e expoente permanecem no mesmo termo da equação", () => {
+  const indexed = ["x₁² = 9", "x_1^2 = 9", "x₁^2 = 9"];
+  const powered = ["x²₁ = 9", "x^2_1 = 9"];
+
+  for (const text of indexed) {
+    expect(notation(text, "matematica")).toBe(String.raw`\(x_{1}^{2}=9\)`);
+  }
+
+  for (const text of powered) {
+    expect(notation(text, "matematica")).toBe(String.raw`\(x^{2}_{1}=9\)`);
+  }
+
+  expect(notation("No íon carbonato, CO₃²⁻, use 2+2=4.", "quimica")).toBe(
+    "No íon carbonato, CO₃²⁻, use \\(2+2=4\\).",
+  );
+});

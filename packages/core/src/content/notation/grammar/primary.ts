@@ -15,36 +15,28 @@ export class Primary {
   ) {}
 
   power(at: number, depth: number): Value | undefined {
-    let value = this.atom(at, depth);
+    const value = this.atom(at, depth);
 
     if (!value) {
       return;
     }
 
-    const postfix = this.input[value.next]?.text ?? "";
-    const exponent = script(postfix);
+    const first = this.postfix(value.next, depth);
 
-    if (exponent) {
-      value = {
-        tex: attach(value.tex, exponent),
-        next: value.next + 1,
-        marked: true,
-        kind: "other",
-      };
-    } else if (postfix === "^" || postfix === "_") {
-      const next = this.atom(value.next + 1, depth + 1);
-
-      if (next) {
-        value = {
-          tex: attach(value.tex, `${postfix}{${next.tex}}`),
-          next: next.next,
-          marked: true,
-          kind: "other",
-        };
-      }
+    if (!first) {
+      return value;
     }
 
-    return value;
+    const second = this.postfix(first.next, depth);
+    const pair = second && first.tex[0] !== second.tex[0] ? second : undefined;
+    const tex = attach(value.tex, first.tex);
+
+    return {
+      tex: pair ? attach(tex, pair.tex) : tex,
+      next: pair?.next ?? first.next,
+      marked: true,
+      kind: "other",
+    };
   }
 
   unit(at: number) {
@@ -72,6 +64,21 @@ export class Primary {
     }
 
     return { tex, next };
+  }
+
+  private postfix(at: number, depth: number) {
+    const postfix = this.input[at]?.text ?? "";
+    const exponent = script(postfix);
+
+    if (exponent) {
+      return { tex: exponent, next: at + 1 };
+    }
+
+    if (postfix === "^" || postfix === "_") {
+      const value = this.atom(at + 1, depth + 1);
+
+      return value && { tex: `${postfix}{${value.tex}}`, next: value.next };
+    }
   }
 
   private atom(at: number, depth: number): Value | undefined {
