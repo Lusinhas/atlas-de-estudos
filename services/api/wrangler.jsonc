@@ -1,0 +1,14 @@
+{
+  "name": "atlas-rewrite-api",
+  "main": "build/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "triggers": { "crons": ["17 * * * *"] },
+  "preview_urls": false,
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "atlas-rewrite",
+    "migrations_dir": "migrations"
+  }],
+  "r2_buckets": [{"binding": "MEDIA", "bucket_name": "atlas-rewrite-media"}]
+}
