@@ -1,0 +1,21 @@
+{
+  "name": "@atlas/view",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "bun test tests"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "remark-math": "^6.0.0",
+    "rehype-katex": "^7.0.1",
+    "katex": "^0.18.2"
+  },
+  "peerDependencies": {
+    "react": "^19"
+  }
+}

@@ -1,0 +1,70 @@
+import { Media, Table } from "./objects";
+import { Prose } from "./prose";
+
+type Data = Record<string, unknown>;
+
+export function RichText({ value }: { value: unknown }) {
+  return (
+    <div className="rich">
+      <Block value={value} />
+    </div>
+  );
+}
+
+function Block({ value }: { value: unknown }) {
+  if (Array.isArray(value)) {
+    return (
+      <>
+        {value.map((block, index) => (
+          <Block key={index} value={block} />
+        ))}
+      </>
+    );
+  }
+  if (!value || typeof value !== "object") {
+    return <Prose text={value} />;
+  }
+
+  const item = value as Data;
+  switch (item.type) {
+    case "formula":
+      return <Prose text={`$$\n${item.tex ?? item.text ?? ""}\n$$`} />;
+    case "table":
+      return <Table item={item} />;
+    case "image":
+    case "figure":
+      return <Media item={item} />;
+    case "callout":
+      return (
+        <aside>
+          <strong>{String(item.title ?? "")}</strong>
+          <Prose text={item.text} />
+        </aside>
+      );
+    case "heading":
+      return <h3>{String(item.text ?? item.title ?? "")}</h3>;
+    case "list":
+      return <List items={item.items} ordered={item.ordered === true} />;
+    default:
+      return (
+        <Block
+          value={item.text ?? item.blocks ?? item.content ?? item.body ?? item.markdown}
+        />
+      );
+  }
+}
+
+function List({ items, ordered }: { items: unknown; ordered: boolean }) {
+  const ListTag = ordered ? "ol" : "ul";
+
+  return (
+    <ListTag>
+      {Array.isArray(items) &&
+        items.map((value, index) => (
+          <li key={index}>
+            <Block value={value} />
+          </li>
+        ))}
+    </ListTag>
+  );
+}

@@ -1,0 +1,61 @@
+import {
+  ArrowLeft,
+  ArrowRight,
+  Book,
+  BookMarked,
+  Bookmark,
+  BookOpen,
+  Check,
+  ChevronDown,
+  ChevronRight,
+  CircleHelp,
+  Download,
+  Feather,
+  FileText,
+  History,
+  Home,
+  LockKeyhole,
+  Menu,
+  MessageSquareMore,
+  MonitorSmartphone,
+  Notebook,
+  Pencil,
+  Route,
+  Search,
+  Star,
+  X,
+} from "lucide-react";
+
+const icons = {
+  arrow: ArrowRight,
+  back: ArrowLeft,
+  book: Book,
+  lesson: BookOpen,
+  notebook: Notebook,
+  note: BookMarked,
+  bookmark: Bookmark,
+  check: Check,
+  down: ChevronDown,
+  next: ChevronRight,
+  help: CircleHelp,
+  download: Download,
+  essay: Feather,
+  exam: FileText,
+  home: Home,
+  history: History,
+  lock: LockKeyhole,
+  menu: Menu,
+  question: MessageSquareMore,
+  devices: MonitorSmartphone,
+  edit: Pencil,
+  track: Route,
+  search: Search,
+  star: Star,
+  close: X,
+};
+
+export function Icon({ name, size = 18 }: { name: string; size?: number }) {
+  const Glyph = icons[name as keyof typeof icons] ?? BookOpen;
+
+  return <Glyph size={size} strokeWidth={1.8} aria-hidden="true" />;
+}
