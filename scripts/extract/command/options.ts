@@ -27,7 +27,7 @@ const flags = {
   ocr: mandatory,
   out: mandatory,
   jobs: mandatory,
-  help: { type: "boolean" },
+  help: { type: "boolean", short: "h" },
 } as const;
 
 export async function options(args: string[]) {

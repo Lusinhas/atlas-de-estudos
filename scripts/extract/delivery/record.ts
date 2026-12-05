@@ -45,7 +45,7 @@ export async function codeVersion() {
 }
 
 export function revision(job: Job, hashes: string[], known: Identity[]) {
-  const { pdf, key, catalog, ...config } = job;
+  const { catalog, ...config } = job;
 
   return createHash("sha256")
     .update(JSON.stringify([config, hashes, known]))

@@ -89,7 +89,6 @@ export async function prepare(
     allocated: resources.length,
     reused,
     unassigned: images.filter((r) => !r.owners.length).length,
-    keyIssues: printed.issues,
     pages: paper.length,
   };
 }

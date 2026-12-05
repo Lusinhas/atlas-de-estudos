@@ -17,7 +17,13 @@ export async function book({ job, base, version, records }: Work) {
   const key = job.key && (job.key === job.pdf ? paper : await source(job.key, base));
   const hashes = [paper.sha256, key ? key.sha256 : ""];
   const local = { ...job, pdf: paper.path, key: key ? key.path : undefined };
-  const id = revision(job, [...hashes, version.parser], records);
+  const origin = {
+    pdf: basename(job.pdf),
+    key: job.key && basename(job.key),
+    sourceUrl: job.sourceUrl ?? (online(job.pdf) ? job.pdf : undefined),
+    answerUrl: job.answerUrl ?? (job.key && online(job.key) ? job.key : undefined),
+  };
+  const id = revision({ ...job, ...origin }, [...hashes, version.parser], records);
   const path = join(base, job.id);
   const current = await previous(path, id);
 
@@ -48,10 +54,7 @@ export async function book({ job, base, version, records }: Work) {
     const manifest = {
       ...summary,
       status: "pending",
-      pdf: basename(job.pdf),
-      key: job.key && basename(job.key),
-      sourceUrl: job.sourceUrl ?? (online(job.pdf) ? job.pdf : undefined),
-      answerUrl: job.answerUrl ?? (job.key && online(job.key) ? job.key : undefined),
+      ...origin,
       pdfSha256: hashes[0],
       keySha256: hashes[1] || undefined,
       version: job.version,
