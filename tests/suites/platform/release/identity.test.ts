@@ -1,9 +1,8 @@
 import { expect, test } from "bun:test";
-
-import { localKey, sender } from "@scripts/identity";
 import { mkdtemp, readdir, rm, stat } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { localKey, sender } from "@scripts/identity";
 
 test("reutiliza a chave local sem arquivos provisórios em inicializações concorrentes", async () => {
   const folder = await mkdtemp(join(tmpdir(), "atlas-identity-"));
@@ -29,7 +28,11 @@ test("normaliza um único remetente e rejeita formatos que o Worker recusaria", 
     },
   });
 
-  for (const address of ["a..b@atlas.example.org", "a@-atlas.example.org", "e@exemplo"]) {
+  for (const address of [
+    "a..b@atlas.example.org",
+    "a@-atlas.example.org",
+    "e@exemplo",
+  ]) {
     expect(() => sender(address)).toThrow("STUDENT_EMAIL_FROM");
   }
 });
