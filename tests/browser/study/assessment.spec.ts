@@ -1,46 +1,31 @@
 import { expect, test } from "@playwright/test";
 
-test("envia as respostas da aferição para correção pela API", async ({ page }) => {
-  await page.route("**/api/lessons/matematica/proporcao", (route) =>
-    route.fulfill({
-      json: {
-        lesson: {
-          id: "proporcao-teste",
-          title: "Entenda proporção",
-          content: [{ type: "paragraph", text: "Compare razões." }],
-        },
-      },
-    }),
-  );
-  await page.route("**/api/assessments/proporcao-teste", (route) => {
-    if (route.request().method() === "POST") {
-      expect(route.request().postDataJSON()).toEqual({
-        version: "publicada",
-        answers: [{ id: "item-1", choice: "B" }],
-      });
+import { lesson } from "./fixture";
 
-      return route.fulfill({
-        json: { lessonId: "proporcao-teste", correct: 1, total: 1, passed: true },
-      });
-    }
+test("corrige as três respostas da verificação pelo backend", async ({ page }) => {
+  await page.goto("/aulas/matematica/fracoes?modo=exercicios");
+  await page.getByRole("button", { name: "Iniciar verificação" }).click();
+  const next = page.getByRole("button", { name: "Próxima questão" });
 
-    return route.fulfill({
-      json: {
-        lessonId: "proporcao-teste",
-        version: "publicada",
-        items: [
-          { id: "item-1", prompt: "Qual é a proporção?", choices: ["1:2", "1:3"] },
-        ],
-      },
-    });
-  });
-
-  await page.goto("/aulas/matematica/proporcao");
-  const correct = page.getByRole("button", { name: "Corrigir aferição" });
+  await expect(next).toBeDisabled();
+  await page.getByRole("radio", { name: "A 2", exact: true }).check();
+  await next.click();
+  await page.getByRole("radio", { name: "B 4", exact: true }).check();
+  await next.click();
+  const correct = page.getByRole("button", { name: "Corrigir respostas" });
   await expect(correct).toBeDisabled();
-  await page.getByRole("radio", { name: "Alternativa B" }).check();
+  await page.getByRole("radio", { name: "A 6", exact: true }).check();
+
+  const graded = page.waitForResponse((response) => {
+    const url = new URL(response.url());
+    return (
+      url.pathname === `/api/assessments/${lesson}` &&
+      response.request().method() === "POST"
+    );
+  });
   await correct.click();
-  await expect(
-    page.getByRole("status").filter({ hasText: "Acertos: 1 de 1." }),
-  ).toBeVisible();
+  const response = await graded;
+  expect(response.ok()).toBe(true);
+  expect(await response.json()).toMatchObject({ correct: 3, total: 3, passed: true });
+  await expect(page.getByText("3 de 3 respostas corretas.")).toBeVisible();
 });

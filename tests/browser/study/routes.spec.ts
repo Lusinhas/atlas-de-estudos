@@ -1,71 +1,51 @@
 import { expect, test } from "@playwright/test";
 
-test("abre o curso pelo endereço público de disciplina", async ({ page }) => {
-  await page.route("**/api/courses/matematica", (route) =>
-    route.fulfill({
-      json: {
-        course: { id: "disciplina", slug: "matematica", title: "Matemática" },
-        stages: [
-          {
-            id: "etapa",
-            title: "Proporções",
-            lessons: [
-              {
-                id: "aula",
-                title: "Frações",
-                courseSlug: "matematica",
-                urlSlug: "fracoes",
-              },
-            ],
-          },
-        ],
-        complements: [],
-      },
-    }),
-  );
+import { booklet, questionId } from "./fixture";
 
-  await page.goto("/aulas/matematica");
+test("renderiza o curso, a capa original e a aula diretamente pelo servidor", async ({
+  page,
+}, testInfo) => {
+  if (testInfo.project.name === "desktop") {
+    await page.setViewportSize({ width: 820, height: 900 });
+  }
+
+  const response = await page.goto("/aulas/matematica");
+  expect(response?.ok()).toBe(true);
+  expect(await response?.text()).toContain("/art/courses/matematica.webp");
   await expect(
     page.getByRole("heading", { name: "Matemática", exact: true }),
   ).toBeVisible();
-  await expect(page.getByRole("link", { name: "Frações" })).toHaveAttribute(
-    "href",
-    "/aulas/matematica/fracoes",
-  );
+  const art = page.locator('main img[src="/art/courses/matematica.webp"]');
+  await expect(art).toBeVisible();
+  await expect
+    .poll(() => art.evaluate((image: HTMLImageElement) => image.naturalWidth))
+    .toBe(512);
+  const withinHeading = await art.evaluate((image) => {
+    const heading = image.closest("header")?.getBoundingClientRect();
+    const bounds = image.getBoundingClientRect();
+
+    return Boolean(
+      heading && bounds.left >= heading.left && bounds.right <= heading.right,
+    );
+  });
+  expect(withinHeading).toBe(true);
+  await expect(
+    page.locator('main details a[href="/aulas/matematica/fracoes"]'),
+  ).toBeVisible();
 });
 
-test("abre o caderno especificado na edição e lista suas questões", async ({
+test("abre o caderno especificado na edição, pagina e preserva o vínculo", async ({
   page,
 }) => {
-  await page.route("**/api/exams/caderno-dois?page=2", (route) =>
-    route.fulfill({
-      json: {
-        exam: {
-          id: "caderno-dois",
-          title: "Prova de Matemática",
-          year: 2025,
-          institution: { slug: "enem", shortName: "Enem" },
-        },
-        questions: {
-          items: [{ id: "questao-13", number: 13 }],
-          total: 25,
-          page: 2,
-          pageSize: 24,
-        },
-      },
-    }),
+  const response = await page.goto(
+    `/provas/banca-browser/2025?caderno=${booklet}&pagina=2`,
   );
-
-  await page.goto("/provas/enem/2025?caderno=caderno-dois&pagina=2");
-  await expect(
-    page.getByRole("heading", { name: "Prova de Matemática" }),
-  ).toBeVisible();
-  await expect(page.getByRole("link", { name: "Questão 13" })).toHaveAttribute(
+  expect(response?.ok()).toBe(true);
+  await expect(page.getByRole("heading", { name: "B", exact: true })).toBeVisible();
+  const question = page.locator(`main a[href^="/questoes/${questionId(31)}"]`);
+  await expect(question).toBeVisible();
+  await expect(page.getByRole("link", { name: /anterior/i })).toHaveAttribute(
     "href",
-    "/questoes/questao-13",
-  );
-  await expect(page.getByRole("link", { name: "Anterior" })).toHaveAttribute(
-    "href",
-    "/provas/enem/2025?caderno=caderno-dois&pagina=1",
+    new RegExp(`caderno=${booklet}`),
   );
 });

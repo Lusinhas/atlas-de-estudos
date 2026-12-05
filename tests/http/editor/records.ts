@@ -56,6 +56,38 @@ export async function records(api: Client, headers: RecordHeaders) {
   await review(api, request, exam.id, headers);
   await lessonAndEssay(request, headers);
   await transfer(api, headers);
+  await removeLesson(api, headers);
+}
+
+async function removeLesson(api: Client, headers: RecordHeaders) {
+  const guarded = "/api/admin/lessons/test-lesson";
+  const removable = "/api/admin/lessons/test-lesson-draft";
+  const options = { method: "DELETE", headers };
+  const blocked = await json<{ error: { code: string } }>(
+    await api(guarded, options),
+    409,
+  );
+
+  assert.equal(blocked.error.code, "RESOURCE_IN_USE");
+  assert.deepEqual(await json(await api(removable, options)), {
+    id: "test-lesson-draft",
+    deleted: true,
+  });
+  await error(await api(removable, options), 404);
+
+  const { items } = await json<{ items: { action: string; resourceId: string }[] }>(
+    await api("/api/admin/audit?pageSize=100", { headers }),
+  );
+  const deletions = items.filter(({ action }) => action === "delete");
+
+  assert.equal(
+    deletions.filter(({ resourceId }) => resourceId === "test-lesson").length,
+    0,
+  );
+  assert.equal(
+    deletions.filter(({ resourceId }) => resourceId === "test-lesson-draft").length,
+    1,
+  );
 }
 
 export type RecordHeaders = { cookie: string; origin: string; "x-csrf-token": string };

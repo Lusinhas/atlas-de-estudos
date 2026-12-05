@@ -1,60 +1,53 @@
-import type { Page } from "@playwright/test";
+import { expect, type Page } from "@playwright/test";
 
-const image = Buffer.from(
-  "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jIwAAAABJRU5ErkJggg==",
-  "base64",
-);
-const course = { id: "curso-local", slug: "matematica", title: "Matemática" };
-const record = {
-  id: "aula-local",
-  title: "Proporções na prática",
-  urlSlug: "proporcoes",
-};
-const paragraphs = (text: string) => [{ type: "paragraph", text }];
-const asset = {
-  id: "offline-image",
-  key: "media/figura-offline.png",
-  url: "/api/assets/media/figura-offline.png",
-  bytes: image.length,
-  alt: "Figura local da aula",
-};
+import { lesson } from "../study/fixture";
 
-export async function mockOffline(page: Page, options: { failMedia?: boolean } = {}) {
-  await page.route("**/api/offline", (route) =>
-    route.fulfill({ json: { items: [record] } }),
-  );
-  await page.route("**/api/offline/aula-local", (route) =>
-    route.fulfill({ json: packageData() }),
-  );
-  await page.route(`**${asset.url}`, (route) =>
-    route.fulfill(
-      options.failMedia ? { status: 404 } : { contentType: "image/png", body: image },
-    ),
-  );
-}
+export async function installOldPacket(page: Page) {
+  const response = await page.request.get(`/api/offline/${lesson}`);
+  expect(response.ok()).toBe(true);
+  const { lesson: detail, questions } = await response.json();
+  const asset = detail.assets[0];
+  const figure = await page.request.get(asset.url);
+  expect(figure.ok()).toBe(true);
+  const bytes = Array.from(await figure.body());
+  asset.url = "/api/acervo/midia/browser-offline.svg";
 
-export function packageData(url = asset.url) {
-  return {
-    lesson: {
-      lesson: {
-        ...record,
-        course,
-        content: [
-          ...paragraphs("Compare grandezas proporcionais."),
-          { type: "figure", asset: { key: asset.key } },
-        ],
-      },
-      assets: [{ ...asset, url }],
+  await page.evaluate(
+    async ({ detail, questions, bytes }) => {
+      const request = indexedDB.open("atlas-leituras", 1);
+      const db = await new Promise<IDBDatabase>((resolve, reject) => {
+        request.onupgradeneeded = () => {
+          request.result.createObjectStore("packets", { keyPath: "id" });
+          request.result.createObjectStore("media", { keyPath: ["lesson", "url"] });
+        };
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(request.error);
+      });
+      const { id, title } = detail.lesson;
+      const [{ url }] = detail.assets;
+      const body = new Blob([Uint8Array.from(bytes)], { type: "image/svg+xml" });
+
+      try {
+        await new Promise<void>((resolve, reject) => {
+          const tx = db.transaction(["packets", "media"], "readwrite");
+          tx.objectStore("packets").put({
+            id,
+            title,
+            detail,
+            questions,
+            assets: [{ url, bytes: body.size }],
+            savedAt: "2026-12-04T12:00:00.000Z",
+          });
+          tx.objectStore("media").put({ lesson: id, url, body });
+          tx.oncomplete = () => resolve();
+          tx.onabort = () => reject(tx.error);
+        });
+      } finally {
+        db.close();
+      }
     },
-    questions: Array.from({ length: 5 }, (_, index) => ({
-      id: `questao-local-${index + 1}`,
-      statement: paragraphs(`Enunciado da questão ${index + 1}.`),
-      choices: [
-        { id: "a", letter: "A", content: paragraphs("Primeira alternativa.") },
-        { id: "b", letter: "B", content: paragraphs("Segunda alternativa.") },
-      ],
-      answer: "A",
-      solution: { steps: paragraphs("Compare as duas grandezas.") },
-    })),
-  };
+    { detail, questions, bytes },
+  );
+
+  return asset.id as string;
 }

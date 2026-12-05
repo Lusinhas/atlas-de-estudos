@@ -9,7 +9,9 @@ import { fixtureCommands } from "./fixtures.ts";
 
 type WorkerProcess = ReturnType<typeof startWorker>;
 
-export async function start(options: { port?: number; seed?: boolean } = {}) {
+export async function start(
+  options: { port?: number; seed?: boolean; catalogPath?: string } = {},
+) {
   const state = await mkdtemp(join(tmpdir(), "atlas-http-"));
   let worker: WorkerProcess | undefined;
 
@@ -20,6 +22,9 @@ export async function start(options: { port?: number; seed?: boolean } = {}) {
     if (options.seed) {
       await fixtures.populate();
       await fixtures.prepareSimulation();
+    }
+    if (options.catalogPath) {
+      await fixtures.loadCatalog(options.catalogPath);
     }
 
     const port = options.port ?? (await selectPort());

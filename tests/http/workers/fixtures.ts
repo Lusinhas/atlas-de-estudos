@@ -19,6 +19,7 @@ export function fixtureCommands(state: string) {
       await execute("--file", catalog);
       await seedObjects(storage);
     },
+    loadCatalog: (path: string) => execute("--file", path),
     prepareSimulation: () => execute("--file", simulation),
     async changeSimulation() {
       const sql = "UPDATE question_choices SET content='[]' WHERE id='sim-choice-a'";

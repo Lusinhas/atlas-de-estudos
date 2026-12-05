@@ -13,6 +13,7 @@ export async function review(
     await request("questions", "POST", {
       examId,
       number: 1,
+      code: "COD-2026",
       statement: "Leia o enunciado editorial.",
       answer: "B",
       choices: [
@@ -73,4 +74,16 @@ export async function review(
   assert.equal(current.choices?.length, 2);
   assert.equal(current.answer, winner.answer);
   assert.equal(current.answer, current.choices?.[1]?.letter);
+
+  const edited = await json<Entry & { code: string | null; kind: string }>(
+    await request(question, "PUT", {
+      revision: current.revision,
+      code: null,
+      kind: "discursiva",
+      transcriptionStatus: "verified",
+    }),
+  );
+  assert.equal(edited.code, null);
+  assert.equal(edited.kind, "discursiva");
+  assert.equal(edited.metadata?.transcription.status, "pending");
 }

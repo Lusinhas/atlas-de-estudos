@@ -1,47 +1,38 @@
 import { expect, test } from "@playwright/test";
-import { legacyRecord } from "../notebook/fixture";
 
-test("agenda três tarefas inéditas do assunto e preserva o plano", async ({ page }) => {
-  await page.route("**/api/reviews**", async (route) => {
-    const question = new URL(route.request().url()).searchParams.get("questionId");
-    const ids = question
-      ? ["origem"]
-      : ["origem", "ja-respondida", "nova-a", "nova-b", "nova-c"];
-    const questions = ids.map((id, index) => ({
-      id,
-      number: index + 1,
-      year: 2025,
-      board: "Enem",
-    }));
+import { questionId } from "../study/fixture";
 
-    await route.fulfill({
-      json: { items: [{ skill: "fracoes", title: "Frações", questions }] },
-    });
-  });
+test("agenda três datas reais e exclui as questões já respondidas", async ({
+  page,
+}) => {
+  const clock = new Date("2026-05-07T15:00:00Z");
+  await page.clock.setFixedTime(clock);
+  await page.goto(`/questoes/${questionId(2)}`);
+  await page.getByRole("radio", { name: /Segunda alternativa/ }).check();
+  await page.getByRole("button", { name: "Registrar resposta" }).click();
+  await expect(page.getByText("Você acertou!")).toBeVisible();
 
-  await page.goto("/caderno");
-  await expect(page.getByRole("heading", { name: "Comece seu caderno" })).toBeVisible();
-  await legacyRecord(page, "setting", "question-error:origem", {
-    id: "origem",
-    title: "Divisão de frações",
-    href: "/questoes/origem",
-    reason: "conceito",
-  });
-  await legacyRecord(page, "answer", "ja-respondida", {
-    title: "Questão já resolvida",
-    choice: "A",
-    answeredAt: new Date().toISOString(),
-  });
-  await page.getByRole("link", { name: "Caderno de erros" }).click();
-  await page.getByRole("button", { name: "Agendar revisão espaçada" }).click();
-  await expect(page.getByText("Revisão agendada.", { exact: false })).toBeVisible();
-  await page.getByRole("main").getByRole("link", { name: "Meu caderno" }).click();
-  await page.getByRole("link", { name: "Revisão espaçada" }).click();
-  await expect(page.getByRole("heading", { name: "Divisão de frações" })).toBeVisible();
-  const tasks = page.locator(".atlas-review-step");
-  await expect(tasks).toHaveCount(3);
-  await expect(tasks.first()).toContainText("Questão 3");
-  await expect(tasks.last()).toContainText("Questão 5");
+  await page.goto(`/questoes/${questionId(1)}`);
+  await page.getByLabel("Revisar depois").check();
+  await page.getByRole("radio", { name: /Primeira alternativa/ }).check();
+  await page.getByRole("button", { name: "Registrar resposta" }).click();
+  await page.getByRole("button", { name: /Agendar revisão de frações/i }).click();
+  await page.getByRole("link", { name: "Abrir revisão agendada" }).click();
+
+  const calendar = page
+    .locator("section")
+    .filter({ has: page.getByRole("heading", { name: "Seu calendário" }) });
+  await expect(calendar.getByRole("listitem")).toHaveCount(3);
+  await expect(calendar).toContainText("2º dia");
+  await expect(calendar).toContainText("7º dia");
+  await expect(calendar).toContainText("14º dia");
   await page.reload();
-  await expect(tasks).toHaveCount(3);
+  await expect(calendar.getByRole("listitem")).toHaveCount(3);
+
+  await page.clock.setFixedTime(new Date(clock.getTime() + 3 * 86_400_000));
+  await page.getByRole("button", { name: "Consultar revisões de hoje" }).click();
+  await expect(page.getByRole("heading", { name: /Questão 1 de 1/ })).toBeVisible();
+  await expect(page.getByText(/Enunciado da questão [3-6]\./)).toBeVisible();
+  await expect(page.getByText("Enunciado da questão 1.")).toBeHidden();
+  await expect(page.getByText("Enunciado da questão 2.")).toBeHidden();
 });
