@@ -1,12 +1,10 @@
 import { Expression } from "./grammar";
-import { editable, tokens, units } from "./scan";
+import { editable, eligible, namedVariable, tokens, units } from "./scan";
 
 export { formatStudyTables } from "./study";
 
 const subjects = new Set(["matematica", "fisica", "quimica", "biologia"]);
 const word = /[\p{L}\p{M}\p{N}_]/u;
-const variable =
-  /\b(?:variável|incógnita|expoente|grau|coeficiente|eixo|polinômio em|potências? de|unidade imaginária)\s+$/iu;
 
 export function notation(text: string, course: string): string {
   const strict = !subjects.has(course);
@@ -40,19 +38,15 @@ function expressions(text: string, math: boolean, strict: boolean) {
       continue;
     }
 
-    const before = text.slice(0, first.start);
     const raw = text.slice(first.start, end);
 
     if (strict && !numericEquality(raw)) {
       continue;
     }
 
-    const named =
-      math &&
-      /^[b-df-np-z]$/iu.test(raw) &&
-      (variable.test(before) || /^\s+divisor(?:a)?\s+d[ao]\b/iu.test(text.slice(end)));
+    const named = math && namedVariable(raw, text, first.start, end);
 
-    if ((!match.marked && !named) || !eligible(raw, before, text.slice(end), math)) {
+    if ((!match.marked && !named) || !eligible(raw, text, first.start, end, math)) {
       continue;
     }
 
@@ -62,34 +56,6 @@ function expressions(text: string, math: boolean, strict: boolean) {
   }
 
   return output + text.slice(last);
-}
-
-function eligible(raw: string, before: string, after: string, math: boolean) {
-  if (/^\d+[-–]\d+$/u.test(raw) || /^\d{1,2}\/0\d$/u.test(raw)) {
-    return false;
-  }
-
-  if (/^[A-Z]\/([A-Z])$/u.test(raw) || /\d{4}\/\d{1,4}|\d{1,4}\/\d{4}/u.test(raw)) {
-    return false;
-  }
-
-  if (/^[-−]/u.test(raw) && /[\p{L}\d)]$/u.test(before)) {
-    return false;
-  }
-
-  if (/^[aoe]\s+[−-]|^[aoe]\s*[-−]\d/u.test(raw) && !variable.test(before)) {
-    return false;
-  }
-
-  if (/^\([a-z]\)/iu.test(raw) && !/[=+×−²³^]/u.test(raw)) {
-    return false;
-  }
-
-  if (/^[A-Za-z]\/[A-Za-z]$/u.test(raw) && !math) {
-    return false;
-  }
-
-  return !/^\s*\/\s*\p{L}{2}/u.test(after) && !/[\d\p{L}]\/$/u.test(before);
 }
 
 function numericEquality(raw: string) {
