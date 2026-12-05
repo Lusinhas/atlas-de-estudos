@@ -1,6 +1,7 @@
 import {
   catalogDtoSchema,
   dashboardDtoSchema,
+  essayListDtoSchema,
   examDetailDtoSchema,
   questionDetailDtoSchema,
   questionListDtoSchema,
@@ -61,6 +62,28 @@ async function counts(client: Client) {
   confirm(catalog.areas[0]?.questionCount === 0, "Área do catálogo");
   confirm(board?.questionCount === 0 && board.examCount === 1, "Questões e provas");
   confirm(dashboard.counts.questions === 11, "Contagem do painel");
+  await recentItems(client, dashboard);
+}
+
+async function recentItems(
+  client: Client,
+  dashboard: ReturnType<typeof dashboardDtoSchema.parse>,
+) {
+  const [bank, essays] = await Promise.all([
+    client.read(questionListDtoSchema, "questoes?porPagina=6"),
+    client.read(essayListDtoSchema, "redacoes?porPagina=6"),
+  ]);
+
+  confirm(
+    dashboard.recentQuestions.map(({ id }) => id).join() ===
+      bank.items.map(({ id }) => id).join(),
+    "Seis questões na ordem do banco",
+  );
+  confirm(
+    dashboard.recentEssays.map(({ id }) => id).join() ===
+      essays.items.map(({ id }) => id).join(),
+    "Redações na ordem do catálogo",
+  );
 }
 
 async function results(client: Client) {

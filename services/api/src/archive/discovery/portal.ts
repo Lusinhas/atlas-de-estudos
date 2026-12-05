@@ -10,19 +10,20 @@ import {
   lessonTables,
   published,
 } from "../lessons";
-import { examList, questionHits, questionRows } from "../practice";
-import { promptHits, prompts } from "../writing";
+import { examList, questionHits } from "../practice";
+import { promptHits } from "../writing";
 import { areaSummary, totals } from "./catalog";
 import { trainings } from "./training";
 
 export async function dashboard(db: D1Database) {
-  const q = new URLSearchParams({ porPagina: "6" });
+  const limit = 6;
+  const q = new URLSearchParams({ porPagina: String(limit) });
   const pairs = await booklets(db);
   const [counts, areas, exams, questions, lessons, essays, tracks] = await Promise.all([
     totals(db, pairs),
     areaSummary(db),
     examList(db, q, pairs),
-    questionRows(db, q),
+    questionHits(db, q, limit),
     rows<LessonRow>(
       db,
       `
@@ -33,7 +34,7 @@ export async function dashboard(db: D1Database) {
         LIMIT 6
       `,
     ),
-    prompts(db, q),
+    promptHits(db, q, limit),
     trainings(db),
   ]);
   const recentLessons = await covers(db, lessons.map(lesson));
@@ -45,12 +46,12 @@ export async function dashboard(db: D1Database) {
     upcomingExams: exams.items,
     recentQuestions: questions.items,
     recentLessons,
-    recentEssays: essays.items,
+    recentEssays: essays,
     trainingTracks: tracks.items,
     dailyPlan: {
       lesson: recentLessons[0] ?? null,
       questions: questions.items,
-      essay: essays.items[0] ?? null,
+      essay: essays[0] ?? null,
       training: tracks.items[0] ?? null,
     },
   };
