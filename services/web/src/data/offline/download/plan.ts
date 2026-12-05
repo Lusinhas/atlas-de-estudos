@@ -1,5 +1,5 @@
 import { lessonDetailDtoSchema, questionDetailDtoSchema } from "@atlas/core";
-import type { OfflinePlan, Packet } from "../storage";
+import { type OfflinePlan, offlineHref, type Packet } from "../storage";
 import { figures } from "./figures";
 
 export async function prepareOffline(lessonId: string): Promise<OfflinePlan> {
@@ -63,5 +63,9 @@ async function shellSize() {
     throw new Error("O tamanho do leitor não está disponível.");
   }
 
-  return "caches" in globalThis && (await caches.has(size.cache)) ? 0 : size.bytes;
+  const cached =
+    "caches" in globalThis &&
+    (await caches.match(offlineHref(), { cacheName: size.cache }));
+
+  return cached ? 0 : size.bytes;
 }

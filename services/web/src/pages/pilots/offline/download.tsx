@@ -4,6 +4,7 @@ import type { OfflinePlan } from "@/data/offline";
 import { BusyLabel, Button, OperationNotice, Section } from "@/ui";
 import type { Downloadable } from "../../personal/offline";
 import { storageSize } from "./format";
+import { downloadId, type Selection } from "./selection";
 
 interface Props {
   items: Downloadable[];
@@ -15,9 +16,11 @@ interface Props {
 }
 
 export function Download({ items, selected, failed, retrying, retry, saved }: Props) {
-  const [id, choose] = useState(selected ?? items[0]?.id ?? "");
-  const [plan, estimate] = useState<OfflinePlan>();
+  const [choice, choose] = useState<Selection>();
+  const [result, estimate] = useState<OfflinePlan>();
   const operation = useOperation();
+  const id = downloadId(items, selected, choice);
+  const plan = result?.id === id ? result : undefined;
 
   async function prepare() {
     const { prepareOffline } = await import("@/data/offline");
@@ -61,7 +64,7 @@ export function Download({ items, selected, failed, retrying, retry, saved }: Pr
             value={id}
             disabled={operation.busy}
             onChange={(event) => {
-              choose(event.target.value);
+              choose({ id: event.target.value, requested: selected });
               estimate(undefined);
             }}
           >
