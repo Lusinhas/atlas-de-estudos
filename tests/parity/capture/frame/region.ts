@@ -1,4 +1,4 @@
-import type { Locator } from "@playwright/test";
+import { expect, type Locator } from "@playwright/test";
 import { PNG } from "pngjs";
 
 import { pending } from "../../../visual/capture";
@@ -9,7 +9,7 @@ const timeout = 12_000;
 
 export class RegionError extends Error {}
 
-export async function prepare(region: Locator) {
+export async function prepare(region: Locator, expected?: string) {
   await region.first().waitFor({ state: "visible", timeout });
 
   if ((await region.count()) !== 1) {
@@ -23,6 +23,21 @@ export async function prepare(region: Locator) {
     .filter({ visible: true })
     .first()
     .waitFor({ state: "hidden", timeout });
+
+  if (expected) {
+    await region.filter({ hasText: expected }).waitFor({ state: "visible", timeout });
+  }
+
+  await expect
+    .poll(
+      () =>
+        region.evaluate((element) =>
+          element.checkVisibility({ opacityProperty: true, visibilityProperty: true }),
+        ),
+      { timeout },
+    )
+    .toBe(true);
+
   const dom = await inspect(region);
   const text = await visibleText(region);
   const roles = semantics(await region.ariaSnapshotJSON({ timeout }));

@@ -19,7 +19,7 @@ export WRANGLER_SEND_METRICS := false
 
 .PHONY: help install install-bun install-worker setup build build-frontend build-backend dev serve admin migrate \
         check check-tree check-space check-origin check-rust check-ts check-workflows test test-unit \
-        test-http test-browser test-frontend test-operations chromium visual audit plan deploy migrate-remote
+        test-http test-browser test-frontend test-operations chromium visual parity audit plan deploy migrate-remote
 
 help: ## Listar todos os comandos disponíveis.
 	@awk -F ' ## ' '/^[a-z][a-z-]*:/ { sub(/:.*/, "", $$1); printf "  make %-16s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
@@ -116,7 +116,11 @@ audit: ## Consultar os avisos de segurança das dependências.
 
 ifneq ($(PREBUILT),1)
 plan deploy: build
+parity: build-frontend
 endif
+
+parity: ## Comparar no Chromium as regiões públicas inalteradas com a produção.
+	$(BUN) tests/parity/index.ts
 
 plan: ## Simular a publicação dos dois Workers.
 	$(BUN) scripts/index.ts plan

@@ -35,7 +35,25 @@ export async function startCandidate() {
   try {
     const { origin } = await host.ready;
 
-    return { origin, close: () => host.dispose() };
+    return {
+      origin,
+      close: () => host.dispose(),
+      async read(path: string): Promise<unknown> {
+        const url = new URL(path, origin);
+        if (url.origin !== origin) {
+          throw new Error("O roteiro precisa consultar a API local de comparação.");
+        }
+
+        const response = await catalog.read({ method: "GET", url: url.href });
+        if (!response.ok) {
+          throw new Error(
+            `Falha ao consultar o acervo em ${path} (HTTP ${response.status}).`,
+          );
+        }
+
+        return response.json();
+      },
+    };
   } catch (error) {
     await host.dispose();
 

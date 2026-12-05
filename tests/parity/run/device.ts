@@ -1,0 +1,44 @@
+import type { Browser } from "@playwright/test";
+import type { CatalogPage } from "../catalog";
+import { production } from "../hosting";
+import { openPage } from "../session";
+import { inspectScreen } from "./page";
+
+type Device = { name: string; viewport: { width: number; height: number } };
+
+export async function inspectDevice(
+  browser: Browser,
+  candidate: string,
+  cases: CatalogPage[],
+  device: Device,
+  output: string,
+) {
+  const paths = cases.map(({ path }) => path);
+  const sessions = await Promise.all(
+    [production, candidate].map(async (origin) => ({
+      ...(await openPage(browser, origin, device.viewport, paths)),
+      origin,
+    })),
+  );
+
+  try {
+    const results = [];
+    for (const screen of cases) {
+      const prefix = `${output}/${device.name}-${screen.name}`;
+      const regions = await inspectScreen(sessions, screen, prefix);
+
+      for (const region of regions) {
+        results.push({
+          device: device.name,
+          screen: screen.name,
+          path: screen.path,
+          ...region,
+        });
+      }
+    }
+
+    return results;
+  } finally {
+    await Promise.all(sessions.map((session) => session.close()));
+  }
+}

@@ -177,9 +177,39 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
 
+  parity:
+    name: Comparação com produção
+    needs: workers
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PARITY_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Obter a revisão de base
+        if: env.PARITY_BASE != '' && env.PARITY_BASE != '0000000000000000000000000000000000000000'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git -c credential.helper='!gh auth git-credential' fetch --no-tags --depth=1 origin "$PARITY_BASE"
+      - uses: ./.github/actions/site
+      - run: bun run --cwd tests chromium --with-deps --only-shell
+      - run: make PREBUILT=1 parity
+      - name: Guardar as capturas comparadas e o relatório
+        if: failure()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: comparacao-producao-${{ github.run_attempt }}
+          path: .atlas/parity/
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 7
+
   packages:
     name: Pacotes de produção
-    needs: [checks, integration, browser]
+    needs: [checks, integration, browser, parity]
     if: always()
     runs-on: ubuntu-24.04
     timeout-minutes: 5
@@ -189,10 +219,12 @@ jobs:
           CHECKS: ${{ needs.checks.result }}
           INTEGRATION: ${{ needs.integration.result }}
           BROWSER: ${{ needs.browser.result }}
+          PARITY: ${{ needs.parity.result }}
         run: |
           test "$CHECKS" = success
           test "$INTEGRATION" = success
           test "$BROWSER" = success
+          test "$PARITY" = success
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false

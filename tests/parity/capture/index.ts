@@ -12,7 +12,7 @@ export async function compareRegion(
   reference: Locator,
   candidate: Locator,
   prefix: string,
-  options: { horizontal?: boolean } = {},
+  options: { horizontal?: boolean; expected?: string } = {},
 ): Promise<Comparison> {
   const files = ["reference", "candidate", "diff"].map(
     (side) => `${prefix}-${side}.png`,
@@ -29,7 +29,10 @@ export async function compareRegion(
     };
   }
 
-  const preparation = await pair(prepare(reference), prepare(candidate));
+  const preparation = await pair(
+    prepare(reference, options.expected),
+    prepare(candidate, options.expected),
+  );
   if ("issues" in preparation) {
     return preparation;
   }
@@ -44,6 +47,12 @@ export async function compareRegion(
   }
 
   const issues = structure(left, right, options.horizontal ?? false);
+  const expected = options.expected?.normalize("NFC").replace(/\s+/g, " ").trim();
+
+  if (expected && (!left.text.includes(expected) || !right.text.includes(expected))) {
+    issues.push("o conteúdo esperado do acervo não aparece nas duas regiões");
+  }
+
   const [a, b] = images;
 
   if (a.width !== b.width || a.height !== b.height) {
