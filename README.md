@@ -22,13 +22,13 @@ Abra **[o Atlas local](http://127.0.0.1:8787)**. No primeiro build, o frontend b
 
 ## Explorar
 
-| | |
+| Quero… | Onde encontrar |
 | --- | --- |
-| **Estudar** | [Abrir o site público](https://atlas.lucinhas.workers.dev/) |
-| **Rodar em casa** | [Instalação, contas e dados locais](docs/local.md) |
-| **Conhecer o código** | [Arquitetura dos Workers](SPEC.md) |
-| **Verificar uma mudança** | [Testes, origem do código e comparação visual](docs/verification.md) |
-| **Publicar** | [Cloudflare, D1, R2 e recuperação](docs/operations.md) |
+| Estudar | [Atlas de Estudos](https://atlas.lucinhas.workers.dev/) |
+| Rodar em casa | [Instalação local](docs/local.md) |
+| Conhecer o código | [Arquitetura dos Workers](SPEC.md) |
+| Verificar uma mudança | [Guia de testes](docs/verification.md) |
+| Publicar | [Operação na Cloudflare](docs/operations.md) |
 
 ## Licença
 
