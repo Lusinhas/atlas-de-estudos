@@ -1,0 +1,13 @@
+import { start } from "../../http/workers/index.ts";
+
+export async function serve() {
+  const worker = await start({ port: 8790, seed: true });
+  const stop = () =>
+    void worker.stop().catch((error) => {
+      console.error(error);
+      process.exitCode = 1;
+    });
+
+  process.once("SIGINT", stop);
+  process.once("SIGTERM", stop);
+}
