@@ -1,0 +1,41 @@
+import { join } from "node:path";
+
+import { convertV4MiniflareOptions, Miniflare } from "miniflare";
+
+import { location } from "./config";
+import { worker } from "./service";
+
+export async function startLocal() {
+  const { state, port } = location();
+  const [front, back] = await Promise.all([worker("frontend"), worker("backend")]);
+  const files = front.value.assets;
+  const database = back.value.d1_databases?.[0];
+  const bucket = back.value.r2_buckets?.[0];
+
+  if (!files || !database || !bucket) {
+    throw new Error("Confira os bindings dos Workers em wrangler.jsonc.");
+  }
+
+  front.options.serviceBindings = { API: back.value.name };
+  front.options.assets = {
+    directory: join(front.folder, files.directory),
+    binding: files.binding,
+    run_worker_first: true,
+    routerConfig: { has_user_worker: true, invoke_user_worker_ahead_of_assets: true },
+    assetConfig: { html_handling: files.html_handling ?? "auto-trailing-slash" },
+  };
+  back.options.d1Databases = { DB: database.database_id || database.database_name };
+  back.options.r2Buckets = { MEDIA: bucket.bucket_name };
+
+  const server = new Miniflare(
+    convertV4MiniflareOptions({
+      host: "127.0.0.1",
+      port,
+      resourcePersistencePath: join(state, "v3"),
+      workers: [front.options, back.options],
+    }),
+  );
+  await server.ready;
+
+  return server;
+}
