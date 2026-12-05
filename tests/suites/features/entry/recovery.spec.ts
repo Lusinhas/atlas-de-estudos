@@ -1,8 +1,8 @@
 import { expect } from "@playwright/test";
 import { editor } from "~/platform/fixtures";
-import { fixture } from "~/platform/hosting";
-import { listener, test } from "~/platform/tls";
-import { mailHost, recoveryLink } from "./mailbox";
+import { test } from "~/platform/tls";
+import { recoveryLink } from "./mailbox";
+import { mailSite } from "./workers";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
@@ -11,8 +11,7 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
   localCertificate,
 }) => {
   test.setTimeout(90_000);
-  await using socket = listener(localCertificate);
-  const site = await fixture(0, false, true, mailHost(socket));
+  await using site = await mailSite(localCertificate);
   const email = `${crypto.randomUUID()}@example.invalid`;
   const replacement = crypto.randomUUID();
 
@@ -24,7 +23,7 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
       .bind(crypto.randomUUID(), email, editor)
       .run();
 
-    const { origin } = socket;
+    const { origin } = site;
     await page.goto(origin);
     await page.getByRole("link", { name: "Entrar", exact: true }).click();
     await page.getByRole("link", { name: "Esqueci minha senha" }).click();
@@ -58,10 +57,18 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     await expect(page.getByRole("status")).toContainText("Senha alterada");
     await page.getByLabel("E-mail", { exact: true }).fill(email);
     await page.getByLabel("Senha", { exact: true }).fill(replacement);
+
+    const factors = page.waitForResponse(
+      (res) => new URL(res.url()).pathname === "/api/student/mfa",
+    );
     await page.getByRole("button", { name: "Entrar", exact: true }).click();
-    await expect(page.getByRole("button", { name: "Sair da conta" })).toBeVisible();
+    const response = await factors;
+    expect(response.status()).toBe(200);
+    expect(await response.json()).toEqual({ totp: false, passkeys: [] });
+    await expect(page.getByText(/ainda não cadastrou um segundo método/)).toBeVisible();
+
     expect(disclosed).toBe(false);
   } finally {
-    await site.close();
+    await page.close();
   }
 });

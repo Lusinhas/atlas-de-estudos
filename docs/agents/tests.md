@@ -138,8 +138,9 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
     - **entry/**
       - [home.spec.ts](../../tests/suites/features/entry/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público e segue os caminhos voluntário e protegido de entrada.
-      - [mailbox.ts](../../tests/suites/features/entry/mailbox.ts) — Liga os Workers à caixa de saída do Miniflare e verifica o certificado ao ler a mensagem capturada.
-      - [recovery.spec.ts](../../tests/suites/features/entry/recovery.spec.ts) — Solicita uma recuperação pela interface, abre o link emitido e conclui o login com a nova senha nos Workers.
+      - [mailbox.ts](../../tests/suites/features/entry/mailbox.ts) — Lê a mensagem da caixa de saída do Miniflare por HTTPS e valida o certificado e a origem do link.
+      - [recovery.spec.ts](../../tests/suites/features/entry/recovery.spec.ts) — Redefine a senha por e-mail e aguarda a leitura dos fatores da conta antes de encerrar a jornada em HTTPS.
+      - [workers.ts](../../tests/suites/features/entry/workers.ts) — Prepara os Workers com envio local de e-mail e aguarda a conclusão das requisições HTTPS antes de encerrar o Miniflare.
 
     - **identity/**
 
@@ -218,7 +219,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
     - **tls/**
       - [index.ts](../../tests/suites/platform/tls/index.ts) — Limita a confiança do Chromium à chave pública efêmera do certificado de loopback usado no cenário.
       - [certificate.ts](../../tests/suites/platform/tls/certificate.ts) — Emite com OpenSSL uma identidade temporária para 127.0.0.1 e obtém a impressão digital da chave pública.
-      - [listener.ts](../../tests/suites/platform/tls/listener.ts) — Encerra TLS na porta local do cenário e preserva a URL, o corpo e as respostas do Worker real.
+      - [listener.ts](../../tests/suites/platform/tls/listener.ts) — Encaminha HTTPS ao Worker real e, ao encerrar, aguarda as requisições em curso e verifica se ocorreu alguma falha de transporte.
 
     - **structure/**
 
