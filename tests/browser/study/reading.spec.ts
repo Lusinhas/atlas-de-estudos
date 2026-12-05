@@ -51,6 +51,32 @@ test("o treino registra a atividade e oferece a aula correspondente", async ({
   await expect(page).toHaveURL(new RegExp(lesson + "$"));
 });
 
+test("atividades concluídas em duas abas permanecem no progresso", async ({
+  context,
+  page,
+}) => {
+  const stale = await context.newPage();
+  await stale.addInitScript(() => {
+    Object.defineProperty(window, "BroadcastChannel", { value: undefined });
+    window.addEventListener("focus", (event) => event.stopImmediatePropagation(), true);
+  });
+  const path = "/treinos/territorio?etapa=ler-um-mapa";
+  await page.goto(path);
+  await stale.goto(path);
+  await expect(stale.getByRole("progressbar")).toHaveAttribute("value", "0");
+  await page
+    .getByRole("button", { name: /^Concluir: .*Escala dos mapas$/ })
+    .first()
+    .click();
+  await expect(page.getByRole("progressbar")).toHaveAttribute("value", "1");
+  await expect(stale.getByRole("progressbar")).toHaveAttribute("value", "0");
+
+  await stale.getByRole("button", { name: /^Concluir: .*Curvas de nível$/ }).click();
+  await expect(stale.getByRole("progressbar")).toHaveAttribute("value", "2");
+  await stale.reload();
+  await expect(stale.getByRole("progressbar")).toHaveAttribute("value", "2");
+});
+
 test("trocar de área atualiza os cursos sem consultar o servidor", async ({ page }) => {
   await page.goto("/aulas");
   await expect(page.locator(".tabRail[data-painted]")).toBeVisible();
