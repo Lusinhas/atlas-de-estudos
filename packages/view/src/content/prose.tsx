@@ -8,7 +8,32 @@ import { inline } from "./inline";
 const extensions = [remarkGfm, remarkMath];
 const math = [inline, rehypeKatex];
 
-export function Prose({ text }: { text: unknown }) {
+const containers = new Set([
+  "p",
+  "div",
+  "section",
+  "aside",
+  "h1",
+  "h2",
+  "h3",
+  "h4",
+  "h5",
+  "h6",
+  "table",
+  "thead",
+  "tbody",
+  "tr",
+  "th",
+  "td",
+  "ul",
+  "ol",
+  "li",
+  "blockquote",
+  "pre",
+  "hr",
+]);
+
+export function Prose({ text, compact = false }: { text: unknown; compact?: boolean }) {
   if (typeof text !== "string") {
     return null;
   }
@@ -20,7 +45,12 @@ export function Prose({ text }: { text: unknown }) {
     .replace(/\\\(([\s\S]*?)\\\)/g, (_, tex) => `$${tex}$`);
 
   return (
-    <Markdown remarkPlugins={extensions} rehypePlugins={math}>
+    <Markdown
+      remarkPlugins={extensions}
+      rehypePlugins={math}
+      allowElement={compact ? (element) => !containers.has(element.tagName) : undefined}
+      unwrapDisallowed={compact}
+    >
       {normalized}
     </Markdown>
   );

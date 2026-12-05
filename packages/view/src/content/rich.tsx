@@ -37,12 +37,14 @@ function Block({ value }: { value: unknown }) {
     case "callout":
       return (
         <aside>
-          <strong>{String(item.title ?? "")}</strong>
+          <strong>
+            <Prose compact text={item.title} />
+          </strong>
           <Prose text={item.text} />
         </aside>
       );
     case "heading":
-      return <h3>{String(item.text ?? item.title ?? "")}</h3>;
+      return <Heading item={item} />;
     case "list":
       return <List items={item.items} ordered={item.ordered === true} />;
     default:
@@ -66,5 +68,18 @@ function List({ items, ordered }: { items: unknown; ordered: boolean }) {
           </li>
         ))}
     </ListTag>
+  );
+}
+
+function Heading({ item }: { item: Data }) {
+  const levels = ["h1", "h2", "h3", "h4", "h5", "h6"] as const;
+  const level = Number(item.level);
+  const Tag =
+    Number.isInteger(level) && level >= 1 && level <= 6 ? levels[level - 1] : "h3";
+
+  return (
+    <Tag>
+      <Prose compact text={item.text ?? item.title} />
+    </Tag>
   );
 }

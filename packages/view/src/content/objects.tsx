@@ -9,7 +9,11 @@ export function Table({ item }: Props) {
   return (
     <div className="rich-table">
       <table>
-        {typeof item.caption === "string" && <caption>{item.caption}</caption>}
+        {typeof item.caption === "string" && (
+          <caption>
+            <Prose compact text={item.caption} />
+          </caption>
+        )}
         {headers.length > 0 && (
           <thead>
             <tr>
@@ -57,7 +61,11 @@ export function Media({ item }: Props) {
   return (
     <figure>
       <img src={url} alt={String(asset.alt ?? item.alt ?? "")} />
-      {typeof item.caption === "string" && <figcaption>{item.caption}</figcaption>}
+      {typeof item.caption === "string" && (
+        <figcaption>
+          <Prose text={item.caption} compact />
+        </figcaption>
+      )}
     </figure>
   );
 }

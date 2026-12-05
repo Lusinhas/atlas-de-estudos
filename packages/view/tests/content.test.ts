@@ -20,3 +20,14 @@ test("currency stays readable beside mathematical notation", () => {
   expect(markup).toContain("<strong>juros</strong>");
   expect(markup).toContain("<math");
 });
+
+test("preserves heading levels and inline notation in headings and captions", () => {
+  const value = [
+    { type: "heading", level: 2, text: "[i]O Bumba-Meu-Boi[/i]" },
+    { type: "table", headers: ["Dia"], rows: [["Segunda"]], caption: "[b]Texto 1[/b]" },
+  ];
+  const markup = renderToStaticMarkup(createElement(RichText, { value }));
+
+  expect(markup).toContain("<h2><em>O Bumba-Meu-Boi</em></h2>");
+  expect(markup).toContain("<caption><strong>Texto 1</strong></caption>");
+});
