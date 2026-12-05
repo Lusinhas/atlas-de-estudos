@@ -91,6 +91,13 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [distance.ts](../../tests/suites/appearance/parity/layout/distance.ts) — Mede a distância vertical entre as bordas de dois componentes explícitos.
         - [divider.ts](../../tests/suites/appearance/parity/layout/divider.ts) — Compara a cor, a espessura e a posição da divisória em uma faixa pintada.
         - [measure.spec.ts](../../tests/suites/appearance/parity/layout/measure.spec.ts) — Confere deslocamento relativo e equivalência entre divisórias desenhadas em CSS.
+      - **discovery/**
+
+        - [controls.spec.ts](../../tests/suites/appearance/parity/discovery/controls.spec.ts) — Testa a descoberta após abrir um painel, os controles em shadow DOM e frames, as duplicatas e as opções inacessíveis.
+        - [description.ts](../../tests/suites/appearance/parity/discovery/description.ts) — Lê o contexto, destino público e estado do controle, preservando o conteúdo digitado em campos livres.
+        - [index.ts](../../tests/suites/appearance/parity/discovery/index.ts) — Expõe `discover(page)` para localizar controles no documento e em frames visíveis da mesma origem, e `pairControls(reference, candidate)` para comparar dois inventários.
+        - [pairing.ts](../../tests/suites/appearance/parity/discovery/pairing.ts) — Pareia controles por ação, nome, função e contexto e identifica mudanças, controles novos e ausências.
+        - [scan.ts](../../tests/suites/appearance/parity/discovery/scan.ts) — Percorre elementos visíveis e árvores shadow abertas, detecta controles e consulta os eventos registrados no Chromium sem executar os handlers.
       - **run/**
 
         - [board.ts](../../tests/suites/appearance/parity/run/board.ts) — Confere nome, destino, foco e dimensões da banca selecionada no painel remodelado.
