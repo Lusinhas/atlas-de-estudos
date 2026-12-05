@@ -348,6 +348,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [calendar.tsx](../../services/frontend/src/features/notebook/review/calendar.tsx) — Exibe as revisões agendadas organizadas por data.
 - [errors.tsx](../../services/frontend/src/features/notebook/review/errors.tsx) — Lista as tentativas com erro e permite registrar o motivo para orientar o próximo estudo.
 - [index.ts](../../services/frontend/src/features/notebook/review/index.ts) — Expõe o calendário de revisão e a tela do caderno de erros.
+- [mistake.tsx](../../services/frontend/src/features/notebook/review/mistake.tsx) — Apresenta uma questão classificada, permite ajustar o motivo e oferece revisão ou outra questão da disciplina.
 - [reasons.tsx](../../services/frontend/src/features/notebook/review/reasons.tsx) — Normaliza motivos já registrados e oferece os controles para classificar um erro.
 
 **[features/notebook/screens/](../../services/frontend/src/features/notebook/screens/)**
@@ -361,6 +362,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [confirm.tsx](../../services/frontend/src/features/notebook/shared/confirm.tsx) — Exibe uma confirmação de ação para que a escolha volte ao componente que a solicitou.
 - [figures.tsx](../../services/frontend/src/features/notebook/shared/figures.tsx) — Exibe figuras e galerias de materiais salvos, recuperando os arquivos disponíveis no aparelho.
 - [index.ts](../../services/frontend/src/features/notebook/shared/index.ts) — Expõe os auxiliares assíncronos, avisos e links usados nas telas do caderno.
+- [reasons.ts](../../services/frontend/src/features/notebook/shared/reasons.ts) — Define as quatro causas exibidas na correção e normaliza classificações antigas para a contagem no caderno.
 
 **[features/notebook/worker/](../../services/frontend/src/features/notebook/worker/)**
 
@@ -499,6 +501,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [explanation.tsx](../../services/frontend/src/features/questions/solution/explanation.tsx) — Apresenta a resolução comentada e sua atribuição dentro da área de correção.
 - [guidance.tsx](../../services/frontend/src/features/questions/solution/guidance.tsx) — Organiza pistas e resolução para o estudante consultar durante ou depois da tentativa.
+- [hints.tsx](../../services/frontend/src/features/questions/solution/hints.tsx) — Revela uma pista por vez, informa quantas já apareceram e leva o foco à última ao concluir.
 - [index.ts](../../services/frontend/src/features/questions/solution/index.ts) — Expõe a seção de orientação que reúne pistas e resolução.
 
 </details>
@@ -642,6 +645,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/simulations/reading/index.ts) — Expõe o leitor dos itens do simulado e a apresentação do resultado.
 - [item.tsx](../../services/frontend/src/features/simulations/reading/item.tsx) — Renderiza o enunciado e o material da questão durante uma sessão de simulado.
+- [navigation.tsx](../../services/frontend/src/features/simulations/reading/navigation.tsx) — Apresenta o progresso, o relógio e a navegação numerada com os estados atual, respondido e em branco.
 - [result.tsx](../../services/frontend/src/features/simulations/reading/result.tsx) — Apresenta acertos, erros, omissões e o resultado individual das questões ao finalizar.
 
 **[features/simulations/runner/](../../services/frontend/src/features/simulations/runner/)**
