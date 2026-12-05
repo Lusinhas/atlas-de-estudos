@@ -1,0 +1,118 @@
+.st-paper table,
+.st-pilot table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.st-paper th,
+.st-paper td {
+  padding: 9px;
+  border: 1px solid #c4d5eb;
+  text-align: left;
+}
+.st-paper :is(dt, dd) {
+  margin: 0;
+  padding: 4px 7px;
+}
+.st-paper dt {
+  font-weight: 700;
+}
+.st-paper :where(dl) > div {
+  padding: 6px;
+  border-bottom: 1px solid #d5e3f5;
+}
+.st-summary {
+  padding: 13px 17px;
+}
+.st-summary summary {
+  font-weight: 690;
+  color: #244884;
+}
+.st-summary a {
+  display: block;
+  margin: 8px 0;
+}
+.st-quick {
+  display: flex;
+  gap: 15px;
+}
+.st-quick h2 {
+  font:
+    710 20px / 1.3 Inter,
+    sans-serif;
+}
+.st-quick .st-actions {
+  margin-top: 16px;
+}
+@media (max-width: 720px) {
+  .st-quick {
+    gap: 12px;
+  }
+}
+.st-readingpanel {
+  background: #fbfcfe;
+  border-color: #c5d0de;
+  overflow: hidden;
+}
+.st-readingpanel summary {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px;
+  color: #2a4265;
+  list-style: none;
+}
+.st-readingpanel summary strong {
+  flex: 1;
+  font:
+    680 16px / 1.4 Inter,
+    sans-serif;
+}
+.st-readingpanel summary svg:last-child {
+  transition: transform 180ms ease;
+}
+.st-readingpanel[open] summary > svg {
+  transform: rotate(180deg);
+}
+.st-readingpanel > div {
+  padding: 14.4px;
+  border-top: 1px solid #d7e1ed;
+}
+.st-readingpanel > div a {
+  display: block;
+  margin: 8px 0;
+}
+.st-readingpanel:has(.st-bibliography) > div {
+  padding: 0 12px;
+}
+.st-bibliography {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.st-bibliography li {
+  padding: 12.5px 1.6px;
+}
+.st-bibliography li + li {
+  border-top: 1px solid #d2deed;
+}
+.st-bibliography li a,
+.st-bibliography li strong {
+  color: #2b4873;
+  font:
+    660 15.68px / 1.4 Inter,
+    sans-serif;
+  margin: 0;
+}
+.st-bibliography small {
+  display: block;
+  margin-top: 2.5px;
+}
+.st-bibliography p {
+  color: #435773;
+  background: #f4f7fb;
+  font:
+    450 15.36px / 1.6 Inter,
+    sans-serif;
+  padding: 8.2px 9px;
+  margin-top: 4.16px;
+}

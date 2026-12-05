@@ -1,0 +1,127 @@
+.st-reader {
+  margin-block: 5.6px 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 268px;
+  column-gap: 32px;
+  align-items: start;
+}
+.st-reading {
+  grid-row: 2;
+  grid-column: 1;
+  min-width: 0;
+}
+.st-pages {
+  display: grid;
+  gap: 16px;
+  margin-top: 16px;
+}
+.st-pages > button {
+  justify-self: start;
+}
+@media (max-width: 1010px) {
+  .st-reader {
+    grid-template-columns: minmax(0, 1fr) 220px;
+    gap: 0 18px;
+  }
+}
+@media (max-width: 720px) {
+  .st-reader {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .st-reader > * {
+    width: 100%;
+  }
+}
+@media (max-width: 720px) {
+  .st-reader {
+    margin-top: 3.2px;
+  }
+}
+.st-readerhead {
+  grid-row: 1;
+  grid-column: 1;
+}
+.st-readerhead .st-trail {
+  margin: 0 0 16px;
+}
+.st-modulelabel {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #345a93;
+  font-size: 13.44px;
+  font-weight: 650;
+}
+.st-modulelabel .st-book,
+.st-reader .st-book {
+  width: 31px;
+  height: 31px;
+}
+.st-readerhead h1 {
+  font: 800 clamp(36px, 3.7vw, 56px) / 1.05 var(--incisa);
+  letter-spacing: -0.043em;
+  margin: 6.72px 0;
+  color: #203652;
+}
+.st-readerhead p {
+  font:
+    440 clamp(15.36px, calc(14.08px + 0.2vw), 17.2px) / 1.53 Inter,
+    sans-serif;
+  color: #435c80;
+}
+.st-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 11.2px 0 23.2px;
+  min-height: 34px;
+  font:
+    580 12.8px / 1.4 Inter,
+    sans-serif;
+  color: #435c80;
+}
+.st-meta > * {
+  white-space: normal;
+}
+.st-stagechip {
+  border: 1px solid #c4d6ef;
+  border-radius: 7px;
+  background: #f0f5fc;
+  padding: 5px 9px;
+}
+.st-meta > :not(:first-child)::before {
+  content: "·";
+  margin-right: 8px;
+}
+@media (max-width: 720px) {
+  .st-readerhead h1 {
+    font-size: 36px;
+  }
+  .st-meta {
+    gap: 5px 8px;
+  }
+  .st-meta > :nth-child(2)::before,
+  .st-meta > a:where(:last-child)::before {
+    display: none;
+  }
+  .st-meta > a:where(:last-child) {
+    padding: 8px;
+    flex-basis: 100%;
+  }
+}
+@media (max-width: 720px) {
+  .st-readerhead p {
+    font-size: 15.36px;
+  }
+  .st-meta {
+    margin-top: 12px;
+    margin-bottom: 19.84px;
+  }
+}
+.st-modulelabel .st-book {
+  width: 30.5px;
+  height: 30.5px;
+}

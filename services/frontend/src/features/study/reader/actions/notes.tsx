@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
 import { getNote, saveNote } from "~/features/notebook/local";
+import { Panel } from "~/features/study/reader/materials";
+import { Icon } from "~/ui/elements";
 
 interface Props {
   id: string;
@@ -33,6 +35,7 @@ export function Notes({ id, title, url, exercise }: Props) {
       setMessage("Não foi possível salvar. Tente novamente.");
     }
   }
+
   const form = (
     <div className="st-notes">
       <label>
@@ -47,6 +50,7 @@ export function Notes({ id, title, url, exercise }: Props) {
         />
       </label>
       <button type="button" className="st-btn" disabled={!draft.trim()} onClick={save}>
+        <Icon name="note" size={14} />
         {exercise ? "Salvar resposta" : "Salvar anotação"}
       </button>
       <span role="status">{message}</span>
@@ -55,9 +59,8 @@ export function Notes({ id, title, url, exercise }: Props) {
   return exercise ? (
     form
   ) : (
-    <details className="st-summary st-box">
-      <summary>Minhas anotações</summary>
+    <Panel title="Minhas anotações" icon="note">
       {form}
-    </details>
+    </Panel>
   );
 }

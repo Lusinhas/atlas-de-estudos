@@ -21,7 +21,7 @@ export function Assessment({
         </span>
         <div>
           <h2>Verificação da aula</h2>
-          <small>3 questões  |  Mínimo de 2 acertos</small>
+          <small>3 questões  ·  Mínimo de 2 acertos</small>
         </div>
         {(!quiz || score) && (
           <button
@@ -31,7 +31,7 @@ export function Assessment({
             disabled={busy}
           >
             {score || progress.approved ? "Refazer verificação" : "Iniciar verificação"}
-              →
+            <Icon name="arrow" size={16} />
           </button>
         )}
       </header>
@@ -50,8 +50,8 @@ export function Assessment({
       {error && <p role="alert">{error}</p>}
       {!quiz && (
         <footer>
-          <Icon name="lesson" size={14} />  Conclua a leitura e a verificação para
-          liberar a Aula rápida.
+          <Icon name="lesson" size={16} />
+          <span>Conclua a leitura e a verificação para liberar a Aula rápida.</span>
         </footer>
       )}
     </section>

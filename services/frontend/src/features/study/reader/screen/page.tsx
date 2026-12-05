@@ -2,7 +2,8 @@ import { useEffect, useState } from "react";
 import { Link } from "~/features/study/layout";
 import { Exercises, Notes, useProgress } from "~/features/study/reader/actions";
 import { Examples, Theory } from "~/features/study/reader/content";
-import { Contents, ReaderHeader, Sequence, Tabs } from "~/features/study/reader/layout";
+import { ReaderHeader, Sequence, Tabs } from "~/features/study/reader/layout";
+import { Sources } from "~/features/study/reader/materials";
 import { Circuit, Interest } from "~/features/study/reader/pilots";
 import type { Reading } from "~/features/study/reader/publication";
 import { lessonLink } from "~/features/study/routing";
@@ -16,7 +17,6 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
   const strategy = lesson.course?.slug === "estrategias-de-prova";
   const progress = useProgress(lesson, path);
   const [size, setSize] = useState(1);
-  const [summary, show] = useState(false);
   const [error, setError] = useState("");
   useEffect(() => {
     const value = localStorage.getItem("atlas.reader.size");
@@ -32,20 +32,15 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
         <Tabs
           path={path}
           mode={mode}
-          change={(next) => {
-            change(next);
-            show(false);
-          }}
+          change={change}
           size={size}
-          summary={summary}
-          showSummary={() => show(!summary)}
+          data={data}
           locked={!(progress.complete && progress.approved)}
           setSize={(n) => {
             setSize(n);
             localStorage.setItem("atlas.reader.size", String(n));
           }}
         />
-        {summary && <Contents data={data} mode={mode} />}
         <div className="st-pages st-change" key={mode}>
           {mode === "teoria" && (
             <>
@@ -63,12 +58,13 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
             <Exercises data={data} path={path} progress={progress} />
           )}
           {mode === "rapida" && <Quick data={data} path={path} progress={progress} />}
-          {mode === "teoria" && (
+          {mode !== "rapida" && (
             <>
+              <Sources data={data} />
               <Notes id={lesson.slug} title={lesson.title} url={path} />
               <button
                 type="button"
-                className="st-btn st-primary"
+                className="st-btn st-primary st-complete"
                 aria-pressed={progress.complete}
                 onClick={() =>
                   progress

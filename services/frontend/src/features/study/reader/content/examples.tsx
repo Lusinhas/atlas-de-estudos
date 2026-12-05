@@ -3,10 +3,20 @@ import type { Example, Reading } from "~/features/study/reader/publication";
 import { RichText } from "~/ui/content";
 import { Icon } from "~/ui/elements";
 import { partition } from "./chapters";
+import { Guided } from "./models";
 
-export function Examples({ data }: { data: Reading }) {
+interface Props {
+  data: {
+    study: Reading["study"];
+    lesson: Pick<Reading["lesson"], "content">;
+  };
+}
+
+export function Examples({ data }: Props) {
   const { study, lesson } = data;
-  const choices = [...(study.examples ?? []), ...(study.bankExamples ?? [])];
+  const choices = [...(study.examples ?? []), ...(study.bankExamples ?? [])].filter(
+    (entry) => entry.prompt && entry.answer && entry.steps,
+  );
   const [order, setOrder] = useState<number[]>([]);
   const index = order.at(-1) ?? 0;
 
@@ -17,6 +27,7 @@ export function Examples({ data }: { data: Reading }) {
     if (nextCycle) {
       pool = choices.map((_, i) => i).filter((i) => i !== index);
     }
+
     const chosen = pool[Math.floor(Math.random() * pool.length)] ?? 0;
     setOrder(nextCycle ? [chosen] : [...seen, chosen]);
   }
@@ -38,10 +49,11 @@ export function Examples({ data }: { data: Reading }) {
           <ExampleCard key={index} example={choices[index]} />
         </section>
       )}
+      {study.guided && <Guided model={study.guided} />}
       {study.formulaGuide?.example && (
-        <section className="st-example st-box">
+        <section id="exemplo-formula" className="st-example st-box">
           <header>
-            <h2>Aplicação da fórmula</h2>
+            <h2>Aplicando a fórmula</h2>
           </header>
           <ExampleCard example={study.formulaGuide.example} />
         </section>

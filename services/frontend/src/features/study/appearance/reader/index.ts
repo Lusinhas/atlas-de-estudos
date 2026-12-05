@@ -1,3 +1,3 @@
-import "./frame.css";
-import "./prose.css";
-import "./practice.css";
+import "./layout";
+import "./content";
+import "./practice";

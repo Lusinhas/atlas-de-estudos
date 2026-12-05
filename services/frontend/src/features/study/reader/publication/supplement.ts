@@ -38,6 +38,7 @@ export interface Study {
   guided?: {
     title: string;
     invite: string;
+    refs?: { label: string; url?: string }[];
     definition: string;
     steps: { label: string; rows: Pair[]; explanation: string }[];
   };

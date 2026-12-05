@@ -1,6 +1,8 @@
 import { Link } from "~/features/study/layout";
 import type { Lesson, Reading } from "~/features/study/reader/publication";
 import { lessonLink } from "~/features/study/routing";
+import { RichText } from "~/ui/content";
+import { Icon } from "~/ui/elements";
 
 export function Sequence({
   data,
@@ -20,9 +22,9 @@ export function Sequence({
         <small>Na sequência</small>
         <h2>{lesson.course?.title}</h2>
         {study.courseTotal && (
-          <small>
+          <p>
             Aula {study.coursePosition} de {study.courseTotal}
-          </small>
+          </p>
         )}
       </header>
       {!quick &&
@@ -38,7 +40,7 @@ export function Sequence({
               Introdução à unidade<strong>{study.unit?.title}</strong>
             </summary>
             {study.unit?.opening?.map((s) => (
-              <p key={s}>{s}</p>
+              <RichText key={s} value={s} />
             ))}
             {study.unit?.lessons.map((l) => (
               <a key={l.slug} href={`${base}/${l.slug}`}>
@@ -53,12 +55,13 @@ export function Sequence({
           lesson={previous}
         />
       ) : (
-        <p>Esta aula abre a sequência de estudos.</p>
+        !strategy && <p>Esta aula abre a sequência de estudos.</p>
       )}
       {next && <Adjacent title="A seguir" lesson={next} />}
       <footer>
         <Link href={base}>
-          {strategy ? "Ver estratégias de prova" : "Ver aulas do curso"}  →
+          {strategy ? "Ver estratégias de prova" : "Ver aulas do curso"}
+          <Icon name="arrow" size={14} />
         </Link>
       </footer>
     </aside>

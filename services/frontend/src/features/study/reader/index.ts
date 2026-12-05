@@ -1,1 +1,1 @@
-export * from "./screen";
+export { Reader } from "./screen";

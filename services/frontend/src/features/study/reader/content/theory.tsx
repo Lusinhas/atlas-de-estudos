@@ -1,45 +1,54 @@
-import { Formulas, Terms } from "~/features/study/reader/materials";
+import { groups } from "~/features/study/course";
+import { Formulas, readingBlocks, Terms } from "~/features/study/reader/materials";
 import { Polynomial } from "~/features/study/reader/pilots/polynomial";
 import type { Reading } from "~/features/study/reader/publication";
 import { RichText } from "~/ui/content";
+import { Icon } from "~/ui/elements";
 import { partition } from "./chapters";
-import { Fractions, Guided } from "./models";
+import { Fractions } from "./models";
 
 export function Theory({ data }: { data: Reading }) {
   const { lesson, study } = data;
   const chapters = partition(lesson.content ?? []).theory;
-  const strategy = lesson.course?.slug === "estrategias-de-prova";
+  const pages = groups(chapters, (chapter) => String(chapter.group ?? 0));
   const polynomial = lesson.urlSlug === "polinomios-multiplicidade-e-raizes-complexas";
   const division = chapters.find((c) =>
     c.blocks.some((b) => typeof b.text === "string" && b.text.includes("quociente")),
   );
   return (
     <>
-      <article className="st-paper st-prose">
-        {strategy && <h2>Como aplicar</h2>}
-        {!chapters.length && (
-          <>
-            <h2>Leitura da aula</h2>
-            <RichText value={lesson.excerpt} />
-            <p>A leitura completa desta aula ainda não está disponível.</p>
-          </>
-        )}
-        {chapters.map((c, i) => (
-          <section key={c.id} id={c.id}>
-            {i === 0 && !strategy ? <h2>{c.title}</h2> : <h3>{c.title}</h3>}
-            <RichText value={c.blocks} />
-            {polynomial && c === (division ?? chapters[0]) && <Polynomial />}
-            {i === 0 && study.fractionModel && (
-              <Fractions model={study.fractionModel} />
-            )}
-          </section>
-        ))}
-      </article>
-      {study.guided && <Guided model={study.guided} />}
+      {!chapters.length && (
+        <article className="st-paper st-prose">
+          <h2>Leitura da aula</h2>
+          <RichText value={lesson.excerpt} />
+          <p>A leitura completa desta aula ainda não está disponível.</p>
+        </article>
+      )}
+      {pages.map(([key, parts], page) => (
+        <article key={key} className="st-paper st-prose">
+          {parts.map((chapter, i) => {
+            const Heading =
+              i === 0 && page === 0 ? "h2" : chapter.level === 4 ? "h4" : "h3";
+
+            return (
+              <section key={chapter.id} id={chapter.id}>
+                <Heading>{chapter.title}</Heading>
+                <RichText value={readingBlocks(chapter.blocks, study.formulaGuide)} />
+                {polynomial && chapter === (division ?? chapters[0]) && <Polynomial />}
+                {page === 0 && i === 0 && study.fractionModel && (
+                  <Fractions model={study.fractionModel} />
+                )}
+              </section>
+            );
+          })}
+        </article>
+      ))}
       <Formulas study={study} />
       {study.concept && (
-        <section className="st-paper">
-          <h2>O assunto em detalhes</h2>
+        <section id="conceito-da-aula" className="st-paper st-concept">
+          <h2>
+            <Icon name="lesson" />O assunto em detalhes
+          </h2>
           <RichText value={study.concept.definition} />
           {study.concept.sections.map((s) => (
             <section key={s.title}>
@@ -50,8 +59,11 @@ export function Theory({ data }: { data: Reading }) {
         </section>
       )}
       {!!study.unit?.terms?.length && (
-        <section className="st-paper">
-          <h2>Conceitos da unidade</h2>
+        <section id="conceitos-da-unidade" className="st-paper st-concept">
+          <h2>
+            <Icon name="lesson" />
+            Conceitos da unidade
+          </h2>
           <Terms pairs={study.unit.terms} />
         </section>
       )}
@@ -63,26 +75,6 @@ export function Theory({ data }: { data: Reading }) {
           {study.application.title}
         </a>
       )}
-      <Sources data={data} />
     </>
   );
-}
-
-function Sources({ data }: { data: Reading }) {
-  const sources =
-    data.lesson.content?.filter(
-      (b) =>
-        b.type === "source" && typeof b.url === "string" && /^https?:\/\//i.test(b.url),
-    ) ?? [];
-  const links = new Map(sources.map((s) => [s.url, s]));
-  return links.size ? (
-    <details className="st-box st-summary">
-      <summary>Fontes da aula</summary>
-      {Array.from(links.values()).map((s) => (
-        <a href={s.url} key={s.url} rel="noreferrer" target="_blank">
-          {s.text} ↗
-        </a>
-      ))}
-    </details>
-  ) : null;
 }

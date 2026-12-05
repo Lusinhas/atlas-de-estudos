@@ -1,9 +1,10 @@
-import { type Chapter, partition } from "~/features/study/reader/content";
 import type { Reading } from "~/features/study/reader/publication";
 import { Assessment } from "~/features/study/reader/verification";
 import { RichText } from "~/ui/content";
+import { Icon } from "~/ui/elements";
 import { Notes } from "./notes";
 import type { Progress } from "./progress";
+import { prompts } from "./prompts";
 
 export function Exercises({
   data,
@@ -15,60 +16,49 @@ export function Exercises({
   progress: Progress;
 }) {
   const { lesson } = data;
-  const exercises = partition(lesson.content ?? []).exercises;
-
-  if (lesson.urlSlug === "fracoes-como-medida-e-reparticao") {
-    exercises.sort((a, b) => rank(a) - rank(b));
-  }
-
   return (
     <>
       <Assessment id={lesson.id} progress={progress} />
-      {exercises.map((c, i) => {
-        const title = c.title.includes("aprofundamento")
-          ? "Aprofundamento"
-          : `Prática ${i + 1}`;
-        const question = c.blocks.find((b) => b.role === "question");
-        const intro = c.blocks.filter((b) => b === question || b.role === "lead");
-        const solution = c.blocks.filter(
-          (b) => !intro.includes(b) && b.role !== "question",
-        );
-
-        return (
-          <section className="st-exercise st-box" key={c.id} id={c.id}>
-            <header>
-              <h2>✎  {title}</h2>
-            </header>
-            <div>
-              <RichText value={intro.length ? intro : c.blocks} />
-              <Notes
-                id={`${lesson.id}/${c.id}`}
-                title={`${lesson.title} · ${title}`}
-                url={`${path}?modo=exercicios#${c.id}`}
-                exercise
-              />
-              {solution.length > 0 && (
-                <details className="st-summary">
-                  <summary>Ver resolução</summary>
-                  <RichText value={solution} />
-                </details>
+      {prompts(lesson).map((task) => (
+        <section className="st-exercise st-box" key={task.id} id={task.anchor}>
+          <header id={task.id === task.anchor ? undefined : task.id}>
+            <h2 data-contents-title={task.title}>
+              {task.category ? (
+                <small>{task.category}</small>
+              ) : (
+                <Icon name="essay" size={21} />
               )}
-            </div>
-          </section>
-        );
-      })}
+              {task.title}
+            </h2>
+          </header>
+          <div>
+            {task.review && (
+              <a className="st-btn st-review" href={path + task.review[1]}>
+                <Icon name="lesson" size={16} />
+                {task.review[0]}
+              </a>
+            )}
+            <RichText value={task.intro} />
+            <Notes
+              id={`${lesson.id}/${task.id}`}
+              title={`${lesson.title} · ${task.title}`}
+              url={`${path}?modo=exercicios#${task.anchor}`}
+              exercise
+            />
+            {task.solution.length > 0 && (
+              <details className="st-summary">
+                <summary>
+                  <Icon name="lesson" size={17} />
+                  <span>{task.answer ?? "Conferir o raciocínio"}</span>
+                  <span>Recolher resposta</span>
+                  <Icon name="down" size={15} />
+                </summary>
+                <RichText value={task.solution} />
+              </details>
+            )}
+          </div>
+        </section>
+      ))}
     </>
   );
-}
-
-function rank(c: Chapter) {
-  if (c.title === "Resolução comentada") {
-    return 0;
-  }
-
-  if (c.title === "Dois sucos na mesma jarra") {
-    return 1;
-  }
-
-  return c.title.includes("aprofundamento") ? 3 : 2;
 }

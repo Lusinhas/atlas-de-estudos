@@ -4,6 +4,8 @@ export interface Chapter {
   id: string;
   title: string;
   blocks: Block[];
+  level?: number;
+  group?: number;
 }
 
 export function partition(blocks: Block[]) {
@@ -12,6 +14,8 @@ export function partition(blocks: Block[]) {
   const exercises: Chapter[] = [];
   let chapter: Chapter = { id: "abertura", title: "Como aplicar", blocks: [] };
   let active = theory;
+  let group = 0;
+  let parent = theory;
   const activities = new Map<string, Chapter>();
   theory.push(chapter);
 
@@ -19,6 +23,7 @@ export function partition(blocks: Block[]) {
     if (block.type === "source") {
       continue;
     }
+
     if (block.activity) {
       const mark = block.activity;
       const key = mark.appendTo ?? mark.id;
@@ -33,18 +38,35 @@ export function partition(blocks: Block[]) {
         continue;
       }
     }
+
     if (block.type === "heading") {
       const title = block.text ?? "";
-      chapter = { id: block.id ?? `secao-${i}`, title, blocks: [] };
-      active = /exemplo|resolução comentada|primeiro olhar/i.test(title)
+      const level = block.level ?? 3;
+      const lane = /exemplo|resolução comentada|primeiro olhar/i.test(title)
         ? examples
         : /problema de aprofundamento|prática|exercício/i.test(title)
           ? exercises
-          : theory;
+          : level > 3
+            ? parent
+            : theory;
+      if (level <= 3) {
+        parent = lane;
+      }
+
+      if (level === 2 || (lane === theory && active !== theory)) {
+        group = i;
+      }
+
+      chapter = { id: block.id ?? `secao-${i}`, title, blocks: [], level, group };
+      active = lane;
       active.push(chapter);
     } else if (
       block.role === "question" &&
-      (active === theory || chapter.title === "Resolução comentada") &&
+      (active === theory ||
+        chapter.title === "Resolução comentada" ||
+        (active === examples &&
+          chapter.level === 4 &&
+          !/exemplo/i.test(chapter.title))) &&
       !chapter.blocks.some((b) => b.role === "question")
     ) {
       const task = { id: `questao-${i}`, title: chapter.title, blocks: [block] };
@@ -55,8 +77,11 @@ export function partition(blocks: Block[]) {
       chapter.blocks.push(block);
     }
   }
+
   return {
-    theory: theory.filter((c) => c.blocks.length),
+    theory: theory.filter(
+      (c, i) => c.blocks.length || (c.level === 3 && theory[i + 1]?.level === 4),
+    ),
     examples: examples.filter((c) => c.blocks.length),
     exercises: exercises.filter((c) =>
       c.blocks.some((b) => b.role === "question" || b.activity),

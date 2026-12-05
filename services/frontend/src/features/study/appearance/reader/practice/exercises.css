@@ -1,0 +1,130 @@
+.st-exercise {
+  overflow: hidden;
+}
+.st-exercise > header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+}
+.st-exercise > header {
+  background: #f3f6fc;
+  border-bottom: 1px solid #c3d6ed;
+}
+.st-exercise h2 {
+  font:
+    700 20px / 1.3 Inter,
+    sans-serif;
+  margin: 0;
+}
+.st-exercise > div {
+  padding: 18px 24px;
+}
+.st-exercise :where(.rich) p {
+  font:
+    460 17px / 1.65 Inter,
+    sans-serif;
+  margin: 0 0 14px;
+}
+.st-notes {
+  margin: 20px 0;
+}
+.st-notes .st-btn {
+  margin-top: 9px;
+}
+.st-notes span {
+  margin-left: 12px;
+}
+@media (max-width: 720px) {
+  .st-exercise > header,
+  .st-exercise > div {
+    padding: 16px;
+  }
+}
+.st-exercise > div {
+  font-size: var(--reader-font);
+}
+.st-exercise .rich > p {
+  color: #1c2f52;
+  font:
+    500 var(--reader-font) / 1.72 Inter,
+    sans-serif;
+}
+.st-exercise .st-notes {
+  margin: 16px 0;
+}
+.st-exercise .st-notes label {
+  font:
+    650 14.4px / 1.7 Inter,
+    sans-serif;
+}
+.st-exercise .st-notes textarea {
+  height: 96px;
+  min-height: 96px;
+  margin-top: 6.4px;
+  resize: vertical;
+}
+.st-exercise .st-notes button {
+  gap: 8.8px;
+  min-height: 38px;
+  font-size: 15.68px;
+}
+.st-exercise .st-notes button:disabled {
+  opacity: 1;
+  background: #dce4ee;
+  color: #546478;
+}
+.st-exercise .st-summary {
+  padding: 10.4px 13.6px;
+  background: #f5f8fd;
+  border: 1px solid #bdcde2;
+  border-radius: 8px;
+}
+.st-exercise .st-summary summary {
+  font:
+    650 14.4px / 1.45 Inter,
+    sans-serif;
+}
+.st-exercise header {
+  padding-block: 13.6px 15.2px;
+}
+.st-exercise h2 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5.6px 10.4px;
+  color: #1c385e;
+  font-size: var(--reader-font);
+}
+.st-exercise h2 small {
+  flex: 1 0 100%;
+  color: #355c91;
+  font:
+    650 13.28px / 1.56 Inter,
+    sans-serif;
+}
+.st-exercise .st-summary summary {
+  display: flex;
+  align-items: center;
+  gap: 8.8px;
+  list-style: none;
+  color: #315583;
+  font:
+    645 14.88px / 1.4 Inter,
+    sans-serif;
+}
+.st-exercise .st-summary summary > svg:last-child {
+  margin-left: auto;
+}
+.st-exercise details[open] summary svg:last-child {
+  transform: rotate(180deg);
+}
+.st-exercise details:not([open]) summary span:nth-child(3),
+.st-exercise details[open] summary span:nth-child(2) {
+  display: none;
+}
+.st-exercise .st-review {
+  margin-bottom: 12.8px;
+  gap: 6px;
+  background: #edf3ff;
+}

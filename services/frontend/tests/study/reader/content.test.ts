@@ -78,3 +78,28 @@ test("abre uma publicação sem suplemento e preserva seu resumo", async () => {
   expect(page).toContain("Uma frase em inglês.");
   expect(page).toContain("A leitura completa desta aula ainda não está disponível.");
 });
+
+test("mostra o guia uma vez e preserva fórmulas de outros trechos da teoria", async () => {
+  const { readingBlocks } = await import("~/features/study/reader/materials/blocks");
+  const guide = {
+    idea: "Uma relação",
+    equations: ["a=b"],
+    symbols: [["a", "medida"]],
+  } as const;
+  const content = [
+    { type: "paragraph", text: guide.idea },
+    { type: "formula", tex: "a=b" },
+    { type: "table", rows: [["a", "medida"]] },
+    { type: "paragraph", text: "Uma aplicação diferente" },
+    { type: "formula", tex: "a=b" },
+  ];
+  const material = {
+    ...guide,
+    equations: [...guide.equations],
+    symbols: [["a", "medida"]] as [string, string][],
+  };
+
+  expect(readingBlocks(content, material)).toEqual(content.slice(3));
+  expect(readingBlocks(content, undefined)).toBe(content);
+  expect(readingBlocks(content, { ...material, equations: ["x=y"] })).toBe(content);
+});

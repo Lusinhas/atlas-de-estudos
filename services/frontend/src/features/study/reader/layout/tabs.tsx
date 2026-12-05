@@ -1,6 +1,7 @@
-import { partition } from "~/features/study/reader/content/chapters";
+import { useEffect, useRef } from "react";
 import type { Reading } from "~/features/study/reader/publication";
 import { Icon } from "~/ui/elements";
+import { Contents } from "./contents";
 
 export const labels = {
   teoria: "Teoria",
@@ -9,27 +10,49 @@ export const labels = {
   rapida: "Aula rápida",
 };
 export type Mode = keyof typeof labels;
+
 export function modeLink(path: string, mode: Mode) {
   return path + (mode === "teoria" ? "" : `?modo=${mode}`);
 }
+
 interface Props {
   mode: Mode;
   change: (next: Mode) => void;
   path: string;
   size: number;
   setSize: (size: number) => void;
-  summary: boolean;
-  showSummary: () => void;
+  data: Reading;
   locked: boolean;
 }
 
 export function Tabs(p: Props) {
+  const rail = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const container = rail.current;
+    const current = container?.querySelector<HTMLElement>(`[data-mode="${p.mode}"]`);
+    if (!container || !current) {
+      return;
+    }
+
+    const measure = () => {
+      container.style.setProperty("--ink-left", `${current.offsetLeft}px`);
+      container.style.setProperty("--ink-top", `${current.offsetTop}px`);
+      container.style.setProperty("--ink-width", `${current.offsetWidth}px`);
+      container.style.setProperty("--ink-height", `${current.offsetHeight}px`);
+    };
+    const observation = new ResizeObserver(measure);
+    observation.observe(container);
+    observation.observe(current);
+    measure();
+    return () => observation.disconnect();
+  }, [p.mode]);
   return (
     <nav aria-label="Abas da aula" className="st-tabs st-box">
-      <div>
+      <div className="st-modes" ref={rail}>
         {Object.entries(labels).map(([key, text]) => (
           <a
             key={key}
+            data-mode={key}
             aria-current={key === p.mode ? "page" : undefined}
             href={modeLink(p.path, key as Mode)}
             onClick={(event) => {
@@ -57,9 +80,7 @@ export function Tabs(p: Props) {
       </div>
       {p.mode !== "rapida" && (
         <div className="st-options">
-          <button type="button" aria-expanded={p.summary} onClick={p.showSummary}>
-            <Icon name="exam" size={14} />  Sumário
-          </button>
+          <Contents data={p.data} mode={p.mode} />
           <div>
             {["compacto", "padrão", "amplo"].map((s, i) => (
               <button
@@ -76,29 +97,5 @@ export function Tabs(p: Props) {
         </div>
       )}
     </nav>
-  );
-}
-
-export function Contents({ data, mode }: { data: Reading; mode: Mode }) {
-  const parts = partition(data.lesson.content ?? []);
-  const chapters =
-    mode === "exemplos"
-      ? parts.examples
-      : mode === "exercicios"
-        ? parts.exercises
-        : parts.theory;
-  return (
-    <section className="st-box st-summary">
-      <h2>Sumário da aula</h2>
-      {mode === "exercicios" && <a href="#verificacao">Verificação da aula</a>}
-      {mode === "exemplos" && data.study.examples?.length ? (
-        <a href="#exemplo">Exemplo adaptado de vestibular</a>
-      ) : null}
-      {chapters.map((c) => (
-        <a key={c.id} href={`#${c.id}`}>
-          {c.title}
-        </a>
-      ))}
-    </section>
   );
 }

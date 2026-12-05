@@ -40,7 +40,8 @@ export function ReaderHeader({ data, strategy }: { data: Reading; strategy: bool
           </a>
         )}
         <span>
-          <Icon name="lesson" size={14} />  {kinds[lesson.kind ?? "base"]}
+          <Icon name="lesson" size={14} /> {" "}
+          {strategy ? "Estratégia de prova" : kinds[lesson.kind ?? "base"]}
         </span>
         <span>◷  {lesson.readingMinutes} min de leitura</span>
         <a href={`/caderno/sem-rede?aula=${lesson.id}`}>

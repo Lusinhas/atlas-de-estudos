@@ -8,7 +8,7 @@ export function Fractions({ model }: { model: NonNullable<Study["fractionModel"]
     model.equivalent &&
     model.selected * model.equivalent.total === model.total * model.equivalent.selected;
   return (
-    <figure className="st-fractions">
+    <figure id="representacao-fracoes" className="st-fractions">
       <strong>{equivalent ? "Frações equivalentes" : "Representação da fração"}</strong>
       {rows.map((f) => (
         <div className="st-fraction" key={f.total}>
@@ -24,7 +24,15 @@ export function Fractions({ model }: { model: NonNullable<Study["fractionModel"]
           </div>
         </div>
       ))}
-      <figcaption>{model.equivalent?.caption ?? model.caption}</figcaption>
+      <figcaption>
+        {equivalent && model.total === 4 && model.equivalent?.total === 8 ? (
+          <>
+            <b>Cada quarto vale dois oitavos.</b> A área azul é a mesma nas duas barras.
+          </>
+        ) : (
+          (model.equivalent?.caption ?? model.caption)
+        )}
+      </figcaption>
     </figure>
   );
 }
@@ -33,8 +41,9 @@ export function Guided({ model }: { model: NonNullable<Study["guided"]> }) {
   const [index, select] = useState(0);
   const step = model.steps[index];
   return (
-    <section className="st-paper">
-      <h2>{model.title}</h2>
+    <section id="exemplo-guiado" className="st-paper st-guided">
+      <h2>Outro exemplo guiado</h2>
+      <h3>{model.title}</h3>
       <RichText value={model.definition} />
       <p>{model.invite}</p>
       <div className="st-actions">
