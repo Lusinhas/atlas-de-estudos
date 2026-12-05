@@ -69,7 +69,10 @@ make test
 | Entender onde os dados ficam | [Guia de armazenamento](docs/storage.md) |
 | Operar ou publicar os Workers | [Guia de operações](docs/operations.md) |
 
-## Créditos
+## Licença e créditos
 
+O código do Atlas é distribuído sob a licença MIT. As ilustrações, fontes e materiais do acervo seguem os termos de seus respectivos titulares.
+
+- [Licença MIT](LICENSE)
 - Ilustração da capa por Stickers, no Flaticon.
 - [Créditos de arte e tipografia](services/frontend/public/art/credits.txt)
