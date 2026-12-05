@@ -92,70 +92,95 @@
   right: 16px;
 }
 .st-form {
-  display: grid;
+  display: flex;
+  flex-wrap: wrap;
   align-items: end;
-  grid-template-columns: 1.64fr repeat(3, 1fr) auto;
   gap: 16px 13.6px;
   padding: 23.2px;
+  color: #19275a;
 }
-.st-form label {
-  font-size: 13.76px;
+.st-study .st-form label {
+  flex: 1 1 145px;
+  display: grid;
+  gap: 6.88px;
+  min-width: 0;
   color: #405772;
   font-weight: 650;
+  font-size: 13.76px;
 }
-.st-form :is(input, select) {
+.st-study .st-form label:first-child {
+  flex-grow: 3;
+}
+.st-study .st-form label :is(input, select) {
+  width: 100%;
   height: 46px;
-  margin-top: 6.88px;
-  background-color: #fafcff;
+  margin: 0;
   padding: 6.4px 13.6px;
+  background-color: #fafcff;
   border: 1px solid #a7b9cf;
   border-radius: 9px;
-  font-size: inherit;
+  color: inherit;
+  font: inherit;
   font-weight: 460;
+}
+.st-study .st-form :is(input, select):focus-visible {
+  border-color: #3d67a6;
+  outline: 2px solid #5279b0;
+  outline-offset: 1px;
 }
 .st-form .pr-select {
   display: block;
-  margin-top: 6.88px;
 }
-.st-form .pr-select select {
-  width: 100%;
-  margin-top: 0;
-  padding-inline-end: 38px;
+.st-study .st-form .pr-select select {
+  padding-inline-end: 43.2px;
   appearance: none;
 }
 @media (forced-colors: active) {
-  .st-form .pr-select select {
+  .st-study .st-form .pr-select select {
     appearance: auto;
   }
   .st-form .pr-select svg {
     display: none;
   }
 }
-.st-form .st-btn {
-  min-height: 44px;
-  justify-self: start;
-  margin-bottom: 2px;
-  font-size: 16px;
+.st-filter-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: 11.2px;
+  padding-bottom: 2px;
 }
-.st-study .st-form .st-primary {
-  font-weight: 670;
-  min-width: 136px;
-  border-width: 1px;
-  box-shadow: 0 2px 0 #1a367d;
+.st-study .st-filter-actions .st-btn {
+  min-height: 44px;
+  padding: 6.4px 17.6px;
+  border: 1px solid #9fb5d5;
+  border-radius: 11px;
+  color: #284e91;
+  box-shadow: 0 2px #a7bbda;
+  font:
+    670 16px / 1.2 Inter,
+    sans-serif;
+}
+.st-study .st-filter-actions .st-primary {
+  background: #2648cc;
+  border-color: #264389;
+  color: white;
+  box-shadow: 0 2px #1a367d;
+}
+.st-form:not(:has(input:not(:placeholder-shown), option:checked:not([value=""])))
+  .st-filter-actions
+  a:not([data-applied]) {
+  display: none;
 }
 @media (max-width: 800px) {
   .st-areas,
   .st-courses {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .st-form {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 @media (max-width: 560px) {
   .st-areas,
-  .st-courses,
-  .st-form {
+  .st-courses {
     grid-template-columns: 1fr;
   }
   .st-areas {
@@ -172,6 +197,8 @@
   }
   .st-form {
     padding: 15.2px;
-    gap: 16px;
+  }
+  .st-study .st-form label {
+    flex-basis: 100%;
   }
 }

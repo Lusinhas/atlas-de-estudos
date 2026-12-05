@@ -14,6 +14,7 @@ export function Filter({ url, facets }: { url: URL; facets: Collection["facets"]
       <label>
         Pesquisar
         <input
+          type="search"
           name="busca"
           placeholder="Termo ou título da aula"
           defaultValue={url.searchParams.get("busca") ?? ""}
@@ -35,12 +36,20 @@ export function Filter({ url, facets }: { url: URL; facets: Collection["facets"]
           </span>
         </label>
       ))}
-      <button type="submit" className="st-btn st-primary">
-        Buscar aulas
-      </button>
-      {Array.from(url.searchParams.values()).some(Boolean) && (
-        <a href="/aulas">Limpar filtros</a>
-      )}
+      <div className="st-filter-actions">
+        <button type="submit" className="st-btn st-primary">
+          Buscar aulas
+        </button>
+        <a
+          className="st-btn"
+          href="/aulas"
+          data-applied={
+            Array.from(url.searchParams.values()).some(Boolean) || undefined
+          }
+        >
+          Limpar filtros
+        </a>
+      </div>
     </form>
   );
 }
