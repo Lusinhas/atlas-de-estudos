@@ -2,6 +2,7 @@ use axum::{Json, http::StatusCode};
 
 pub type Reply = Result<Json<serde_json::Value>, Error>;
 
+#[derive(Debug)]
 pub struct Error(pub StatusCode, pub &'static str, pub &'static str);
 
 impl Error {
