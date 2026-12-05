@@ -35,7 +35,10 @@ test("uma instalação sem remetente não oferece nem inicia recuperação", asy
     for (const address of [email, "unknown@example.test"]) {
       const response = await page.request.post(
         `${site.origin}/api/student/password/reset/request`,
-        { headers: { Origin: site.origin }, data: { email: address } },
+        {
+          headers: { Origin: site.origin },
+          data: { email: address },
+        },
       );
       expect(response.status()).toBe(503);
       expect((await response.json()).error.code).toBe("RECOVERY_UNAVAILABLE");
