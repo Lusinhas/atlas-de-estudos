@@ -1,8 +1,9 @@
 .account-dialog {
-  inset: 0;
+  --dialog-top: max(env(safe-area-inset-top), clamp(12px, 4dvh, 40px));
+  inset: 0 0 auto;
   width: min(30rem, calc(100vw - 1.5rem));
-  max-height: calc(100dvh - 1.5rem);
-  margin: auto;
+  max-height: calc(100dvh - var(--dialog-top) - 0.75rem);
+  margin: var(--dialog-top) auto 0;
   padding: clamp(1rem, 4vw, 1.65rem);
   overflow: auto;
   border: 1px solid #afbed7;
@@ -56,6 +57,13 @@
   background: #fff2f2;
   color: #762a34;
   font-size: 0.94rem;
+}
+@media (max-width: 680px) {
+  .account-dialog {
+    inset: 0;
+    max-height: calc(100dvh - var(--dialog-top) - var(--dialog-top));
+    margin: auto;
+  }
 }
 @media (max-width: 380px) {
   .account-dialog-actions .button {

@@ -83,7 +83,7 @@ export function Enrollment({
         perform={confirm}
         onBusy={setBusy}
         cancel={close}
-        danger={!!remove}
+        variant={remove ? "danger" : "primary"}
         label={remove ? "Remover método" : pending ? "Confirmar e ativar" : "Continuar"}
       >
         {remove && (

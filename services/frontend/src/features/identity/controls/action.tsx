@@ -5,13 +5,13 @@ export function Action({
   perform,
   onBusy,
   cancel,
-  danger = false,
+  variant = "primary",
   children,
 }: {
-  label: string;
+  label: ReactNode;
   perform: (data: FormData, signal: AbortSignal) => Promise<void>;
   cancel?: () => void;
-  danger?: boolean;
+  variant?: "primary" | "secondary" | "danger";
   onBusy?: (busy: boolean) => void;
   children?: ReactNode;
 }) {
@@ -59,7 +59,7 @@ export function Action({
   const send = (
     <button
       type="submit"
-      className={danger ? "button account-danger" : "button primary"}
+      className={`button ${variant === "danger" ? "account-danger" : variant}`}
       disabled={!ready || busy}
     >
       {busy ? "Aguarde…" : label}

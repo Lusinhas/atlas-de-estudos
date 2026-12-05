@@ -44,9 +44,14 @@ export function Account({ initial }: { initial: StudentSession }) {
         }}
       />
       <div className="account-logout">
-        <LogOut aria-hidden="true" size={17} />
         <Action
-          label="Sair da conta"
+          variant="secondary"
+          label={
+            <>
+              <LogOut aria-hidden="true" size={17} />
+              Sair da conta
+            </>
+          }
           perform={async () => {
             await submit("logout");
             navigate(state.accessRequired ? "/?conta=entrar" : "/entrar");

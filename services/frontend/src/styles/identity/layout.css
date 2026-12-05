@@ -1,9 +1,5 @@
-main:has(> .identity) {
-  display: grid;
-  align-items: center;
-}
 .identity {
-  padding-block: clamp(24px, 5vw, 72px);
+  padding-block: 1.5rem 2rem;
   max-width: 980px;
 }
 .identity-back {
@@ -72,9 +68,13 @@ main:has(> .identity) {
   text-wrap: balance;
 }
 @media (max-width: 680px) {
+  main:has(> .identity) {
+    display: flex;
+    flex-direction: column;
+  }
   .identity {
     max-width: 480px;
-    padding-block: 1.5rem 2rem;
+    margin-block: auto;
   }
   .identity-card {
     display: block;
@@ -103,5 +103,14 @@ main:has(> .identity) {
     box-shadow:
       0 0 0 3px #cbe2ff,
       0 0 0 4px #416bad;
+  }
+  .identity-card[data-screen="entrar"] .identity-visual {
+    display: none;
+  }
+  .identity-card[data-screen="entrar"] h1 {
+    display: block;
+    min-height: 0;
+    margin-bottom: 1.4rem;
+    padding-inline-end: 0;
   }
 }
