@@ -14,7 +14,7 @@ const paragraphs = (text: string) => [{ type: "paragraph", text }];
 const asset = {
   id: "offline-image",
   key: "media/figura-offline.png",
-  url: "/api/acervo/midia/figura-offline.png",
+  url: "/api/assets/media/figura-offline.png",
   bytes: image.length,
   alt: "Figura local da aula",
 };
@@ -33,7 +33,7 @@ export async function mockOffline(page: Page, options: { failMedia?: boolean } =
   );
 }
 
-function packageData() {
+export function packageData(url = asset.url) {
   return {
     lesson: {
       lesson: {
@@ -44,7 +44,7 @@ function packageData() {
           { type: "figure", asset: { key: asset.key } },
         ],
       },
-      assets: [asset],
+      assets: [{ ...asset, url }],
     },
     questions: Array.from({ length: 5 }, (_, index) => ({
       id: `questao-local-${index + 1}`,

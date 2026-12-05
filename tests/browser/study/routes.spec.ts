@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test("abre o curso pelo endereço público de disciplina", async ({ page }) => {
-  await page.route("**/api/cursos/matematica", (route) =>
+  await page.route("**/api/courses/matematica", (route) =>
     route.fulfill({
       json: {
         course: { id: "disciplina", slug: "matematica", title: "Matemática" },
@@ -37,7 +37,7 @@ test("abre o curso pelo endereço público de disciplina", async ({ page }) => {
 test("abre o caderno especificado na edição e lista suas questões", async ({
   page,
 }) => {
-  await page.route("**/api/provas/caderno-dois?pagina=2", (route) =>
+  await page.route("**/api/exams/caderno-dois?page=2", (route) =>
     route.fulfill({
       json: {
         exam: {

@@ -2,8 +2,8 @@ import { expect, test } from "@playwright/test";
 import { legacyRecord } from "../notebook";
 
 test("agenda três tarefas inéditas do assunto e preserva o plano", async ({ page }) => {
-  await page.route("**/api/revisoes**", async (route) => {
-    const question = new URL(route.request().url()).searchParams.get("questao");
+  await page.route("**/api/reviews**", async (route) => {
+    const question = new URL(route.request().url()).searchParams.get("questionId");
     const ids = question
       ? ["origem"]
       : ["origem", "ja-respondida", "nova-a", "nova-b", "nova-c"];

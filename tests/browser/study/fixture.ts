@@ -1,7 +1,7 @@
 import type { Page } from "@playwright/test";
 
 export function question(page: Page, id: string, hints: string[]) {
-  return page.route(`**/api/questoes/${id}`, (route) =>
+  return page.route(`**/api/questions/${id}`, (route) =>
     route.fulfill({
       json: {
         id,

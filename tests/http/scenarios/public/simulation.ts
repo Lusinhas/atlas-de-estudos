@@ -12,15 +12,13 @@ type Grade = {
   items: { status: string; answer: string | null }[];
 };
 
-const path = "/api/simulados";
+const path = "/api/simulations";
 
 export async function simulatedExam(api: Client, change: () => Promise<void>) {
-  const filter = "?banca=escola-simulado";
-  const draw = await json<{ items: Draw[] }>(
-    await api(`${path}${filter}&quantidade=1`),
-  );
+  const filter = "?institution=escola-simulado";
+  const draw = await json<{ items: Draw[] }>(await api(`${path}${filter}&count=1`));
   const allEligible = await json<{ items: Draw[] }>(
-    await api(`${path}${filter}&quantidade=10`),
+    await api(`${path}${filter}&count=10`),
   );
 
   assert.deepEqual(

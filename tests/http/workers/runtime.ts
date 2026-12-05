@@ -66,7 +66,7 @@ function collectLogs(worker: Wrangler) {
 async function ready(worker: Wrangler, origin: string, logs: () => string) {
   const deadline = Date.now() + 30_000;
   while (Date.now() < deadline && !worker.killed && worker.exitCode === null) {
-    const response = await fetch(`${origin}/api/saude`, {
+    const response = await fetch(`${origin}/api/health`, {
       signal: AbortSignal.timeout(1_000),
     }).catch(() => null);
     if (response?.ok) {

@@ -51,7 +51,7 @@ async function editHints(api: Client, headers: Record<string, string>) {
   });
   const receipt = await json<{ metadata: { hints: string[] } }>(edited);
   const question = await json<{ hints: string[] }>(
-    await api("/api/questoes/test-q-new"),
+    await api("/api/questions/test-q-new"),
   );
 
   assert.deepEqual(receipt.metadata.hints, hints);

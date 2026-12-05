@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test("envia as respostas da aferição para correção pela API", async ({ page }) => {
-  await page.route("**/api/aulas/matematica/proporcao", (route) =>
+  await page.route("**/api/lessons/matematica/proporcao", (route) =>
     route.fulfill({
       json: {
         lesson: {
@@ -12,7 +12,7 @@ test("envia as respostas da aferição para correção pela API", async ({ page 
       },
     }),
   );
-  await page.route("**/api/afericoes/proporcao-teste", (route) => {
+  await page.route("**/api/assessments/proporcao-teste", (route) => {
     if (route.request().method() === "POST") {
       expect(route.request().postDataJSON()).toEqual({
         version: "publicada",

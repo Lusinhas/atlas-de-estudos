@@ -12,7 +12,7 @@ VALUES ('test-math', 'matematica-teste', 'Matemática de teste', 'matematica', '
 INSERT INTO questions (id, exam_id, number, subject_id, difficulty, statement,
   statement_text, metadata, answer, has_solution, created_at)
 VALUES
-  ('test-q-new', 'test-exam-new', 1, 'test-math', 'facil', '[]',
+  ('test-q-new', 'test-exam-new', 1, 'test-math', 'facil', '[{"type":"figure","asset":{"url":"/api/acervo/midia/test-http.svg"}}]',
    'Propriedades de polígonos', '{"transcription":{"status":"verified"}}',
    'A', 1, '2025-01-01'),
   ('test-q-old', 'test-exam-old', 1, 'test-math', 'medio', '[]',

@@ -8,7 +8,7 @@ test("a revisão guarda a primeira tentativa depois da data, mesmo após nova re
   const clock = new Date("2026-05-07T15:00:00Z");
   await page.clock.setFixedTime(clock);
   await question(page, "revisao-nova", []);
-  await page.route("**/api/revisoes**", (route) =>
+  await page.route("**/api/reviews**", (route) =>
     route.fulfill({
       json: {
         items: [

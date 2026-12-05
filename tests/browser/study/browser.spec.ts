@@ -14,8 +14,8 @@ test("abre o acervo e preserva a pesquisa na URL", async ({ page }) => {
   await page.getByRole("searchbox", { name: "Pesquisar", exact: true }).fill("funções");
   const filtered = page.waitForResponse(
     (response) =>
-      new URL(response.url()).pathname === "/api/aulas" &&
-      new URL(response.url()).searchParams.get("busca") === "funções" &&
+      new URL(response.url()).pathname === "/api/lessons" &&
+      new URL(response.url()).searchParams.get("search") === "funções" &&
       response.ok(),
   );
 
@@ -41,15 +41,19 @@ test("revela uma pista por vez e relaciona um erro a outra questão", async ({
     "Isole a incógnita.",
     "Substitua o valor encontrado.",
   ]);
-  await page.route("**/api/questoes?assuntos=algebra", (route) =>
-    route.fulfill({
-      json: {
-        items: [
-          { id: "teste-pistas" },
-          { id: "outra-questao", title: "Outra questão" },
-        ],
-      },
-    }),
+  await page.route(
+    (url) =>
+      url.pathname === "/api/questions" &&
+      url.searchParams.get("subjects") === "algebra",
+    (route) =>
+      route.fulfill({
+        json: {
+          items: [
+            { id: "teste-pistas" },
+            { id: "outra-questao", title: "Outra questão" },
+          ],
+        },
+      }),
   );
   await page.goto("/questoes/teste-pistas");
   const first = page.getByText("Isole a incógnita.");

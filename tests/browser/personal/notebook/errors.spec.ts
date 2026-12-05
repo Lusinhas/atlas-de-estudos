@@ -2,9 +2,9 @@ import { expect, test } from "@playwright/test";
 import { legacyRecord } from "./fixture";
 
 test("muda e remove uma causa e pratica outra questão do assunto", async ({ page }) => {
-  await page.route("**/api/questoes?*", async (route) => {
+  await page.route("**/api/questions?*", async (route) => {
     const query = new URL(route.request().url()).searchParams;
-    expect(query.get("assuntos")).toBe("fracoes");
+    expect(query.get("subjects")).toBe("fracoes");
     await route.fulfill({
       json: { items: [{ id: "questao-a" }, { id: "questao-b" }] },
     });

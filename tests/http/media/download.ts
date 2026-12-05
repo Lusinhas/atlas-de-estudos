@@ -5,7 +5,7 @@ import { media } from "../fixtures/index.ts";
 import { type Client, error } from "../scenarios/index.ts";
 
 export async function download(api: Client) {
-  const route = "/api/acervo/midia/test-http.svg";
+  const route = "/api/assets/media/test-http.svg";
   const expected = await readFile(media, "utf8");
   const download = await api(route);
   assert.equal(download.status, 200);
@@ -21,5 +21,5 @@ export async function download(api: Client) {
   assert.equal(partial.status, 206);
   assert.equal(partial.headers.get("content-range"), `bytes 0-3/${expected.length}`);
   assert.equal(await partial.text(), expected.slice(0, 4));
-  await error(await api("/api/acervo/midia/test-private.svg"), 404);
+  await error(await api("/api/assets/media/test-private.svg"), 404);
 }

@@ -27,7 +27,7 @@ export async function review(
     draft.choices?.map((choice) => choice.letter),
     ["A", "B"],
   );
-  await error(await api(`/api/questoes/${draft.id}`), 409);
+  await error(await api(`/api/questions/${draft.id}`), 409);
   const question = `questions/${draft.id}`;
   const verified = await json<Entry>(
     await request(question, "PUT", {
@@ -36,7 +36,7 @@ export async function review(
     }),
   );
   assert.equal(verified.metadata?.transcription.status, "verified");
-  assert.equal((await api(`/api/questoes/${draft.id}`)).status, 200);
+  assert.equal((await api(`/api/questions/${draft.id}`)).status, 200);
 
   const pending = await json<Entry>(
     await request(question, "PUT", {
@@ -49,7 +49,7 @@ export async function review(
   assert.deepEqual(pending.statement, [
     { type: "paragraph", text: "Mudança a revisar." },
   ]);
-  await error(await api(`/api/questoes/${draft.id}`), 409);
+  await error(await api(`/api/questions/${draft.id}`), 409);
 
   const raced = await Promise.all(
     ["C", "D"].map((letter) =>

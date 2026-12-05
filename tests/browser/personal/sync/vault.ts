@@ -16,8 +16,7 @@ export function testVault() {
   return async function handle(context: BrowserContext) {
     await context.route(
       (url) =>
-        url.pathname.startsWith("/api/cofres") ||
-        url.pathname.startsWith("/api/sincronizacao"),
+        url.pathname.startsWith("/api/vaults") || url.pathname.startsWith("/api/sync"),
       async (route) => {
         const request = route.request();
         const url = new URL(request.url());
@@ -26,7 +25,7 @@ export function testVault() {
           device?: Device;
           records?: Wire[];
         } | null;
-        if (url.pathname === "/api/cofres" && body?.device && body.vaultId) {
+        if (url.pathname === "/api/vaults" && body?.device && body.vaultId) {
           vaultId = body.vaultId;
           devices.push(body.device);
           await route.fulfill({
@@ -36,23 +35,23 @@ export function testVault() {
           return;
         }
 
-        expect(url.searchParams.get("cofreId")).toBe(vaultId);
+        expect(url.searchParams.get("vaultId")).toBe(vaultId);
         expect(request.headers().authorization).toMatch(/^Bearer [\w-]{43}$/);
 
         switch (url.pathname) {
-          case "/api/cofres/meu":
+          case "/api/vaults/me":
             await route.fulfill({
               json: { vaultId, devices, lastSyncAt: null, deletedAt: null },
             });
             break;
-          case "/api/cofres/aparelhos":
+          case "/api/vaults/devices":
             expect(body?.vaultId).toBe(vaultId);
             if (body?.device) {
               devices.push(body.device);
             }
             await route.fulfill({ json: { device: body?.device } });
             break;
-          case "/api/sincronizacao/enviar": {
+          case "/api/sync/push": {
             expect(request.postData()).not.toContain("Anotação cifrada");
             expect(body?.records?.[0]?.ciphertext).toMatch(/^[\w-]+$/);
             records.push(...(body?.records ?? []));
@@ -66,10 +65,14 @@ export function testVault() {
             });
             break;
           }
-          default:
+          case "/api/sync/pull":
+            expect(request.method()).toBe("GET");
             await route.fulfill({
               json: { vaultId, nextCursor: null, hasMore: false, records },
             });
+            break;
+          default:
+            await route.abort();
         }
       },
     );

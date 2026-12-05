@@ -29,7 +29,7 @@ export async function error(response: Response, status: number) {
 }
 
 export async function transport(api: Client) {
-  const response = await api("/api/saude");
+  const response = await api("/api/health");
   const health = await json<{ status: string; services: unknown }>(response);
 
   assert.ok(response.headers.get("x-request-id"));
@@ -38,15 +38,16 @@ export async function transport(api: Client) {
   assert.equal(health.status, "ok");
   assert.deepEqual(health.services, { database: "up", storage: "configured" });
 
-  const head = await api("/api/saude", { method: "HEAD" });
+  const head = await api("/api/health", { method: "HEAD" });
   assert.equal(head.status, 200);
   assert.equal(await head.text(), "");
 
-  const wrongMethod = await api("/api/saude", { method: "POST" });
+  const wrongMethod = await api("/api/health", { method: "POST" });
   await error(wrongMethod, 405);
   const allow = wrongMethod.headers.get("allow");
   const allowed = allow?.split(",").map((part) => part.trim());
   assert.ok(allowed?.includes("GET"));
   assert.ok(allowed?.includes("HEAD"));
+  await error(await api("/api/saude"), 404);
   await error(await api("/api/rota-de-teste-inexistente"), 404);
 }
