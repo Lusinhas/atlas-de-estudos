@@ -25,17 +25,24 @@ export async function seed(host: Miniflare) {
   });
   const statements = [
     db
-      .prepare(
-        "INSERT INTO institutions(id,slug,name,short_name,created_at) VALUES(?,?,?,?,?)",
-      )
+      .prepare(`
+        INSERT INTO institutions (id, slug, name, short_name, created_at)
+        VALUES (?, ?, ?, ?, ?)
+      `)
       .bind("banca", "banca-local", "Banca de integração", "BL", timestamp),
     db
-      .prepare("INSERT INTO subjects(id,slug,name,area,created_at) VALUES(?,?,?,?,?)")
+      .prepare(`
+        INSERT INTO subjects (id, slug, name, area, created_at)
+        VALUES (?, ?, ?, ?, ?)
+      `)
       .bind("tema", "matematica", "Matemática", "matematica", timestamp),
     db
-      .prepare(
-        "INSERT INTO courses(id,slug,title,area,description,created_at) VALUES(?,?,?,?,?,?)",
-      )
+      .prepare(`
+        INSERT INTO courses (
+            id, slug, title, area, description, created_at
+        )
+        VALUES (?, ?, ?, ?, ?, ?)
+      `)
       .bind(
         "curso",
         "matematica",
@@ -45,14 +52,19 @@ export async function seed(host: Miniflare) {
         timestamp,
       ),
     db
-      .prepare(
-        "INSERT INTO modules(id,course_id,slug,title,created_at) VALUES(?,?,?,?,?)",
-      )
+      .prepare(`
+        INSERT INTO modules (id, course_id, slug, title, created_at)
+        VALUES (?, ?, ?, ?, ?)
+      `)
       .bind("unidade", "curso", "medidas", "Medidas e escalas", timestamp),
     db
-      .prepare(
-        "INSERT INTO lessons(id,module_id,slug,title,content,reading_minutes,published_at,created_at) VALUES(?,?,?,?,?,?,?,?)",
-      )
+      .prepare(`
+        INSERT INTO lessons (
+            id, module_id, slug, title, content, reading_minutes,
+            published_at, created_at
+        )
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+      `)
       .bind(
         lesson,
         "unidade",
@@ -64,12 +76,19 @@ export async function seed(host: Miniflare) {
         timestamp,
       ),
     db
-      .prepare("INSERT INTO course_lessons(course_id,lesson_id,position) VALUES(?,?,?)")
+      .prepare(`
+        INSERT INTO course_lessons (course_id, lesson_id, position)
+        VALUES (?, ?, ?)
+      `)
       .bind("curso", lesson, 1),
     db
-      .prepare(
-        "INSERT INTO exams(id,institution_id,year,title,question_count,metadata,created_at) VALUES(?,?,?,?,?,?,?)",
-      )
+      .prepare(`
+        INSERT INTO exams (
+            id, institution_id, year, title, question_count, metadata,
+            created_at
+        )
+        VALUES (?, ?, ?, ?, ?, ?, ?)
+      `)
       .bind(
         exam,
         "banca",
@@ -83,9 +102,13 @@ export async function seed(host: Miniflare) {
         timestamp,
       ),
     db
-      .prepare(
-        "INSERT INTO questions(id,exam_id,number,subject_id,statement,statement_text,answer,metadata,created_at) VALUES(?,?,?,?,?,?,?,?,?)",
-      )
+      .prepare(`
+        INSERT INTO questions (
+            id, exam_id, number, subject_id, statement, statement_text,
+            answer, metadata, created_at
+        )
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+      `)
       .bind(
         question,
         exam,
@@ -98,14 +121,20 @@ export async function seed(host: Miniflare) {
         timestamp,
       ),
     db
-      .prepare(
-        "INSERT INTO question_choices(id,question_id,letter,content,position) VALUES(?,?,?,?,?)",
-      )
+      .prepare(`
+        INSERT INTO question_choices (
+            id, question_id, letter, content, position
+        )
+        VALUES (?, ?, ?, ?, ?)
+      `)
       .bind("opcao-a", question, "A", blocks("Um"), 0),
     db
-      .prepare(
-        "INSERT INTO question_choices(id,question_id,letter,content,position) VALUES(?,?,?,?,?)",
-      )
+      .prepare(`
+        INSERT INTO question_choices (
+            id, question_id, letter, content, position
+        )
+        VALUES (?, ?, ?, ?, ?)
+      `)
       .bind("opcao-b", question, "B", blocks("Dois"), 1),
   ];
 
@@ -121,8 +150,10 @@ export async function seedEditor(host: Miniflare, password: string) {
     timeCost: 2,
   });
   await db
-    .prepare(`INSERT INTO admin_users(id,username,password_hash,created_at)
-      VALUES(?,?,?,?)`)
+    .prepare(`
+      INSERT INTO admin_users (id, username, password_hash, created_at)
+        VALUES (?, ?, ?, ?)
+    `)
     .bind(crypto.randomUUID(), editor, hash, "2026-01-12T10:00:00Z")
     .run();
 }

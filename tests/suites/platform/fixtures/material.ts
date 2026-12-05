@@ -38,24 +38,51 @@ export async function material(host: Miniflare, date: string, lesson: string) {
 function writing(db: Database, date: string) {
   return [
     db
-      .prepare(`INSERT INTO assets(id,key,bucket,mime,bytes,alt,source_path,created_at)
-      VALUES('escala',?,'media','image/svg+xml',?,'Escala','importacao/escala.svg',?)`)
+      .prepare(`
+        INSERT INTO assets (
+            id, key, bucket, mime, bytes, alt, source_path, created_at
+        )
+        VALUES (
+            'escala', ?, 'media', 'image/svg+xml', ?, 'Escala',
+            'importacao/escala.svg', ?
+        )
+      `)
       .bind(figure, drawing.length, date),
     db
-      .prepare(`INSERT INTO essay_prompts(
-      id,slug,institution_id,year,title,theme,context,metadata,created_at)
-      VALUES('espaco','espaco','banca',2026,'Escalas do espaço público',
-      'Mobilidade',?,'{"transcription":{"status":"verified"}}',?)`)
+      .prepare(`
+        INSERT INTO essay_prompts (
+            id, slug, institution_id, year, title, theme, context,
+            metadata, created_at
+        )
+        VALUES (
+            'espaco', 'espaco', 'banca', 2026,
+            'Escalas do espaço público', 'Mobilidade', ?,
+            '{"transcription":{"status":"verified"}}', ?
+        )
+      `)
       .bind(JSON.stringify(context), date),
     db
-      .prepare(`INSERT INTO essay_models(
-      id,slug,prompt_id,board,year,title,theme,content,comments,created_at)
-      VALUES('trajeto','trajeto','espaco','BL',2026,'Um trajeto a pé','Mobilidade',
-      ?,'[]',?)`)
+      .prepare(`
+        INSERT INTO essay_models (
+            id, slug, prompt_id, board, year, title, theme, content,
+            comments, created_at
+        )
+        VALUES (
+            'trajeto', 'trajeto', 'espaco', 'BL', 2026,
+            'Um trajeto a pé', 'Mobilidade', ?, '[]', ?
+        )
+      `)
       .bind(JSON.stringify(text), date),
     db
-      .prepare(`INSERT INTO essay_repertoires(id,slug,name,idea,uses,created_at)
-      VALUES('mapas','mapas','Mapas de percurso','Comparar distâncias','[]',?)`)
+      .prepare(`
+        INSERT INTO essay_repertoires (
+            id, slug, name, idea, uses, created_at
+        )
+        VALUES (
+            'mapas', 'mapas', 'Mapas de percurso', 'Comparar distâncias',
+            '[]', ?
+        )
+      `)
       .bind(date),
   ];
 }
@@ -63,19 +90,32 @@ function writing(db: Database, date: string) {
 function training(db: Database, date: string, lesson: string) {
   return [
     db
-      .prepare(`INSERT INTO training_tracks(id,slug,title,created_at)
-      VALUES('trilha','matematica','Matemática',?)`)
+      .prepare(`
+        INSERT INTO training_tracks (id, slug, title, created_at)
+        VALUES ('trilha', 'matematica', 'Matemática', ?)
+      `)
       .bind(date),
     db
-      .prepare(`INSERT INTO training_stages(id,track_id,slug,title,created_at)
-      VALUES('medicao','trilha','medicao','Medição',?)`)
+      .prepare(`
+        INSERT INTO training_stages (
+            id, track_id, slug, title, created_at
+        )
+        VALUES ('medicao', 'trilha', 'medicao', 'Medição', ?)
+      `)
       .bind(date),
     db
-      .prepare(`INSERT INTO training_items(id,stage_id,kind,lesson_id,created_at)
-      VALUES('item','medicao','lesson',?,?)`)
+      .prepare(`
+        INSERT INTO training_items (
+            id, stage_id, kind, lesson_id, created_at
+        )
+        VALUES ('item', 'medicao', 'lesson', ?, ?)
+      `)
       .bind(lesson, date),
     db
-      .prepare("INSERT INTO lesson_studies(source_key,document) VALUES('unidades',?)")
+      .prepare(`
+        INSERT INTO lesson_studies (source_key, document)
+        VALUES ('unidades', ?)
+      `)
       .bind(
         JSON.stringify({
           assessment,
@@ -89,20 +129,35 @@ function training(db: Database, date: string, lesson: string) {
 function strategy(db: Database, date: string) {
   return [
     db
-      .prepare(`INSERT INTO courses(id,slug,title,area,description,created_at)
-      VALUES('estrategia','estrategias-de-prova','Estratégias de prova',
-      'linguagens','Leitura de dados',?)`)
+      .prepare(`
+        INSERT INTO courses (
+            id, slug, title, area, description, created_at
+        )
+        VALUES (
+            'estrategia', 'estrategias-de-prova', 'Estratégias de prova',
+            'linguagens', 'Leitura de dados', ?
+        )
+      `)
       .bind(date),
     db
-      .prepare(`INSERT INTO modules(id,course_id,slug,title,created_at)
-      VALUES('metodo','estrategia','metodo','Método',?)`)
+      .prepare(`
+        INSERT INTO modules (id, course_id, slug, title, created_at)
+        VALUES ('metodo', 'estrategia', 'metodo', 'Método', ?)
+      `)
       .bind(date),
     db
-      .prepare(`INSERT INTO lessons(id,module_id,slug,title,content,published_at,created_at)
-      VALUES('mapa','metodo','mapa','Interpretar um mapa',?,?,?)`)
+      .prepare(`
+        INSERT INTO lessons (
+            id, module_id, slug, title, content, published_at, created_at
+        )
+        VALUES ('mapa', 'metodo', 'mapa', 'Interpretar um mapa', ?, ?, ?)
+      `)
       .bind(JSON.stringify(text), date, date),
     db
-      .prepare("INSERT INTO lesson_studies(source_key,document) VALUES('mapa',?)")
+      .prepare(`
+        INSERT INTO lesson_studies (source_key, document)
+        VALUES ('mapa', ?)
+      `)
       .bind(JSON.stringify({ assessment })),
   ];
 }
