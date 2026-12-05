@@ -47,6 +47,31 @@ test("a sessão editorial exige a senha e protege a gravação", async () => {
     body: JSON.stringify({ hints: ["Comece pela divisão."] }),
   });
   expect(write.status).toBe(403);
+
+  const csrf = (await login.json()).csrfToken;
+  const resource = `/api/admin/questions/${question}`;
+  const snapshot = await request(resource, { headers: { cookie } });
+  const { revision } = await snapshot.json();
+  const updates = ["Use o numerador.", "Trace duas barras."];
+  const attempts = await Promise.all(
+    updates.map((hint) =>
+      request(`${resource}/hints`, {
+        method: "PATCH",
+        headers: {
+          cookie,
+          origin: server.origin,
+          "content-type": "application/json",
+          "x-csrf-token": csrf,
+        },
+        body: JSON.stringify({ revision, hints: [hint] }),
+      }),
+    ),
+  );
+  expect(attempts.map((response) => response.status).sort()).toEqual([200, 409]);
+
+  const publicQuestion = await request(`/api/questions/${question}`);
+  const accepted = attempts.findIndex((response) => response.ok);
+  expect((await publicQuestion.json()).hints).toEqual([updates[accepted]]);
 });
 
 test("o Worker entrega a imagem da disciplina com o tipo correto", async () => {

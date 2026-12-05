@@ -9,7 +9,7 @@ export const screens = {
   estrategias: "/treinos/estrategias",
   estrategia: "/treinos/estrategias/toulmin-garantia-e-limites",
   provas: "/provas",
-  prova: "/provas/1f4d2c0c-8f8a-5ea1-adf4-5dfec272ad92",
+  prova: "/provas/fuvest/2027",
   questoes: "/questoes",
   questao: "/questoes/4332b549-470e-5c12-a5d5-68bbc4d7b7a5",
   redacoes: "/redacoes",
