@@ -163,8 +163,6 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [email.spec.ts](../../tests/suites/features/recovery/email.spec.ts) — Redefine a senha por e-mail, valida a leitura dos fatores e as proteções do cookie persistente por HTTPS e encerra a sessão.
       - [factors.spec.ts](../../tests/suites/features/recovery/factors.spec.ts) — Redefine a senha com TOTP e passkey reais e confere a preservação da senha, da sessão e do link quando falta a comprovação.
       - [index.ts](../../tests/suites/features/recovery/index.ts) — Abre o link entregue por e-mail, lê os métodos exigidos e verifica no D1 o estado da conta após cada tentativa.
-      - [mailbox.ts](../../tests/suites/features/recovery/mailbox.ts) — Lê a mensagem da caixa de saída do Miniflare por HTTPS e valida o certificado e a origem do link.
-      - [workers.ts](../../tests/suites/features/recovery/workers.ts) — Prepara os Workers com envio local de e-mail e aguarda a conclusão das requisições HTTPS antes de encerrar o Miniflare.
 
     - **study/**
 
@@ -190,6 +188,9 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [index.ts](../../tests/suites/platform/hosting/index.ts) — Prepara o D1 temporário e o acervo dos testes e fecha a página do navegador antes de liberar os Workers e o disco.
       - [local.ts](../../tests/suites/platform/hosting/local.ts) — Valida origens de loopback para suítes que gravam dados e define o sinal de prontidão aguardado pelo Playwright.
       - [schema.ts](../../tests/suites/platform/hosting/schema.ts) — Aplica os arquivos de migração em ordem pelo binding D1 da fixture e registra cada arquivo no mesmo lote.
+    - **mail/**
+      - [index.ts](../../tests/suites/platform/mail/index.ts) — Liga o envio de e-mail à caixa de saída de uma instância local e aguarda as requisições HTTPS antes de encerrar os Workers.
+      - [inbox.ts](../../tests/suites/platform/mail/inbox.ts) — Lê mensagens novas na caixa local por HTTPS e confere destinatário, rota e origem dos links de cadastro e recuperação.
     - **probe/**
 
       - [index.ts](../../tests/suites/platform/probe/index.ts) — Valida a origem, lê a configuração opcional de autenticação e traduz o resultado da sonda em um código de saída e JSON sem dados da sessão.

@@ -3,6 +3,8 @@ import { convertV4MiniflareOptions, Miniflare } from "@scripts/node_modules/mini
 import { fixture } from "~/platform/hosting";
 import { type Certificate, listener } from "~/platform/tls";
 
+import { Inbox } from "./inbox";
+
 export async function mailSite(certificate: Certificate) {
   const socket = listener(certificate);
 
@@ -12,6 +14,7 @@ export async function mailSite(certificate: Certificate) {
     return {
       origin: socket.origin,
       host: site.host,
+      inbox: new Inbox(certificate.cert, socket.origin),
       async [Symbol.asyncDispose]() {
         try {
           await socket[Symbol.asyncDispose]();

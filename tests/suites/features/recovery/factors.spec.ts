@@ -2,9 +2,9 @@ import { expect, type Page } from "@playwright/test";
 import { enrollPasskey, enrollTotp } from "~/features/identity";
 import { code, passkeys } from "~/features/identity/authenticator";
 import { learner, sessionCookie, signIn } from "~/features/identity/fixture";
+import { mailSite } from "~/platform/mail";
 import { test } from "~/platform/tls";
 import { accountState, openLink, rejectLinkAlone, requestLink } from "./index";
-import { mailSite } from "./workers";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
@@ -30,7 +30,7 @@ for (const scenario of scenarios) {
       const totp = scenario.totp ? await enrollTotp(page, user.password) : undefined;
       await page.context().clearCookies();
       await page.goto(`${site.origin}/?conta=recuperar`);
-      const link = await requestLink(page, site, localCertificate, user.email);
+      const link = await requestLink(page, site, user.email);
       const options = await openLink(page, link);
       expect(options.method).toBe(totp ? "totp" : "passkey");
       await page.getByLabel("Nova senha", { exact: true }).fill(replacement);

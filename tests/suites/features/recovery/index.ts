@@ -1,16 +1,9 @@
 import { expect, type Page } from "@playwright/test";
-import type { Certificate } from "~/platform/tls";
-import { recoveryLink } from "./mailbox";
-import type { mailSite } from "./workers";
+import type { mailSite } from "~/platform/mail";
 
 type Site = Awaited<ReturnType<typeof mailSite>>;
 
-export async function requestLink(
-  page: Page,
-  site: Site,
-  certificate: Certificate,
-  email: string,
-) {
+export async function requestLink(page: Page, site: Site, email: string) {
   await page.getByLabel("E-mail", { exact: true }).fill(email);
   const sent = page.waitForResponse(
     (res) => new URL(res.url()).pathname === "/api/student/password/reset/request",
@@ -19,7 +12,7 @@ export async function requestLink(
   expect((await sent).status()).toBe(202);
   await expect(page.getByRole("status")).toContainText(/se houver uma conta/i);
 
-  return recoveryLink(certificate.cert, site.origin, email);
+  return site.inbox.link(email, "redefinir");
 }
 
 export async function openLink(page: Page, link: URL) {

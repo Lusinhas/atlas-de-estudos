@@ -1,8 +1,8 @@
 import { expect } from "@playwright/test";
 import { learner, sessionCookie } from "~/features/identity/fixture";
+import { mailSite } from "~/platform/mail";
 import { test } from "~/platform/tls";
 import { openLink, requestLink } from "./index";
-import { mailSite } from "./workers";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
@@ -20,7 +20,7 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     await page.goto(origin);
     await page.getByRole("link", { name: "Entrar", exact: true }).click();
     await page.getByRole("link", { name: "Esqueci minha senha" }).click();
-    const link = await requestLink(page, site, localCertificate, email);
+    const link = await requestLink(page, site, email);
     await page.getByRole("link", { name: "Voltar ao início" }).click();
     await expect(page).toHaveURL(`${origin}/`);
 
