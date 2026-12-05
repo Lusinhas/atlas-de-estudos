@@ -1,0 +1,255 @@
+# Estilos do frontend
+
+Para ajustar um componente, comece pela área em que ele aparece. Os índices mostram quais folhas são carregadas juntas. A seção `ui/` reúne a tipografia, a navegação e os controles que as páginas compartilham.
+
+- [Arquivos na raiz](#raiz)
+- [Painel editorial](#editor)
+- [Página inicial](#home)
+- [Caderno e leitor offline](#notebook)
+- [Provas, questões e redação](#practice)
+- [Busca](#search)
+- [Cursos, aulas e treinos](#study)
+- [Componentes compartilhados](#ui)
+
+## Raiz
+
+- [index.ts](../../services/frontend/src/styles/index.ts) — Reúne as folhas do caderno, prática, estudo, interface compartilhada, início, busca e painel editorial para o build do site.
+
+## [editor/](../../services/frontend/src/styles/editor/)
+
+- [index.ts](../../services/frontend/src/styles/editor/index.ts) — Carrega os estilos dos formulários editoriais, do catálogo do painel e da tela de entrada.
+- [catalog.css](../../services/frontend/src/styles/editor/catalog.css) — Ajusta a faixa de título, os divisores de seção e a moldura dos formulários do painel após o login.
+- [editor.css](../../services/frontend/src/styles/editor/editor.css) — Dispõe campos de edição, caixas de seleção, grupos de campos e ações nos formulários editoriais.
+- [login.css](../../services/frontend/src/styles/editor/login.css) — Define a largura do formulário de login, a posição da ilustração e o tamanho dos campos e do botão em cada largura de tela.
+
+## [home/](../../services/frontend/src/styles/home/)
+
+- [index.ts](../../services/frontend/src/styles/home/index.ts) — Une os estilos da abertura ilustrada aos das seções de apresentação da página inicial.
+
+### [home/about/](../../services/frontend/src/styles/home/about/)
+
+- [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega cartões de estudo, apresentação do caderno, ilustração das dúvidas e itens do acordeão do início.
+- [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Posiciona a ilustração das perguntas frequentes e anima a abertura das respostas quando a preferência de movimento permite.
+- [notebook.css](../../services/frontend/src/styles/home/about/notebook.css) — Formata a chamada para o caderno, o botão de acesso e a folha ilustrada que demonstra os registros.
+- [paths.css](../../services/frontend/src/styles/home/about/paths.css) — Distribui os cartões de caminhos de estudo e ajusta as cores, ilustrações e ações de cada cartão.
+- [questions.css](../../services/frontend/src/styles/home/about/questions.css) — Desenha os itens de perguntas frequentes, seus ícones e os controles de abrir e fechar cada resposta.
+
+### [home/landing/](../../services/frontend/src/styles/home/landing/)
+
+- [index.ts](../../services/frontend/src/styles/home/landing/index.ts) — Carrega a grade de boas-vindas, o cartaz, suas animações e os ajustes para telas estreitas.
+- [mobile.css](../../services/frontend/src/styles/home/landing/mobile.css) — Reposiciona o cartaz e redimensiona o título e os botões da abertura conforme a largura disponível.
+- [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Anima a entrada do texto de boas-vindas e o assentamento da ilustração quando o visitante permite movimento.
+- [poster.css](../../services/frontend/src/styles/home/landing/poster.css) — Monta o cartaz do início com moldura, a imagem interna e as duas decorações sobrepostas.
+- [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Compõe a abertura do início com título, trecho em destaque, descrição e linha de ações.
+
+## [notebook/](../../services/frontend/src/styles/notebook/)
+
+- [index.ts](../../services/frontend/src/styles/notebook/index.ts) — Reúne os estilos da página do caderno, dos registros, do leitor offline e da adaptação móvel.
+
+### [notebook/base/](../../services/frontend/src/styles/notebook/base/)
+
+- [index.ts](../../services/frontend/src/styles/notebook/base/index.ts) — Carrega a folha que monta a base visual das páginas do caderno.
+- [forms.css](../../services/frontend/src/styles/notebook/base/forms.css) — Define campos, botões de download e controles expansíveis usados em formulários do caderno.
+- [frame.css](../../services/frontend/src/styles/notebook/base/frame.css) — Organiza caminho de navegação, barra de ferramentas, colunas e seções da biblioteca para download.
+- [style.css](../../services/frontend/src/styles/notebook/base/style.css) — Importa a moldura e os controles do caderno e ajusta os painéis de aparelhos, revisão e downloads.
+
+### [notebook/mobile/](../../services/frontend/src/styles/notebook/mobile/)
+
+- [index.ts](../../services/frontend/src/styles/notebook/mobile/index.ts) — Acrescenta as adaptações das colunas, da barra de ferramentas e dos controles móveis do caderno.
+- [forms.css](../../services/frontend/src/styles/notebook/mobile/forms.css) — Empilha o indicador de estado do caderno e aumenta a área do cabeçalho expansível em telas estreitas.
+- [layout.css](../../services/frontend/src/styles/notebook/mobile/layout.css) — Ajusta a imagem de abertura, os downloads, a lista vazia e as colunas do caderno para tablet e celular.
+
+### [notebook/reader/](../../services/frontend/src/styles/notebook/reader/)
+
+- [index.ts](../../services/frontend/src/styles/notebook/reader/index.ts) — Carrega a página de leitura offline e os estilos do texto, dos exercícios e do material de apoio.
+- [content.css](../../services/frontend/src/styles/notebook/reader/content.css) — Define o fluxo de parágrafos, tabelas, figuras e definições do material aberto no leitor sem rede.
+- [exercise.css](../../services/frontend/src/styles/notebook/reader/exercise.css) — Organiza alternativas, campos de resposta e o botão desativado dos exercícios no leitor offline.
+- [page.css](../../services/frontend/src/styles/notebook/reader/page.css) — Desenha a barra superior, a página de papel, os títulos e a coluna de leitura do material baixado.
+- [support.css](../../services/frontend/src/styles/notebook/reader/support.css) — Distingue o material de apoio expansível, os blocos citados e a atribuição de fontes no leitor offline.
+
+### [notebook/records/](../../services/frontend/src/styles/notebook/records/)
+
+- [index.ts](../../services/frontend/src/styles/notebook/records/index.ts) — Carrega a apresentação do caderno vazio, a lista de registros e a confirmação de exclusão.
+- [empty.css](../../services/frontend/src/styles/notebook/records/empty.css) — Compõe o estado vazio do caderno com ilustração, explicação e ações e reorganiza esses elementos no celular.
+- [list.css](../../services/frontend/src/styles/notebook/records/list.css) — Distribui os filtros e os cartões de registros do caderno, com ações e metadados adaptados a telas estreitas.
+- [removal.css](../../services/frontend/src/styles/notebook/records/removal.css) — Estiliza o diálogo de confirmação de exclusão, o fundo sobreposto e sua animação de abertura.
+
+## [practice/](../../services/frontend/src/styles/practice/)
+
+- [index.ts](../../services/frontend/src/styles/practice/index.ts) — Encaminha o carregamento dos estilos de provas, questões, simulados e redação para a entrada de CSS de prática.
+
+### [practice/base/](../../services/frontend/src/styles/practice/base/)
+
+- [index.ts](../../services/frontend/src/styles/practice/base/index.ts) — Agrupa a moldura das páginas de prática, os banners, as linhas de catálogo e o indicador de dificuldade.
+- [badge.css](../../services/frontend/src/styles/practice/base/badge.css) — Representa a dificuldade da questão por cores e barras de alturas diferentes.
+- [banner.css](../../services/frontend/src/styles/practice/base/banner.css) — Compõe a faixa de abertura das páginas de prática com título, descrição e painel ilustrado.
+- [frame.css](../../services/frontend/src/styles/practice/base/frame.css) — Define a largura das páginas de prática, os divisores de seção, a moldura dos cartões e o alinhamento das ações.
+- [lists.css](../../services/frontend/src/styles/practice/base/lists.css) — Alinha título, metadados, trecho e botão em cada linha de resultado de provas, questões e redações.
+
+### [practice/controls/](../../services/frontend/src/styles/practice/controls/)
+
+- [index.ts](../../services/frontend/src/styles/practice/controls/index.ts) — Agrupa os botões e paginadores, os campos de formulário, os filtros de questões e a seleção de bancas.
+- [boards.css](../../services/frontend/src/styles/practice/controls/boards.css) — Organiza os seletores de instituição do arquivo de provas e destaca a banca selecionada.
+- [buttons.css](../../services/frontend/src/styles/practice/controls/buttons.css) — Estiliza as ações principais, os botões desativados e os controles de página das listagens de prática.
+- [filters.css](../../services/frontend/src/styles/practice/controls/filters.css) — Monta a grade dos filtros de questões e diferencia o estado aberto ou fechado dos grupos expansíveis.
+- [forms.css](../../services/frontend/src/styles/practice/controls/forms.css) — Distribui campos de busca e seleção e define dimensões, bordas e tipografia dos controles de formulário.
+
+### [practice/desktop/](../../services/frontend/src/styles/practice/desktop/)
+
+- [index.ts](../../services/frontend/src/styles/practice/desktop/index.ts) — Reúne os ajustes para desktop dos formulários de prática, das abas da oficina e do arquivo de provas.
+- [archive.css](../../services/frontend/src/styles/practice/desktop/archive.css) — Dispõe o painel com a identificação das bancas e a lista de instituições lado a lado em telas largas.
+- [frame.css](../../services/frontend/src/styles/practice/desktop/frame.css) — Dimensiona a arte dos banners e as colunas de busca, seleção e filtros de prática no desktop.
+- [writing.css](../../services/frontend/src/styles/practice/desktop/writing.css) — Dimensiona as abas da oficina no desktop e destaca a seção atual por fundo, borda e sombra.
+
+### [practice/document/](../../services/frontend/src/styles/practice/document/)
+
+- [index.ts](../../services/frontend/src/styles/practice/document/index.ts) — Carrega a apresentação dos documentos de apoio ao enunciado.
+- [context.css](../../services/frontend/src/styles/practice/document/context.css) — Desenha o material de apoio da questão, o controle de abertura e as citações do enunciado.
+
+### [practice/entry/](../../services/frontend/src/styles/practice/entry/)
+
+- [index.ts](../../services/frontend/src/styles/practice/entry/index.ts) — Importa a folha que ordena a aplicação de todos os estilos de prática.
+- [style.css](../../services/frontend/src/styles/practice/entry/style.css) — Define a ordem dos estilos de páginas, controles, documentos, respostas e ajustes de tela nas áreas de prática.
+
+### [practice/material/](../../services/frontend/src/styles/practice/material/)
+
+- [index.ts](../../services/frontend/src/styles/practice/material/index.ts) — Agrupa os estilos da atividade de redação, do rascunho e dos cartões e exemplos de repertório.
+- [activity.css](../../services/frontend/src/styles/practice/material/activity.css) — Formata os títulos, os parágrafos e os passos numerados da atividade da oficina de redação.
+- [draft.css](../../services/frontend/src/styles/practice/material/draft.css) — Organiza o rascunho de redação, posiciona o botão de salvar e oculta a área de estado quando não há mensagem.
+- [examples.css](../../services/frontend/src/styles/practice/material/examples.css) — Apresenta os exemplos de uso de um repertório, os limites da referência e a ação de consultar a fonte.
+- [reference.css](../../services/frontend/src/styles/practice/material/reference.css) — Desenha os cartões expansíveis de repertório e indica a abertura com a rotação da seta.
+
+### [practice/mobile/](../../services/frontend/src/styles/practice/mobile/)
+
+- [index.ts](../../services/frontend/src/styles/practice/mobile/index.ts) — Carrega as adaptações de banners, formulários, listas e leitores de prática para celular.
+- [banner.css](../../services/frontend/src/styles/practice/mobile/banner.css) — Empilha a ilustração e o texto dos banners de prática e compacta as abas de redação em telas estreitas.
+- [catalog.css](../../services/frontend/src/styles/practice/mobile/catalog.css) — Empilha campos e resultados do catálogo e transforma as colunas de questões e modelos em uma coluna.
+- [reader.css](../../services/frontend/src/styles/practice/mobile/reader.css) — Redimensiona o cabeçalho da questão, alternativas e legendas e limita as linhas da prévia nos cartões.
+
+### [practice/question/](../../services/frontend/src/styles/practice/question/)
+
+- [index.ts](../../services/frontend/src/styles/practice/question/index.ts) — Agrupa a identidade da questão, o painel de resolução, a coluna auxiliar e as opções de resposta.
+- [choices.css](../../services/frontend/src/styles/practice/question/choices.css) — Desenha as alternativas de resposta, as assertivas de somatória e o destaque da opção marcada.
+- [identity.css](../../services/frontend/src/styles/practice/question/identity.css) — Apresenta o número da questão, a banca, o ano, a fase e a linha de metadados no cabeçalho.
+- [reader.css](../../services/frontend/src/styles/practice/question/reader.css) — Posiciona o painel de resolução e formata o título com lápis, o enunciado, as citações e as legendas de figura.
+- [sidebar.css](../../services/frontend/src/styles/practice/question/sidebar.css) — Distribui as anotações, o acesso ao caderno da prova e os estados dos botões na coluna auxiliar.
+
+### [practice/response/](../../services/frontend/src/styles/practice/response/)
+
+- [index.ts](../../services/frontend/src/styles/practice/response/index.ts) — Carrega os estados de resposta, a correção, a explicação do gabarito e o controle de revelar a resolução.
+- [controls.css](../../services/frontend/src/styles/practice/response/controls.css) — Organiza o registro do motivo do erro, a configuração de simulado e os controles de resposta em foco ou selecionados.
+- [explanation.css](../../services/frontend/src/styles/practice/response/explanation.css) — Apresenta o gabarito, o texto da explicação e o rodapé com acesso à fonte da resolução.
+- [grade.css](../../services/frontend/src/styles/practice/response/grade.css) — Distingue acerto e erro no resultado da correção e dá destaque ao resumo das escolhas.
+- [solution.css](../../services/frontend/src/styles/practice/response/solution.css) — Desenha o cabeçalho expansível de resolução e seu botão de abrir ou recolher, inclusive a versão compacta.
+
+### [practice/writing/](../../services/frontend/src/styles/practice/writing/)
+
+- [index.ts](../../services/frontend/src/styles/practice/writing/index.ts) — Reúne os estilos da navegação da oficina, da proposta, dos blocos de leitura e do modelo comentado.
+- [essay.css](../../services/frontend/src/styles/practice/writing/essay.css) — Diagrama os textos de apoio da proposta, as citações e os créditos das figuras junto ao cabeçalho de redação.
+- [model.css](../../services/frontend/src/styles/practice/writing/model.css) — Dispõe o texto do modelo de redação e a coluna de comentários numerados e fontes.
+- [reading.css](../../services/frontend/src/styles/practice/writing/reading.css) — Formata o conteúdo de leitura usado na prática, incluindo citações, figuras com legenda e subitens.
+- [sections.css](../../services/frontend/src/styles/practice/writing/sections.css) — Desenha a navegação entre propostas, modelos e repertórios com ícone, contagem e destaque da aba atual.
+
+## [search/](../../services/frontend/src/styles/search/)
+
+- [index.ts](../../services/frontend/src/styles/search/index.ts) — Carrega o campo de busca, o menu de sugestões, os filtros da página e os cartões de resultado.
+- [finder.css](../../services/frontend/src/styles/search/finder.css) — Estiliza a busca do cabeçalho com campo de texto, atalho de teclado, botão e contorno de foco.
+- [page.css](../../services/frontend/src/styles/search/page.css) — Distribui o formulário da página de busca e seus campos e muda o alinhamento dos filtros no celular.
+- [results.css](../../services/frontend/src/styles/search/results.css) — Organiza resultados por grupo e diferencia os cartões de questão, inclusive nos estados de foco e pressão.
+- [suggestions.css](../../services/frontend/src/styles/search/suggestions.css) — Posiciona o menu de sugestões e destaca a opção ativa do teclado e o acesso a todos os resultados.
+
+## [study/](../../services/frontend/src/styles/study/)
+
+- [index.ts](../../services/frontend/src/styles/study/index.ts) — Carrega a base de estudo, os catálogos e o leitor. Aplica depois as folhas de prática, exemplos e exercícios e encerra com a seção de método.
+
+### [study/base/](../../services/frontend/src/styles/study/base/)
+
+- [index.ts](../../services/frontend/src/styles/study/base/index.ts) — Carrega a moldura das páginas de estudo e seus controles compartilhados.
+- [assets.ts](../../services/frontend/src/styles/study/base/assets.ts) — Declara as importações de arquivos CSS para o TypeScript no módulo de estilos de estudo.
+- [controls.css](../../services/frontend/src/styles/study/base/controls.css) — Define botões, cartões acionáveis, foco por teclado e transições dos controles de estudo.
+- [shell.css](../../services/frontend/src/styles/study/base/shell.css) — Monta a página de estudo, o caminho de navegação e os banners de abertura dos cursos e treinos.
+
+### [study/catalog/](../../services/frontend/src/styles/study/catalog/)
+
+- [index.ts](../../services/frontend/src/styles/study/catalog/index.ts) — Carrega grades da biblioteca, etapas do curso, catálogo de treinos e listas de resultados.
+- [course.css](../../services/frontend/src/styles/study/catalog/course.css) — Estiliza o diretório de etapas do curso e indica quais grupos de aulas estão abertos.
+- [library.css](../../services/frontend/src/styles/study/catalog/library.css) — Distribui cartões de áreas e disciplinas e destaca a área da biblioteca selecionada.
+- [results.css](../../services/frontend/src/styles/study/catalog/results.css) — Formata as linhas de aula e estratégia, seus metadados, a ação de abrir e o agrupamento em módulos.
+- [training.css](../../services/frontend/src/styles/study/catalog/training.css) — Desenha os cartões de trilha, o acesso às estratégias e os indicadores de progresso de treino.
+
+### [study/content/](../../services/frontend/src/styles/study/content/)
+
+- [index.ts](../../services/frontend/src/styles/study/content/index.ts) — Carrega a folha de leitura, os materiais expansíveis, os diagramas e os suplementos das aulas.
+- [illustrations.css](../../services/frontend/src/styles/study/content/illustrations.css) — Desenha os diagramas de frações e de divisão polinomial e adapta as ilustrações à impressão e ao celular.
+- [material.css](../../services/frontend/src/styles/study/content/material.css) — Estiliza tabelas, listas de definições e painéis expansíveis de resumo e leitura complementar.
+- [paper.css](../../services/frontend/src/styles/study/content/paper.css) — Define a largura e a hierarquia tipográfica da página de leitura e os níveis de tamanho de texto do leitor.
+- [supplements.css](../../services/frontend/src/styles/study/content/supplements.css) — Organiza fichas de fórmulas e conceitos e separa as equações dentro do material complementar.
+
+### [study/examples/](../../services/frontend/src/styles/study/examples/)
+
+- [index.ts](../../services/frontend/src/styles/study/examples/index.ts) — Reúne o cabeçalho e o conteúdo dos cartões de exemplo e o painel com a solução.
+- [card.css](../../services/frontend/src/styles/study/examples/card.css) — Formata o enunciado, as citações, o acesso à questão e as notas de apoio de um exemplo resolvido.
+- [header.css](../../services/frontend/src/styles/study/examples/header.css) — Alinha título, ícone e ação no cabeçalho dos exemplos, com quebra de linha no celular.
+- [solution.css](../../services/frontend/src/styles/study/examples/solution.css) — Distingue os rótulos da solução aberta e fechada e separa a explicação do enunciado.
+
+### [study/exercises/](../../services/frontend/src/styles/study/exercises/)
+
+- [index.ts](../../services/frontend/src/styles/study/exercises/index.ts) — Carrega o enunciado de exercício, as anotações e a apresentação do retorno após a atividade.
+- [feedback.css](../../services/frontend/src/styles/study/exercises/feedback.css) — Indica a abertura do retorno do exercício e alterna o rótulo e a direção da seta.
+- [notes.css](../../services/frontend/src/styles/study/exercises/notes.css) — Organiza o campo de anotação do exercício, o botão de salvar e o estado desativado.
+- [task.css](../../services/frontend/src/styles/study/exercises/task.css) — Dispõe o título, a identificação e os blocos de enunciado de cada exercício do leitor.
+
+### [study/navigation/](../../services/frontend/src/styles/study/navigation/)
+
+- [index.ts](../../services/frontend/src/styles/study/navigation/index.ts) — Carrega o layout do leitor, a sequência de aulas, as abas de modo e o menu de opções.
+- [frame.css](../../services/frontend/src/styles/study/navigation/frame.css) — Distribui o cabeçalho e as colunas de navegação e leitura e os reorganiza em telas estreitas.
+- [menu.css](../../services/frontend/src/styles/study/navigation/menu.css) — Estiliza as opções de tamanho de texto e os links do sumário do leitor, inclusive no celular.
+- [sequence.css](../../services/frontend/src/styles/study/navigation/sequence.css) — Apresenta as etapas e as aulas na sequência de estudo e distingue o item atual e os grupos expansíveis.
+- [toolbar.css](../../services/frontend/src/styles/study/navigation/toolbar.css) — Posiciona as abas de leitura, exemplos e exercícios e anima o indicador da aba selecionada.
+
+### [study/practice/](../../services/frontend/src/styles/study/practice/)
+
+- [index.ts](../../services/frontend/src/styles/study/practice/index.ts) — Carrega os estilos de aferições, revisão rápida e atividades interativas da aula.
+- [assessment.css](../../services/frontend/src/styles/study/practice/assessment.css) — Estiliza o formulário de aferição da aula, suas alternativas, o botão de ação e o retorno da atividade.
+- [pilots.css](../../services/frontend/src/styles/study/practice/pilots.css) — Compõe campos de entrada, opções, tabelas e controles dos exercícios interativos, incluindo o circuito.
+- [quick.css](../../services/frontend/src/styles/study/practice/quick.css) — Formata o cartão de revisão rápida da aula, os marcos e as ações para continuar os estudos.
+
+## [ui/](../../services/frontend/src/styles/ui/)
+
+- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Reúne os estilos do documento, dos componentes compartilhados, do cabeçalho, do rodapé e de suas interações.
+
+### [ui/components/](../../services/frontend/src/styles/ui/components/)
+
+- [index.ts](../../services/frontend/src/styles/ui/components/index.ts) — Carrega botões e campos, layout de página, adaptações móveis e formatação de conteúdo rico.
+- [content.css](../../services/frontend/src/styles/ui/components/content.css) — Apresenta conteúdo rico com tabelas, fórmulas KaTeX, imagens, citações e rolagem dos blocos largos.
+- [controls.css](../../services/frontend/src/styles/ui/components/controls.css) — Define estados de botões, grupos de ações e o aspecto compartilhado dos campos de formulário.
+- [mobile.css](../../services/frontend/src/styles/ui/components/mobile.css) — Adapta a abertura ilustrada, os painéis e as ações da página indisponível a telas estreitas.
+- [page.css](../../services/frontend/src/styles/ui/components/page.css) — Compõe a navegação por caminho, o banner, os painéis e os estados vazio e de página indisponível.
+
+### [ui/document/](../../services/frontend/src/styles/ui/document/)
+
+- [index.ts](../../services/frontend/src/styles/ui/document/index.ts) — Carrega as fontes, os estilos básicos, os recursos de acessibilidade e as transições de página.
+- [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo ao receber foco e respeita as preferências de movimento e os limites da página.
+- [base.css](../../services/frontend/src/styles/ui/document/base.css) — Define as cores do tema, a tipografia geral, o dimensionamento dos elementos e a largura do conteúdo.
+- [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais Inter normal e itálica e Atlas Incisa com pesos variáveis.
+- [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Define as transições entre páginas e os estados animados de navegação quando o movimento está habilitado.
+
+### [ui/footer/](../../services/frontend/src/styles/ui/footer/)
+
+- [index.ts](../../services/frontend/src/styles/ui/footer/index.ts) — Reúne os estilos da navegação de rodapé, dos créditos e das adaptações para telas menores.
+- [credits.css](../../services/frontend/src/styles/ui/footer/credits.css) — Posiciona a janela de créditos de arte e tipografia e estiliza sua abertura, seus links e o botão de fechar.
+- [footer.css](../../services/frontend/src/styles/ui/footer/footer.css) — Alinha a marca e os links do rodapé e identifica o destino atual e o acesso aos aparelhos.
+- [mobile.css](../../services/frontend/src/styles/ui/footer/mobile.css) — Reorganiza os links e o botão de créditos do rodapé conforme a largura disponível.
+
+### [ui/header/](../../services/frontend/src/styles/ui/header/)
+
+- [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega as duas faixas do cabeçalho, os estados dos links e suas versões móveis e compactas.
+- [brand.css](../../services/frontend/src/styles/ui/header/brand.css) — Alinha a marca, seu subtítulo e a busca global na faixa superior do cabeçalho.
+- [compact.css](../../services/frontend/src/styles/ui/header/compact.css) — Abrevia os controles editoriais e do caderno e reduz o espaço da marca nos menores tamanhos de tela.
+- [links.css](../../services/frontend/src/styles/ui/header/links.css) — Alinha os atalhos de caderno e sincronização e destaca a seção ativa na segunda faixa de navegação.
+- [mobile.css](../../services/frontend/src/styles/ui/header/mobile.css) — Reposiciona busca, marca e atalhos do cabeçalho em tablets e celulares, antes dos ajustes mais compactos.
+
+### [ui/interaction/](../../services/frontend/src/styles/ui/interaction/)
+
+- [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Aplica os estados interativos após a composição das faixas de navegação e do rodapé em `ui/index.ts`.
+- [controls.css](../../services/frontend/src/styles/ui/interaction/controls.css) — Desenha as faces dos controles do cabeçalho e do rodapé nos estados de seleção, passagem do ponteiro e pressão.
