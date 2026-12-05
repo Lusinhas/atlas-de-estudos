@@ -1,7 +1,10 @@
-use crate::platform::database::{text, value};
-use crate::platform::http;
 use serde_json::Value;
 use worker::{D1Database, Response, Result};
+
+use crate::platform::{
+    database::{text, value},
+    http,
+};
 
 pub(in crate::platform::routes) fn output(value: Option<Value>) -> Result<Response> {
     match value {

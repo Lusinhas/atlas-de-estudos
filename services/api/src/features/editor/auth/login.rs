@@ -1,9 +1,9 @@
-use super::issue::issue;
-use crate::platform::http::problem;
-use crate::platform::input;
 use argon2::{Argon2, PasswordHash, PasswordVerifier};
 use serde::Deserialize;
 use worker::{D1Database, Env, Request, Response, Result};
+
+use super::issue::issue;
+use crate::platform::{http::problem, input};
 
 #[derive(Deserialize)]
 struct Credentials {

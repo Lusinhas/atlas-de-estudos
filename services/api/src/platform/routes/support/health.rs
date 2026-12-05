@@ -1,13 +1,13 @@
 use axum::{extract::State, response::Response};
 use serde_json::json;
-use worker::{Env, Response as WorkerResponse, Result};
+use worker::{Env, Response as WorkerResponse, Result, send};
 
 use crate::platform::{
     database::value,
     http::{reply, timestamp},
 };
 
-#[worker::send]
+#[send]
 pub(crate) async fn health(State(env): State<Env>) -> Response {
     reply(inspect(&env).await)
 }

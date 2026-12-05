@@ -1,12 +1,10 @@
-use super::{
-    cookie::cookie,
-    login::{User, denied},
-};
-use crate::platform::input;
 use base64::{Engine, engine::general_purpose::URL_SAFE_NO_PAD};
 use serde_json::json;
-use uuid::Uuid;
 use worker::{D1Database, Env, Error, Request, Response, Result};
+
+use super::cookie::cookie;
+use super::login::{User, denied};
+use crate::platform::input;
 
 const SESSION_AGE: u64 = 8 * 3600;
 
@@ -26,7 +24,7 @@ pub(super) async fn issue(
         "INSERT INTO admin_sessions(id,admin_id,token_hash,csrf_hash,created_at,expires_at,last_used_at)
          SELECT ?,id,?,?,?,?,? FROM admin_users WHERE id=? AND password_hash=? AND disabled=0",
     ).bind(&[
-        Uuid::new_v4().to_string().into(), input::digest(&token).into(),
+        uuid::Uuid::new_v4().to_string().into(), input::digest(&token).into(),
         input::digest(&csrf).into(), start.clone().into(), expiry.clone().into(),
         start.into(), user.id.clone().into(), user.password_hash.unwrap_or_default().into(),
     ])?.run().await?;

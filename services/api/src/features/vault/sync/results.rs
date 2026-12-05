@@ -1,11 +1,15 @@
-use super::{database::Applied, push::Push};
+use std::collections::{HashMap, HashSet};
+
+use serde_json::json;
+use worker::{D1Database, Response, Result};
+
+use super::database::Applied;
+use super::push::Push;
 use crate::features::vault::{
     identity,
     records::{FIELDS, RESPONSE_BYTES, Stored, WEIGHT},
 };
-use serde_json::json;
-use std::collections::{HashMap, HashSet};
-use worker::{D1Database, Response, Result};
+use crate::platform::http;
 
 pub(super) async fn classify(
     db: &D1Database,
@@ -63,7 +67,7 @@ pub(super) async fn classify(
             .collect();
 
         if stored.len() != pending.len() {
-            return crate::platform::http::problem(
+            return http::problem(
                 413,
                 "PAYLOAD_TOO_LARGE",
                 "Divida o lote para conferir todos os conflitos.",

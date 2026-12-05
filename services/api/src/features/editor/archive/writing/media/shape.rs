@@ -1,7 +1,6 @@
-use super::super::super::format::Entries;
-use super::super::database::Rejected;
+use super::super::{super::format::Entries, database::Rejected};
+use crate::features::media;
 use serde_json::{Map, Value};
-use uuid::Uuid;
 
 pub struct Asset<'a> {
     pub key: String,
@@ -31,10 +30,7 @@ pub(super) fn description<'a>(
                 format!("media/{suffix}")
             }
         });
-    if !crate::features::media::valid_key(&key)
-        || key == "midia"
-        || key.starts_with("midia/")
-    {
+    if !media::valid_key(&key) || key == "midia" || key.starts_with("midia/") {
         return Err(Rejected::Invalid);
     }
 
@@ -43,12 +39,12 @@ pub(super) fn description<'a>(
         .get("id")
         .and_then(Value::as_str)
         .map(str::to_owned)
-        .unwrap_or_else(|| Uuid::new_v4().to_string());
+        .unwrap_or_else(|| uuid::Uuid::new_v4().to_string());
     let raw_mime = row
         .get("mime")
         .and_then(Value::as_str)
         .ok_or(Rejected::Invalid)?;
-    let mime = crate::features::media::mime(raw_mime).to_owned();
+    let mime = media::mime(raw_mime).to_owned();
     let bytes = entries.get(path).ok_or(Rejected::Invalid)?.as_slice();
     let size = row
         .get("bytes")

@@ -1,7 +1,10 @@
-use std::collections::BTreeMap;
-use std::io::{self, Read};
+use std::{
+    collections::BTreeMap,
+    io::{self, Read},
+};
 
 use flate2::{Compression, read::GzDecoder, write::GzEncoder};
+use tar::{Archive, Builder, Header};
 
 const LIMIT: u64 = 32 * 1024 * 1024;
 
@@ -14,7 +17,7 @@ pub fn decode(data: &[u8]) -> io::Result<Entries> {
         return Err(io::Error::new(io::ErrorKind::FileTooLarge, "archive size"));
     }
 
-    let mut archive = tar::Archive::new(raw.as_slice());
+    let mut archive = Archive::new(raw.as_slice());
     let mut result = BTreeMap::new();
 
     for entry in archive.entries()? {
@@ -55,7 +58,7 @@ pub fn encode(
         return Err(io::Error::new(io::ErrorKind::FileTooLarge, "archive size"));
     }
 
-    let mut writer = tar::Builder::new(GzEncoder::new(Vec::new(), Compression::fast()));
+    let mut writer = Builder::new(GzEncoder::new(Vec::new(), Compression::fast()));
     append(&mut writer, "manifest.json", manifest)?;
     append(&mut writer, path, data)?;
     for (name, body) in media {
@@ -73,11 +76,11 @@ fn entry_size(bytes: usize) -> usize {
 }
 
 fn append(
-    writer: &mut tar::Builder<GzEncoder<Vec<u8>>>,
+    writer: &mut Builder<GzEncoder<Vec<u8>>>,
     name: &str,
     bytes: &[u8],
 ) -> io::Result<()> {
-    let mut header = tar::Header::new_ustar();
+    let mut header = Header::new_ustar();
     header.set_size(bytes.len() as u64);
     header.set_mode(0o600);
     header.set_path(name)?;

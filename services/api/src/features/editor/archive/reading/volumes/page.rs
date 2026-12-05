@@ -1,13 +1,17 @@
+use std::collections::HashMap;
+
 use worker::{Env, Request, Response, Result};
 
-use super::super::super::format::{Section, projection};
-use super::super::context::{PER_PART, revision};
+use super::super::{
+    super::format::{Section, projection},
+    context::{PER_PART, revision},
+};
 use super::volume::{Row, volume};
-use crate::platform::http::problem;
+use crate::platform::http::{self, problem};
 
 pub async fn part(req: &Request, env: &Env) -> Result<Response> {
     let url = req.url()?;
-    let fields: std::collections::HashMap<_, _> = url.query_pairs().collect();
+    let fields: HashMap<_, _> = url.query_pairs().collect();
     let Some(section) = fields.get("section").and_then(|name| Section::find(name))
     else {
         return invalid();
@@ -51,7 +55,7 @@ pub async fn part(req: &Request, env: &Env) -> Result<Response> {
         section.table, section.key.iter().map(|key| format!("e.{key}")).collect::<Vec<_>>().join(","),
     )).bind(&[(size as f64).into(), (offset as f64).into()])?.all().await?.results::<Row>()?;
     if results.is_empty() {
-        return crate::platform::http::not_found();
+        return http::not_found();
     }
 
     let response = volume(env, section, number, expected, results).await?;

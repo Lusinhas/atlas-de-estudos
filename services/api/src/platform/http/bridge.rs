@@ -4,7 +4,10 @@ use axum::{
     response::Response,
 };
 use percent_encoding::percent_decode_str;
-use worker::{Env, Request as WorkerRequest};
+use worker::{
+    Env, Request as WorkerRequest, Response as WorkerResponse, Result as WorkerResult,
+    send,
+};
 
 use super::{not_found, reply};
 use crate::features::{editor, media, simulation, vault};
@@ -17,7 +20,7 @@ pub(crate) fn valid_parameter(value: &str) -> bool {
             .any(|ch| ch.is_control() || ch == '/' || ch == '\\')
 }
 
-#[worker::send]
+#[send]
 pub(super) async fn access(State(env): State<Env>, mut request: Request) -> Response {
     if request.method() == Method::HEAD
         && !request.uri().path().starts_with("/api/acervo/")
@@ -28,7 +31,7 @@ pub(super) async fn access(State(env): State<Env>, mut request: Request) -> Resp
     reply(dispatch(request, &env).await)
 }
 
-async fn dispatch(request: Request, env: &Env) -> worker::Result<worker::Response> {
+async fn dispatch(request: Request, env: &Env) -> WorkerResult<WorkerResponse> {
     let decoded = request.uri().path().split('/').skip(2).map(|segment| {
         percent_decode_str(segment)
             .decode_utf8()

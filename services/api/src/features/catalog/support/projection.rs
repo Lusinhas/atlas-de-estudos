@@ -1,7 +1,9 @@
-use crate::platform::database::{rows, text};
-use serde_json::Value;
 use std::collections::BTreeSet;
-use worker::{D1Database, Result};
+
+use serde_json::Value;
+use worker::{D1Database, Error as WorkerError, Result, wasm_bindgen::JsValue};
+
+use crate::platform::database::{rows, text};
 
 pub const INSTITUTION: &str =
     "json_object('id',i.id,'slug',i.slug,'name',i.name,'shortName',i.short_name)";
@@ -60,9 +62,9 @@ pub async fn attachments(db: &D1Database, content: &Value) -> Result<Vec<Value>>
     rows(db, &sql, &batches).await
 }
 
-fn encode(keys: &[String]) -> Result<worker::wasm_bindgen::JsValue> {
+fn encode(keys: &[String]) -> Result<JsValue> {
     let serialized = serde_json::to_string(keys)
-        .map_err(|error| worker::Error::RustError(error.to_string()))?;
+        .map_err(|error| WorkerError::RustError(error.to_string()))?;
 
     Ok(text(&serialized))
 }

@@ -1,8 +1,11 @@
-use crate::features::catalog::questions::{exam_summary, in_exam};
-use crate::features::catalog::support::{Filter, Query};
-use crate::platform::database::{one, page, rows, text};
 use serde_json::{Value, json};
 use worker::{D1Database, Result};
+
+use crate::features::catalog::{
+    questions::{exam_summary, in_exam},
+    support::{Filter, Query},
+};
+use crate::platform::database::{one, page, rows, text};
 
 const JOINS: &str = "exams e JOIN institutions i ON i.id=e.institution_id";
 

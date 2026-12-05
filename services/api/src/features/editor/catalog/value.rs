@@ -1,5 +1,6 @@
-use crate::features::media;
 use serde_json::Value;
+
+use crate::features::media;
 
 pub(super) fn decode(mut row: Value, name: &str) -> Value {
     for field in ["statement", "context", "content", "metadata", "choices"] {

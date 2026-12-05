@@ -7,8 +7,7 @@ use super::super::package::SectionRows;
 use super::normalize::{columns, normalize};
 use super::questions::attach;
 use super::statements::statement;
-use crate::features::editor::audit;
-use crate::features::editor::auth::Session;
+use crate::features::editor::{audit, auth::Session};
 use crate::platform::input;
 
 #[derive(Debug)]

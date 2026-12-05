@@ -1,9 +1,10 @@
-use super::shape::{equal, vault_id};
+use std::result::Result as StdResult;
+
 use serde::Deserialize;
 use worker::{Env, Request, Response, Result};
 
-use crate::platform::http::problem;
-use crate::platform::input::digest;
+use super::shape::{equal, vault_id};
+use crate::platform::{http::problem, input::digest};
 
 #[derive(Deserialize)]
 pub struct Vault {
@@ -17,7 +18,7 @@ pub struct Vault {
 pub async fn authenticate(
     req: &Request,
     env: &Env,
-) -> Result<std::result::Result<Vault, Response>> {
+) -> Result<StdResult<Vault, Response>> {
     let query = req.url()?;
     let mut ids = query.query_pairs().filter(|(key, _)| key == "cofreId");
     let id = ids.next().map(|(_, value)| value.into_owned());

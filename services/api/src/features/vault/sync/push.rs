@@ -1,12 +1,12 @@
+use std::collections::HashSet;
+
+use serde::Deserialize;
+use worker::{D1Database, Request, Response, Result};
+
 use super::database::{member, write};
 use super::results::classify;
-use crate::features::vault::identity;
-use crate::features::vault::records::Record;
-use crate::platform::http::problem;
-use crate::platform::input;
-use serde::Deserialize;
-use std::collections::HashSet;
-use worker::{D1Database, Request, Response, Result};
+use crate::features::vault::{identity, records::Record};
+use crate::platform::{http::problem, input};
 
 #[derive(Deserialize)]
 #[serde(rename_all = "camelCase")]

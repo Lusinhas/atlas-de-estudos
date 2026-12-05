@@ -1,10 +1,11 @@
-use super::selection::{PROTECTED, REVIEWABLE};
-use crate::features::catalog::assessment::ELIGIBLE;
-use crate::features::catalog::support::PUBLISHED;
-use crate::features::catalog::{lessons, questions};
-use crate::platform::database::{rows, text};
 use serde_json::{Value, json};
 use worker::{D1Database, Result};
+
+use super::selection::{PROTECTED, REVIEWABLE};
+use crate::features::catalog::{
+    assessment::ELIGIBLE, lessons, questions, support::PUBLISHED,
+};
+use crate::platform::database::{rows, text};
 
 async fn packets(db: &D1Database, id: Option<&str>) -> Result<Vec<Value>> {
     let scope = if id.is_some() { " AND l.id=?" } else { "" };

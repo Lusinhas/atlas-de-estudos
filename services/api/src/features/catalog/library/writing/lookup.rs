@@ -1,9 +1,10 @@
-use super::{catalog::hits, projection::Kind};
-use crate::features::catalog::support::Query;
-use crate::features::catalog::support::projection::attachments;
-use crate::platform::database::{one, text, value};
 use serde_json::{Value, json};
 use worker::{D1Database, Result};
+
+use super::catalog::hits;
+use super::projection::Kind;
+use crate::features::catalog::support::{Query, projection::attachments};
+use crate::platform::database::{one, text, value};
 
 pub async fn detail(db: &D1Database, kind: Kind, id: &str) -> Result<Option<Value>> {
     let sql = format!(

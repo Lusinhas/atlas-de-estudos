@@ -1,5 +1,6 @@
-use crate::features::simulation::valid_submission;
 use serde_json::json;
+
+use crate::features::simulation::valid_submission;
 
 #[test]
 fn omissions_are_valid_but_duplicate_question_ids_are_rejected() {

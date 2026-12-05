@@ -1,9 +1,9 @@
+use serde_json::{Value, json};
+use worker::{D1Database, Result};
+
 use super::selection::{PROTECTED, REVIEWABLE};
 use crate::features::catalog::assessment::ELIGIBLE;
 use crate::platform::database::{rows, text};
-use serde_json::Value;
-use serde_json::json;
-use worker::{D1Database, Result};
 
 pub async fn reviews(db: &D1Database, id: Option<&str>) -> Result<Value> {
     let scope = if id.is_some() { "WHERE q.id=?" } else { "" };

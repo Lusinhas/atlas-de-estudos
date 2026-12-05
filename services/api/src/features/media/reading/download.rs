@@ -1,3 +1,5 @@
+use std::result::Result as StdResult;
+
 use serde::Deserialize;
 use worker::{Conditional, Env, Method, Range, Request, Response, Result};
 
@@ -59,7 +61,7 @@ pub async fn download(req: Request, env: &Env, route: &[&str]) -> Result<Respons
         etag_matches: Some(head.etag()),
         ..Conditional::default()
     });
-    let bounds = range.and_then(std::result::Result::ok);
+    let bounds = range.and_then(StdResult::ok);
     if let Some((offset, end)) = bounds {
         read = read.range(Range::OffsetWithLength {
             offset,

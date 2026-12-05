@@ -1,5 +1,5 @@
 use sha2::{Digest, Sha256};
-use worker::{Env, Request, Result, js_sys::Date, wasm_bindgen::JsValue};
+use worker::{D1Result, Env, Request, Result, js_sys::Date, wasm_bindgen::JsValue};
 
 pub fn same_origin(req: &Request, env: &Env) -> Result<bool> {
     let own = req.url()?.origin().ascii_serialization();
@@ -22,7 +22,7 @@ pub fn instant(at: u64) -> String {
         .into()
 }
 
-pub fn changes(result: &worker::D1Result) -> Result<usize> {
+pub fn changes(result: &D1Result) -> Result<usize> {
     Ok(result
         .meta()?
         .and_then(|value| value.changes)

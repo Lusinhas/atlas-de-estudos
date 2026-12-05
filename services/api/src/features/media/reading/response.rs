@@ -1,5 +1,7 @@
 use worker::{Headers, Object, Response, Result, js_sys::Date};
 
+use crate::features::media;
+
 type Bounds = (u64, u64);
 
 pub fn last_modified(record: &Object) -> String {
@@ -12,7 +14,7 @@ pub fn send(
     status: u16,
     range: Option<Bounds>,
 ) -> Result<Response> {
-    let mime = crate::features::media::mime(kind);
+    let mime = media::mime(kind);
     let headers = Headers::new();
     for (name, value) in [
         ("Content-Type", mime),

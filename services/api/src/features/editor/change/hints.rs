@@ -1,12 +1,13 @@
-use super::audit::{audit, invalid, text};
-use crate::features::editor::auth::Session;
-use crate::features::editor::catalog;
-use crate::platform::http::problem;
-use crate::platform::input;
 use serde::Deserialize;
+use serde_json::{Value, json};
 use worker::{Env, Request, Response, Result};
 
-use serde_json::{Value, json};
+use super::audit::{audit, invalid, text};
+use crate::features::editor::{auth::Session, catalog};
+use crate::platform::{
+    http::{self, problem},
+    input,
+};
 
 #[derive(Deserialize)]
 struct Hints {
@@ -66,7 +67,7 @@ pub async fn hints(
         .await?
         .is_none()
     {
-        return crate::platform::http::not_found();
+        return http::not_found();
     }
 
     problem(409, "CONFLICT", "Não foi possível atualizar as pistas.")

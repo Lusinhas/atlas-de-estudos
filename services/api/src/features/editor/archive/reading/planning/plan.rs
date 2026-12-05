@@ -1,9 +1,11 @@
 use serde_json::{Map, Value, json};
 use worker::{Env, Request, Response, Result};
 
-use super::super::super::format::{SECTIONS, Section, volume_size};
-use super::super::context::revision;
-use super::super::volumes::manifest;
+use super::super::{
+    super::format::{SECTIONS, Section, volume_size},
+    context::revision,
+    volumes::manifest,
+};
 use super::measure::{Group, measure, page_size};
 use crate::platform::http::problem;
 

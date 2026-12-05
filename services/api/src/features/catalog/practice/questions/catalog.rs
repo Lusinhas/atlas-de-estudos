@@ -1,9 +1,12 @@
-use super::projection::{JOINS, summary};
-use crate::features::catalog::directory::question_facets;
-use crate::features::catalog::support::{Filter, Query};
-use crate::platform::database::{int, page, rows};
 use serde_json::{Value, json};
 use worker::{D1Database, Result};
+
+use super::projection::{JOINS, summary};
+use crate::features::catalog::{
+    directory::question_facets,
+    support::{Filter, Query},
+};
+use crate::platform::database::{int, page, rows};
 
 fn selection(query: &Query) -> Filter {
     let mut filter = Filter::default();

@@ -1,8 +1,10 @@
-use super::{grading::Answer, instrument::Item};
-use crate::platform::http;
 use serde_json::json;
 use sha2::{Digest, Sha256};
 use worker::{Response, Result};
+
+use super::grading::Answer;
+use super::instrument::Item;
+use crate::platform::http;
 
 pub(super) fn version(id: &str, items: &[Item]) -> String {
     let items: Vec<_> = items

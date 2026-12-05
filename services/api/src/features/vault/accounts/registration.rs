@@ -1,9 +1,9 @@
-use crate::features::vault::identity::{self, Device, Vault};
-use crate::platform::http::problem;
-use crate::platform::input;
 use serde::Deserialize;
-use serde_json::json;
-use worker::{Env, Request, Response, Result};
+use serde_json::{Value, json};
+use worker::{Env, Request, Response, Result, wasm_bindgen::JsValue};
+
+use crate::features::vault::identity::{self, Device, Vault};
+use crate::platform::{http::problem, input};
 
 #[derive(Deserialize)]
 #[serde(rename_all = "camelCase")]
@@ -40,11 +40,11 @@ pub async fn create(mut req: Request, env: &Env) -> Result<Response> {
          ON CONFLICT(vault_id,device_id) DO NOTHING",
     ).bind(&[
         body.vault_id.clone().into(), body.device.id.into(), body.device.name.into(),
-        body.device.platform.map(worker::wasm_bindgen::JsValue::from).unwrap_or(worker::wasm_bindgen::JsValue::NULL), now.into(),
+        body.device.platform.map(JsValue::from).unwrap_or(JsValue::NULL), now.into(),
     ])?;
     let result = db.batch(vec![insert, link]).await?;
     let created = match result.first() {
-        Some(result) => !result.results::<serde_json::Value>()?.is_empty(),
+        Some(result) => !result.results::<Value>()?.is_empty(),
         None => false,
     };
 

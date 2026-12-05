@@ -1,3 +1,5 @@
+use serde_json::Value;
+
 use super::Query;
 use crate::platform::database::{Params, text};
 
@@ -34,7 +36,7 @@ impl Filter {
         let values = query.list(key);
 
         if !values.is_empty() {
-            let argument = serde_json::Value::from(values).to_string();
+            let argument = Value::from(values).to_string();
             self.equal(
                 format!("{column} IN (SELECT value FROM json_each(?))"),
                 &argument,

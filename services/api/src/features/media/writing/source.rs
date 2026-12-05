@@ -1,15 +1,14 @@
+use std::result::Result as StdResult;
+
 use sha2::{Digest, Sha256};
 use worker::{FormEntry, Request, Response, Result};
 
 use crate::features::media::{mime, valid_key};
-use crate::platform::http::problem;
-use crate::platform::input;
+use crate::platform::{http::problem, input};
 
 type File = (String, String, Vec<u8>, Vec<u8>);
 
-pub(super) async fn read(
-    req: &mut Request,
-) -> Result<std::result::Result<File, Response>> {
+pub(super) async fn read(req: &mut Request) -> Result<StdResult<File, Response>> {
     let form = match input::form(req, 8 * 1024 * 1024).await? {
         Ok(form) => form,
         Err(response) => return Ok(Err(response)),

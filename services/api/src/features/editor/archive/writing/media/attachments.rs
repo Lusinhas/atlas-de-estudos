@@ -3,9 +3,7 @@ use std::collections::HashSet;
 use serde_json::Value;
 use worker::{Env, Error};
 
-use super::super::super::format::Entries;
-use super::super::database::Rejected;
-use super::super::package::SectionRows;
+use super::super::{super::format::Entries, database::Rejected, package::SectionRows};
 use super::existing::{Current, existing};
 use super::shape::description;
 use super::storage::put;

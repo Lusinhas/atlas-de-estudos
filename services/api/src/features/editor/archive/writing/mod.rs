@@ -1,14 +1,16 @@
-mod database;
-mod media;
-mod package;
+use std::io::ErrorKind;
 
 use serde_json::json;
 use worker::{Env, FormEntry, Request, Response, Result};
 
+use self::database::Rejected;
 use super::format::decode;
 use crate::features::editor::auth::Session;
-use crate::platform::http::problem;
-use crate::platform::input;
+use crate::platform::{http::problem, input};
+
+mod database;
+mod media;
+mod package;
 
 pub async fn import(
     mut req: Request,
@@ -25,7 +27,7 @@ pub async fn import(
     let bytes = file.bytes().await?;
     let entries = match decode(&bytes) {
         Ok(entries) => entries,
-        Err(error) if error.kind() == std::io::ErrorKind::FileTooLarge => {
+        Err(error) if error.kind() == ErrorKind::FileTooLarge => {
             return problem(
                 413,
                 "PAYLOAD_TOO_LARGE",
@@ -48,9 +50,7 @@ pub async fn import(
     }
 }
 
-fn rejection(error: database::Rejected) -> Result<Response> {
-    use database::Rejected;
-
+fn rejection(error: Rejected) -> Result<Response> {
     match error {
         Rejected::Invalid => {
             problem(400, "INVALID_INPUT", "O volume contém registros inválidos.")

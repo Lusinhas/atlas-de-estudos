@@ -1,9 +1,10 @@
-use super::instrument::load;
-use super::result::{grade, version};
-use crate::platform::http;
 use serde::Deserialize;
 use serde_json::json;
 use worker::{D1Database, Method, Request, Response, Result};
+
+use super::instrument::load;
+use super::result::{grade, version};
+use crate::platform::{http, input};
 
 const MAX_BODY: usize = 4096;
 
@@ -43,12 +44,10 @@ pub async fn route(
             &json!({"lessonId":id,"version":version,"items":public}),
         );
     }
-    let submission =
-        match crate::platform::input::json::<Submission>(&mut request, MAX_BODY).await?
-        {
-            Ok(value) => value,
-            Err(response) => return Ok(response),
-        };
+    let submission = match input::json::<Submission>(&mut request, MAX_BODY).await? {
+        Ok(value) => value,
+        Err(response) => return Ok(response),
+    };
     if submission.version != version {
         return changed();
     }

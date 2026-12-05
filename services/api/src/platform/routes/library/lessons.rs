@@ -1,7 +1,7 @@
 use axum::Router;
 use worker::{Env, Response};
 
-use super::super::support::output;
+use super::super::support::{output, read};
 use crate::features::catalog::lessons;
 
 pub(super) fn router() -> Router<Env> {
@@ -10,8 +10,8 @@ pub(super) fn router() -> Router<Env> {
         .merge(records("estrategias", true))
         .route(
             "/api/cursos/{slug}",
-            read!(db, _query, _page, _size, [slug], {
-                output(lessons::outline(&db, slug).await?)
+            read(move |(db, _query, _page, _size), [slug]| async move {
+                output(lessons::outline(&db, &slug).await?)
             }),
         )
 }
@@ -20,7 +20,7 @@ fn records(resource: &str, strategies: bool) -> Router<Env> {
     Router::new()
         .route(
             &format!("/api/{resource}"),
-            read!(db, query, page, size, [], {
+            read(move |(db, query, page, size), []| async move {
                 Response::from_json(
                     &lessons::list(&db, &query, strategies, page, size).await?,
                 )
@@ -28,14 +28,18 @@ fn records(resource: &str, strategies: bool) -> Router<Env> {
         )
         .route(
             &format!("/api/{resource}/{{id}}"),
-            read!(db, _query, _page, _size, [id], {
-                output(lessons::detail(&db, None, id, strategies).await?)
+            read(move |(db, _query, _page, _size), [id]| async move {
+                output(lessons::detail(&db, None, &id, strategies).await?)
             }),
         )
         .route(
             &format!("/api/{resource}/{{course}}/{{slug}}"),
-            read!(db, _query, _page, _size, [course, slug], {
-                output(lessons::detail(&db, Some(course), slug, strategies).await?)
-            }),
+            read(
+                move |(db, _query, _page, _size), [course, slug]| async move {
+                    output(
+                        lessons::detail(&db, Some(&course), &slug, strategies).await?,
+                    )
+                },
+            ),
         )
 }

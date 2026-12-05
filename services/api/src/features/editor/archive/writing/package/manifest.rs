@@ -1,10 +1,11 @@
+use serde_json::{Map, Value, from_slice};
+
 use super::super::super::format::{Entries, SECTIONS, Section};
-use serde_json::{Map, Value};
 
 pub type SectionRows = Vec<(Section, Vec<Map<String, Value>>)>;
 
 pub fn sections(entries: &Entries) -> Option<SectionRows> {
-    let manifest: Value = serde_json::from_slice(entries.get("manifest.json")?).ok()?;
+    let manifest: Value = from_slice(entries.get("manifest.json")?).ok()?;
     if manifest["format"].as_str() != Some("atlas-package")
         || manifest["version"].as_u64() != Some(1)
     {
@@ -28,7 +29,7 @@ pub fn sections(entries: &Entries) -> Option<SectionRows> {
         }
 
         let path = format!("content/{}.json", section.name);
-        let rows = serde_json::from_slice(entries.get(&path)?).ok()?;
+        let rows = from_slice(entries.get(&path)?).ok()?;
         return Some(vec![(section, rows)]);
     }
 
@@ -45,7 +46,7 @@ pub fn sections(entries: &Entries) -> Option<SectionRows> {
             if path != format!("content/{}.json", section.name) {
                 return None;
             }
-            result.push((*section, serde_json::from_slice(entries.get(path)?).ok()?));
+            result.push((*section, from_slice(entries.get(path)?).ok()?));
         } else if let Some(rows) = manifest.get(section.name) {
             result.push((*section, serde_json::from_value(rows.clone()).ok()?));
         }

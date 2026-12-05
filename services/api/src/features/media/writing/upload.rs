@@ -2,11 +2,9 @@ use serde_json::json;
 use uuid::Uuid;
 use worker::{Conditional, Env, HttpMetadata, Request, Response, Result};
 
-use crate::features::editor::auth::Session;
-use crate::features::media::url;
-use crate::platform::http::problem;
-
 use super::{journal, source};
+use crate::features::{editor::auth::Session, media::url};
+use crate::platform::http::problem;
 
 pub async fn upload(
     mut req: Request,

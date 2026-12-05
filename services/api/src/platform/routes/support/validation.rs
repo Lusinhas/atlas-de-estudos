@@ -1,14 +1,16 @@
+use std::result::Result as StdResult;
+
 use worker::{D1Database, Env, Response, Result};
 
 use crate::features::catalog::support::Query;
 use crate::platform::http;
 
-type Context = (D1Database, Query, u32, u32);
+pub(super) type Context = (D1Database, Query, u32, u32);
 
 pub(crate) fn context(
     env: &Env,
     raw: Option<String>,
-) -> Result<std::result::Result<Context, Response>> {
+) -> Result<StdResult<Context, Response>> {
     let query = Query::new(raw.as_deref().unwrap_or_default());
 
     if query.invalid() {

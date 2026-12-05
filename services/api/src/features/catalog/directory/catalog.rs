@@ -1,7 +1,8 @@
-use super::counts::{areas, counts};
-use crate::platform::database::rows;
 use serde_json::{Value, json};
 use worker::{D1Database, Result};
+
+use super::counts::{areas, counts};
+use crate::platform::database::rows;
 
 pub async fn institutions(db: &D1Database) -> Result<Value> {
     let items = rows(

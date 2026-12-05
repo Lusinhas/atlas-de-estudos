@@ -1,6 +1,7 @@
-use super::push::Push;
 use serde::{Deserialize, Serialize};
 use worker::{D1Database, Error, Result};
+
+use super::push::Push;
 
 #[derive(Deserialize, Serialize)]
 #[serde(rename_all = "camelCase")]

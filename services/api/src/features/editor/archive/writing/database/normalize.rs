@@ -1,8 +1,11 @@
+use std::collections::{BTreeMap, HashSet};
+
+use serde::Deserialize;
+use serde_json::{Map, Value};
+use worker::D1Database;
+
 use super::super::super::format::{Section, camel};
 use super::restore::Rejected;
-use serde_json::{Map, Value};
-use std::collections::{BTreeMap, HashSet};
-use worker::D1Database;
 
 pub(super) async fn columns(
     db: &D1Database,
@@ -19,7 +22,7 @@ pub(super) async fn columns(
     Ok(rows.into_iter().map(|column| column.name).collect())
 }
 
-#[derive(serde::Deserialize)]
+#[derive(Deserialize)]
 struct Column {
     name: String,
 }

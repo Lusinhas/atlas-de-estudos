@@ -1,8 +1,11 @@
-use crate::features::catalog::lessons::TABLES as JOINS;
-use crate::features::catalog::support::{PUBLISHED, STRATEGIES};
-use crate::platform::database::rows;
 use serde_json::{Value, json};
 use worker::{D1Database, Result};
+
+use crate::features::catalog::{
+    lessons::TABLES as JOINS,
+    support::{PUBLISHED, STRATEGIES},
+};
+use crate::platform::database::rows;
 
 pub async fn question_facets(db: &D1Database) -> Result<Value> {
     let scope = "student_questions q JOIN exams e ON e.id=q.exam_id JOIN institutions i ON i.id=e.institution_id LEFT JOIN subjects s ON s.id=q.subject_id";

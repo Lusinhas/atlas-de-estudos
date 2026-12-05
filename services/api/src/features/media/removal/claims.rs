@@ -1,5 +1,4 @@
 use serde_json::{Value, json};
-use uuid::Uuid;
 use worker::{Env, Response, Result};
 
 use super::usage::IN_USE;
@@ -12,7 +11,7 @@ use crate::platform::{
 pub async fn remove(env: &Env, session: &Session, id: &str) -> Result<Response> {
     let db = env.d1("DB")?;
     let now = input::instant(input::epoch());
-    let marker = format!("@atlas/{}", Uuid::new_v4());
+    let marker = format!("@atlas/{}", uuid::Uuid::new_v4());
     let retire = db
         .prepare(format!(
         "INSERT INTO asset_generations(key,location,retired,asset_id)

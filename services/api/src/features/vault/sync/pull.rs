@@ -1,7 +1,9 @@
-use crate::features::vault::records::{Cursor, FIELDS, RESPONSE_BYTES, Stored, WEIGHT};
-use crate::platform::http::problem;
+use serde::Deserialize;
 use serde_json::json;
 use worker::{D1Database, Request, Response, Result};
+
+use crate::features::vault::records::{Cursor, FIELDS, RESPONSE_BYTES, Stored, WEIGHT};
+use crate::platform::http::problem;
 
 pub async fn pull(req: &Request, db: &D1Database, id: &str) -> Result<Response> {
     let query = req.url()?;
@@ -65,7 +67,7 @@ fn invalid() -> Result<Response> {
     problem(400, "INVALID_INPUT", "Dados da sincronização inválidos.")
 }
 
-#[derive(serde::Deserialize)]
+#[derive(Deserialize)]
 struct Page {
     available: usize,
     #[serde(flatten)]

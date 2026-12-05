@@ -1,11 +1,11 @@
 use std::collections::{HashMap, HashSet};
 
-use super::projection::{JOINS, summary};
-use crate::features::catalog::support::PUBLISHED;
-use crate::features::catalog::support::projection::cover;
-use crate::platform::database::{one, rows, text};
 use serde_json::{Value, json};
 use worker::{D1Database, Result};
+
+use super::projection::{JOINS, summary};
+use crate::features::catalog::support::{PUBLISHED, projection::cover};
+use crate::platform::database::{one, rows, text};
 
 pub async fn outline(db: &D1Database, slug: &str) -> Result<Option<Value>> {
     let sql = format!(

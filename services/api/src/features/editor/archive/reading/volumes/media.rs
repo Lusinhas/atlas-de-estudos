@@ -1,8 +1,11 @@
+use std::result::Result as StdResult;
+
+use serde::Deserialize;
+use worker::{Env, Error as WorkerError, Response, Result};
+
 use super::super::super::format::Entries;
 use super::volume::Row;
 use crate::platform::http::problem;
-use serde::Deserialize;
-use worker::{Env, Response, Result};
 
 #[derive(Deserialize)]
 struct Media {
@@ -13,11 +16,11 @@ struct Media {
 pub(super) async fn media(
     env: &Env,
     rows: &[Row],
-) -> Result<std::result::Result<Entries, Response>> {
+) -> Result<StdResult<Entries, Response>> {
     let mut files = Entries::new();
     for row in rows.iter().filter(|row| row.location.is_some()) {
         let asset: Media = serde_json::from_str(&row.record).map_err(|_| {
-            worker::Error::RustError("invalid media export record".into())
+            WorkerError::RustError("invalid media export record".into())
         })?;
         let bucket = env.bucket("MEDIA")?;
         let object = bucket

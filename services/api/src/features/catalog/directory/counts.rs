@@ -1,7 +1,8 @@
-use crate::features::catalog::support::PUBLISHED;
-use crate::platform::database::{rows, value};
 use serde_json::Value;
 use worker::{D1Database, Result};
+
+use crate::features::catalog::support::PUBLISHED;
+use crate::platform::database::{rows, value};
 
 pub(super) async fn counts(db: &D1Database) -> Result<Value> {
     value(

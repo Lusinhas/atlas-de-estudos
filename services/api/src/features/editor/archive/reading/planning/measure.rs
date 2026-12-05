@@ -1,6 +1,10 @@
-use super::super::super::format::{Section, projection};
-use super::super::context::PER_PART;
+use serde::Deserialize;
 use worker::{D1Database, D1PreparedStatement, Result};
+
+use super::super::{
+    super::format::{Section, projection},
+    context::PER_PART,
+};
 
 pub(super) async fn measure(
     db: &D1Database,
@@ -25,7 +29,7 @@ pub(super) async fn measure(
     )))
 }
 
-#[derive(serde::Deserialize)]
+#[derive(Deserialize)]
 pub(super) struct Group {
     pub page: usize,
     pub count: usize,

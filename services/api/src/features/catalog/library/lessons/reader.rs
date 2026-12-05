@@ -1,9 +1,11 @@
-use super::projection::{JOINS, ORDER, PUBLIC_SLUG, STAGE, summary};
-use crate::features::catalog::support::projection::attachments;
-use crate::features::catalog::support::{PUBLISHED, STRATEGIES};
-use crate::platform::database::{one, rows, text};
 use serde_json::{Value, json};
 use worker::{D1Database, Result};
+
+use super::projection::{JOINS, ORDER, PUBLIC_SLUG, STAGE, summary};
+use crate::features::catalog::support::{
+    PUBLISHED, STRATEGIES, projection::attachments,
+};
+use crate::platform::database::{one, rows, text};
 
 pub async fn detail(
     db: &D1Database,

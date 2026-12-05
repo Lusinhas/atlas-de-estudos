@@ -1,5 +1,6 @@
 use serde_json::{Map, Value};
 
+use super::super::choices;
 use super::document::document;
 use super::model::Resource;
 use super::value::{
@@ -36,9 +37,7 @@ impl Resource {
 
         let choices = match body.remove("choices") {
             None => None,
-            Some(value) if self.name == "questions" => {
-                Some(super::super::choices::parse(value)?)
-            }
+            Some(value) if self.name == "questions" => Some(choices::parse(value)?),
             _ => return None,
         };
         let mut edit = Edit {

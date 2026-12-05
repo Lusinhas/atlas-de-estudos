@@ -1,7 +1,8 @@
-use super::super::database::Rejected;
-use super::shape::Asset;
 use serde::Deserialize;
 use worker::{Bucket, D1Database, Error};
+
+use super::super::database::Rejected;
+use super::shape::Asset;
 
 pub enum Current {
     Matching,

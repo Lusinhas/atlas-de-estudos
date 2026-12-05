@@ -1,9 +1,11 @@
+use worker::{Env, Method, Request, Response, Result};
+
+use crate::platform::http;
+
 mod accounts;
 mod identity;
 mod records;
 mod sync;
-
-use worker::{Env, Method, Request, Response, Result};
 
 pub async fn dispatch(req: Request, env: &Env, path: &[&str]) -> Result<Response> {
     if path == ["cofres"] && req.method() == Method::Post {
@@ -31,6 +33,6 @@ pub async fn dispatch(req: Request, env: &Env, path: &[&str]) -> Result<Response
         (Method::Post, ["sincronizacao", "enviar"]) => {
             sync::push(req, &db, &access.id).await
         }
-        _ => crate::platform::http::not_found(),
+        _ => http::not_found(),
     }
 }

@@ -1,15 +1,20 @@
-use super::{ELIGIBLE, MAX_ITEMS, RESERVED, VERSION};
-use crate::features::catalog::support::projection::attachments;
-use crate::platform::database::{int, one, rows, text};
-use crate::platform::http;
+use std::collections::HashSet;
+
 use serde_json::json;
 use worker::{D1Database, Response, Result, Url};
+
+use super::{ELIGIBLE, MAX_ITEMS, RESERVED, VERSION};
+use crate::features::catalog::support::projection::attachments;
+use crate::platform::{
+    database::{int, one, rows, text},
+    http,
+};
 
 pub async fn draw(db: &D1Database, url: Url) -> Result<Response> {
     let mut filters = Vec::new();
     let mut args = Vec::new();
     let mut count = 10;
-    let mut seen = std::collections::HashSet::new();
+    let mut seen = HashSet::new();
 
     for (name, value) in url.query_pairs() {
         if matches!(name.as_ref(), "banca" | "disciplina" | "quantidade")

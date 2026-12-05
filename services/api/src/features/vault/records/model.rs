@@ -1,4 +1,5 @@
 use serde::{Deserialize, Serialize};
+use worker::js_sys::Date;
 
 use crate::features::vault::identity::device_id;
 
@@ -80,7 +81,7 @@ pub(super) fn timestamp(value: &str) -> bool {
         && value
             .bytes()
             .all(|b| b.is_ascii_digit() || b"-:TZ.".contains(&b))
-        && worker::js_sys::Date::parse(value).is_finite()
+        && Date::parse(value).is_finite()
 }
 
 fn encoded(value: &str, limit: usize) -> bool {

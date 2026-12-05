@@ -1,10 +1,11 @@
+use axum::{body::Body, response::Response};
+use tower::ServiceExt;
+use worker::{
+    Context, Env, HttpRequest, Result, ScheduleContext, ScheduledEvent, event,
+};
+
 mod features;
 mod platform;
-
-use axum::body::Body;
-use axum::response::Response;
-use tower::ServiceExt;
-use worker::{Context, Env, HttpRequest, Result, event};
 
 #[event(fetch)]
 pub async fn fetch(request: HttpRequest, env: Env, _ctx: Context) -> Result<Response> {
@@ -14,11 +15,7 @@ pub async fn fetch(request: HttpRequest, env: Env, _ctx: Context) -> Result<Resp
 }
 
 #[event(scheduled)]
-pub async fn scheduled(
-    _event: worker::ScheduledEvent,
-    env: Env,
-    _ctx: worker::ScheduleContext,
-) {
+pub async fn scheduled(_event: ScheduledEvent, env: Env, _ctx: ScheduleContext) {
     if let Err(error) = features::media::reconcile(&env).await {
         worker::console_error!("Atlas acervo: {}", error);
     }

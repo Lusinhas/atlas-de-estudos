@@ -1,10 +1,13 @@
-mod reading;
-mod removal;
-mod writing;
+use worker::{Env, Result};
+
 pub use reading::download;
 pub use removal::remove;
 pub use writing::upload;
 pub(crate) use writing::{Upload, digest_matches, reserve};
+
+mod reading;
+mod removal;
+mod writing;
 
 pub fn valid_key(key: &str) -> bool {
     !key.is_empty()
@@ -32,7 +35,7 @@ pub fn mime(value: &str) -> &str {
     }
 }
 
-pub async fn reconcile(env: &worker::Env) -> worker::Result<()> {
+pub async fn reconcile(env: &Env) -> Result<()> {
     let (uploads, retired) =
         futures_util::future::join(writing::reconcile(env), removal::sweep(env)).await;
     uploads?;

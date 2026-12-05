@@ -1,3 +1,5 @@
+use std::result::Result as StdResult;
+
 use futures_util::StreamExt;
 use serde::de::DeserializeOwned;
 use worker::{
@@ -5,10 +7,12 @@ use worker::{
     js_sys::Uint8Array,
 };
 
+use crate::platform::http;
+
 pub async fn json<T: DeserializeOwned>(
     req: &mut Request,
     limit: usize,
-) -> Result<std::result::Result<T, Response>> {
+) -> Result<StdResult<T, Response>> {
     let bytes = match read(req, limit).await? {
         Ok(bytes) => bytes,
         Err(response) => return Ok(Err(response)),
@@ -16,7 +20,7 @@ pub async fn json<T: DeserializeOwned>(
 
     match serde_json::from_slice(&bytes) {
         Ok(value) => Ok(Ok(value)),
-        Err(_) => Ok(Err(crate::platform::http::problem(
+        Err(_) => Ok(Err(http::problem(
             400,
             "INVALID_INPUT",
             "Dados enviados inválidos.",
@@ -27,7 +31,7 @@ pub async fn json<T: DeserializeOwned>(
 pub async fn read(
     req: &mut Request,
     limit: usize,
-) -> Result<std::result::Result<Vec<u8>, Response>> {
+) -> Result<StdResult<Vec<u8>, Response>> {
     let declared = req.headers().get("content-length")?;
     if declared
         .and_then(|length| length.parse::<usize>().ok())
@@ -55,7 +59,7 @@ pub async fn read(
 pub async fn form(
     req: &mut Request,
     limit: usize,
-) -> Result<std::result::Result<FormData, Response>> {
+) -> Result<StdResult<FormData, Response>> {
     let Some(kind) = req.headers().get("content-type")? else {
         return Ok(Err(invalid()?));
     };
@@ -83,13 +87,9 @@ pub async fn form(
 }
 
 fn invalid() -> Result<Response> {
-    crate::platform::http::problem(400, "INVALID_INPUT", "Envie um formulário válido.")
+    http::problem(400, "INVALID_INPUT", "Envie um formulário válido.")
 }
 
 fn too_large() -> Result<Response> {
-    crate::platform::http::problem(
-        413,
-        "PAYLOAD_TOO_LARGE",
-        "O conteúdo excede o limite.",
-    )
+    http::problem(413, "PAYLOAD_TOO_LARGE", "O conteúdo excede o limite.")
 }

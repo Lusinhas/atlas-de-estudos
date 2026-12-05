@@ -2,6 +2,7 @@ use serde_json::{Map, Value};
 use uuid::Uuid;
 use worker::{Env, Request, Response, Result};
 
+use super::super::choices;
 use super::query::statement;
 use crate::features::editor::{
     auth::Session, catalog, change::audit_id, records::fields::Resource,
@@ -41,7 +42,7 @@ pub async fn write(
     let choices = edit
         .choices
         .as_ref()
-        .map(|body| super::super::choices::replace(&db, &id, body, &operation))
+        .map(|body| choices::replace(&db, &id, body, &operation))
         .transpose()?;
     let change = statement(&db, &resource, edit, session, &id, &now)?;
     let receipt = audit_id(

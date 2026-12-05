@@ -1,8 +1,13 @@
-use crate::features::catalog::support::PUBLISHED;
-use crate::features::catalog::support::projection::{INSTITUTION, cover};
-use crate::platform::database::{one, rows, text};
+use std::collections::HashMap;
+
 use serde_json::{Value, json};
 use worker::{D1Database, Result};
+
+use crate::features::catalog::support::{
+    PUBLISHED,
+    projection::{INSTITUTION, cover},
+};
+use crate::platform::database::{one, rows, text};
 
 const AVAILABLE: &str =
     "((x.lesson_id IS NOT NULL AND l.id IS NOT NULL AND l.published_at IS NOT NULL
@@ -81,7 +86,7 @@ pub async fn detail(db: &D1Database, slug: &str) -> Result<Option<Value>> {
         &[text(id)],
     )
     .await?;
-    let mut by_stage = std::collections::HashMap::<String, Vec<Value>>::new();
+    let mut by_stage = HashMap::<String, Vec<Value>>::new();
     for item in collection {
         if let Some(stage) = item["stageId"].as_str() {
             by_stage.entry(stage.to_owned()).or_default().push(item);

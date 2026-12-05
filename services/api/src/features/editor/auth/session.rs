@@ -1,12 +1,13 @@
 use serde::Deserialize;
-use serde_json::json;
+use serde_json::{Value, json};
 use subtle::ConstantTimeEq;
 use worker::{Env, Request, Response, Result};
 
 use super::cookie::cookie;
-use crate::platform::http::problem;
-
-use crate::platform::input::{digest, epoch, instant, same_origin};
+use crate::platform::{
+    http::problem,
+    input::{digest, epoch, instant, same_origin},
+};
 
 #[derive(Deserialize)]
 pub struct Session {
@@ -18,7 +19,7 @@ pub struct Session {
 }
 
 impl Session {
-    pub fn payload(&self) -> serde_json::Value {
+    pub fn payload(&self) -> Value {
         json!({
             "admin": {"id": self.admin_id, "username": self.username},
             "expiresAt": self.expires_at,

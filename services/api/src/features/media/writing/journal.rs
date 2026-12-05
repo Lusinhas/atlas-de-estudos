@@ -1,3 +1,5 @@
+use serde::Deserialize;
+use serde_json::Value;
 use worker::{D1Database, Env, Result};
 
 use crate::features::editor::{audit, auth::Session};
@@ -57,7 +59,7 @@ pub async fn publish(
         ])
         .await?;
     match changes.first() {
-        Some(result) => Ok(!result.results::<serde_json::Value>()?.is_empty()),
+        Some(result) => Ok(!result.results::<Value>()?.is_empty()),
         None => Ok(false),
     }
 }
@@ -90,7 +92,7 @@ pub async fn reconcile(env: &Env) -> Result<()> {
     Ok(())
 }
 
-#[derive(serde::Deserialize)]
+#[derive(Deserialize)]
 struct Location {
     location: String,
 }

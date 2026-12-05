@@ -1,14 +1,15 @@
+use worker::{Env, Method, Request, Response, Result};
+
+use crate::features::media;
+use crate::platform::http::{not_found, problem};
+
+pub(crate) use change::audit;
+
 mod archive;
 pub(crate) mod auth;
 mod catalog;
 mod change;
 mod records;
-
-use worker::{Env, Method, Request, Response, Result};
-
-use crate::features::media;
-use crate::platform::http::{not_found, problem};
-pub(crate) use change::audit;
 
 pub async fn dispatch(req: Request, env: &Env, route: &[&str]) -> Result<Response> {
     if route == ["login"] && req.method() == Method::Post {

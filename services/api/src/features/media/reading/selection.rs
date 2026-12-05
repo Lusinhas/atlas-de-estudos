@@ -1,3 +1,5 @@
+use std::result::Result as StdResult;
+
 use worker::{Request, Result, js_sys::Date};
 
 type Bounds = (u64, u64);
@@ -31,7 +33,7 @@ pub fn selection(
     size: u64,
     etag: &str,
     last_modified: &str,
-) -> Result<Option<std::result::Result<Bounds, ()>>> {
+) -> Result<Option<StdResult<Bounds, ()>>> {
     let headers = req.headers();
     if headers
         .get("if-range")?
@@ -54,7 +56,7 @@ fn tag(list: &str, target: &str, weak: bool) -> bool {
     })
 }
 
-fn bounds(header: &str, size: u64) -> Option<std::result::Result<Bounds, ()>> {
+fn bounds(header: &str, size: u64) -> Option<StdResult<Bounds, ()>> {
     let (start, end) = header.strip_prefix("bytes=")?.split_once('-')?;
     if (!start.is_empty() && !start.bytes().all(|b| b.is_ascii_digit()))
         || (!end.is_empty() && !end.bytes().all(|b| b.is_ascii_digit()))

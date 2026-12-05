@@ -1,9 +1,7 @@
+use super::super::{super::format::Section, package::SectionRows};
+use super::restore::Rejected;
 use serde_json::{Map, Value};
 use sha2::{Digest, Sha256};
-
-use super::super::super::format::Section;
-use super::super::package::SectionRows;
-use super::restore::Rejected;
 
 pub fn attach(
     section: Section,

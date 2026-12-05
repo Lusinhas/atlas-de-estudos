@@ -5,8 +5,9 @@ use axum::{
     response::Response,
     routing::get,
 };
-use worker::{Env, Request as WorkerRequest, Response as WorkerResponse, Result};
+use worker::{Env, Request as WorkerRequest, Response as WorkerResponse, Result, send};
 
+use super::super::support::read;
 use crate::features::catalog::assessment;
 use crate::platform::http;
 
@@ -15,13 +16,13 @@ pub(super) fn router() -> Router<Env> {
         .route("/api/afericoes/{id}", get(instrument).post(instrument))
         .route(
             "/api/treinos-surpresa/{course}",
-            read!(db, _query, _page, _size, [course], {
-                WorkerResponse::from_json(&assessment::surprise(&db, course).await?)
+            read(move |(db, _query, _page, _size), [course]| async move {
+                WorkerResponse::from_json(&assessment::surprise(&db, &course).await?)
             }),
         )
 }
 
-#[worker::send]
+#[send]
 async fn instrument(
     State(env): State<Env>,
     Path(id): Path<String>,

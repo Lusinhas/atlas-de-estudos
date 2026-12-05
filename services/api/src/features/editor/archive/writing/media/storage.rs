@@ -1,5 +1,4 @@
 use sha2::{Digest, Sha256};
-use uuid::Uuid;
 use worker::{Bucket, Conditional, D1Database, Env, Error, HttpMetadata};
 
 use super::super::database::Rejected;
@@ -19,7 +18,7 @@ pub async fn put(
     let pending = Upload {
         id: asset.id.clone(),
         key: asset.key.clone(),
-        location: format!("@atlas/upload/{}", Uuid::new_v4()),
+        location: format!("@atlas/upload/{}", uuid::Uuid::new_v4()),
         bucket: env
             .var("R2_BUCKET")
             .ok()

@@ -1,8 +1,9 @@
+use serde_json::{Value, json};
+use worker::{D1Database, Result};
+
 use super::projection::{JOINS, summary};
 use crate::features::catalog::support::projection::{ASSET, attachments};
 use crate::platform::database::{one, text};
-use serde_json::{Value, json};
-use worker::{D1Database, Result};
 
 pub async fn detail(db: &D1Database, id: &str) -> Result<Option<Value>> {
     let choice = format!(

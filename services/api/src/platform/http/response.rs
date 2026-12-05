@@ -1,5 +1,10 @@
+use axum::{
+    body::Body,
+    http::StatusCode,
+    response::{IntoResponse, Response as AxumResponse},
+};
 use serde_json::json;
-use worker::{Response, Result};
+use worker::{HttpResponse, Response, Result};
 
 pub fn problem(status: u16, code: &str, message: &str) -> Result<Response> {
     let id = uuid::Uuid::new_v4().to_string();
@@ -16,10 +21,7 @@ pub fn not_found() -> Result<Response> {
     problem(404, "NOT_FOUND", "Conteúdo não encontrado.")
 }
 
-pub(crate) fn reply(result: Result<Response>) -> axum::response::Response {
-    use axum::{body::Body, http::StatusCode, response::IntoResponse};
-    use worker::HttpResponse;
-
+pub(crate) fn reply(result: Result<Response>) -> AxumResponse {
     match result.and_then(HttpResponse::try_from) {
         Ok(response) => response.map(Body::new),
         Err(error) => {

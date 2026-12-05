@@ -1,12 +1,16 @@
+use std::collections::HashSet;
+
+use serde::{Deserialize, Serialize};
+use serde_json::json;
+#[cfg(test)]
+use serde_json::{Value, from_value};
+use worker::{D1Database, Request, Response, Result};
+
 use super::{ELIGIBLE, MAX_ITEMS, RESERVED, VERSION};
 use crate::platform::{
     database::{rows, text},
     http, input,
 };
-use serde::{Deserialize, Serialize};
-use serde_json::json;
-use std::collections::HashSet;
-use worker::{D1Database, Request, Response, Result};
 
 #[derive(Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -40,8 +44,8 @@ impl Attempt {
 }
 
 #[cfg(test)]
-pub(crate) fn valid_submission(value: serde_json::Value) -> bool {
-    serde_json::from_value::<Attempt>(value).is_ok_and(|attempt| attempt.valid())
+pub(crate) fn valid_submission(value: Value) -> bool {
+    from_value::<Attempt>(value).is_ok_and(|attempt| attempt.valid())
 }
 
 pub async fn grade(db: &D1Database, mut req: Request) -> Result<Response> {

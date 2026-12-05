@@ -1,10 +1,11 @@
+use serde_json::{Value, json};
+use worker::{D1Database, Result};
+
 use super::counts::{areas, counts};
 use crate::features::catalog::{
     exams, lessons, questions, support::Query, training, writing,
 };
 use crate::platform::http::timestamp;
-use serde_json::{Value, json};
-use worker::{D1Database, Result};
 
 pub async fn dashboard(db: &D1Database, query: &Query) -> Result<Value> {
     let questions = questions::hits(db, query, 6).await?;

@@ -2,8 +2,10 @@ use worker::{D1Database, D1PreparedStatement, Result};
 
 use super::binding::Binding;
 use super::values::{duplicate_guard, metadata, verification_guard};
-use crate::features::editor::auth::Session;
-use crate::features::editor::records::fields::{Edit, Resource};
+use crate::features::editor::{
+    auth::Session,
+    records::fields::{Edit, Resource},
+};
 
 pub(super) fn statement(
     db: &D1Database,

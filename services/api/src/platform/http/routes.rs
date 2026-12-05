@@ -4,10 +4,12 @@ use axum::{
 };
 use worker::Env;
 
-use super::{bridge::access, not_found, policy, problem, reply};
+use super::bridge::access;
+use super::{not_found, policy, problem, reply};
+use crate::platform::routes::router as public_router;
 
 pub fn router(env: Env) -> Router {
-    crate::platform::routes::router()
+    public_router()
         .merge(admin())
         .merge(student())
         .fallback(|| async { reply(not_found()) })

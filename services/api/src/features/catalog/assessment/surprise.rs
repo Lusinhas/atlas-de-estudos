@@ -1,8 +1,9 @@
+use serde_json::{Value, json};
+use worker::{D1Database, Result, wasm_bindgen::JsValue};
+
 use super::instrument::{ELIGIBLE, JOINS};
 use crate::features::catalog::support::PUBLISHED;
 use crate::platform::database::{rows, text};
-use serde_json::{Value, json};
-use worker::{D1Database, Result, wasm_bindgen::JsValue};
 
 pub async fn surprise(db: &D1Database, course: &str) -> Result<Value> {
     let args: [JsValue; 1] = [text(course)];

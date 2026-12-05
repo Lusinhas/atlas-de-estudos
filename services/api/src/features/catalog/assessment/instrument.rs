@@ -1,8 +1,8 @@
-use crate::features::catalog::questions;
-use crate::features::catalog::support::PUBLISHED;
-use crate::platform::database::{one, text};
 use serde_json::{Value, json};
 use worker::{D1Database, Result};
+
+use crate::features::catalog::{questions, support::PUBLISHED};
+use crate::platform::database::{one, text};
 
 pub(super) const JOINS: &str =
     "lessons l JOIN lesson_studies s ON s.source_key=l.source_key";

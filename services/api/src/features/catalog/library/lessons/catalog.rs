@@ -1,10 +1,12 @@
-use super::projection::{JOINS, ORDER, summary};
-use crate::features::catalog::directory::lesson_facets;
-use crate::features::catalog::support::{Filter, Query};
-use crate::features::catalog::support::{PUBLISHED, STRATEGIES};
-use crate::platform::database::{int, page, rows};
 use serde_json::Value;
 use worker::{D1Database, Result};
+
+use super::projection::{JOINS, ORDER, summary};
+use crate::features::catalog::{
+    directory::lesson_facets,
+    support::{Filter, PUBLISHED, Query, STRATEGIES},
+};
+use crate::platform::database::{int, page, rows};
 
 fn selection(query: &Query, strategies: bool) -> Filter {
     let mut filter = Filter::default();

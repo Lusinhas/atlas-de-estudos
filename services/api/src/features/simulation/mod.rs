@@ -1,11 +1,12 @@
-mod grading;
-mod paper;
+use worker::{Env, Method, Request, Response, Result};
+
+use crate::platform::http;
 
 #[cfg(test)]
 pub(crate) use grading::valid_submission;
 
-use crate::platform::http;
-use worker::{Env, Method, Request, Response, Result};
+mod grading;
+mod paper;
 
 const MAX_ITEMS: u32 = 60;
 const VERSION: &str = "coalesce(v.version,'initial')";

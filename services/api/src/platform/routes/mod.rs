@@ -1,12 +1,11 @@
-#[macro_use]
-mod support;
+use axum::Router;
+use worker::Env;
+
 mod catalog;
 mod library;
 mod practice;
+mod support;
 mod training;
-
-use axum::Router;
-use worker::Env;
 
 pub(crate) fn router() -> Router<Env> {
     catalog::router()

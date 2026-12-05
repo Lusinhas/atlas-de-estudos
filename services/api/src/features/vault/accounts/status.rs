@@ -1,7 +1,8 @@
-use crate::features::vault::identity::Vault;
 use serde::{Deserialize, Serialize};
 use serde_json::json;
 use worker::{D1Database, Response, Result};
+
+use crate::features::vault::identity::Vault;
 
 #[derive(Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]

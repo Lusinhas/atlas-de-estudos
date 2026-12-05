@@ -1,3 +1,4 @@
+pub use plan::plan;
+
 mod measure;
 mod plan;
-pub use plan::plan;
