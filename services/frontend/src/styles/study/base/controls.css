@@ -120,7 +120,7 @@
     transition: transform 180ms ease;
   }
   @supports (interpolate-size: allow-keywords) {
-    .st-study details::details-content {
+    .st-study details:not(.disclosure)::details-content {
       interpolate-size: allow-keywords;
       block-size: 0;
       overflow: clip;
@@ -128,7 +128,7 @@
         block-size 180ms ease,
         content-visibility 180ms allow-discrete;
     }
-    .st-study details[open]::details-content {
+    .st-study details[open]:not(.disclosure)::details-content {
       block-size: auto;
     }
   }
