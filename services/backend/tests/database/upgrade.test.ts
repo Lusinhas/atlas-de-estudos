@@ -8,7 +8,7 @@ test("a atualização preserva guardas e avança cada revisão de mídia uma vez
   const files = readdirSync(dir).sort();
 
   try {
-    for (const file of files.slice(0, -1)) {
+    for (const file of files.filter((name) => name < "0107_")) {
       db.run(readFileSync(new URL(file, dir), "utf8"));
     }
     db.run(`

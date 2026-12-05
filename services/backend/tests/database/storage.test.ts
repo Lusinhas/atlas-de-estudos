@@ -75,3 +75,21 @@ test("a edição de uma alternativa invalida a revisão de correção", () => {
   db.run("UPDATE questions SET metadata='{}' WHERE id='item'");
   expect(revision()).toBeUndefined();
 });
+
+test("a questão contestada continua legível e sai das atividades com nota", () => {
+  db.run(`
+    INSERT INTO question_choices(id,question_id,letter,content,position)
+       VALUES('right','item','C','[]',0),('other','item','B','[]',1);
+  `);
+  const size = (view: string) =>
+    db.query(`SELECT count(*) FROM ${view} WHERE id='item'`).values()[0]?.[0];
+  expect(size("atlas_answer_key")).toBe(1);
+  for (const path of ["$.keyDisputed", "$.transcription.keyDisputed"]) {
+    db.query("UPDATE questions SET metadata=json_set(metadata, ?, 1)").run(path);
+    expect(size("atlas_answer_key")).toBe(0);
+    expect(size("atlas_simulation")).toBe(0);
+    expect(size("atlas_question")).toBe(1);
+    db.query("UPDATE questions SET metadata=json_remove(metadata, ?)").run(path);
+  }
+  expect(size("atlas_simulation")).toBe(1);
+});

@@ -22,11 +22,7 @@ pub async fn grade(
         return Err(Error::input());
     }
     if body["version"] != form["version"] {
-        return Err(Error(
-            axum::http::StatusCode::CONFLICT,
-            "ASSESSMENT_CHANGED",
-            "A aferição mudou. Abra-a novamente.",
-        ));
+        return Err(super::changed());
     }
     let mut seen = std::collections::BTreeSet::new();
     let mut correct = 0;

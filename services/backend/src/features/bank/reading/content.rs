@@ -1,4 +1,6 @@
-use crate::platform::http::Error;
+use serde_json::Value;
+
+use crate::platform::{http::Error, store::Store};
 
 const ITEM: &str = "
     WITH focus AS (
@@ -27,14 +29,24 @@ const SOLUTION: &str = "SELECT id,title,steps AS \"@steps\",why,parts AS \"@part
     source_provider sourceProvider,source_url sourceUrl,source_page sourcePage,
     author,kind FROM question_solutions WHERE question_id=? ORDER BY id LIMIT 1";
 
-pub async fn read(
-    db: &crate::platform::store::Store,
+pub async fn read(db: &Store, id: &str, exam: Option<&str>) -> Result<Value, Error> {
+    load(db, id, exam, ITEM).await
+}
+
+pub(crate) async fn graded(db: &Store, id: &str) -> Result<Value, Error> {
+    let query = format!("{ITEM} JOIN atlas_answer_key k ON k.id=c.id");
+    load(db, id, None, &query).await
+}
+
+async fn load(
+    db: &Store,
     id: &str,
     exam: Option<&str>,
-) -> Result<serde_json::Value, Error> {
+    query: &str,
+) -> Result<Value, Error> {
     let [rows, choices, solutions] = db
         .batch([
-            (ITEM, &[id, exam.unwrap_or("")]),
+            (query, &[id, exam.unwrap_or("")]),
             (CHOICES, &[id]),
             (SOLUTION, &[id]),
         ])

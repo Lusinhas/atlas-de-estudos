@@ -39,7 +39,7 @@ pub async fn read(State(env): State<Env>, Path(id): Path<String>) -> Reply {
     let version = db
         .one("SELECT revision FROM atlas_simulation WHERE id=?", &[&id])
         .await?;
-    let detail = crate::features::bank::questions::detail(&db, &id, None).await?;
+    let detail = crate::features::bank::questions::graded(&db, &id).await?;
     let mut result = object(&detail, &["id", "statement", "context", "assets"]);
     result["revision"] = version["revision"].clone();
     result["choices"] = json!(

@@ -71,18 +71,20 @@ pub async fn read(State(env): State<Env>, Path(id): Path<String>) -> Reply {
 #[send]
 pub async fn surprise(State(env): State<Env>, Path(course): Path<String>) -> Reply {
     let db = Store::open(&env)?;
-    let mut items = db
+    let items = db
         .rows(
-            "SELECT l.id lessonId,l.title,l.urlSlug,l.slug,
-        s.document AS \"@document\" FROM atlas_lesson l
+            "SELECT l.id lessonId,l.title,l.urlSlug,l.slug FROM atlas_lesson l
         JOIN lesson_studies s ON s.source_key IN (l.slug,l._source)
         WHERE l.courseSlug=? AND json_array_length(s.document,'$.assessment')=3
+            AND NOT EXISTS (
+                SELECT 1 FROM json_each(s.document,'$.assessment') a
+                LEFT JOIN atlas_answer_key k ON k.sourceKey =
+                    json_extract(a.value,'$.sourceKey')
+                WHERE json_type(a.value,'$.sourceKey')='text' AND k.id IS NULL
+            )
         ORDER BY random() LIMIT 5",
             &[&course],
         )
         .await?;
-    for item in &mut items {
-        crate::platform::store::field(item, "document");
-    }
     Ok(Json(json!({"items":items})))
 }

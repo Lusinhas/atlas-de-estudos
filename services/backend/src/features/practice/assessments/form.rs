@@ -20,7 +20,13 @@ pub async fn read(
     State(env): State<worker::Env>,
     Path(id): Path<String>,
 ) -> crate::platform::http::Reply {
-    let mut form = load(&Store::open(&env)?, &id).await?;
+    let mut form = load(&Store::open(&env)?, &id).await.map_err(|err| {
+        if err.1 == "ASSESSMENT_CHANGED" {
+            unavailable()
+        } else {
+            err
+        }
+    })?;
     for item in form["items"].as_array_mut().unwrap() {
         field(item, "answer");
         field(item, "explanation");
@@ -60,23 +66,23 @@ pub async fn load(db: &Store, id: &str) -> Result<Value, Error> {
 
 async fn from_question(db: &Store, key: &str) -> Result<Value, Error> {
     let row = db
-        .rows(
-            "SELECT id FROM atlas_question WHERE _source=? AND _visible",
-            &[key],
-        )
+        .rows("SELECT id FROM atlas_answer_key WHERE sourceKey=?", &[key])
         .await?
         .into_iter()
         .next()
-        .ok_or_else(unavailable)?;
-    let q = crate::features::bank::questions::detail(
+        .ok_or_else(super::changed)?;
+    let q = crate::features::bank::questions::graded(
         db,
         crate::platform::store::text(&row, "id"),
-        None,
     )
-    .await?;
-    if q["answer"].as_str().is_none() {
-        return Err(unavailable());
-    }
+    .await
+    .map_err(|err| {
+        if err.0 == axum::http::StatusCode::NOT_FOUND {
+            super::changed()
+        } else {
+            err
+        }
+    })?;
     let mut item = object(&q, &["statement", "context", "choices", "assets", "answer"]);
     item["questionId"] = q["id"].clone();
     if let Some(explanation) = q["solution"]["why"].as_str() {

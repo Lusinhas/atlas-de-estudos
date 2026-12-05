@@ -9,6 +9,7 @@ use crate::platform::{
     store::Store,
 };
 
+pub(crate) use super::content::graded;
 pub use super::content::read as detail;
 
 #[send]
