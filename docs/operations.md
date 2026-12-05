@@ -42,6 +42,8 @@ Para auditar dependências, instale o `cargo-audit` uma vez e execute `make audi
 make audit
 ```
 
+O SDK Rust `worker 0.9.0` depende de `chrono 0.4.45`. O RustSec classifica essa dependência como sem manutenção e ainda não indica uma versão corrigida. O comando `cargo tree -i chrono` no backend mostra a cadeia de dependências. [Aviso RUSTSEC-2026-0543](https://rustsec.org/advisories/RUSTSEC-2026-0543.html)
+
 ## Publicação na Cloudflare
 
 1. Confirme a conta Cloudflare autenticada no Wrangler. Crie ou identifique o banco D1 e o bucket R2 na mesma conta dos Workers. Antes de migrar um ambiente com dados, confirme o ponto de recuperação do D1 e preserve os objetos do R2 separadamente. Anote as versões dos Workers em uso. [Wrangler](https://developers.cloudflare.com/workers/wrangler/) · [D1 Time Travel](https://developers.cloudflare.com/d1/reference/time-travel/)
