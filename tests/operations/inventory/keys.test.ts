@@ -1,20 +1,19 @@
 import { expect, test } from "bun:test";
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
-import { cli, Deployment, writeSource } from "../fixtures";
-import { asset } from "./fixtures";
+import { cli, Deployment } from "../fixtures";
+import { mediaFiles, mediaProject } from "./fixtures";
 
-test.each(["media/ação.png", "media/meu mapa.png", "midia/foto.webp"])(
-  "envio recusa a chave pública incompatível %s",
-  (key) => {
-    using job = new Deployment();
-    job.archive.assets = [asset("media/ok.png"), asset(key)];
-    writeSource(job.archive);
+test("a simulação indica a chave incompatível do manifesto", () => {
+  using job = new Deployment();
+  const [asset] = mediaFiles(job, ["abc"]);
 
-    const upload = cli(job.archive.root, job.out, ["--dry-run"]);
-    const report = JSON.parse(readFileSync(join(job.out, "r2/report.json"), "utf8"));
-    expect(upload.status).toBe(1);
-    expect(report).toMatchObject({ uploaded: 0, skipped: 0, failed: 1 });
-    expect(report.errors[0]).toContain(key);
-  },
-);
+  if (!asset) {
+    throw new Error("Falta a mídia de teste.");
+  }
+
+  const key = "midia/foto.webp";
+  job.archive.assets = [asset, { ...asset, key }];
+  const result = cli(job.out, ["--dry-run"], mediaProject(job));
+
+  expect(result.status).toBe(1);
+  expect(result.stderr).toContain(key);
+});

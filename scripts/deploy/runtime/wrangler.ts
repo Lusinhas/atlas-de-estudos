@@ -39,7 +39,9 @@ export class Wrangler {
         signal?: string;
         stderr?: string;
       };
-      const guard = error.stderr?.match(/Reaplique a revisão interrompida[^'"\n]*/u);
+      const guard = error.stderr?.match(
+        /(?:Reaplique a revisão interrompida|Mídia mudou durante a publicação)[^'"\n]*/u,
+      );
       const database = error.stderr?.match(
         /no such (?:table|column): [a-z_][a-z0-9_.]*|[A-Z ]+ constraint failed|SQLITE_[A-Z_]+|HTTP [45]\d{2}/iu,
       );

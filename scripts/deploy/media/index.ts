@@ -1,1 +1,1 @@
-export { editionMedia, type Media } from "./catalog";
+export { editionMedia, type Media, readMedia } from "./catalog";

@@ -1,12 +1,22 @@
 import { requireCatalogKey } from "@atlas/storage/catalog";
-import { type Asset, digest, message, openAsset } from "../runtime";
+import { type Asset, digest, message } from "../runtime";
+
+export type TransferAsset = Asset & { location?: string; published?: boolean };
 
 export interface Bucket {
-  readonly name?: string;
-  inventory?(rows: Asset[], legacy?: boolean): Promise<Map<string, number> | undefined>;
-  copy?(key: string, expected: number): Promise<boolean>;
-  size(key: string): Promise<number | null>;
-  put(asset: Asset, body: Buffer): Promise<void>;
+  readonly name: string;
+  inventory?(
+    rows: TransferAsset[],
+    legacy?: boolean,
+  ): Promise<Map<string, number> | undefined>;
+  copy?(key: string, expected: number, location?: string): Promise<boolean>;
+  verify(
+    key: string,
+    expected: number,
+    location?: string,
+  ): Promise<"valid" | "missing" | "corrupt">;
+  size(key: string, location?: string): Promise<number | null>;
+  put(asset: TransferAsset, body: Buffer): Promise<void>;
   close(): Promise<void>;
 }
 
@@ -20,22 +30,10 @@ export function validateKeys(rows: Asset[]) {
   }
 }
 
-export function file(root: string, asset: Asset) {
-  using opened = openAsset(root, asset.sourcePath, asset.bytes);
-
-  return opened.path;
-}
-
-export function bytes(root: string, asset: Asset) {
-  using opened = openAsset(root, asset.sourcePath, asset.bytes);
-
-  return opened.read();
-}
-
-export async function visit(
-  rows: Asset[],
+export async function visit<T extends Asset>(
+  rows: T[],
   errors: string[],
-  operation: (asset: Asset) => Promise<void>,
+  operation: (asset: T) => Promise<void>,
   concurrency = 6,
   label = "R2",
 ) {

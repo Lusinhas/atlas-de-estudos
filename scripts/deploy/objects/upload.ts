@@ -1,13 +1,18 @@
 import { join } from "node:path";
 import type { Media } from "../media";
-import { bucketName, message, type Options, writeReport } from "../runtime";
+import { message, type Options, writeReport } from "../runtime";
 import { Transfer } from "../transfer";
 import { assetChecksum, type Bucket, validateKeys } from "./assets";
 
-export async function upload(source: Media, options: Options, client?: Bucket) {
+export async function upload(
+  source: Media,
+  options: Options,
+  client: Bucket,
+  uncertain: Set<string>,
+) {
   const startedAt = new Date().toISOString();
-  const rows = source.assets.slice(0, options.limit);
-  const batch = new Transfer(() => source.root, options.concurrency);
+  const rows = source.assets;
+  const batch = new Transfer(source.root, options.concurrency, uncertain);
 
   try {
     validateKeys(rows);
@@ -20,13 +25,15 @@ export async function upload(source: Media, options: Options, client?: Bucket) {
     startedAt,
     finishedAt: new Date().toISOString(),
     source: source.root,
-    bucket: client?.name ?? bucketName(),
+    bucket: client.name,
     local: Boolean(options.local),
     dryRun: options.dry,
     counts: { total: rows.length },
     uploaded: batch.uploaded,
     copied: batch.copied,
     skipped: batch.skipped,
+    existingVerified: batch.existingVerified,
+    existingCheckedBySize: batch.skipped - batch.existingVerified,
     failed: batch.errors.length,
     errors: batch.errors,
     checksum: assetChecksum(rows),

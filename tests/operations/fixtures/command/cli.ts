@@ -1,15 +1,7 @@
 import { existsSync, mkdirSync, writeFileSync } from "node:fs";
-import { dirname, join, resolve } from "node:path";
+import { dirname, join } from "node:path";
 
-const root = resolve(import.meta.dir, "../../../..");
-
-export function cli(
-  archiveRoot: string,
-  out: string,
-  args: string[] = [],
-  env: NodeJS.ProcessEnv = {},
-  cwd = root,
-) {
+export function cli(out: string, args: string[], cwd: string) {
   if (!args.some((arg) => ["--file-only", "--dry-run", "--local"].includes(arg))) {
     throw new Error("O teste precisa de um destino local ou de geração de arquivos.");
   }
@@ -21,15 +13,14 @@ export function cli(
   const result = Bun.spawnSync({
     cmd: [
       process.execPath,
-      join(import.meta.dir, "storage.ts"),
-      archiveRoot,
+      "scripts/deploy/index.ts",
+      "editions",
       "--out",
       out,
       ...config,
       ...args,
     ],
     cwd,
-    env: { ...process.env, ...env },
     stdout: "pipe",
     stderr: "pipe",
   });
