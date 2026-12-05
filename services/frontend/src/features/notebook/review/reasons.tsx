@@ -1,35 +1,25 @@
 import { useState } from "react";
 import type { Attempt } from "~/features/notebook/local";
 import { saveReason } from "~/features/notebook/local";
-import { Notice, useTask } from "~/features/notebook/shared";
-
-const choices = {
-  conceito: "Conceito",
-  interpretacao: "Interpretação",
-  calculo: "Cálculo",
-  tempo: "Tempo",
-};
-const aliases: Record<string, string> = {
-  concept: "conceito",
-  interpretation: "interpretacao",
-  calculation: "calculo",
-  time: "tempo",
-};
-
-function reason(value: string) {
-  const key = value.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
-  return aliases[key] ?? key;
-}
+import { Notice, reasonKey, reasons, useTask } from "~/features/notebook/shared";
 
 export function Counts({ items }: { items: Attempt[] }) {
+  const totals: Record<string, number> = {};
+  for (const item of items) {
+    const reason = reasonKey(item.reason ?? "");
+    totals[reason] = (totals[reason] ?? 0) + 1;
+  }
+
   return (
     <>
-      <h2>Causas dos erros</h2>
-      <dl className="nb-counts">
-        {Object.entries(choices).map(([key, label]) => (
-          <div key={key}>
+      <div className="nb-section">
+        <h2>Causas dos erros</h2>
+      </div>
+      <dl className="nb-reason-counts">
+        {Object.entries(reasons).map(([key, label]) => (
+          <div key={key} data-active={totals[key] ? true : undefined}>
             <dt>{label}</dt>
-            <dd>{items.filter((item) => reason(item.reason ?? "") === key).length}</dd>
+            <dd>{totals[key] ?? 0}</dd>
           </div>
         ))}
       </dl>
@@ -38,7 +28,7 @@ export function Counts({ items }: { items: Attempt[] }) {
 }
 
 export function Classify({ attempt }: { attempt: Attempt }) {
-  const [value, setValue] = useState(reason(attempt.reason ?? ""));
+  const [value, setValue] = useState(reasonKey(attempt.reason ?? ""));
   const task = useTask();
 
   return (
@@ -47,7 +37,7 @@ export function Classify({ attempt }: { attempt: Attempt }) {
         Por que você errou?
         <select value={value} onChange={(e) => setValue(e.target.value)}>
           <option value="">Escolha um motivo</option>
-          {Object.entries(choices).map(([key, label]) => (
+          {Object.entries(reasons).map(([key, label]) => (
             <option key={key} value={key}>
               {label}
             </option>

@@ -17,7 +17,11 @@ const pages = {
     "Leve suas anotações e seu progresso para outro navegador.",
     "sync.png",
   ],
-  "/caderno/erros": ["Caderno de erros", ""],
+  "/caderno/erros": [
+    "Caderno de erros",
+    "Retome as questões que você classificou e escolha o que praticar a seguir.",
+    "notebook.png",
+  ],
   "/caderno/revisao": [
     "Revisão espaçada",
     "Retome frações e porcentagens dois, sete e quatorze dias depois, com outras questões da mesma habilidade.",

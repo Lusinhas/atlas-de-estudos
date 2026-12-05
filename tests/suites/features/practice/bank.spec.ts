@@ -32,7 +32,10 @@ test("as pistas e o motivo do erro acompanham a questão até o caderno", async 
   await expect(page.getByText("Identifique os dois valores.")).toBeVisible();
   await page.getByRole("button", { name: /próxima pista/i }).click();
 
-  await expect(page.getByText("Divida vinte por dez.")).toBeVisible();
+  const lastHint = page
+    .getByRole("listitem")
+    .filter({ hasText: "Divida vinte por dez." });
+  await expect(lastHint).toBeFocused();
 
   await page.getByRole("radio", { name: /A Um/ }).check();
   await page.getByRole("button", { name: "Registrar resposta" }).click();
@@ -47,6 +50,19 @@ test("as pistas e o motivo do erro acompanham a questão até o caderno", async 
     page
       .getByRole("link", { name: /questão/i, exact: false })
       .and(page.locator(`a[href="/questoes/${question}"]`)),
+  ).toBeVisible();
+
+  await page.getByText("Editar classificação", { exact: true }).click();
+  await page
+    .getByRole("combobox", { name: "Por que você errou?" })
+    .selectOption("tempo");
+  await page.getByRole("button", { name: "Salvar motivo" }).click();
+  await expect(
+    page.getByRole("article").getByText("Tempo", { exact: true }).first(),
+  ).toBeVisible();
+  await page.getByRole("button", { name: "Remover classificação" }).click();
+  await expect(
+    page.getByRole("heading", { name: "Nenhuma questão classificada" }),
   ).toBeVisible();
 });
 

@@ -1,0 +1,81 @@
+.nb-reason-counts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 var(--nb-gap);
+}
+.nb-reason-counts div {
+  padding: clamp(13px, 2vw, 22px);
+  border: 1px solid #b7c9e1;
+  border-radius: 12px;
+  box-shadow: 0 2px #c5d4e9;
+  background: white;
+  color: #415672;
+}
+.nb-reason-counts div[data-active] {
+  background: #e4efff;
+  color: #263f7c;
+  border-color: #91add5;
+}
+.nb-reason-counts dt {
+  font:
+    650 0.94rem / 1.4 Inter,
+    sans-serif;
+}
+.nb-reason-counts dd {
+  margin: 8px 0 0;
+  font: 750 clamp(29px, 3vw, 41px) / 1 var(--display);
+}
+.nb-mistake header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+.nb-mistake header p {
+  margin: 0 0 4px;
+  color: #415672;
+  font-size: 0.9rem;
+}
+.nb-mistake header span {
+  padding: 4px 11px;
+  background: #e8f0fc;
+  color: #2b4676;
+  border-radius: 7px;
+  font-size: 0.86rem;
+  font-weight: 640;
+}
+.nb-mistake > .actions {
+  border-top: 1px solid #d1deed;
+  margin-top: 16px;
+  padding-top: 14px;
+}
+.nb-mistake details {
+  margin-top: 13px;
+}
+.nb-mistake summary {
+  width: fit-content;
+  min-height: 44px;
+  align-content: center;
+  color: #2b4b84;
+  font-size: 0.92rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+.nb-mistake details > div {
+  display: grid;
+  gap: 12px;
+  background: #f4f7fc;
+  padding: 14px;
+  border: 1px solid #cedbec;
+  border-radius: 8px;
+}
+.nb-mistake select {
+  max-width: 340px;
+}
+@media (max-width: 680px) {
+  .nb-reason-counts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

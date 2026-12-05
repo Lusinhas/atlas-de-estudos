@@ -1,75 +1,8 @@
-import { useState } from "react";
-import type { Attempt } from "~/features/notebook/local";
-import { listAttempts, scheduleReview } from "~/features/notebook/local";
-import { href, Notice, useLoad, useTask } from "~/features/notebook/shared";
+import { listAttempts } from "~/features/notebook/local";
+import { Notice, useLoad } from "~/features/notebook/shared";
 import { ButtonLink } from "~/ui/elements";
-
-import { Classify, Counts } from "./reasons";
-
-function Mistake({ attempt }: { attempt: Attempt }) {
-  const [next, setNext] = useState("");
-  const task = useTask();
-  const search = async () => {
-    const q = new URLSearchParams({
-      subjects: attempt.subjectSlug ?? "",
-      pageSize: "24",
-    });
-    const response = await fetch(`/api/questions?${q}`);
-
-    if (!response.ok) {
-      throw new Error("Não foi possível consultar o banco de questões.");
-    }
-
-    const item = (await response.json()).items?.find(
-      (item: { id: string }) => item.id !== attempt.questionId,
-    );
-
-    if (!item) {
-      throw new Error("Nenhuma outra questão disponível para este assunto.");
-    }
-
-    setNext(`/questoes/${encodeURIComponent(item.id)}`);
-  };
-
-  return (
-    <article className="panel">
-      <h3>{attempt.title}</h3>
-      <p>{attempt.subject}</p>
-      <a href={href(attempt.url)}>Abrir questão</a>
-      <Classify attempt={attempt} />
-      <div className="actions">
-        {attempt.subjectSlug && (
-          <button
-            type="button"
-            className="button"
-            disabled={task.busy}
-            onClick={() => task.run(search)}
-          >
-            Buscar outra questão do assunto
-          </button>
-        )}
-        {next && <ButtonLink href={next}>Resolver questão do mesmo assunto</ButtonLink>}
-        <button
-          type="button"
-          className="button"
-          disabled={task.busy}
-          onClick={() =>
-            task.run(async () => {
-              if (!(await scheduleReview(attempt.questionId))) {
-                throw new Error(
-                  "Não há práticas inéditas disponíveis para esta habilidade.",
-                );
-              }
-            }, "Revisão agendada.")
-          }
-        >
-          Agendar revisão espaçada
-        </button>
-      </div>
-      <Notice text={task.message} />
-    </article>
-  );
-}
+import { Mistake } from "./mistake";
+import { Counts } from "./reasons";
 
 export function Errors() {
   const { value, error } = useLoad(listAttempts, []);
@@ -81,15 +14,31 @@ export function Errors() {
       {marked.length ? (
         <>
           <Counts items={marked} />
-          <h2>Questões classificadas</h2>
-          {marked.map((item) => (
-            <Mistake key={item.questionId} attempt={item} />
-          ))}
+          <div className="nb-section">
+            <h2>Questões classificadas</h2>
+            <span>
+              {marked.length} {marked.length === 1 ? "questão" : "questões"}
+            </span>
+          </div>
+          <div className="nb-records">
+            {marked.map((item) => (
+              <Mistake key={item.questionId} attempt={item} />
+            ))}
+          </div>
         </>
       ) : (
-        <p className="panel">
-          Ao errar uma questão, escolha um motivo no resultado para registrar aqui.
-        </p>
+        <div className="nb-empty">
+          <div className="nb-illustration">
+            <img src="/art/sections/notebook-empty.png" alt="" />
+          </div>
+          <div>
+            <h2>Nenhuma questão classificada</h2>
+            <p>
+              Após errar uma questão, registre o motivo da resposta para retomá-la aqui.
+            </p>
+            <ButtonLink href="/questoes">Praticar questões</ButtonLink>
+          </div>
+        </div>
       )}
     </section>
   );
