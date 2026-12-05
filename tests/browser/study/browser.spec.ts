@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { question } from "./index";
+import { question } from "./fixture";
 
 test("abre o acervo e preserva a pesquisa na URL", async ({ page }) => {
   const response = await page.goto("/aulas");

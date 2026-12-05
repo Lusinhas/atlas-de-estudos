@@ -1,8 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-
-import { media } from "../fixtures/index.ts";
-import { type Client, error } from "../scenarios/index.ts";
+import { type Client, error } from "./client.ts";
+import { media } from "./fixtures/paths.ts";
 
 export async function download(api: Client) {
   const route = "/api/assets/media/test-http.svg";

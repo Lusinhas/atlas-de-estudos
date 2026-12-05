@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 
-import { type Client, error, json } from "../protocol/index.ts";
+import { type Client, error, json } from "../client.ts";
 
 export async function synchronization(
   api: Client,

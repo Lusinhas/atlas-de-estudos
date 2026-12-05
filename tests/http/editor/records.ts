@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 
-import { type Client, error, json } from "../scenarios/protocol/index.ts";
+import { type Client, error, json } from "../client.ts";
 import { lessonAndEssay } from "./library.ts";
 import { review } from "./review.ts";
 import { transfer } from "./transfer.ts";

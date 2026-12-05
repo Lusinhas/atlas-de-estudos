@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { legacyRecord } from "../notebook";
+import { legacyRecord } from "../notebook/fixture";
 import { testVault } from "./vault";
 
 test("cifra o caderno e o recupera com a frase em outro navegador", async ({

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { gunzipSync } from "node:zlib";
 
-import { type Client, json } from "../scenarios/protocol/index.ts";
+import { type Client, json } from "../client.ts";
 import type { RecordHeaders } from "./records.ts";
 
 type Part = { bytes: number; filename: string; url: string };

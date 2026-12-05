@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
 import { convertV4MiniflareOptions, Miniflare } from "miniflare";
-import { media } from "../fixtures/index.ts";
+import { media } from "../fixtures/paths.ts";
 
 const apiConfig = new URL("../../../services/backend/wrangler.jsonc", import.meta.url);
 

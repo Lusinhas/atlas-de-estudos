@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 
-import { type Client, error, json } from "../protocol/index.ts";
+import { type Client, error, json } from "../client.ts";
 import { synchronization } from "./sync.ts";
 
 export async function vault(api: Client) {

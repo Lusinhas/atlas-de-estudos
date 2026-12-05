@@ -59,7 +59,7 @@ check-tree:
 
 check-space:
 	$(BUN) scripts/spacing/index.ts
-	$(BUN) test ./tests/spacing/index.ts
+	$(BUN) test ./tests/spacing
 
 check-rust:
 	$(BUN) scripts/imports/index.ts

@@ -1,8 +1,7 @@
 import assert from "node:assert/strict";
-
-import { records } from "../../editor/index.ts";
-import { adminPassword } from "../../fixtures/index.ts";
-import { type Client, error, json } from "../protocol/index.ts";
+import { type Client, error, json } from "../client.ts";
+import { records } from "../editor/records.ts";
+import { adminPassword } from "../fixtures/paths.ts";
 
 const loginPath = "/api/admin/login";
 const sessionPath = "/api/admin/me";

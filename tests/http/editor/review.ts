@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 
-import { type Client, error, json } from "../scenarios/protocol/index.ts";
+import { type Client, error, json } from "../client.ts";
 import type { Entry, RecordHeaders, Request } from "./records.ts";
 
 export async function review(

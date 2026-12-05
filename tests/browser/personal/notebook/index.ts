@@ -1,1 +1,0 @@
-export { legacyRecord } from "./fixture";

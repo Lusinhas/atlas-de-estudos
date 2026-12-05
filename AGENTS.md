@@ -23,7 +23,7 @@
 - Em classes, apresente o estado e o construtor, os métodos públicos na sequência em que o consumidor os usa e os auxiliares privados relacionados. Em testes, ordene os cenários para apresentar o fluxo principal e depois as variações.
 - Antes de prosseguir com novas funcionalidades, revise todo o código já existente do pacote. Corrija primeiro o respiro, a organização das funções e os casos concretos de encapsulamento em classes. Registre as verificações e aplique os mesmos critérios aos novos arquivos.
 - Priorize segurança, velocidade e facilidade de manutenção. Centralize regras repetidas e valide entradas nas fronteiras do sistema. Verifique autorização, persistência, concorrência e desempenho pelos fluxos que as pessoas usam.
-- Escreva os testes de cada pacote em `tests/`, ao lado de `src/`. Reserve `tests/` da raiz para fluxos entre pacotes. Aplique as regras de índices também às suítes. Rode `make check-tree` e `make check-space` antes de encerrar uma entrega.
+- Escreva os testes de cada pacote em `tests/`, ao lado de `src/`. Na suíte de sistema em `tests/` da raiz, deixe o Bun e o Playwright descobrirem os arquivos `.test.ts` e `.spec.ts`. Agrupe os cenários e seus auxiliares por funcionalidade, com até quatro arquivos de código por pasta. Essas pastas podem conter subdiretórios e dispensam índices de agrupamento. Rode `make check-tree` e `make check-space` antes de encerrar uma entrega.
 - Depois da implementação e da integração, faça uma revisão independente de todo o repositório. Verifique estrutura, responsabilidades, ordem, legibilidade, segurança, consultas, compatibilidade e fluxos de uso. Corrija os problemas encontrados e repita as verificações relevantes.
 
 ## Plataforma

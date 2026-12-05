@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 
-import { error, json } from "../scenarios/protocol/index.ts";
+import { error, json } from "../client.ts";
 import type { Entry, RecordHeaders, Request } from "./records.ts";
 
 export async function lessonAndEssay(request: Request, headers: RecordHeaders) {

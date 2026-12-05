@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 
-import { type Client, error, json } from "../protocol/index.ts";
+import { type Client, error, json } from "../client.ts";
 
 type Draw = { id: string; revision: string };
 type Detail = Draw & { statement: unknown; choices: { letter: string }[] };

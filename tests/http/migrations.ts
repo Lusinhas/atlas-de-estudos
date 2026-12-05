@@ -2,9 +2,9 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 
-import { catalog } from "../fixtures/index.ts";
+import { catalog } from "./fixtures/paths.ts";
 
-const directory = new URL("../../../services/backend/migrations/", import.meta.url);
+const directory = new URL("../../services/backend/migrations/", import.meta.url);
 
 export function migrations() {
   const database = new DatabaseSync(":memory:");

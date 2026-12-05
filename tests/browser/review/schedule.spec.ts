@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { legacyRecord } from "../notebook";
+import { legacyRecord } from "../notebook/fixture";
 
 test("agenda três tarefas inéditas do assunto e preserva o plano", async ({ page }) => {
   await page.route("**/api/reviews**", async (route) => {

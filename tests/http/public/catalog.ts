@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 
-import { type Client, error, json, transport } from "../protocol/index.ts";
+import { type Client, error, json, transport } from "../client.ts";
 
 type Item = { id: string };
 type Page = { items: Item[]; total: number; page: number; pageSize: number };

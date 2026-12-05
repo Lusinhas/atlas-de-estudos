@@ -1,17 +1,14 @@
 import { test } from "node:test";
 
-import { download } from "./media/index.ts";
-import { migrations } from "./migrations/index.ts";
-
-import {
-  client,
-  editorial,
-  empty,
-  populated,
-  simulatedExam,
-  vault,
-} from "./scenarios/index.ts";
-import { start } from "./workers/index.ts";
+import { client } from "./client.ts";
+import { download } from "./media.ts";
+import { migrations } from "./migrations.ts";
+import { editorial } from "./private/editorial.ts";
+import { vault } from "./private/vault.ts";
+import { assessment } from "./public/assessment.ts";
+import { catalog, empty } from "./public/catalog.ts";
+import { simulatedExam } from "./public/simulation.ts";
+import { start } from "./workers/runtime.ts";
 
 test("reapplied D1 migrations preserve records and trigger behavior", migrations);
 
@@ -31,7 +28,10 @@ test("isolated HTTP integration on Workers", { timeout: 120_000 }, async (t) => 
   t.after(() => worker.stop());
   await scenario("health and empty D1 catalog", () => empty(api));
   await worker.fixtures.populate();
-  await scenario("catalog, pagination, filters and assessment", () => populated(api));
+  await scenario("catalog, pagination, filters and assessment", async () => {
+    await catalog(api);
+    await assessment(api);
+  });
   await scenario("published R2 media and unpublished object protection", () => {
     return download(api);
   });

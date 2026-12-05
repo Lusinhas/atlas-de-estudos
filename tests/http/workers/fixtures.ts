@@ -1,6 +1,6 @@
 import { join } from "node:path";
 
-import { catalog, simulation } from "../fixtures/index.ts";
+import { catalog, simulation } from "../fixtures/paths.ts";
 import { apiConfig, run } from "./commands.ts";
 import { seedObjects } from "./objects.ts";
 

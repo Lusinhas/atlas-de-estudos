@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 
-import { type Client, json } from "../protocol/index.ts";
+import { type Client, json } from "../client.ts";
 
 type Item = { id: string };
 

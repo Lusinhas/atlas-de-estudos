@@ -1,6 +1,6 @@
-import { start } from "../../http/workers/index.ts";
+import { start } from "../http/workers/runtime.ts";
 
-export async function serve() {
+async function serve() {
   const worker = await start({ port: 8790, seed: true });
   const stop = () =>
     void worker.stop().catch((error) => {
@@ -11,3 +11,5 @@ export async function serve() {
   process.once("SIGINT", stop);
   process.once("SIGTERM", stop);
 }
+
+await serve();

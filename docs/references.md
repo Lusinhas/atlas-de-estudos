@@ -20,7 +20,7 @@ O Pingora foi uma referência para distinguir a verificação de saúde da desco
 
 ## Sessão editorial e proteção contra CSRF
 
-As rotas editoriais autenticadas carregam a sessão antes de executar a operação. Nas escritas, conferem também a origem e o token de proteção contra CSRF. A suíte HTTP verifica a rejeição de requisições sem essas condições. [Extractor editorial](../services/backend/src/platform/routes/editor/support/access.rs) · [Validação da sessão](../services/backend/src/features/editor/auth/session.rs) · [Cenário de integração](../tests/http/scenarios/protected/editorial.ts) · [Guia da OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html)
+As rotas editoriais autenticadas carregam a sessão antes de executar a operação. Nas escritas, conferem também a origem e o token de proteção contra CSRF. A suíte HTTP verifica a rejeição de requisições sem essas condições. [Extractor editorial](../services/backend/src/platform/routes/editor/support/access.rs) · [Validação da sessão](../services/backend/src/features/editor/auth/session.rs) · [Cenário de integração](../tests/http/private/editorial.ts) · [Guia da OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html)
 
 ## Renderização no servidor e hidratação
 
