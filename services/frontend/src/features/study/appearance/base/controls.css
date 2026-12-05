@@ -1,8 +1,8 @@
 .st-box {
   background: white;
-  border: 1px solid var(--edge);
+  border: 1px solid #b5c7de;
   border-radius: 13px;
-  box-shadow: 0 3px 0 #c2d3ec;
+  box-shadow: 0 2px 0 #c5d4e9;
 }
 .st-study :is(a, button, summary) {
   transition:
@@ -46,7 +46,7 @@
   line-height: 1.2;
   min-height: 43px;
 }
-.st-study :is(.st-btn, button, summary, .st-box[href]):is(:hover, :focus-visible) {
+.st-study :is(.st-btn, button, .st-box[href]):is(:hover, :focus-visible) {
   transform: translateY(-1px);
 }
 .st-study .st-btn:active {
@@ -115,8 +115,21 @@
     scroll-behavior: auto;
   }
 }
-@media (prefers-reduced-motion: reduce) {
-  .st-study :is(a, button, summary) {
-    transition: none;
+@media (prefers-reduced-motion: no-preference) {
+  .st-study summary::after {
+    transition: transform 180ms ease;
+  }
+  @supports (interpolate-size: allow-keywords) {
+    .st-study details::details-content {
+      interpolate-size: allow-keywords;
+      block-size: 0;
+      overflow: clip;
+      transition:
+        block-size 180ms ease,
+        content-visibility 180ms allow-discrete;
+    }
+    .st-study details[open]::details-content {
+      block-size: auto;
+    }
   }
 }

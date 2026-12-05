@@ -3,17 +3,22 @@ import { Section } from "~/features/study/layout";
 import type { Lesson } from "~/features/study/reader/publication";
 import { lessonLink, updated } from "~/features/study/routing";
 
+import { Icon } from "~/ui/elements";
+
 export function Listing({ lesson, strategy }: { lesson: Lesson; strategy?: boolean }) {
   return (
     <a className="st-listing st-box" href={lessonLink(lesson)}>
       <div>
         <small>
-          {kinds[lesson.kind ?? "base"]} · {lesson.readingMinutes} min
+          <b>{kinds[lesson.kind ?? "base"]}</b>
+          <span>·</span> {lesson.readingMinutes} min
         </small>
         <h3>{lesson.title}</h3>
         {lesson.subtitle && <p>{lesson.subtitle}</p>}
       </div>
-      <span className="st-btn">Ler {strategy ? "estratégia" : "aula"} →</span>
+      <span className="st-btn">
+        Ler {strategy ? "estratégia" : "aula"} <Icon name="arrow" size={16} />
+      </span>
     </a>
   );
 }

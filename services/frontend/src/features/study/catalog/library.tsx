@@ -1,6 +1,7 @@
 import { areas, type Collection } from "~/features/study/course";
 import { Banner, Section, Trail } from "~/features/study/layout";
 import { updated } from "~/features/study/routing";
+import { Icon } from "~/ui/elements";
 import { Filter } from "./filter";
 import { Results } from "./results";
 
@@ -22,6 +23,7 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
           {Object.entries(areas).map(([key, label]) => (
             <a
               key={key}
+              data-area={key}
               aria-current={key === area ? "true" : undefined}
               href={updated(url, "area", key === area ? null : key)}
             >
@@ -34,7 +36,9 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
                 }
               />
               <strong>{label}</strong>
-              <span aria-hidden="true">→</span>
+              <span aria-hidden="true">
+                <Icon name="arrow" size={16} />
+              </span>
             </a>
           ))}
         </div>
@@ -53,7 +57,9 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
                 <small>
                   {c.stageCount} etapas · {c.count} aulas
                 </small>
-                <span aria-hidden="true">→</span>
+                <span aria-hidden="true">
+                  <Icon name="arrow" size={16} />
+                </span>
               </a>
             ))}
           </div>

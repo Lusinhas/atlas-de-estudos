@@ -13,19 +13,24 @@
   gap: 9px;
 }
 .st-directory summary {
-  padding: 13px 20px;
+  padding: 12.8px 20px;
   min-height: 61px;
   color: #223f71;
 }
 .st-directory summary strong {
-  font-size: clamp(17px, 1.36vw, 20px);
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  flex: 1;
+  font:
+    710 clamp(16.96px, 1.35vw, 19.44px) / 1.3 Inter,
+    sans-serif;
+  letter-spacing: -0.018em;
 }
 .st-directory summary small,
 .st-activities h2 small {
   margin-left: auto;
-  padding: 3px 7px;
+  padding: 2.56px 7.68px;
+  font:
+    400 12.64px / 1.3 Inter,
+    sans-serif;
   color: #426084;
   background: #eef4fb;
   border: 1px solid #c4d6ee;
@@ -69,7 +74,7 @@
   align-items: center;
   gap: 14px;
   min-height: 52px;
-  padding: 8px;
+  padding: 11.2px 6.4px;
 }
 .st-directory li a:hover {
   background: #eff5ff;
@@ -77,6 +82,11 @@
 .st-directory .st-time {
   margin-left: auto;
   white-space: nowrap;
+}
+.st-directory .st-time {
+  font:
+    480 13.28px / 1.4 Inter,
+    sans-serif;
 }
 .st-time::before {
   content: "◷ ";
@@ -95,18 +105,22 @@
 }
 @media (max-width: 720px) {
   .st-directory summary {
-    padding: 13px 10px;
-    gap: 6px;
+    padding: 12.8px 10.4px;
+    gap: 6.72px;
   }
-  .st-directory summary strong {
-    line-height: 1.3;
+  .st-directory summary small {
+    padding-inline: 5.12px;
+  }
+  .st-directory li strong {
+    font-size: 15.52px;
+    letter-spacing: -0.012em;
   }
   .st-directory ol {
-    padding: 3px 9px;
+    padding: 3.2px 8.8px;
   }
   .st-directory li a {
-    gap: 6px;
-    padding: 7px 0;
+    gap: 6.4px;
+    padding: 11.2px 0;
   }
   .st-time::before,
   .st-open {
@@ -117,6 +131,8 @@
   }
 }
 .st-directory li strong {
-  font-weight: 630;
+  flex: 1;
+  font-weight: 650;
+  line-height: 1.4;
   color: #233f70;
 }

@@ -11,7 +11,7 @@
   width: min(1224px, calc(100% - 80px));
   max-width: none;
   margin: 0 auto;
-  padding: 23px 0 54px;
+  padding: 17.6px 0 16px;
   font-family: Inter, system-ui, sans-serif;
 }
 .st-study :where(h1, h2, h3, p, figure, ol, fieldset) {
@@ -28,11 +28,11 @@
 .st-trail {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin: 0 0 20px;
-  min-height: 18px;
+  gap: 8.8px;
+  margin: 6.4px 0 20.8px;
   font-size: 13.76px;
-  line-height: 18px;
+  line-height: normal;
+  color: #47577a;
 }
 .st-trail a {
   color: #152d90;
@@ -40,7 +40,7 @@
 }
 .st-trail > :not(:first-child)::before {
   content: "/";
-  margin-right: 10px;
+  margin-right: 8.8px;
   font-weight: 400;
   color: #53698a;
 }
@@ -94,14 +94,14 @@
 .st-strategylink,
 .st-progress,
 .st-activities {
-  margin-top: 34px;
+  margin-top: 36px;
 }
 .st-section > h2 {
   font: 730 clamp(26.4px, 2.55vw, 38px) / 1.13 var(--incisa);
   letter-spacing: -0.022em;
-  padding-bottom: 10px;
-  border-bottom: 1px solid #c3d6ef;
-  margin-bottom: 14px;
+  padding-bottom: 9.6px;
+  border-bottom: 1px solid #c9d6e7;
+  margin-bottom: 14.4px;
 }
 .st-study summary {
   cursor: pointer;
@@ -122,10 +122,7 @@
 @media (max-width: 720px) {
   .wrap.page.st-study {
     width: calc(100% - 36px);
-    padding: 15px 0 32px;
-  }
-  .st-trail {
-    margin-bottom: 20px;
+    padding: 9.6px 0 16px;
   }
   .st-banner {
     grid-template-columns: 1fr;
@@ -137,21 +134,21 @@
     font-size: 32px;
   }
   .st-banner.st-large h1 {
-    font-size: 43px;
+    font-size: 43.2px;
   }
   .st-banner figure {
     border-left: 0;
     border-top: 2px solid var(--banner-edge);
-    padding: 8px 12px;
+    padding: 2px 0;
   }
   .st-banner img {
-    height: 94px;
+    height: 106px;
   }
   .st-section,
   .st-strategylink,
   .st-progress,
   .st-activities {
-    margin-top: 22px;
+    margin-top: 21.6px;
   }
   .st-section > h2 {
     font-size: 26.4px;
@@ -159,9 +156,4 @@
 }
 .st-banner img {
   padding: 10px;
-}
-@media (max-width: 720px) {
-  .st-banner img {
-    padding: 4px;
-  }
 }
