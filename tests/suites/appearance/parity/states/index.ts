@@ -5,13 +5,15 @@ import {
   applySteps,
   type Side,
   type Step,
-  selector,
+  stateRegion,
   stateTimeout,
   type Target,
 } from "./action";
 import { catalogStates } from "./catalog";
 import { platformStates } from "./platform";
 import { notes, readingStates } from "./reading";
+
+export { stateRegion };
 
 export type StateCase = {
   name: string;
@@ -50,28 +52,17 @@ export async function reveal(page: Page, side: Side, state: StateCase) {
   await page.emulateMedia({ reducedMotion: state.motion ?? "reduce" });
   const timeout = state.local ? 15_000 : stateTimeout;
   await applySteps(page, side, state.steps, timeout);
-  if (state.steps.at(-1)?.method !== "hover") {
-    await page.mouse.move(0, 0);
-  }
 
-  if (state.destinations?.length) {
-    const url = new URL(page.url());
-    if (!state.destinations.includes(url.pathname + url.search)) {
-      await page.waitForURL(
-        (target) =>
-          state.destinations?.includes(target.pathname + target.search) ?? false,
-        { timeout },
-      );
+  const destinations = state.destinations;
+  if (destinations?.length) {
+    const reached = (url: URL) => destinations.includes(url.pathname + url.search);
+    if (!reached(new URL(page.url()))) {
+      await page.waitForURL(reached, { timeout });
     }
   }
-  await page
-    .locator(selector(state.state, side))
-    .waitFor({ state: "visible", timeout });
-  await state.verify?.(page);
-}
 
-export function stateRegion(page: Page, side: Side, target: Target) {
-  return page.locator(selector(target, side));
+  await stateRegion(page, side, state.state).waitFor({ state: "visible", timeout });
+  await state.verify?.(page);
 }
 
 export function catalogReadingStates(pages: CatalogPage[]): StateCase[] {

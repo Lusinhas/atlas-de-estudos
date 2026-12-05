@@ -56,12 +56,15 @@ test("uma banca selecionada preserva nome, destino e foco ao mudar de tamanho", 
   const before =
     '<nav><a class="control" aria-current="true" href="/provas">AFA</a></nav>';
   const destination = "/provas?instituicoes=afa";
-  const after = `<fieldset aria-label="Instituição">
-    <a class="control" aria-current="true" href="/provas">AFA</a>
+  const after = `<fieldset aria-label="Filtrar por instituição">
+    <label class="control"><input name="instituicoes" type="checkbox" checked>AFA</label>
     <a href="/provas">Todas</a></fieldset>`;
+  const hitbox =
+    ".control{position:relative;width:64px}" +
+    ".control input{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0}";
   const [left, right] = await Promise.all([
     surface(page, "referencia", before),
-    surface(other, "candidata", after, ".control{width:64px}"),
+    surface(other, "candidata", after, hitbox),
   ]);
   expect((await compareBoard(left, other, "AFA", destination)).issues).toEqual([]);
 

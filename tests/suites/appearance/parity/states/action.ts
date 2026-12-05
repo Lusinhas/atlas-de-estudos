@@ -10,8 +10,8 @@ export type Step =
   | { method: "wait"; target: Target }
   | { method: "reload" };
 
-export function selector(target: Target, side: Side) {
-  return typeof target === "string" ? target : target[side];
+export function stateRegion(page: Page, side: Side, target: Target) {
+  return page.locator(typeof target === "string" ? target : target[side]);
 }
 
 export async function applySteps(
@@ -26,7 +26,7 @@ export async function applySteps(
       continue;
     }
 
-    const control = page.locator(selector(step.target, side));
+    const control = stateRegion(page, side, step.target);
 
     switch (step.method) {
       case "click":
@@ -85,5 +85,9 @@ export async function applySteps(
         await expect(control).toHaveValue(step.value, { timeout });
         break;
     }
+  }
+
+  if (steps.at(-1)?.method !== "hover") {
+    await page.mouse.move(0, 0);
   }
 }
