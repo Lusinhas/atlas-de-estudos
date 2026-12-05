@@ -40,7 +40,7 @@ export default defineConfig(({ mode, isSsrBuild }) => {
   if (isSsrBuild) {
     return {
       build: { target: "es2022", copyPublicDir: false },
-      ssr: { target: "webworker" },
+      ssr: { target: "webworker", noExternal: true },
     };
   }
 

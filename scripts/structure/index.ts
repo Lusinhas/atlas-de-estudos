@@ -10,6 +10,7 @@ const targets = [
   "services/web/src",
   "services/web/worker",
   "services/web/offline",
+  "services/web/runtime",
   "tests",
 ];
 
