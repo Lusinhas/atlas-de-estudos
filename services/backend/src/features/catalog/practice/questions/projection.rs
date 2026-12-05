@@ -9,6 +9,7 @@ const PREVIEW: &str = "substr(coalesce((
     SELECT group_concat(trim(piece.atom), ' ' ORDER BY piece.id)
     FROM json_tree(CASE WHEN json_valid(q.statement) THEN q.statement ELSE 'null' END) piece
     WHERE piece.type='text' AND trim(piece.atom)<>''
+      AND json_extract(piece.json,piece.path || '.type') IS NOT 'source'
       AND (piece.key IN ('text','alt','tex') OR piece.path LIKE '%.items'
            OR piece.path LIKE '%.rows[%]' OR piece.path LIKE '%.headers')
 ),q.statement_text),1,360)";
