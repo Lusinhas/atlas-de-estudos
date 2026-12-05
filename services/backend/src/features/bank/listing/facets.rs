@@ -1,49 +1,53 @@
-use serde_json::json;
+use crate::platform::{http::Error, store::Store};
 
-pub async fn questions(
-    db: &crate::platform::store::Store,
-) -> Result<serde_json::Value, crate::platform::http::Error> {
-    let mut result = json!({});
+pub async fn questions(db: &Store) -> Result<serde_json::Value, Error> {
+    let sql = r#"
+        WITH visible AS MATERIALIZED (
+            SELECT q.kind,q.difficulty,e.label phase,e.year,
+                i.slug board,i.name boardName,i.short_name shortName,
+                s.slug subject,s.area,s.id subjectId,s.name subjectName
+            FROM atlas_verified_question q JOIN atlas_booklet e ON e.id=q.exam_id
+            JOIN institutions i ON i.id=e.institution_id
+            LEFT JOIN subjects s ON s.id=q.subject_id
+        ), areas AS (
+            SELECT area,count(*) n FROM visible WHERE area<>''
+            GROUP BY area ORDER BY area
+        ), difficulties AS (
+            SELECT difficulty,count(*) n FROM visible WHERE difficulty<>''
+            GROUP BY difficulty ORDER BY difficulty
+        ), boards AS (
+            SELECT board,boardName,shortName,count(*) n FROM visible WHERE board<>''
+            GROUP BY board ORDER BY shortName
+        ), kinds AS (
+            SELECT kind,count(*) n FROM visible WHERE kind<>''
+            GROUP BY kind ORDER BY kind
+        ), phases AS (
+            SELECT phase,count(*) n FROM visible WHERE phase<>''
+            GROUP BY phase ORDER BY phase
+        ), subject_counts AS (
+            SELECT subject,area,subjectId,subjectName,count(*) n FROM visible
+            WHERE subject<>'' GROUP BY subject ORDER BY subject
+        ), years AS (
+            SELECT year,count(*) n FROM visible WHERE year<>''
+            GROUP BY year ORDER BY year DESC
+        )
+        SELECT
+            (SELECT json_group_array(json_object('area',area,'value',area,'count',n))
+                FROM areas) AS "@areas",
+            (SELECT json_group_array(json_object('difficulty',difficulty,
+                'value',difficulty,'count',n)) FROM difficulties) AS "@difficulties",
+            (SELECT json_group_array(json_object('slug',board,'name',boardName,
+                'shortName',shortName,'count',n)) FROM boards) AS "@institutions",
+            (SELECT json_group_array(json_object('kind',kind,'count',n))
+                FROM kinds) AS "@kinds",
+            (SELECT json_group_array(json_object('value',phase,'count',n))
+                FROM phases) AS "@phases",
+            (SELECT json_group_array(json_object('slug',subject,'area',area,
+                'id',subjectId,'name',subjectName,'count',n)) FROM subject_counts)
+                AS "@subjects",
+            (SELECT json_group_array(json_object('year',year,'questionCount',n,
+                'count',n)) FROM years) AS "@years"
+    "#;
 
-    for (key, columns, group, order) in [
-        ("areas", "_area area,_area value", "_area", "_area"),
-        (
-            "difficulties",
-            "difficulty,difficulty value",
-            "difficulty",
-            "difficulty",
-        ),
-        (
-            "institutions",
-            "_board slug,json_extract(\"@institution\",'$.name') name,
-            json_extract(\"@institution\",'$.shortName') shortName",
-            "_board",
-            "shortName",
-        ),
-        ("kinds", "kind", "kind", "kind"),
-        ("phases", "_phase value", "_phase", "_phase"),
-        (
-            "subjects",
-            "_subject slug,_area area,json_extract(\"@subject\",'$.id') id,
-            json_extract(\"@subject\",'$.name') name",
-            "_subject",
-            "_subject",
-        ),
-        (
-            "years",
-            "_year year,count(*) questionCount",
-            "_year",
-            "_year DESC",
-        ),
-    ] {
-        let sql = format!(
-            "SELECT {columns},count(*) count FROM atlas_question WHERE _visible
-             AND {group} IS NOT NULL AND {group} <> '' GROUP BY {group}
-             ORDER BY {order}"
-        );
-
-        result[key] = json!(db.rows(&sql, &[]).await?);
-    }
-
-    Ok(result)
+    db.one(sql, &[]).await
 }

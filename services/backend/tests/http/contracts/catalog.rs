@@ -1,4 +1,4 @@
-use crate::host::Site;
+use crate::host::{Site, json_body};
 
 pub fn catalog(site: &Site) {
     assert_eq!(site.get("/api/health", &[]).status(), 200);
@@ -6,7 +6,7 @@ pub fn catalog(site: &Site) {
     let detail = site.get(&format!("/api/questions/{question}"), &[]);
 
     assert_eq!(detail.status(), 200);
-    let detail = crate::host::json_body(detail);
+    let detail = json_body(detail);
     let prompt = detail["statement"][0]["text"]
         .as_str()
         .expect("question text");
@@ -33,6 +33,7 @@ pub fn catalog(site: &Site) {
 
     assert_eq!(missing.status(), 404);
     course_image(site);
+    filters(site);
 }
 
 fn course_image(site: &Site) {
@@ -46,4 +47,17 @@ fn course_image(site: &Site) {
 
     assert_eq!(bytes.get(..4), Some(b"RIFF".as_slice()));
     assert_eq!(bytes.get(8..12), Some(b"WEBP".as_slice()));
+}
+
+fn filters(site: &Site) {
+    let listing = json_body(site.get("/api/questions?pageSize=1", &[]));
+    let facets = &listing["facets"];
+    let catalog = json_body(site.get("/api/catalog", &[]));
+
+    assert_eq!(facets["years"][0]["year"], 2026);
+    assert_eq!(facets["years"], catalog["years"]);
+    assert_eq!(facets["subjects"][0]["slug"], "matematica");
+    assert_eq!(facets["institutions"][0]["shortName"], "BL");
+    assert_eq!(facets["areas"][0]["count"], catalog["totals"]["questions"]);
+    assert_eq!(facets["phases"], serde_json::json!([]));
 }
