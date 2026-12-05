@@ -1,5 +1,5 @@
 import { expect, type Page, test } from "@playwright/test";
-import { code, passkeys } from "./authenticator";
+import { code, enrollTotp, passkeys } from "./authenticator";
 import { signIn, signOut, studentSite } from "./fixture";
 
 test.use({ trace: "off", screenshot: "off", video: "off" });
@@ -39,9 +39,24 @@ test("o estudante cadastra os dois fatores e escolhe um a cada acesso", async ({
     await expect(
       page.getByRole("button", { name: "Remover Chave local" }),
     ).toBeVisible();
+    await detach();
+  } finally {
+    await site.close();
+  }
+});
+
+test("o estudante confirma a remoção do último fator com a senha", async ({ page }) => {
+  test.setTimeout(90_000);
+  const site = await studentSite();
+
+  try {
+    const detach = await passkeys(page);
+    await signIn(page, site.origin, site.first);
+    await enrollPasskey(page, site.first.password);
     const remove = page.getByRole("button", { name: "Remover Chave local" });
     await remove.click();
     const dialog = page.getByRole("dialog", { name: "Remover Chave local?" });
+    await expect(dialog.getByText(/remover o último método/)).toBeVisible();
     await dialog.getByRole("button", { name: "Cancelar" }).click();
     await expect(remove).toBeFocused();
     await remove.click();
@@ -49,48 +64,13 @@ test("o estudante cadastra os dois fatores e escolhe um a cada acesso", async ({
     await dialog.getByRole("button", { name: "Remover método" }).click();
     await expect(remove).toHaveCount(0);
     await expect(
-      page.getByRole("button", { name: "Remover aplicativo autenticador" }),
+      page.getByText("Você ainda não cadastrou um segundo método de acesso."),
     ).toBeVisible();
-
     await detach();
   } finally {
     await site.close();
   }
 });
-
-async function enrollTotp(page: Page, password: string) {
-  await page
-    .getByRole("button", { name: "Configurar aplicativo autenticador" })
-    .click();
-  const dialog = page.getByRole("dialog", {
-    name: "Configurar aplicativo autenticador",
-  });
-  await dialog.getByLabel("Senha atual").fill(password);
-  await dialog.getByRole("button", { name: "Continuar" }).click();
-  const image = dialog.getByRole("img", { name: /Código QR/ });
-  await expect(image).toBeVisible();
-  expect(
-    await image.evaluate((node) =>
-      (node as HTMLImageElement).src.startsWith("data:image/svg+xml,"),
-    ),
-  ).toBe(true);
-  const uri = await dialog
-    .getByRole("link", { name: "Abrir no aplicativo autenticador" })
-    .getAttribute("href");
-  if (!uri) {
-    throw new Error("A provisão local precisa informar o endereço do autenticador.");
-  }
-
-  const used = await code(uri, -1);
-  await dialog.getByLabel("Código de seis dígitos").fill(used);
-  await dialog.getByRole("button", { name: "Confirmar e ativar" }).click();
-  await expect(dialog).toHaveCount(0);
-  await expect(
-    page.getByRole("button", { name: "Remover aplicativo autenticador" }),
-  ).toBeVisible();
-
-  return { used, uri };
-}
 
 async function enrollPasskey(page: Page, password: string) {
   await page.getByRole("button", { name: "Cadastrar passkey" }).click();
