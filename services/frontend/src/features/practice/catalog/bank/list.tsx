@@ -21,7 +21,11 @@ export function Bank({ url, listing }: { url: URL; listing: Listing<Question> })
         art="questions.webp"
       />
       <Filters url={url} facets={listing.facets ?? {}} />
-      <h2 className="pr-section">{formatCount(listing.total)} questões encontradas</h2>
+      <h2 className="pr-section">
+        {listing.total === 1
+          ? "1 questão encontrada"
+          : `${formatCount(listing.total)} questões encontradas`}
+      </h2>
       <ul className="pr-list" aria-label="Questões disponíveis">
         {listing.items.map((q) => (
           <Row

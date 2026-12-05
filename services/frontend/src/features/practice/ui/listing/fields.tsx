@@ -25,6 +25,9 @@ export function Select({
       <span className="pr-select">
         <select name={name} defaultValue={initial ?? ""}>
           <option value="">{empty ?? "Todas as opções"}</option>
+          {initial && !options.some(({ value }) => value === initial) && (
+            <option value={initial}>{initial}</option>
+          )}
           {options.map((o) => (
             <option value={o.value} key={o.value}>
               {o.label}

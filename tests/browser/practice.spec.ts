@@ -2,6 +2,25 @@ import { expect, test } from "@playwright/test";
 
 import { question } from "../support/catalog";
 
+test("o formulário mantém a fase de um link mesmo sem ela no catálogo", async ({
+  page,
+}) => {
+  await page.goto("/questoes?fases=Etapa+%C3%BAnica");
+
+  await expect(page.getByLabel("Fase", { exact: true })).toHaveValue("Etapa única");
+  await page.getByLabel("Pesquisar", { exact: true }).fill("razão");
+  await page.getByRole("button", { name: "Buscar questões" }).click();
+
+  await expect(page).toHaveURL(
+    (url) =>
+      url.searchParams.get("busca") === "razão" &&
+      url.searchParams.get("fases") === "Etapa única",
+  );
+  await expect(
+    page.getByRole("heading", { name: "0 questões encontradas" }),
+  ).toBeVisible();
+});
+
 test("as pistas e o motivo do erro acompanham a questão até o caderno", async ({
   page,
 }) => {
