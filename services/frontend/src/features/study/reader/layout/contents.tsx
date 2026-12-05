@@ -11,7 +11,10 @@ function entries(
   mode: Mode,
 ): { id: string; title: string; level?: number }[] {
   const { lesson, study } = data;
-  const { theory, examples } = partition(lesson.content ?? []);
+  const { theory, examples } = partition(
+    lesson.content ?? [],
+    study.fractionModel?.caption,
+  );
 
   if (mode === "exercicios") {
     return [

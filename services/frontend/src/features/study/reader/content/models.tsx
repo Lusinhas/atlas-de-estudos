@@ -1,6 +1,7 @@
 import { useState } from "react";
 import type { Study } from "~/features/study/reader/publication";
 import { RichText } from "~/ui/content";
+import { Prose } from "~/ui/content/prose";
 
 export function Fractions({ model }: { model: NonNullable<Study["fractionModel"]> }) {
   const rows = model.equivalent ? [model, model.equivalent] : [model];
@@ -10,22 +11,24 @@ export function Fractions({ model }: { model: NonNullable<Study["fractionModel"]
 
   return (
     <figure id="representacao-fracoes" className="st-fractions">
-      <strong>{equivalent ? "Frações equivalentes" : "Representação da fração"}</strong>
-      {rows.map((f) => (
-        <div className="st-fraction" key={f.total}>
-          <span role="img" aria-label={`${f.selected} sobre ${f.total}`}>
-            {f.selected}
-            <hr />
-            {f.total}
-          </span>
-          <div role="img" aria-label={f.caption}>
-            {Array.from({ length: f.total }, (_, j) => j + 1).map((part) => (
-              <i key={part} data-filled={part <= f.selected} />
-            ))}
-          </div>
-        </div>
-      ))}
       <figcaption>
+        {equivalent ? "Frações equivalentes" : "Representação da fração"}
+      </figcaption>
+      <div className="st-strips">
+        {rows.map((row, index) => (
+          <div className="st-fraction" key={index === 0 ? "base" : "equivalent"}>
+            <span role="img" aria-label={`${row.selected} sobre ${row.total}`}>
+              <Prose compact text={`\\(\\frac{${row.selected}}{${row.total}}\\)`} />
+            </span>
+            <div role="img" aria-label={row.caption}>
+              {Array.from({ length: row.total }, (_, j) => j + 1).map((part) => (
+                <i key={part} data-filled={part <= row.selected} />
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+      <p className="st-caption">
         {equivalent && model.total === 4 && model.equivalent?.total === 8 ? (
           <>
             <b>Cada quarto vale dois oitavos.</b> A área azul é a mesma nas duas barras.
@@ -33,7 +36,7 @@ export function Fractions({ model }: { model: NonNullable<Study["fractionModel"]
         ) : (
           (model.equivalent?.caption ?? model.caption)
         )}
-      </figcaption>
+      </p>
     </figure>
   );
 }

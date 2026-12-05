@@ -64,24 +64,25 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
             <>
               <Sources data={data} />
               <Notes id={lesson.slug} title={lesson.title} url={path} />
-              <button
-                type="button"
-                className="st-btn st-primary st-complete"
-                aria-pressed={progress.complete}
-                onClick={() =>
-                  progress
-                    .toggle()
-                    .catch(() => setError("Não foi possível salvar a leitura."))
-                }
-              >
-                {progress.complete
-                  ? strategy
-                    ? "Estratégia concluída"
-                    : "Aula concluída"
-                  : `Marcar ${strategy ? "estratégia" : "aula"} como concluída`}
-              </button>
-              {error && <p role="status">{error}</p>}
-              <nav className="st-actions">
+              <div className="st-lessonactions">
+                <button
+                  type="button"
+                  className="st-btn st-primary st-complete"
+                  aria-pressed={progress.complete}
+                  onClick={() =>
+                    progress
+                      .toggle()
+                      .catch(() => setError("Não foi possível salvar a leitura."))
+                  }
+                >
+                  {progress.complete
+                    ? strategy
+                      ? "Estratégia concluída"
+                      : "Aula concluída"
+                    : `Marcar ${strategy ? "estratégia" : "aula"} como concluída`}
+                </button>
+                {error && <p role="status">{error}</p>}
+
                 {data.previous && (
                   <Link href={lessonLink(data.previous)}>
                     {strategy ? "Estratégia anterior" : "Aula anterior"}
@@ -92,7 +93,7 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
                     {strategy ? "Próxima estratégia" : "Próxima aula"}
                   </Link>
                 )}
-              </nav>
+              </div>
             </>
           )}
         </div>

@@ -125,3 +125,38 @@
   width: 30.5px;
   height: 30.5px;
 }
+
+.st-lessonactions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 10.4px;
+  margin-top: 16px;
+  padding-bottom: 2px;
+}
+.st-study .st-lessonactions .st-btn {
+  min-height: 46px;
+  padding: 0 15.2px;
+  font:
+    690 15.2px / 1.3 Inter,
+    sans-serif;
+  border: 1px solid #9cb3d5;
+  box-shadow: 0 2px 0 #9fb6d6;
+}
+.st-study .st-lessonactions .st-primary {
+  background: #2648cc;
+  border-color: #2d4d86;
+  color: white;
+  box-shadow: 0 2px 0 #1b397f;
+}
+.st-lessonactions [role="status"] {
+  flex-basis: 100%;
+}
+@media (max-width: 720px) {
+  .st-lessonactions {
+    margin-top: 12px;
+  }
+  .st-lessonactions .st-btn {
+    width: 100%;
+  }
+}

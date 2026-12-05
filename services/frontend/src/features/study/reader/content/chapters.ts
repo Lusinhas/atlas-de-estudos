@@ -8,7 +8,7 @@ export interface Chapter {
   group?: number;
 }
 
-export function partition(blocks: Block[]) {
+export function partition(blocks: Block[], figureCaption?: string) {
   const theory: Chapter[] = [];
   const examples: Chapter[] = [];
   const exercises: Chapter[] = [];
@@ -20,7 +20,18 @@ export function partition(blocks: Block[]) {
   theory.push(chapter);
 
   for (const [i, block] of blocks.entries()) {
-    if (block.type === "source") {
+    const following = blocks[i + 1];
+    const citation =
+      block.role === "note" &&
+      following?.type === "source" &&
+      following.text === block.text;
+    const caption =
+      figureCaption &&
+      block.type === "paragraph" &&
+      block.text === figureCaption &&
+      !block.activity;
+
+    if (block.type === "source" || citation || caption) {
       continue;
     }
 

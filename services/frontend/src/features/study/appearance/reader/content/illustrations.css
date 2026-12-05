@@ -42,7 +42,7 @@
 .st-fraction i[data-filled="true"] {
   background: #243f81;
 }
-.st-fractions figcaption {
+.st-fractions .st-caption {
   color: #4b6485;
 }
 .st-polynomial .st-actions {
@@ -74,24 +74,51 @@
   color: white;
 }
 .st-fractions {
-  padding: 16px 16px 0;
+  --strip-inset: 20.8px;
+  padding: 0;
   background: #f4f8fd;
-  margin-bottom: 6.91px;
-}
-.st-fraction {
-  gap: 12.8px;
-  margin: 7.2px 0;
-  min-height: 62.47px;
-}
-.st-fraction > div {
-  height: 30px;
+  margin: 1.1em 0 0.4em;
 }
 .st-fractions figcaption {
+  padding: 16px var(--strip-inset) 0;
+  font:
+    680 1em / 1.3 Inter,
+    sans-serif;
+}
+.st-strips {
+  display: grid;
+  gap: 7.2px;
+  padding: 12.8px var(--strip-inset);
+}
+.st-fraction {
+  gap: 18.4px;
+  margin: 0;
+  min-height: 62.47px;
+}
+.st-fraction > span {
+  font-size: 1.12em;
+  min-width: 22.22px;
+}
+.st-fraction > div {
+  height: 30.08px;
+}
+.st-fraction i[data-filled="true"] {
+  background: #1e4084;
+}
+.st-paper .st-fractions .st-caption {
+  padding: 11.52px 0 14.4px;
+  margin: 0 var(--strip-inset);
   border-top: 1px solid #d5e0ee;
-  padding: 11.5px 0 14.4px;
-  margin: 5.6px 0 0;
   font:
     500 0.94em / 1.72 Inter,
     sans-serif;
   color: #334c6c;
+}
+@media (max-width: 720px) {
+  .st-fractions {
+    --strip-inset: 16px;
+  }
+  .st-fraction {
+    gap: 12.8px;
+  }
 }

@@ -2,6 +2,7 @@ import { groups } from "~/features/study/course";
 import { Formulas, readingBlocks, Terms } from "~/features/study/reader/materials";
 import { Polynomial } from "~/features/study/reader/pilots/polynomial";
 import type { Reading } from "~/features/study/reader/publication";
+import { Method } from "~/features/study/reader/sections";
 import { RichText } from "~/ui/content";
 import { Icon } from "~/ui/elements";
 import { partition } from "./chapters";
@@ -9,7 +10,7 @@ import { Fractions } from "./models";
 
 export function Theory({ data }: { data: Reading }) {
   const { lesson, study } = data;
-  const chapters = partition(lesson.content ?? []).theory;
+  const chapters = partition(lesson.content ?? [], study.fractionModel?.caption).theory;
   const pages = groups(chapters, (chapter) => String(chapter.group ?? 0));
   const polynomial = lesson.urlSlug === "polinomios-multiplicidade-e-raizes-complexas";
   const division = chapters.find((c) =>
@@ -25,25 +26,46 @@ export function Theory({ data }: { data: Reading }) {
           <p>A leitura completa desta aula ainda não está disponível.</p>
         </article>
       )}
-      {pages.map(([key, parts], page) => (
-        <article key={key} className="st-paper st-prose">
-          {parts.map((chapter, i) => {
-            const Heading =
-              i === 0 && page === 0 ? "h2" : chapter.level === 4 ? "h4" : "h3";
+      {pages.map(([key, parts], page) =>
+        parts[0].title === "Como escolher o método" ? (
+          <Method key={key} chapters={parts} />
+        ) : (
+          <article
+            key={key}
+            className="st-paper st-prose"
+            data-introduction={page === 0 || undefined}
+          >
+            {parts.map((chapter, i) => {
+              const Heading =
+                i === 0 && page === 0 ? "h2" : chapter.level === 4 ? "h4" : "h3";
 
-            return (
-              <section key={chapter.id} id={chapter.id}>
-                <Heading>{chapter.title}</Heading>
-                <RichText value={readingBlocks(chapter.blocks, study.formulaGuide)} />
-                {polynomial && chapter === (division ?? chapters[0]) && <Polynomial />}
-                {page === 0 && i === 0 && study.fractionModel && (
-                  <Fractions model={study.fractionModel} />
-                )}
-              </section>
-            );
-          })}
-        </article>
-      ))}
+              return (
+                <section
+                  key={chapter.id}
+                  id={chapter.id}
+                  data-lead={
+                    i === 0 &&
+                    (chapter.level === 2 ||
+                      !chapter.blocks.length ||
+                      parts.length === 1)
+                      ? true
+                      : undefined
+                  }
+                >
+                  <Heading>{chapter.title}</Heading>
+                  <RichText value={readingBlocks(chapter.blocks, study.formulaGuide)} />
+                  {polynomial && chapter === (division ?? chapters[0]) && (
+                    <Polynomial />
+                  )}
+                  {page === 0 && i === 0 && study.fractionModel && (
+                    <Fractions model={study.fractionModel} />
+                  )}
+                </section>
+              );
+            })}
+          </article>
+        ),
+      )}
       <Formulas study={study} />
       {study.concept && (
         <section id="conceito-da-aula" className="st-paper st-concept">
