@@ -669,6 +669,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/simulations/setup/](../../services/frontend/src/features/simulations/setup/)**
 
 - [index.ts](../../services/frontend/src/features/simulations/setup/index.ts) — Expõe o formulário de preparação do simulado.
+- [filters.tsx](../../services/frontend/src/features/simulations/setup/filters.tsx) — Preenche os filtros de banca e disciplina com os valores publicados do acervo.
 - [form.tsx](../../services/frontend/src/features/simulations/setup/form.tsx) — Reúne os filtros de acervo e os limites de tempo e quantidade e solicita o sorteio para iniciar a sessão.
 - [quantity.tsx](../../services/frontend/src/features/simulations/setup/quantity.tsx) — Mantém o campo numérico editável e permite aumentar e reduzir o valor com os limites da prova.
 

@@ -3,6 +3,7 @@
 | O que quero fazer | Guia |
 | --- | --- |
 | Abrir a plataforma no meu computador e criar um editor local | [Instalação local](local.md) |
+| Montar um simulado com prazo ou estudar no seu ritmo | [Praticar com simulados](simulations.md) |
 | Configurar contas, cargos, confirmação de e-mail e segunda etapa | [Contas e acesso](accounts.md) |
 | Consultar rotas, parâmetros e respostas do acervo | [API e Swagger](api.md) |
 | Conferir uma mudança e comparar as telas com o site publicado | [Verificação](verification.md) |

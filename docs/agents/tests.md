@@ -160,7 +160,8 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [offline.spec.ts](../../tests/suites/features/notebook/offline.spec.ts) — Verifica se um material preparado permanece acessível em uma nova aba sem conexão.
     - **practice/**
 
-      - [bank.spec.ts](../../tests/suites/features/practice/bank.spec.ts) — Testa o filtro de fase, as pistas e os erros no caderno, e a retomada e correção de um simulado.
+      - [bank.spec.ts](../../tests/suites/features/practice/bank.spec.ts) — Testa o filtro de fase e acompanha a revelação de pistas e a classificação de erros até o caderno.
+      - [simulation.spec.ts](../../tests/suites/features/practice/simulation.spec.ts) — Verifica limites e correção automática do modo cronometrado, retomada e entrega manual após seis horas no modo sem prazo.
     - **recovery/**
       - [email.spec.ts](../../tests/suites/features/recovery/email.spec.ts) — Redefine a senha por e-mail, valida a leitura dos fatores e as proteções do cookie persistente por HTTPS e encerra a sessão.
       - [factors.spec.ts](../../tests/suites/features/recovery/factors.spec.ts) — Redefine a senha com TOTP e passkey reais e confere a preservação da senha, da sessão e do link quando falta a comprovação.
