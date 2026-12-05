@@ -113,6 +113,24 @@
   font-size: inherit;
   font-weight: 460;
 }
+.st-form .pr-select {
+  display: block;
+  margin-top: 6.88px;
+}
+.st-form .pr-select select {
+  width: 100%;
+  margin-top: 0;
+  padding-inline-end: 38px;
+  appearance: none;
+}
+@media (forced-colors: active) {
+  .st-form .pr-select select {
+    appearance: auto;
+  }
+  .st-form .pr-select svg {
+    display: none;
+  }
+}
 .st-form .st-btn {
   min-height: 44px;
   justify-self: start;

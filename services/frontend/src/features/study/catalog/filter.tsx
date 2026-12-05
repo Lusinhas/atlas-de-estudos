@@ -1,5 +1,7 @@
 import { areas, type Collection, kinds } from "~/features/study/course";
 
+import { Icon } from "~/ui/elements";
+
 export function Filter({ url, facets }: { url: URL; facets: Collection["facets"] }) {
   const fields = [
     ["Disciplina", "curso", facets.courses.map((c) => [c.slug, c.title])],
@@ -20,14 +22,17 @@ export function Filter({ url, facets }: { url: URL; facets: Collection["facets"]
       {fields.map(([title, name, options]) => (
         <label key={name}>
           {title}
-          <select name={name} defaultValue={url.searchParams.get(name) ?? ""}>
-            <option value="">Todas as opções</option>
-            {options.map(([value, text]) => (
-              <option key={value} value={value}>
-                {text}
-              </option>
-            ))}
-          </select>
+          <span className="pr-select">
+            <select name={name} defaultValue={url.searchParams.get(name) ?? ""}>
+              <option value="">Todas as opções</option>
+              {options.map(([value, text]) => (
+                <option key={value} value={value}>
+                  {text}
+                </option>
+              ))}
+            </select>
+            <Icon name="down" size={16} />
+          </span>
         </label>
       ))}
       <button type="submit" className="st-btn st-primary">
