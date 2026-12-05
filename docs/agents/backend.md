@@ -23,6 +23,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 - [bun.lock](../../services/backend/bun.lock) — Fixa a versão da biblioteca WebAuthn empacotada com o Worker.
 - [package.json](../../services/backend/package.json) — Declara a dependência JavaScript privada de WebAuthn.
 - [Cargo.toml](../../services/backend/Cargo.toml) — Define a crate `atlas-api`, os alvos dos testes nativos e as dependências de Axum, Workers, D1 e SQLite de teste.
+- [deny.toml](../../services/backend/deny.toml) — Define as regras de licenças, avisos de segurança, origens e versões aceitas no grafo Cargo.
 - [rust-toolchain.toml](../../services/backend/rust-toolchain.toml) — Seleciona a toolchain e os componentes usados para compilar em WebAssembly e verificar o Rust.
 - [rustfmt.toml](../../services/backend/rustfmt.toml) — Define as regras de formatação do código Rust do serviço.
 - [wrangler.jsonc](../../services/backend/wrangler.jsonc) — Configura o Worker do backend, os bindings `DB` e `MEDIA`, o diretório de migrações e os cronogramas de limpeza de mídia e de contadores de login.

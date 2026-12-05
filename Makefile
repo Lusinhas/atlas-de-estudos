@@ -4,6 +4,7 @@ BUN ?= bun
 WEB := services/frontend
 API := services/backend
 TARGET := wasm32-unknown-unknown
+CARGO_DENY_VERSION := 0.22.3
 LINT := ./node_modules/@biomejs/biome/bin/biome
 INSTALL := $(BUN) run --bun bun install
 MAKE_MODES := $(firstword -$(MAKEFLAGS))
@@ -17,8 +18,8 @@ export VISUAL_POSITION ?= top
 export VISUAL_SCREENS
 export WRANGLER_SEND_METRICS := false
 
-.PHONY: help install install-bun install-worker setup build build-frontend build-backend art-frontend dev serve admin admin-plan migrate \
-        check check-tree check-space check-docs check-origin check-rust check-ts check-workflows test test-unit \
+.PHONY: help install install-bun install-worker install-deny setup build build-frontend build-backend art-frontend dev serve admin admin-plan migrate \
+        check check-tree check-space check-docs check-origin check-rust check-deny check-ts check-workflows test test-unit \
         test-http test-browser test-frontend test-operations test-recovery chromium visual parity probe \
         audit plan deploy migrate-remote alerts alerts-plan
 
@@ -36,6 +37,9 @@ install-bun: ## Instalar as dependências JavaScript dos serviços, scripts e te
 install-worker: ## Instalar o compilador do Worker com a toolchain do backend.
 	cd $(API) && rustup toolchain install --component rust-docs
 	$(CARGO_JOBSERVER)cd $(API) && cargo install --locked --debug --version 0.9.0 worker-build
+
+install-deny: ## Instalar a versão fixada do cargo-deny para as verificações locais.
+	$(CARGO_JOBSERVER)cd $(API) && cargo install --locked --version $(CARGO_DENY_VERSION) cargo-deny
 
 setup: install migrate ## Instalar as dependências e preparar o banco local.
 
@@ -66,7 +70,7 @@ build-frontend: ## Compilar o site e preparar fontes e ilustrações.
 art-frontend: ## Preparar as ilustrações de um frontend já compilado.
 	$(BUN) run --bun --cwd $(WEB) build --art-only
 
-check: check-tree check-space check-docs check-rust check-ts ## Verificar estrutura, espaçamento, formatação e tipos.
+check: check-tree check-space check-docs check-rust check-deny check-ts ## Verificar código, tipos e política de dependências.
 
 check-tree: ## Conferir a organização dos módulos e testes.
 	$(BUN) scripts/index.ts verify tree
@@ -84,6 +88,9 @@ check-rust: ## Executar rustfmt e Clippy em código nativo e WebAssembly.
 	$(CARGO_JOBSERVER)cd $(API) && cargo fmt --check
 	$(CARGO_JOBSERVER)cd $(API) && cargo clippy --locked --all-targets -- -D warnings
 	$(CARGO_JOBSERVER)cd $(API) && cargo clippy --locked --target $(TARGET) --all-targets -- -D warnings
+
+check-deny: ## Conferir avisos, licenças, versões e origens das crates Rust.
+	$(CARGO_JOBSERVER)cd $(API) && cargo deny --locked check
 
 check-ts: ## Executar Biome e verificar os tipos com TypeScript.
 	cd $(WEB) && $(BUN) "$(LINT)" check --error-on-warnings .

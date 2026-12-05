@@ -6,7 +6,7 @@ O workflow **Atlas** roda nas pull requests. Em um push na `master`, o workflow 
 
 | Etapa | O que precisa passar |
 | --- | --- |
-| Código e dependências | Validação dos workflows com actionlint, estrutura e espaçamento, rustfmt, Clippy nativo e WebAssembly, Biome, TypeScript, comparação de origem, auditorias de Cargo e dos quatro lockfiles Bun (backend, frontend, scripts e testes). |
+| Código e dependências | Validação dos workflows com actionlint, estrutura e espaçamento, rustfmt, Clippy nativo e WebAssembly, Biome, TypeScript, comparação de origem, cargo-deny, cargo-audit e auditoria dos quatro lockfiles Bun (backend, frontend, scripts e testes). |
 | Compilação dos testes da API | Nextest compila e arquiva os executáveis das suítes Rust descobertas pelo Cargo. O Cargo também executa os testes de documentação. |
 | Compilação dos Workers | Compila o backend WebAssembly em release, prepara o frontend e guarda os arquivos dos dois Workers. As ilustrações são recuperadas nos runners que as usam. |
 | Contratos da API e testes Bun | Executa os binários Rust já compilados, os testes do frontend e da publicação, e recupera um acervo em outro banco D1 e bucket R2 locais. |
@@ -26,17 +26,19 @@ Entre execuções, o cache do Cargo reaproveita as dependências compatíveis co
 
 ```sh
 make chromium
+make install-deny
 make check
 make test
 ```
 
-O primeiro comando prepara o Chromium do Playwright. Em Linux sem as bibliotecas de sistema, use `bun run --cwd tests chromium --only-shell --with-deps`. Os testes de integração iniciam Workers isolados e usam um banco e um bucket temporários. Os testes de navegador percorrem o frontend nas dimensões de um computador e de um celular.
+Os dois primeiros comandos preparam o Chromium do Playwright e instalam a versão fixada do cargo-deny. Em Linux sem as bibliotecas de sistema, use `bun run --cwd tests chromium --only-shell --with-deps`. Os testes de integração iniciam Workers isolados e usam um banco e um bucket temporários. Os testes de navegador percorrem o frontend nas dimensões de um computador e de um celular.
 
 | Tarefa | Comando |
 | --- | --- |
 | Verificar se cada arquivo do projeto tem uma entrada no mapa para agentes | `make check-docs` |
 | Conferir a árvore de módulos ou o espaçamento | `make check-tree`, `make check-space` |
 | Verificar a formatação e executar Clippy nos testes nativos e no Worker WebAssembly | `make check-rust` |
+| Conferir avisos, licenças, versões e origens das crates do backend | `make check-deny` |
 | Verificar Biome e tipos | `make check-ts` |
 | Executar testes Rust de domínio e migrações e testes Bun do frontend | `make test-unit` |
 | Testar a API via HTTP em Rust e a interface em Chromium após compilar | `make test-http`, `make test-browser` |
@@ -47,6 +49,12 @@ O primeiro comando prepara o Chromium do Playwright. Em Linux sem as bibliotecas
 | Consultar avisos das dependências | `make audit`, com cargo-audit instalado |
 
 O cenário de recuperação de senha usa o executável `openssl` para emitir um certificado de curta duração para `127.0.0.1`. O navegador reconhece a chave desse cenário e o cliente da caixa de saída verifica o certificado. Os Workers e as mensagens do Miniflare ficam no computador do teste.
+
+## Política de dependências Rust
+
+`make check` inclui `make check-deny`. A política examina o grafo resolvido a partir do lockfile do backend e rejeita vulnerabilidades, versões retiradas do registro, licenças fora da lista permitida, versões declaradas com curinga e registros ou repositórios Git fora da lista aprovada. As versões transitivas duplicadas geram avisos. No lockfile atual, elas vêm de gerações distintas das dependências criptográficas, do roteador Axum e de macros Rust. No CI, o arquivo binário oficial do cargo-deny fica em cache e tem seu SHA-256 conferido antes de cada uso. [Política do backend](../../services/backend/deny.toml) · [Release do cargo-deny](https://github.com/EmbarkStudios/cargo-deny/releases/tag/0.22.3)
+
+`make audit` continua consultando o RustSec com cargo-audit e os quatro lockfiles Bun. O aviso de manutenção do Chrono, dependência do Workers Rust SDK, continua aparecendo em cargo-audit. A política do cargo-deny registra somente a exceção desse aviso até que o SDK deixe de depender do Chrono ou haja outra versão que resolva o aviso. [Aviso RUSTSEC-2026-0543](https://rustsec.org/advisories/RUSTSEC-2026-0543.html)
 
 ## Origem da implementação
 

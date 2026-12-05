@@ -16,6 +16,9 @@ jobs:
     name: Código e dependências
     runs-on: ubuntu-24.04
     timeout-minutes: 20
+    env:
+      CARGO_DENY_VERSION: '0.22.3'
+      CARGO_DENY_SHA256: f035cdae94653ba549241b4ef9e442b35649e9f7f5c1ee462381571763a9ff8c
     steps:
       - uses: actions/checkout@v7.0.1
         with:
@@ -23,6 +26,11 @@ jobs:
       - uses: ./.github/actions/bun
       - uses: ./.github/actions/rust
       - run: make install-bun
+      - name: Reaproveitar o arquivo oficial do cargo-deny
+        uses: actions/cache@v6.1.0
+        with:
+          path: ${{ runner.temp }}/cargo-deny.tgz
+          key: cargo-deny-${{ runner.os }}-${{ runner.arch }}-${{ env.CARGO_DENY_VERSION }}-${{ env.CARGO_DENY_SHA256 }}
       - name: Instalar verificadores com SHA-256 fixado
         working-directory: ${{ runner.temp }}
         run: |
@@ -34,7 +42,14 @@ jobs:
             https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz
           echo '8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8  actionlint.tgz' | sha256sum -c
           tar -xzOf actionlint.tgz actionlint > atlas-bin/actionlint
-          chmod +x atlas-bin/{cargo-audit,actionlint}
+          if [[ ! -f cargo-deny.tgz ]]; then
+            asset="cargo-deny-$CARGO_DENY_VERSION-x86_64-unknown-linux-musl.tar.gz"
+            curl -fsSL --retry 3 -o cargo-deny.tgz \
+              "https://github.com/EmbarkStudios/cargo-deny/releases/download/$CARGO_DENY_VERSION/$asset"
+          fi
+          printf '%s  cargo-deny.tgz\n' "$CARGO_DENY_SHA256" | sha256sum -c
+          tar -xzOf cargo-deny.tgz --wildcards '*/cargo-deny' > atlas-bin/cargo-deny
+          chmod +x atlas-bin/{cargo-audit,cargo-deny,actionlint}
       - run: make check-workflows check audit
       - name: Comparar com as revisões históricas
         env:
