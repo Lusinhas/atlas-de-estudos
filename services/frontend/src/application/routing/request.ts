@@ -5,6 +5,8 @@ export interface Snapshot {
   title: string;
   status: number;
   data: unknown;
+  landing?: boolean;
+  student?: { restricted: boolean; id?: string; editorial: boolean };
 }
 
 const titles: Record<string, string> = {
@@ -22,6 +24,10 @@ const titles: Record<string, string> = {
 };
 
 const specific: Record<string, string> = {
+  "/entrar": "Entrar no Atlas",
+  "/cadastro": "Criar conta de estudante",
+  "/conta": "Minha conta",
+  "/verificar-email": "Verificar e-mail",
   "/caderno/erros": "Caderno de erros",
   "/caderno/revisao": "Revisão espaçada",
   "/caderno/sem-rede": "Estudar sem rede",

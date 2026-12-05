@@ -1,11 +1,14 @@
+import { publicRequest } from "~/application/access";
+import { protectedAsset } from "~/application/access/assets";
 import { documentation } from "~/application/documentation";
 import { pageTitle } from "~/application/routing";
 import { type Environment, unavailable, WorkerRuntime } from "~/application/worker";
-import { load, redirect } from "./load";
+import { load } from "./load";
 import { documentResponse } from "./render";
 
 const staticPath =
-  /^\/(?:art|math|fonts|modules)\/|^\/(?:app\.(?:css|js)|sw\.js|favicon\.svg)$/;
+  /^\/(?:art|math|fonts|modules)\/.+\.(?:js|css|woff2?|png|jpe?g|webp|gif|svg|avif)$/i;
+const staticRoot = /^\/(?:app\.(?:css|js)|sw\.js|favicon\.svg)$/;
 
 export default {
   async fetch(request: Request, env: Environment) {
@@ -13,32 +16,42 @@ export default {
     const runtime = new WorkerRuntime(env);
 
     if (url.pathname === "/api/docs" || url.pathname.startsWith("/api/docs/")) {
-      return documentation(request, url.pathname, runtime);
+      return protectedAsset(request, runtime, (restricted) =>
+        documentation(request, url.pathname, runtime, restricted),
+      );
     }
 
     if (url.pathname.startsWith("/api/")) {
-      return runtime.forward("API", request);
+      return runtime.forward("API", publicRequest(request, url.pathname));
     }
 
     if (!["GET", "HEAD"].includes(request.method)) {
       return new Response(null, { status: 405, headers: { Allow: "GET, HEAD" } });
     }
 
-    if (staticPath.test(url.pathname)) {
+    if (url.pathname === "/sw.js") {
+      return protectedAsset(request, runtime, () => runtime.forward("ASSETS", request));
+    }
+
+    if (
+      staticRoot.test(url.pathname) ||
+      staticPath.test(url.pathname) ||
+      /^\/art\/[a-z0-9_-]+$/i.test(url.pathname)
+    ) {
       return runtime.forward("ASSETS", request);
     }
 
-    const location = redirect(url);
-
-    return location
-      ? Response.redirect(location, 308)
-      : documentRequest(request, url, runtime);
+    return documentRequest(request, url, runtime);
   },
 };
 
 async function documentRequest(request: Request, url: URL, runtime: WorkerRuntime) {
   try {
-    return documentResponse(await load(request, runtime), request.method);
+    const result = await load(request, runtime);
+
+    return result instanceof Response
+      ? result
+      : documentResponse(result, request.method);
   } catch {
     runtime.failure("ssr_render", 503);
 

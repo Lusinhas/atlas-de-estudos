@@ -1,3 +1,4 @@
+import { scoped } from "~/features/identity/session/scope";
 import { profile } from "./state";
 
 const name = "atlas-notebook-owner";
@@ -8,7 +9,7 @@ export async function activeOwner() {
 
 export function announceOwner(owner: string) {
   if (typeof BroadcastChannel !== "undefined") {
-    const channel = new BroadcastChannel(name);
+    const channel = new BroadcastChannel(scoped(name));
     channel.postMessage(owner);
     channel.close();
   } else {
@@ -18,7 +19,7 @@ export function announceOwner(owner: string) {
 
 export function onOwnerChange(listener: (owner: string) => void) {
   if (typeof BroadcastChannel !== "undefined") {
-    const channel = new BroadcastChannel(name);
+    const channel = new BroadcastChannel(scoped(name));
     channel.onmessage = (event) => {
       if (typeof event.data === "string") {
         listener(event.data);

@@ -4,6 +4,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [Arquivos na raiz](#raiz)
 - [Painel editorial](#editor)
+- [Acesso de estudantes](#identity)
 - [Página inicial](#home)
 - [Caderno e leitor offline](#notebook)
 - [Provas, questões e redação](#practice)
@@ -14,6 +15,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ## Raiz
 
 - [index.ts](../../services/frontend/src/styles/index.ts) — Reúne as folhas do caderno, prática, estudo, interface compartilhada, início, busca e painel editorial para o build do site.
+
+## [identity/](../../services/frontend/src/styles/identity/)
+
+- [index.ts](../../services/frontend/src/styles/identity/index.ts) — Carrega o cartão de acesso e os controles de conta.
+- [layout.css](../../services/frontend/src/styles/identity/layout.css) — Organiza o cartaz ilustrado e a área de entrada em duas colunas ou em pilha no celular.
+- [form.css](../../services/frontend/src/styles/identity/form.css) — Define campos, avisos, foco e animação de entrada dos formulários respeitando a preferência de movimento.
 
 ## [editor/](../../services/frontend/src/styles/editor/)
 

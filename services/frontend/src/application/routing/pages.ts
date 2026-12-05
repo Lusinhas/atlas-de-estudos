@@ -1,6 +1,7 @@
 import type { ReactElement } from "react";
 import { Editor, loadEditor } from "~/features/editor";
 import { Home } from "~/features/home";
+import { Identity } from "~/features/identity";
 import * as notebook from "~/features/notebook";
 import * as practice from "~/features/practice";
 import { loadSearch, SearchPage } from "~/features/search";
@@ -36,6 +37,8 @@ export function route(path: string): Route {
       return { Page: Home, loadPage: empty };
     case "search":
       return { Page: SearchPage, loadPage: loadSearch };
+    case "identity":
+      return { Page: Identity, loadPage: empty };
     case "editor":
       return { Page: Editor, loadPage: loadEditor };
   }

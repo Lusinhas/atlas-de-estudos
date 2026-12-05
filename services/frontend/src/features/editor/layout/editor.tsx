@@ -1,6 +1,7 @@
 import type { PageProps } from "~/application/routing";
 import { Catalog, Hints, RecordForm } from "~/features/editor/records";
 import { Account, type EditorState, Login, resources } from "~/features/editor/session";
+import { Students } from "~/features/editor/students";
 import { Transfer } from "~/features/editor/transfer";
 import { PageHeader } from "~/ui/elements";
 import { Dashboard, descriptions } from "./dashboard";
@@ -42,6 +43,8 @@ export function Editor({ data }: PageProps) {
         <Login />
       ) : home ? (
         <Dashboard state={state} />
+      ) : section === "estudantes" && state.students ? (
+        <Students catalog={state.students} token={token} term={state.term} />
       ) : section === "transferir" ? (
         <Transfer token={token} />
       ) : section === "conta" ? (
@@ -69,6 +72,10 @@ function heading(state: EditorState) {
 
   if (state.id) {
     return state.item ? "Editar registro" : "Criar registro";
+  }
+
+  if (state.section === "estudantes") {
+    return "Contas e acesso";
   }
 
   if (state.section === "transferir") {

@@ -2,22 +2,36 @@ import { renderToString } from "react-dom/server.edge";
 import { Atlas } from "~/application/client/app";
 import { route, type Snapshot } from "~/application/routing";
 import { documentHeaders } from "~/application/worker";
-
+import { Identity } from "~/features/identity/layout";
+import { readerPath } from "~/features/notebook/worker/policy";
 import { Preload } from "./preload";
 
 export function documentResponse(page: Snapshot, method: string) {
   const markup = method === "HEAD" ? null : renderToString(<Document page={page} />);
   const body = markup === null ? null : `<!doctype html>${markup}`;
 
-  return new Response(body, { status: page.status, headers: documentHeaders });
+  const headers = new Headers(documentHeaders);
+  headers.set("vary", "Cookie");
+
+  if (page.student?.id || page.student?.restricted) {
+    headers.set("cache-control", "private, no-store");
+  } else if (
+    page.student &&
+    new URL(page.url).pathname === readerPath &&
+    page.status === 200
+  ) {
+    headers.set("x-atlas-offline", "public");
+  }
+
+  return new Response(body, { status: page.status, headers });
 }
 
 function Document({ page }: { page: Snapshot }) {
-  const { Page } = route(new URL(page.url).pathname);
+  const Page = page.landing ? Identity : route(new URL(page.url).pathname).Page;
   const payload = JSON.stringify(page).replace(/</g, "\\u003c");
 
   return (
-    <html lang="pt-BR">
+    <html lang="pt-BR" data-student={page.student?.id}>
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />

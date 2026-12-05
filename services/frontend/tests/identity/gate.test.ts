@@ -1,0 +1,119 @@
+import { expect, test } from "bun:test";
+import worker from "~/application/server";
+import { destination } from "~/features/identity/session";
+import { bindings } from "../worker/requests";
+
+const guest = {
+  authenticated: false,
+  pendingMfa: false,
+  methods: [],
+  registrationOpen: false,
+  emailVerificationRequired: false,
+  accessRequired: true,
+};
+
+function host(student: object) {
+  const requests: { path: string; cookie: string | null }[] = [];
+  const API = {
+    async fetch(request: Request) {
+      const path = new URL(request.url).pathname;
+      requests.push({ path, cookie: request.headers.get("cookie") });
+      return path === "/api/student/session"
+        ? Response.json(student)
+        : new Response(null, { status: 404 });
+    },
+  };
+
+  return {
+    requests,
+    get(path: string, cookie = "") {
+      return worker.fetch(
+        new Request(new URL(path, "https://atlas.test"), { headers: { cookie } }),
+        { ...bindings, API },
+      );
+    },
+  };
+}
+
+test("somente o Início anônimo renderiza HTML no modo obrigatório", async () => {
+  const site = host(guest);
+  const home = await site.get("/");
+  expect(await home.text()).toContain("Entrar no Atlas");
+  const paths = [
+    "/aulas",
+    "/busca",
+    "/provas",
+    "/caderno",
+    "/admin",
+    "/api/docs",
+    "/api/docs/",
+    "/api/docs/swagger-ui.css",
+    "/aulas/estrategias-de-prova",
+    "/desconhecido.html",
+    "/caderno/sem-rede/leitor.html",
+    "/entrar",
+    "/cadastro",
+    "/conta",
+    "/verificar-email",
+  ];
+  for (const path of paths) {
+    const response = await site.get(path);
+
+    expect(response.status).toBe(303);
+    expect(response.headers.get("location")).toStartWith("/?conta=");
+    expect(response.headers.get("cache-control")).toContain("no-store");
+    expect(response.headers.get("vary")).toBe("Cookie");
+    expect(await response.text()).toBe("");
+  }
+
+  expect((await site.get("/sw.js")).status).toBe(403);
+  expect(new Set(site.requests.map(({ path }) => path))).toEqual(
+    new Set(["/api/student/session"]),
+  );
+});
+
+test("retorna ao caderno da prova sem guardar buscas, tokens nem endereços externos", async () => {
+  const origin = "https://atlas.test";
+  const site = host(guest);
+  const response = await site.get(
+    "/questoes/item?examId=simulado-2026&page=2&token=privado&busca=texto",
+  );
+  const login = new URL(response.headers.get("location") ?? "", origin);
+
+  expect(destination(login)).toBe("/questoes/item?examId=simulado-2026&page=2");
+  expect(login.href).not.toMatch(/privado|texto/);
+  for (const next of [
+    "//externo.test",
+    "/admin",
+    "/%2fexterno.test",
+    "/conta",
+    "https://x.test",
+  ]) {
+    login.searchParams.set("next", next);
+    expect(destination(login)).toBe("/conta");
+  }
+});
+
+test("a sessao de estudante só chega ao catálogo e à API de conta", async () => {
+  const id = crypto.randomUUID();
+  const cookie = `atlas_student_session=${id}; atlas_admin_csrf=other; tracking=other`;
+  const site = host({
+    ...guest,
+    authenticated: true,
+    role: "student",
+    id,
+    email: "conta@example.test",
+  });
+
+  expect((await site.get("/conta", cookie)).status).toBe(200);
+  expect((await site.get("/admin", cookie)).status).toBe(403);
+  expect(
+    (await site.get("/caderno/sem-rede", cookie)).headers.get("x-atlas-offline"),
+  ).toBeNull();
+  const reader = await site.get("/caderno/sem-rede/leitor.html", cookie);
+  expect(await reader.text()).toContain("A leitura sem rede está");
+  expect(reader.headers.get("cache-control")).toContain("private");
+  expect(
+    site.requests.every((call) => call.cookie === `atlas_student_session=${id}`),
+  ).toBe(true);
+});

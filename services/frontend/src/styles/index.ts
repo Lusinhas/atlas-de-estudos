@@ -5,3 +5,4 @@ import "./ui";
 import "./home";
 import "./search";
 import "./editor";
+import "./identity";

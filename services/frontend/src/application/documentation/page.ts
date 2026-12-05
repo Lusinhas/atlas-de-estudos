@@ -29,7 +29,12 @@ const page = `<!doctype html>
 </body>
 </html>`;
 
-export function documentation(request: Request, path: string, runtime: WorkerRuntime) {
+export function documentation(
+  request: Request,
+  path: string,
+  runtime: WorkerRuntime,
+  restricted = false,
+) {
   if (request.method !== "GET" && request.method !== "HEAD") {
     return new Response(null, { status: 405, headers: { Allow: "GET, HEAD" } });
   }
@@ -38,7 +43,11 @@ export function documentation(request: Request, path: string, runtime: WorkerRun
     return runtime.forward("ASSETS", request);
   }
 
-  return new Response(request.method === "HEAD" ? null : page, {
+  const html = restricted
+    ? page.replace('<html lang="pt-BR">', '<html lang="pt-BR" data-session>')
+    : page;
+
+  return new Response(request.method === "HEAD" ? null : html, {
     headers: { ...documentHeaders, "content-security-policy": policy },
   });
 }

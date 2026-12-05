@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { scoped } from "~/features/identity/session/scope";
 import { Exercises, Notes, useProgress } from "~/features/reading/actions";
 import { Examples, Theory } from "~/features/reading/content";
 import { ReaderHeader, Sequence, Tabs } from "~/features/reading/layout";
@@ -19,7 +20,7 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
   const [size, setSize] = useState(1);
   const [error, setError] = useState("");
   useEffect(() => {
-    const value = localStorage.getItem("atlas.reader.size");
+    const value = localStorage.getItem(scoped("atlas.reader.size"));
 
     if (value !== null && ["0", "1", "2"].includes(value)) {
       setSize(Number(value));
@@ -40,7 +41,7 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
           locked={!(progress.complete && progress.approved)}
           setSize={(n) => {
             setSize(n);
-            localStorage.setItem("atlas.reader.size", String(n));
+            localStorage.setItem(scoped("atlas.reader.size"), String(n));
           }}
         />
         <div className="st-pages st-change" key={mode}>

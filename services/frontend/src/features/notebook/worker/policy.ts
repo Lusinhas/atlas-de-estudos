@@ -1,7 +1,8 @@
 declare const ATLAS_READER_MODULES: string[];
 
 export const readerPath = "/caderno/sem-rede/leitor.html";
-export const cacheName = "atlas-reader-independent-v1";
+export const legacyCache = "atlas-reader-independent-v1";
+export const cacheName = "atlas-reader-public-v2";
 const mathFonts = [
   "AMS-Regular",
   "Caligraphic-Bold",

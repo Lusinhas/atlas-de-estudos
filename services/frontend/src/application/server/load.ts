@@ -1,8 +1,12 @@
+import { authorize, privateRedirect } from "~/application/access";
 import { pageTitle, route, type Snapshot, UnknownPage } from "~/application/routing";
 import type { WorkerRuntime } from "~/application/worker";
+import { accountScreen, titles } from "~/features/identity/layout/route";
+import { identityPath } from "~/features/identity/session";
+import { readerPath } from "~/features/notebook/worker/policy";
 import { pageApi } from "./subrequest";
 
-export function redirect(url: URL) {
+function redirectLegacy(url: URL) {
   const prefix = "/aulas/estrategias-de-prova";
 
   if (url.pathname === prefix || url.pathname.startsWith(`${prefix}/`)) {
@@ -21,7 +25,44 @@ export async function load(request: Request, runtime: WorkerRuntime) {
   const state: Snapshot = { url: url.href, data: null, status: 200, title: "" };
 
   try {
-    state.data = await handler.loadPage(url, pageApi(request, runtime));
+    const api = pageApi(request, runtime);
+    const { redirect, student, landing, denied } = await authorize(url, api);
+
+    if (redirect) {
+      return privateRedirect(redirect);
+    }
+
+    if (student) {
+      state.landing = landing;
+      state.student = {
+        restricted: student.accessRequired,
+        id: student.id,
+        editorial: student.role === "admin" || student.role === "editor",
+      };
+    }
+
+    if (denied) {
+      state.status = 403;
+      state.title = pageTitle(url, state.status);
+      return state;
+    }
+
+    const location = redirectLegacy(url);
+    if (location) {
+      return new Response(null, {
+        status: 308,
+        headers: { location, "cache-control": "private, no-store", vary: "Cookie" },
+      });
+    }
+
+    const offline = url.pathname === readerPath || url.pathname === "/caderno/sem-rede";
+    if (offline && (student?.accessRequired || student?.authenticated)) {
+      state.data = { offlineDisabled: true };
+    } else if (landing || identityPath(url.pathname)) {
+      state.data = student;
+    } else {
+      state.data = await handler.loadPage(url, api);
+    }
 
     if (handler.Page === UnknownPage) {
       state.status = 404;
@@ -43,7 +84,10 @@ export async function load(request: Request, runtime: WorkerRuntime) {
     }
   }
 
-  state.title = pageTitle(url, state.status, state.data);
+  state.title =
+    state.landing && state.status < 400
+      ? `${titles[accountScreen(url, !!state.student?.id)]} · Atlas de Estudos`
+      : pageTitle(url, state.status, state.data);
 
   return state;
 }

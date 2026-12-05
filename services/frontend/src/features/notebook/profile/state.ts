@@ -1,3 +1,4 @@
+import { studentId } from "~/features/identity/session/scope";
 import type { Device, Profile } from "~/features/notebook/database";
 import { notebook, read, transaction } from "~/features/notebook/database";
 import { legacyRows, migrate } from "./legacy";
@@ -24,7 +25,7 @@ async function initialize() {
   const marker = await read(
     db.transaction("meta").objectStore("meta").get("independent-import"),
   );
-  const previous = marker ? [] : await legacyRows();
+  const previous = marker || studentId() ? [] : await legacyRows();
   await transaction(db, ["meta", "records", "archives"], true, async (tx) => {
     const meta = tx.objectStore("meta");
 

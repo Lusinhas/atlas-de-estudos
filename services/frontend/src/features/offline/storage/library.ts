@@ -1,3 +1,4 @@
+import { scoped, studentId } from "~/features/identity/session/scope";
 import { openStore, read, transaction } from "~/features/notebook/database";
 import { names, store } from "./commit";
 import { importOld, removeOld } from "./legacy";
@@ -16,7 +17,7 @@ export function library() {
 }
 
 async function initialize() {
-  const db = await openStore("atlas-leituras-offline", 1, (target) => {
+  const db = await openStore(scoped("atlas-leituras-offline"), 1, (target) => {
     target.createObjectStore("items", { keyPath: "id" });
     target.createObjectStore("packets");
     target.createObjectStore("figures");
@@ -25,6 +26,10 @@ async function initialize() {
     db.close();
     pending = undefined;
   };
+
+  if (studentId()) {
+    return db;
+  }
 
   const ids = await read(db.transaction("items").objectStore("items").getAllKeys());
   await importOld(new Set(ids), (packet, images, date) =>
@@ -58,13 +63,16 @@ export async function savePacket(packet: Packet) {
   }
 
   await store(await library(), packet, images, new Date().toISOString(), false);
-  localStorage.removeItem(`atlas-download-removed:${packet.lesson.lesson.id}`);
+  localStorage.removeItem(scoped(`atlas-download-removed:${packet.lesson.lesson.id}`));
 }
 
 export async function removePacket(id: string) {
   const db = await library();
-  await removeOld(id);
-  localStorage.setItem(`atlas-download-removed:${id}`, "1");
+  if (!studentId()) {
+    await removeOld(id);
+  }
+
+  localStorage.setItem(scoped(`atlas-download-removed:${id}`), "1");
   await transaction(db, names, true, async (tx) => {
     tx.objectStore("items").delete(id);
     tx.objectStore("packets").delete(id);

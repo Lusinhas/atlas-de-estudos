@@ -1,4 +1,5 @@
 import { type ReactNode, useEffect, useMemo, useState } from "react";
+import { scoped } from "~/features/identity/session/scope";
 import { type CourseState, fromRecord } from "~/features/training/attempt/model";
 import { TrainingSession } from "~/features/training/attempt/session";
 import { ChallengePanel } from "./panel";
@@ -16,7 +17,7 @@ export function Guard({
   const [state, update] = useState<CourseState>(fromRecord);
   useEffect(() => {
     let active = true;
-    const key = "atlas.study.previous";
+    const key = scoped("atlas.study.previous");
     const last = sessionStorage.getItem(key);
     const ref = document.referrer && new URL(document.referrer);
     const draw = !!(
@@ -50,7 +51,7 @@ export function Guard({
     window.addEventListener("atlas-notebook", check);
     window.addEventListener("focus", check);
 
-    const channel = new BroadcastChannel("atlas-study");
+    const channel = new BroadcastChannel(scoped("atlas-study"));
     channel.onmessage = check;
 
     const notify = () => channel.postMessage("changed");

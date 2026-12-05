@@ -22,8 +22,20 @@ export function sectionOrder(path: string) {
   );
 }
 
-export function Links({ path, tools = false }: { path: string; tools?: boolean }) {
+export function Links({
+  path,
+  tools = false,
+  editorial = true,
+}: {
+  path: string;
+  tools?: boolean;
+  editorial?: boolean;
+}) {
   return (tools ? personal : sections).map(([href, label, icon]) => {
+    if (href === "/admin" && !editorial) {
+      return null;
+    }
+
     const active = path === href || path.startsWith(`${href}/`);
     const sync = icon === "devices";
 

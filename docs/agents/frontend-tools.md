@@ -118,6 +118,10 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [state.test.ts](../../services/frontend/tests/study/training/state.test.ts) — Confere o limite de chances, o efeito de uma conclusão inédita e a abertura da leitura e da prática nas abas corretas.
 
+### [tests/identity/](../../services/frontend/tests/identity/)
+
+- [gate.test.ts](../../services/frontend/tests/identity/gate.test.ts) — Confere as políticas de SSR, as rotas e os recursos restritos, o retorno seguro à prova e o isolamento dos cookies.
+
 ### [tests/worker/](../../services/frontend/tests/worker/)
 
 - [privacy.test.ts](../../services/frontend/tests/worker/privacy.test.ts) — Inspeciona os cookies encaminhados durante a renderização no servidor e limita o envio da sessão editorial ao painel.

@@ -27,6 +27,10 @@ SwaggerUIBundle({
       throw new Error("A documentação consulta apenas o contrato público do Atlas.");
     }
 
-    return { ...request, credentials: "omit", redirect: "error" };
+    const credentials = document.documentElement.hasAttribute("data-session")
+      ? "same-origin"
+      : "omit";
+
+    return { ...request, credentials, redirect: "error" };
   },
 });

@@ -1,3 +1,4 @@
+import { credentials } from "~/application/access";
 import type { Api } from "~/application/routing";
 import type { WorkerRuntime } from "~/application/worker";
 
@@ -14,15 +15,10 @@ export function pageApi(request: Request, runtime: WorkerRuntime): Api {
     const headers = new Headers(init?.headers);
     headers.delete("cookie");
 
-    if (target.pathname.startsWith("/api/admin/")) {
-      const cookies = (request.headers.get("cookie") ?? "")
-        .split(";")
-        .map((entry) => entry.trim())
-        .filter((entry) => /^atlas_admin_(session|csrf)=/.test(entry));
+    const cookie = credentials(target.pathname, request.headers.get("cookie"));
 
-      if (cookies.length) {
-        headers.set("cookie", cookies.join("; "));
-      }
+    if (cookie) {
+      headers.set("cookie", cookie);
     }
 
     return runtime.forward("API", new Request(target, { ...init, headers }));

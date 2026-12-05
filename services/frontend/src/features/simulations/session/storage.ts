@@ -1,9 +1,10 @@
+import { scoped } from "~/features/identity/session/scope";
 import type { Session } from "./state";
 
 type Store = Pick<Storage, "getItem" | "setItem" | "removeItem">;
 
 function storageKey(owner: string) {
-  return `atlas.practice.simulation.v2.${owner}`;
+  return scoped(`atlas.practice.simulation.v2.${owner}`);
 }
 
 export function restore(owner: string, storage?: Store): Session | null {

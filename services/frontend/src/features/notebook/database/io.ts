@@ -1,3 +1,5 @@
+import { studentId } from "~/features/identity/session/scope";
+
 export function read<T>(request: IDBRequest<T>): Promise<T> {
   return new Promise((resolve, reject) => {
     request.onsuccess = () => resolve(request.result);
@@ -23,6 +25,10 @@ export function openStore(
 }
 
 export async function existing(name: string) {
+  if (studentId()) {
+    return undefined;
+  }
+
   if (indexedDB.databases) {
     const databases = await indexedDB.databases();
 

@@ -1,3 +1,4 @@
+import { scoped } from "~/features/identity/session/scope";
 import { openStore } from "./io";
 
 function schema(db: IDBDatabase) {
@@ -21,5 +22,5 @@ function schema(db: IDBDatabase) {
 }
 
 export function notebook() {
-  return openStore("atlas-vivo", 2, schema);
+  return openStore(scoped("atlas-vivo"), 2, schema);
 }

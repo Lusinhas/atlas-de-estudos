@@ -1,3 +1,5 @@
+import { identityPath } from "~/features/identity/session/navigation";
+
 const sections = {
   aulas: "study",
   treinos: "study",
@@ -13,6 +15,10 @@ const sections = {
 export function section(path: string) {
   if (path === "/" || path === "/busca") {
     return path === "/" ? "home" : "search";
+  }
+
+  if (identityPath(path)) {
+    return "identity";
   }
 
   const key = path.split("/")[1] ?? "";

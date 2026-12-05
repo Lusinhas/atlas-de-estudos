@@ -1,4 +1,6 @@
 import type { Api } from "~/application/routing";
+import { type Directory, directory } from "~/features/editor/students/model";
+import type { StudentRole } from "~/features/identity/session/model";
 
 export const resources: Record<string, [string, string]> = {
   aulas: ["lessons", "Aulas"],
@@ -11,6 +13,9 @@ export const resources: Record<string, [string, string]> = {
 export type Row = Record<string, unknown>;
 export interface EditorState {
   token?: string;
+  students?: Directory;
+  role?: StudentRole;
+  studentSession?: boolean;
   term?: string;
   username?: string;
   mode?: string;
@@ -55,6 +60,13 @@ export async function loadEditor(url: URL, api: Api): Promise<EditorState> {
   const session = await auth.json();
   state.token = session.csrfToken;
   state.username = session.admin?.username;
+
+  state.role = session.admin?.role;
+  state.studentSession = session.studentSession === true;
+  if (section === "estudantes") {
+    state.students = await directory(url, api);
+    return state;
+  }
 
   const resource = resources[section]?.[0];
 

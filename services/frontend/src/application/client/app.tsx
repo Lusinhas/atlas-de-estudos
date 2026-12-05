@@ -11,7 +11,12 @@ export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) 
     </a>
   );
 
-  if (url.pathname === readerPath && page.status < 400) {
+  if (
+    url.pathname === readerPath &&
+    page.status < 400 &&
+    !page.student?.restricted &&
+    !page.student?.id
+  ) {
     return (
       <>
         {skip}
@@ -23,11 +28,19 @@ export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) 
   return (
     <>
       {skip}
-      <Header url={url} />
+      <Header
+        url={url}
+        editorial={!page.student?.restricted || page.student.editorial}
+        locked={!!page.student?.restricted && !page.student.id}
+      />
       <main id="conteudo" tabIndex={-1}>
         {page.status >= 400 ? <Missing status={page.status} /> : screen}
       </main>
-      <Footer path={url.pathname} />
+      <Footer
+        path={url.pathname}
+        signedIn={!!page.student?.id}
+        editorial={!!page.student?.editorial}
+      />
     </>
   );
 }

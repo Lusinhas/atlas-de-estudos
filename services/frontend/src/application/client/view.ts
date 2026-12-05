@@ -1,6 +1,7 @@
 import { section } from "~/application/routing/section";
 
 const views = {
+  identity: async () => (await import("~/features/identity/layout")).Identity,
   home: async () => (await import("~/features/home")).Home,
   search: async () => (await import("~/features/search/query")).SearchPage,
   study: async () => (await import("~/features/study/screen")).Page,
@@ -9,8 +10,8 @@ const views = {
   editor: async () => (await import("~/features/editor/layout")).Editor,
 };
 
-export function view(url: string, status: number) {
-  const domain = section(new URL(url).pathname);
+export function view(url: string, status: number, landing = false) {
+  const domain = landing ? "identity" : section(new URL(url).pathname);
 
   return status < 400 && domain ? views[domain]() : undefined;
 }

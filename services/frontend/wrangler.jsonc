@@ -12,7 +12,7 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/docs", "/api/docs/*"]
+    "run_worker_first": true
   },
   "services": [{ "binding": "API", "service": "atlas-backend" }]
 }

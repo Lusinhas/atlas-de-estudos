@@ -46,6 +46,18 @@ export async function loadPage(
 export function Page({ url: input, data }: { url: string | URL; data: unknown }) {
   const url = new URL(input, "https://atlas.local");
 
+  if (data && typeof data === "object" && "offlineDisabled" in data) {
+    return (
+      <div className="wrap page notebook">
+        <PageHeader title="Estudar sem rede" />
+        <section className="panel">
+          <p>A leitura sem rede está disponível apenas no acesso público sem conta.</p>
+          <a href="/aulas">Abrir biblioteca de aulas</a>
+        </section>
+      </div>
+    );
+  }
+
   if (url.pathname === readerPath) {
     return <Reader key={url.search} id={url.searchParams.get("aula") ?? ""} />;
   }

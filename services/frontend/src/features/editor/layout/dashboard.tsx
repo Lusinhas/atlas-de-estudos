@@ -35,31 +35,38 @@ export function Dashboard({ state }: { state: EditorState }) {
       </div>
       <h2>Ferramentas do acervo</h2>
       <div className="actions">
+        {(state.role === "admin" || !state.role) && (
+          <ButtonLink href="/admin/estudantes">Contas e acesso</ButtonLink>
+        )}
         <ButtonLink href="/admin/arquivos">Arquivos</ButtonLink>
         <ButtonLink href="/admin/transferir">Importação e exportação</ButtonLink>
       </div>
-      <details className="panel editor-account">
-        <summary>Conta editorial</summary>
-        <p>Usuário conectado: {state.username}</p>
-        <div className="actions">
-          <button
-            type="button"
-            className="button"
-            onClick={() =>
-              action.run(async () => {
-                await request("logout", "POST", state.token ?? "");
-                location.assign("/admin");
+      {state.studentSession ? (
+        <ButtonLink href="/conta">Minha conta</ButtonLink>
+      ) : (
+        <details className="panel editor-account">
+          <summary>Conta editorial</summary>
+          <p>Usuário conectado: {state.username}</p>
+          <div className="actions">
+            <button
+              type="button"
+              className="button"
+              onClick={() =>
+                action.run(async () => {
+                  await request("logout", "POST", state.token ?? "");
+                  location.assign("/admin");
 
-                return undefined;
-              })
-            }
-          >
-            Sair da administração
-          </button>
-          <ButtonLink href="/admin/conta">Alterar senha</ButtonLink>
-        </div>
-        {action.message && <p role="status">{action.message}</p>}
-      </details>
+                  return undefined;
+                })
+              }
+            >
+              Sair da administração
+            </button>
+            <ButtonLink href="/admin/conta">Alterar senha</ButtonLink>
+          </div>
+          {action.message && <p role="status">{action.message}</p>}
+        </details>
+      )}
     </>
   );
 }

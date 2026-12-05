@@ -21,6 +21,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [Editor administrativo](#features-editor)
 - [Arquivo de provas](#features-exams)
 - [Página inicial](#features-home)
+- [Identidade de estudantes](#features-identity)
 - [Caderno e perfil local](#features-notebook)
 - [Estudo sem rede](#features-offline)
 - [Rotas e transporte de prática](#features-practice)
@@ -54,6 +55,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[application/](../../services/frontend/src/application/)**
 
 - [index.ts](../../services/frontend/src/application/index.ts) — Expõe o componente raiz `Atlas` e os contratos de roteamento usados na renderização.
+
+**[application/access/](../../services/frontend/src/application/access/)**
+
+- [index.ts](../../services/frontend/src/application/access/index.ts) — Reúne a autorização da página e a seleção de cookies para o binding da API.
+- [assets.ts](../../services/frontend/src/application/access/assets.ts) — Consulta a política antes de servir a interface Swagger ou disponibilizar o Service Worker de leitura pública.
+- [headers.ts](../../services/frontend/src/application/access/headers.ts) — Filtra os cookies encaminhados conforme o domínio estudantil, editorial ou de cofre.
+- [session.ts](../../services/frontend/src/application/access/session.ts) — Exige sessão e cargo antes do SSR e responde aos redirecionamentos de acesso com cache privado.
 
 **[application/client/](../../services/frontend/src/application/client/)**
 
@@ -137,6 +145,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [model.ts](../../services/frontend/src/features/editor/session/model.ts) — Carrega a sessão administrativa e consulta o registro, catálogo ou recurso indicado pela rota.
 - [request.ts](../../services/frontend/src/features/editor/session/request.ts) — Executa requisições do editor e fornece ao formulário o estado de envio e erro.
 
+**[features/editor/students/](../../services/frontend/src/features/editor/students/)**
+
+- [index.ts](../../services/frontend/src/features/editor/students/index.ts) — Expõe a lista administrativa de estudantes e o painel de acesso.
+- [model.ts](../../services/frontend/src/features/editor/students/model.ts) — Consulta configurações e página de contas em paralelo usando a sessão editorial do Worker.
+- [panel.tsx](../../services/frontend/src/features/editor/students/panel.tsx) — Reúne políticas, cadastro, busca e paginação das contas no painel administrativo.
+- [settings.tsx](../../services/frontend/src/features/editor/students/settings.tsx) — Apresenta os controles de acesso obrigatório, cadastro público e confirmação de e-mail.
+- [accounts.tsx](../../services/frontend/src/features/editor/students/accounts.tsx) — Cria contas com cargo e permite à administração mudar o cargo ou desativar um estudante.
+
 **[features/editor/transfer/](../../services/frontend/src/features/editor/transfer/)**
 
 - [archive.ts](../../services/frontend/src/features/editor/transfer/archive.ts) — Lê arquivos ZIP com limite de tamanho e prepara volumes de importação em formato tar comprimido.
@@ -188,12 +204,48 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 </details>
 
-<a id="features-notebook"></a>
+<a id="features-identity"></a>
 
-### Caderno e perfil local
+### Identidade de estudantes
 
 <details>
-<summary>Arquivos de <code>features/notebook/</code></summary>
+<summary>Arquivos de <code>features/identity/</code></summary>
+
+**[features/identity/](../../services/frontend/src/features/identity/)**
+
+- [index.ts](../../services/frontend/src/features/identity/index.ts) — Expõe a tela de acesso de estudantes ao roteador de documentos.
+
+**[features/identity/access/](../../services/frontend/src/features/identity/access/)**
+
+- [index.ts](../../services/frontend/src/features/identity/access/index.ts) — Expõe navegação após autenticação e sincronização do estado de acesso entre abas.
+- [browser.ts](../../services/frontend/src/features/identity/access/browser.ts) — Comunica login e saída às demais abas, invalida páginas restauradas e retira caches de leitura pública no modo privado.
+
+**[features/identity/layout/](../../services/frontend/src/features/identity/layout/)**
+
+- [index.ts](../../services/frontend/src/features/identity/layout/index.ts) — Expõe o componente de identidade para o navegador e o Worker.
+- [route.ts](../../services/frontend/src/features/identity/layout/route.ts) — Resolve o título e a etapa de conta exibidos na página inicial e nas rotas de identidade.
+- [page.tsx](../../services/frontend/src/features/identity/layout/page.tsx) — Seleciona o formulário de entrada, cadastro, confirmação de e-mail ou conta e o enquadra com o cartaz de estudante.
+
+**[features/identity/account/](../../services/frontend/src/features/identity/account/)**
+
+- [index.ts](../../services/frontend/src/features/identity/account/index.ts) — Expõe a tela da conta autenticada.
+- [account.tsx](../../services/frontend/src/features/identity/account/account.tsx) — Apresenta o e-mail e o cargo, encerra a sessão e reúne os controles de senha e fatores.
+- [password.tsx](../../services/frontend/src/features/identity/account/password.tsx) — Envia a alteração de senha e volta ao login após a revogação das sessões.
+
+**[features/identity/screen/](../../services/frontend/src/features/identity/screen/)**
+
+- [index.ts](../../services/frontend/src/features/identity/screen/index.ts) — Expõe os formulários de login, cadastro e verificação ao componente de página.
+- [login.tsx](../../services/frontend/src/features/identity/screen/login.tsx) — Autentica com e-mail e senha e abre o desafio de segundo fator quando a API exige.
+- [register.tsx](../../services/frontend/src/features/identity/screen/register.tsx) — Renderiza os campos de credenciais e o cadastro de estudante conforme a política da instalação.
+- [verify.tsx](../../services/frontend/src/features/identity/screen/verify.tsx) — Retira o token do fragmento da URL e confirma sob ação explícita ou solicita novo e-mail.
+
+**[features/identity/session/](../../services/frontend/src/features/identity/session/)**
+
+- [index.ts](../../services/frontend/src/features/identity/session/index.ts) — Reúne o cliente HTTP, os tipos de sessão e a identificação dos dados locais de cada aluno.
+- [model.ts](../../services/frontend/src/features/identity/session/model.ts) — Valida o estado de autenticação retornado pela API e traduz cargos para a interface.
+- [request.ts](../../services/frontend/src/features/identity/session/request.ts) — Consulta e altera os recursos de conta no mesmo domínio com cache desativado.
+- [scope.ts](../../services/frontend/src/features/identity/session/scope.ts) — Deriva nomes distintos de armazenamento local a partir do identificador opaco do estudante.
+- [navigation.ts](../../services/frontend/src/features/identity/session/navigation.ts) — Mantém filtros de estudo conhecidos no destino pós-login e remove destinos externos e dados privados.
 
 **[features/identity/controls/](../../services/frontend/src/features/identity/controls/)**
 
@@ -218,6 +270,15 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/identity/webauthn/index.ts) — Expõe criação, prova de posse e autenticação de passkeys.
 - [credential.ts](../../services/frontend/src/features/identity/webauthn/credential.ts) — Executa as cerimônias WebAuthn com o autenticador do aparelho e entrega as respostas à API da mesma origem.
+
+</details>
+
+<a id="features-notebook"></a>
+
+### Caderno e perfil local
+
+<details>
+<summary>Arquivos de <code>features/notebook/</code></summary>
 
 **[features/notebook/](../../services/frontend/src/features/notebook/)**
 

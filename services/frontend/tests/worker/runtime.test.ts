@@ -75,7 +75,22 @@ test("o SSR distingue conexão, leitura e renderização sem registrar a exceç�
   const incomplete = () => Response.json({ course: { title: marker } });
 
   for (const fetch of [unavailable, malformed, incomplete]) {
-    const env: Environment = { ...observed, API: { fetch: async () => fetch() } };
+    const env: Environment = {
+      ...observed,
+      API: {
+        fetch: async (request) =>
+          new URL(request.url).pathname === "/api/student/session"
+            ? Response.json({
+                accessRequired: false,
+                authenticated: false,
+                pendingMfa: false,
+                methods: [],
+                registrationOpen: false,
+                emailVerificationRequired: false,
+              })
+            : fetch(),
+      },
+    };
     const response = await worker.fetch(request(`/aulas/${marker}`), env);
 
     expect(response.status).toBe(503);

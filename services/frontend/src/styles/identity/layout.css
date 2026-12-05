@@ -1,0 +1,56 @@
+main:has(> .identity) {
+  display: grid;
+  align-items: center;
+}
+.identity {
+  padding-block: clamp(32px, 5vw, 80px);
+  max-width: 1024px;
+}
+.identity-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  overflow: clip;
+  background: white;
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 4px 6px #29417d;
+}
+.identity-visual {
+  display: grid;
+  place-items: center;
+  background: #c9e1ff;
+  border-inline-end: 2px solid var(--ink);
+  padding: clamp(22px, 4vw, 60px);
+}
+.identity-content {
+  min-width: 0;
+  padding: clamp(24px, 4vw, 58px);
+  align-self: center;
+}
+.identity-content h1 {
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  margin-bottom: 1.4rem;
+}
+@media (max-width: 680px) {
+  .identity {
+    padding-block: 1.5rem;
+  }
+  .identity-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .identity-visual {
+    padding: 1rem;
+    border-inline-end: none;
+    border-bottom: 2px solid var(--ink);
+  }
+  .identity .poster {
+    width: 134px;
+    padding: 6px;
+    border-radius: 10px;
+  }
+  .identity .poster::before,
+  .identity .poster::after {
+    width: 26px;
+    height: 8px;
+  }
+}

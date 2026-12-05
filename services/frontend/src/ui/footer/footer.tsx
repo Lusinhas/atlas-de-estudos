@@ -8,7 +8,15 @@ const destinations = [
   ["/sincronizar", "Sincronizar aparelhos"],
 ];
 
-export function Footer({ path }: { path: string }) {
+export function Footer({
+  path,
+  signedIn,
+  editorial,
+}: {
+  path: string;
+  editorial: boolean;
+  signedIn: boolean;
+}) {
   return (
     <footer className="foot">
       <div className="wrap foot-row">
@@ -30,6 +38,8 @@ export function Footer({ path }: { path: string }) {
               </a>
             );
           })}
+          {editorial && <a href="/admin">Painel editorial</a>}
+          {signedIn && <a href="/conta">Minha conta</a>}
           <Credits />
         </nav>
       </div>

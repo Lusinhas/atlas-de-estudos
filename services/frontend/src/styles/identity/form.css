@@ -1,0 +1,56 @@
+.identity-content > .panel,
+.identity .editor-form {
+  padding: 0;
+  border: none;
+  box-shadow: none;
+}
+.identity .editor-form {
+  margin-block: 1rem;
+  gap: 1rem;
+}
+.identity .editor-form label {
+  font-weight: 650;
+  gap: 0.45rem;
+}
+.identity .editor-form input:not([type="checkbox"], [type="radio"]) {
+  min-height: 46px;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid #7085a6;
+  border-radius: 8px;
+  background: #f8faff;
+}
+.identity .editor-form input:focus-visible {
+  outline: 3px solid #2648cc;
+  outline-offset: 2px;
+}
+.identity .editor-form input[type="radio"] {
+  width: auto;
+  min-height: 0;
+}
+.identity .button {
+  min-height: 44px;
+}
+.identity a {
+  display: inline-block;
+  margin-block: 0.35rem;
+}
+.identity-team {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.identity [role="alert"] {
+  color: #912d38;
+}
+.identity dialog {
+  max-width: min(32rem, 92vw);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .identity-content > * {
+    animation: welcome 320ms cubic-bezier(0.2, 0.75, 0.2, 1) both;
+  }
+  .identity .editor-form input {
+    transition:
+      background 150ms,
+      box-shadow 150ms;
+  }
+}
