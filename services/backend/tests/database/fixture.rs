@@ -1,10 +1,9 @@
-use std::{fs, path::Path};
+use std::fs;
 
 use rusqlite::{Connection, Result};
 
 pub fn migrations() -> Vec<std::path::PathBuf> {
-    let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("migrations");
-    let mut files: Vec<_> = fs::read_dir(dir)
+    let mut files: Vec<_> = fs::read_dir("migrations")
         .unwrap()
         .map(|entry| entry.unwrap().path())
         .filter(|file| file.extension().is_some_and(|ext| ext == "sql"))
@@ -14,7 +13,7 @@ pub fn migrations() -> Vec<std::path::PathBuf> {
     files
 }
 
-pub fn apply(db: &Connection, file: &Path) {
+pub fn apply(db: &Connection, file: &std::path::Path) {
     db.execute_batch(&fs::read_to_string(file).unwrap())
         .unwrap_or_else(|error| panic!("{}: {error}", file.display()));
 }

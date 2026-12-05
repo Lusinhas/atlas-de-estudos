@@ -10,10 +10,9 @@ pub struct Fixture(process::Child);
 impl Fixture {
     pub fn start() -> (Self, Site) {
         let bun = std::env::var_os("BUN").unwrap_or_else(|| "bun".into());
-        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
         let child = process::Command::new(bun)
             .arg("tests/support/http.ts")
-            .current_dir(root)
+            .current_dir("../..")
             .stdin(Stdio::piped())
             .stdout(Stdio::piped())
             .spawn()
