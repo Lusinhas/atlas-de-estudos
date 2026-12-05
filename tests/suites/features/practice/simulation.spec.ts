@@ -61,6 +61,7 @@ test("a prova sem limite retoma a aba e aguarda a correção manual", async ({
   const choice = page.getByRole("switch", { name: "Sem limite de tempo" });
   const duration = page.getByRole("spinbutton", { name: "Duração (minutos)" });
 
+  await expect(choice).toHaveCSS("appearance", "none");
   await duration.fill("1");
   await choice.press("Space");
   await expect(duration).toBeDisabled();

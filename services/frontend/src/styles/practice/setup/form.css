@@ -69,6 +69,7 @@
   }
   .sim-plan {
     align-items: stretch;
+    row-gap: 14px;
   }
   .sim-plan > .pr-button {
     width: 100%;
