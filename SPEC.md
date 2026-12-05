@@ -21,6 +21,8 @@ O link **Esqueci minha senha** envia instruções ao endereço cadastrado quando
 
 Em modo restrito, a mesma sessão dá acesso segundo o cargo. O estudante usa o acervo, o editor também edita materiais e o administrador gerencia contas e políticas. O sistema exige pelo menos um administrador apto a entrar. [Guia de contas](docs/guides/accounts.md)
 
+No login por e-mail, a opção **Lembrar de mim** permite preservar a sessão após fechar o navegador, dentro do limite de oito horas. Na ausência dessa opção, o navegador recebe um cookie de sessão, que pode ser mantido pela restauração de abas. O cookie da segunda etapa é sempre de sessão e sua credencial pendente continua a vencer após cinco minutos.
+
 ## Interface HTTP
 
 O contrato OpenAPI do acervo está em `/api/openapi.json` e pode ser consultado pelo Swagger em `/api/docs`. A especificação distribuída contém somente operações de integração aprovadas e os esquemas a que elas se referem. [Referência da API](docs/guides/api.md)

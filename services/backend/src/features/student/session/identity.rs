@@ -13,6 +13,7 @@ pub(crate) struct Identity {
     pub email: String,
     pub level: String,
     pub role: String,
+    pub(super) remember: bool,
     pub expires_at: String,
 }
 
@@ -25,7 +26,8 @@ pub(in crate::features::student) async fn lookup(
     };
     let row = db
         .one(
-            "SELECT u.id,u.email,u.role,s.level,strftime('%Y-%m-%dT%H:%M:%fZ',s.expires_at,'unixepoch') AS expires
+            "SELECT u.id,u.email,u.role,s.level,s.remember_me,
+            strftime('%Y-%m-%dT%H:%M:%fZ',s.expires_at,'unixepoch') AS expires
         FROM student_sessions s
         JOIN student_users u ON u.id=s.student_id CROSS JOIN student_settings p
         WHERE s.token_hash=? AND s.expires_at>unixepoch() AND u.disabled=0
@@ -38,6 +40,7 @@ pub(in crate::features::student) async fn lookup(
         id: data["id"].as_str().unwrap_or_default().to_owned(),
         email: data["email"].as_str().unwrap_or_default().to_owned(),
         level: data["level"].as_str().unwrap_or_default().to_owned(),
+        remember: data["remember_me"] == 1,
         role: data["role"].as_str().unwrap_or("student").to_owned(),
         expires_at: data["expires"].as_str().unwrap_or_default().to_owned(),
         token_hash,

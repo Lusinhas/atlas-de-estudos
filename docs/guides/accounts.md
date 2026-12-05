@@ -16,6 +16,10 @@ Em **Acesso à plataforma**, marque **Permitir que estudantes criem contas** par
 
 Desmarque **Exigir login para acessar o acervo** para permitir leitura anônima. Nesse modo, o painel usa as credenciais editoriais próprias, definidas no provisionamento. Para voltar ao modo restrito, mantenha pelo menos um administrador ativo, com o e-mail confirmado se essa política estiver ligada. Antes de salvar, confirme que consegue entrar com essa conta.
 
+## Lembrar o login
+
+Na entrada, marque **Lembrar de mim** para manter a sessão ao fechar e reabrir o navegador, até completar oito horas após concluir o login. A opção começa desmarcada. Nesse caso, o navegador recebe um cookie de sessão e pode preservá-lo se tiver restauração de abas ativa. O limite de oito horas vale nos dois casos. Enquanto a segunda etapa estiver pendente, o login tem cinco minutos para ser concluído e o cookie continua sendo de sessão.
+
 ## Confirmar endereços de e-mail
 
 1. No painel da Cloudflare, configure o **Email Sending** e verifique o domínio do remetente. No plano gratuito, o serviço só envia para destinatários verificados na Cloudflare. Para cadastrar estudantes com endereços arbitrários, use o plano pago.

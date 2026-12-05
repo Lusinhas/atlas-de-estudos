@@ -24,7 +24,7 @@ pub(in crate::features::student) fn attach(
     response: &mut Response,
     req: &Request,
     value: &str,
-    seconds: u32,
+    max_age: Option<u32>,
 ) -> Result<()> {
     let origin = header(req.headers(), "origin");
     let local = url::Url::parse(origin).ok().is_some_and(|url| {
@@ -32,9 +32,10 @@ pub(in crate::features::student) fn attach(
             && matches!(url.host_str(), Some("127.0.0.1" | "localhost" | "[::1]"))
     });
     let secure = if local { "" } else { "; Secure" };
-    let cookie = format!(
-        "{COOKIE}={value}; Path=/; HttpOnly; SameSite=Lax; Max-Age={seconds}{secure}"
-    );
+    let lifetime =
+        max_age.map_or_else(String::new, |seconds| format!("; Max-Age={seconds}"));
+    let cookie =
+        format!("{COOKIE}={value}; Path=/; HttpOnly; SameSite=Lax{lifetime}{secure}");
     response
         .headers_mut()
         .append(SET_COOKIE, cookie.parse().map_err(|_| Failure::input())?);

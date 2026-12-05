@@ -30,6 +30,11 @@ pub(in crate::features::student) async fn login(
     let data = json_body(Request::new(body), 4096).await?;
     let address = policy::email(&data)?;
     let guess = field(&data, "password", 512)?;
+    let remember = match data.get("rememberMe") {
+        Some(value) => value.as_bool().ok_or_else(Failure::input)?,
+        None => false,
+    };
+
     policy::limit(&db, &parts.headers, "login", &address).await?;
 
     let user = db.one("SELECT id,email,role,password_hash,email_verified,disabled FROM student_users WHERE email=?",
@@ -66,6 +71,7 @@ pub(in crate::features::student) async fn login(
         &user,
         &methods,
         policy,
+        remember,
     )
     .await
 }
@@ -83,6 +89,6 @@ pub(crate) async fn logout(State(env): State<Env>, req: Request) -> Result<Respo
     }
 
     let mut response = reply(200, json!({"ok":true}));
-    session::attach(&mut response, &req, "", 0)?;
+    session::attach(&mut response, &req, "", Some(0))?;
     Ok(response)
 }

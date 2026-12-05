@@ -58,7 +58,7 @@ pub(crate) async fn rotate(db: &Db, req: Request, editorial: bool) -> Result<Res
         &mut response,
         &Request::from_parts(parts, Body::empty()),
         "",
-        0,
+        Some(0),
     )?;
 
     Ok(response)

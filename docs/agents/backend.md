@@ -52,6 +52,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0116_mfa.sql](../../services/backend/migrations/0116_mfa.sql) — Persiste fatores confirmados, desafios de uso único, passos TOTP já usados e tentativas por aluno.
   - [0117_roles.sql](../../services/backend/migrations/0117_roles.sql) — Atribui cargos às contas, protege o último administrador elegível e revoga sessões após a troca de cargo.
   - [0118_password_reset.sql](../../services/backend/migrations/0118_password_reset.sql) — Guarda hashes de links temporários e revoga sessões e desafios na troca de senha.
+  - [0119_remember_login.sql](../../services/backend/migrations/0119_remember_login.sql) — Guarda a escolha de persistência do cookie durante a segunda etapa.
 
 </details>
 

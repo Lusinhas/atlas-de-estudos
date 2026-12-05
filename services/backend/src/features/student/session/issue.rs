@@ -19,6 +19,7 @@ pub(in crate::features::student) async fn issue(
     user: &Value,
     methods: &[&str],
     policy: Value,
+    remember: bool,
 ) -> Result<Response> {
     let pending = !methods.is_empty();
     let level = if pending { "pending" } else { "full" };
@@ -45,19 +46,25 @@ pub(in crate::features::student) async fn issue(
         )?);
     }
     writes.push(db.sql(
-        "INSERT INTO student_sessions(token_hash,student_id,level,expires_at)
-        VALUES(?,?,?,unixepoch()+?)",
+        "INSERT INTO student_sessions(token_hash,student_id,level,expires_at,remember_me)
+        VALUES(?,?,?,unixepoch()+?,?)",
         &[
             json!(hash(secret.as_bytes())),
             user["id"].clone(),
             json!(level),
             json!(seconds),
+            json!(remember),
         ],
     )?);
     db.commit(writes).await?;
 
     let mut response = reply(200, signin::view(policy, Some(user), level, methods));
-    super::attach(&mut response, req, &secret, seconds)?;
+    super::attach(
+        &mut response,
+        req,
+        &secret,
+        (!pending && remember).then_some(FULL),
+    )?;
     Ok(response)
 }
 
@@ -87,6 +94,6 @@ pub(crate) async fn promote(
     db.commit(vec![guard, cleanup, rotate]).await?;
 
     let mut response = reply(200, json!({"authenticated":true,"pendingMfa":false}));
-    super::attach(&mut response, req, &secret, FULL)?;
+    super::attach(&mut response, req, &secret, user.remember.then_some(FULL))?;
     Ok(response)
 }
