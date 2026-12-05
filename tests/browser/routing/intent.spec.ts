@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { artworkTest, expect, test } from "../../inputs/browser";
 
 import { dataHints } from "./index";
 
@@ -43,18 +43,13 @@ test("a economia de dados dispensa a antecipação", async ({ page }) => {
   await expect(dataHints(page)).toHaveCount(0);
 });
 
-test("Estratégias anima a ida e a volta e carrega a capa local", async ({ page }) => {
+test("Estratégias anima a ida e a volta", async ({ page }) => {
   await page.goto("/treinos");
   await page.getByRole("link", { name: "Explorar estratégias" }).click();
   await expect(
     page.getByRole("heading", { name: "Estratégias de prova" }),
   ).toBeVisible();
   await expect(page.locator("html")).toHaveAttribute("data-turn", "forward");
-  const art = page.locator(".mastArt img");
-  await expect(art).toHaveAttribute("src", "/art/sections/strategy.png");
-  await expect
-    .poll(() => art.evaluate((node) => (node as HTMLImageElement).naturalWidth))
-    .toBeGreaterThan(0);
 
   const cover = page.locator(".mastCopy");
   await expect(cover.locator("p")).not.toHaveText("");
@@ -68,7 +63,7 @@ test("Estratégias anima a ida e a volta e carrega a capa local", async ({ page 
   ).toBeVisible();
   await expect(page.locator("html")).toHaveAttribute("data-turn", "forward");
   await page.goBack();
-  await expect(art).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Estratégias de prova" })).toBeVisible();
   await expect(page.locator("html")).toHaveAttribute("data-turn", "back");
 });
 
@@ -90,4 +85,13 @@ test("a navegação entre páginas internas anima a ida e a volta", async ({ pag
     await expect(page).toHaveURL((url) => url.pathname === start);
     await expect(page.locator("html")).toHaveAttribute("data-turn", "back");
   }
+});
+
+artworkTest("Estratégias carrega a capa local", async ({ page }) => {
+  await page.goto("/treinos/estrategias");
+  const art = page.locator(".mastArt img");
+  await expect(art).toHaveAttribute("src", "/art/sections/strategy.png");
+  await expect
+    .poll(() => art.evaluate((node) => (node as HTMLImageElement).naturalWidth))
+    .toBeGreaterThan(0);
 });

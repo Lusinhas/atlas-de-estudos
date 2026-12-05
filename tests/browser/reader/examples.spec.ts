@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "../../inputs/browser";
 import { openExamples } from "./index";
 
 test("o sorteio usa adaptações e mantém o acesso ao enunciado original", async ({

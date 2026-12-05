@@ -1,4 +1,4 @@
-import { expect, type Locator, test } from "@playwright/test";
+import { expect, type Locator, test } from "../../inputs/browser";
 
 test("o teclado percorre as perguntas e abre cada resposta", async ({ page }) => {
   await page.goto("/");

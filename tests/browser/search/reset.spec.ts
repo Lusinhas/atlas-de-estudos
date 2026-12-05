@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "../../inputs/browser";
 
 test("limpar filtros acompanha a edição do formulário antes da busca", async ({
   page,

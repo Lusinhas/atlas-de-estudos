@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "../../inputs/browser";
 
 import { lesson, notebook, saveNote } from "../study";
 import { connectFirst, connectSecond, synchronize } from "./index";

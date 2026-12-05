@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { artworkTest, expect, test } from "../../inputs/browser";
 
 import { inside } from "./bounds";
 
@@ -32,38 +32,40 @@ test("as três capas da oficina têm a mesma altura e tipografia", async ({ page
 });
 
 for (const { path, cards, count, cover } of catalogs) {
-  test(`ilustrações permanecem dentro de seus painéis em ${path}`, async ({
-    page,
-    isMobile,
-  }) => {
-    await page.route("https://cdn-icons-png.flaticon.com/512/**", (route) =>
-      route.fulfill({ contentType: "image/svg+xml", body: square }),
-    );
-    await page.goto(path);
-    await page.evaluate(() => document.fonts.ready.then(() => true));
-    await inside(page.locator(cover));
+  const illustrationTest = path === "/" ? artworkTest : test;
 
-    if (path === "/") {
-      await inside(page.locator(".aboutCover"));
-    }
+  illustrationTest(
+    `ilustrações permanecem dentro de seus painéis em ${path}`,
+    async ({ page, isMobile }) => {
+      await page.route("https://cdn-icons-png.flaticon.com/512/**", (route) =>
+        route.fulfill({ contentType: "image/svg+xml", body: square }),
+      );
+      await page.goto(path);
+      await page.evaluate(() => document.fonts.ready.then(() => true));
+      await inside(page.locator(cover));
 
-    const items = page.locator(cards);
-    await expect(items).toHaveCount(count);
-
-    for (const item of await items.all()) {
-      const mark = path === "/treinos" ? ".trackMark svg" : "img.art";
-      await inside(item, mark);
-      const action = path === "/" ? item.getByRole("link") : item;
-      await action.focus();
-      await expect(action).toBeFocused();
-
-      if (!isMobile) {
-        await action.hover();
+      if (path === "/") {
+        await inside(page.locator(".aboutCover"));
       }
 
-      await inside(item, mark);
-    }
-  });
+      const items = page.locator(cards);
+      await expect(items).toHaveCount(count);
+
+      for (const item of await items.all()) {
+        const mark = path === "/treinos" ? ".trackMark svg" : "img.art";
+        await inside(item, mark);
+        const action = path === "/" ? item.getByRole("link") : item;
+        await action.focus();
+        await expect(action).toBeFocused();
+
+        if (!isMobile) {
+          await action.hover();
+        }
+
+        await inside(item, mark);
+      }
+    },
+  );
 }
 
 test("os cartões de área alternam o filtro no lugar", async ({ page }) => {

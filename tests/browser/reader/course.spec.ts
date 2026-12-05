@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "../../inputs/browser";
 
 test("cartões de disciplina e treino respondem ao foco e à pressão", async ({
   page,

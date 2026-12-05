@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "../../inputs/browser";
 
 test("consultar uma revisão mantém as medidas da ação em todos os estados", async ({
   page,

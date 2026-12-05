@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "../../inputs/browser";
 
 const question = "/questoes/12aea904-5ed3-40e0-9d6d-73d7e6e7b91d";
 

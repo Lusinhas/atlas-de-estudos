@@ -271,4 +271,6 @@ Nas questões, a legenda de uma figura pode omitir o identificador redundante da
 | `bun run test:system`                        | Compila os Workers e verifica HTML, rotas de dados, arquivos, D1, R2 e recuperação de uma anotação entre clientes com workerd |
 | `bun run test:e2e`                           | Abre o site em Chromium com Playwright, em desktop e celular, para testar navegação, interação e aparência                    |
 
+Os testes que leem o acervo de `services/api/data/` ou as artes de `services/web/public/` são marcados como ignorados quando a respectiva pasta está ausente. Os cenários que usam migrações também dependem de `packages/database/data/`. Com a pasta presente, arquivos faltantes continuam causando falha no teste correspondente.
+
 O Playwright usa o servidor de teste e um banco temporário próprio. Para a suíte headless, instale o navegador com `bunx playwright install --only-shell chromium`. Os projetos desktop e móvel usam esse mesmo executável e precisam de porta local e subprocessos Chromium habilitados. A suíte de sistema também funciona no modo `workerd test`, sem escutar uma porta. As regras de manutenção estão em [AGENTS.md](AGENTS.md).
