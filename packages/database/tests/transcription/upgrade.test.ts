@@ -1,5 +1,6 @@
 import { Database } from "bun:sqlite";
-import { expect, test } from "bun:test";
+import { expect } from "bun:test";
+import { databaseTest as test } from "../../../../tests/inputs/bun";
 import { beforeUpgrade, history, migrate } from "./fixture";
 
 test("preserva IDs, referências, histórico e conteúdo editorial anterior", () => {

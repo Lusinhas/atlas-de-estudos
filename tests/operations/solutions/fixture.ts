@@ -11,8 +11,12 @@ interface Correction {
 }
 
 const path = join(import.meta.dir, "../../../services/api/data/transcripts/uerj.json");
-const corrections: Correction[] = JSON.parse(readFileSync(path, "utf8"));
-export const review = corrections.find((r) => r.solution);
+export function firstReview() {
+  const corrections: Correction[] = JSON.parse(readFileSync(path, "utf8"));
+
+  return corrections.find((row) => row.solution);
+}
+
 export function generate(job: Deployment) {
   const input = Bun.spawnSync({
     cmd: [process.execPath, "run", "db:d1:editions", "--file-only", "--out", job.out],

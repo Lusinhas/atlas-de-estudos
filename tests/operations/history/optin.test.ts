@@ -1,5 +1,6 @@
 import { Database } from "bun:sqlite";
-import { expect, test } from "bun:test";
+import { expect } from "bun:test";
+import { catalogDatabaseTest as test, catalogTest } from "../../inputs/bun";
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { Deployment, migrate } from "../fixtures";
@@ -50,7 +51,7 @@ test("a substituição de uma resolução externa exige autorização explícita
   ).toBeNull();
 }, 30_000);
 
-test("o catálogo recusa atribuir a mesma explicação externa ao Atlas", () => {
+catalogTest("o catálogo recusa atribuir a mesma explicação externa ao Atlas", () => {
   using job = new Deployment();
   const entry = external(job, true);
   const cwd = isolatedCatalog(job, entry);

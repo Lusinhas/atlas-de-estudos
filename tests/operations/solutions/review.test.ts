@@ -1,12 +1,15 @@
 import { Database } from "bun:sqlite";
-import { expect, test } from "bun:test";
+import { expect } from "bun:test";
+import { catalogDatabaseTest as test } from "../../inputs/bun";
 import { Deployment, migrate } from "../fixtures";
-import { generate, restore, review } from "./fixture";
+import { firstReview, generate, restore } from "./fixture";
 
 const solution = `SELECT s.id,s.kind,s.author,s.steps,q.id AS question
   FROM question_solutions s JOIN questions q ON q.id=s.question_id WHERE q.source_key=?`;
 
 test("A edição incremental confere o enunciado e a resolução antes de publicar a questão", () => {
+  const review = firstReview();
+
   if (!review) {
     throw new Error("Falta uma resolução conferida na UERJ.");
   }

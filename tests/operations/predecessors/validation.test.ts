@@ -1,4 +1,5 @@
-import { expect, test } from "bun:test";
+import { expect } from "bun:test";
+import { catalogTest as test } from "../../inputs/bun";
 import { writeFileSync } from "node:fs";
 import { Deployment } from "../fixtures";
 import { generate, scenario } from "./fixture";
