@@ -9,5 +9,6 @@
 | Publicar pela primeira vez ou atualizar uma instalação pelo GitHub ou pelo terminal | [Publicação passo a passo](deployment.md) |
 | Consultar a configuração dos Workers, preservar arquivos e recuperar dados | [Operação](operations.md) |
 | Receber registros ou avisos opcionais de falha | [Monitoramento e webhooks](monitoring.md) |
+| Conferir créditos e condições de redistribuição | [Créditos e licenças](licenses.md) |
 
 [Índice da documentação](../README.md)
