@@ -8,8 +8,7 @@
 </h1>
 
 <p align="center">
-  <strong>Aulas, questões comentadas e provas dos vestibulares brasileiros.</strong><br>
-  Estude por disciplina, pratique por banca e guarde suas anotações no caderno.
+  O Atlas de Estudos é um exemplo de plataforma educacional.
 </p>
 
 <p align="center">
@@ -21,7 +20,11 @@
 
 ## Rodar no seu computador
 
-Você precisa de **Bun 1.4.5**, **rustup**, **GNU Make** e um compilador C com linker. No Windows, use o WSL. [Instalar Bun](https://bun.com/docs/installation) · [Instalar Rust](https://www.rust-lang.org/tools/install)
+No Windows, use o WSL. Instale os requisitos antes de rodar os comandos.
+
+- [Bun 1.4.5](https://bun.com/docs/installation)
+- [Rust via rustup](https://www.rust-lang.org/tools/install)
+- GNU Make e um compilador C com linker
 
 ```sh
 git clone --branch rewrite/rust-api https://github.com/Lusinhas/atlas-de-estudos.git
@@ -39,7 +42,9 @@ curl -fsS http://127.0.0.1:8787/api/health
 Com o D1 acessível e o binding R2 configurado, a resposta traz `"status":"ok"`. O primeiro build pode levar alguns minutos.
 
 > [!TIP]
-> **O acervo local começa vazio.** Rode `make admin` na raiz do projeto e entre no painel com a senha exibida. Você pode cadastrar seu primeiro material ou importar um acervo do Atlas. [Painel local](http://127.0.0.1:8787/admin) · [Guia editorial](docs/editorial.md)
+> **O acervo local começa vazio.** Rode `make admin` na raiz do projeto e entre com a senha exibida. Você pode cadastrar seu primeiro material ou importar um acervo do Atlas.
+>
+> - [Abrir o painel editorial local](http://127.0.0.1:8787/admin)
 
 ## Verificar uma alteração
 
@@ -51,12 +56,20 @@ make check
 make test
 ```
 
-`make check` inclui Biome, TypeScript e Clippy para WebAssembly. `make test` compila o frontend e o backend, verifica os contratos HTTP com D1 e R2 e percorre os fluxos de estudo em desktop e celular. [Executar um teste específico](docs/development.md#escolher-e-repetir-uma-verificação)
+`make check` inclui Biome, TypeScript e Clippy para WebAssembly. `make test` compila o frontend e o backend, verifica os contratos HTTP com D1 e R2 e percorre os fluxos de estudo em desktop e celular.
 
 ## Contribuir com o Atlas
 
-- **Conteúdo escolar.** Consulte o fluxo de conferência antes de publicar questões, pistas ou propostas. [Guia editorial](docs/editorial.md)
-- **Código.** Acompanhe uma requisição real da tela do simulado até o Axum e o D1. [Guia de desenvolvimento](docs/development.md) · [Convenções do projeto](AGENTS.md)
-- **Integração e operação.** Consulte os contratos da API, o armazenamento e a sequência de publicação dos Workers. [API](docs/api.md) · [Armazenamento](docs/storage.md) · [Operação](docs/operations.md)
+| Tarefa | Consulte |
+| --- | --- |
+| Cadastrar, conferir ou importar conteúdo | [Guia editorial](docs/editorial.md) |
+| Alterar o código | [Guia de desenvolvimento](docs/development.md) · [Convenções do projeto](AGENTS.md) |
+| Rodar um teste específico | [Escolher e repetir uma verificação](docs/development.md#escolher-e-repetir-uma-verificação) |
+| Integrar um cliente HTTP | [Referência da API](docs/api.md) |
+| Entender onde os dados ficam | [Guia de armazenamento](docs/storage.md) |
+| Operar ou publicar os Workers | [Guia de operações](docs/operations.md) |
 
-Ilustração da capa por Stickers, no Flaticon. [Créditos de arte e tipografia](services/frontend/public/art/credits.txt)
+## Créditos
+
+- Ilustração da capa por Stickers, no Flaticon.
+- [Créditos de arte e tipografia](services/frontend/public/art/credits.txt)
