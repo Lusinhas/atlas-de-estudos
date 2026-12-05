@@ -25,6 +25,13 @@
   padding: 15.2px 16px;
   background: #f4f7fc;
 }
+.pr-reference li small {
+  margin-bottom: 3.84px;
+  color: #46628e;
+  font:
+    650 13.44px / 1.4 Inter,
+    sans-serif;
+}
 .pr-reference-body h4 {
   margin: 0 0 5.6px;
   font:

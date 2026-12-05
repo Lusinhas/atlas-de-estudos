@@ -20,8 +20,9 @@
 .pr-reference summary svg {
   flex: none;
 }
-.pr-reference[open] summary {
-  border-bottom-color: var(--pr-line);
+.practice .pr-reference[open] summary {
+  background: #f9fbff;
+  border-bottom-color: #c9d7ea;
 }
 .pr-reference[open] summary svg {
   transform: rotate(180deg);
