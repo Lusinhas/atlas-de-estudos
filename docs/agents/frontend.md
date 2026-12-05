@@ -4,15 +4,18 @@ O Worker entrega a página com os dados da rota. O navegador hidrata essa mesma 
 
 ## Por onde começar
 
-| Para trabalhar em | Percurso de leitura |
-| --- | --- |
-| Navegação e carregamento | Acompanhe a requisição do Worker até a escolha de domínio e a hidratação. [Aplicação e Workers](#application) |
-| Aula e progresso | Siga o carregador de aulas, abra o leitor e veja onde ficam as anotações e o estado de conclusão. [Biblioteca](#features-study) · [Leitor](#features-reading) · [Caderno](#features-notebook) |
-| Correção e revisão | Acompanhe a resposta desde o formulário e a correção até a fila de revisões e o caderno de erros. [Questões](#features-questions) · [Caderno](#features-notebook) |
-| Edição de conteúdo | Comece pela sessão do editor e siga o formulário até o tratamento de uma revisão concorrente. [Editor administrativo](#features-editor) |
-| Visual de uma tela | Localize a tela no domínio que a apresenta e consulte os componentes e os estilos compartilhados. [Interface](#ui) · [Estilos](styles.md) |
+| Para trabalhar em | Percurso de leitura | Referências |
+| --- | --- | --- |
+| Navegação e carregamento | Acompanhe a requisição do Worker até a escolha de domínio e a hidratação. | [Aplicação e Workers](#application) |
+| Aula e progresso | Siga o carregador de aulas, abra o leitor e veja onde ficam as anotações e o estado de conclusão. | [Biblioteca](#features-study)<br>[Leitor](#features-reading)<br>[Caderno](#features-notebook) |
+| Correção e revisão | Acompanhe a resposta desde o formulário e a correção até a fila de revisões e o caderno de erros. | [Questões](#features-questions)<br>[Caderno](#features-notebook) |
+| Edição de conteúdo | Comece pela sessão do editor e siga o formulário até o tratamento de uma revisão concorrente. | [Editor administrativo](#features-editor) |
+| Visual de uma tela | Localize a tela no domínio que a apresenta e consulte os componentes e os estilos compartilhados. | [Interface](#ui)<br>[Estilos](styles.md) |
 
-As folhas de estilo, os scripts de compilação e os testes de unidade têm inventários próprios. [Aparência](styles.md) · [Ferramentas e testes do frontend](frontend-tools.md)
+As folhas de estilo, os scripts de compilação e os testes de unidade têm inventários próprios.
+
+- [Aparência](styles.md)
+- [Ferramentas e testes do frontend](frontend-tools.md)
 
 ## Diretórios
 

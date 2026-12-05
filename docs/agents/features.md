@@ -4,97 +4,235 @@ Este guia acompanha as ações do usuário desde a página ou o controle até a 
 
 ## Entrada, renderização e movimento
 
-A página inicial apresenta os caminhos de estudo, exemplos de uso do caderno e atalhos para as áreas do Atlas. Essas seções podem aparecer em uma instalação com catálogo vazio. O frontend resolve o endereço e, para páginas dependentes do acervo, consulta a API interna antes de renderizar o HTML. A passagem pelo binding deve conservar o contexto da solicitação sem expor ao navegador o ambiente do backend. [Página inicial](../../services/frontend/src/features/home/) · [Worker do frontend](../../services/frontend/src/application/worker/) · [Resolução da página](../../services/frontend/src/application/routing/request.ts) · [Carregamento no servidor](../../services/frontend/src/application/server/load.ts)
+A página inicial apresenta os caminhos de estudo, exemplos de uso do caderno e atalhos para as áreas do Atlas. Essas seções podem aparecer em uma instalação com catálogo vazio. O frontend resolve o endereço e, para páginas dependentes do acervo, consulta a API interna antes de renderizar o HTML. A passagem pelo binding deve conservar o contexto da solicitação sem expor ao navegador o ambiente do backend.
 
-A renderização no servidor torna o texto e os links disponíveis sem JavaScript. A hidratação conecta os controles de estudo e os estados interativos. O cliente usa transições nas trocas de seção e respeita a preferência por movimento reduzido. A tela do leitor offline tem composição própria. [Renderização](../../services/frontend/src/application/server/render.tsx) · [Aplicação no navegador](../../services/frontend/src/application/client/app.tsx) · [Movimento](../../services/frontend/src/application/client/motion.ts)
+- [Módulo da página inicial](../../services/frontend/src/features/home/)
+- [Worker do frontend](../../services/frontend/src/application/worker/)
+- [Resolução da página](../../services/frontend/src/application/routing/request.ts)
+- [Carregamento no servidor](../../services/frontend/src/application/server/load.ts)
 
-Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, navegação por teclado, entrada única da ilustração e movimento reduzido. O teste de privacidade do Worker verifica a fronteira das requisições da aplicação. [Cabeçalho e renderização](../../tests/suites/features/navigation/header.spec.ts) · [Movimento no navegador](../../tests/suites/features/navigation/motion.spec.ts) · [Privacidade do Worker](../../services/frontend/tests/worker/privacy.test.ts)
+A renderização no servidor torna o texto e os links disponíveis sem JavaScript. A hidratação conecta os controles de estudo e os estados interativos. O cliente usa transições nas trocas de seção e respeita a preferência por movimento reduzido. A tela do leitor offline tem composição própria.
+
+- [Renderização de HTML no servidor](../../services/frontend/src/application/server/render.tsx)
+- [Aplicação no navegador](../../services/frontend/src/application/client/app.tsx)
+- [Transições entre seções](../../services/frontend/src/application/client/motion.ts)
+
+Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, navegação por teclado, entrada única da ilustração e movimento reduzido. O teste de privacidade do Worker verifica a fronteira das requisições da aplicação.
+
+- [Teste de cabeçalho e renderização](../../tests/suites/features/navigation/header.spec.ts)
+- [Teste de movimento no navegador](../../tests/suites/features/navigation/motion.spec.ts)
+- [Teste de privacidade do Worker](../../services/frontend/tests/worker/privacy.test.ts)
 
 ## Navegação e busca
 
-O cabeçalho reúne marca, busca, caderno e sincronização na faixa superior, acima das seções de estudo. As seções têm destinos públicos em português e a faixa móvel conserva sua posição quando a seleção muda. Os atalhos continuam acessíveis pelo teclado, inclusive quando usam apenas ícones por falta de espaço. [Cabeçalho](../../services/frontend/src/ui/header/header.tsx) · [Destinos das seções](../../services/frontend/src/ui/header/links.tsx) · [Posição da faixa móvel](../../services/frontend/src/ui/header/rail.ts)
+O cabeçalho reúne marca, busca, caderno e sincronização na faixa superior, acima das seções de estudo. As seções têm destinos públicos em português e a faixa móvel conserva sua posição quando a seleção muda. Os atalhos continuam acessíveis pelo teclado, inclusive quando usam apenas ícones por falta de espaço.
 
-A busca recebe um termo, solicita os grupos de resultados públicos e prepara cartões por tipo de registro. O backend consulta as projeções e os índices do acervo, e a apresentação recorta trechos com a marcação necessária à leitura. Uma busca sem correspondências mostra um resultado vazio. O catálogo pode estar vazio sem impedir o uso do cabeçalho. [Busca no frontend](../../services/frontend/src/features/search/) · [Descoberta no backend](../../services/backend/src/features/library/discovery.rs) · [Índices de busca](../../services/backend/migrations/0106_search.sql)
+- [Cabeçalho](../../services/frontend/src/ui/header/header.tsx)
+- [Destinos das seções](../../services/frontend/src/ui/header/links.tsx)
+- [Posição da faixa móvel](../../services/frontend/src/ui/header/rail.ts)
 
-Verificação direcionada. Confira seleção, foco e atalhos no navegador e trechos, fórmulas e links no teste da busca. [Controles do cabeçalho](../../tests/suites/features/navigation/controls.spec.ts) · [Resultados da busca](../../services/frontend/tests/search/query.test.ts)
+A busca recebe um termo, solicita os grupos de resultados públicos e prepara cartões por tipo de registro. O backend consulta as projeções e os índices do acervo, e a apresentação recorta trechos com a marcação necessária à leitura. Uma busca sem correspondências mostra um resultado vazio. O catálogo pode estar vazio sem impedir o uso do cabeçalho.
+
+- [Busca no frontend](../../services/frontend/src/features/search/)
+- [Descoberta no backend](../../services/backend/src/features/library/discovery.rs)
+- [Índices de busca](../../services/backend/migrations/0106_search.sql)
+
+Verificação direcionada. Confira seleção, foco e atalhos no navegador e trechos, fórmulas e links no teste da busca.
+
+- [Controles do cabeçalho](../../tests/suites/features/navigation/controls.spec.ts)
+- [Resultados da busca](../../services/frontend/tests/search/query.test.ts)
 
 ## Biblioteca, cursos e leitor de aula
 
-A biblioteca permite localizar aulas publicadas e entrar em um curso. O backend monta o curso com aulas dos módulos, vínculos editoriais e ordem de estudo. A grade distingue etapas e complementos. O leitor usa essa organização para os vizinhos da sequência. Evite derivar uma segunda sequência no navegador ao alterar os cartões ou os vínculos. O catálogo sem aulas publicadas pode mostrar os filtros e os estados vazios, e um endereço sem material retorna conteúdo ausente. [Biblioteca](../../services/frontend/src/features/study/catalog/) · [Grade e etapas](../../services/frontend/src/features/study/course/) · [Consulta de curso](../../services/backend/src/features/study/reading/courses.rs) · [Detalhe de aula](../../services/backend/src/features/study/reading/lessons.rs)
+A biblioteca permite localizar aulas publicadas e entrar em um curso. O backend monta o curso com aulas dos módulos, vínculos editoriais e ordem de estudo. A grade distingue etapas e complementos. O leitor usa essa organização para os vizinhos da sequência. Evite derivar uma segunda sequência no navegador ao alterar os cartões ou os vínculos. O catálogo sem aulas publicadas pode mostrar os filtros e os estados vazios, e um endereço sem material retorna conteúdo ausente.
+
+- [Catálogo de aulas](../../services/frontend/src/features/study/catalog/)
+- [Grade e etapas](../../services/frontend/src/features/study/course/)
+- [Consulta de curso](../../services/backend/src/features/study/reading/courses.rs)
+- [Detalhe de aula](../../services/backend/src/features/study/reading/lessons.rs)
 
 O endereço do leitor conserva o modo por meio do parâmetro público `modo`. A tela compartilha os dados da aula publicada e apresenta cada modo segundo o material disponível.
 
-| Modo | Caminho e condições |
-| --- | --- |
-| Teoria | Divide o conteúdo da aula em capítulos e monta explicações, conceitos, figuras e referências conforme os dados publicados. Algumas aulas podem ativar atividades próprias quando o endereço coincide com o material previsto. [Teoria](../../services/frontend/src/features/reading/content/theory.tsx) |
-| Exemplos | Seleciona exemplos vinculados ou escritos para a aula e monta os cartões e as resoluções disponíveis. [Exemplos](../../services/frontend/src/features/reading/content/examples.tsx) |
-| Exercícios | Apresenta práticas e, quando presente, a aferição. A correção no servidor confere a versão, os IDs e as escolhas e devolve o resultado da atividade. [Exercícios](../../services/frontend/src/features/reading/actions/exercises.tsx) · [Aferição no backend](../../services/backend/src/features/practice/assessments/) |
-| Aula rápida | Abre uma leitura resumida depois que a leitura foi marcada como concluída e a aferição foi aprovada neste aparelho. O progresso usado pelo controle fica no caderno. [Aula rápida](../../services/frontend/src/features/reading/screen/quick.tsx) · [Estado de progresso](../../services/frontend/src/features/reading/actions/progress.ts) |
+| Modo | Caminho e condições | Referências |
+| --- | --- | --- |
+| Teoria | Divide o conteúdo da aula em capítulos e monta explicações, conceitos, figuras e referências conforme os dados publicados. Algumas aulas podem ativar atividades próprias quando o endereço coincide com o material previsto. | [Teoria](../../services/frontend/src/features/reading/content/theory.tsx) |
+| Exemplos | Seleciona exemplos vinculados ou escritos para a aula e monta os cartões e as resoluções disponíveis. | [Exemplos](../../services/frontend/src/features/reading/content/examples.tsx) |
+| Exercícios | Apresenta práticas e, quando presente, a aferição. A correção no servidor confere a versão, os IDs e as escolhas e devolve o resultado da atividade. | [Exercícios](../../services/frontend/src/features/reading/actions/exercises.tsx)<br>[Aferição no backend](../../services/backend/src/features/practice/assessments/) |
+| Aula rápida | Abre uma leitura resumida depois que a leitura foi marcada como concluída e a aferição foi aprovada neste aparelho. O progresso usado pelo controle fica no caderno. | [Aula rápida](../../services/frontend/src/features/reading/screen/quick.tsx)<br>[Estado de progresso](../../services/frontend/src/features/reading/actions/progress.ts) |
 
-Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da leitura rápida. A comparação de catálogo descobre aulas publicadas antes de validar o conteúdo das abas. [Navegação Rust](../../services/backend/tests/catalog/navigation.rs) · [Jornada do leitor](../../tests/suites/features/study/reader.spec.ts) · [Amostragem de aulas](../../tests/suites/appearance/catalog/study/study.test.ts)
+Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da leitura rápida. A comparação de catálogo descobre aulas publicadas antes de validar o conteúdo das abas.
+
+- [Navegação Rust](../../services/backend/tests/catalog/navigation.rs)
+- [Jornada do leitor](../../tests/suites/features/study/reader.spec.ts)
+- [Amostragem de aulas](../../tests/suites/appearance/catalog/study/study.test.ts)
 
 ## Estratégias, treinos e treino surpresa
 
-As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de conteúdo publicado, com navegação adequada à sequência das estratégias. Um treino organiza aulas-base e atividades persistidas por etapa. A contagem apresentada para a etapa deve corresponder aos itens disponíveis para estudo. Uma trilha sem material oferece somente os itens que o acervo possui. [Seleção de estratégias](../../services/backend/src/features/study/reading/cards.rs) · [Diretório de treinos](../../services/frontend/src/features/training/directory/) · [Etapas no frontend](../../services/frontend/src/features/training/stages/) · [Composição no backend](../../services/backend/src/features/study/training/)
+As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de conteúdo publicado, com navegação adequada à sequência das estratégias. Um treino organiza aulas-base e atividades persistidas por etapa. A contagem apresentada para a etapa deve corresponder aos itens disponíveis para estudo. Uma trilha sem material oferece somente os itens que o acervo possui.
 
-O treino surpresa usa itens publicados da disciplina. O navegador registra a atividade em curso e controla a continuidade ou a pausa com o estado local. A preparação offline consulta esse estado quando precisa preservar a sequência de um treino surpresa. [Sorteio e sessão do treino](../../services/frontend/src/features/training/attempt/) · [Apresentação do desafio](../../services/frontend/src/features/training/challenge/) · [Restrição de download](../../services/frontend/src/features/offline/download/restriction.ts)
+- [Seleção de estratégias](../../services/backend/src/features/study/reading/cards.rs)
+- [Diretório de treinos](../../services/frontend/src/features/training/directory/)
+- [Etapas no frontend](../../services/frontend/src/features/training/stages/)
+- [Composição no backend](../../services/backend/src/features/study/training/)
 
-Verificação direcionada. Confira a retomada, a pausa e o agrupamento por etapa com dados locais antes de comparar a aparência com um catálogo publicado. [Estado de treino](../../services/frontend/tests/study/training/state.test.ts) · [Agrupamento curricular](../../services/backend/tests/catalog/stages.rs)
+O treino surpresa usa itens publicados da disciplina. O navegador registra a atividade em curso e controla a continuidade ou a pausa com o estado local. A preparação offline consulta esse estado quando precisa preservar a sequência de um treino surpresa.
+
+- [Sorteio e sessão do treino](../../services/frontend/src/features/training/attempt/)
+- [Apresentação do desafio](../../services/frontend/src/features/training/challenge/)
+- [Restrição de download](../../services/frontend/src/features/offline/download/restriction.ts)
+
+Verificação direcionada. Confira a retomada, a pausa e o agrupamento por etapa com dados locais antes de comparar a aparência com um catálogo publicado.
+
+- [Estado de treino](../../services/frontend/tests/study/training/state.test.ts)
+- [Agrupamento curricular](../../services/backend/tests/catalog/stages.rs)
 
 ## Provas, cadernos e banco de questões
 
-A lista de provas permite consultar bancas e edições e abrir um caderno com suas questões. A mesma questão pode ter número e gabarito diferentes conforme a ocorrência. A leitura em contexto conserva o caderno e calcula a próxima questão dentro dele. O banco usa filtros públicos e só lista questões com transcrição verificada. Um detalhe ainda em conferência apresenta o aviso correspondente e omite o enunciado. Em um acervo vazio, listas e resultados de filtros podem vir vazios. [Acervo de provas](../../services/frontend/src/features/exams/) · [Banco de questões](../../services/frontend/src/features/questions/bank/) · [Listagem e leitura no backend](../../services/backend/src/features/bank/) · [Ocorrências em cadernos](../../services/backend/migrations/0104_membership.sql)
+A lista de provas permite consultar bancas e edições e abrir um caderno com suas questões. A mesma questão pode ter número e gabarito diferentes conforme a ocorrência. A leitura em contexto conserva o caderno e calcula a próxima questão dentro dele. O banco usa filtros públicos e só lista questões com transcrição verificada. Um detalhe ainda em conferência apresenta o aviso correspondente e omite o enunciado. Em um acervo vazio, listas e resultados de filtros podem vir vazios.
 
-Verificação direcionada. Confira o gabarito e a numeração por caderno, a escolha de fase e o contexto ao seguir os links do inventário. [Ocorrências](../../services/backend/tests/database/catalog/members.rs) · [Navegação por caderno](../../services/frontend/tests/practice/booklet.test.ts) · [Filtro no navegador](../../tests/suites/features/practice/bank.spec.ts)
+- [Acervo de provas](../../services/frontend/src/features/exams/)
+- [Banco de questões](../../services/frontend/src/features/questions/bank/)
+- [Listagem e leitura no backend](../../services/backend/src/features/bank/)
+- [Ocorrências em cadernos](../../services/backend/migrations/0104_membership.sql)
+
+Verificação direcionada. Confira o gabarito e a numeração por caderno, a escolha de fase e o contexto ao seguir os links do inventário.
+
+- [Teste de ocorrências em cadernos de prova](../../services/backend/tests/database/catalog/members.rs)
+- [Navegação por caderno](../../services/frontend/tests/practice/booklet.test.ts)
+- [Filtro no navegador](../../tests/suites/features/practice/bank.spec.ts)
 
 ## Respostas, pistas e simulados
 
-O leitor de questões permite registrar uma tentativa, abrir a resolução quando disponível e revelar até duas pistas editoriais em sequência. As pistas vêm do material publicado. O registro da tentativa e do motivo de erro pertence ao caderno. Gabaritos contestados ou anulados exigem o tratamento previsto pelas regras de correção da questão. [Leitor e dados da questão](../../services/frontend/src/features/questions/reader/) · [Pistas](../../services/frontend/src/features/questions/solution/guidance.tsx) · [Correção e registro](../../services/frontend/src/features/questions/answer/) · [Projeção pública](../../services/backend/src/features/bank/metadata/projection.rs)
+O leitor de questões permite registrar uma tentativa, abrir a resolução quando disponível e revelar até duas pistas editoriais em sequência. As pistas vêm do material publicado. O registro da tentativa e do motivo de erro pertence ao caderno. Gabaritos contestados ou anulados exigem o tratamento previsto pelas regras de correção da questão.
 
-O simulado sorteia questões elegíveis e associa cada item à revisão do gabarito. O navegador preserva as escolhas durante a sessão. Na correção, o backend mantém a ordem enviada e identifica itens alterados desde o sorteio. O sorteio só usa o conjunto existente no acervo, então pode retornar menos questões do que o solicitado. [Sessão do simulado](../../services/frontend/src/features/simulations/session/) · [Apresentação](../../services/frontend/src/features/simulations/runner/) · [Sorteio e correção](../../services/backend/src/features/practice/simulations/)
+- [Leitor e dados da questão](../../services/frontend/src/features/questions/reader/)
+- [Exibição das pistas editoriais](../../services/frontend/src/features/questions/solution/guidance.tsx)
+- [Correção e registro](../../services/frontend/src/features/questions/answer/)
+- [Projeção pública](../../services/backend/src/features/bank/metadata/projection.rs)
 
-Verificação direcionada. O navegador cobre a sequência de pistas, o motivo do erro salvo e a retomada de um simulado. Os testes Rust cobrem revisão e gabaritos inelegíveis. [Jornada de prática](../../tests/suites/features/practice/bank.spec.ts) · [Pontuação](../../services/backend/tests/catalog/scoring.rs) · [Revisão de gabarito](../../services/backend/tests/database/storage/grading.rs)
+O simulado sorteia questões elegíveis e associa cada item à revisão do gabarito. O navegador preserva as escolhas durante a sessão. Na correção, o backend mantém a ordem enviada e identifica itens alterados desde o sorteio. O sorteio só usa o conjunto existente no acervo, então pode retornar menos questões do que o solicitado.
+
+- [Sessão do simulado](../../services/frontend/src/features/simulations/session/)
+- [Interface do simulado](../../services/frontend/src/features/simulations/runner/)
+- [Sorteio e correção](../../services/backend/src/features/practice/simulations/)
+
+Verificação direcionada. O navegador cobre a sequência de pistas, o motivo do erro salvo e a retomada de um simulado. Os testes Rust cobrem revisão e gabaritos inelegíveis.
+
+- [Jornada de prática](../../tests/suites/features/practice/bank.spec.ts)
+- [Teste de pontuação](../../services/backend/tests/catalog/scoring.rs)
+- [Revisão de gabarito](../../services/backend/tests/database/storage/grading.rs)
 
 ## Redação, modelos, repertórios e oficina
 
-A biblioteca de redações reúne propostas, modelos e repertórios. Propostas verificadas podem trazer textos de apoio e mídia. Modelos exibem o texto e os comentários do acervo e podem estar vinculados à proposta. Os recursos listáveis ficam vazios sem registros, enquanto a atividade própria da oficina usa seu conteúdo empacotado. A tela de atividade e a biblioteca têm papéis distintos na navegação. [Biblioteca de redações](../../services/frontend/src/features/writing/library/) · [Leitores](../../services/frontend/src/features/writing/reader/) · [Oficina](../../services/frontend/src/features/writing/activity/) · [Coleções no backend](../../services/backend/src/features/writing/works.rs)
+A biblioteca de redações reúne propostas, modelos e repertórios. Propostas verificadas podem trazer textos de apoio e mídia. Modelos exibem o texto e os comentários do acervo e podem estar vinculados à proposta. Os recursos listáveis ficam vazios sem registros, enquanto a atividade própria da oficina usa seu conteúdo empacotado. A tela de atividade e a biblioteca têm papéis distintos na navegação.
 
-Verificação direcionada. A suíte de catálogo percorre propostas, textos e modelos publicados e os testes de fronteira verificam os filtros de escrita. [Descoberta das coleções](../../tests/suites/appearance/catalog/practice/practice.test.ts) · [Filtros de redação](../../services/backend/tests/catalog/boundaries.rs)
+- [Biblioteca de redações](../../services/frontend/src/features/writing/library/)
+- [Leitores de propostas, modelos e repertórios](../../services/frontend/src/features/writing/reader/)
+- [Atividade da oficina de redação](../../services/frontend/src/features/writing/activity/)
+- [Coleções no backend](../../services/backend/src/features/writing/works.rs)
+
+Verificação direcionada. A suíte de catálogo percorre propostas, textos e modelos publicados e os testes de fronteira verificam os filtros de escrita.
+
+- [Descoberta das coleções](../../tests/suites/appearance/catalog/practice/practice.test.ts)
+- [Filtros de redação](../../services/backend/tests/catalog/boundaries.rs)
 
 ## Caderno, revisões e caderno de erros
 
-O caderno local reúne anotações, tentativas, progresso e planejamento. As coleções permitem localizar registros e confirmar sua remoção. A gravação usa o proprietário ativo no IndexedDB para manter separadas as anotações pessoais dos registros associados a um cofre. O caderno continua disponível sem conta editorial e começa vazio em um perfil novo. [Coleções](../../services/frontend/src/features/notebook/collection/) · [Registros locais](../../services/frontend/src/features/notebook/local/) · [Perfis](../../services/frontend/src/features/notebook/profile/) · [Banco do navegador](../../services/frontend/src/features/notebook/database/)
+O caderno local reúne anotações, tentativas, progresso e planejamento. As coleções permitem localizar registros e confirmar sua remoção. A gravação usa o proprietário ativo no IndexedDB para manter separadas as anotações pessoais dos registros associados a um cofre. O caderno continua disponível sem conta editorial e começa vazio em um perfil novo.
 
-O calendário de revisões e o caderno de erros usam o histórico local. Os motivos de erro são salvos junto à tentativa e ajudam a localizar registros. Quando uma revisão precisa de outra questão, o serviço público oferece candidatos publicados e elegíveis nos assuntos com suporte. A ausência de candidatos ou de histórico limita as sugestões exibidas. [Calendário e motivos](../../services/frontend/src/features/notebook/review/) · [Questões elegíveis](../../services/backend/src/features/notebook/reviews.rs)
+- [Coleções do caderno](../../services/frontend/src/features/notebook/collection/)
+- [Registros locais](../../services/frontend/src/features/notebook/local/)
+- [Perfis locais do caderno](../../services/frontend/src/features/notebook/profile/)
+- [Banco do navegador](../../services/frontend/src/features/notebook/database/)
 
-Verificação direcionada. Cubra a separação dos proprietários, a reabertura de notas e a remoção confirmada. [Proprietário local](../../services/frontend/tests/notebook/local/ownership.test.ts) · [Coleções no navegador](../../tests/suites/features/notebook/collections.spec.ts) · [Tentativa e motivo](../../tests/suites/features/practice/bank.spec.ts)
+O calendário de revisões e o caderno de erros usam o histórico local. Os motivos de erro são salvos junto à tentativa e ajudam a localizar registros. Quando uma revisão precisa de outra questão, o serviço público oferece candidatos publicados e elegíveis nos assuntos com suporte. A ausência de candidatos ou de histórico limita as sugestões exibidas.
+
+- [Calendário de revisões e motivos de erro](../../services/frontend/src/features/notebook/review/)
+- [Questões elegíveis](../../services/backend/src/features/notebook/reviews.rs)
+
+Verificação direcionada. Cubra a separação dos proprietários, a reabertura de notas e a remoção confirmada.
+
+- [Teste de separação por proprietário local](../../services/frontend/tests/notebook/local/ownership.test.ts)
+- [Coleções no navegador](../../tests/suites/features/notebook/collections.spec.ts)
+- [Tentativa e motivo](../../tests/suites/features/practice/bank.spec.ts)
 
 ## Leitura sem rede
 
-A biblioteca offline lista conjuntos que o acervo pode fornecer. O usuário prepara o pacote antes de ficar sem conexão, e o navegador grava a versão disponível no aparelho. A preparação reúne a aula, as atividades elegíveis e os recursos que o leitor precisa abrir. O Service Worker atende o caminho de leitura sem rede, e o leitor consulta o conjunto local. Sem conjunto preparado, a leitura depende do catálogo e da conexão. [Biblioteca de downloads](../../services/frontend/src/features/offline/library/) · [Preparação](../../services/frontend/src/features/offline/download/) · [Persistência local](../../services/frontend/src/features/offline/storage/) · [Leitor offline](../../services/frontend/src/features/offline/reader/) · [Pacotes na API](../../services/backend/src/features/notebook/packages.rs)
+A biblioteca offline lista conjuntos que o acervo pode fornecer. O usuário prepara o pacote antes de ficar sem conexão, e o navegador grava a versão disponível no aparelho. A preparação reúne a aula, as atividades elegíveis e os recursos que o leitor precisa abrir. O Service Worker atende o caminho de leitura sem rede, e o leitor consulta o conjunto local. Sem conjunto preparado, a leitura depende do catálogo e da conexão.
 
-Verificação direcionada. Abra o leitor em uma nova aba já sem rede para confirmar que a leitura e seus módulos foram preparados. Os testes menores cobrem política de origem e pacotes anteriores. [Jornada offline](../../tests/suites/features/notebook/offline.spec.ts) · [Política do Service Worker](../../services/frontend/tests/notebook/offline/policy.test.ts) · [Compatibilidade dos pacotes](../../services/frontend/tests/notebook/offline/legacy.test.ts)
+- [Biblioteca de downloads](../../services/frontend/src/features/offline/library/)
+- [Preparação de conjuntos para download](../../services/frontend/src/features/offline/download/)
+- [Armazenamento local dos conjuntos offline](../../services/frontend/src/features/offline/storage/)
+- [Leitor offline](../../services/frontend/src/features/offline/reader/)
+- [Pacotes na API](../../services/backend/src/features/notebook/packages.rs)
+
+Verificação direcionada. Abra o leitor em uma nova aba já sem rede para confirmar que a leitura e seus módulos foram preparados. Os testes menores cobrem política de origem e pacotes anteriores.
+
+- [Jornada offline](../../tests/suites/features/notebook/offline.spec.ts)
+- [Política do Service Worker](../../services/frontend/tests/notebook/offline/policy.test.ts)
+- [Compatibilidade dos pacotes](../../services/frontend/tests/notebook/offline/legacy.test.ts)
 
 ## Cofre e sincronização de aparelhos
 
-O caderno local funciona antes de criar ou conectar um cofre. Ao sincronizar, o navegador deriva da frase uma credencial compartilhada e uma chave AES-GCM. Ele cifra o conteúdo dos registros antes de enviar e só incorpora registros remotos que consegue abrir e validar. O servidor confere o Bearer do cofre, exige vínculo do aparelho no envio e usa versões e cursores para resolver o intercâmbio. [Conexão de aparelhos](../../services/frontend/src/features/vault/connection/) · [Derivação](../../services/frontend/src/features/vault/identity/derive.ts) · [Envelope cifrado](../../services/frontend/src/features/vault/records/envelope.ts) · [Autorização e sincronização](../../services/backend/src/features/vault/)
+O caderno local funciona antes de criar ou conectar um cofre. Ao sincronizar, o navegador deriva da frase uma credencial compartilhada e uma chave AES-GCM. Ele cifra o conteúdo dos registros antes de enviar e só incorpora registros remotos que consegue abrir e validar. O servidor confere o Bearer do cofre, exige vínculo do aparelho no envio e usa versões e cursores para resolver o intercâmbio.
 
-O serviço armazena metadados operacionais em claro, como coleção, identificador do registro, versão, datas, identificador do aparelho, nome e plataforma. Parte desses valores também compõe o contexto autenticado da cifra. Desvincular um aparelho remove seu cadastro. Quem conserva a frase ou a credencial compartilhada ainda pode acessar o mesmo cofre e cadastrar um aparelho. Quem conserva a frase também pode derivar a chave de conteúdo. A exclusão do cofre remove os registros e aparelhos do serviço e conserva uma marca de exclusão para rejeitar o acesso futuro ao mesmo cofre. [Esquema de operação](../../services/backend/migrations/0101_operations.sql) · [Exclusão remota](../../services/backend/src/features/vault/device/account.rs) · [Confirmações da interface](../../services/frontend/src/features/vault/devices/choices.ts)
+- [Conexão de aparelhos](../../services/frontend/src/features/vault/connection/)
+- [Derivação de credencial e chave do cofre](../../services/frontend/src/features/vault/identity/derive.ts)
+- [Envelope cifrado](../../services/frontend/src/features/vault/records/envelope.ts)
+- [Autorização e sincronização](../../services/backend/src/features/vault/)
 
-Verificação direcionada. Use casos sintéticos para derivação, associação de dados cifrados, atualização por versão e confirmação da exclusão. [Identidade e cifra](../../services/frontend/tests/notebook/vault/identity.test.ts) · [Transporte do cofre](../../services/frontend/tests/notebook/vault/transport.test.ts) · [Cursor e versões](../../services/backend/tests/editorial/sync.rs) · [Confirmação no navegador](../../tests/suites/features/notebook/collections.spec.ts)
+O serviço armazena metadados operacionais em claro, como coleção, identificador do registro, versão, datas, identificador do aparelho, nome e plataforma. Parte desses valores também compõe o contexto autenticado da cifra. Desvincular um aparelho remove seu cadastro. Quem conserva a frase ou a credencial compartilhada ainda pode acessar o mesmo cofre e cadastrar um aparelho. Quem conserva a frase também pode derivar a chave de conteúdo. A exclusão do cofre remove os registros e aparelhos do serviço e conserva uma marca de exclusão para rejeitar o acesso futuro ao mesmo cofre.
+
+- [Esquema D1 dos cofres e aparelhos](../../services/backend/migrations/0101_operations.sql)
+- [Exclusão remota](../../services/backend/src/features/vault/device/account.rs)
+- [Confirmações da gestão de aparelhos](../../services/frontend/src/features/vault/devices/choices.ts)
+
+Verificação direcionada. Use casos sintéticos para derivação, associação de dados cifrados, atualização por versão e confirmação da exclusão.
+
+- [Identidade e cifra](../../services/frontend/tests/notebook/vault/identity.test.ts)
+- [Transporte do cofre](../../services/frontend/tests/notebook/vault/transport.test.ts)
+- [Cursor e versões](../../services/backend/tests/editorial/sync.rs)
+- [Confirmação no navegador](../../tests/suites/features/notebook/collections.spec.ts)
 
 ## Área editorial, transferência e mídia
 
-O painel exige autenticação editorial. O backend valida cookies de sessão e expiração nas consultas privadas, além de origem e CSRF em operações de escrita. Na troca de senha, o lote do D1 confere se a sessão continua ativa antes de registrar a ação, revogar as sessões anteriores e emitir a nova. O editor trabalha com um inventário separado do catálogo público e pode cadastrar conteúdo mesmo em uma instalação vazia. [Sessão no frontend](../../services/frontend/src/features/editor/session/) · [Conta no backend](../../services/backend/src/features/account/) · [Gestão de registros](../../services/frontend/src/features/editor/records/)
+O painel exige autenticação editorial. O backend valida cookies de sessão e expiração nas consultas privadas, além de origem e CSRF em operações de escrita. Na troca de senha, o lote do D1 confere se a sessão continua ativa antes de registrar a ação, revogar as sessões anteriores e emitir a nova. O editor trabalha com um inventário separado do catálogo público e pode cadastrar conteúdo mesmo em uma instalação vazia.
 
-O formulário mantém a revisão do registro durante a edição. O backend valida campos e vínculos e rejeita concorrência quando a revisão mudou. Transcrição, publicação e campos avançados ficam na fronteira editorial. Projeções públicas mostram os dados necessários à leitura e filtram metadados editoriais. [Revisão no frontend](../../services/frontend/src/features/editor/revision/) · [Mutações](../../services/backend/src/features/editor/mutation/) · [Revisões](../../services/backend/src/features/editor/records/review.rs)
+- [Sessão editorial no frontend](../../services/frontend/src/features/editor/session/)
+- [Conta editorial no backend](../../services/backend/src/features/account/)
+- [Gestão de registros](../../services/frontend/src/features/editor/records/)
 
-A exportação autenticada planeja volumes de uma mesma revisão e os apresenta na ordem de restauração. A importação valida o arquivo e aplica os registros permitidos. A mídia passa por estágio no R2 e é publicada pela vinculação do catálogo no D1. Uma chave registrada já pode ser aberta pela rota de mídia, inclusive se o arquivo estiver associado a um rascunho. O caminho interno de origem fica restrito à transferência editorial. [Transferência no frontend](../../services/frontend/src/features/editor/transfer/) · [Importação e exportação](../../services/backend/src/features/archive/) · [Estágio e publicação](../../services/backend/src/features/editor/media/) · [Entrega de mídia](../../services/backend/src/features/media/serve.rs)
+O formulário mantém a revisão do registro durante a edição. O backend valida campos e vínculos e rejeita concorrência quando a revisão mudou. Transcrição, publicação e campos avançados ficam na fronteira editorial. Projeções públicas mostram os dados necessários à leitura e filtram metadados editoriais.
 
-Verificação direcionada. Confira bloqueio sem sessão, troca de senha, cookies, edição concorrente e separação entre resposta editorial e pública. Os testes de arquivos cobrem preparação da importação e preservação dos bytes. [Sessão na gravação](../../services/backend/tests/account/rotation.rs) · [Contratos HTTP](../../services/backend/tests/http/contracts/) · [Formulários e gravações](../../services/frontend/tests/editor/records.test.ts) · [Importação de volumes](../../services/frontend/tests/editor/import.test.ts) · [Arquivo binário](../../services/backend/tests/editorial/archives.rs)
+- [Revisão no frontend](../../services/frontend/src/features/editor/revision/)
+- [Gravações editoriais no backend](../../services/backend/src/features/editor/mutation/)
+- [Controle de revisões editoriais](../../services/backend/src/features/editor/records/review.rs)
+
+A exportação autenticada planeja volumes de uma mesma revisão e os apresenta na ordem de restauração. A importação valida o arquivo e aplica os registros permitidos. A mídia passa por estágio no R2 e é publicada pela vinculação do catálogo no D1. Uma chave registrada já pode ser aberta pela rota de mídia, inclusive se o arquivo estiver associado a um rascunho. O caminho interno de origem fica restrito à transferência editorial.
+
+- [Transferência no frontend](../../services/frontend/src/features/editor/transfer/)
+- [Importação e exportação](../../services/backend/src/features/archive/)
+- [Estágio e publicação](../../services/backend/src/features/editor/media/)
+- [Entrega de mídia](../../services/backend/src/features/media/serve.rs)
+
+Verificação direcionada. Confira bloqueio sem sessão, troca de senha, cookies, edição concorrente e separação entre resposta editorial e pública. Os testes de arquivos cobrem preparação da importação e preservação dos bytes.
+
+- [Sessão na gravação](../../services/backend/tests/account/rotation.rs)
+- [Contratos HTTP](../../services/backend/tests/http/contracts/)
+- [Formulários e gravações](../../services/frontend/tests/editor/records.test.ts)
+- [Teste de importação de volumes](../../services/frontend/tests/editor/import.test.ts)
+- [Teste de preservação de arquivos binários](../../services/backend/tests/editorial/archives.rs)
 
 ## Saúde e observabilidade opcional
 
-A rota de saúde auxilia a inicialização do ambiente local e as verificações do serviço. O Worker do backend atribui um identificador à requisição para correlação. Com monitoramento ativado na instalação, a aplicação registra falhas internas por categoria e status. Para falhas HTTP, o evento inclui também o identificador da requisição. Erros da tarefa agendada de manutenção usam a categoria correspondente. O evento de aplicação omite corpos, cookies, URLs e detalhes brutos do provedor. [Saúde](../../services/backend/src/features/library/discovery.rs) · [Eventos do Worker](../../services/backend/src/application/events.rs) · [Monitoramento](../../services/backend/src/platform/monitoring/) · [Operação](../guides/operations.md)
+A rota de saúde auxilia a inicialização do ambiente local e as verificações do serviço. O Worker do backend atribui um identificador à requisição para correlação. Com monitoramento ativado na instalação, a aplicação registra falhas internas por categoria e status. Para falhas HTTP, o evento inclui também o identificador da requisição. Erros da tarefa agendada de manutenção usam a categoria correspondente. O evento de aplicação omite corpos, cookies, URLs e detalhes brutos do provedor.
 
-Verificação direcionada. Confira a identificação nas respostas e a forma dos eventos quando a emissão está habilitada. [Identidade HTTP](../../services/backend/tests/http/contracts/identity.rs) · [Campos de monitoramento](../../services/backend/tests/monitoring/incidents.rs)
+- [Rota de saúde](../../services/backend/src/features/library/discovery.rs)
+- [Eventos do Worker](../../services/backend/src/application/events.rs)
+- [Monitoramento](../../services/backend/src/platform/monitoring/)
+- [Operação e configuração de monitoramento](../guides/operations.md)
+
+Verificação direcionada. Confira a identificação nas respostas e a forma dos eventos quando a emissão está habilitada.
+
+- [Identidade HTTP](../../services/backend/tests/http/contracts/identity.rs)
+- [Campos de monitoramento](../../services/backend/tests/monitoring/incidents.rs)

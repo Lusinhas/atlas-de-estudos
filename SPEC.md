@@ -19,13 +19,17 @@ O estudante entra com e-mail e senha e pode habilitar pessoalmente a segunda eta
 
 O link **Esqueci minha senha** envia instruções ao endereço cadastrado quando há um remetente configurado. A resposta preserva a privacidade de quem tem conta. O link expira em 15 minutos e funciona uma vez. Antes de trocar a senha, uma conta com TOTP deve confirmar um código atual do autenticador, inclusive quando também tem passkey. Quem cadastrou somente passkey confirma com ela. Para contas sem segunda etapa, o link basta. A troca encerra as sessões, preserva os fatores cadastrados e exige uma nova entrada.
 
-Em modo restrito, a mesma sessão dá acesso segundo o cargo. O estudante usa o acervo, o editor também edita materiais e o administrador gerencia contas e políticas. O sistema exige pelo menos um administrador apto a entrar. [Guia de contas](docs/guides/accounts.md)
+Em modo restrito, a mesma sessão dá acesso segundo o cargo. O estudante usa o acervo, o editor também edita materiais e o administrador gerencia contas e políticas. O sistema exige pelo menos um administrador apto a entrar.
+
+- [Guia de contas](docs/guides/accounts.md)
 
 No login por e-mail, a opção **Lembrar de mim** permite preservar a sessão após fechar o navegador, dentro do limite de oito horas. Na ausência dessa opção, o navegador recebe um cookie de sessão, que pode ser mantido pela restauração de abas. O cookie da segunda etapa é sempre de sessão e sua credencial pendente continua a vencer após cinco minutos.
 
 ## Interface HTTP
 
-O contrato OpenAPI do acervo está em `/api/openapi.json` e pode ser consultado pelo Swagger em `/api/docs`. A especificação distribuída contém somente operações de integração aprovadas e os esquemas a que elas se referem. [Referência da API](docs/guides/api.md)
+O contrato OpenAPI do acervo está em `/api/openapi.json` e pode ser consultado pelo Swagger em `/api/docs`. A especificação distribuída contém somente operações de integração aprovadas e os esquemas a que elas se referem.
+
+- [Referência da API](docs/guides/api.md)
 
 As listagens paginadas devolvem `items`, `page`, `pageSize` e `total`. Cada recurso tem filtros próprios. As consultas públicas de catálogo que usam a paginação comum aceitam `page` de 1 a 10.000 e `pageSize` de 1 a 100, com padrão de 24 itens. A API identifica a requisição pelo cabeçalho `X-Request-Id`. As respostas de erro em JSON trazem `error.code`, `error.message` e `error.requestId`.
 
@@ -58,12 +62,15 @@ A troca da senha editorial exige a senha atual e uma sessão ativa até a grava�
 
 O login admite até 12 tentativas por janela de dez minutos, com contadores separados por endereço de rede e nome de usuário. Os identificadores dos contadores mudam a cada janela, e uma tarefa agendada remove os contadores vencidos em lotes, preservando o limite em vigor.
 
-Ao exportar, o plano informa os nomes e a ordem dos volumes. Baixe os volumes a partir desse plano e conserve a ordem na importação. O formato é TAR.GZ. O leitor de importação aceita até 32 MiB descompactados e até 8.192 arquivos por volume. Veja o procedimento operacional para preparar uma instalação ou recuperar dados. [Operação](docs/guides/operations.md)
+Ao exportar, o plano informa os nomes e a ordem dos volumes. Baixe os volumes a partir desse plano e conserve a ordem na importação. O formato é TAR.GZ. O leitor de importação aceita até 32 MiB descompactados e até 8.192 arquivos por volume.
+
+- [Preparação de instalações e recuperação de dados](docs/guides/operations.md)
 
 A mídia registrada no acervo fica disponível pela sua chave em `/api/assets/{key}` assim que o envio ou a importação é concluído, inclusive quando vinculada a um rascunho. A API pública devolve os dados necessários para exibir a mídia e reserva o caminho de origem do arquivo para a transferência editorial autenticada.
 
 ## Verificação
 
-Os testes de sistema executam Workers com D1 e R2 locais e exercitam a interface em Chromium. Os resultados de comparação correspondem ao acervo, às páginas e às condições registradas pela execução. [Guia de verificação](docs/guides/verification.md)
+Os testes de sistema executam Workers com D1 e R2 locais e exercitam a interface em Chromium. Os resultados de comparação correspondem ao acervo, às páginas e às condições registradas pela execução.
 
-Consulte o fluxo entre serviços, a persistência e a organização dos módulos. [Arquitetura](ARCHITECTURE.md)
+- [Guia de verificação](docs/guides/verification.md)
+- [Arquitetura dos serviços e da persistência](ARCHITECTURE.md) — Fluxo entre serviços, persistência e organização dos módulos.

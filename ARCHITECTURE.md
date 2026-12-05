@@ -57,7 +57,9 @@ O build da API gera a especificação com Utoipa e a incorpora ao Worker como co
 
 O D1 guarda a política da instalação, os hashes de senha e os hashes dos tokens de sessão. O frontend renderiza o Início público e consulta a sessão antes de servir uma rota protegida. O backend aplica a política também às leituras diretas de dados e mídia. O cookie de estudante é HttpOnly. Ao concluir a segunda etapa, o backend troca a credencial pendente por uma sessão completa. O D1 mantém a escolha de persistência feita no login. Somente uma sessão completa com **Lembrar de mim** recebe um cookie com `Max-Age` de oito horas. A credencial pendente tem cinco minutos de validade no servidor e usa um cookie de sessão. O painel consulta os cargos da mesma sessão. O cadastro, o envio de confirmações e o segundo fator de cada conta têm controles próprios.
 
-A recuperação envia um link pelo binding de e-mail da Cloudflare. O token chega ao navegador no fragmento e o cliente o envia no corpo do pedido de troca. O D1 guarda o hash do token, a conta e a expiração. Ao abrir o link, o navegador consulta qual fator a conta exige. O backend verifica novamente os fatores atuais no momento da troca. Um TOTP cadastrado tem prioridade. Com apenas passkey, o navegador responde a um desafio WebAuthn vinculado ao link, à conta e à origem. O D1 invalida links anteriores quando um fator é cadastrado ou removido. A atualização da senha invalida os links pendentes, as sessões e os desafios de autenticação numa única transação. [Mapa das contas de estudantes](docs/agents/students.md)
+A recuperação envia um link pelo binding de e-mail da Cloudflare. O token chega ao navegador no fragmento e o cliente o envia no corpo do pedido de troca. O D1 guarda o hash do token, a conta e a expiração. Ao abrir o link, o navegador consulta qual fator a conta exige. O backend verifica novamente os fatores atuais no momento da troca. Um TOTP cadastrado tem prioridade. Com apenas passkey, o navegador responde a um desafio WebAuthn vinculado ao link, à conta e à origem. O D1 invalida links anteriores quando um fator é cadastrado ou removido. A atualização da senha invalida os links pendentes, as sessões e os desafios de autenticação numa única transação.
+
+- [Mapa das contas de estudantes](docs/agents/students.md)
 
 ## Fronteiras de acesso
 
@@ -65,7 +67,10 @@ A API editorial verifica as sessões e a expiração no backend. O servidor arma
 
 A chave AES-GCM e a credencial de acesso ao cofre são derivadas no navegador a partir da frase de sincronização. O serviço persiste os registros cifrados e controla o acesso por cofre e aparelho. A interface oferece ao titular uma ação explícita para revelar a frase.
 
-A configuração de publicação fica em `scripts/release/`. O Worker do frontend recebe o tráfego público e usa o binding `API` para chegar ao backend. Use o runtime local de Workers para desenvolver ou testar os dois serviços. Veja os comandos e permissões de publicação e recuperação. [Operação](docs/guides/operations.md) · [Verificação](docs/guides/verification.md)
+A configuração de publicação fica em `scripts/release/`. O Worker do frontend recebe o tráfego público e usa o binding `API` para chegar ao backend. Use o runtime local de Workers para desenvolver ou testar os dois serviços.
+
+- [Comandos e permissões de publicação e recuperação](docs/guides/operations.md)
+- [Verificação dos Workers locais](docs/guides/verification.md)
 
 ## Referências de implementação
 

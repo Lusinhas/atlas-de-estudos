@@ -66,4 +66,5 @@ O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute
     - [manual.ts](../../scripts/verify/manual.ts) — Compara os caminhos versionáveis da suíte, dos serviços e das ferramentas com as folhas descritas nos mapas para agentes.
     - [spacing.ts](../../scripts/verify/spacing.ts) — Encontra blocos de código e declarações que precisam do espaço previsto nas regras de legibilidade.
 
-[Mapa para agentes](README.md) · [Comandos de verificação](../guides/verification.md)
+- [Mapa para agentes](README.md)
+- [Comandos de verificação](../guides/verification.md)

@@ -2,7 +2,9 @@
 
 Leia as três referências da raiz antes de editar. O primeiro arquivo estabelece as regras de trabalho. O segundo define o comportamento que as pessoas podem esperar. O terceiro mostra como os dois Workers, o banco, o armazenamento de arquivos e o navegador se relacionam.
 
-[Instruções para agentes](../../AGENTS.md) · [Especificação do produto](../../SPEC.md) · [Arquitetura](../../ARCHITECTURE.md)
+- [Instruções para agentes](../../AGENTS.md)
+- [Especificação do produto](../../SPEC.md)
+- [Arquitetura](../../ARCHITECTURE.md)
 
 ## Encontrar o ponto da mudança
 
@@ -19,4 +21,5 @@ Leia as três referências da raiz antes de editar. O primeiro arquivo estabelec
 
 Ao adicionar, mover ou remover um arquivo, atualize a folha correspondente na árvore. Registre o que o arquivo entrega aos consumidores. Se ele importa estilos, descreva sua posição na cascata. Se é um teste, indique o comportamento que ele protege. Execute `make check-docs` para detectar caminhos ausentes, duplicados ou desatualizados.
 
-[Índice da documentação](../README.md) · [Como verificar uma alteração](../guides/verification.md)
+- [Índice da documentação](../README.md)
+- [Como verificar uma alteração](../guides/verification.md)

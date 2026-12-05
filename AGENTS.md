@@ -4,8 +4,7 @@
 
 - Leia [SPEC.md](SPEC.md) e [ARCHITECTURE.md](ARCHITECTURE.md) antes de alterar código, testes, configuração ou documentação. Use a especificação para identificar o comportamento esperado e a arquitetura para localizar a responsabilidade e as dependências.
 - Inspecione os módulos que serão alterados e as fronteiras que a mudança afeta. Confirme os contratos e formatos persistidos antes de implementar.
-
-Para localizar arquivos e rastrear uma mudança até seus testes, consulte o [mapa para agentes](docs/agents/README.md). Ele contém uma árvore anotada por serviço e um percurso para cada recurso da plataforma.
+- [Mapa para agentes](docs/agents/README.md) — Localize arquivos na árvore anotada por serviço e acompanhe o percurso de cada recurso até seus testes.
 
 ## Planejar e executar
 

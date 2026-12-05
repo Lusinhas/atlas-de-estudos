@@ -20,7 +20,10 @@ O cadastro de estudante tem identidade e sessão próprias. O navegador usa uma 
   - [password.rs](../../services/backend/src/features/student/signin/password.rs) — Confere a senha atual e a sessão, grava o novo hash Argon2 e revoga todas as sessões do estudante no mesmo lote D1.
   - [status.rs](../../services/backend/src/features/student/signin/status.rs) — Combina a política pública com o estado e os métodos disponíveis para a própria sessão.
 
-Trate mudanças de identidade como alterações de segurança. Confira o acesso direto à API, o HTML inicial, mídias, respostas condicionais, o estado do navegador e a autorização depois de remover ou desativar uma conta. Dados de estudante, senhas, códigos, cookies, desafios e links de confirmação nunca devem entrar em mensagens de erro ou na especificação pública. [Árvore do backend](backend.md) · [Fluxos da plataforma](features.md)
+Trate mudanças de identidade como alterações de segurança. Confira o acesso direto à API, o HTML inicial, mídias, respostas condicionais, o estado do navegador e a autorização depois de remover ou desativar uma conta. Dados de estudante, senhas, códigos, cookies, desafios e links de confirmação nunca devem entrar em mensagens de erro ou na especificação pública.
+
+- [Árvore do backend](backend.md)
+- [Fluxos da plataforma](features.md)
 
 ## Identidade editorial compartilhada
 
