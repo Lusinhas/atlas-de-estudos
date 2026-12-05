@@ -37,7 +37,11 @@ Se a confirmação estiver ativa e faltar o binding, o remetente ou a origem, o 
 
 Use **Esqueci minha senha** na entrada e informe o e-mail da conta. A solicitação tem a mesma resposta mesmo que o endereço não tenha uma conta ativa. A recuperação precisa da configuração de envio acima, mesmo com a confirmação de e-mail desligada.
 
-Abra o link recebido em até 15 minutos e escolha uma nova senha. Ao salvar, o Atlas encerra as sessões anteriores, inclusive as que aguardavam a segunda etapa, e invalida os outros links de recuperação. Entre novamente com a nova senha e conclua a segunda etapa se seus fatores estiverem ativos.
+1. Abra a mensagem **Redefina sua senha no Atlas** e siga o link em até 15 minutos.
+2. Escolha a nova senha. Se você cadastrou um aplicativo autenticador, abra-o e informe o código de seis dígitos do Atlas. Isso também vale para quem tem uma passkey além do aplicativo. Se cadastrou apenas uma passkey, confirme com ela quando o navegador pedir. Quem usa somente e-mail e senha pode prosseguir direto.
+3. Salve a alteração e entre novamente. O Atlas encerra as sessões em outros aparelhos e invalida os demais links de recuperação. Seus fatores continuam cadastrados. Se o aplicativo ainda mostrar um código que você acabou de usar, espere o próximo código para entrar.
+
+Se o link vencer, volte a **Esqueci minha senha** para solicitar outro. Cadastrar ou remover um fator também invalida os links enviados anteriormente. O novo link usa a configuração de segurança atual da sua conta.
 
 ## Habilitar a segunda etapa
 

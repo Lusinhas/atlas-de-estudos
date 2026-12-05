@@ -17,7 +17,7 @@ Uma instalação nova exige conta de estudante para ler o acervo. Com o controle
 
 O estudante entra com e-mail e senha e pode habilitar pessoalmente a segunda etapa. Uma conta pode ter passkey e TOTP ativos ao mesmo tempo. Depois da senha, qualquer um dos métodos cadastrados conclui o login. Enquanto essa etapa estiver pendente, a sessão não concede acesso ao acervo protegido. A desativação da conta interrompe o acesso. O vínculo de aparelhos com um cofre de sincronização tem credenciais próprias.
 
-O link **Esqueci minha senha** envia instruções ao endereço cadastrado quando há um remetente configurado. A resposta preserva a privacidade de quem tem conta. O link expira em 15 minutos e funciona uma vez. A troca encerra as sessões, preserva as passkeys e o TOTP e exige uma nova entrada.
+O link **Esqueci minha senha** envia instruções ao endereço cadastrado quando há um remetente configurado. A resposta preserva a privacidade de quem tem conta. O link expira em 15 minutos e funciona uma vez. Antes de trocar a senha, uma conta com TOTP deve confirmar um código atual do autenticador, inclusive quando também tem passkey. Quem cadastrou somente passkey confirma com ela. Para contas sem segunda etapa, o link basta. A troca encerra as sessões, preserva os fatores cadastrados e exige uma nova entrada.
 
 Em modo restrito, a mesma sessão dá acesso segundo o cargo. O estudante usa o acervo, o editor também edita materiais e o administrador gerencia contas e políticas. O sistema exige pelo menos um administrador apto a entrar. [Guia de contas](docs/guides/accounts.md)
 
