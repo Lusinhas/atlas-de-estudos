@@ -1,10 +1,8 @@
 import { readdir } from "node:fs/promises";
 import { join } from "node:path";
 
-const supplements = new Map([
-  ["rehype-katex@7.0.1", "licenses/remark.txt"],
-  ["remark-math@6.0.0", "licenses/remark.txt"],
-]);
+import type { NoticeCache } from "./cache";
+import { feather, upstreamLicense } from "./sources";
 
 export function contributors(builds: Bun.BuildOutput[]) {
   const directories = new Set<string>();
@@ -30,7 +28,10 @@ export function contributors(builds: Bun.BuildOutput[]) {
   return [...directories].sort();
 }
 
-export async function packageNotice(directory: string) {
+export async function packageNotice(
+  directory: string,
+  cache: Pick<NoticeCache, "read">,
+) {
   const { name, version } = await Bun.file(join(directory, "package.json")).json();
   const label = `${name}@${version}`;
   const supplied = (await readdir(directory, { withFileTypes: true }))
@@ -41,20 +42,26 @@ export async function packageNotice(directory: string) {
     )
     .map((file) => join(directory, file.name))
     .sort();
-  const extra = supplements.get(label);
-
-  if (extra) {
-    supplied.push(extra);
-  }
-
-  if (!supplied.length) {
-    throw new Error(`Falta o texto da licença de ${label}.`);
-  }
-
   const texts = await Promise.all(supplied.map((file) => Bun.file(file).text()));
 
-  if (name === "lucide-react" && texts.some((text) => text.includes("Feather (MIT)"))) {
-    texts.push(await Bun.file("licenses/feather.txt").text());
+  if (!texts.length) {
+    const source = upstreamLicense(label);
+    if (!source) {
+      throw new Error(`Falta o texto da licença de ${label}.`);
+    }
+
+    texts.push(new TextDecoder().decode(await cache.read(source)));
+  }
+
+  if (
+    name === "lucide-react" &&
+    texts.some((text) => text.includes("Feather (MIT)")) &&
+    !texts.some(
+      (text) =>
+        text.includes("Cole Bemis") && text.includes("Permission is hereby granted"),
+    )
+  ) {
+    texts.push(new TextDecoder().decode(await cache.read(feather)));
   }
 
   return { label, texts };

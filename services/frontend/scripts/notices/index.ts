@@ -1,7 +1,11 @@
+import { NoticeCache } from "./cache";
 import { contributors, packageNotice } from "./packages";
 
 export async function writeNotices(builds: Bun.BuildOutput[]) {
-  const notices = await Promise.all(contributors(builds).map(packageNotice));
+  const cache = new NoticeCache();
+  const notices = await Promise.all(
+    contributors(builds).map((directory) => packageNotice(directory, cache)),
+  );
   const sections = [
     "Atlas de Estudos",
     await Bun.file("../../LICENSE").text(),
