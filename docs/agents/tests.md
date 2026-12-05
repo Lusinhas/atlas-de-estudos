@@ -61,6 +61,13 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [index.ts](../../tests/suites/appearance/hosting/policy/index.ts) — Expõe os auxiliares para ler a política publicada e conferir a recusa do acesso anônimo.
         - [policy.test.ts](../../tests/suites/appearance/hosting/policy/policy.test.ts) — Exercita os modos aberto e restrito, a compatibilidade com a API anterior e respostas inconsistentes.
         - [session.ts](../../tests/suites/appearance/hosting/policy/session.ts) — Consulta a política por GET anônimo, sem seguir redirecionamentos.
+      - **replicas/**
+
+        - [candidate.ts](../../tests/suites/appearance/hosting/replicas/candidate.ts) — Inicia a candidata isolada e carrega os dados fictícios de acesso.
+        - [index.ts](../../tests/suites/appearance/hosting/replicas/index.ts) — Prepara réplicas históricas e candidatas com origens de loopback e estado novo.
+        - [isolation.test.ts](../../tests/suites/appearance/hosting/replicas/isolation.test.ts) — Confere a origem das réplicas e os limites de leitura da sessão pública.
+        - [legacy.ts](../../tests/suites/appearance/hosting/replicas/legacy.ts) — Serve os artefatos históricos e carrega as migrações históricas em um D1 descartável.
+
       - **resources/**
 
         - [contract.ts](../../tests/suites/appearance/hosting/resources/contract.ts) — Reconhece caminhos públicos em inglês e português e monta a URL correspondente à versão de API em produção.
