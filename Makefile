@@ -15,7 +15,7 @@ export WRANGLER_SEND_METRICS := false
         test-http test-browser audit plan deploy migrate-remote
 
 help: ## Listar todos os comandos disponíveis.
-	@awk -F ':.*## ' '/^[a-z][a-z-]*:.*## / { printf "  make %-16s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
+	@awk -F ' ## ' '/^[a-z][a-z-]*:/ { sub(/:.*/, "", $$1); printf "  make %-16s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
 
 install: ## Instalar as dependências do Bun e as ferramentas Rust.
 	$(INSTALL) --cwd $(WEB) --frozen-lockfile
