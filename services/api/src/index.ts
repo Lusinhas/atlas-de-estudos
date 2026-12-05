@@ -1,4 +1,5 @@
 import { admin } from "./admin";
+import { reconcileMedia } from "./admin/objects";
 import { archive } from "./archive";
 import { assess } from "./archive/assessment";
 import { download } from "./media";
@@ -97,4 +98,9 @@ function failure(cause: unknown, id: string) {
   );
 }
 
-export default { fetch: fetchRequest };
+export default {
+  fetch: fetchRequest,
+  async scheduled(_controller: ScheduledController, env: Environment) {
+    await reconcileMedia(env);
+  },
+} satisfies ExportedHandler<Environment>;

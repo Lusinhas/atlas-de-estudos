@@ -12,6 +12,7 @@ test("configures the domain, private Worker and storage from the root dotenv", (
   expect(api.name).toBe("estudos-interno");
   expect(api.workers_dev).toBe(false);
   expect(api.routes).toEqual([]);
+  expect(api.triggers).toEqual({ crons: ["*/15 * * * *"] });
   expect(api.d1_databases[0]).toMatchObject({
     binding: "DB",
     database_name: "acervo",
@@ -21,6 +22,7 @@ test("configures the domain, private Worker and storage from the root dotenv", (
   expect(api.vars.R2_BUCKET).toBe(api.r2_buckets[0].bucket_name);
   expect(api.vars.WEB_ORIGIN).toBe("https://estudos.example.org");
   expect(web.name).toBe("estudos-publico");
+  expect(web.triggers).toBeUndefined();
   expect(web.services).toEqual([{ binding: "API", service: api.name }]);
   expect(web.routes).toEqual([{ pattern: "estudos.example.org", custom_domain: true }]);
   expect(web.workers_dev).toBe(false);

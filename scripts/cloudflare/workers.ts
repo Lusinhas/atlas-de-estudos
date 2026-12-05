@@ -24,6 +24,7 @@ function backend(config: Settings) {
     minify: true,
     workers_dev: false,
     routes: [],
+    triggers: { crons: ["*/15 * * * *"] },
     vars: {
       R2_BUCKET: config.bucket,
       WEB_ORIGIN: config.domain ? `https://${config.domain}` : undefined,

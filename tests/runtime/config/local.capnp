@@ -6,6 +6,7 @@ const config :Workerd.Config = (
       compatibilityDate = "2026-11-27",
       modules = [(name = "driver.js", esModule = embed "driver.js")],
       bindings = [
+        (name = "API", service = "api"),
         (name = "SITE", service = "gateway"),
         (name = "QUERIES", json = embed "queries.json"),
         __DATABASE__,
