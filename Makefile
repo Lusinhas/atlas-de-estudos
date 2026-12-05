@@ -61,6 +61,7 @@ check-space:
 	$(NODE_TEST) --test tests/spacing/index.ts
 
 check-rust:
+	$(NODE_TEST) scripts/imports/index.ts
 	$(RUST) cargo fmt --all --check
 	$(RUST) cargo clippy --locked --target $(TARGET) --all-targets -- -D warnings
 

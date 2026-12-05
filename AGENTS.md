@@ -51,6 +51,7 @@
 
 - A pasta `services/` contém os serviços independentes `api/` e `web/`. Use Rust e Axum na API e mantenha o TypeScript do site no serviço web. Cada serviço tem seu manifesto e lockfile. O Makefile coordena builds e testes a partir da raiz.
 - Na API, mantenha as funcionalidades em `features/` e os mecanismos de HTTP e persistência em `platform/`. No site, separe a composição da aplicação em `application/`, as funcionalidades em `features/` e a apresentação compartilhada em `ui/`.
+- No Rust, deixe referências qualificadas únicas no local e importe símbolos repetidos no início do módulo. Conte referências em todo o arquivo, inclusive em assinaturas, atributos, derives e macros. Mantenha imports agrupados e glob no início do módulo.
 - No Rust, execute rustfmt e Clippy para o alvo WebAssembly, com avisos tratados como erros. No TypeScript, verifique o Biome e os tipos. Use `make check` e `make test` para validar o conjunto.
 - Escreva testes de sistema independentes em `tests/` na raiz, inclusive fluxos Playwright em desktop e celular.
 - Registre a arquitetura, contratos, armazenamento, comandos de verificação e limitações confirmadas no `SPEC.md` da raiz após concluir o site.
