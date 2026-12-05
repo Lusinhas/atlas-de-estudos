@@ -30,7 +30,16 @@ test("o leitor carrega os módulos em uma nova aba sem conexão", async ({
   const reader = await context.newPage();
   await reader.goto(url);
 
-  await expect(
-    reader.getByText("Este conjunto não está baixado neste aparelho."),
-  ).toBeVisible();
+  const status = reader.getByText("Este conjunto não está baixado neste aparelho.");
+  await expect(status).toBeVisible();
+
+  const difference = await status.evaluate((panel) => {
+    const card = panel.getBoundingClientRect();
+    const reader = panel.parentElement?.getBoundingClientRect();
+
+    return reader
+      ? Math.abs(card.top - reader.top - (reader.bottom - card.bottom))
+      : Infinity;
+  });
+  expect(difference).toBeLessThan(1);
 });

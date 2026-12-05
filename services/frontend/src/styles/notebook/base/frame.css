@@ -45,12 +45,12 @@
 }
 .nb-columns {
   display: grid;
+  align-items: start;
   gap: 15px;
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .nb-downloads {
   gap: 16px;
-  align-items: start;
 }
 .nb-downloads .nb-section {
   border-color: #c9d6e7;

@@ -46,3 +46,26 @@ test("o atalho de sincronização usa um símbolo no celular e um rótulo no des
   await expect(page).toHaveURL(/\/sincronizar$/);
   await expect(shortcut).toHaveAttribute("aria-current", "page");
 });
+
+test("cada formulário de sincronização mantém margens internas iguais", async ({
+  page,
+}) => {
+  await page.goto("/sincronizar");
+
+  const forms = page.locator(".nb-columns form");
+  await expect(forms).toHaveCount(2);
+
+  for (const form of await forms.all()) {
+    const difference = await form.evaluate((panel) => {
+      const first = panel.firstElementChild?.getBoundingClientRect();
+      const last = panel.lastElementChild?.getBoundingClientRect();
+      const bounds = panel.getBoundingClientRect();
+
+      return first && last
+        ? Math.abs(first.top - bounds.top - (bounds.bottom - last.bottom))
+        : Infinity;
+    });
+
+    expect(difference).toBeLessThan(1);
+  }
+});
