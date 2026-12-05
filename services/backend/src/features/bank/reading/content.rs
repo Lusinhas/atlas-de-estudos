@@ -1,0 +1,65 @@
+use crate::platform::http::Error;
+
+const ITEM: &str = "
+    WITH focus AS (
+        SELECT m.* FROM atlas_membership m JOIN questions q ON q.id=m.questionId
+        WHERE m.questionId=?1 AND m.examId IN (?2,q.exam_id)
+        ORDER BY m.examId=?2 DESC LIMIT 1
+    )
+    SELECT c.*, q.statement AS \"@statement\",q.context AS \"@context\",
+        q.metadata AS \"@metadata\",c._visible visible,f.answer,
+        f.number variantNumber,f.code variantCode,f.page variantPage,
+        e._card AS \"@variantExam\",(
+            SELECT n.questionId FROM atlas_membership n
+            JOIN atlas_question card ON card.id=n.questionId
+            WHERE n.examId=f.examId AND card._visible
+                AND (n.number,n.questionId)>(f.number,f.questionId)
+            ORDER BY n.number,n.questionId LIMIT 1
+        ) nextQuestionId
+    FROM focus f JOIN questions q ON q.id=f.questionId
+    JOIN atlas_question c ON c.id=q.id JOIN atlas_exam e ON e.id=f.examId";
+
+const CHOICES: &str = "SELECT id, letter, content AS \"@content\", asset_id assetId,
+    NULL asset,position FROM question_choices
+    WHERE question_id=? ORDER BY position,letter";
+
+const SOLUTION: &str = "SELECT id,title,steps AS \"@steps\",why,parts AS \"@parts\",
+    source_provider sourceProvider,source_url sourceUrl,source_page sourcePage,
+    author,kind FROM question_solutions WHERE question_id=? ORDER BY id LIMIT 1";
+
+pub async fn read(
+    db: &crate::platform::store::Store,
+    id: &str,
+    exam: Option<&str>,
+) -> Result<serde_json::Value, Error> {
+    let [rows, choices, solutions] = db
+        .batch([
+            (ITEM, &[id, exam.unwrap_or("")]),
+            (CHOICES, &[id]),
+            (SOLUTION, &[id]),
+        ])
+        .await?;
+    let mut q = rows.into_iter().next().ok_or_else(Error::missing)?;
+    if crate::platform::store::field(&mut q, "visible") != 1 {
+        return Err(Error::pending());
+    }
+
+    crate::features::bank::exams::apply_variant(&mut q);
+    q["choices"] = choices.into();
+    q["solution"] = solutions.into_iter().next().unwrap_or_default();
+    q["hints"] = q["metadata"]["hints"]
+        .as_array()
+        .cloned()
+        .unwrap_or_default()
+        .into();
+    let assets = crate::features::media::collect(db, &q).await?;
+    for choice in q["choices"].as_array_mut().unwrap() {
+        choice["asset"] = assets
+            .iter()
+            .find(|a| a["id"] == choice["assetId"])
+            .cloned()
+            .unwrap_or_default();
+    }
+    q["assets"] = assets.into();
+    Ok(q)
+}
