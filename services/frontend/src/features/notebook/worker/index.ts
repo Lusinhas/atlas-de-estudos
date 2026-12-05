@@ -1,4 +1,4 @@
-import { cacheable, cacheName, readerUrl, resources } from "./policy";
+import { cacheable, cacheName, readerUrl, resources, versionedModule } from "./policy";
 
 type Lifetime = { waitUntil(promise: Promise<unknown>): void };
 interface WorkerScope {
@@ -34,11 +34,19 @@ worker.addEventListener("message", (event) => {
 });
 worker.addEventListener("fetch", (event) => {
   const { request } = event;
+  const url = new URL(request.url);
 
-  if (
-    request.method !== "GET" ||
-    !cacheable(new URL(request.url), worker.location.origin)
-  ) {
+  if (request.method !== "GET" || !cacheable(url, worker.location.origin)) {
+    return;
+  }
+
+  if (versionedModule(url)) {
+    event.respondWith(
+      caches.open(cacheName).then(async (cache) => {
+        return (await cache.match(request)) ?? fetch(request);
+      }),
+    );
+
     return;
   }
 

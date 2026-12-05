@@ -1,24 +1,33 @@
-const options = { target: "browser", minify: true, format: "esm" } as const;
-const define = { "process.env.NODE_ENV": '"production"' };
+type Options = Pick<Bun.BuildConfig, "conditions" | "define" | "plugins" | "splitting">;
 
 export async function compile(
   entry: string,
   outdir: string,
   name: string,
-  server = false,
+  options: Options = {},
 ) {
   const result = await Bun.build({
-    ...options,
+    target: "browser",
+    format: "esm",
+    minify: true,
     entrypoints: [entry],
     outdir,
-    define,
     external: ["/fonts/*", "/art/*", "/math/*"],
-    naming: { entry: name, asset: "[name]-[hash].[ext]" },
-    conditions: server ? ["worker", "workerd", "browser"] : ["browser"],
+    naming: {
+      entry: name,
+      chunk: "modules/[hash].[ext]",
+      asset: "[name]-[hash].[ext]",
+    },
+    conditions: ["browser"],
     drop: ["debugger"],
+    ...options,
+    metafile: options.splitting,
+    define: { "process.env.NODE_ENV": '"production"', ...options.define },
   });
 
   if (!result.success) {
     throw new AggregateError(result.logs, `Falha ao compilar ${entry}`);
   }
+
+  return result;
 }

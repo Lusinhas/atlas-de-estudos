@@ -22,7 +22,7 @@ export default {
     }
 
     if (
-      /^\/(?:art|math|fonts)\/|^\/(?:app\.(?:css|js)|sw\.js|favicon\.svg)$/.test(
+      /^\/(?:art|math|fonts|modules)\/|^\/(?:app\.(?:css|js)|sw\.js|favicon\.svg)$/.test(
         url.pathname,
       )
     ) {

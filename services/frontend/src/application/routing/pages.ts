@@ -6,6 +6,7 @@ import * as practice from "~/features/practice";
 import { loadSearch, SearchPage } from "~/features/search";
 import * as study from "~/features/study";
 import { Missing } from "~/ui";
+import { section } from "./section";
 
 export type Api = (path: string, init?: RequestInit) => Promise<Response>;
 export type PageProps = { url: string; data: unknown };
@@ -14,24 +15,32 @@ type Route = {
   loadPage: (url: URL, api: Api) => Promise<unknown>;
 };
 const empty = async () => null;
+const domains = { study, practice, notebook };
 
 export function route(path: string): Route {
-  for (const domain of [study, practice, notebook]) {
-    if (domain.matches(path)) {
-      return domain;
+  const name = section(path);
+
+  switch (name) {
+    case "practice":
+    case "notebook":
+    case "study": {
+      const domain = domains[name];
+
+      if (domain.matches(path)) {
+        return domain;
+      }
+
+      break;
     }
+    case "home":
+      return { Page: Home, loadPage: empty };
+    case "search":
+      return { Page: SearchPage, loadPage: loadSearch };
+    case "editor":
+      return { Page: Editor, loadPage: loadEditor };
   }
 
-  switch (path) {
-    case "/":
-      return { Page: Home, loadPage: empty };
-    case "/busca":
-      return { Page: SearchPage, loadPage: loadSearch };
-    default:
-      return path === "/admin" || path.startsWith("/admin/")
-        ? { Page: Editor, loadPage: loadEditor }
-        : { Page: UnknownPage, loadPage: empty };
-  }
+  return { Page: UnknownPage, loadPage: empty };
 }
 
 export function UnknownPage() {

@@ -1,4 +1,4 @@
-import { Finder } from "~/features/search";
+import { Finder } from "~/features/search/finder";
 import { Brand } from "~/ui/common";
 import { Links } from "./links";
 

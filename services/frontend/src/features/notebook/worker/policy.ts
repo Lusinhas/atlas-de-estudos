@@ -1,3 +1,5 @@
+declare const ATLAS_READER_MODULES: string[];
+
 export const readerPath = "/caderno/sem-rede/leitor.html";
 export const cacheName = "atlas-reader-independent-v1";
 const mathFonts = [
@@ -24,7 +26,7 @@ const mathFonts = [
 ];
 export const resources = [
   ...mathFonts.map((font) => `/math/fonts/KaTeX_${font}.woff2`),
-  "/app.js",
+  ...(typeof ATLAS_READER_MODULES === "undefined" ? ["/app.js"] : ATLAS_READER_MODULES),
   "/app.css",
   "/math/katex.min.css",
   "/fonts/incisa/latin.woff2",
@@ -40,6 +42,11 @@ export function cacheable(url: URL, origin: string) {
     url.origin === origin &&
     (url.pathname === readerPath ||
       resources.includes(url.pathname) ||
+      versionedModule(url) ||
       url.pathname.startsWith("/math/fonts/"))
   );
+}
+
+export function versionedModule(url: URL) {
+  return /^\/modules\/[a-z0-9]+\.js$/.test(url.pathname);
 }

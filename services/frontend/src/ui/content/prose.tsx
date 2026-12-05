@@ -1,68 +1,27 @@
-import Markdown from "react-markdown";
-import rehypeKatex from "rehype-katex";
-import remarkGfm from "remark-gfm";
-import remarkMath from "remark-math";
-
-import { inline } from "./inline";
-
-const extensions = [remarkGfm, remarkMath];
-const math = [inline, rehypeKatex];
-
-const containers = new Set([
-  "p",
-  "div",
-  "section",
-  "aside",
-  "h1",
-  "h2",
-  "h3",
-  "h4",
-  "h5",
-  "h6",
-  "table",
-  "thead",
-  "tbody",
-  "tr",
-  "th",
-  "td",
-  "ul",
-  "ol",
-  "li",
-  "blockquote",
-  "pre",
-  "hr",
-]);
+import { Suspense } from "react";
+import { Formula, Markdown } from "~/ui/text/formats";
 
 interface Props {
   text: unknown;
   compact?: boolean | "label";
 }
 
-export function Prose({ text, compact = false }: Props) {
-  if (typeof text !== "string") {
+const plain = /^[\p{L}\p{N}][\p{L}\p{M}\p{N} ,.!?;:()“”‘’…%–—-]*$/u;
+
+export function Prose({ text, compact }: Props) {
+  if (typeof text !== "string" || !text.trim()) {
     return null;
   }
 
-  const normalized = text
-    .replace(/R\$(?=\s*\d)/g, () => "R\\$")
-    .replace(/\[math\]([\s\S]*?)\[\/math\]/gi, (_, tex) => `$${tex}$`)
-    .replace(/\\\[([\s\S]*?)\\\]/g, (_, tex) => `\n\n$$\n${tex}\n$$\n\n`)
-    .replace(/\\\(([\s\S]*?)\\\)/g, (_, tex) => `$${tex}$`);
+  if (plain.test(text) && !/www\.|^\d{1,9}[.)] | $/i.test(text)) {
+    return compact ? text : <p>{text}</p>;
+  }
+
+  const Renderer = /\$|\\[[(]|\[math\]/i.test(text) ? Formula : Markdown;
 
   return (
-    <Markdown
-      remarkPlugins={extensions}
-      rehypePlugins={math}
-      allowElement={(element) => {
-        if (compact === "label" && ["a", "img"].includes(element.tagName)) {
-          return false;
-        }
-
-        return !compact || !containers.has(element.tagName);
-      }}
-      unwrapDisallowed={Boolean(compact)}
-    >
-      {normalized}
-    </Markdown>
+    <Suspense fallback={text}>
+      <Renderer text={text} compact={compact} />
+    </Suspense>
   );
 }

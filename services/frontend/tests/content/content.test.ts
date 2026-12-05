@@ -31,3 +31,17 @@ test("preserves heading levels and inline notation in headings and captions", ()
   expect(markup).toContain("<h2><em>O Bumba-Meu-Boi</em></h2>");
   expect(markup).toContain("<caption><strong>Texto 1</strong></caption>");
 });
+
+test("plain descriptions keep the same paragraphs, lists and automatic links", () => {
+  const value = ["Uma medida simples.", "1. Primeiro", "www.example.org"].map(
+    (text) => ({
+      type: "paragraph",
+      text,
+    }),
+  );
+  const markup = renderToStaticMarkup(createElement(RichText, { value }));
+
+  expect(markup).toContain("<p>Uma medida simples.</p>");
+  expect(markup).toContain("<ol>");
+  expect(markup).toContain('href="http://www.example.org"');
+});
