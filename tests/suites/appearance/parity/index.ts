@@ -22,7 +22,7 @@ try {
     : [{ name: "inicio", path: "/", regions: publicHome }];
   const interactive = publicHost
     ? [...states.filter((state) => !state.local), ...catalogReadingStates(catalog)]
-    : [];
+    : states.filter((state) => state.restricted);
   const browser = await chromium.launch(chromiumOptions);
 
   try {
@@ -39,6 +39,12 @@ try {
       ),
     );
     const reference = Bun.env.PARITY_LOCAL_REFERENCE;
+    if (reference && !publicHost) {
+      console.log(
+        "A comparação local da anotação requer um catálogo público equivalente.",
+      );
+    }
+
     const localCases = states.filter((state) => state.local);
     const local =
       publicHost && reference
@@ -67,8 +73,13 @@ try {
     );
 
     console.log(
-      `${pages.length} páginas, ${interactive.length} estados internos e ${regions.length} verificações com produção. Escopo: ${scope}.`,
+      `${pages.length} páginas, ${interactive.length} estados internos e ${results.flat().length} verificações com produção. Escopo: ${scope}.`,
     );
+    if (local.length) {
+      console.log(
+        `${local.flat().length} verificações adicionais entre origens locais.`,
+      );
+    }
     console.log(`Relatório em ${output}.`);
 
     for (const region of failures) {

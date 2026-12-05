@@ -13,6 +13,7 @@ export type StateCase = {
   destinations?: readonly string[];
   motion?: "no-preference";
   local?: true;
+  restricted?: true;
   before?: Target;
   verify?(page: Page): Promise<void>;
   state: Target;

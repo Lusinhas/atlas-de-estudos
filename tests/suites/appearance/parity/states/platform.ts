@@ -13,6 +13,7 @@ export const platformStates: StateCase[] = [
   {
     name: "inicio-pergunta-aberta",
     path: screens.inicio,
+    restricted: true,
     steps: [{ method: "click", target: `${faq} > summary` }],
     state: `${faq}[open]`,
     regions: [{ name: "pergunta", target: faq }],

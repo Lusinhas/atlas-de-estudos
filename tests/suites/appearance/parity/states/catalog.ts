@@ -9,8 +9,9 @@ const protection =
   'main details:has(> summary:has-text("Como a sincronização protege meu caderno?"))';
 
 const education = 'main form:has(select[name="curso"])';
+const stageHeading = 'main h2:has-text("Porcentagens, potências e notação científica")';
 const stage = `${screens.matematica}?etapa=matematica-porcentagens-potencias-e-notacao-cientifica`;
-const stageButton = 'main button[aria-label^="Concluir: Ler aula"]:visible >> nth=0';
+const lessonLink = 'main li a[href^="/aulas/matematica/"]';
 
 export const catalogStates: StateCase[] = [
   {
@@ -24,7 +25,7 @@ export const catalogStates: StateCase[] = [
         value: "2. Porcentagens, potências e notação científica",
       },
     ],
-    state: 'main h2:has-text("Porcentagens, potências e notação científica")',
+    state: stageHeading,
     async verify(page) {
       await expect(
         page.getByRole("progressbar", { name: /^Seu progresso(?: |$)/ }),
@@ -32,14 +33,13 @@ export const catalogStates: StateCase[] = [
       await expect(page.getByRole("combobox", { name: "Escolher etapa" })).toHaveValue(
         stage,
       );
+      const lesson = page.locator(lessonLink).first();
+      const row = lesson.locator("xpath=ancestor::li[1]");
+      const complete = row.getByRole("button", { name: /^Concluir: Ler aula(?: |$)/ });
+      await expect(lesson).toBeVisible();
+      await expect(complete).toHaveAttribute("aria-pressed", "false");
     },
-    regions: [
-      {
-        name: "etapa",
-        target: 'main h2:has-text("Porcentagens, potências e notação científica")',
-      },
-      { name: "acao", target: stageButton },
-    ],
+    regions: [{ name: "etapa", target: stageHeading }],
   },
   {
     name: "biblioteca-filtros-selecionados",

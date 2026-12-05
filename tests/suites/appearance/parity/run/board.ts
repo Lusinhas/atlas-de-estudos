@@ -7,10 +7,7 @@ export async function compareBoard(
   destination: string,
 ) {
   if (!expected) {
-    return {
-      issues: ["a verificação da banca exige seu nome publicado"],
-      pixels: null,
-    };
+    return { issues: ["banca sem nome publicado"], pixels: null };
   }
 
   const checks = await Promise.allSettled([
@@ -100,5 +97,9 @@ async function inspectLink(link: Locator, label: string, destination: string) {
   await expect(link).toHaveAttribute("href", destination);
   await expect(link).toHaveAttribute("aria-current", "true");
   await link.focus();
-  await expect(link).toBeFocused();
+  try {
+    await expect(link).toBeFocused();
+  } finally {
+    await link.evaluate((node) => (node as HTMLElement).blur());
+  }
 }
