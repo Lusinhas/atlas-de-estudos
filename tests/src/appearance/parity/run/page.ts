@@ -46,6 +46,18 @@ async function navigate(page: Page, origin: string, path: string) {
     );
   }
 
-  await page.getByRole("main").getByRole("heading", { level: 1 }).first().waitFor();
+  const main = page.getByRole("main");
+  await main.getByRole("heading", { level: 1 }).first().waitFor();
+
+  if (url.searchParams.get("modo") === "exercicios") {
+    await main
+      .getByRole("button", {
+        name: "Iniciar verificação",
+        exact: true,
+        disabled: false,
+      })
+      .waitFor();
+  }
+
   await page.evaluate(() => document.fonts.ready);
 }
