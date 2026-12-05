@@ -38,7 +38,12 @@ function host(student: object) {
 test("somente o Início anônimo renderiza HTML no modo obrigatório", async () => {
   const site = host(guest);
   const home = await site.get("/");
-  expect(await home.text()).toContain("Entrar no Atlas");
+  const html = await home.text();
+  expect(html).toContain("Seu mundo");
+  expect(html).toContain("Conhecer o Atlas");
+  expect(html).not.toContain('type="password"');
+  expect(html).toContain('href="/?conta=entrar"');
+  expect(await (await site.get("/?conta=entrar")).text()).toContain("Entrar no Atlas");
   const paths = [
     "/aulas",
     "/busca",

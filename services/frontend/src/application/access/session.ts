@@ -39,7 +39,9 @@ export async function authorize(url: URL, api: Api) {
     return { redirect: destination(url) };
   }
 
-  const landing = path === "/" && (closed || !!entry);
+  const landing =
+    path === "/" &&
+    ["entrar", "cadastro", "verificar", "recuperar", "redefinir"].includes(entry ?? "");
 
   return { student, landing };
 }

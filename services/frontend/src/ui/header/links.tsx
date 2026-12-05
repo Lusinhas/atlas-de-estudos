@@ -26,12 +26,26 @@ export function Links({
   path,
   tools = false,
   editorial = true,
+  account,
 }: {
   path: string;
   tools?: boolean;
   editorial?: boolean;
+  account?: "account" | "login";
 }) {
-  return (tools ? personal : sections).map(([href, label, icon]) => {
+  const links: ReadonlyArray<readonly [string, string, string]> =
+    tools && account
+      ? [
+          ...personal,
+          account === "login"
+            ? ["/?conta=entrar", "Entrar", account]
+            : ["/conta", "Minha conta", account],
+        ]
+      : tools
+        ? personal
+        : sections;
+
+  return links.map(([href, label, icon]) => {
     if (href === "/admin" && !editorial) {
       return null;
     }

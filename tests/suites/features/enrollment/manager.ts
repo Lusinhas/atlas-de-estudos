@@ -15,6 +15,7 @@ export async function signInManager(
     .run();
 
   await page.goto(site.origin);
+  await page.getByRole("link", { name: "Entrar", exact: true }).click();
   await page.getByLabel("E-mail", { exact: true }).fill(email);
   await page.getByLabel("Senha", { exact: true }).fill(site.password);
   await page.getByRole("button", { name: "Entrar", exact: true }).click();

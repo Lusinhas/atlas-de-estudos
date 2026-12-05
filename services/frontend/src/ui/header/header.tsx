@@ -6,10 +6,12 @@ export function Header({
   url,
   editorial = true,
   locked = false,
+  signedIn = false,
 }: {
   url: URL;
   editorial?: boolean;
   locked?: boolean;
+  signedIn?: boolean;
 }) {
   return (
     <header className="mast">
@@ -22,7 +24,12 @@ export function Header({
           }
         />
         <div className="mast-tools">
-          <Links path={url.pathname} tools editorial={editorial} />
+          <Links
+            path={url.pathname}
+            tools
+            editorial={editorial}
+            account={signedIn ? "account" : locked ? "login" : undefined}
+          />
         </div>
       </div>
       <nav aria-label="Seções de estudo" className="sections">

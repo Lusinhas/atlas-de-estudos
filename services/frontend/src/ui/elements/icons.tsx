@@ -9,10 +9,12 @@ import {
   ChevronDown,
   ChevronRight,
   CircleHelp,
+  CircleUserRound,
   Download,
   Feather,
   History,
   LockKeyhole,
+  LogIn,
   Menu,
   Search,
   Star,
@@ -22,6 +24,8 @@ import { DrawIcon, strokes } from "./symbols";
 
 const icons = {
   arrow: ArrowRight,
+  account: CircleUserRound,
+  login: LogIn,
   back: ArrowLeft,
   book: Book,
   note: BookMarked,

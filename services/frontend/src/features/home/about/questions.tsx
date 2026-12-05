@@ -24,7 +24,21 @@ const faqs = [
   ],
 ];
 
-export function Questions() {
+export function Questions({ restricted = false }: { restricted?: boolean }) {
+  const items = restricted
+    ? faqs.map((row) =>
+        row[0] === "notebook"
+          ? [
+              row[0],
+              row[1],
+              "Para abrir o acervo desta plataforma, entre com uma conta de estudante. Se o cadastro estiver fechado, peça acesso à equipe responsável.",
+              "Acessar minha conta",
+              "/conta",
+            ]
+          : row,
+      )
+    : faqs;
+
   return (
     <section className="wrap faqs">
       <div className="faq-art">
@@ -33,7 +47,7 @@ export function Questions() {
       </div>
       <div className="faq-items">
         <h3>Dúvidas frequentes</h3>
-        {faqs.map(([icon, title, text, link, href]) => (
+        {items.map(([icon, title, text, link, href]) => (
           <details key={icon}>
             <summary>
               <span className="faq-label">

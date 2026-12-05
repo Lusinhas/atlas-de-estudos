@@ -1,6 +1,6 @@
 # Contas e acesso ao Atlas
 
-Uma instalação nova exige login para ler o acervo. O cadastro público e a confirmação de e-mail começam desativados. À pessoa sem sessão, apenas a página **Início** abre. Ali ficam os formulários de entrada, cadastro e confirmação. Links diretos para aulas, questões e mídias também exigem sessão. O Swagger descreve as operações de integração do acervo e segue a mesma política de acesso.
+Uma instalação nova exige login para ler o acervo. O cadastro público e a confirmação de e-mail começam desativados. A página **Início** mostra a apresentação completa do Atlas a qualquer visitante. Selecione **Entrar** no cabeçalho para acessar sua conta. Ao abrir uma aula ou questão protegida, você volta ao material escolhido depois de entrar. Links diretos para aulas, questões e mídias também exigem sessão. O Swagger descreve as operações de integração do acervo e segue a mesma política de acesso.
 
 ## Administrar o acesso
 
