@@ -19,12 +19,13 @@
     "katex": "^0.18.2"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.6.10",
     "@types/bun": "1.4.5",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "typescript": "7.0.2",
-    "@biomejs/biome": "2.6.10",
-    "fake-indexeddb": "^6.2.9"
+    "fake-indexeddb": "^6.2.9",
+    "sharp": "0.35.6",
+    "typescript": "7.0.2"
   },
   "packageManager": "bun@1.4.5",
   "overrides": {
