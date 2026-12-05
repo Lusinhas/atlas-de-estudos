@@ -23,15 +23,15 @@
   padding: clamp(16px, 1.5vw, 22px);
   height: clamp(160px, 15vw, 216px);
   border-bottom: 1px solid #adc5df;
-  background: repeating-linear-gradient(135deg, #cbe8ee 0 13px, #d7f1f6 13px 27px);
+  background: repeating-linear-gradient(135deg, #c9e8ef 0 13px, #d4eff4 13px 27px);
 }
 .paths article:nth-child(2) .card-art {
   background:
-    radial-gradient(#91a9eb 1px, transparent 1.5px) 0 0 / 12px 12px,
+    radial-gradient(#9faee8 1px, transparent 1.5px) 0 0 / 12px 12px,
     #c7d4ff;
 }
 .paths article:nth-child(3) .card-art {
-  background: repeating-linear-gradient(0deg, #ebddfe 0 15px, #dac8f2 15px 17px);
+  background: repeating-linear-gradient(0deg, #ebdbff 0 15px, #d6c6ef 15px 17px);
 }
 .card-art img {
   width: 100%;

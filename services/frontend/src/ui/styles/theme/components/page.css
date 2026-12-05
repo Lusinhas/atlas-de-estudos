@@ -11,7 +11,7 @@
 }
 .crumb a {
   text-decoration: none;
-  color: #243f9e;
+  color: #152d90;
   font-weight: 670;
 }
 .hero {
@@ -19,7 +19,7 @@
   align-items: stretch;
   justify-content: space-between;
   overflow: hidden;
-  border: 2px solid #2c4786;
+  border: 2px solid #29417d;
   background: #c9e2ff;
   border-radius: 17px;
   box-shadow: 2px 5px #283e79;
@@ -46,8 +46,8 @@
   place-items: center;
   background:
     radial-gradient(#89afe5 1px, transparent 1.5px) 0 0 / 12px 12px,
-    #add3ff;
-  border-left: 2px solid #2c4786;
+    #9ecaff;
+  border-left: 2px solid #29417d;
 }
 .hero-image img {
   width: 76%;

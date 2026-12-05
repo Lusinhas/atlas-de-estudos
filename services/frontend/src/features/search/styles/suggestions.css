@@ -82,7 +82,7 @@
 .all-results svg:last-child {
   margin-left: auto;
 }
-@media (max-width: 640px) {
+@media (max-width: 720px) {
   .finder {
     height: 39px;
   }
