@@ -5,10 +5,10 @@ import { type CompilerAst, inspect, type Node } from "./syntax.ts";
 
 const manifest = new URL("../../../services/web/package.json", import.meta.url);
 const resolve = createRequire(manifest);
-const { API } = await import(resolve.resolve("typescript/unstable/sync"));
+const { API } = await import(resolve.resolve("typescript/unstable/async"));
 const ast: CompilerAst = await import(resolve.resolve("typescript/unstable/ast"));
 
-export function scriptSpacing(files: string[]): Map<string, Spacing> {
+export async function scriptSpacing(files: string[]): Promise<Map<string, Spacing>> {
   const result = new Map<string, Spacing>();
   if (files.length === 0) {
     return result;
@@ -16,11 +16,11 @@ export function scriptSpacing(files: string[]): Map<string, Spacing> {
 
   const api = new API();
   try {
-    const snapshot = api.updateSnapshot({ openFiles: files });
+    const snapshot = await api.updateSnapshot({ openFiles: files });
     try {
       for (const file of files) {
-        const project = snapshot.getDefaultProjectForFile(file);
-        const source: Node | undefined = project?.program.getSourceFile(file);
+        const project = await snapshot.getDefaultProjectForFile(file);
+        const source: Node | undefined = await project?.program.getSourceFile(file);
         if (!source || source.text === undefined) {
           throw new Error(`TypeScript did not parse ${file}.`);
         }
@@ -30,10 +30,10 @@ export function scriptSpacing(files: string[]): Map<string, Spacing> {
         result.set(file, spacing);
       }
     } finally {
-      snapshot.dispose();
+      await snapshot.dispose();
     }
   } finally {
-    api.close();
+    await api.close();
   }
 
   return result;

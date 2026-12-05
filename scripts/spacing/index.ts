@@ -7,9 +7,9 @@ import { scriptSpacing } from "./typescript/index.ts";
 
 const root = resolve(import.meta.dirname, "../..");
 
-export function verify(write: boolean) {
+export async function verify(write: boolean) {
   const files = sourceFiles(root);
-  const scripts = scriptSpacing(files.filter((file) => extname(file) !== ".rs"));
+  const scripts = await scriptSpacing(files.filter((file) => extname(file) !== ".rs"));
   const messages: string[] = [];
 
   for (const file of files) {
@@ -36,7 +36,7 @@ export function verify(write: boolean) {
 
 if (import.meta.main) {
   const write = process.argv.includes("--write");
-  const errors = verify(write);
+  const errors = await verify(write);
   if (errors.length > 0) {
     const label = write ? "Espaçamento corrigido" : "Espaçamento a corrigir";
     process.stdout.write(`${label}\n${errors.join("\n")}\n`);

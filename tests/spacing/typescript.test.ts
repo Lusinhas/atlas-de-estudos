@@ -6,7 +6,7 @@ import { test } from "node:test";
 
 import { scriptSpacing } from "../../scripts/spacing/typescript/index.ts";
 
-test("TypeScript imports, overloads, decorated methods and literals", () => {
+test("TypeScript imports, overloads, decorated methods and literals", async () => {
   const source = [
     'import path from "node:path";',
     "// attached to the constant",
@@ -36,11 +36,11 @@ test("TypeScript imports, overloads, decorated methods and literals", () => {
 
   try {
     writeFileSync(file, source);
-    const edited = scriptSpacing([file]).get(file)?.apply();
+    const edited = (await scriptSpacing([file])).get(file)?.apply();
 
     assert.equal(edited, expected);
     writeFileSync(file, expected);
-    assert.deepEqual(scriptSpacing([file]).get(file)?.lines(), []);
+    assert.deepEqual((await scriptSpacing([file])).get(file)?.lines(), []);
   } finally {
     rmSync(folder, { recursive: true, force: true });
   }
