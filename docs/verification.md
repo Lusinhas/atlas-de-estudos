@@ -13,7 +13,7 @@ O primeiro comando prepara o Chromium do Playwright. Em Linux sem as bibliotecas
 | Tarefa | Comando |
 | --- | --- |
 | Conferir a árvore de módulos ou o espaçamento | `make check-tree`, `make check-space` |
-| Verificar formatação e Clippy para WebAssembly | `make check-rust` |
+| Verificar a formatação e executar Clippy nos testes nativos e no Worker WebAssembly | `make check-rust` |
 | Verificar Biome e tipos | `make check-ts` |
 | Executar testes Rust de domínio e migrações e testes Bun do frontend | `make test-unit` |
 | Testar a API via HTTP em Rust e a interface em Chromium após compilar | `make test-http`, `make test-browser` |

@@ -59,7 +59,9 @@ check-origin:
 	$(BUN) scripts/index.ts origin $(REFERENCES)
 
 check-rust:
-	cd $(API) && cargo fmt --check && cargo clippy --locked --target $(TARGET) --all-targets -- -D warnings
+	cd $(API) && cargo fmt --check
+	cd $(API) && cargo clippy --locked --all-targets -- -D warnings
+	cd $(API) && cargo clippy --locked --target $(TARGET) --all-targets -- -D warnings
 
 check-ts:
 	cd $(WEB) && $(BUN) "$(LINT)" check .
