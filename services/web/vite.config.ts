@@ -37,8 +37,17 @@ export default defineConfig(({ mode, isSsrBuild }) => {
     };
   }
 
+  if (isSsrBuild) {
+    return {
+      build: { target: "es2022", copyPublicDir: false },
+      ssr: { target: "webworker" },
+    };
+  }
+
   return {
-    build: { target: "es2022", copyPublicDir: !isSsrBuild },
-    ssr: { target: "webworker" },
+    root: "templates",
+    publicDir: resolve("public"),
+    resolve: { alias: { "/src": resolve("src") } },
+    build: { target: "es2022", outDir: resolve("dist"), emptyOutDir: true },
   };
 });
