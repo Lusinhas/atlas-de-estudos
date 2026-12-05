@@ -1,6 +1,8 @@
 import { Lightbulb, Plus } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
+import { keyed } from "~/ui/common/keys";
+
 export function Hints({ items }: { items: string[] }) {
   const [shown, reveal] = useState(0);
 
@@ -28,8 +30,8 @@ export function Hints({ items }: { items: string[] }) {
       <div aria-live="polite" aria-relevant="additions">
         {shown > 0 && (
           <ol ref={list}>
-            {items.slice(0, shown).map((hint, i) => (
-              <li tabIndex={-1} key={hint}>
+            {keyed(items.slice(0, shown)).map(({ key, value: hint }, i) => (
+              <li tabIndex={-1} key={key}>
                 <b aria-hidden="true">{i + 1}</b>
                 <span>{hint}</span>
               </li>

@@ -25,10 +25,12 @@
   gap: 15.2px;
   border: 1px solid #b9cdee;
   border-radius: 8px;
-  margin-bottom: 8px;
   padding: 12.48px 18.4px;
   cursor: pointer;
   color: #263f67;
+}
+.pr-choice + .pr-choice {
+  margin-top: 8px;
 }
 .pr-choice > strong {
   display: grid;

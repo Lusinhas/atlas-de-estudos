@@ -55,3 +55,19 @@
 .pr-hints div:has(ol) + button {
   margin-top: 0;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .pr-hints li {
+    animation: reveal-hint 200ms ease-out both;
+  }
+}
+@keyframes reveal-hint {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

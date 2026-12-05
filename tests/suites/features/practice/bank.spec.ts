@@ -24,18 +24,26 @@ test("o formulário mantém a fase de um link mesmo sem ela no catálogo", async
 test("as pistas e o motivo do erro acompanham a questão até o caderno", async ({
   page,
 }) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto(`/questoes/${question}`);
 
   await expect(page.getByText("Divida vinte por dez.")).toHaveCount(0);
   await page.getByRole("button", { name: /revelar primeira pista/i }).click();
 
-  await expect(page.getByText("Identifique os dois valores.")).toBeVisible();
+  const firstHint = page
+    .getByRole("listitem")
+    .filter({ hasText: "Identifique os dois valores." });
+  await expect(firstHint).toBeVisible();
+  await expect(firstHint).toHaveCSS("animation-name", "reveal-hint");
+
+  await page.emulateMedia({ reducedMotion: "reduce" });
   await page.getByRole("button", { name: /próxima pista/i }).click();
 
   const lastHint = page
     .getByRole("listitem")
     .filter({ hasText: "Divida vinte por dez." });
   await expect(lastHint).toBeFocused();
+  await expect(lastHint).toHaveCSS("animation-name", "none");
 
   await page.getByRole("radio", { name: /A Um/ }).check();
   await page.getByRole("button", { name: "Registrar resposta" }).click();
