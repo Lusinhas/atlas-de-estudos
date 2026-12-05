@@ -83,7 +83,7 @@ pub async fn hints(
     let db = Db::open(&env)?;
     let admin = authorize(&db, &req, &env).await?;
     let section = read::resource(&req)?;
-    read::detail(&db, section, &id).await?;
+    let current = read::detail(&db, section, &id).await?;
     let data = json_body(req, 4096).await?;
     let hints = data["hints"]
         .as_array()
@@ -93,8 +93,13 @@ pub async fn hints(
                     .all(|v| v.as_str().is_some_and(|s| s.chars().count() <= 500))
         })
         .ok_or_else(Failure::input)?;
+    let condition = if data.get("revision").is_some() {
+        guard(&db, section.name, &id, &current, &data)?
+    } else {
+        db.guard("SELECT 1 FROM questions WHERE id=?", &[json!(id)])?
+    };
     db.commit(vec![
-        db.guard("SELECT 1 FROM questions WHERE id=?", &[json!(id)])?,
+        condition,
         db.sql(
             "UPDATE questions SET metadata=json_set(metadata,
         '$.hints',json(?)) WHERE id=?",
