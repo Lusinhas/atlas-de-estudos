@@ -1,8 +1,6 @@
 const cdn = "https://cdn.jsdelivr.net/npm/@fontsource-variable";
 const inter = `${cdn}/inter@5.3.0`;
 const bricolage = `${cdn}/bricolage-grotesque@5.3.0`;
-const history = "https://raw.githubusercontent.com/Lusinhas/atlas-de-estudos";
-const incisa = "994e424624109bc4118f71b018407fb89046b116";
 
 export const fonts = [
   {
@@ -17,8 +15,8 @@ export const fonts = [
   },
   {
     path: "fonts/incisa/latin.woff2",
-    url: `${history}/${incisa}/services/web/public/fonts/incisa/latin.woff2`,
-    hash: "7f78b1474cf4b06117b0904e17cd2beee54850f724bc565a4a57dc6aa4e9917f",
+    url: `${bricolage}/files/bricolage-grotesque-latin-standard-normal.woff2`,
+    hash: "a756882d8a7802ebd4663b4544a62ebedafc7227c1c159ab95eea61393af3f8e",
   },
   {
     path: "fonts/inter/OFL.txt",

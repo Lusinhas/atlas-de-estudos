@@ -20,11 +20,15 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
+    "@ot-builder/io-bin-sfnt": "1.8.1",
     "@types/bun": "1.4.5",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
+    "@types/subset-font": "2.3.0",
     "fake-indexeddb": "^6.2.9",
+    "fonteditor-core": "2.6.3",
     "sharp": "0.35.6",
+    "subset-font": "2.10.0",
     "typescript": "7.0.2"
   },
   "packageManager": "bun@1.4.5",
