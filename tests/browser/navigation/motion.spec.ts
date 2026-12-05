@@ -1,0 +1,57 @@
+import { expect, type Page, test } from "@playwright/test";
+
+test("as seções deslizam na direção de leitura e respeitam movimento reduzido", async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    window.addEventListener("pagereveal", ({ viewTransition }) => {
+      if (!viewTransition) {
+        return;
+      }
+
+      void viewTransition.ready.then(() => {
+        const root = document.documentElement;
+        const arrival = getComputedStyle(root, "::view-transition-new(atlas-page)");
+        const tab = getComputedStyle(root, "::view-transition-group(atlas-tab)");
+
+        root.dataset.turn = [arrival.animationDuration, tab.animationDuration].join(
+          "|",
+        );
+      });
+    });
+  });
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/aulas");
+  const navigation = page.getByRole("navigation", { name: "Seções de estudo" });
+
+  await navigation.getByRole("link", { name: "Treinos" }).click();
+  await expect.poll(() => movement(page)).toBe("0.23s|0.245s|36px");
+  await expect(navigation.getByRole("link", { name: "Treinos" })).toBeInViewport();
+  await navigation.getByRole("link", { name: "Aulas" }).click();
+  await expect.poll(() => movement(page)).toBe("0.23s|0.245s|-36px");
+
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await navigation.getByRole("link", { name: "Treinos" }).click();
+  await expect.poll(() => movement(page)).toBe("0s|0s|36px");
+});
+
+function movement(page: Page) {
+  return page.evaluate(() => {
+    const root = document.documentElement;
+    const screen = document.querySelector("main");
+    const marker = document.querySelector(".sections .selected-face");
+    if (!screen || !marker) {
+      return "";
+    }
+
+    const visual =
+      root.dataset.turn ??
+      [
+        getComputedStyle(screen).animationDuration,
+        getComputedStyle(marker).animationDuration,
+      ].join("|");
+    const offset = getComputedStyle(root).getPropertyValue("--arrival-offset");
+
+    return [visual, offset].join("|");
+  });
+}
