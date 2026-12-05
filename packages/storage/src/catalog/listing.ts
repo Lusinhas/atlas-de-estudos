@@ -9,7 +9,21 @@ export async function inventory(
   rows: readonly Row[],
   sourcePrefix = "",
 ): Promise<Map<string, number>> {
-  const pending = catalogKeys(rows);
+  const keys = rows.map(({ key }) => {
+    requireCatalogKey(key);
+
+    return key;
+  });
+
+  return inventoryKeys(binding, keys, sourcePrefix);
+}
+
+export async function inventoryKeys(
+  binding: ListBinding,
+  keys: readonly string[],
+  sourcePrefix = "",
+): Promise<Map<string, number>> {
+  const pending = new Set(keys);
   const sizes = new Map<string, number>();
 
   if (!pending.size) {
@@ -33,17 +47,6 @@ export async function inventory(
   }
 
   return sizes;
-}
-
-function catalogKeys(rows: readonly Row[]): Set<string> {
-  const keys = new Set<string>();
-
-  for (const { key } of rows) {
-    requireCatalogKey(key);
-    keys.add(key);
-  }
-
-  return keys;
 }
 
 function directory(keys: Set<string>): string {
