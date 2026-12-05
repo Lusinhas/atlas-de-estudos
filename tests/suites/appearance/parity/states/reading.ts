@@ -7,14 +7,16 @@ const resolution = 'main details:has(> summary:has-text("Ver resolução"))';
 const draft = "Conferir a proporção entre as duas grandezas.";
 const reasoning = 'main details:has(> summary:has-text("Conferir o raciocínio"))';
 
+export const tableOfContents: StateCase = {
+  name: "leitura-sumario",
+  path: screens.leitura,
+  steps: [{ method: "click", target: 'main button:text-is("Sumário")' }],
+  state: `${contents}:popover-open`,
+  regions: [{ name: "sumario", target: contents }],
+};
+
 export const readingStates: StateCase[] = [
-  {
-    name: "leitura-sumario",
-    path: screens.leitura,
-    steps: [{ method: "click", target: 'main button:text-is("Sumário")' }],
-    state: `${contents}:popover-open`,
-    regions: [{ name: "sumario", target: contents }],
-  },
+  tableOfContents,
   {
     name: "leitura-anotacoes",
     path: screens.leitura,

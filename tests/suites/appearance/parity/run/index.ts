@@ -2,6 +2,7 @@ import { execFileSync } from "node:child_process";
 import type { Browser } from "@playwright/test";
 import { layoutCases } from "~/appearance/parity/layout";
 import { casesFor } from "~/appearance/parity/selection";
+import { tableOfContents } from "~/appearance/parity/states/reading";
 import { viewports } from "~/appearance/visual/cases";
 
 import { inspectDevice } from "./device";
@@ -16,20 +17,27 @@ export function inspectViewports<T>(inspect: (device: Device) => Promise<T>) {
   );
 }
 
-export function inspectIntermediate(
+export async function inspectExtraWidths(
   browser: Browser,
   candidate: string,
   output: string,
 ) {
-  const viewport = { width: 900, height: 900 };
-
-  return inspectDevice(
+  const intermediate = await inspectDevice(
     browser,
     candidate,
     layoutCases,
-    { name: "intermediario", viewport },
+    { name: "intermediario", viewport: { width: 900, height: 900 } },
     output,
   );
+  const narrow = await inspectDevice(
+    browser,
+    candidate,
+    [tableOfContents],
+    { name: "estreito", viewport: { width: 320, height: 780 } },
+    output,
+  );
+
+  return [...intermediate, ...narrow];
 }
 
 export function testCases(base: string | undefined) {

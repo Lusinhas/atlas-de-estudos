@@ -8,7 +8,7 @@ import { publicHome } from "~/appearance/parity/selection/regions";
 import { catalogReadingStates, states } from "~/appearance/parity/states";
 import { chromiumOptions } from "~/appearance/visual/capture";
 import { layoutCases } from "./layout";
-import { inspectDevice, inspectIntermediate, inspectViewports, testCases } from "./run";
+import { inspectDevice, inspectExtraWidths, inspectViewports, testCases } from "./run";
 
 const policy = await publishedPolicy();
 const scope = policy.accessRequired ? "public-home" : "public-catalog";
@@ -37,7 +37,7 @@ try {
       }),
     );
     if (publicHost) {
-      results.push(await inspectIntermediate(browser, host.origin, output));
+      results.push(await inspectExtraWidths(browser, host.origin, output));
     }
 
     const motion = await inspectViewports((device) =>
