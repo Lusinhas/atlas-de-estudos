@@ -5,7 +5,7 @@ import { join } from "node:path";
 
 import { prepare } from "./fixture";
 
-export { databaseId } from "./fixture";
+export { databaseId, installWrangler } from "./fixture";
 
 export class Workspace {
   readonly root = mkdtempSync(join(tmpdir(), "atlas-release-"));

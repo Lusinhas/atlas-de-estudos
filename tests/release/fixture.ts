@@ -37,3 +37,17 @@ export function prepare(root: string, steps: Record<string, string>) {
   writeFileSync(join(root, "package.json"), JSON.stringify({ scripts }));
   writeFileSync(join(root, ".env"), environment.join("\n"));
 }
+
+export function installWrangler(root: string) {
+  const bin = join(root, "services/api/node_modules/.bin");
+  const code = [
+    "#!/usr/bin/env bun",
+    'import { appendFileSync } from "node:fs";',
+    "const args = process.argv.slice(2);",
+    "const record = { args, context: process.env.RELEASE_TEST_CONTEXT };",
+    'appendFileSync("../../events", JSON.stringify(record) + "\\n");',
+    'if (args[1] === "list") console.log(process.env.RELEASE_DATABASES || "[]");',
+  ].join("\n");
+  mkdirSync(bin, { recursive: true });
+  writeFileSync(join(bin, "wrangler"), code, { mode: 0o755 });
+}
