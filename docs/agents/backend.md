@@ -54,6 +54,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0117_roles.sql](../../services/backend/migrations/0117_roles.sql) — Atribui cargos às contas, protege o último administrador elegível e revoga sessões após a troca de cargo.
   - [0118_password_reset.sql](../../services/backend/migrations/0118_password_reset.sql) — Guarda hashes de links temporários e revoga sessões e desafios na troca de senha.
   - [0119_remember_login.sql](../../services/backend/migrations/0119_remember_login.sql) — Guarda a escolha de persistência do cookie durante a segunda etapa.
+  - [0120_recovery_factors.sql](../../services/backend/migrations/0120_recovery_factors.sql) — Vincula desafios WebAuthn ao link de redefinição e invalida recuperações abertas quando os fatores da conta mudam.
 
 </details>
 
@@ -231,9 +232,11 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [mod.rs](../../services/backend/src/features/enrollment/public/mod.rs) — Registra cadastro, confirmação e reenvio.
         - [verification.rs](../../services/backend/src/features/enrollment/public/verification.rs) — Limita tentativas, aceita reenvio sem revelar a existência da conta e confirma códigos válidos.
       - `recovery/`
-        - [mod.rs](../../services/backend/src/features/enrollment/recovery/mod.rs) — Registra a solicitação e a conclusão da redefinição.
+        - [mod.rs](../../services/backend/src/features/enrollment/recovery/mod.rs) — Registra a solicitação, a descoberta do fator obrigatório e a conclusão da redefinição.
+        - [options.rs](../../services/backend/src/features/enrollment/recovery/options.rs) — Informa o método de verificação para um link válido e emite opções WebAuthn quando a conta só usa passkey.
         - [request.rs](../../services/backend/src/features/enrollment/recovery/request.rs) — Solicita envio em segundo plano, limita tentativas e preserva a privacidade do cadastro.
-        - [reset.rs](../../services/backend/src/features/enrollment/recovery/reset.rs) — Troca a senha com um código temporário de uso único sem iniciar sessão.
+        - [reset.rs](../../services/backend/src/features/enrollment/recovery/reset.rs) — Grava a senha e a prova do fator no mesmo lote D1 e depende do link ativo até a conclusão.
+        - [state.rs](../../services/backend/src/features/enrollment/recovery/state.rs) — Resolve a conta pelo hash do link, prioriza TOTP e retesta o estado da conta e dos fatores antes da troca.
     - `factors/`
       - [mod.rs](../../services/backend/src/features/factors/mod.rs) — Agrupa a configuração e a segunda etapa de login e expõe os métodos ativos ao serviço de sessões.
       - `http/`
@@ -247,6 +250,11 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [ceremony.js](../../services/backend/src/features/factors/passkey/ceremony.js) — Gera opções e verifica cadastro e assinatura WebAuthn com a biblioteca SimpleWebAuthn.
         - [enrollment.rs](../../services/backend/src/features/factors/passkey/enrollment.rs) — Confere a criação da passkey e grava a credencial somente depois de validar uma asserção assinada de posse.
         - [login.rs](../../services/backend/src/features/factors/passkey/login.rs) — Verifica um desafio de login e atualiza o contador da credencial com controle de concorrência.
+      - `recovery/`
+        - [mod.rs](../../services/backend/src/features/factors/recovery/mod.rs) — Expõe os preparos e provas de recuperação sem criar uma sessão de login.
+        - [challenge.rs](../../services/backend/src/features/factors/recovery/challenge.rs) — Vincula as opções WebAuthn à origem, ao estudante e ao link ativo e limita a validade do desafio.
+        - [passkey.rs](../../services/backend/src/features/factors/recovery/passkey.rs) — Verifica a asserção ligada ao desafio de recuperação e prepara a conferência e atualização do contador no lote da troca.
+        - [totp.rs](../../services/backend/src/features/factors/recovery/totp.rs) — Valida o código antes de preparar o consumo do passo TOTP que a recuperação compartilha com o login.
       - `store/`
         - [mod.rs](../../services/backend/src/features/factors/store/mod.rs) — Agrupa as transações de desafios, tentativas e registros de fatores.
         - [attempts.rs](../../services/backend/src/features/factors/store/attempts.rs) — Limita as tentativas por aluno em uma janela fixa, inclusive quando há várias sessões.
@@ -334,6 +342,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - `enrollment/`
       - [mod.rs](../../services/backend/tests/database/enrollment/mod.rs) — Registra os testes de persistência das contas.
       - [records.rs](../../services/backend/tests/database/enrollment/records.rs) — Confere o consumo de códigos e a revogação de sessões ao desabilitar uma conta.
+      - [recovery.rs](../../services/backend/tests/database/enrollment/recovery.rs) — Confere a invalidação seletiva de links e desafios quando a conta adiciona ou remove fatores.
       - [roles.rs](../../services/backend/tests/database/enrollment/roles.rs) — Confere o cargo padrão, a revogação de sessões e a proteção concorrente do último administrador e elegibilidade por e-mail.
     - `catalog/`
       - [editions.rs](../../services/backend/tests/database/catalog/editions.rs) — Testa filtros por banca compartilhada e o vínculo entre prova-base e caderno complementar.
@@ -382,7 +391,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [media.rs](../../services/backend/tests/http/openapi/samples/media.rs) — Confere MIME, intervalo de bytes, cabeçalho e corpo da resposta parcial de uma imagem.
         - [mod.rs](../../services/backend/tests/http/openapi/samples/mod.rs) — Compila os validadores das amostras com os componentes do próprio contrato.
     - `recovery/`
-      - [mod.rs](../../services/backend/tests/http/recovery/mod.rs) — Corre solicitações concorrentes de redefinição, rejeita códigos expirados e repetidos e verifica a revogação das sessões.
+      - [mod.rs](../../services/backend/tests/http/recovery/mod.rs) — Confere TOTP prioritário, rejeição de links e provas inválidos, consumo do código e revogação das sessões no Worker.
+      - [budget.rs](../../services/backend/tests/http/recovery/budget.rs) — Verifica que provas fora do formato não esgotam o limite por estudante e que um TOTP válido continua aceito.
+      - [race.rs](../../services/backend/tests/http/recovery/race.rs) — Exercita a concorrência entre dois links e o mesmo passo TOTP e verifica que só uma senha pode vencer.
       - [session.rs](../../services/backend/tests/http/recovery/session.rs) — Confere as sessões antigas e os métodos MFA que a conta preserva após redefinir a senha.
     - `roles/`
       - [mod.rs](../../services/backend/tests/http/roles/mod.rs) — Abre o painel com a sessão estudantil, confere o cargo e identifica a conta sob administração.
