@@ -38,7 +38,13 @@ export function Editor({ data }: PageProps) {
         title={title}
         image={home ? "/art/sections/questions.webp" : undefined}
         description={description}
-      />
+      >
+        {token && section === "estudantes" && (
+          <a className="button" href="#estudantes">
+            Ver contas de estudantes
+          </a>
+        )}
+      </PageHeader>
       {!token ? (
         <Login />
       ) : home ? (

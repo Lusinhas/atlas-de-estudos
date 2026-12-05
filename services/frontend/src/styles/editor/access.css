@@ -1,0 +1,91 @@
+.editor-access,
+.editor-hints,
+.access-settings {
+  display: grid;
+  gap: 20px;
+  align-items: start;
+}
+.editor-grid {
+  align-items: start;
+}
+.editor :is(.access-settings, .editor-hints, .editor-grid) > .panel {
+  min-width: 0;
+  margin: 0;
+}
+.editor :is(.editor-access, .editor-hints) h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 0;
+}
+.editor :is(.editor-access, .editor-hints) h2 svg {
+  color: #3657a8;
+  flex: none;
+}
+.managed-account details[open] .editor-form {
+  max-width: 28rem;
+  margin: 8px 0;
+}
+.editor:not(.editor-login) .editor-access .editor-form {
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+}
+.policy-row {
+  border-bottom: 1px solid var(--border);
+  padding-block: 2px 12px;
+}
+.policy-row p,
+.managed-account p {
+  margin: 4px 0 0;
+  color: #425779;
+  font-size: 0.9rem;
+}
+.policy-row p {
+  padding-inline-start: 1.45rem;
+}
+.access-directory {
+  scroll-margin-top: 1rem;
+}
+.access-directory .access-search {
+  grid-template-columns: minmax(0, 28rem) auto;
+  justify-content: start;
+  align-items: end;
+}
+.managed-account h3 {
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+.managed-account summary {
+  width: fit-content;
+  margin-top: 6px;
+  padding-block: 6px;
+  color: #305299;
+  cursor: pointer;
+  font-weight: 650;
+}
+.editor-hints {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+}
+.editor-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.editor-tools .button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+@media (min-width: 850px) {
+  .access-settings {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 680px) {
+  .access-directory .access-search,
+  .editor-hints {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

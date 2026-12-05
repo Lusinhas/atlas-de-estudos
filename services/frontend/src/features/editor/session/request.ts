@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 
 export async function request(
   path: string,
@@ -40,6 +40,7 @@ export async function request(
 export function useAction() {
   const busy = useRef(false);
   const [pending, setPending] = useState(false);
+  const [failed, setFailed] = useState(false);
   const [message, setMessage] = useState("");
 
   async function run(action: () => Promise<string | undefined>) {
@@ -49,11 +50,13 @@ export function useAction() {
 
     busy.current = true;
     setPending(true);
+    setFailed(false);
     setMessage("");
 
     try {
       setMessage((await action()) ?? "");
     } catch (error) {
+      setFailed(true);
       setMessage(
         error instanceof Error ? error.message : "Não foi possível concluir a ação.",
       );
@@ -63,5 +66,7 @@ export function useAction() {
     }
   }
 
-  return { run, pending, message };
+  const dismiss = useCallback(() => setMessage(""), []);
+
+  return { run, pending, message, failed, dismiss };
 }

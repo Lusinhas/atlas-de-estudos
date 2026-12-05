@@ -4,7 +4,7 @@ import {
   resources,
   useAction,
 } from "~/features/editor/session";
-import { ButtonLink } from "~/ui/elements";
+import { ButtonLink, Icon } from "~/ui/elements";
 
 export const descriptions: Record<string, string> = {
   aulas: "Consulte os materiais da Biblioteca.",
@@ -34,16 +34,25 @@ export function Dashboard({ state }: { state: EditorState }) {
           ))}
       </div>
       <h2>Ferramentas do acervo</h2>
-      <div className="actions">
+      <nav className="editor-tools" aria-label="Ferramentas do acervo">
         {(state.role === "admin" || !state.role) && (
-          <ButtonLink href="/admin/estudantes">Contas e acesso</ButtonLink>
+          <ButtonLink href="/admin/estudantes">
+            <Icon name="account" /> Contas e acesso
+          </ButtonLink>
         )}
-        <ButtonLink href="/admin/arquivos">Arquivos</ButtonLink>
-        <ButtonLink href="/admin/transferir">Importação e exportação</ButtonLink>
-      </div>
-      {state.studentSession ? (
-        <ButtonLink href="/conta">Minha conta</ButtonLink>
-      ) : (
+        <ButtonLink href="/admin/arquivos">
+          <Icon name="book" /> Arquivos
+        </ButtonLink>
+        <ButtonLink href="/admin/transferir">
+          <Icon name="download" /> Importação e exportação
+        </ButtonLink>
+        {state.studentSession && (
+          <ButtonLink href="/conta">
+            <Icon name="account" /> Minha conta
+          </ButtonLink>
+        )}
+      </nav>
+      {!state.studentSession && (
         <details className="panel editor-account">
           <summary>Conta editorial</summary>
           <p>Usuário conectado: {state.username}</p>

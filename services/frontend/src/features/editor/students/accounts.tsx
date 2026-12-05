@@ -3,6 +3,7 @@ import { request } from "~/features/editor/session/request";
 import { Action } from "~/features/identity/controls";
 import { Credentials } from "~/features/identity/screen/register";
 import { roles, type StudentRole } from "~/features/identity/session";
+import { Icon } from "~/ui/elements";
 import type { Student } from "./model";
 
 function Role({ value = "student" }: { value?: StudentRole }) {
@@ -25,7 +26,10 @@ function Role({ value = "student" }: { value?: StudentRole }) {
 export function NewAccount({ token }: { token: string }) {
   return (
     <section className="panel">
-      <h2>Criar conta de estudante</h2>
+      <h2>
+        <Icon name="account" size={24} />
+        Criar conta de estudante
+      </h2>
       <Action
         label="Criar conta"
         perform={async (form) => {
@@ -48,25 +52,41 @@ export function ManagedAccount({
   token: string;
 }) {
   return (
-    <li>
+    <li className="managed-account">
       <h3>{student.email}</h3>
-      <p>{student.emailVerified ? "E-mail verificado" : "Verificação pendente"}</p>
-      <Action
-        label="Atualizar conta"
-        perform={async (form) => {
-          await request(`students/${encodeURIComponent(student.id)}`, "PATCH", token, {
-            role: form.get("role"),
-            disabled: form.has("disabled"),
-          });
-          location.reload();
-        }}
-      >
-        <Role value={student.role} />
-        <label className="check">
-          <input type="checkbox" name="disabled" defaultChecked={student.disabled} />
-          Desativar conta
-        </label>
-      </Action>
+      <p>
+        <strong>{roles[student.role]}</strong>
+        {" · "}
+        {student.disabled
+          ? "Acesso desativado"
+          : student.emailVerified
+            ? "E-mail verificado"
+            : "Verificação pendente"}
+      </p>
+      <details>
+        <summary>Editar acesso</summary>
+        <Action
+          label="Atualizar conta"
+          perform={async (form) => {
+            await request(
+              `students/${encodeURIComponent(student.id)}`,
+              "PATCH",
+              token,
+              {
+                role: form.get("role"),
+                disabled: form.has("disabled"),
+              },
+            );
+            location.reload();
+          }}
+        >
+          <Role value={student.role} />
+          <label className="check">
+            <input type="checkbox" name="disabled" defaultChecked={student.disabled} />
+            Desativar conta
+          </label>
+        </Action>
+      </details>
     </li>
   );
 }
