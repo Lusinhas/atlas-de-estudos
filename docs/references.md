@@ -1,6 +1,6 @@
 # Referências da reescrita
 
-A instância indicada pelo proprietário serviu de referência visual para a navegação e as páginas de estudo. A captura no repositório registra a apresentação do Atlas. [Instância de referência](https://atlas.lucinhas.workers.dev/) · [Captura da página inicial](inicio.jpg)
+A instância publicada serviu de referência para a navegação e as páginas de estudo. A capa do projeto usa a tipografia do Atlas e a ilustração de Stickers que aparece na seção de aulas. [Instância de referência](https://atlas.lucinhas.workers.dev/) · [Captura da página inicial](images/home.jpg) · [Créditos de arte e tipografia](../services/web/public/art/credits.txt)
 
 ## Roteamento e execução da API
 
