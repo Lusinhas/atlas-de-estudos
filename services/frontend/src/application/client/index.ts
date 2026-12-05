@@ -4,13 +4,7 @@ import type { Snapshot } from "~/application/routing";
 import { Atlas } from "./app";
 import { entryMotion } from "./motion";
 import { view } from "./view";
-import "~/features/notebook/appearance";
-import "~/features/practice/appearance/entry/style.css";
-import "~/features/study/appearance";
-import "~/ui/styles";
-import "~/features/home/styles";
-import "~/features/search/styles";
-import "~/features/editor/styles";
+import "~/styles";
 
 const payload = document.getElementById("atlas-state");
 const root = document.getElementById("atlas");
