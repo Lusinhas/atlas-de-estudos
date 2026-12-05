@@ -2,7 +2,7 @@ import { adminImportReportDtoSchema, questionDetailDtoSchema } from "@atlas/core
 import { type Client, confirm } from "../fixtures";
 import { login } from "../fixtures/credentials";
 import { clear, seed } from "./fixture";
-import { legacyEssay, verifyEssays } from "./legacy";
+import { legacyEssay, verifyEssays, wideQuestion } from "./legacy";
 import { parts, planSchema } from "./parts";
 
 export async function volumes(client: Client) {
@@ -69,6 +69,9 @@ export async function volumes(client: Client) {
   confirm(volume, "Volume das propostas");
   await upload(client, { ...volume, blob: await legacyEssay(volume.blob) });
   await client.json(`redacoes/${sample.essays[0]}`, "GET", undefined, 409);
+  const bank = list.find((entry) => entry.part.section === "questions");
+  confirm(bank, "Volume de questões");
+  await wideQuestion(client, bank.blob);
 }
 
 function upload(client: Client, archive: { part: { filename: string }; blob: Blob }) {

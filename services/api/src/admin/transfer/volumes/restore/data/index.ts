@@ -19,17 +19,15 @@ export async function saveRows(
     .bind(keys);
   const statements: D1PreparedStatement[] = [count];
 
-  for (const group of groups(rows)) {
-    const fields = name === "assets" ? [...columns, "bucket", "object_key"] : columns;
-    const records =
-      name === "assets"
-        ? group.map((row) => ({ ...row, bucket: ctx.env.R2_BUCKET ?? "atlas-assets" }))
-        : group;
-    statements.push(writeRows(db, table, fields, records, true));
+  const fields = name === "assets" ? [...columns, "bucket", "object_key"] : columns;
+  const records =
+    name === "assets"
+      ? rows.map((row) => ({ ...row, bucket: ctx.env.R2_BUCKET ?? "atlas-assets" }))
+      : rows;
+  statements.push(...writeRows(db, table, fields, records, true));
 
-    if (name === "questions") {
-      statements.push(...questionChildren(db, group));
-    }
+  if (name === "questions") {
+    statements.push(...questionChildren(db, rows));
   }
 
   statements.push(audit(ctx, user, "import", "package", `atlas:${name}`));
@@ -49,27 +47,5 @@ export async function saveRows(
     }
 
     throw error;
-  }
-}
-
-function* groups(rows: Row[]) {
-  let buffer: Row[] = [];
-  let size = 0;
-
-  for (const row of rows) {
-    const bytes = new TextEncoder().encode(JSON.stringify(row)).length;
-
-    if (buffer.length && size + bytes > 500_000) {
-      yield buffer;
-      buffer = [];
-      size = 0;
-    }
-
-    buffer.push(row);
-    size += bytes;
-  }
-
-  if (buffer.length) {
-    yield buffer;
   }
 }
