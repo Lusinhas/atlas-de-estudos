@@ -6,6 +6,9 @@ API := services/backend
 TARGET := wasm32-unknown-unknown
 LINT := ./node_modules/@biomejs/biome/bin/biome
 INSTALL := $(BUN) run --bun bun install
+MAKE_MODES := $(firstword -$(MAKEFLAGS))
+SIMULATION := $(strip $(foreach flag,n q t,$(findstring $(flag),$(MAKE_MODES))))
+CARGO_JOBSERVER := $(if $(SIMULATION),,+)
 export STATE ?= $(CURDIR)/.atlas/state
 export PORT ?= 8787
 export VISUAL_REFERENCE ?= http://127.0.0.1:8800
@@ -30,7 +33,7 @@ install-bun: ## Instalar as dependências JavaScript dos serviços, scripts e te
 
 install-worker: ## Instalar o compilador do Worker com a toolchain do backend.
 	cd $(API) && rustup toolchain install
-	cd $(API) && cargo install --locked --debug --version 0.9.0 worker-build
+	$(CARGO_JOBSERVER)cd $(API) && cargo install --locked --debug --version 0.9.0 worker-build
 
 setup: install migrate ## Instalar as dependências e preparar o banco local.
 
@@ -49,7 +52,7 @@ dev: build migrate ## Compilar, preparar o banco e iniciar o site local.
 build: build-backend build-frontend ## Compilar o backend e o frontend.
 
 build-backend: ## Compilar a API Rust para WebAssembly.
-	cd $(API) && worker-build --release --locked
+	$(CARGO_JOBSERVER)cd $(API) && worker-build --release --locked
 
 build-frontend: ## Compilar o site e preparar fontes e ilustrações.
 	$(BUN) run --bun --cwd $(WEB) build
@@ -66,9 +69,9 @@ check-origin: ## Comparar as fontes com as revisões de referência.
 	$(BUN) scripts/index.ts origin $(REFERENCES)
 
 check-rust: ## Executar rustfmt e Clippy em código nativo e WebAssembly.
-	cd $(API) && cargo fmt --check
-	cd $(API) && cargo clippy --locked --all-targets -- -D warnings
-	cd $(API) && cargo clippy --locked --target $(TARGET) --all-targets -- -D warnings
+	$(CARGO_JOBSERVER)cd $(API) && cargo fmt --check
+	$(CARGO_JOBSERVER)cd $(API) && cargo clippy --locked --all-targets -- -D warnings
+	$(CARGO_JOBSERVER)cd $(API) && cargo clippy --locked --target $(TARGET) --all-targets -- -D warnings
 
 check-ts: ## Executar Biome e verificar os tipos com TypeScript.
 	cd $(WEB) && $(BUN) "$(LINT)" check --error-on-warnings .
@@ -80,11 +83,11 @@ check-workflows: ## Validar os workflows do GitHub Actions com actionlint.
 	actionlint
 
 test: build ## Compilar e rodar as suítes de backend, frontend e navegador.
-	cd $(API) && cargo test --locked
+	$(CARGO_JOBSERVER)cd $(API) && cargo test --locked
 	$(MAKE) test-frontend test-operations test-browser
 
 test-unit: test-frontend ## Testar domínio, migrações e componentes com Rust e Bun.
-	cd $(API) && cargo test --locked --lib --test catalog --test database
+	$(CARGO_JOBSERVER)cd $(API) && cargo test --locked --lib --test catalog --test database
 
 test-frontend: ## Rodar os testes do frontend com Bun.
 	cd $(WEB) && $(BUN) test ./tests
@@ -93,7 +96,7 @@ test-operations: ## Conferir a publicação e a recuperação de erros do Wrangl
 	$(BUN) test --path-ignore-patterns='**/*.spec.ts' ./tests
 
 test-http: ## Testar os contratos HTTP contra os Workers compilados.
-	cd $(API) && cargo test --locked --test http
+	$(CARGO_JOBSERVER)cd $(API) && cargo test --locked --test http
 
 test-browser: ## Percorrer os fluxos de desktop e celular no Chromium.
 	$(BUN) run --bun --cwd tests browser
@@ -106,7 +109,7 @@ visual: ## Comparar as telas de duas instâncias do Atlas.
 		"--position=$$VISUAL_POSITION" $$VISUAL_SCREENS
 
 audit: ## Consultar os avisos de segurança das dependências.
-	cd $(API) && cargo audit
+	$(CARGO_JOBSERVER)cd $(API) && cargo audit
 	$(BUN) audit --cwd $(WEB)
 	$(BUN) audit --cwd scripts
 	$(BUN) audit --cwd tests
