@@ -7,7 +7,8 @@ let revision = 0;
 export async function refresh() {
   const turn = ++revision;
   const db = await database();
-  const { rows, owner, deviceId, vaultId, lastSyncAt } = await readNotebook(db);
+  const { rows, owner, deviceId, vaultId, lastSyncAt, localNotebooks } =
+    await readNotebook(db);
 
   if (turn !== revision) {
     return;
@@ -24,9 +25,11 @@ export async function refresh() {
   const switched = vaultId !== vault.read().vaultId;
 
   publish(entries, {
+    owner,
     vaultId,
     deviceId,
     lastSyncAt,
+    localNotebooks,
     ...(switched && { devices: [], status: "Aguardando sincronização" }),
     ...(!vaultId && { status: "Sincronização desativada" }),
   });

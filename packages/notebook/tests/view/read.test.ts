@@ -13,7 +13,7 @@ test("lê o perfil e os registros em uma única transação de leitura", async (
 
     expect(snapshot.deviceId).toBe(profile.id);
     expect(snapshot.rows).toBeEmpty();
-    expect(transaction.mock.calls).toEqual([[["meta", "records"]]]);
+    expect(transaction.mock.calls).toEqual([[["meta", "records", "archives"]]]);
   } finally {
     transaction.mockRestore();
     db.close();

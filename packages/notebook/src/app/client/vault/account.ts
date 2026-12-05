@@ -1,4 +1,4 @@
-import { storedVault } from "../../../local";
+import { storedVault, unlinkDeletedVault } from "../../../local";
 import { connect, unlink, unlock } from "../../../sync";
 import { database } from "../local/storage";
 import { exclusive } from "../updates/queue";
@@ -53,7 +53,7 @@ async function leave(permanent: boolean) {
 
       await remote.membership(device.id);
       await remote.erase();
-      await unlink(db, credentials.vaultId);
+      await unlinkDeletedVault(db, credentials.vaultId);
     } else {
       await unlink(db);
     }

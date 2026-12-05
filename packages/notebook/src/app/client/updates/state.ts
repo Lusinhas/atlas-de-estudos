@@ -1,11 +1,13 @@
 import type { VaultDeviceDto } from "@atlas/core";
-import type { NotebookEntry } from "../../../local";
+import type { LocalNotebook, NotebookEntry } from "../../../local";
 
 export interface VaultView {
+  owner?: string | null;
   vaultId: string | null;
   deviceId: string | null;
   lastSyncAt: string | null;
   devices: VaultDeviceDto[];
+  localNotebooks: LocalNotebook[];
   status: string;
 }
 
@@ -59,6 +61,7 @@ export const vault = new Snapshot<VaultView>({
   deviceId: null,
   lastSyncAt: null,
   devices: [],
+  localNotebooks: [],
   status: "Sincronização desativada",
 });
 

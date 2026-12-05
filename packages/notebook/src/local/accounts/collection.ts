@@ -1,5 +1,7 @@
 import type { Database } from "../database";
 
+export const offlineOwner = "offline";
+
 export class Collection {
   readonly transaction;
   readonly meta;
@@ -28,14 +30,31 @@ export class Collection {
   }
 
   async disconnect(owner: string) {
-    const offline = "offline";
-
-    if (await this.archives.index("owner").getKey(offline)) {
-      await this.switch(owner, offline);
-      await this.meta.put({ key: "owner", value: offline });
+    if (await this.archives.index("owner").getKey(offlineOwner)) {
+      await this.switch(owner, offlineOwner);
+      await this.meta.put({ key: "owner", value: offlineOwner });
     } else {
       await this.meta.put({ key: "owner", value: owner });
     }
+  }
+
+  async restore(owner: string) {
+    const previous = (await this.meta.get("owner"))?.value ?? offlineOwner;
+
+    if (typeof previous !== "string") {
+      throw new Error("A identificação do caderno local é inválida.");
+    }
+
+    if (previous === owner) {
+      return;
+    }
+
+    if (!(await this.archives.index("owner").getKey(owner))) {
+      throw new Error("Este caderno não está disponível neste navegador.");
+    }
+
+    await this.switch(previous, owner);
+    await this.meta.put({ key: "owner", value: owner });
   }
 
   private async adopt(deviceId: string) {
