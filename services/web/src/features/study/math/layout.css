@@ -1,0 +1,5 @@
+.study-equation {
+  display: block;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}

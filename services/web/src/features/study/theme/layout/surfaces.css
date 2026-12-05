@@ -1,0 +1,91 @@
+.study-grid,
+.study-areas,
+.study-boards,
+.study-shelves {
+  display: grid;
+  gap: 12px;
+}
+
+.study-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+}
+.study-areas {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.study-boards {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.study-shelves {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.study-card,
+.study-notice,
+.study-filters,
+.study-area,
+.study-board,
+.study-shelf,
+.study-stage,
+.study-callout,
+.study-reader,
+.study-answer {
+  border: 1px solid #a9beda;
+  border-radius: 14px;
+  box-shadow: 0 2px #b9cae0;
+  color: #1b3150;
+}
+
+.study-card,
+.study-filters,
+.study-area,
+.study-board,
+.study-stage,
+.study-reader,
+.study-answer {
+  background: #fff;
+}
+
+.study-notice,
+.study-callout {
+  padding: 18px 24px;
+  background: #e1ebfb;
+  margin: 14px 0 0;
+}
+
+.study-notice p:first-child {
+  margin-top: 0;
+}
+.study-notice p:last-child {
+  margin-bottom: 0;
+}
+
+.study-card {
+  overflow: hidden;
+}
+
+.study-card img {
+  width: 100%;
+  display: block;
+  max-height: 210px;
+  object-fit: cover;
+}
+
+.study-card-body {
+  padding: 18px;
+}
+.study-card h3 {
+  margin: 0 0 8px;
+  line-height: 1.25;
+}
+.study-meta {
+  margin: 0 0 6px;
+  color: #405879;
+  font-size: 0.88em;
+}
+.study-card p:last-child {
+  margin-bottom: 0;
+}
+.study-card a {
+  color: #203e77;
+  text-decoration-thickness: 1px;
+}

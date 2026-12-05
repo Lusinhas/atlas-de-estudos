@@ -1,0 +1,17 @@
+@media (max-width: 540px) {
+  .study-grid,
+  .study-shelves,
+  .study-areas {
+    grid-template-columns: 1fr;
+  }
+  .study-area,
+  .study-board,
+  .study-shelf {
+    padding: 11px;
+    min-height: 53px;
+  }
+  .study-callout {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
