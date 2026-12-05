@@ -2,19 +2,48 @@
   display: grid;
   gap: 0.45rem;
 }
-.secret-heading {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.25rem 0.6rem;
-}
-.secret-heading small {
-  color: #475c7a;
-  font-size: 0.79rem;
-}
-.secret-field > div {
+.secret-input {
   position: relative;
+}
+.secret-rule {
+  display: grid;
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+.secret-rule[data-state="empty"] {
+  grid-template-rows: 0fr;
+  opacity: 0;
+}
+.secret-rule > div {
+  min-height: 0;
+  overflow: hidden;
+}
+.secret-rule small {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  padding-block-start: 0.4rem;
+  color: #405577;
+  font-size: 0.77rem;
+  line-height: 1.45;
+}
+.secret-rule svg {
+  flex: none;
+  align-self: flex-start;
+  margin-block-start: 1px;
+}
+.secret-rule[data-state="met"] :is(svg, strong) {
+  color: #175941;
+}
+.secret-rule[data-state="long"] :is(svg, strong) {
+  color: #912d38;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .secret-rule {
+    transition:
+      grid-template-rows 160ms ease,
+      opacity 160ms ease;
+  }
 }
 .editor-form .secret-field input:not([type="checkbox"], [type="radio"]) {
   padding-inline-end: 3rem;

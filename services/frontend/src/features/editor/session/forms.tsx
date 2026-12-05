@@ -1,4 +1,5 @@
 import type { FormEvent } from "react";
+import { Secret } from "~/features/identity/password";
 import { request, useAction } from "./request";
 
 export function Login() {
@@ -55,25 +56,8 @@ export function Account({ token }: { token: string }) {
   return (
     <form method="post" className="editor-form panel" onSubmit={submit}>
       <h2>Alterar senha</h2>
-      <label>
-        Senha atual
-        <input
-          name="currentPassword"
-          autoComplete="current-password"
-          type="password"
-          required
-        />
-      </label>
-      <label>
-        Nova senha
-        <input
-          type="password"
-          minLength={12}
-          autoComplete="new-password"
-          name="newPassword"
-          required
-        />
-      </label>
+      <Secret name="currentPassword" label="Senha atual" />
+      <Secret name="newPassword" label="Nova senha" creating />
       <button className="button primary" type="submit" disabled={action.pending}>
         Alterar senha
       </button>
