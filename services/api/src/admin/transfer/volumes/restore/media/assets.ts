@@ -1,37 +1,25 @@
 import { type Environment, invalid, type Row } from "../../../../../runtime";
 import { inspect } from "../../../../media/inspect";
 import { catalogKey } from "../../../../media/keys";
-import { generations, storeObject, withGeneration } from "../../../../objects";
+import { planObjects } from "../../../../objects";
 import { archivePath, type Entries } from "../../../archive";
 
-export async function restoreAssets(env: Environment, records: Row[], files: Entries) {
-  const items = records.map((row) => ({
-    row,
-    key: catalogKey(row.key),
-    path: archivePath(row.path),
-  }));
-  const selected = await generations(
-    env.DB,
-    items.map((item) => item.key),
-  );
-  const assets: Row[] = [];
+export function restoreAssets(env: Environment, records: Row[], files: Entries) {
+  const assets = records.map((row) => {
+    const key = catalogKey(row.key);
+    const bytes = files.get(archivePath(row.path));
 
-  for (const { row, key, path } of items) {
-    const generation = selected.get(key);
-    const bytes = files.get(path);
-
-    if (
-      !generation ||
-      !bytes ||
-      bytes.length !== row.bytes ||
-      inspect(bytes).mime !== row.mime
-    ) {
+    if (!bytes || bytes.length !== row.bytes || inspect(bytes).mime !== row.mime) {
       invalid("O arquivo não corresponde aos metadados exportados.");
     }
 
-    await storeObject(env.R2, generation.location, bytes, String(row.mime));
-    assets.push(withGeneration(row, generation));
-  }
+    return {
+      record: row,
+      key,
+      bytes,
+      mime: String(row.mime),
+    };
+  });
 
-  return assets;
+  return planObjects(env, assets);
 }

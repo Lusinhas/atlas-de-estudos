@@ -1,6 +1,6 @@
 import { assetReferenceFields } from "../../media/references";
 import { type Context, Failure, missing } from "../../runtime";
-import { cleanRetired } from "../objects";
+import { cleanRetired, deferCleanup, removedAsset } from "../objects";
 import { audit } from "../session";
 
 const links = [
@@ -52,7 +52,11 @@ export async function removeAsset(ctx: Context, user: string, id: string, key: s
     .prepare(`DELETE FROM assets WHERE id=? AND key=?
     AND EXISTS(SELECT 1 FROM asset_generations WHERE location=?)`)
     .bind(id, key, next);
-  const [removed] = await db.batch([reservation, deletion]);
+  const [, removed] = await db.batch([
+    reservation,
+    deletion,
+    audit(ctx, user, "delete", "assets", id, "changed"),
+  ]);
 
   if (!removed?.meta.changes) {
     const exists = await db
@@ -61,14 +65,17 @@ export async function removeAsset(ctx: Context, user: string, id: string, key: s
       .first();
 
     if (!exists) {
+      if (await removedAsset(db, id)) {
+        return { id, deleted: true };
+      }
+
       missing();
     }
 
     throw new Failure(409, "IN_USE", "O arquivo ainda está em uso no acervo.");
   }
 
-  await audit(ctx, user, "delete", "assets", id).run();
-  await cleanRetired(ctx.env, id);
+  await cleanRetired(ctx.env, id).catch(deferCleanup);
 
   return { id, deleted: true };
 }

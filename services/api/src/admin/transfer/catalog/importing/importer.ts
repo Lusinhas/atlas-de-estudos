@@ -1,7 +1,7 @@
 import { type Context, invalid, json, type Row } from "../../../../runtime";
 import { children, mutation } from "../../../editor/persistence";
 import { type Resource, schemas, table } from "../../../editor/write/schemas";
-import { generations, register, storeObject, withGeneration } from "../../../objects";
+import { planObjects, register } from "../../../objects";
 import { audit } from "../../../session";
 import { files } from "../../archive";
 import { editLessons } from "../../edits";
@@ -41,21 +41,8 @@ export async function importing(ctx: Context, user: string) {
     }
   }
 
-  const selected = await generations(
-    ctx.env.DB,
-    assets.map((asset) => asset.key),
-  );
-
-  for (const asset of assets) {
-    const snapshot = selected.get(asset.key);
-
-    if (!snapshot) {
-      invalid("Geração de arquivo inválida.");
-    }
-
-    await storeObject(ctx.env.R2, snapshot.location, asset.raw, asset.mime);
-    registry.writes.push(register(ctx.env.DB, withGeneration(asset.record, snapshot)));
-  }
+  const { records, uploads } = await planObjects(ctx.env, assets);
+  registry.writes.push(...records.map((record) => register(ctx.env.DB, record)));
 
   created.assets = assets.length;
 
@@ -72,7 +59,7 @@ export async function importing(ctx: Context, user: string) {
 
   registry.writes.push(audit(ctx, user, "import", "package", source));
 
-  await commit(registry.db, registry.writes);
+  await commit(ctx.env, uploads, registry.writes);
 
   return json({
     report: { source, files: collection.size, created, updated, warnings: [] },

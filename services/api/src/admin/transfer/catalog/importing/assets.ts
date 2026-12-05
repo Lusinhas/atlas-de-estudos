@@ -47,5 +47,5 @@ export async function prepareAsset(
     createdAt: now(),
   };
 
-  return { record, key, raw, mime: info.mime };
+  return { record, key, bytes: raw, mime: info.mime };
 }

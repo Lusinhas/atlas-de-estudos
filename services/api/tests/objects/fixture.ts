@@ -4,17 +4,25 @@ import { assetResponse } from "../fixtures/schemas";
 import { planSchema } from "../volumes/parts";
 
 export const key = "media/edicao.pdf";
+const content = "%PDF-1.7\nmaterial";
 
-export function write(client: Client, storageKey = key) {
+export function write(client: Client, storageKey = key, bytes = content) {
   const form = new FormData();
-  form.set(
-    "file",
-    new Blob(["%PDF-1.7\nmaterial"], { type: "application/pdf" }),
-    "edicao.pdf",
-  );
+  form.set("file", new Blob([bytes], { type: "application/pdf" }), "edicao.pdf");
   form.set("key", storageKey);
 
   return client.read(assetResponse, "admin/assets", "POST", form, 201);
+}
+
+export async function writeLegacy(client: Client, storageKey = key) {
+  const id = crypto.randomUUID();
+  await client.env.R2.put(storageKey, content);
+  await client.env.DB.prepare(`INSERT INTO assets (id,key,bucket,mime,bytes,created_at)
+    VALUES(?,?,'atlas-assets','application/pdf',?,'2026-01-01T00:00:00Z')`)
+    .bind(id, storageKey, content.length)
+    .run();
+
+  return client.read(assetResponse, `admin/assets/${id}`);
 }
 
 export async function archive(client: Client, legacy = false) {

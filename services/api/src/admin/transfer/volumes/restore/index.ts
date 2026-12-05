@@ -21,9 +21,13 @@ export async function restoreVolume(
 
   validate(name, rows);
 
-  const records = name === "assets" ? await restoreAssets(ctx.env, rows, files) : rows;
+  const staged = name === "assets" ? await restoreAssets(ctx.env, rows, files) : null;
 
-  return report(name, files.size, await saveRows(ctx, user, name, records));
+  return report(
+    name,
+    files.size,
+    await saveRows(ctx, user, name, staged?.records ?? rows, staged?.uploads),
+  );
 }
 
 async function supplements(

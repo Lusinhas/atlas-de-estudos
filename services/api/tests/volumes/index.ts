@@ -59,8 +59,13 @@ export async function volumes(client: Client) {
   );
 
   const first = sample.assets[0];
+  const stored =
+    first &&
+    (await client.env.DB.prepare("SELECT object_key FROM assets WHERE key=?")
+      .bind(first.key)
+      .first<string>("object_key"));
   confirm(
-    first && (await client.env.R2.get(first.key))?.size === 12,
+    stored && (await client.env.R2.get(stored))?.size === 12,
     "Bytes do último lote",
   );
 

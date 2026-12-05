@@ -26,10 +26,11 @@ export async function interruptions(client: Client) {
     .first<string>("location");
   confirm(orphan, "Geração sem cadastro D1");
   await client.env.R2.put(orphan, new TextEncoder().encode("%PDF-1.7\nmaterial"));
-  const resumed = await write(client);
+  const resumed = await write(client, key, "%PDF-1.7\narquivo corrigido");
+  const restored = await client.call(resumed.asset.url.slice(5));
   confirm(
-    (await client.call(resumed.asset.url.slice(5), "HEAD")).ok,
-    "Upload recupera os bytes órfãos",
+    restored.ok && (await restored.text()).includes("corrigido"),
+    "Upload corrigido usa outra localização",
   );
   await client.json(`admin/assets/${resumed.asset.id}`, "DELETE");
 

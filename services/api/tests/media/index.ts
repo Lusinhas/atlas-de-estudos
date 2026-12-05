@@ -1,5 +1,7 @@
 import { type Client, confirm } from "../fixtures";
-import { mediaPackage, text } from "./packages";
+import { deletionRecovery } from "./deletion";
+import { interruptedMedia } from "./journal";
+import { incompletePackage, mediaPackage, text } from "./packages";
 
 export async function mediaKeys(client: Client) {
   const alias = "midia/nao-publicar.pdf";
@@ -26,4 +28,28 @@ export async function mediaKeys(client: Client) {
     .first();
 
   confirm(!stored && !(await client.env.R2.head(alias)), "Alias ausente em D1 e R2");
+  await correctedImports(client);
+  await interruptedMedia(client);
+  await deletionRecovery(client);
+}
+
+async function correctedImports(client: Client) {
+  for (const volume of [false, true]) {
+    const name = volume ? "corrigido-parte.pdf" : "corrigido-pacote.pdf";
+    const key = `media/${name}`;
+    const invalid = await incompletePackage(key, volume);
+    await client.json("admin/import", "POST", invalid, 400);
+
+    const pending = await client.env.DB.prepare(
+      "SELECT 1 FROM asset_uploads WHERE key=?",
+    )
+      .bind(key)
+      .first();
+    confirm(!pending, "O pacote inválido não inicia a publicação de mídia");
+
+    await client.json("admin/import", "POST", await mediaPackage(key, volume));
+    const read = await client.call(`acervo/midia/${name}`);
+
+    confirm(read.ok && (await read.text()) === text, "A correção mantém a chave");
+  }
 }
