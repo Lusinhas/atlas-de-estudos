@@ -1,10 +1,13 @@
 .credit-wrap {
-  position: relative;
+  anchor-name: --art-credits;
 }
 .credits {
-  position: absolute;
-  z-index: 4;
-  inset: auto 0 calc(100% + 0.45rem) auto;
+  position: fixed;
+  inset: auto 18px 1rem auto;
+  position-anchor: --art-credits;
+  right: anchor(right);
+  bottom: calc(anchor(top) + 0.45rem);
+  margin: 0;
   width: min(288px, calc(100vw - 36px));
   padding: 0.9rem 1rem;
   border: 1px solid #9bb2d7;
@@ -44,4 +47,26 @@
 .credits a {
   color: #2c4f99;
   font-weight: 630;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .credits {
+    opacity: 0;
+    translate: 0 5px;
+    transition:
+      opacity 150ms,
+      translate 170ms cubic-bezier(0.2, 0.75, 0.2, 1),
+      display 170ms allow-discrete,
+      overlay 170ms allow-discrete;
+  }
+  .credits:popover-open {
+    opacity: 1;
+    translate: none;
+  }
+  @starting-style {
+    .credits:popover-open {
+      opacity: 0;
+      translate: 0 5px;
+    }
+  }
 }
