@@ -3,6 +3,7 @@ import { Prose } from "~/ui/content/prose";
 import { Icon } from "~/ui/elements";
 
 interface Options {
+  open: boolean;
   items: Result[];
   active: number;
   setActive: (i: number) => void;
@@ -10,9 +11,9 @@ interface Options {
   term: string;
 }
 
-export function Options({ items, active, setActive, label, term }: Options) {
+export function Options({ open, items, active, setActive, label, term }: Options) {
   return (
-    <div className="search-menu">
+    <div className="search-menu" inert={!open}>
       <p role="status">{label}</p>
       <div role="listbox" id="search-list" aria-label="Sugestões de busca">
         {items.map((item, i) => (

@@ -5,10 +5,10 @@ import { Options } from "./options";
 
 export function Finder({ initial }: { initial: string }) {
   const [term, setTerm] = useState(initial);
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState<boolean>();
   const [active, setActive] = useState(-1);
   const input = useRef<HTMLInputElement>(null);
-  const { items, label } = useMatches(term, open);
+  const { items, label } = useMatches(term, open === true);
 
   useEffect(() => {
     function shortcut(event: globalThis.KeyboardEvent) {
@@ -67,7 +67,7 @@ export function Finder({ initial }: { initial: string }) {
         role="combobox"
         ref={input}
         aria-label="Buscar em todo o Atlas"
-        aria-expanded={open}
+        aria-expanded={open === true}
         aria-controls="search-list"
         aria-autocomplete="list"
         aria-activedescendant={
@@ -90,15 +90,14 @@ export function Finder({ initial }: { initial: string }) {
       <button aria-label="Buscar no acervo" type="submit">
         <Icon name="search" size={19} />
       </button>
-      {open && (
-        <Options
-          items={items}
-          label={label}
-          active={active}
-          setActive={setActive}
-          term={term}
-        />
-      )}
+      <Options
+        open={open === true}
+        items={open === undefined ? [] : items}
+        label={label}
+        active={active}
+        setActive={setActive}
+        term={term}
+      />
     </form>
   );
 }
