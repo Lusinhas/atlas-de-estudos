@@ -1,0 +1,28 @@
+name: Verificar Atlas
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: verify-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      WRANGLER_SEND_METRICS: "false"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: "24"
+      - run: make install
+      - run: make check
+      - run: cargo install --locked --version 0.23.0 cargo-audit
+      - run: make audit
+      - run: npm exec --prefix tests -- playwright install --with-deps --only-shell chromium
+      - run: make test

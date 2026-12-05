@@ -1,0 +1,12 @@
+{
+  "name": "@atlas/tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "browser": "playwright test",
+    "http": "node --experimental-strip-types --test http/index.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2"
+  }
+}
