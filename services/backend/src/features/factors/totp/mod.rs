@@ -10,7 +10,7 @@ use crate::transport::response::{Failure, Result};
 
 use super::store::{activate, attempt, consume, save};
 
-#[cfg(test)]
+#[cfg(all(test, not(target_arch = "wasm32")))]
 pub(super) use login::CLAIM_TICK;
 pub(super) use login::login;
 
