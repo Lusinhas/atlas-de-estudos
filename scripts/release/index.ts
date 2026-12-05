@@ -1,6 +1,7 @@
 import { resolve } from "node:path";
 import { parseArgs } from "node:util";
 
+import { settings } from "../cloudflare/settings";
 import { releaseSteps } from "./steps";
 
 const root = resolve(import.meta.dir, "../..");
@@ -20,7 +21,10 @@ async function release() {
     return;
   }
 
-  for (const step of releaseSteps(Boolean(values["dry-run"]))) {
+  const { id } = settings(root, { ...process.env });
+  const steps = releaseSteps(Boolean(values["dry-run"]), Boolean(id));
+
+  for (const step of steps) {
     const child = Bun.spawn([process.execPath, "run", ...step], {
       cwd: root,
       stdio: ["inherit", "inherit", "inherit"],
