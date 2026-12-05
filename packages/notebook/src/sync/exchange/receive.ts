@@ -1,4 +1,4 @@
-import { checkpoint, saveCheckpoint } from "../../local";
+import { checkpoint } from "../../local";
 import { decode, type Session, verifyVault } from "./context";
 
 export async function receive({ db, credentials, remote, records }: Session) {
@@ -22,8 +22,7 @@ export async function receive({ db, credentials, remote, records }: Session) {
     );
     cursor = page.nextCursor ?? cursor;
 
-    await records.merge(decoded);
-    await saveCheckpoint(db, credentials.vaultId, { ...saved, cursor });
+    await records.merge(decoded, cursor);
 
     if (!page.hasMore) {
       return cursor;

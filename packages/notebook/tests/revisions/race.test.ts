@@ -43,3 +43,34 @@ test.each(["edição", "exclusão"])(
     }
   },
 );
+
+test("a gravação devolve sua revisão mesmo que outra aba atualize o registro", async () => {
+  const name = crypto.randomUUID();
+  const [left, right] = await Promise.all([openNotebook(name), openNotebook(name)]);
+  const first = new Records(left);
+  const second = new Records(right);
+  const draft = { collection: "essay", recordId: "oficina" } as const;
+  const key = [draft.collection, draft.recordId] as const;
+  const device = "mesmo-aparelho";
+
+  try {
+    const saved = first.edit({ ...draft, value: "Versão A" }, device, false);
+    const other = await second.edit({ ...draft, value: "Versão B" }, device, false);
+    const commit = await saved;
+
+    expect(commit.entry?.value).toBe("Versão A");
+    expect(commit.token).not.toBe(other.token);
+    await expect(
+      first.edit(
+        { ...draft, value: "Mais mudanças em A" },
+        device,
+        false,
+        commit.token,
+      ),
+    ).rejects.toBeInstanceOf(EntryConflict);
+    expect(await storedRevision(right, [...key])).toEqual(other);
+  } finally {
+    left.close();
+    right.close();
+  }
+});

@@ -38,11 +38,23 @@ export async function readRevision(
   return storedRevision(db, key);
 }
 
-export function writeEntry(input: EntryInput, expected?: string): Promise<void> {
+export async function writeEntry(input: EntryInput, expected?: string): Promise<void> {
+  await writeEntryRevision(input, expected);
+}
+
+export function writeEntryRevision(input: EntryInput, expected?: string) {
   return save(input, false, expected);
 }
 
-export function removeEntry(
+export async function removeEntry(
+  collection: VaultCollection,
+  recordId: string,
+  expected?: string,
+) {
+  await removeEntryRevision(collection, recordId, expected);
+}
+
+export function removeEntryRevision(
   collection: VaultCollection,
   recordId: string,
   expected?: string,
@@ -54,7 +66,9 @@ async function save(input: EntryInput, remove: boolean, expected?: string) {
   const db = await database();
   const device = await localDevice(db);
 
-  await new Records(db).edit(input, device.id, remove, expected);
+  const revision = await new Records(db).edit(input, device.id, remove, expected);
   changed("edit");
   await refresh();
+
+  return revision;
 }

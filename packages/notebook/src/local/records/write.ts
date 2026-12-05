@@ -1,10 +1,13 @@
 import {
   type Database,
   type EntryInput,
+  parseCheckpoint,
   type RecordRow,
+  type RecordTransaction,
   requireVault,
+  writeRecords,
 } from "../database";
-import { applyChange, checkRevision, prepareChange } from "../revisions";
+import { prepareChange, saveChange } from "../revisions";
 import { compare, reconcile } from "./merge";
 
 type Reference = Pick<EntryInput, "collection" | "recordId">;
@@ -35,11 +38,11 @@ export class Records {
   async edit(input: EntryInput, deviceId: string, remove: boolean, expected?: string) {
     const change = prepareChange(input, deviceId, remove);
 
-    await this.update([change], applyChange, expected);
+    return this.write((tx) => saveChange(tx, change, expected));
   }
 
-  merge(remote: RecordRow[]) {
-    return this.update(remote, reconcile);
+  merge(remote: RecordRow[], cursor?: string | null) {
+    return this.update(remote, reconcile, cursor);
   }
 
   acknowledge(sent: RecordRow[]) {
@@ -52,33 +55,46 @@ export class Records {
     });
   }
 
-  private async update<T extends Reference>(
+  private update<T extends Reference>(
     entries: T[],
     mutate: Mutation<T>,
-    expected?: string,
+    cursor?: string | null,
   ) {
-    const tx = this.db.transaction(["records", "meta"], "readwrite");
-    const records = tx.objectStore("records");
+    return this.write(async (tx) => {
+      const records = tx.objectStore("records");
+      const meta = tx.objectStore("meta");
 
-    if (this.vaultId) {
-      requireVault(this.vaultId, await tx.objectStore("meta").get("vault"));
-    }
+      for (const entry of entries) {
+        const key: [Reference["collection"], string] = [
+          entry.collection,
+          entry.recordId,
+        ];
+        const old = await records.get(key);
 
-    for (const entry of entries) {
-      const key: [Reference["collection"], string] = [entry.collection, entry.recordId];
-      const old = await records.get(key);
+        const next = mutate(old, entry);
 
-      if (expected !== undefined) {
-        await checkRevision(expected, tx.objectStore("meta"), key, old);
+        if (next && next !== old) {
+          await records.put(next);
+        }
       }
 
-      const next = mutate(old, entry);
+      if (cursor !== undefined) {
+        const saved = parseCheckpoint(await meta.get("sync"));
 
-      if (next && next !== old) {
-        await records.put(next);
+        if (saved.cursor !== cursor) {
+          await meta.put({ key: "sync", value: { ...saved, cursor } });
+        }
       }
-    }
+    });
+  }
 
-    await tx.done;
+  private write<Result>(operation: (tx: RecordTransaction) => Promise<Result>) {
+    return writeRecords(this.db, async (tx) => {
+      if (this.vaultId) {
+        requireVault(this.vaultId, await tx.objectStore("meta").get("vault"));
+      }
+
+      return operation(tx);
+    });
   }
 }
