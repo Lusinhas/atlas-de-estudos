@@ -16,6 +16,8 @@ O workflow **Atlas** roda nas pull requests. Em um push na `master`, o workflow 
 
 Os testes de renderização percorrem 33 telas e estados com um acervo temporário, incluindo as quatro abas da aula. Durante a rolagem, verificam o título, os erros de JavaScript, as requisições, as imagens e a largura da página. O botão de sincronização tem uma imagem de referência para cada tamanho de tela. Em caso de falha visual, o GitHub guarda as capturas para inspeção por sete dias.
 
+O job de compilação dos Workers prepara o cache de pacotes do Bun para os demais runners. O GitHub identifica o cache pelo sistema, pela arquitetura, pela versão do Bun e pelos quatro lockfiles. Depois de uma mudança nas dependências, a instalação pode recuperar pacotes do cache anterior e busca as versões que faltam. Cada instalação continua usando `--frozen-lockfile`.
+
 Entre execuções, o cache do Cargo reaproveita as dependências compatíveis com a toolchain e o perfil de cada job. Na mesma execução, os testes nativos viajam com suas bibliotecas já vinculadas no arquivo do Nextest. O runner de integração pode executá-los sem compilar Rust. O Worker usa bibliotecas geradas separadamente para WebAssembly. A compilação do frontend começa junto com a do backend. O cache compartilhado contém apenas os arquivos das fontes OFL. As ilustrações ficam fora do cache e do ZIP dos Workers. Os runners de integração, navegador, paridade, simulação e publicação recuperam as imagens das fontes oficiais e conferem o SHA-256 antes de usar o frontend. As auditorias consultam os avisos disponíveis a cada execução. O pacote aprovado é o que segue para a publicação na `master`.
 
 [Workflow de verificação](../../.github/workflows/verify.yml) · [Configuração da produção](operations.md)

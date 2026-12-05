@@ -82,6 +82,8 @@ jobs:
         with:
           persist-credentials: false
       - uses: ./.github/actions/bun
+        with:
+          populate-cache: 'true'
       - uses: ./.github/actions/rust
       - uses: actions/cache@v6.1.0
         with:
@@ -96,7 +98,6 @@ jobs:
         run: |
           make install-worker
           echo "$CARGO_INSTALL_ROOT/bin" >> "$GITHUB_PATH"
-      - run: make install-bun
       - name: Reaproveitar apenas as fontes OFL
         uses: actions/cache@v6.1.0
         with:
