@@ -186,6 +186,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
     - **study/**
 
+      - [activities.spec.ts](../../tests/suites/features/study/activities.spec.ts) — Verifica número, título e duração na mesma linha do treino, com abertura da aula por toque ou teclado e preservação do progresso.
       - [reader.spec.ts](../../tests/suites/features/study/reader.spec.ts) — Confere se concluir a leitura e passar na verificação libera a aula rápida no mesmo aparelho.
       - [stages.spec.ts](../../tests/suites/features/study/stages.spec.ts) — Testa a troca de etapa de treino com o teclado, a preservação do progresso e o seletor em cores forçadas.
   - **platform/**

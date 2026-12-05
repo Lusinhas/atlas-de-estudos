@@ -84,14 +84,28 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
 
                   return (
                     <li key={item.id}>
-                      <div className="st-activity-name">
+                      <div
+                        className="st-activity-name"
+                        data-lesson={item.lesson ? true : undefined}
+                      >
                         <b className="st-number">
                           {(stage.items?.indexOf(item) ?? 0) + 1}
                         </b>
-                        <div>
-                          <strong>{v.title}</strong>
-                          {v.detail && <small>{v.detail}</small>}
-                        </div>
+                        {item.lesson ? (
+                          <a className="st-lesson-title" href={v.href} title={v.title}>
+                            {v.title}
+                          </a>
+                        ) : (
+                          <div>
+                            <strong>{v.title}</strong>
+                            <small>{v.detail}</small>
+                          </div>
+                        )}
+                        {v.minutes !== undefined && (
+                          <time dateTime={`PT${v.minutes}M`}>
+                            {v.minutes} min<span> de leitura</span>
+                          </time>
+                        )}
                       </div>
                       <div className="st-activity-actions">
                         <Link href={v.href}>

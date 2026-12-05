@@ -6,7 +6,7 @@ export function target(item: Activity) {
     const exercise = !!item.note;
     return {
       title: item.lesson.title,
-      detail: exercise ? "" : `${item.lesson.readingMinutes} min de leitura`,
+      minutes: exercise ? undefined : item.lesson.readingMinutes,
       label: exercise ? "Praticar" : "Ler aula",
       group: exercise ? "Exercícios do Atlas" : "Aulas",
       href: lessonLink(item.lesson) + (exercise ? "?modo=exercicios" : ""),

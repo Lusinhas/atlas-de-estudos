@@ -199,8 +199,8 @@
   display: flex;
   align-items: center;
   gap: 9px;
-  min-height: 65px;
-  padding: 8px 0;
+  min-height: 53px;
+  padding: 4px 0;
 }
 .st-activities li + li {
   border-top: 1px solid #d6e1f2;
@@ -218,6 +218,45 @@
   width: 26px;
   height: 26px;
   font-variant-numeric: tabular-nums;
+}
+.st-activity-name[data-lesson] {
+  grid-template-columns: 26px minmax(0, max-content) max-content;
+  align-items: center;
+}
+.st-activity-name[data-lesson] .st-number {
+  align-self: center;
+}
+.st-lesson-title {
+  min-width: 0;
+  min-height: 44px;
+  align-content: center;
+  overflow-x: auto;
+  scrollbar-width: none;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  text-decoration: none;
+  color: #243b59;
+  font-weight: 650;
+}
+.st-lesson-title:is(:hover, :focus-visible) {
+  color: #284e91;
+  text-decoration: underline;
+  text-overflow: clip;
+}
+.st-activity-name time {
+  position: relative;
+  white-space: nowrap;
+  color: #49617b;
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+}
+.st-activity-name time span {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
 .st-activity-actions {
   display: grid;
@@ -270,8 +309,14 @@
   .st-activities li {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    gap: 10px;
-    padding: 12px 0;
+    gap: 0;
+    padding: 2px 0 5px;
+  }
+  .st-activity-name[data-lesson] {
+    gap: 5px;
+  }
+  .st-lesson-title {
+    font-size: 0.9rem;
   }
   .st-activity-actions {
     justify-self: start;
