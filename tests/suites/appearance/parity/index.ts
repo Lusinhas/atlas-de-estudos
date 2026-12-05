@@ -39,6 +39,7 @@ try {
     if (publicHost) {
       results.push(await inspectIntermediate(browser, host.origin, output));
     }
+
     const motion = await inspectViewports((device) =>
       inspectMotion(browser, host.origin, device, policy.accessRequired),
     );

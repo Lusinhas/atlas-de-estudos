@@ -22,6 +22,7 @@ export function compareAnchors(reference: Observation, candidate: Observation) {
         );
       }
     }
+
     if (first.focus !== second.focus) {
       issues.push(`foco diferente em ${key}`);
     }
