@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import { Page, Section } from "../../../../ui/styles";
 import { type Entry, notebookEntries, subscribe } from "../../state";
 import { ErrorCause } from "../classification";
-import { causes, classified } from "./causes";
+import { causes, classified } from "../mistakes";
 import { RelatedQuestion } from "./related";
 
 export function ErrorNotebook() {

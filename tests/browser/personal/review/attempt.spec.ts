@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
-import { question } from "../../study/fixture";
-import { legacyRecord } from "../notebook/fixture";
+import { question } from "../../study";
+import { legacyRecord } from "../notebook";
 
 test("a revisão guarda a primeira tentativa depois da data, mesmo após nova resposta", async ({
   page,

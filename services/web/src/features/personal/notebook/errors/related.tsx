@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Button } from "../../../../ui/styles";
-import type { Mistake } from "./causes";
+import type { Mistake } from "../mistakes";
 
 type Question = { id?: string; sourceKey?: string };
 

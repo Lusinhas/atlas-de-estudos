@@ -1,11 +1,6 @@
 import { type FormEvent, useEffect, useState } from "react";
 import { loadPrivate, removePrivate, savePrivate, subscribe } from "../../state";
-import {
-  type ErrorQuestion,
-  isReason,
-  mistakeId,
-  mistakeValue,
-} from "../errors/causes";
+import { type ErrorQuestion, isReason, mistakeId, mistakeValue } from "../mistakes";
 
 export function useClassification(question: ErrorQuestion, expectedOwner?: string) {
   const key = mistakeId(question.id);

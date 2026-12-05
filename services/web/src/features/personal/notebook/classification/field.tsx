@@ -1,6 +1,6 @@
 import { useId } from "react";
 import { Button } from "../../../../ui/styles";
-import { causes, type ErrorQuestion } from "../errors/causes";
+import { causes, type ErrorQuestion } from "../mistakes";
 import { ReviewOffer } from "../review";
 import { useClassification } from "./state";
 
