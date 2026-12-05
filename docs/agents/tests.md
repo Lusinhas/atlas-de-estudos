@@ -75,6 +75,13 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [media.ts](../../tests/suites/appearance/hosting/resources/media.ts) — Registra as imagens identificadas no conteúdo publicado e permite que o comparador solicite as mídias correspondentes.
         - [query.ts](../../tests/suites/appearance/hosting/resources/query.ts) — Valida os filtros permitidos para cada recurso e traduz os nomes de parâmetros entre versões da API.
         - [transport.ts](../../tests/suites/appearance/hosting/resources/transport.ts) — Carrega arquivos e respostas da API, reutiliza leituras e descobre imagens a partir dos documentos JSON retornados.
+    - **movement/**
+
+      - [index.ts](../../tests/suites/appearance/movement/index.ts) — Sincroniza o relógio das duas implementações com ações de navegador e coleta as trajetórias.
+      - [comparison.ts](../../tests/suites/appearance/movement/comparison.ts) — Compara a direção, a duração e os pontos intermediários das trajetórias e distingue elementos irmãos.
+      - [compositor.ts](../../tests/suites/appearance/movement/compositor.ts) — Controla os efeitos nativos que o Chromium executa no conteúdo de elementos expansíveis e em shadow DOM.
+      - [probe.spec.ts](../../tests/suites/appearance/movement/probe.spec.ts) — Detecta animações ausentes ou alteradas em um painel irmão, em um elemento criado por JavaScript e no conteúdo nativo de details.
+      - [values.ts](../../tests/suites/appearance/movement/values.ts) — Define o formato das amostras e as tolerâncias por propriedade visual.
     - **parity/**
 
       - [index.ts](../../tests/suites/appearance/parity/index.ts) — Executa a paridade com produção em duas larguras e registra se o relatório cobre o acervo público ou a capa de uma instalação restrita.
@@ -105,6 +112,11 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [index.ts](../../tests/suites/appearance/parity/discovery/index.ts) — Expõe `discover(page)` para localizar controles no documento e em frames visíveis da mesma origem, e `pairControls(reference, candidate)` para comparar dois inventários.
         - [pairing.ts](../../tests/suites/appearance/parity/discovery/pairing.ts) — Pareia controles por ação, nome, função e contexto e identifica mudanças, controles novos e ausências.
         - [scan.ts](../../tests/suites/appearance/parity/discovery/scan.ts) — Percorre elementos visíveis e árvores shadow abertas, detecta controles e consulta os eventos registrados no Chromium sem executar os handlers.
+      - **motion/**
+
+        - [index.ts](../../tests/suites/appearance/parity/motion/index.ts) — Compara ações nos dois sentidos com movimento normal e reduzido, em cada dispositivo.
+        - [action.ts](../../tests/suites/appearance/parity/motion/action.ts) — Prepara a página, escolhe o controle visível e executa a interação de ida e volta.
+        - [cases.ts](../../tests/suites/appearance/parity/motion/cases.ts) — Relaciona os controles do início, das aulas, do banco de questões e da navegação que recebem medições dirigidas.
       - **run/**
 
         - [board.ts](../../tests/suites/appearance/parity/run/board.ts) — Confere nome, destino, foco e dimensões da banca selecionada no painel remodelado.
@@ -145,6 +157,13 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - **computador/**
 
         - [sincronizar.png](../../tests/suites/appearance/snapshots/computador/sincronizar.png) — Guarda o recorte de referência de 209 × 44 pixels do botão de sincronização com ícone e texto no computador.
+    - **timeline/**
+
+      - [index.ts](../../tests/suites/appearance/timeline/index.ts) — Expõe os instrumentos que o Playwright instala no documento observado.
+      - [effects.ts](../../tests/suites/appearance/timeline/effects.ts) — Localiza os efeitos nativos e os posiciona no instante de cada medição.
+      - [observations.ts](../../tests/suites/appearance/timeline/observations.ts) — Registra a trajetória das propriedades dos elementos e dos seus pseudo-elementos.
+      - [probe.ts](../../tests/suites/appearance/timeline/probe.ts) — Observa mutações da página e acompanha a geometria dos controles durante a ação.
+      - [style.ts](../../tests/suites/appearance/timeline/style.ts) — Converte transformações, dimensões e cores computadas em valores comparáveis.
     - **visual/**
 
       - [index.ts](../../tests/suites/appearance/visual/index.ts) — Compara duas origens fornecidas na linha de comando, salva capturas por tela e posição e escreve o relatório da execução.
