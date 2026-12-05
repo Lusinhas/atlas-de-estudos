@@ -48,18 +48,21 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
         </div>
         <label>
           Escolher etapa
-          <select
-            value={`${url.pathname}?etapa=${stage?.slug}`}
-            onChange={(e) => {
-              location.href = e.currentTarget.value;
-            }}
-          >
-            {stages.map((s, i) => (
-              <option key={s.id} value={`${url.pathname}?etapa=${s.slug}`}>
-                {i + 1}. {s.title}
-              </option>
-            ))}
-          </select>
+          <span className="pr-select">
+            <select
+              value={`${url.pathname}?etapa=${stage?.slug}`}
+              onChange={(e) => {
+                location.href = e.currentTarget.value;
+              }}
+            >
+              {stages.map((s, i) => (
+                <option key={s.id} value={`${url.pathname}?etapa=${s.slug}`}>
+                  {i + 1}. {s.title}
+                </option>
+              ))}
+            </select>
+            <Icon name="down" size={16} />
+          </span>
         </label>
       </section>
       {error && <p role="status">{error}</p>}
