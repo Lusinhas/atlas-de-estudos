@@ -7,7 +7,7 @@ test("cada estudante recupera apenas as próprias anotações no mesmo navegador
   page,
 }) => {
   test.setTimeout(90_000);
-  const site = await studentSite();
+  const site = await studentSite(true);
   const first = "Conferir a unidade de comprimento.";
   const second = "Comparar cada escala.";
 

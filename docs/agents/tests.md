@@ -183,6 +183,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [http.ts](../../tests/suites/platform/hosting/http.ts) — Controla pela entrada e saída padrão a instância local solicitada pelos testes de contrato HTTP em Rust.
       - [index.ts](../../tests/suites/platform/hosting/index.ts) — Cria o estado temporário, aplica migrações, prepara a conta editorial, carrega o acervo quando solicitado e limpa os Workers e seus recursos ao terminar.
       - [local.ts](../../tests/suites/platform/hosting/local.ts) — Valida a origem local permitida para as suítes que podem modificar dados.
+      - [schema.ts](../../tests/suites/platform/hosting/schema.ts) — Aplica os arquivos de migração em ordem pelo binding D1 da fixture e registra cada arquivo no mesmo lote.
     - **probe/**
 
       - [index.ts](../../tests/suites/platform/probe/index.ts) — Valida a origem, lê a configuração opcional de autenticação e traduz o resultado da sonda em um código de saída e JSON sem dados da sessão.

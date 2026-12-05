@@ -3,16 +3,13 @@ import { fixture } from "~/platform/hosting";
 
 type Site = Awaited<ReturnType<typeof fixture>>;
 
-export async function studentSite() {
-  const site = await fixture(0);
+export async function studentSite(catalog = false) {
+  const site = await fixture(0, catalog, true);
   const address = new URL(site.origin);
   address.hostname = "localhost";
 
   try {
-    const db = await site.host.getD1Database("DB", "atlas-backend");
-    await db.prepare("UPDATE student_settings SET access_required=1 WHERE id=1").run();
-    const first = await learner(site);
-    const second = await learner(site);
+    const [first, second] = await Promise.all([learner(site), learner(site)]);
 
     return { origin: address.origin, first, second, close: site.close };
   } catch (error) {

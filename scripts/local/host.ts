@@ -6,16 +6,19 @@ import { localKey } from "../identity";
 import { location } from "./config";
 import { worker } from "./service";
 
-export async function startLocal() {
-  const options = await localOptions();
+export async function startLocal(site = location()) {
+  const options = await localOptions(site);
   const server = new Miniflare(convertV4MiniflareOptions(options));
-  await server.ready;
-
-  return server;
+  try {
+    await server.ready;
+    return server;
+  } catch (error) {
+    await server.dispose();
+    throw error;
+  }
 }
 
-export async function localOptions() {
-  const { state, port } = location();
+export async function localOptions({ state, port } = location()) {
   const [front, back] = await Promise.all([worker("frontend"), worker("backend")]);
   const files = front.value.assets;
   const database = back.value.d1_databases?.[0];
