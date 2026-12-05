@@ -20,6 +20,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/identity/index.ts) — Carrega o cartão de acesso e os controles de conta.
 - [layout.css](../../services/frontend/src/styles/identity/layout.css) — Organiza o cartaz ilustrado e a área de entrada em duas colunas ou em pilha no celular.
+- [controls.css](../../services/frontend/src/styles/identity/controls.css) — Posiciona o controle de visibilidade de senha e adapta o atalho de conta ao cabeçalho móvel.
 - [form.css](../../services/frontend/src/styles/identity/form.css) — Define campos, avisos, foco e animação de entrada dos formulários respeitando a preferência de movimento.
 
 ## [editor/](../../services/frontend/src/styles/editor/)

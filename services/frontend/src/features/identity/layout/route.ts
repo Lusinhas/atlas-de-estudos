@@ -1,5 +1,7 @@
 export const titles: Record<string, string> = {
   entrar: "Entrar no Atlas",
+  recuperar: "Recuperar senha",
+  redefinir: "Redefinir senha",
   cadastro: "Criar conta de estudante",
   conta: "Minha conta",
   verificar: "Verificar e-mail",

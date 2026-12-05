@@ -224,7 +224,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/identity/layout/index.ts) — Expõe o componente de identidade para o navegador e o Worker.
 - [route.ts](../../services/frontend/src/features/identity/layout/route.ts) — Resolve o título e a etapa de conta exibidos na página inicial e nas rotas de identidade.
-- [page.tsx](../../services/frontend/src/features/identity/layout/page.tsx) — Seleciona o formulário de entrada, cadastro, confirmação de e-mail ou conta e o enquadra com o cartaz de estudante.
+- [page.tsx](../../services/frontend/src/features/identity/layout/page.tsx) — Seleciona o formulário de entrada, cadastro, confirmação de e-mail ou recuperação de senha e monta a área ilustrada da conta.
 
 **[features/identity/account/](../../services/frontend/src/features/identity/account/)**
 
@@ -247,11 +247,20 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [scope.ts](../../services/frontend/src/features/identity/session/scope.ts) — Deriva nomes distintos de armazenamento local a partir do identificador opaco do estudante.
 - [navigation.ts](../../services/frontend/src/features/identity/session/navigation.ts) — Mantém filtros de estudo conhecidos no destino pós-login e remove destinos externos e dados privados.
 
+**[features/identity/recovery/](../../services/frontend/src/features/identity/recovery/)**
+
+- [index.ts](../../services/frontend/src/features/identity/recovery/index.ts) — Expõe o pedido de link, a redefinição da senha e a leitura local do fragmento.
+- [request.tsx](../../services/frontend/src/features/identity/recovery/request.tsx) — Envia o e-mail informado e apresenta a mesma confirmação para todos os endereços.
+- [reset.tsx](../../services/frontend/src/features/identity/recovery/reset.tsx) — Confirma uma senha nova com o token recebido e devolve o estudante ao login.
+- [token.ts](../../services/frontend/src/features/identity/recovery/token.ts) — Extrai o token localmente e remove o fragmento do histórico visível assim que o formulário carrega.
+
 **[features/identity/controls/](../../services/frontend/src/features/identity/controls/)**
 
 - [index.ts](../../services/frontend/src/features/identity/controls/index.ts) — Expõe o formulário de confirmação e a janela modal usados pela conta de estudante.
 - [action.tsx](../../services/frontend/src/features/identity/controls/action.tsx) — Controla o envio do formulário, evita submissões simultâneas e anuncia erros de confirmação.
 - [dialog.tsx](../../services/frontend/src/features/identity/controls/dialog.tsx) — Abre uma janela modal nativa e devolve o foco ao controle de origem ao fechar.
+
+- [secret.tsx](../../services/frontend/src/features/identity/controls/secret.tsx) — Permite revelar e ocultar a senha informada com um botão associado ao campo.
 
 **[features/identity/factors/](../../services/frontend/src/features/identity/factors/)**
 

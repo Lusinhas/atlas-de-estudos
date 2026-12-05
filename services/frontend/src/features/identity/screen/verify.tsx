@@ -1,19 +1,12 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Action } from "~/features/identity/controls";
+import { useFragment } from "~/features/identity/recovery/token";
 import { submit } from "~/features/identity/session";
 import { Email } from "./register";
 
 export function Verify() {
-  const [token, setToken] = useState("");
+  const [token, clear] = useFragment();
   const [notice, notify] = useState("");
-
-  useEffect(() => {
-    const fragment = location.hash.slice(1);
-    if (fragment) {
-      setToken(fragment);
-      history.replaceState(history.state, "", location.pathname + location.search);
-    }
-  }, []);
 
   return (
     <section className="panel">
@@ -24,7 +17,7 @@ export function Verify() {
           label="Verificar e-mail"
           perform={async () => {
             await submit("verify", { token });
-            setToken("");
+            clear();
             notify("E-mail verificado. Você já pode entrar.");
           }}
         />

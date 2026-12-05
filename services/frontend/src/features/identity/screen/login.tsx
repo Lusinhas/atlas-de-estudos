@@ -30,6 +30,9 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
         }}
       >
         <Credentials />
+        <a className="forgot-password" href="/?conta=recuperar">
+          Esqueci minha senha
+        </a>
       </Action>
       {state.registrationOpen && (
         <a href={state.accessRequired ? "/?conta=cadastro" : "/cadastro"}>

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Action } from "~/features/identity/controls";
+import { Action, Secret } from "~/features/identity/controls";
 import { type StudentSession, submit } from "~/features/identity/session";
 
 export function Email() {
@@ -15,16 +15,7 @@ export function Credentials({ creating = false }: { creating?: boolean }) {
   return (
     <>
       <Email />
-      <label>
-        Senha
-        <input
-          name="password"
-          type="password"
-          required
-          autoComplete={creating ? "new-password" : "current-password"}
-          minLength={creating ? 12 : undefined}
-        />
-      </label>
+      <Secret label="Senha" creating={creating} />
     </>
   );
 }
