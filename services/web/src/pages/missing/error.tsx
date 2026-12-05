@@ -44,7 +44,9 @@ export function Problem() {
   const unavailable = status === undefined || status >= 500;
   const title = missing
     ? "Conteúdo não encontrado"
-    : unavailable ? "O acervo está indisponível" : "Não foi possível abrir a página";
+    : unavailable
+      ? "O acervo está indisponível"
+      : "Não foi possível abrir a página";
   const description = missing
     ? "Confira o endereço ou encontre o conteúdo pela busca."
     : unavailable

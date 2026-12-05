@@ -16,7 +16,7 @@ export async function fetchService(
   const response = await binding.fetch(url, { ...options, redirect: "manual" });
 
   if (rejectRedirect && redirectStatuses.has(response.status)) {
-    await response.body?.cancel();
+    void response.body?.cancel().catch(() => {});
     throw new TypeError("A API retornou um redirecionamento.");
   }
 
