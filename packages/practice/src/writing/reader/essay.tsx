@@ -24,7 +24,7 @@ export function EssayPage({ essay }: { essay: Essay }) {
         ))}
         <Outside href={essay.sourceUrl}>Abrir proposta original</Outside>
       </section>
-      <Draft id={essay.id} title={essay.title} />
+      <Draft id={essay.slug ?? essay.id} title={essay.title} />
     </Frame>
   );
 }

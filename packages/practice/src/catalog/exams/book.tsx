@@ -43,11 +43,7 @@ export function Book({
         {questions.items.map((q) => (
           <Row
             key={q.id}
-            href={
-              "/questoes/" +
-              q.id +
-              (q.exam?.id !== exam.id ? `?caderno=${encodeURIComponent(exam.id)}` : "")
-            }
+            href={`/questoes/${q.id}?${new URLSearchParams({ caderno: exam.id })}`}
             items={[
               q.subject?.name,
               caption(q.kind),

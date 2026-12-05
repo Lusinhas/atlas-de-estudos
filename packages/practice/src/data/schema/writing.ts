@@ -2,6 +2,7 @@ import type { Block, Label } from "./catalog";
 
 export interface Essay {
   id: string;
+  slug?: string;
   title: string;
   year: number;
   institution: Label;

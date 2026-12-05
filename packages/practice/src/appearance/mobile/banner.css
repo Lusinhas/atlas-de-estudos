@@ -14,16 +14,16 @@
     margin-bottom: 22px;
   }
   .pr-banner > div {
-    padding: 22px 21px;
+    padding: 21px;
   }
-  .pr-banner:not(.compact):has(figure) > div {
+  .pr-banner:has(+ .pr-tabs) > div {
     min-height: 218px;
   }
   .practice .pr-banner h1 {
     font-size: 43.2px;
   }
   .practice .pr-banner.compact h1 {
-    font-size: 30px;
+    font-size: 32px;
   }
   .pr-banner figure {
     width: 100%;
@@ -32,7 +32,7 @@
     border-top: 2px solid #476298;
   }
   .pr-banner figure img {
-    height: 96px;
+    height: 106px;
   }
   .pr-tabs {
     gap: 6px;

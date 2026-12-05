@@ -21,7 +21,7 @@ export function Draft({ id, title }: { id: string; title: string }) {
 
   useEffect(() => {
     let active = true;
-    getDraft(id)
+    getDraft(id, location.pathname)
       .then((value) => {
         if (active) {
           set(value);
