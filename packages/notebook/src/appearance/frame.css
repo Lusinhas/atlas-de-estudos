@@ -1,0 +1,85 @@
+.notebook {
+  display: grid;
+  gap: 32px;
+  align-content: start;
+}
+.notebook h2,
+.notebook h3 {
+  margin: 0;
+}
+.notebook .nb-breadcrumb {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 14px;
+}
+.nb-breadcrumb a {
+  font-weight: 650;
+  color: #244ca6;
+}
+.notebook .hero {
+  margin: 0;
+}
+.nb-breadcrumb + .hero {
+  margin-top: -12px;
+}
+.nb-tools {
+  align-items: center;
+}
+.nb-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #becfee;
+}
+.nb-section h2,
+.nb-downloads h2 {
+  font-size: clamp(26px, 3vw, 36px);
+}
+.nb-section span {
+  font-size: 14px;
+}
+.nb-columns {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.nb-downloads {
+  align-items: start;
+}
+.nb-downloads h2 {
+  border-bottom: 1px solid #d5dff0;
+  margin-bottom: 14px;
+  padding-bottom: 9px;
+}
+.nb-spaced,
+.nb-records {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+}
+.nb-records {
+  justify-items: stretch;
+}
+.notebook .panel {
+  min-width: 0;
+}
+.nb-state,
+.notebook .nb-state h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.notebook .nb-state h3 {
+  font:
+    650 14px / 1.4 Inter,
+    sans-serif;
+}
+.nb-state span {
+  border-left: 1px solid #bacbe8;
+  padding-left: 8px;
+}

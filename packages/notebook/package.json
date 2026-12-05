@@ -1,0 +1,21 @@
+{
+  "name": "@atlas/notebook",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts",
+    "./storage": "./src/local/index.ts",
+    "./style.css": "./src/appearance/style.css"
+  },
+  "scripts": {
+    "test": "bun test tests",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@atlas/view": "workspace:*",
+    "react": "^19.2.0"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "^6.2.9"
+  }
+}

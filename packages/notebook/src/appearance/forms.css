@@ -1,0 +1,100 @@
+.notebook form,
+.notebook label {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+}
+.notebook form {
+  gap: 14px;
+}
+.notebook label {
+  font-size: 14px;
+  font-weight: 650;
+}
+.notebook :is(input, select, textarea):not([type="radio"]) {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #9eb7e2;
+  border-radius: 7px;
+  color: #1d3557;
+  background: white;
+  font: inherit;
+  font-weight: 400;
+}
+.notebook textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+.notebook .button {
+  width: fit-content;
+  justify-self: start;
+}
+.notebook .nb-downloads .button {
+  margin-top: 14px;
+}
+.nb-fold {
+  border: 1px solid #bdd0ed;
+  border-radius: 9px;
+  overflow: hidden;
+  background: white;
+}
+.nb-fold summary {
+  padding: 16px;
+  font-weight: 650;
+  background: #e0ebfd;
+  cursor: pointer;
+}
+.nb-fold > :not(summary) {
+  margin: 16px;
+}
+.nb-phrase,
+.nb-multiline {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.nb-counts {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.nb-counts dd {
+  font-weight: 700;
+  margin: 0;
+}
+.notebook .nb-breadcrumb a {
+  text-decoration: none;
+}
+.notebook .hero-image img {
+  box-sizing: border-box;
+  padding: 10px;
+}
+@media (max-width: 680px) {
+  .notebook .nb-tools {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px;
+    justify-items: start;
+  }
+  .nb-tools a:first-child {
+    grid-column: 1 / -1;
+  }
+  .notebook .nb-tools a {
+    padding-inline: 10px;
+    font-size: 14px;
+  }
+  .notebook .nb-state {
+    display: grid;
+    justify-items: start;
+    gap: 4px;
+  }
+  .notebook .nb-section:has(.nb-state) {
+    display: grid;
+    gap: 12px;
+  }
+}
+@media (max-width: 350px) {
+  .notebook .nb-tools {
+    grid-template-columns: 1fr;
+  }
+}
