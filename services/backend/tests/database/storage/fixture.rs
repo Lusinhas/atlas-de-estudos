@@ -37,8 +37,15 @@ pub fn catalog() -> Result<Connection> {
     )?;
 
     let metadata = serde_json::json!({
-        "transcription": { "status": "verified" },
-        "occurrences": [{"examSourceKey":"variant", "number":7, "code":"07", "answer":"D"}]
+        "transcription": {"status": "verified"},
+        "occurrences": [
+            {
+                "examSourceKey": "variant",
+                "number": 7,
+                "code": "07",
+                "answer": "D"
+            }
+        ]
     });
 
     db.execute(

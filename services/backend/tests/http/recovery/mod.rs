@@ -27,24 +27,24 @@ fn resets_password_once_revokes_every_session_and_preserves_mfa() {
     reject(&site, &reset.active);
     assert_eq!(
         json_body(site.write("POST", OPTIONS, &[], json!({"token": reset.active}))),
-        json!({"method":"totp"}),
+        json!({"method": "totp"}),
     );
-    let wrong = site.write(
-        "POST",
-        COMPLETE,
-        &[],
-        json!({"token":reset.active,"password":"temporary password","code":"abcdef"}),
-    );
+    let wrong_password = json!({
+        "token": reset.active,
+        "password": "temporary password",
+        "code": "abcdef"
+    });
+    let wrong = site.write("POST", COMPLETE, &[], wrong_password);
     assert_invalid(wrong);
     assert_eq!(session::view(&site, &full)["authenticated"], true);
 
     let code = totp(&reset.totp_secret);
-    let weak = site.write(
-        "POST",
-        COMPLETE,
-        &[],
-        json!({"token":reset.active,"password":user.email,"code":code}),
-    );
+    let weak_password = json!({
+        "token": reset.active,
+        "password": user.email,
+        "code": code
+    });
+    let weak = site.write("POST", COMPLETE, &[], weak_password);
     assert_eq!(weak.status(), 400);
     assert_eq!(json_body(weak)["error"]["code"], "PASSWORD_POLICY");
     let winner = race::replace(&site, &reset.active, &reset.sibling, &code);
@@ -58,7 +58,7 @@ fn resets_password_once_revokes_every_session_and_preserves_mfa() {
         "POST",
         "/api/student/mfa/login/totp",
         &[("cookie", &fresh)],
-        json!({"code":code}),
+        json!({"code": code}),
     );
     assert_eq!(replay.status(), 401);
     assert_eq!(session::view(&site, &fresh)["pendingMfa"], true);
@@ -66,16 +66,12 @@ fn resets_password_once_revokes_every_session_and_preserves_mfa() {
 }
 
 fn totp(secret: &str) -> String {
+    let now = SystemTime::now().duration_since(UNIX_EPOCH).unwrap();
     Builder::new()
         .with_secret(Secret::from(hex::decode(secret).unwrap()))
         .build()
         .unwrap()
-        .generate(
-            SystemTime::now()
-                .duration_since(UNIX_EPOCH)
-                .unwrap()
-                .as_secs(),
-        )
+        .generate(now.as_secs())
         .to_string()
 }
 
@@ -95,5 +91,8 @@ fn assert_invalid(response: ureq::http::Response<ureq::Body>) {
 }
 
 fn payload(token: &str, password: &str) -> Value {
-    json!({"token":token,"password":password})
+    json!({
+        "token": token,
+        "password": password
+    })
 }

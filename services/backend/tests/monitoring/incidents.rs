@@ -13,7 +13,11 @@ fn unexpected_api_errors_only_include_the_server_identifier_category_and_status(
         let event = Incident::api(status, &id).unwrap();
         assert_eq!(
             to_value(event).unwrap(),
-            json!({ "category": "api", "status": status, "requestId": id.as_str() })
+            json!({
+                "category": "api",
+                "status": status,
+                "requestId": id.as_str()
+            })
         );
     }
 }
@@ -22,7 +26,10 @@ fn unexpected_api_errors_only_include_the_server_identifier_category_and_status(
 fn maintenance_errors_contain_only_the_fixed_category_and_status() {
     assert_eq!(
         to_value(Incident::maintenance()).unwrap(),
-        json!({ "category": "maintenance", "status": 500 })
+        json!({
+            "category": "maintenance",
+            "status": 500
+        })
     );
 }
 

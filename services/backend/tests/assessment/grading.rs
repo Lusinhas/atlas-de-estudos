@@ -7,9 +7,22 @@ fn form() -> Value {
         "lessonId": "lesson",
         "version": "v1",
         "items": [
-            { "id": "1", "choices": ["a", "b"], "answer": "A", "explanation": "one" },
-            { "id": "2", "choices": ["a", "b"], "answer": "B" },
-            { "id": "3", "choices": ["a", "b"], "answer": "A" }
+            {
+                "id": "1",
+                "choices": ["a", "b"],
+                "answer": "A",
+                "explanation": "one"
+            },
+            {
+                "id": "2",
+                "choices": ["a", "b"],
+                "answer": "B"
+            },
+            {
+                "id": "3",
+                "choices": ["a", "b"],
+                "answer": "A"
+            }
         ]
     })
 }
@@ -18,10 +31,18 @@ fn submission(choices: [&str; 3]) -> Value {
     let answers = ["3", "2", "1"]
         .iter()
         .zip(choices)
-        .map(|(id, choice)| json!({ "id": id, "choice": choice }))
+        .map(|(id, choice)| {
+            json!({
+                "id": id,
+                "choice": choice
+            })
+        })
         .collect::<Vec<_>>();
 
-    json!({ "version": "v1", "answers": answers })
+    json!({
+        "version": "v1",
+        "answers": answers
+    })
 }
 
 #[test]

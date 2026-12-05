@@ -4,16 +4,48 @@ use serde_json::json;
 #[test]
 fn grading_preserves_order_and_excludes_changed_material() {
     let answers = [
-        json!({ "id": "third", "revision": "r1", "choice": "B" }),
-        json!({ "id": "second", "revision": "old", "choice": "C" }),
-        json!({ "id": "first", "revision": "r2", "choice": null }),
-        json!({ "id": "last", "revision": "r3", "choice": "A" }),
+        json!({
+            "id": "third",
+            "revision": "r1",
+            "choice": "B"
+        }),
+        json!({
+            "id": "second",
+            "revision": "old",
+            "choice": "C"
+        }),
+        json!({
+            "id": "first",
+            "revision": "r2",
+            "choice": null
+        }),
+        json!({
+            "id": "last",
+            "revision": "r3",
+            "choice": "A"
+        }),
     ];
     let records = [
-        json!({ "id": "first", "revision": "r2", "answer": "A" }),
-        json!({ "id": "second", "revision": "new", "answer": "C" }),
-        json!({ "id": "third", "revision": "r1", "answer": "B" }),
-        json!({ "id": "last", "revision": "r3", "answer": "D" }),
+        json!({
+            "id": "first",
+            "revision": "r2",
+            "answer": "A"
+        }),
+        json!({
+            "id": "second",
+            "revision": "new",
+            "answer": "C"
+        }),
+        json!({
+            "id": "third",
+            "revision": "r1",
+            "answer": "B"
+        }),
+        json!({
+            "id": "last",
+            "revision": "r3",
+            "answer": "D"
+        }),
     ];
     let report = score(&answers, &records);
 
@@ -37,6 +69,11 @@ fn json_projection_omits_internal_columns_and_restores_nested_data() {
 
     assert_eq!(
         decode(row),
-        json!({"id":"p", "choices":[1, 2], "reviewed":true, "cover":null})
+        json!({
+            "id": "p",
+            "choices": [1, 2],
+            "reviewed": true,
+            "cover": null
+        })
     );
 }

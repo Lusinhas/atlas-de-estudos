@@ -38,8 +38,10 @@ pub(super) async fn list(State(env): State<Env>, req: Request) -> Result<Respons
     Ok(reply(
         200,
         json!({
-            "items":items.into_iter().map(student).collect::<Vec<_>>(),
-            "total":count["total"],"page":page_no,"pageSize":size
+            "items": items.into_iter().map(student).collect::<Vec<_>>(),
+            "total": count["total"],
+            "page": page_no,
+            "pageSize": size
         }),
     ))
 }

@@ -37,8 +37,12 @@ pub(super) async fn assertion(
     run(
         Ceremony::VerifyAssertion,
         json!({
-            "student": student, "rp": origin.rp, "origin": origin.value,
-            "challenge": challenge, "credential": credential, "stored": stored,
+            "student": student,
+            "rp": origin.rp,
+            "origin": origin.value,
+            "challenge": challenge,
+            "credential": credential,
+            "stored": stored,
         }),
     )
     .await?
@@ -50,7 +54,8 @@ pub(super) async fn options(origin: &Origin, credentials: Value) -> Result<Value
     run(
         Ceremony::GetOptions,
         json!({
-            "rp": origin.rp, "credentials": credentials,
+            "rp": origin.rp,
+            "credentials": credentials,
         }),
     )
     .await

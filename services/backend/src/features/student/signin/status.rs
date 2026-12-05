@@ -46,7 +46,11 @@ pub(in crate::features::student) async fn status(
     };
 
     let methods = factors::methods(&db, &user.id).await?;
-    let info = json!({"id":user.id,"email":user.email,"role":user.role});
+    let info = json!({
+        "id": user.id,
+        "email": user.email,
+        "role": user.role
+    });
     Ok(reply(200, view(policy, Some(&info), &user.level, &methods)))
 }
 

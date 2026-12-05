@@ -89,10 +89,12 @@ fn catalog_pages(site: &Site) {
     }
 
     let library = json_body(site.get("/api/essay-library", &[]));
-    assert_eq!(
-        library["counts"],
-        json!({"models": 1, "prompts": 1, "repertoires": 1})
-    );
+    let counts = json!({
+        "models": 1,
+        "prompts": 1,
+        "repertoires": 1
+    });
+    assert_eq!(library["counts"], counts);
     assert_eq!(library["recentModels"][0]["id"], "trajeto");
     assert_eq!(library["recentRepertoires"][0]["id"], "mapas");
 }

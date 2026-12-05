@@ -21,7 +21,11 @@ pub(super) fn replace(site: &Site, active: &str, sibling: &str, code: &str) -> S
                         "POST",
                         COMPLETE,
                         &[],
-                        json!({"token":token,"password":password,"code":code}),
+                        json!({
+                            "token": token,
+                            "password": password,
+                            "code": code
+                        }),
                     )
                 })
             })
@@ -39,7 +43,7 @@ pub(super) fn replace(site: &Site, active: &str, sibling: &str, code: &str) -> S
         assert!(reply.headers().get("set-cookie").is_none());
 
         if reply.status() == 200 {
-            assert_eq!(json_body(reply), json!({"ok":true}));
+            assert_eq!(json_body(reply), json!({"ok": true}));
             accepted.push(password);
         } else {
             assert_eq!(reply.status(), 400);

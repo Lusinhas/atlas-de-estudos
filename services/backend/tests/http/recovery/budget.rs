@@ -15,7 +15,9 @@ fn malformed_proofs_do_not_consume_the_shared_factor_budget() {
             COMPLETE,
             &[],
             json!({
-                "token":reset.active,"password":"another valid password","code":"abcdef"
+                "token": reset.active,
+                "password": "another valid password",
+                "code": "abcdef"
             }),
         );
         assert_invalid(malformed);
@@ -26,8 +28,9 @@ fn malformed_proofs_do_not_consume_the_shared_factor_budget() {
         COMPLETE,
         &[],
         json!({
-            "token":reset.active,"password":"another valid password",
-            "code":totp(&reset.totp_secret)
+            "token": reset.active,
+            "password": "another valid password",
+            "code": totp(&reset.totp_secret)
         }),
     );
     assert_eq!(done.status(), 200);
@@ -46,15 +49,15 @@ fn unconfigured_sender_disables_recovery_before_account_or_token_validation() {
     for (path, body) in [
         (
             "/api/student/password/reset/request",
-            json!({"email":user.email}),
+            json!({"email": user.email}),
         ),
         (
             "/api/student/password/reset/request",
-            json!({"email":"unknown@example.test"}),
+            json!({"email": "unknown@example.test"}),
         ),
         ("/api/student/password/reset/request", json!(null)),
-        (OPTIONS, json!({"token":reset.active})),
-        (COMPLETE, json!({"token":reset.active})),
+        (OPTIONS, json!({"token": reset.active})),
+        (COMPLETE, json!({"token": reset.active})),
     ] {
         let response = site.write("POST", path, &[], body);
         assert_eq!(response.status(), 503);
