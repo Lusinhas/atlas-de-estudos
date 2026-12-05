@@ -30,16 +30,16 @@
     justify-content: space-between;
     column-gap: 6px;
   }
-  .mast-row .brand {
-    flex: none;
-    white-space: nowrap;
-  }
   .mast-row .global-search {
     flex: 1 0 100%;
     order: 1;
   }
   .brand {
     gap: 6px;
+  }
+  .mast-row .brand {
+    flex: none;
+    white-space: nowrap;
   }
   .brand img {
     width: 35px;
