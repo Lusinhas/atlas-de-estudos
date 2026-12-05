@@ -3,6 +3,7 @@ import type { Profile } from "~/features/notebook/database";
 import { Confirm } from "~/features/notebook/shared/confirm";
 import type { RemoteState } from "~/features/vault";
 import { remove } from "~/features/vault/account/manage";
+import { Icon } from "~/ui/elements";
 import { DeviceCard } from "./card";
 import { detach, disconnect, erase } from "./choices";
 
@@ -60,7 +61,10 @@ export function Manage({ local, remote, execute, busy, message }: Props) {
       </button>
       {open && <p className="nb-phrase">{local.vault?.phrase}</p>}
       <details className="nb-fold">
-        <summary>Gerenciar vínculo e cofre</summary>
+        <summary>
+          Gerenciar vínculo e cofre
+          <Icon name="down" size={16} />
+        </summary>
         <div className="actions">
           {[disconnect, erase].map((request) => (
             <button

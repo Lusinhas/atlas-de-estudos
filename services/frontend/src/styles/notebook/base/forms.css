@@ -41,20 +41,36 @@
   margin-top: 1rem;
 }
 .nb-fold {
-  border: 1px solid #bdd0ed;
-  border-radius: 9px;
+  border: 1px solid #b5c7de;
+  border-radius: 13px;
+  box-shadow: 0 2px #c5d4e9;
   overflow: hidden;
-  background: white;
+  background: #f8fbff;
 }
 .nb-fold summary {
   padding: 0.82rem 1.05rem;
-  line-height: 1.65;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 54px;
+  line-height: normal;
   font-weight: 740;
   background: #e0ebfd;
   cursor: pointer;
 }
+.nb-fold summary svg {
+  flex: none;
+}
+.nb-fold[open] > summary {
+  border-bottom: 1px solid #9db1d1;
+  background: #cbdfff;
+}
+.nb-fold[open] > summary svg {
+  transform: rotate(180deg);
+}
 .nb-fold > :not(summary) {
-  margin: 16px;
+  margin: 1rem 1.1rem;
 }
 .nb-phrase,
 .nb-multiline {

@@ -71,7 +71,10 @@ export function Sync() {
         <Notice text={task.message || local.error} />
       </section>
       <details className="nb-fold">
-        <summary>Como a sincronização protege meu caderno?</summary>
+        <summary>
+          Como a sincronização protege meu caderno?
+          <Icon name="down" size={16} />
+        </summary>
         <p>
           Seu navegador cifra o conteúdo antes do envio. A frase permite conectar outro
           aparelho ao mesmo cofre. Guarde-a em um lugar privado.
