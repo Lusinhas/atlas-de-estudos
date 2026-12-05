@@ -16,10 +16,12 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
     `);
     await page.goto(archive.href);
 
-    const empty = page.getByRole("region", { name: "Instituições", exact: true });
-    await expect(empty).toContainText("Nenhuma banca no acervo");
-    await expect(empty.getByRole("navigation")).toHaveCount(0);
-    const none = await panelLayout(empty);
+    const panel = page
+      .locator("form")
+      .getByRole("group", { name: "Instituição", exact: true });
+    await expect(panel).toContainText("Nenhuma banca no acervo");
+    await expect(panel.getByRole("link")).toHaveCount(0);
+    const none = await panelLayout(panel);
     const clear = page.getByRole("link", { name: "Limpar filtros" });
     await expect(clear).toBeHidden();
     await page.getByRole("searchbox", { name: "Pesquisar" }).fill("Fuvest");
@@ -31,12 +33,14 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
     archive.search = "anos=2025&busca=vestibular&pagina=2";
     await page.goto(archive.href);
 
-    const panel = page.getByRole("region", { name: "Escolha uma instituição" });
     const choices = panel.getByRole("link");
-    await expect(panel).toContainText("1 banca no acervo");
-    await expect(choices).toHaveCount(1);
+    await expect(panel).toContainText("1 banca");
+    await expect(choices).toHaveCount(2);
+    const all = panel.getByRole("link", { name: "Todas", exact: true });
+    await expect(all).toHaveAttribute("aria-current", "true");
     const single = await panelLayout(panel);
-    expect(none.width).toBeLessThan(single.width);
+    expect(single.rows).toBe(1);
+    expect(single.usedWidth).toBeLessThan(single.width / 2);
     expect(single.width).toBeLessThan(single.viewport);
 
     const local = panel.getByRole("link", { name: "BL", exact: true });
@@ -49,7 +53,8 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
       busca: "vestibular",
       instituicoes: "local",
     });
-    await local.click();
+    await all.click();
+    await expect(all).toHaveAttribute("aria-current", "true");
     await expect(local).not.toHaveAttribute("aria-current", "true");
     expect(new URL(page.url()).search).toBe("?anos=2025&busca=vestibular");
 
@@ -65,14 +70,11 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
     ];
     await db.batch(names.map((name, index) => insert.bind(`banca-${index}`, name)));
     await page.reload();
-    await expect(panel).toContainText("8 bancas no acervo");
-    await expect(choices).toHaveCount(8);
+    await expect(panel).toContainText("8 bancas");
+    await expect(choices).toHaveCount(9);
     await expect(panel.getByRole("link", { name: longName })).toBeVisible();
     const many = await panelLayout(panel);
-    expect(many.width).toBeGreaterThanOrEqual(single.width);
-    if (single.viewport >= 801) {
-      expect(single.width).toBeLessThan(many.width / 2);
-    }
+    expect(many.usedWidth).toBeGreaterThan(single.usedWidth);
     expect(many.rows).toBeGreaterThan(1);
     expect(many.height).toBeGreaterThan(single.height);
     expect(many.contained && single.contained).toBe(true);

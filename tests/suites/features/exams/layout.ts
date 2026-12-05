@@ -5,24 +5,29 @@ export async function panelLayout(panel: Locator) {
   const { overflow } = await viewport(panel.page(), { top: 0 });
   const measurements = await panel.evaluate((region) => {
     const bounds = region.getBoundingClientRect();
-    const links = [...region.querySelectorAll("nav a")];
+    const links = [...region.querySelectorAll("a")];
 
     return {
       width: bounds.width,
       viewport: window.innerWidth,
+      usedWidth: links.reduce(
+        (sum, link) => sum + link.getBoundingClientRect().width,
+        0,
+      ),
       height: bounds.height,
       rows: new Set(links.map((link) => link.getBoundingClientRect().top)).size,
       contained: links.every((link) => {
         const box = link.getBoundingClientRect();
-        const label = link.querySelector("span");
+        const range = document.createRange();
+        range.selectNodeContents(link);
+        const label = range.getBoundingClientRect();
         return (
           box.left >= bounds.left &&
           box.right <= bounds.right &&
           box.top >= bounds.top &&
           box.bottom <= bounds.bottom &&
-          label &&
-          label.scrollWidth <= label.clientWidth + 1 &&
-          label.scrollHeight <= label.clientHeight + 1 &&
+          label.left >= box.left &&
+          label.right <= box.right &&
           link.scrollWidth <= link.clientWidth + 1 &&
           box.height >= 44
         );

@@ -36,32 +36,34 @@ export function Exams({
           Explorar simulados <Icon name="arrow" size={17} />
         </a>
       </Banner>
-      <Institutions url={url} items={boards.items} />
-      <form action="/provas" className="pr-form pr-fields" data-catalog-filter>
-        {selected && <input type="hidden" name="instituicoes" value={selected} />}
-        <Field
-          name="busca"
-          label="Pesquisar"
-          initial={url.searchParams.get("busca")}
-          placeholder="Título, edição ou caderno"
-        />
-        <Field
-          label="Ano"
-          name="anos"
-          placeholder="Todos os anos"
-          initial={url.searchParams.get("anos")}
-        />
-        <div className="pr-actions">
-          <button type="submit" className="pr-button primary">
-            Procurar provas
-          </button>
-          <a
-            href="/provas"
-            className="pr-button"
-            data-clear={url.search ? "active" : "empty"}
-          >
-            Limpar filtros
-          </a>
+      <form action="/provas" className="pr-form pr-archive" data-catalog-filter>
+        <Institutions url={url} items={boards.items} />
+        <div className="pr-fields">
+          {selected && <input type="hidden" name="instituicoes" value={selected} />}
+          <Field
+            name="busca"
+            label="Pesquisar"
+            initial={url.searchParams.get("busca")}
+            placeholder="Título, edição ou caderno"
+          />
+          <Field
+            label="Ano"
+            name="anos"
+            placeholder="Todos os anos"
+            initial={url.searchParams.get("anos")}
+          />
+          <div className="pr-actions">
+            <button type="submit" className="pr-button primary">
+              Procurar provas
+            </button>
+            <a
+              href="/provas"
+              className="pr-button"
+              data-clear={url.search ? "active" : "empty"}
+            >
+              Limpar filtros
+            </a>
+          </div>
         </div>
       </form>
       <SectionTitle>{formatCount(listing.total)} cadernos</SectionTitle>

@@ -20,8 +20,7 @@
   margin: 0;
 }
 .pr-card,
-.pr-form,
-.pr-boards {
+.pr-form {
   background: white;
   border: 1px solid var(--pr-line);
   border-radius: 13px;

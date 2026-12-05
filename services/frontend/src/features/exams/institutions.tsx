@@ -1,14 +1,13 @@
 import type { Institution } from "~/features/practice/transport";
-import { Icon } from "~/ui/elements";
 
-function institutionURL(url: URL, slug: string) {
+function institutionURL(url: URL, slug?: string) {
   const query = new URLSearchParams(url.search);
   query.delete("pagina");
 
-  if (query.get("instituicoes") === slug) {
-    query.delete("instituicoes");
-  } else {
+  if (slug && query.get("instituicoes") !== slug) {
     query.set("instituicoes", slug);
+  } else {
+    query.delete("instituicoes");
   }
 
   return query.size ? `/provas?${query}` : "/provas";
@@ -16,42 +15,37 @@ function institutionURL(url: URL, slug: string) {
 
 export function Institutions({ url, items }: { url: URL; items: Institution[] }) {
   const selected = url.searchParams.get("instituicoes");
-  const count = items.length;
 
   return (
-    <section className="pr-boards" aria-labelledby="titulo-instituicoes">
-      <div>
-        <i>
-          <Icon name="exam" size={20} />
-        </i>
-        <div>
-          <h2 id="titulo-instituicoes">
-            {count ? "Escolha uma instituição" : "Instituições"}
-          </h2>
-          <p>
-            {count
-              ? `${count} ${count === 1 ? "banca" : "bancas"} no acervo`
-              : "Nenhuma banca no acervo"}
-          </p>
+    <fieldset className="pr-institution-group" aria-labelledby="instituicao-provas">
+      <div className="pr-institutions">
+        <div className="pr-institution-label">
+          <span id="instituicao-provas">Instituição</span>
+          {items.length > 0 && (
+            <span>
+              {items.length} {items.length === 1 ? "banca" : "bancas"}
+            </span>
+          )}
         </div>
-      </div>
-      {count > 0 && (
-        <nav aria-labelledby="titulo-instituicoes">
-          {items.map((item) => (
-            <a
-              className="pr-button"
-              key={item.slug}
-              aria-current={selected === item.slug ? "true" : undefined}
-              href={institutionURL(url, item.slug)}
-            >
-              <span>{item.shortName || item.slug}</span>
-              <i aria-hidden="true">
-                {selected === item.slug && <Icon name="check" size={12} />}
-              </i>
+        {items.length ? (
+          <div className="pr-institution-options">
+            <a href={institutionURL(url)} aria-current={!selected ? "true" : undefined}>
+              Todas
             </a>
-          ))}
-        </nav>
-      )}
-    </section>
+            {items.map((item) => (
+              <a
+                href={institutionURL(url, item.slug)}
+                key={item.slug}
+                aria-current={selected === item.slug ? "true" : undefined}
+              >
+                {item.shortName || item.slug}
+              </a>
+            ))}
+          </div>
+        ) : (
+          <span className="pr-institution-empty">Nenhuma banca no acervo</span>
+        )}
+      </div>
+    </fieldset>
   );
 }
