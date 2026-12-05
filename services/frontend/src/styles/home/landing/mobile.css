@@ -24,10 +24,12 @@
   .welcome .actions {
     margin-top: 1.2rem;
   }
-  .poster {
+  .poster-mount {
     width: min(92%, 390px);
-    padding: 9px;
     align-self: center;
+  }
+  .poster {
+    padding: 9px;
   }
   .poster > div {
     aspect-ratio: 1.72;

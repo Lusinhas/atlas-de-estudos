@@ -1,3 +1,6 @@
+.poster-mount {
+  transform: rotate(2.4deg);
+}
 .poster {
   position: relative;
   width: 100%;
@@ -8,7 +11,6 @@
   box-shadow:
     4px 5px #c6d7ee,
     5px 6px #9cb5d5;
-  transform: rotate(2.4deg);
 }
 .poster > div {
   width: 100%;

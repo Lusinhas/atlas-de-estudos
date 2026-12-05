@@ -22,17 +22,19 @@ export function Notebook() {
           Conhecer o caderno <Icon name="arrow" size={19} />
         </ButtonLink>
       </div>
-      <div className="note-sheet">
-        <h3>No seu caderno</h3>
-        {items.map(([icon, name, text]) => (
-          <div key={icon}>
-            <Icon name={icon} size={29} />
-            <span>
-              <strong>{name}</strong>
-              <small>{text}</small>
-            </span>
-          </div>
-        ))}
+      <div className="note-mount">
+        <div className="note-sheet">
+          <h3>No seu caderno</h3>
+          {items.map(([icon, name, text]) => (
+            <div key={icon}>
+              <Icon name={icon} size={29} />
+              <span>
+                <strong>{name}</strong>
+                <small>{text}</small>
+              </span>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

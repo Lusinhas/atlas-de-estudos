@@ -26,14 +26,16 @@ export function Welcome({ guest = false }: { guest?: boolean }) {
             </ButtonLink>
           </div>
         </div>
-        <div className="poster">
-          <div>
-            <img
-              fetchPriority="high"
-              decoding="async"
-              src="/art/sections/student.png"
-              alt=""
-            />
+        <div className="poster-mount">
+          <div className="poster">
+            <div>
+              <img
+                fetchPriority="high"
+                decoding="async"
+                src="/art/sections/student.png"
+                alt=""
+              />
+            </div>
           </div>
         </div>
       </div>

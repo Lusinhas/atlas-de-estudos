@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, type Locator, test } from "@playwright/test";
 
 import { closeBrowser, fixture } from "~/platform/hosting";
 
@@ -64,3 +64,50 @@ test("o visitante conhece o Atlas e escolhe quando entrar", async ({ page }) => 
     await closeBrowser(page, site);
   }
 });
+
+test("o cartaz e a ficha do Início respondem ao mouse e preservam o ícone alinhado", async ({
+  page,
+  hasTouch,
+}) => {
+  await page.goto("/");
+  const icon = page.locator(".note-icon");
+  const pieces = [page.locator(".poster"), page.locator(".note-sheet")];
+
+  for (const reducedMotion of ["no-preference", "reduce"] as const) {
+    await page.emulateMedia({ reducedMotion });
+    for (const piece of pieces) {
+      const rest = await settledTransform(piece);
+      if (hasTouch) {
+        await piece.tap();
+      } else {
+        await piece.hover();
+      }
+
+      const active = await settledTransform(piece);
+      if (hasTouch || reducedMotion === "reduce") {
+        expect(active).toBe(rest);
+      } else {
+        expect(active).not.toBe(rest);
+      }
+
+      await expect(icon).toHaveCSS("transform", "none");
+      await page.mouse.move(0, 0);
+      expect(await settledTransform(piece)).toBe(rest);
+    }
+
+    if (hasTouch) {
+      await icon.tap();
+    } else {
+      await icon.hover();
+    }
+    expect(await settledTransform(icon)).toBe("none");
+  }
+});
+
+function settledTransform(piece: Locator) {
+  return piece.evaluate(async (element) => {
+    await Promise.all(element.getAnimations().map((animation) => animation.finished));
+
+    return getComputedStyle(element).transform;
+  });
+}
