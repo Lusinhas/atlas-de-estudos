@@ -5,7 +5,7 @@ export async function panelLayout(panel: Locator) {
   const { overflow } = await viewport(panel.page(), { top: 0 });
   const measurements = await panel.evaluate((region) => {
     const bounds = region.getBoundingClientRect();
-    const links = [...region.querySelectorAll("a")];
+    const links = [...region.querySelectorAll("a, label")];
     const title = region.querySelector("legend")?.getBoundingClientRect();
     const first = links[0]?.getBoundingClientRect();
 

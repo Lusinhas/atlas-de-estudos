@@ -23,8 +23,6 @@ export function Exams({
   listing: Listing<Exam>;
   boards: { items: Institution[] };
 }) {
-  const selected = url.searchParams.get("instituicoes");
-
   return (
     <Frame label="Provas">
       <Banner
@@ -39,7 +37,6 @@ export function Exams({
       <form action="/provas" className="pr-form pr-archive" data-catalog-filter>
         <Institutions url={url} items={boards.items} />
         <div className="pr-fields">
-          {selected && <input type="hidden" name="instituicoes" value={selected} />}
           <Field
             name="busca"
             label="Pesquisar"
@@ -66,24 +63,26 @@ export function Exams({
           </div>
         </div>
       </form>
-      <SectionTitle>
-        {formatCount(listing.total)} {listing.total === 1 ? "caderno" : "cadernos"}
-      </SectionTitle>
-      <ul aria-label="Cadernos de prova" className="pr-list">
-        {listing.items.map((exam) => (
-          <Row
-            key={exam.id}
-            href={examLink(exam)}
-            title={caption(exam.booklet) || exam.title}
-            action="Abrir caderno"
-            items={[exam.institution.shortName, exam.year, exam.phase]}
-          >
-            {exam.questionCount ?? 0}{" "}
-            {exam.questionCount === 1 ? "questão" : "questões"}
-          </Row>
-        ))}
-      </ul>
-      <Pages url={url} {...listing} />
+      <div data-exam-results>
+        <SectionTitle>
+          {formatCount(listing.total)} {listing.total === 1 ? "caderno" : "cadernos"}
+        </SectionTitle>
+        <ul aria-label="Cadernos de prova" className="pr-list">
+          {listing.items.map((exam) => (
+            <Row
+              key={exam.id}
+              href={examLink(exam)}
+              title={caption(exam.booklet) || exam.title}
+              action="Abrir caderno"
+              items={[exam.institution.shortName, exam.year, exam.phase]}
+            >
+              {exam.questionCount ?? 0}{" "}
+              {exam.questionCount === 1 ? "questão" : "questões"}
+            </Row>
+          ))}
+        </ul>
+        <Pages url={url} {...listing} />
+      </div>
     </Frame>
   );
 }

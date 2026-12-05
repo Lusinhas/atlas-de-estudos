@@ -1,37 +1,36 @@
 import type { Institution } from "~/features/practice/transport";
-
-function institutionURL(url: URL, slug?: string) {
-  const query = new URLSearchParams(url.search);
-  query.delete("pagina");
-
-  if (slug && query.get("instituicoes") !== slug) {
-    query.set("instituicoes", slug);
-  } else {
-    query.delete("instituicoes");
-  }
-
-  return query.size ? `/provas?${query}` : "/provas";
-}
+import { clearInstitutions, selectedInstitutions } from "~/ui/catalog/query";
+import { Icon } from "~/ui/elements";
 
 export function Institutions({ url, items }: { url: URL; items: Institution[] }) {
-  const selected = url.searchParams.get("instituicoes");
+  const selected = selectedInstitutions(url);
+  const cleared = clearInstitutions(url);
 
   return (
     <fieldset className="pr-institution-group">
       <legend>Filtrar por instituição</legend>
       {items.length ? (
-        <div className="pr-institution-options" data-filter-links>
-          <a href={institutionURL(url)} aria-current={!selected ? "true" : undefined}>
+        <div className="pr-institution-options">
+          <a
+            href={cleared.pathname + cleared.search}
+            data-all-institutions
+            aria-current={selected.size ? undefined : "true"}
+          >
             Todas
           </a>
           {items.map((item) => (
-            <a
-              href={institutionURL(url, item.slug)}
-              key={item.slug}
-              aria-current={selected === item.slug ? "true" : undefined}
-            >
+            <label key={item.slug}>
+              <input
+                type="checkbox"
+                name="instituicoes"
+                value={item.slug}
+                defaultChecked={selected.has(item.slug)}
+              />
+              <span className="pr-institution-mark" aria-hidden="true">
+                <Icon name="check" size={12} />
+              </span>
               {item.shortName || item.slug}
-            </a>
+            </label>
           ))}
         </div>
       ) : (

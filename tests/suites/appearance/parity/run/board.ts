@@ -56,22 +56,23 @@ async function inspectGroup(page: Page, expected: string, destination: string) {
     exact: true,
   });
   await expect(group).toHaveCount(1);
-  await expect(group.locator('a[aria-current="true"]')).toHaveCount(1);
-  const selected = group.getByRole("link", { name: expected, exact: true });
+  const all = group.getByRole("link", { name: "Todas", exact: true });
+  const selected =
+    expected === "Todas"
+      ? all
+      : group.getByRole("checkbox", { name: expected, exact: true });
   const filtered = new URL(destination, page.url());
   filtered.searchParams.delete("instituicoes");
   filtered.searchParams.delete("pagina");
-  const cleared = filtered.pathname + filtered.search;
-  await inspectLink(selected, expected, cleared);
-  await expect(group.getByRole("link", { name: "Todas", exact: true })).toHaveAttribute(
-    "href",
-    cleared,
-  );
+  await expect(all).toHaveAttribute("href", filtered.pathname + filtered.search);
+  await expect(selected).toHaveAccessibleName(expected);
 
   if (expected === "Todas") {
-    await expect(
-      group.locator('a[href^="/provas?instituicoes="]').first(),
-    ).toBeVisible();
+    await expect(group.locator("input:checked")).toHaveCount(0);
+    await expect(all).toHaveAttribute("aria-current", "true");
+  } else {
+    await expect(selected).toBeChecked();
+    await expect(all).not.toHaveAttribute("aria-current", "true");
   }
 
   const dimensions = await selected.evaluate((node) => {

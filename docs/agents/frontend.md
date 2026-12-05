@@ -181,7 +181,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [book.tsx](../../services/frontend/src/features/exams/book.tsx) — Apresenta uma edição de prova, os links do caderno e gabarito originais e a lista de questões disponíveis.
 - [booklet.ts](../../services/frontend/src/features/exams/booklet.ts) — Define `Exam`, o contrato de edição com instituição, fase, ano, links e metadados do caderno.
 - [index.ts](../../services/frontend/src/features/exams/index.ts) — Expõe o arquivo de provas, o leitor de caderno e o contrato de uma edição.
-- [institutions.tsx](../../services/frontend/src/features/exams/institutions.tsx) — Apresenta as bancas disponíveis e alterna a instituição selecionada, mantendo a busca e o ano do arquivo.
+- [institutions.tsx](../../services/frontend/src/features/exams/institutions.tsx) — Apresenta as bancas disponíveis e permite combinar instituições por caixas de seleção, mantendo a busca e o ano do arquivo.
 - [list.tsx](../../services/frontend/src/features/exams/list.tsx) — Exibe o arquivo de provas, aplica filtros de banca e ano e encaminha à edição selecionada.
 
 </details>
@@ -582,6 +582,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [panel.tsx](../../services/frontend/src/features/reading/materials/panel.tsx) — Encapsula material suplementar em um painel expansível com título e ícone.
 - [sources.tsx](../../services/frontend/src/features/reading/materials/sources.tsx) — Organiza as citações e apresenta a bibliografia publicada com a aula.
 
+**[features/reading/modes/](../../services/frontend/src/features/reading/modes/)**
+
+- [index.tsx](../../services/frontend/src/features/reading/modes/index.tsx) — Renderiza os links de navegação dos modos e a camada visual que realça o texto sob o marcador.
+- [marker.css](../../services/frontend/src/features/reading/modes/marker.css) — Recorta a cor da aba e dos rótulos à medida que a seleção muda, respeitando a preferência de movimento.
+- [marker.ts](../../services/frontend/src/features/reading/modes/marker.ts) — Mede os quatro limites do modo selecionado após a navegação ou o redimensionamento da barra.
+- [options.ts](../../services/frontend/src/features/reading/modes/options.ts) — Define os modos da aula, seus nomes e os endereços de cada um.
+
 **[features/reading/pilots/](../../services/frontend/src/features/reading/pilots/)**
 
 - [index.ts](../../services/frontend/src/features/reading/pilots/index.ts) — Reúne os laboratórios de circuitos, juros e polinômios incorporáveis ao leitor.
@@ -885,6 +892,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/catalog/index.ts) — Reúne a inicialização dos catálogos no navegador e as páginas próximas na navegação.
 - [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca global e envia os filtros preenchidos dos catálogos de prática.
+- [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário e lê filtros de instituições repetidos ou separados por vírgulas.
+- [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Atualiza os cadernos ao marcar instituições e restaura os filtros ao navegar pelo histórico.
 - [pagination.ts](../../services/frontend/src/ui/catalog/pagination.ts) — Seleciona os extremos e a vizinhança da página atual em tempo constante.
 
 **[ui/common/](../../services/frontend/src/ui/common/)**

@@ -33,8 +33,8 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
     archive.search = "anos=2025&busca=vestibular&pagina=2";
     await page.goto(archive.href);
 
-    const choices = panel.getByRole("link");
-    await expect(choices).toHaveCount(2);
+    const choices = panel.getByRole("checkbox");
+    await expect(choices).toHaveCount(1);
     const all = panel.getByRole("link", { name: "Todas", exact: true });
     await expect(all).toHaveAttribute("aria-current", "true");
     const single = await panelLayout(panel);
@@ -42,11 +42,12 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
     expect(single.usedWidth).toBeLessThan(single.width / 2);
     expect(single.width).toBeLessThan(single.viewport);
 
-    const local = panel.getByRole("link", { name: "BL", exact: true });
+    const local = panel.getByRole("checkbox", { name: "BL", exact: true });
     await page.getByRole("searchbox", { name: "Pesquisar" }).fill("  prova nova  ");
     await local.focus();
-    await local.press("Enter");
-    await expect(local).toHaveAttribute("aria-current", "true");
+    await local.press("Space");
+    await expect(local).toBeChecked();
+    await expect(page).toHaveURL(/instituicoes=local/);
     const filters = new URL(page.url()).searchParams;
     expect(Object.fromEntries(filters)).toEqual({
       anos: "2025",
@@ -56,7 +57,8 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
     await page.getByRole("textbox", { name: "Ano" }).clear();
     await all.click();
     await expect(all).toHaveAttribute("aria-current", "true");
-    await expect(local).not.toHaveAttribute("aria-current", "true");
+    await expect(local).not.toBeChecked();
+    await expect(page).toHaveURL(/\?busca=prova\+nova$/);
     expect(new URL(page.url()).search).toBe("?busca=prova+nova");
 
     const longName = "SuperintendênciaIntermunicipalDeAvaliaçãoEducacional";
@@ -71,8 +73,8 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
     ];
     await db.batch(names.map((name, index) => insert.bind(`banca-${index}`, name)));
     await page.reload();
-    await expect(choices).toHaveCount(9);
-    await expect(panel.getByRole("link", { name: longName })).toBeVisible();
+    await expect(choices).toHaveCount(8);
+    await expect(panel.getByRole("checkbox", { name: longName })).toBeVisible();
     const many = await panelLayout(panel);
     expect(many.usedWidth).toBeGreaterThan(single.usedWidth);
     expect(many.rows).toBeGreaterThan(1);
