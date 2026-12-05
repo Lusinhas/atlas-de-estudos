@@ -33,16 +33,26 @@ pub async fn detail(
             &[slug],
         )
         .await?;
-    let query = "SELECT l.*,coalesce(o.key,cl.position) sequence,
+    let query = "WITH study_order AS MATERIALIZED (
+            SELECT o.key position,o.value slug FROM course_study_orders seq,
+                json_each(seq.lessons) o WHERE seq.course_slug=?2
+        ), members(id) AS (
+            SELECT l.id FROM modules m JOIN lessons l ON l.module_id=m.id
+            WHERE m.course_id=?1
+            UNION SELECT lesson_id FROM course_lessons WHERE course_id=?1
+            UNION SELECT l.id FROM study_order o JOIN lessons l ON l.slug=o.slug
+        )
+        SELECT l.id,l.slug,l.title,l.subtitle,l.kind,l.position,l.readingMinutes,
+        l.publishedAt,l.coverAssetId,l.\"@cover\",l.excerpt,l.courseSlug,
+        l.\"@course\",l.\"@module\",l.urlSlug,coalesce(o.position,cl.position) sequence,
         (SELECT json_group_array(DISTINCT s.id) FROM training_items i
             JOIN training_stages s ON s.id=i.stage_id
             JOIN training_tracks t ON t.id=s.track_id
             WHERE i.lesson_id=l.id AND t.slug=?2) AS \"@stageIds\"
-        FROM atlas_lesson l LEFT JOIN course_lessons cl ON cl.lesson_id=l.id
+        FROM members m JOIN atlas_lesson l ON l.id=m.id
+        LEFT JOIN course_lessons cl ON cl.lesson_id=l.id
             AND cl.course_id=?1
-        LEFT JOIN course_study_orders seq ON seq.course_slug=?2
-        LEFT JOIN json_each(seq.lessons) o ON o.value=l.slug
-        WHERE l.courseSlug=?2 OR cl.course_id IS NOT NULL OR o.key IS NOT NULL
+        LEFT JOIN study_order o ON o.slug=l.slug
         ORDER BY sequence IS NULL,sequence,l._modulePosition,l.position,l.id";
     let rows = db.rows(query, &[text(&course, "id"), slug]).await?;
     let complements = super::stages::arrange(&mut stages, rows);
