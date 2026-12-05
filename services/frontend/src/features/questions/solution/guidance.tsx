@@ -2,33 +2,15 @@ import { useState } from "react";
 import type { Question } from "~/features/questions/reader";
 import { Icon } from "~/ui/elements";
 import { Solution } from "./explanation";
+import { Hints } from "./hints";
 
 export function Guidance({ q }: { q: Question }) {
-  const [shown, reveal] = useState(0);
   const [expanded, expand] = useState(false);
   const hints = q.hints ?? [];
 
   return (
     <>
-      {hints.length > 0 && (
-        <section className="pr-card pr-pad">
-          <h2>Pistas</h2>
-          <ol>
-            {hints.slice(0, shown).map((hint) => (
-              <li key={hint}>{hint}</li>
-            ))}
-          </ol>
-          {shown < hints.length && (
-            <button
-              type="button"
-              className="pr-button"
-              onClick={() => reveal((n) => n + 1)}
-            >
-              {shown ? "Revelar próxima pista" : "Revelar primeira pista"}
-            </button>
-          )}
-        </section>
-      )}
+      {hints.length > 0 && <Hints items={hints} />}
       {(q.solution || q.hasSolution) && (
         <section aria-label="Resolução do Atlas">
           <details
