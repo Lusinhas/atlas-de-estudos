@@ -1,4 +1,5 @@
 import type { Miniflare } from "../../scripts/node_modules/miniflare";
+import { material } from "./material";
 
 export const exam = "907f834e-7c3f-403e-9b11-3c3dcaefe810";
 export const question = "d6e29732-9e17-4060-8bbf-f8342c1a0760";
@@ -103,4 +104,5 @@ export async function seed(host: Miniflare, password: string) {
   ];
 
   await db.batch(statements);
+  await material(host, timestamp, lesson);
 }

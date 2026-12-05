@@ -1,6 +1,10 @@
 import type { Browser, BrowserContext } from "@playwright/test";
 
-const pending =
+import { viewport } from "./viewport";
+
+export { viewport };
+
+export const pending =
   /^(?:Carregando (?:o |a )?(?:acervo|conteúdo|aula|curso)|Consultando o estado desta disciplina no caderno)/i;
 
 export async function session(
@@ -71,30 +75,7 @@ export async function photograph(
       .waitFor({ state: "hidden", timeout: 10_000 })
       .catch(() => {});
 
-    await page.evaluate(async (ratio) => {
-      await document.fonts.ready;
-
-      const distance = document.documentElement.scrollHeight - innerHeight;
-      scrollTo({ top: Math.round(ratio * distance), behavior: "instant" });
-
-      await new Promise<void>((done) =>
-        requestAnimationFrame(() => requestAnimationFrame(() => done())),
-      );
-    }, scrollRatio);
-
-    const images = await page.evaluate(async () => {
-      const visible = [...document.images].filter((image) => {
-        const rect = image.getBoundingClientRect();
-        return rect.width && rect.height && rect.top < innerHeight && rect.bottom > 0;
-      });
-      await Promise.allSettled(visible.map((image) => image.decode()));
-
-      return visible.map((image) => ({
-        source: image.currentSrc,
-        description: image.alt,
-        loaded: image.complete && image.naturalWidth > 0,
-      }));
-    });
+    const { images, overflow } = await viewport(page, { ratio: scrollRatio });
     await page.screenshot({ path: filename, animations: "disabled", caret: "hide" });
 
     return {
@@ -102,9 +83,7 @@ export async function photograph(
       networkIdle: idle,
       loading: await loading.allTextContents(),
       heading: await main.locator("h1").allTextContents(),
-      overflow: await page.evaluate(
-        () => document.documentElement.scrollWidth > innerWidth + 1,
-      ),
+      overflow,
       images,
       errors,
     };

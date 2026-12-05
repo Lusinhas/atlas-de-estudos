@@ -2,7 +2,7 @@ import type { photograph } from "./capture";
 
 const positions = { top: 0, middle: 0.5, bottom: 1 } as const;
 type Position = keyof typeof positions;
-type Capture = Awaited<ReturnType<typeof photograph>>;
+type Capture = Omit<Awaited<ReturnType<typeof photograph>>, "networkIdle">;
 
 export function selection(options: string[], screens: Record<string, string>) {
   let position: Position = "top";
