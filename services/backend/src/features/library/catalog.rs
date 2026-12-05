@@ -2,10 +2,8 @@ use axum::{Json, extract::State};
 use serde_json::{Value, json};
 use worker::{Env, send};
 
-use crate::platform::{
-    http::{Error, Reply},
-    store::Store,
-};
+use crate::platform::store::Store;
+use crate::transport::{Error, Reply};
 
 const TOTALS: &str = "SELECT
     (SELECT count(*) FROM atlas_verified_question) questions,

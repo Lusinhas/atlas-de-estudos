@@ -14,10 +14,8 @@ use crate::{
         study::{cards as lessons, tracks},
         writing::works::Collection,
     },
-    platform::{
-        http::{Reply, params::Params},
-        store::Store,
-    },
+    platform::store::Store,
+    transport::{Reply, params::Params},
 };
 
 fn now() -> String {
@@ -60,7 +58,7 @@ pub async fn search(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
     let search = p.one("search").unwrap_or("").trim();
 
     if !(2..=160).contains(&search.chars().count()) {
-        return Err(crate::platform::http::Error::input());
+        return Err(crate::transport::Error::input());
     }
 
     let page = (1, p.number("limit", 12, 20).unwrap_or(12));

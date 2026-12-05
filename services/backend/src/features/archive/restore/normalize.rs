@@ -1,7 +1,7 @@
 use crate::features::archive::format::Table;
 use crate::features::editor::fields::camel;
 use crate::platform::crypto::hash;
-use crate::platform::http::response::{Failure, Result};
+use crate::transport::response::{Failure, Result};
 use serde_json::{Value, json};
 
 pub fn normalize(t: Table, value: &Value, date: &str) -> Result<Value> {

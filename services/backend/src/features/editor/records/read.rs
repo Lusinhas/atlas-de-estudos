@@ -5,9 +5,9 @@ use worker::Env;
 
 use crate::features::account::authorize;
 use crate::features::editor::fields::{Section, decode, section};
-use crate::platform::http::request::{page, query};
-use crate::platform::http::response::{Failure, Result, reply};
 use crate::platform::store::Db;
+use crate::transport::request::{page, query};
+use crate::transport::response::{Failure, Result, reply};
 
 pub fn resource(req: &Request) -> Result<Section> {
     section(req.uri().path().split('/').nth(3).unwrap_or(""))

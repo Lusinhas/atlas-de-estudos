@@ -1,13 +1,14 @@
 use axum::{Json, extract::State};
 use serde_json::{Value, json};
 
-use crate::platform::{http::Error, store::text};
+use crate::platform::store::text;
+use crate::transport::Error;
 
 #[worker::send]
 pub async fn grade(
     State(env): State<worker::Env>,
     Json(body): Json<Value>,
-) -> crate::platform::http::Reply {
+) -> crate::transport::Reply {
     let answers = body["answers"].as_array().ok_or_else(invalid)?;
     validate(answers)?;
 

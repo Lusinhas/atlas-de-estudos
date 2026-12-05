@@ -1,7 +1,8 @@
 use serde_json::Value;
 
 use super::Navigation;
-use crate::platform::{http::Error, store::Store};
+use crate::platform::store::Store;
+use crate::transport::Error;
 
 pub(super) const STRATEGY_COURSE: &str = "estrategias-de-prova";
 const ORDER: &str = "_coursePosition,_modulePosition,position,id";
@@ -37,7 +38,7 @@ pub(super) async fn strategy_navigation(
 
 pub async fn list(
     db: &Store,
-    p: &crate::platform::http::params::Params,
+    p: &crate::transport::params::Params,
     page: (u32, u32),
     strategy: bool,
 ) -> Result<Value, Error> {

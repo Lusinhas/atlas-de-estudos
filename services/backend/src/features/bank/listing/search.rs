@@ -4,9 +4,9 @@ use crate::platform::store::{Filter, text};
 
 pub async fn exams(
     db: &crate::platform::store::Store,
-    params: &crate::platform::http::params::Params,
+    params: &crate::transport::params::Params,
     filter: &mut Filter,
-) -> Result<(), crate::platform::http::Error> {
+) -> Result<(), crate::transport::Error> {
     let Some(term) = params.one("search").filter(|term| !term.trim().is_empty()) else {
         return Ok(());
     };

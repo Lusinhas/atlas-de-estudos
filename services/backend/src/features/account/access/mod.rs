@@ -2,9 +2,9 @@ mod identity;
 pub(crate) mod origin;
 
 use crate::platform::crypto::{equal, hash};
-use crate::platform::http::request::header;
-use crate::platform::http::response::{Failure, Result};
 use crate::platform::store::Db;
+use crate::transport::request::header;
+use crate::transport::response::{Failure, Result};
 use axum::extract::Request;
 use identity::Identity;
 use serde_json::json;

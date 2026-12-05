@@ -6,9 +6,9 @@ use serde_json::json;
 use super::plan::verify;
 use crate::features::account::authorize;
 use crate::features::archive::format::{Manifest, Package, table};
-use crate::platform::http::request::{page, query};
-use crate::platform::http::response::{Failure, Result};
 use crate::platform::store::Db;
+use crate::transport::request::{page, query};
+use crate::transport::response::{Failure, Result};
 
 #[worker::send]
 pub async fn download(

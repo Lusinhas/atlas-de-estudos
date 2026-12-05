@@ -6,9 +6,9 @@ use worker::D1PreparedStatement;
 
 use super::read;
 use crate::features::account::authorize;
-use crate::platform::http::request::json_body;
-use crate::platform::http::response::{Failure, Result};
 use crate::platform::store::Db;
+use crate::transport::request::json_body;
+use crate::transport::response::{Failure, Result};
 
 pub fn transcription(
     section: &str,

@@ -1,5 +1,5 @@
-use crate::platform::http::request::header;
-use crate::platform::http::response::{Failure, Result};
+use crate::transport::request::header;
+use crate::transport::response::{Failure, Result};
 use axum::extract::Request;
 
 pub fn require(req: &Request, env: &worker::Env) -> Result<()> {

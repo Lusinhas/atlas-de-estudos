@@ -1,5 +1,5 @@
 use super::Manifest;
-use crate::platform::http::response::{Failure, Result};
+use crate::transport::response::{Failure, Result};
 use flate2::{Compression, write::GzEncoder};
 use std::collections::BTreeMap;
 

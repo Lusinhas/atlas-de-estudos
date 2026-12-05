@@ -4,9 +4,9 @@ use serde_json::{Value, json};
 
 use super::{record, write};
 use crate::features::vault::device::{access, linked};
-use crate::platform::http::request::{field, json_body};
-use crate::platform::http::response::{Failure, Result, reply};
 use crate::platform::store::Db;
+use crate::transport::request::{field, json_body};
+use crate::transport::response::{Failure, Result, reply};
 
 #[worker::send]
 pub async fn handle(State(env): State<worker::Env>, req: Request) -> Result<Response> {

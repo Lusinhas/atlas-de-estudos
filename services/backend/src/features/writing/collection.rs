@@ -1,4 +1,5 @@
-use crate::platform::{http::params::Params, store::Filter};
+use crate::platform::store::Filter;
+use crate::transport::params::Params;
 
 pub enum Collection {
     Essays,
@@ -20,7 +21,7 @@ impl Collection {
         db: &crate::platform::store::Store,
         params: &Params,
         page: (u32, u32),
-    ) -> Result<serde_json::Value, crate::platform::http::Error> {
+    ) -> Result<serde_json::Value, crate::transport::Error> {
         let (table, sort) = match self {
             Self::Essays => ("atlas_essay", "year DESC,slug,id"),
             Self::Models => ("atlas_model", "year DESC,slug,id"),

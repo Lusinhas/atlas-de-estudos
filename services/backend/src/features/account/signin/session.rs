@@ -1,6 +1,6 @@
 use crate::platform::crypto::{hash, random};
-use crate::platform::http::response::{Failure, Result, reply};
 use crate::platform::store::Db;
+use crate::transport::response::{Failure, Result, reply};
 use axum::extract::Request;
 use axum::http::header::{HeaderValue, SET_COOKIE};
 use axum::response::Response;
@@ -81,7 +81,7 @@ pub fn cookies(
     csrf: &str,
     age: u32,
 ) -> Result<()> {
-    let secure = if !crate::platform::http::request::header(req.headers(), "origin")
+    let secure = if !crate::transport::request::header(req.headers(), "origin")
         .starts_with("https://")
     {
         ""

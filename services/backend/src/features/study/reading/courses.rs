@@ -8,14 +8,11 @@ use crate::platform::store::{Store, text};
 pub async fn read(
     State(env): State<worker::Env>,
     Path(slug): Path<String>,
-) -> crate::platform::http::Reply {
+) -> crate::transport::Reply {
     Ok(axum::Json(detail(&Store::open(&env)?, &slug).await?))
 }
 
-pub async fn detail(
-    db: &Store,
-    slug: &str,
-) -> Result<Value, crate::platform::http::Error> {
+pub async fn detail(db: &Store, slug: &str) -> Result<Value, crate::transport::Error> {
     let course = db
         .one(
             "SELECT id,slug,title,area,description,

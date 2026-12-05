@@ -1,12 +1,12 @@
 use axum::Router;
 use worker::Env;
 
-use crate::{features, platform::http};
+use crate::{features, transport};
 
 pub(super) fn service(env: Env) -> Router {
     router()
-        .fallback(http::missing)
-        .layer(axum::middleware::from_fn(http::finish))
+        .fallback(transport::missing)
+        .layer(axum::middleware::from_fn(transport::finish))
         .with_state(env)
 }
 

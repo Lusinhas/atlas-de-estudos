@@ -6,7 +6,8 @@ use axum::{
 };
 
 use super::range;
-use crate::platform::{http::Error, store::text};
+use crate::platform::store::text;
+use crate::transport::Error;
 
 #[worker::send]
 pub async fn read(

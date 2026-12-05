@@ -5,10 +5,8 @@ use axum::{
 use serde_json::json;
 use worker::{Env, send};
 
-use crate::platform::{
-    http::{Reply, params::Params},
-    store::Store,
-};
+use crate::platform::store::Store;
+use crate::transport::{Reply, params::Params};
 
 pub use super::collection::Collection;
 
@@ -55,7 +53,7 @@ pub async fn read(
 
     if matches!(collection, Collection::Essays) {
         if crate::platform::store::field(&mut value, "visible") != 1 {
-            return Err(crate::platform::http::Error::pending());
+            return Err(crate::transport::Error::pending());
         }
 
         let assets = crate::features::media::collect(&db, &value).await?;

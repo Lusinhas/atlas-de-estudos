@@ -2,10 +2,8 @@ use axum::extract::{Path, State};
 use serde_json::{Value, json};
 use sha2::Digest;
 
-use crate::platform::{
-    http::Error,
-    store::{Store, field, object},
-};
+use crate::platform::store::{Store, field, object};
+use crate::transport::Error;
 
 pub fn unavailable() -> Error {
     Error(
@@ -19,7 +17,7 @@ pub fn unavailable() -> Error {
 pub async fn read(
     State(env): State<worker::Env>,
     Path(id): Path<String>,
-) -> crate::platform::http::Reply {
+) -> crate::transport::Reply {
     let mut form = load(&Store::open(&env)?, &id).await.map_err(|err| {
         if err.1 == "ASSESSMENT_CHANGED" {
             unavailable()

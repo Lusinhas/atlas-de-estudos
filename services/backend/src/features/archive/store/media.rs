@@ -5,9 +5,9 @@ use worker::{D1PreparedStatement, Env};
 use crate::features::archive::format::Table;
 use crate::features::archive::restore::upsert;
 use crate::features::editor::media::{public_key, reserve};
-use crate::platform::http::request::field;
-use crate::platform::http::response::{Failure, Result};
 use crate::platform::store::Db;
+use crate::transport::request::field;
+use crate::transport::response::{Failure, Result};
 
 pub async fn stage(
     env: &Env,

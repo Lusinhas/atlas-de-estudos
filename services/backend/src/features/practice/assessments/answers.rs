@@ -1,6 +1,6 @@
 use serde_json::{Value, json};
 
-use crate::platform::http::Error;
+use crate::transport::Error;
 
 pub(super) struct Answer<'a> {
     item: &'a Value,

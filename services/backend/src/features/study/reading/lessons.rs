@@ -5,10 +5,8 @@ use axum::{
 use worker::{Env, send};
 
 use super::{cards, courses};
-use crate::platform::{
-    http::Reply,
-    store::{Store, text},
-};
+use crate::platform::store::{Store, text};
+use crate::transport::Reply;
 
 #[send]
 pub async fn browse(
@@ -17,7 +15,7 @@ pub async fn browse(
     RawQuery(raw): RawQuery,
 ) -> Reply {
     let db = Store::open(&env)?;
-    let p = crate::platform::http::params::Params::new(raw.as_deref());
+    let p = crate::transport::params::Params::new(raw.as_deref());
     let strategy = uri.path().starts_with("/api/strategies");
     let mut result = cards::list(&db, &p, p.page()?, strategy).await?;
 
@@ -45,7 +43,7 @@ pub async fn detail(
     db: &Store,
     id: &str,
     course: Option<&str>,
-) -> Result<serde_json::Value, crate::platform::http::Error> {
+) -> Result<serde_json::Value, crate::transport::Error> {
     let query = "SELECT l.*,r.content AS \"@content\",s.document AS \"@study\"
         FROM atlas_lesson l JOIN lessons r ON r.id=l.id
         LEFT JOIN lesson_studies s ON s.source_key IN (r.source_key,r.slug)

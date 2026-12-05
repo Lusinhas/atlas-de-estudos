@@ -1,4 +1,4 @@
-use crate::platform::http::response::{Failure, Result};
+use crate::transport::response::{Failure, Result};
 use argon2::{Argon2, PasswordHash, PasswordHasher, PasswordVerifier};
 
 pub fn verify(password: &str, hash: &str) -> bool {

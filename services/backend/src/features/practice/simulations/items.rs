@@ -5,17 +5,15 @@ use axum::{
 use serde_json::json;
 use worker::{Env, send};
 
-use crate::platform::{
-    http::Reply,
-    store::{Store, object},
-};
+use crate::platform::store::{Store, object};
+use crate::transport::Reply;
 
 #[send]
 pub async fn draw(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
     let db = Store::open(&env)?;
-    let p = crate::platform::http::params::Params::new(raw.as_deref());
+    let p = crate::transport::params::Params::new(raw.as_deref());
     let count = p.number("count", 10, 60).map_err(|_| {
-        crate::platform::http::Error(
+        crate::transport::Error(
             axum::http::StatusCode::BAD_REQUEST,
             "INVALID_COUNT",
             "Escolha de 1 a 60 questões.",

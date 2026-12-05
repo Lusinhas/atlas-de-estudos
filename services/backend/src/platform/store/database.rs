@@ -1,7 +1,7 @@
 use serde_json::Value;
 
 use super::decode;
-use crate::platform::http::Error;
+use crate::transport::Error;
 
 pub struct Store(worker::D1Database);
 

@@ -1,6 +1,7 @@
 use serde_json::Value;
 
-use crate::platform::{http::Error, store::Store};
+use crate::platform::store::Store;
+use crate::transport::Error;
 
 const ITEM: &str = "
     WITH focus AS (

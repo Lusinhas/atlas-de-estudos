@@ -1,7 +1,7 @@
 use serde_json::Value;
 use worker::{D1PreparedStatement, wasm_bindgen::JsValue};
 
-use crate::platform::http::response::{Failure, Result};
+use crate::transport::response::{Failure, Result};
 
 pub struct Db(pub worker::D1Database);
 

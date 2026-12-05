@@ -1,3 +1,4 @@
 pub(crate) mod crypto;
-pub mod http;
 pub mod store;
+
+pub use crate::transport as http;

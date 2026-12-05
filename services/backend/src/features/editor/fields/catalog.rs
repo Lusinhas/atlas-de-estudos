@@ -1,4 +1,4 @@
-use crate::platform::http::response::{Failure, Result};
+use crate::transport::response::{Failure, Result};
 
 #[derive(Clone, Copy)]
 pub struct Section {

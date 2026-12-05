@@ -1,8 +1,8 @@
 use base64::{Engine, engine::general_purpose::URL_SAFE_NO_PAD};
 use serde_json::Value;
 
-use crate::platform::http::request::{field, identifier};
-use crate::platform::http::response::{Failure, Result};
+use crate::transport::request::{field, identifier};
+use crate::transport::response::{Failure, Result};
 
 pub const FIELDS: &str = "collection,record_id AS recordId,device_id AS deviceId,
     version,updated_at AS updatedAt,deleted_at AS deletedAt,iv,ciphertext,

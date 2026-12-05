@@ -1,4 +1,4 @@
-use crate::platform::http::response::{Failure, Result};
+use crate::transport::response::{Failure, Result};
 
 pub fn public_key(key: &str) -> Result<&str> {
     if key.len() > 512

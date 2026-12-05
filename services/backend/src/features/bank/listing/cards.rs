@@ -1,4 +1,5 @@
-use crate::platform::{http::params::Params, store::Filter};
+use crate::platform::store::Filter;
+use crate::transport::params::Params;
 
 pub fn selection(p: &Params) -> Filter {
     let mut f = Filter::default();
@@ -49,7 +50,7 @@ pub async fn list(
     db: &crate::platform::store::Store,
     p: &Params,
     page: (u32, u32),
-) -> Result<serde_json::Value, crate::platform::http::Error> {
+) -> Result<serde_json::Value, crate::transport::Error> {
     let order = match p.one("sort") {
         Some("oldest") => "_year,_exam,number,id",
         Some("difficulty") => {

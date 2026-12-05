@@ -1,5 +1,5 @@
 use super::{Section, camel, flatten};
-use crate::platform::http::response::{Failure, Result};
+use crate::transport::response::{Failure, Result};
 use serde_json::{Value, json};
 use std::collections::BTreeMap;
 

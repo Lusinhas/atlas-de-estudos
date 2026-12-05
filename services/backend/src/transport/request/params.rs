@@ -1,4 +1,4 @@
-use crate::platform::http::Error;
+use crate::transport::Error;
 
 #[derive(Default)]
 pub struct Params(std::collections::BTreeMap<String, Vec<String>>);

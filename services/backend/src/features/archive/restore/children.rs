@@ -1,7 +1,7 @@
 use crate::features::archive::format::table;
 use crate::platform::crypto::hash;
-use crate::platform::http::response::{Failure, Result};
 use crate::platform::store::Db;
+use crate::transport::response::{Failure, Result};
 use serde_json::{Value, json};
 use worker::D1PreparedStatement;
 

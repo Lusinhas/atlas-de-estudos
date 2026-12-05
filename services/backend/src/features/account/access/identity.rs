@@ -1,5 +1,5 @@
-use crate::platform::http::response::Result;
 use crate::platform::store::Db;
+use crate::transport::response::Result;
 use serde_json::{Value, json};
 
 pub struct Identity {

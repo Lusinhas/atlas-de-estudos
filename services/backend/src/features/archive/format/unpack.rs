@@ -1,5 +1,5 @@
 use super::Manifest;
-use crate::platform::http::response::{Failure, Result};
+use crate::transport::response::{Failure, Result};
 use flate2::read::GzDecoder;
 use std::collections::BTreeMap;
 use std::io::Read;

@@ -2,8 +2,8 @@ use serde_json::{Value, json};
 use worker::D1PreparedStatement;
 
 use crate::platform::crypto::random;
-use crate::platform::http::response::Result;
 use crate::platform::store::Db;
+use crate::transport::response::Result;
 
 pub async fn reserve(db: &Db, key: &str) -> Result<String> {
     let location = format!("@atlas/upload/{}", random(24));

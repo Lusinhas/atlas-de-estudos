@@ -3,9 +3,9 @@ use std::collections::HashSet;
 use worker::D1PreparedStatement;
 
 use crate::platform::crypto::random;
-use crate::platform::http::request::field;
-use crate::platform::http::response::{Failure, Result};
 use crate::platform::store::Db;
+use crate::transport::request::field;
+use crate::transport::response::{Failure, Result};
 
 pub fn replace(db: &Db, id: &str, data: &Value) -> Result<Vec<D1PreparedStatement>> {
     let mut changes = vec![];

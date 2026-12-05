@@ -5,10 +5,7 @@ use axum::{
 use serde_json::{Value, json};
 use worker::{Env, send};
 
-use crate::{
-    features::bank::questions,
-    platform::{http::Reply, store::Store},
-};
+use crate::{features::bank::questions, platform::store::Store, transport::Reply};
 
 #[send]
 pub async fn browse(State(env): State<Env>) -> Reply {
@@ -68,7 +65,7 @@ pub async fn read(State(env): State<Env>, Path(id): Path<String>) -> Reply {
 #[send]
 pub async fn reviews(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
     let db = Store::open(&env)?;
-    let p = crate::platform::http::params::Params::new(raw.as_deref());
+    let p = crate::transport::params::Params::new(raw.as_deref());
     let id = p.one("questionId").unwrap_or("");
     let candidates = db
         .rows(
