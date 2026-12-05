@@ -87,6 +87,10 @@
   .st-sequence {
     margin: 0 0 13.6px;
   }
+  .st-sequence > a {
+    padding-block: 13.6px;
+    border-top: 0;
+  }
   .st-study .st-sequence footer a {
     width: auto;
   }

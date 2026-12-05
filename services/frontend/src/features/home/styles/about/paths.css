@@ -6,6 +6,9 @@
   font: 720 clamp(1.75rem, 3.3vw, 2.97rem) / 1.04 var(--display);
   letter-spacing: -0.034em;
 }
+.paths h2 {
+  width: fit-content;
+}
 .paths > div {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

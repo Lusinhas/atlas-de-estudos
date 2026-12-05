@@ -98,6 +98,11 @@
     padding: 16.8px;
   }
 }
+.st-prose[data-introduction] > section > h2 {
+  margin-bottom: 0.55em;
+  color: #183357;
+  font-size: 1.46em;
+}
 .st-prose[data-introduction] > section:not(:first-child) .rich p {
   line-height: 1.68;
   margin: 0;
@@ -126,4 +131,7 @@
 }
 .st-prose:not([data-introduction]) > section > :is(h3, h4) + .rich > p:first-child {
   margin-top: 0.67em;
+}
+.st-prose[data-introduction] > section > h2 + .rich > p:first-child {
+  margin-top: 0;
 }

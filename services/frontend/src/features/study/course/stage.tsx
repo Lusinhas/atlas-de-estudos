@@ -23,13 +23,16 @@ export function Directory({ title, lessons, slug, course, open, train }: Props) 
     >
       <summary>
         <span className="st-book" aria-hidden="true">
-          <Icon name="lesson" size={16} />
+          <Icon name="lesson" size={18} />
         </span>
         <strong>{title}</strong>
         <small>
           <b>{lessons.length}</b> {lessons.length === 1 ? "aula" : "aulas"}
           {base ? " base" : ""}
         </small>
+        <span className="st-fold">
+          <Icon name="down" size={16} />
+        </span>
       </summary>
       <ol>
         {lessons.map((lesson, i) => (

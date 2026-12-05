@@ -41,7 +41,9 @@ export function Banner({ title, description, image, large, children }: HeroProps
 export function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section className="st-section">
-      <h2>{title}</h2>
+      <header>
+        <h2>{title}</h2>
+      </header>
       {children}
     </section>
   );

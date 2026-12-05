@@ -68,7 +68,7 @@
 }
 .st-banner p {
   margin: 12.8px 0 0;
-  max-width: 41em;
+  max-width: 715px;
   color: #32476b;
   line-height: 1.6;
   font-size: clamp(16px, 1.25vw, 17.92px);
@@ -96,12 +96,16 @@
 .st-activities {
   margin-top: 36px;
 }
-.st-section > h2 {
-  font: 730 clamp(26.4px, 2.55vw, 38px) / 1.13 var(--incisa);
-  letter-spacing: -0.022em;
+.st-section > header {
+  display: flex;
+  align-items: center;
   padding-bottom: 9.6px;
   border-bottom: 1px solid #c9d6e7;
   margin-bottom: 14.4px;
+}
+.st-section > header h2 {
+  font: 730 clamp(26.4px, 2.55vw, 38px) / 1.13 var(--incisa);
+  letter-spacing: -0.022em;
 }
 .st-study summary {
   cursor: pointer;
@@ -149,9 +153,6 @@
   .st-progress,
   .st-activities {
     margin-top: 21.6px;
-  }
-  .st-section > h2 {
-    font-size: 26.4px;
   }
 }
 .st-banner img {
