@@ -1,3 +1,4 @@
+mod ceremony;
 mod http;
 mod passkey;
 pub(crate) mod recovery;

@@ -3,7 +3,7 @@ use serde_json::{Value, json};
 use crate::platform::store::Db;
 use crate::transport::response::{Failure, Result};
 
-use super::super::passkey;
+use super::super::{ceremony, passkey};
 use super::Origin;
 
 pub(crate) async fn options(
@@ -17,7 +17,7 @@ pub(crate) async fn options(
         return Err(Failure::denied());
     }
 
-    let options = passkey::options(origin, json!(credentials)).await?;
+    let options = ceremony::authentication(origin, credentials);
     let saved = db.one(
         "INSERT INTO student_reset_passkeys(token_hash,student_id,origin,challenge,expires_at)
          SELECT token_hash,student_id,?3,?4,min(expires_at,unixepoch()+300)

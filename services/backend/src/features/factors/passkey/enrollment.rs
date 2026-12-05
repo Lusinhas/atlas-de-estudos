@@ -4,10 +4,10 @@ use crate::features::student::session::Identity;
 use crate::platform::store::Db;
 use crate::transport::response::{Failure, Result};
 
+use super::super::ceremony;
 use super::super::http::Origin;
 use super::super::store::{activate, attempt, consume, save};
-use super::bridge::{Ceremony, run};
-use super::{MAX_KEYS, assertion, credentials, options};
+use super::{MAX_KEYS, credentials};
 
 const ENROLL: &str = "passkey-enroll";
 const CONFIRM: &str = "passkey-confirm";
@@ -24,13 +24,7 @@ pub(in crate::features::factors) async fn start(
         return Err(Failure::conflict());
     }
 
-    let request = json!({
-        "rp": origin.rp,
-        "student": student.id,
-        "email": student.email,
-        "credentials": credentials
-    });
-    let options = run(Ceremony::CreateOptions, request).await?;
+    let options = ceremony::registration(origin, student, credentials);
     let state = json!({
         "challenge": options["challenge"],
         "label": label
@@ -48,15 +42,10 @@ pub(in crate::features::factors) async fn finish(
 ) -> Result<Value> {
     attempt(db, &student.id).await?;
     let state = consume(db, student, ENROLL, &origin.value).await?;
-    let request = json!({
-        "rp": origin.rp,
-        "origin": origin.value,
-        "challenge": state["challenge"],
-        "credential": credential
-    });
-    let confirmed = run(Ceremony::VerifyCreation, request).await?;
+    let confirmed =
+        ceremony::register(origin, &student.id, &state["challenge"], credential)?;
     let id = confirmed["id"].as_str().ok_or_else(Failure::denied)?;
-    let options = options(origin, json!([{"id": id}])).await?;
+    let options = ceremony::authentication(origin, vec![json!({"id": id})]);
     let challenge = json!({
         "challenge": options["challenge"],
         "label": state["label"],
@@ -75,17 +64,13 @@ pub(in crate::features::factors) async fn confirm(
 ) -> Result<()> {
     attempt(db, &student.id).await?;
     let state = consume(db, student, CONFIRM, &origin.value).await?;
-    let mut stored = state["stored"].clone();
-
-    let counter = assertion(
+    let stored = ceremony::verify(
         &student.id,
         origin,
         &state["challenge"],
         credential,
-        &stored,
-    )
-    .await?;
-    stored["counter"] = json!(counter);
+        &state["stored"],
+    )?;
     let id = stored["id"].as_str().ok_or_else(Failure::denied)?;
     let limit = db.guard(
         "SELECT 1 WHERE (SELECT count(*) FROM student_passkeys WHERE student_id=?)<?",

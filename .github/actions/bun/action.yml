@@ -1,5 +1,5 @@
 name: Bun
-description: Instala o Bun e reaproveita os pacotes dos quatro lockfiles do Atlas.
+description: Instala o Bun e reaproveita os pacotes dos três lockfiles do Atlas.
 inputs:
   populate-cache:
     description: Instalar as dependências e publicar um cache completo nesta revisão.
@@ -22,13 +22,13 @@ runs:
       uses: actions/cache/restore@v6.1.0
       with:
         path: ${{ runner.temp }}/atlas-bun-packages
-        key: atlas-bun-${{ runner.os }}-${{ runner.arch }}-${{ steps.runtime.outputs.bun-version }}-${{ hashFiles('services/frontend/bun.lock', 'services/backend/bun.lock', 'scripts/bun.lock', 'tests/bun.lock') }}
+        key: atlas-bun-${{ runner.os }}-${{ runner.arch }}-${{ steps.runtime.outputs.bun-version }}-${{ hashFiles('services/frontend/bun.lock', 'scripts/bun.lock', 'tests/bun.lock') }}
         restore-keys: |
           atlas-bun-${{ runner.os }}-${{ runner.arch }}-${{ steps.runtime.outputs.bun-version }}-
     - if: inputs.populate-cache == 'true'
       shell: bash
       run: make install-bun
-    - name: Guardar os pacotes dos quatro lockfiles
+    - name: Guardar os pacotes dos três lockfiles
       if: inputs.populate-cache == 'true' && steps.packages.outputs.cache-hit != 'true'
       uses: actions/cache/save@v6.1.0
       with:

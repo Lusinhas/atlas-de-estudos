@@ -5,9 +5,10 @@ use crate::platform::store::Db;
 use crate::transport::request::field;
 use crate::transport::response::{Failure, Result};
 
+use super::super::ceremony;
 use super::super::http::Origin;
 use super::super::store::{attempt, consume, save};
-use super::{assertion, credentials};
+use super::credentials;
 
 const LOGIN: &str = "passkey-login";
 
@@ -22,7 +23,7 @@ pub(in crate::features::factors) async fn start(
         return Err(Failure::denied());
     }
 
-    let options = super::options(origin, json!(credentials)).await?;
+    let options = ceremony::authentication(origin, credentials);
     save(
         db,
         student,
@@ -53,19 +54,18 @@ pub(in crate::features::factors) async fn finish(
         .ok_or_else(Failure::denied)?;
     let raw = row["credential"].as_str().ok_or_else(Failure::denied)?;
     let stored: Value = serde_json::from_str(raw).map_err(|_| Failure::denied())?;
-    let counter = assertion(
+    let updated = ceremony::verify(
         &student.id,
         origin,
         &state["challenge"],
         credential,
         &stored,
-    )
-    .await?;
+    )?;
     let used = db
         .one(
-            "UPDATE student_passkeys SET credential=json_set(credential,'$.counter',?)
+            "UPDATE student_passkeys SET credential=?
          WHERE student_id=? AND id=? AND credential=? RETURNING id",
-            &[json!(counter), json!(student.id), json!(id), json!(raw)],
+            &[updated, json!(student.id), json!(id), json!(raw)],
         )
         .await?;
 

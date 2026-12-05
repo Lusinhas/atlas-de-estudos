@@ -2,18 +2,16 @@ import { cp, mkdir, rm } from "node:fs/promises";
 import { join, resolve } from "node:path";
 
 import { cargo, run } from "./cargo";
-import { npm } from "./npm";
 import { report } from "./text";
 
 const target = resolve(import.meta.dir, "../../services/backend");
 const output = join(target, "build/notices");
 
-const [rust, javascript, sysroot] = await Promise.all([
+const [rust, sysroot] = await Promise.all([
   cargo(target),
-  npm(target),
   run(target, ["rustc", "--print", "sysroot"]),
 ]);
-const components = [...rust, ...javascript].sort(
+const components = rust.sort(
   (a, b) =>
     a.name.localeCompare(b.name, "en") || a.version.localeCompare(b.version, "en"),
 );

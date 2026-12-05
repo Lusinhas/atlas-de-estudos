@@ -35,9 +35,9 @@ O build lê os avisos dos pacotes instalados. Para os textos que faltam, baixa u
 
 ## Worker do backend
 
-`make build-backend` cria `services/backend/build/notices/`. A pasta acompanha o Worker compilado no artefato de CI. Inclua-a ao redistribuir o JavaScript e o WebAssembly. A licença autoral do Atlas fica em `LICENSE-ATLAS`. As licenças e atribuições das crates do grafo WebAssembly e dos pacotes JavaScript incorporados, incluindo SimpleWebAuthn, ficam em `THIRD_PARTY_NOTICES.txt`. Os avisos da biblioteca padrão seguem na pasta `rust/`. A pasta de avisos acompanha o artefato e fica fora dos módulos usados pelo Worker.
+`make build-backend` cria `services/backend/build/notices/`. A pasta acompanha o Worker compilado no artefato de CI. Inclua-a ao redistribuir o JavaScript e o WebAssembly. A licença autoral do Atlas fica em `LICENSE-ATLAS`. As licenças e atribuições das crates do grafo WebAssembly, incluindo `passkey-auth`, ficam em `THIRD_PARTY_NOTICES.txt`. Os avisos da biblioteca padrão seguem na pasta `rust/`. A pasta de avisos acompanha o artefato e fica fora dos módulos usados pelo Worker.
 
-O gerador usa as dependências instaladas nas versões registradas em `Cargo.lock` e `bun.lock` e lê os avisos da biblioteca padrão no componente `rust-docs`, instalado por `make install-worker`. O gerador Utoipa é usado no build. O metaesquema OpenAPI usado nos testes mantém sua própria atribuição e licença.
+O gerador usa as dependências instaladas nas versões registradas em `services/backend/Cargo.lock` e lê os avisos da biblioteca padrão no componente `rust-docs`, instalado por `make install-worker`. O gerador Utoipa é usado no build. O metaesquema OpenAPI usado nos testes mantém sua própria atribuição e licença.
 
 | Backend | O que consultar |
 | --- | --- |

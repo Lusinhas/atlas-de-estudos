@@ -19,8 +19,6 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 <summary>Configuração e build</summary>
 
 - [Cargo.lock](../../services/backend/Cargo.lock) — Fixa as revisões das dependências Rust para reproduzir a compilação com `--locked`.
-- [bun.lock](../../services/backend/bun.lock) — Fixa a versão da biblioteca WebAuthn empacotada com o Worker.
-- [package.json](../../services/backend/package.json) — Declara a dependência JavaScript privada de WebAuthn.
 - [Cargo.toml](../../services/backend/Cargo.toml) — Define a crate `atlas-api`, os alvos dos testes nativos e as dependências de Axum, Workers, D1 e SQLite de teste.
 - [deny.toml](../../services/backend/deny.toml) — Define as regras de licenças, avisos de segurança, origens e versões aceitas no grafo Cargo.
 - [rust-toolchain.toml](../../services/backend/rust-toolchain.toml) — Seleciona a toolchain e os componentes usados para compilar em WebAssembly e verificar o Rust.
@@ -261,6 +259,12 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [state.rs](../../services/backend/src/features/enrollment/recovery/state.rs) — Resolve a conta pelo hash do link, prioriza TOTP e retesta o estado da conta e dos fatores antes da troca.
     - `factors/`
       - [mod.rs](../../services/backend/src/features/factors/mod.rs) — Agrupa a configuração e a segunda etapa de login e expõe os métodos ativos ao serviço de sessões.
+      - `ceremony/`
+        - [mod.rs](../../services/backend/src/features/factors/ceremony/mod.rs) — Constrói o verificador Rust com a origem esperada e verificação de usuário obrigatória.
+        - [assertion.rs](../../services/backend/src/features/factors/ceremony/assertion.rs) — Valida a assinatura e atualiza o contador e o estado de backup de credenciais atuais ou antigas.
+        - [options.rs](../../services/backend/src/features/factors/ceremony/options.rs) — Gera os desafios e as opções de cadastro, confirmação, login e recuperação.
+        - [registration.rs](../../services/backend/src/features/factors/ceremony/registration.rs) — Valida a atestação e extrai a chave pública COSE e o identificador da credencial.
+        - [response.rs](../../services/backend/src/features/factors/ceremony/response.rs) — Lê o envelope WebAuthn do navegador e converte os campos base64url.
       - `http/`
         - [mod.rs](../../services/backend/src/features/factors/http/mod.rs) — Registra as rotas de configuração e verificação de fatores e protege a remoção com reautenticação.
         - [enrollment.rs](../../services/backend/src/features/factors/http/enrollment.rs) — Exige senha e, quando já há um fator ativo, uma verificação recente antes de cadastrar outro.
@@ -268,8 +272,6 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [origin.rs](../../services/backend/src/features/factors/http/origin.rs) — Valida a origem explícita, delimita a exceção de loopback local e deriva o identificador WebAuthn.
       - `passkey/`
         - [mod.rs](../../services/backend/src/features/factors/passkey/mod.rs) — Seleciona as credenciais de um aluno para as cerimônias de cadastro e login.
-        - [bridge.rs](../../services/backend/src/features/factors/passkey/bridge.rs) — Serializa as mensagens da biblioteca WebAuthn entre Rust Wasm e JavaScript no mesmo Worker.
-        - [ceremony.js](../../services/backend/src/features/factors/passkey/ceremony.js) — Gera opções e verifica cadastro e assinatura WebAuthn com a biblioteca SimpleWebAuthn.
         - [enrollment.rs](../../services/backend/src/features/factors/passkey/enrollment.rs) — Confere a criação da passkey e grava a credencial somente depois de validar uma asserção assinada de posse.
         - [login.rs](../../services/backend/src/features/factors/passkey/login.rs) — Verifica um desafio de login e atualiza o contador da credencial com controle de concorrência.
       - `recovery/`
@@ -351,6 +353,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 - `tests/`
   - `account/`
     - [rotation.rs](../../services/backend/tests/account/rotation.rs) — Confere que apenas a sessão ativa da conta habilitada autoriza a troca de senha no momento da gravação.
+  - `passkey/`
+    - [legacy.rs](../../services/backend/tests/passkey/legacy.rs) — Verifica o formato histórico da credencial, a assinatura, o contador e o vínculo com a conta.
+    - [credential.rs](../../services/backend/tests/passkey/credential.rs) — Gera uma chave de teste efêmera e assina um desafio novo para cada execução.
   - `assessment/`
     - [grading.rs](../../services/backend/tests/assessment/grading.rs) — Confere ordenação das respostas, versão, IDs únicos e alternativas válidas na correção da aferição.
   - `catalog/`

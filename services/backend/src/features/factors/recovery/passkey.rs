@@ -5,7 +5,7 @@ use crate::platform::store::Db;
 use crate::transport::request::field;
 use crate::transport::response::{Failure, Result};
 
-use super::super::{passkey::assertion, store::attempt};
+use super::super::{ceremony, store::attempt};
 use super::{Origin, challenge};
 
 pub(crate) async fn proof(
@@ -35,7 +35,7 @@ pub(crate) async fn proof(
         .await?
         .ok_or_else(Failure::denied)?;
     let nonce = &challenge["challenge"];
-    let counter = assertion(student, origin, nonce, assertion_data, &stored).await?;
+    let updated = ceremony::verify(student, origin, nonce, assertion_data, &stored)?;
 
     let guard = db.guard(
         "SELECT 1 FROM student_reset_passkeys c JOIN student_passkeys p
@@ -53,9 +53,9 @@ pub(crate) async fn proof(
         ],
     )?;
     let update = db.sql(
-        "UPDATE student_passkeys SET credential=json_set(credential,'$.counter',?)
+        "UPDATE student_passkeys SET credential=?
          WHERE student_id=? AND id=?",
-        &[json!(counter), json!(student), json!(id)],
+        &[updated, json!(student), json!(id)],
     )?;
 
     Ok([guard, update])
