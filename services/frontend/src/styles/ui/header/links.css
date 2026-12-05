@@ -68,7 +68,6 @@
   font-weight: 700;
   line-height: 1.2;
 }
-.sections [aria-current] {
+.sections [aria-current] .control-face {
   color: #1936a2;
-  background: white;
 }

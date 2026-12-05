@@ -8,6 +8,22 @@ export function entryMotion() {
   rememberDeparture();
   const root = document.documentElement;
   const after = sectionOrder(location.pathname);
+  const main = document.getElementById("conteudo");
+  const ready = () => main?.removeAttribute("aria-busy");
+
+  window.navigation?.addEventListener("navigate", (event) => {
+    if (
+      !event.canIntercept ||
+      event.destination.sameDocument ||
+      event.downloadRequest
+    ) {
+      return;
+    }
+
+    main?.setAttribute("aria-busy", "true");
+    event.signal.addEventListener("abort", ready, { once: true });
+  });
+  window.addEventListener("pageshow", ready);
 
   function arrive() {
     const before = takeDeparture();

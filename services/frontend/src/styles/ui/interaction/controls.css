@@ -1,12 +1,18 @@
 .mast-tools a {
   position: relative;
 }
-.mast-tools a,
-.sections a {
-  transition:
-    translate 135ms cubic-bezier(0.2, 0.75, 0.2, 1),
-    box-shadow 135ms ease-out,
-    background-color 135ms;
+@media (prefers-reduced-motion: no-preference) {
+  .mast-tools a,
+  .sections a {
+    --press-curve: cubic-bezier(0.2, 0.75, 0.2, 1);
+    translate: 0;
+    transition:
+      translate 135ms var(--press-curve),
+      box-shadow 135ms var(--press-curve),
+      background-color 135ms,
+      border-color 135ms,
+      color 135ms;
+  }
 }
 .control-face {
   position: relative;
@@ -22,9 +28,6 @@
   border-radius: inherit;
   pointer-events: none;
 }
-.sections [aria-current] {
-  background: #3b55c5;
-}
 .sections .selected-face {
   background: white;
 }
@@ -33,10 +36,6 @@
   background: #223b7d;
 }
 @media (hover: hover) {
-  .sections a:hover,
-  .mast-tools a:hover {
-    translate: 0 -1px;
-  }
   .sections a:hover {
     background: #445fce;
     box-shadow: 0 3px #203581;
@@ -45,10 +44,18 @@
     box-shadow: 0 4px #132768;
   }
 }
-.sections a:active,
-.mast-tools a:active {
-  translate: 0 1px;
-  transition-duration: 45ms;
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .mast-tools a:hover,
+  .sections a:hover {
+    translate: 0 -1px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .mast-tools a:active,
+  .sections a:active {
+    translate: 0 1px;
+    transition-duration: 45ms;
+  }
 }
 .sections a:active {
   box-shadow: 0 1px #83b2ee;

@@ -1,5 +1,53 @@
 import { expect, type Page, test } from "@playwright/test";
 
+test("o carregamento da seção sinaliza a espera e respeita movimento reduzido", async ({
+  page,
+}) => {
+  const reduced = page.viewportSize()?.width === 390;
+  await page.emulateMedia({ reducedMotion: reduced ? "reduce" : "no-preference" });
+  await page.goto("/");
+
+  const measured = Promise.withResolvers<string[]>();
+  await page.exposeFunction("measureLoadingBar", measured.resolve);
+  await page.getByRole("main").evaluate((element) => {
+    const observer = new MutationObserver(() => {
+      const style = getComputedStyle(element, "::before");
+      Reflect.get(
+        window,
+        "measureLoadingBar",
+      )([
+        element.getAttribute("aria-busy"),
+        style.position,
+        style.height,
+        style.animationDuration,
+      ]);
+      observer.disconnect();
+    });
+    observer.observe(element, { attributes: true, attributeFilter: ["aria-busy"] });
+  });
+
+  const send = Promise.withResolvers<void>();
+  await page.route("**/aulas", async (route) => {
+    await send.promise;
+    await route.continue();
+  });
+
+  const rail = page.getByRole("navigation", { name: "Seções de estudo" });
+  const lessons = rail.getByRole("link", { name: "Aulas" });
+  const visit = lessons.click({ noWaitAfter: true });
+
+  try {
+    const bar = ["true", "fixed", "3px", reduced ? "0s" : "1.2s"];
+    await expect(measured.promise).resolves.toEqual(bar);
+  } finally {
+    send.resolve();
+    await visit;
+  }
+
+  await expect(page).toHaveURL(/\/aulas$/);
+  await expect(page.getByRole("main")).not.toHaveAttribute("aria-busy", "true");
+});
+
 test("as seções deslizam na direção de leitura e respeitam movimento reduzido", async ({
   page,
 }) => {
