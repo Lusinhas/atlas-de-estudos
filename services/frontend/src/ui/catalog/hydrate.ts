@@ -11,7 +11,18 @@ export function hydrateListing(root: HTMLElement) {
   }
 
   const form = root.querySelector<HTMLFormElement>("form[data-catalog-filter]");
-  form?.addEventListener("submit", (event) => {
+  if (!form) {
+    return;
+  }
+
+  const links = form.querySelector("[data-filter-links]");
+  if (links) {
+    for (const type of ["pointerdown", "contextmenu", "click"]) {
+      links.addEventListener(type, (event) => applyDraft(form, event.target));
+    }
+  }
+
+  form.addEventListener("submit", (event) => {
     event.preventDefault();
     const destination = new URL(form.action);
     destination.search = "";
@@ -24,4 +35,25 @@ export function hydrateListing(root: HTMLElement) {
 
     location.assign(destination.href);
   });
+}
+
+function applyDraft(form: HTMLFormElement, target: EventTarget | null) {
+  const link = target instanceof Element ? target.closest("a") : null;
+  if (!link) {
+    return;
+  }
+
+  const query = new URLSearchParams(link.search);
+  for (const input of form.querySelectorAll<HTMLInputElement>(
+    'input:is([type="search"], [type="text"])[name]',
+  )) {
+    const value = input.value.trim();
+    if (value) {
+      query.set(input.name, value);
+    } else {
+      query.delete(input.name);
+    }
+  }
+
+  link.search = query.toString();
 }

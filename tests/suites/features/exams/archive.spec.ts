@@ -44,19 +44,21 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
     expect(single.width).toBeLessThan(single.viewport);
 
     const local = panel.getByRole("link", { name: "BL", exact: true });
+    await page.getByRole("searchbox", { name: "Pesquisar" }).fill("  prova nova  ");
     await local.focus();
     await local.press("Enter");
     await expect(local).toHaveAttribute("aria-current", "true");
     const filters = new URL(page.url()).searchParams;
     expect(Object.fromEntries(filters)).toEqual({
       anos: "2025",
-      busca: "vestibular",
+      busca: "prova nova",
       instituicoes: "local",
     });
+    await page.getByRole("textbox", { name: "Ano" }).clear();
     await all.click();
     await expect(all).toHaveAttribute("aria-current", "true");
     await expect(local).not.toHaveAttribute("aria-current", "true");
-    expect(new URL(page.url()).search).toBe("?anos=2025&busca=vestibular");
+    expect(new URL(page.url()).search).toBe("?busca=prova+nova");
 
     const longName = "SuperintendênciaIntermunicipalDeAvaliaçãoEducacional";
     const names = [

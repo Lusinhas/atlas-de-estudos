@@ -28,7 +28,7 @@ export function Institutions({ url, items }: { url: URL; items: Institution[] })
           )}
         </div>
         {items.length ? (
-          <div className="pr-institution-options">
+          <div className="pr-institution-options" data-filter-links>
             <a href={institutionURL(url)} aria-current={!selected ? "true" : undefined}>
               Todas
             </a>
