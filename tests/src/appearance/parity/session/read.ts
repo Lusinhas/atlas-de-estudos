@@ -15,7 +15,12 @@ export type Download = {
   body: Buffer;
 };
 
-export async function read(start: URL, kind: Kind, permitted: (next: URL) => boolean) {
+export async function read(
+  start: URL,
+  kind: Kind,
+  permitted: (next: URL) => boolean,
+  signal?: AbortSignal,
+) {
   let url = start;
   for (let hop = 0; hop < 5; hop++) {
     const response = await fetch(url, {
@@ -23,7 +28,9 @@ export async function read(start: URL, kind: Kind, permitted: (next: URL) => boo
       credentials: "omit",
       redirect: "manual",
       headers: { Accept: accepts[kind], "Accept-Language": "pt-BR,pt;q=0.9" },
-      signal: AbortSignal.timeout(15_000),
+      signal: signal
+        ? AbortSignal.any([signal, AbortSignal.timeout(15_000)])
+        : AbortSignal.timeout(15_000),
     });
     const location = response.headers.get("location");
     if (response.status < 300 || response.status >= 400 || !location) {

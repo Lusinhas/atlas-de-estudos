@@ -121,6 +121,8 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [screens.ts](../../tests/src/appearance/visual/cases/screens.ts) — Identifica as rotas de referência por nome e define as larguras de celular e computador.
   - **features/**
 
+    - **documentation/**
+      - [swagger.spec.ts](../../tests/src/features/documentation/swagger.spec.ts) — Abre a documentação OpenAPI real, confere a leitura sem cookies ou tráfego externo e verifica os métodos HTTP aceitos pela página.
     - **navigation/**
 
       - [controls.spec.ts](../../tests/src/features/navigation/controls.spec.ts) — Verifica a imagem do atalho de sincronização, sua adaptação à largura, o foco e a navegação pela tecla Enter.
@@ -155,6 +157,13 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [http.ts](../../tests/src/platform/hosting/http.ts) — Controla pela entrada e saída padrão a instância local solicitada pelos testes de contrato HTTP em Rust.
       - [index.ts](../../tests/src/platform/hosting/index.ts) — Cria o estado temporário, aplica migrações, prepara a conta editorial, carrega o acervo quando solicitado e limpa os Workers e seus recursos ao terminar.
       - [local.ts](../../tests/src/platform/hosting/local.ts) — Valida a origem local permitida para as suítes que podem modificar dados.
+    - **probe/**
+
+      - [index.ts](../../tests/src/platform/probe/index.ts) — Ativa a sonda somente com a origem configurada e traduz os resultados em uma linha JSON e no código de saída do processo.
+      - [access.ts](../../tests/src/platform/probe/access.ts) — Valida a origem e libera apenas leituras públicas da aula escolhida, do caderno e dos arquivos do site, com requisições sem credenciais e sem redirecionamentos.
+      - [journey.ts](../../tests/src/platform/probe/journey.ts) — Descobre a aula na biblioteca, confirma o texto de leitura, salva a anotação pela interface e procura seu conteúdo e vínculo no caderno recarregado.
+      - [probe.spec.ts](../../tests/src/platform/probe/probe.spec.ts) — Testa sucesso e falhas independentes na aula e na reabertura do caderno com Workers locais, além das restrições de rede.
+      - [session.ts](../../tests/src/platform/probe/session.ts) — Controla a sessão temporária do Chromium, o prazo da execução e o resultado de cada etapa.
     - **recovery/**
 
       - [archive.test.ts](../../tests/src/platform/recovery/archive.test.ts) — Exporta o acervo sintético pelos endpoints autenticados, restaura os volumes em D1 e R2 novos e confere as leituras públicas. Exercita rejeições de acesso, arquivo inválido, restauração incompleta e mídia adulterada.
