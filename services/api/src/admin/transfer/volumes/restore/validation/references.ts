@@ -1,5 +1,6 @@
 import { references } from "../../../../../media/references";
 import { isRow, type Row } from "../../../../../runtime";
+import { batches } from "../data/batches";
 
 const fields: Record<string, string> = {
   parentId: "subjects",
@@ -45,17 +46,23 @@ export function constraints(records: Row[]) {
 
   const clauses: string[] = [];
   const args: string[] = [];
+  const relations = Array.from(target, ([table, ids]) => ({
+    table,
+    ids,
+    match: "t.id=r.value",
+  }));
+  relations.push({
+    table: "assets",
+    ids: media,
+    match: "t.key=r.value OR t.id=r.value",
+  });
 
-  for (const [table, ids] of target) {
-    clauses.push(`NOT EXISTS(SELECT 1 FROM json_each(?) r WHERE NOT EXISTS
-      (SELECT 1 FROM ${table} t WHERE t.id=r.value))`);
-    args.push(JSON.stringify([...ids]));
-  }
-
-  if (media.size) {
-    clauses.push(`NOT EXISTS(SELECT 1 FROM json_each(?) r WHERE NOT EXISTS
-      (SELECT 1 FROM assets t WHERE t.key=r.value OR t.id=r.value))`);
-    args.push(JSON.stringify([...media]));
+  for (const { table, ids, match } of relations) {
+    for (const { input } of batches([...ids], (id) => id)) {
+      clauses.push(`NOT EXISTS(SELECT 1 FROM json_each(?) r WHERE NOT EXISTS
+        (SELECT 1 FROM ${table} t WHERE ${match}))`);
+      args.push(input);
+    }
   }
 
   return { guard: clauses.join(" AND ") || "1", args };

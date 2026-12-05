@@ -29,14 +29,14 @@ export function questionChildren(db: D1Database, records: Row[]) {
         "DELETE FROM question_solutions WHERE question_id IN (SELECT value FROM json_each(?))",
       )
       .bind(ids),
-    writeRows(
+    ...writeRows(
       db,
       "question_choices",
       [...choiceColumns, "question_id"],
       choices,
       false,
     ),
-    writeRows(
+    ...writeRows(
       db,
       "question_solutions",
       [...solutionColumns, "question_id"],
