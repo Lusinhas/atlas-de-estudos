@@ -112,6 +112,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [review.ts](../../tests/src/appearance/visual/analysis/review.ts) — Interpreta as telas e posições solicitadas e identifica erros de status, títulos, imagens, carregamento e largura.
       - **capture/**
 
+        - [browser.ts](../../tests/src/appearance/visual/capture/browser.ts) — Define o executável e a rasterização de fontes que as suítes e os comparadores usam ao abrir o Chromium.
         - [index.ts](../../tests/src/appearance/visual/capture/index.ts) — Prepara sessões de leitura, aguarda o carregamento e fotografa a página na posição de rolagem solicitada.
         - [viewport.ts](../../tests/src/appearance/visual/capture/viewport.ts) — Posiciona a rolagem e mede o conteúdo que o navegador exibe, incluindo imagens carregadas e transbordamento horizontal.
       - **cases/**

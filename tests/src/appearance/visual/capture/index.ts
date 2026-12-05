@@ -2,6 +2,7 @@ import type { Browser, BrowserContext } from "@playwright/test";
 
 import { viewport } from "./viewport";
 
+export { chromiumOptions } from "./browser";
 export { viewport };
 
 export const pending =

@@ -1,9 +1,9 @@
 import { defineConfig } from "@playwright/test";
+import { chromiumOptions } from "./src/appearance/visual/capture/browser";
 import { localOrigin } from "./src/platform/hosting/local";
 
 const port = Bun.env.ATLAS_TEST_PORT || "8791";
 const baseURL = localOrigin(Bun.env.ATLAS_TEST_URL || `http://127.0.0.1:${port}`);
-const executablePath = Bun.env.ATLAS_CHROMIUM;
 
 export default defineConfig({
   testDir: "src",
@@ -17,7 +17,7 @@ export default defineConfig({
     locale: "pt-BR",
     timezoneId: "America/Sao_Paulo",
     trace: "retain-on-failure",
-    launchOptions: executablePath ? { executablePath } : {},
+    launchOptions: chromiumOptions,
   },
   projects: [
     { name: "computador", use: { viewport: { width: 1440, height: 900 } } },

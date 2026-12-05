@@ -2,6 +2,7 @@ import { resolve } from "node:path";
 import { chromium } from "@playwright/test";
 import { catalogCases } from "~/appearance/catalog";
 import { startCandidate } from "~/appearance/hosting";
+import { chromiumOptions } from "~/appearance/visual/capture";
 import { viewports } from "~/appearance/visual/cases";
 import { inspectDevice, testCases } from "./run";
 
@@ -11,9 +12,7 @@ const host = await startCandidate();
 
 try {
   const cases = [...selected, ...(await catalogCases(host.read))];
-  const browser = await chromium.launch({
-    executablePath: Bun.env.ATLAS_CHROMIUM || undefined,
-  });
+  const browser = await chromium.launch(chromiumOptions);
 
   try {
     const results = await Promise.all(

@@ -4,7 +4,7 @@ import { resolve } from "node:path";
 import { chromium } from "@playwright/test";
 
 import { difference, problems, selection } from "./analysis";
-import { photograph, session } from "./capture";
+import { chromiumOptions, photograph, session } from "./capture";
 import { screens, viewports } from "./cases";
 
 const [before, after, ...options] = Bun.argv.slice(2);
@@ -20,15 +20,9 @@ if (roots.some((root) => !["http:", "https:"].includes(root.protocol))) {
   throw new Error("Use endereços HTTP ou HTTPS.");
 }
 
-const output = resolve(
-  import.meta.dir,
-  "../../.atlas/visual",
-  new Date().toISOString().replaceAll(":", "-"),
-);
+const output = resolve(".atlas/visual", new Date().toISOString().replaceAll(":", "-"));
 await mkdir(output, { recursive: true });
-const browser = await chromium.launch({
-  executablePath: Bun.env.ATLAS_CHROMIUM || undefined,
-});
+const browser = await chromium.launch(chromiumOptions);
 const report = [];
 
 try {
