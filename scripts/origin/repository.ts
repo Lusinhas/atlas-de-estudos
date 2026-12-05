@@ -16,7 +16,17 @@ export function currentSources(): Document[] {
     .toString()
     .split("\0")
     .filter(authored)
-    .map((path) => ({ path, body: readFileSync(path, "utf8") }));
+    .flatMap((path) => {
+      try {
+        return [{ path, body: readFileSync(path, "utf8") }];
+      } catch (error) {
+        if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+          return [];
+        }
+
+        throw error;
+      }
+    });
 }
 
 export function priorSources(reference: string): Document[] {

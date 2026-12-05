@@ -19,6 +19,7 @@ export async function verify(part?: string) {
         }
       }
     }
+    layout("services/frontend/scripts", errors);
     for (const group of ["local", "release", "verify", "origin"]) {
       layout(`scripts/${group}`, errors);
     }
