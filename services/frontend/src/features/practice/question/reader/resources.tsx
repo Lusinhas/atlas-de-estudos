@@ -27,11 +27,12 @@ export function Resources({ q }: { q: Question }) {
 
   async function save() {
     try {
+      const exam = `${q.exam.institution.shortName} ${q.exam.year}`;
       await saveNote(
         "question",
         q.id,
         text,
-        q.topic?.name ?? `Questão ${q.number}`,
+        `${exam} · Questão ${q.code ?? q.number}`,
         location.pathname,
       );
       cache(text);
