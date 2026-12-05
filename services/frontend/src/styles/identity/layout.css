@@ -76,6 +76,19 @@
     max-width: 480px;
     margin-block: auto;
   }
+  .identity:has(> .identity-back) {
+    flex: 1;
+    display: grid;
+    grid-template-rows: minmax(max-content, 1fr) auto minmax(0, 1fr);
+    margin-block: 0;
+    padding-block: 0.75rem;
+  }
+  .identity-back {
+    align-self: start;
+    justify-self: start;
+    min-height: 44px;
+    margin-bottom: 0.6rem;
+  }
   .identity-card {
     display: block;
   }
