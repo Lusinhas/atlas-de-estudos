@@ -7,4 +7,5 @@ export {
   archiveSections,
 } from "./format";
 export { inspectArchiveSelection } from "./inspection";
+export { packArchive } from "./packing";
 export * from "./parts";
