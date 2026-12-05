@@ -1,4 +1,11 @@
+import { apiErrorDtoSchema } from "@atlas/core";
 import { apiFetch } from "@atlas/transport";
+
+export class VaultGone extends Error {
+  constructor(readonly vaultId: string) {
+    super("Este cofre foi excluído.");
+  }
+}
 
 export interface Access {
   vaultId: string;
@@ -40,6 +47,14 @@ export async function request<T>(
   });
 
   if (!response.ok) {
+    if (
+      options.access &&
+      response.status === 410 &&
+      (await confirmsErasure(response))
+    ) {
+      throw new VaultGone(options.access.vaultId);
+    }
+
     const auth = response.status === 401 || response.status === 403;
     throw new Error(
       auth
@@ -49,4 +64,16 @@ export async function request<T>(
   }
 
   return schema.parse(await response.json());
+}
+
+async function confirmsErasure(response: Response) {
+  const contentType = response.headers.get("Content-Type")?.split(";")[0]?.trim();
+
+  if (contentType?.toLowerCase() !== "application/json") {
+    return false;
+  }
+
+  const error = apiErrorDtoSchema.safeParse(await response.json().catch(() => null));
+
+  return error.success && error.data.error.code === "VAULT_GONE";
 }
