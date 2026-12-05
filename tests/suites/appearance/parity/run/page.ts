@@ -1,6 +1,7 @@
 import type { Page } from "@playwright/test";
 import { compareRegion } from "~/appearance/capture";
 import type { CatalogPage } from "~/appearance/catalog";
+import { measureLayout } from "~/appearance/parity/layout";
 import { reveal, type StateCase, stateRegion } from "~/appearance/parity/states";
 
 import { compareBoard } from "./board";
@@ -50,6 +51,11 @@ export async function inspectScreen(
           });
 
     results.push({ name, ...comparison });
+  }
+
+  if ("steps" in screen) {
+    const [{ page: reference }, { page: candidate }] = sessions;
+    results.push(...(await measureLayout(reference, candidate, screen, prefix)));
   }
 
   return results;

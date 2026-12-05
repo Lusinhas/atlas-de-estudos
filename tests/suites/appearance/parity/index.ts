@@ -7,7 +7,8 @@ import { publicHome } from "~/appearance/parity/selection/regions";
 import { catalogReadingStates, states } from "~/appearance/parity/states";
 import { chromiumOptions } from "~/appearance/visual/capture";
 import { viewports } from "~/appearance/visual/cases";
-import { inspectDevice, testCases } from "./run";
+import { layoutCases } from "./layout";
+import { inspectDevice, inspectIntermediate, testCases } from "./run";
 
 const policy = await publishedPolicy();
 const scope = policy.accessRequired ? "public-home" : "public-catalog";
@@ -21,7 +22,8 @@ try {
     ? [...testCases(Bun.env.PARITY_BASE), ...catalog]
     : [{ name: "inicio", path: "/", regions: publicHome }];
   const interactive = publicHost
-    ? [...states.filter((state) => !state.local), ...catalogReadingStates(catalog)]
+    ? [...states.filter((state) => !state.local),
+        ...layoutCases, ...catalogReadingStates(catalog)]
     : states.filter((state) => state.restricted);
   const browser = await chromium.launch(chromiumOptions);
 
@@ -38,6 +40,9 @@ try {
         ),
       ),
     );
+    if (publicHost) {
+      results.push(await inspectIntermediate(browser, host.origin, output));
+    }
     const reference = Bun.env.PARITY_LOCAL_REFERENCE;
     if (reference && !publicHost) {
       console.log(

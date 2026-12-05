@@ -77,6 +77,20 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [colors.spec.ts](../../tests/suites/appearance/parity/checks/colors.spec.ts) — Testa cores, bordas suavizadas e deslocamento horizontal com elementos em posições fracionárias e páginas de alturas diferentes.
         - [states.spec.ts](../../tests/suites/appearance/parity/checks/states.spec.ts) — Compara o sumário aberto, verifica a restauração da geometria e detecta texto alterado dentro do popover.
         - [surface.ts](../../tests/suites/appearance/parity/checks/surface.ts) — Abre páginas locais simuladas com um controle de dimensões conhecidas para os testes do comparador.
+      - **geometry/**
+
+        - [index.ts](../../tests/suites/appearance/parity/geometry/index.ts) — Compara a composição e a janela capturada depois de cada ação explorada.
+        - [anchors.ts](../../tests/suites/appearance/parity/geometry/anchors.ts) — Identifica componentes semânticos visíveis, dimensões, foco e vizinhos na árvore.
+        - [compare.ts](../../tests/suites/appearance/parity/geometry/compare.ts) — Relaciona os componentes equivalentes e detecta alteração de presença, dimensão ou foco.
+        - [gaps.ts](../../tests/suites/appearance/parity/geometry/gaps.ts) — Compara espaçamentos e as faixas pintadas entre componentes vizinhos.
+        - [geometry.spec.ts](../../tests/suites/appearance/parity/geometry/geometry.spec.ts) — Detecta uma divisão ausente mesmo quando a diferença ocupa menos de 1% da janela.
+      - **layout/**
+
+        - [index.ts](../../tests/suites/appearance/parity/layout/index.ts) — Executa as medições de layout por pares em ambas as origens.
+        - [cases.ts](../../tests/suites/appearance/parity/layout/cases.ts) — Registra os pares de componentes e as divisórias do leitor, caderno, cursos e listagens.
+        - [distance.ts](../../tests/suites/appearance/parity/layout/distance.ts) — Mede a distância vertical entre as bordas de dois componentes explícitos.
+        - [divider.ts](../../tests/suites/appearance/parity/layout/divider.ts) — Compara a cor, a espessura e a posição da divisória em uma faixa pintada.
+        - [measure.spec.ts](../../tests/suites/appearance/parity/layout/measure.spec.ts) — Confere deslocamento relativo e equivalência entre divisórias desenhadas em CSS.
       - **run/**
 
         - [board.ts](../../tests/suites/appearance/parity/run/board.ts) — Confere nome, destino, foco e dimensões da banca selecionada no painel remodelado.

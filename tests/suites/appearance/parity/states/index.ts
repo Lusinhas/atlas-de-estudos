@@ -1,5 +1,6 @@
 import type { Page } from "@playwright/test";
 import type { CatalogPage } from "~/appearance/catalog";
+import type { Gap } from "~/appearance/parity/layout";
 import { applySteps, type Side, type Step, selector, type Target } from "./action";
 import { catalogStates } from "./catalog";
 import { platformStates } from "./platform";
@@ -17,6 +18,8 @@ export type StateCase = {
   before?: Target;
   verify?(page: Page): Promise<void>;
   state: Target;
+  gaps?: Gap[];
+  dividers?: Gap[];
   regions: { name: string; target: Target; expected?: string }[];
 };
 
