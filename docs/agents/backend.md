@@ -19,6 +19,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 <summary>Configuração e build</summary>
 
 - [Cargo.lock](../../services/backend/Cargo.lock) — Fixa as revisões das dependências Rust para reproduzir a compilação com `--locked`.
+- [build.rs](../../services/backend/build.rs) — Constrói a referência pública via Utoipa e verifica operações e referências antes de gerar o JSON incorporado.
+- [bun.lock](../../services/backend/bun.lock) — Fixa a versão da biblioteca WebAuthn empacotada com o Worker.
+- [package.json](../../services/backend/package.json) — Declara a dependência JavaScript privada de WebAuthn.
 - [Cargo.toml](../../services/backend/Cargo.toml) — Define a crate `atlas-api`, os alvos dos testes nativos e as dependências de Axum, Workers, D1 e SQLite de teste.
 - [rust-toolchain.toml](../../services/backend/rust-toolchain.toml) — Seleciona a toolchain e os componentes usados para compilar em WebAssembly e verificar o Rust.
 - [rustfmt.toml](../../services/backend/rustfmt.toml) — Define as regras de formatação do código Rust do serviço.
@@ -57,6 +60,44 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - [events.rs](../../services/backend/src/application/events.rs) — Recebe eventos HTTP, despacha o roteador e executa as limpezas agendadas de mídia e contadores, com registro restrito de falhas.
     - [mod.rs](../../services/backend/src/application/mod.rs) — Conecta os eventos do Worker e disponibiliza o construtor do roteador da aplicação.
     - [routing.rs](../../services/backend/src/application/routing.rs) — Combina roteadores de domínio, estado do Worker, resposta de rota ausente e middleware HTTP.
+  - `contracts/`
+    - [mod.rs](../../services/backend/src/contracts/mod.rs) — Reúne os contratos públicos permitidos e registra seus esquemas antes de construir a especificação.
+    - `bank/`
+      - [mod.rs](../../services/backend/src/contracts/bank/mod.rs) — Agrega operações e modelos do banco de questões e de provas.
+      - [models.rs](../../services/backend/src/contracts/bank/models.rs) — Define cartões, cadernos, metadados de questão, alternativas e resoluções exibidas.
+      - [routes.rs](../../services/backend/src/contracts/bank/routes.rs) — Documenta os filtros, a paginação e a leitura de questões por ocorrência em caderno.
+    - `catalog/`
+      - [mod.rs](../../services/backend/src/contracts/catalog/mod.rs) — Registra os modelos e operações de descoberta do acervo.
+      - [models.rs](../../services/backend/src/contracts/catalog/models.rs) — Define saúde, contagens, filtros de instituições, busca e painel público.
+      - [routes.rs](../../services/backend/src/contracts/catalog/routes.rs) — Registra saúde, inventário, instituições, busca e painel com os parâmetros aceitos.
+    - `common/`
+      - [contract.rs](../../services/backend/src/contracts/common/contract.rs) — Constrói info, componentes, segurança por cookie e itens da especificação usando os modelos do Utoipa.
+      - [fields.rs](../../services/backend/src/contracts/common/fields.rs) — Cria referências locais, arrays tipados e objetos com campos obrigatórios.
+      - [mod.rs](../../services/backend/src/contracts/common/mod.rs) — Expõe a montagem Utoipa e os auxiliares de campos e operações às famílias de contratos.
+      - [operation.rs](../../services/backend/src/contracts/common/operation.rs) — Acrescenta parâmetros de caminho, segurança e respostas HTTP comuns à operação publicada.
+      - [operations.rs](../../services/backend/src/contracts/common/operations.rs) — Reúne formatos de consulta, paginação e POST JSON compartilhados pelas rotas públicas.
+    - `media/`
+      - [mod.rs](../../services/backend/src/contracts/media/mod.rs) — Conecta a documentação da mídia e da própria referência OpenAPI ao documento público.
+      - [routes.rs](../../services/backend/src/contracts/media/routes.rs) — Descreve a chave com barras, os intervalos, as requisições condicionais e a variante HEAD sem corpo.
+    - `practice/`
+      - [assessment.rs](../../services/backend/src/contracts/practice/assessment.rs) — Detalha versão e escolhas da aferição, questões vinculadas e a devolutiva da correção.
+      - [mod.rs](../../services/backend/src/contracts/practice/mod.rs) — Combina contratos públicos de simulado, aferição e leitura offline e revisões.
+      - [notebook.rs](../../services/backend/src/contracts/practice/notebook.rs) — Registra revisão e leitura offline e descreve os pacotes e as aulas de treino surpresa.
+      - [routes.rs](../../services/backend/src/contracts/practice/routes.rs) — Expõe os métodos de sorteio, leitura e correção com limites de corpo e quantidade.
+      - [simulation.rs](../../services/backend/src/contracts/practice/simulation.rs) — Define itens sorteados, respostas com revisão e resultados de tentativa do simulado.
+    - `reading/`
+      - [mod.rs](../../services/backend/src/contracts/reading/mod.rs) — Reúne a especificação de cursos, aulas, suplementos e trilhas públicas.
+      - [models.rs](../../services/backend/src/contracts/reading/models.rs) — Define blocos, mídia, aula, curso, etapa e vizinhos da leitura.
+      - [routes.rs](../../services/backend/src/contracts/reading/routes.rs) — Documenta catálogos de aulas e estratégias, endereços de leitura, cursos, trilhas e treino surpresa.
+      - [supplement.rs](../../services/backend/src/contracts/reading/supplement.rs) — Define as formas públicas de exemplos, guias, conceitos e suplementos de aula.
+      - [training.rs](../../services/backend/src/contracts/reading/training.rs) — Descreve os totais de uma trilha, suas etapas e as referências a aulas, questões e redações.
+    - `types/`
+      - [mod.rs](../../services/backend/src/contracts/types/mod.rs) — Registra os esquemas públicos do envelope de erro e do próprio documento OpenAPI.
+      - [records.rs](../../services/backend/src/contracts/types/records.rs) — Reúne esquemas reutilizáveis de campos, paginação e referências opcionais.
+    - `writing/`
+      - [mod.rs](../../services/backend/src/contracts/writing/mod.rs) — Liga rotas e modelos públicos do catálogo de redação.
+      - [models.rs](../../services/backend/src/contracts/writing/models.rs) — Define propostas, modelos, repertórios, textos de apoio e totais da biblioteca.
+      - [routes.rs](../../services/backend/src/contracts/writing/routes.rs) — Documenta filtros de redação, leitura de cada coleção e a consulta da biblioteca.
   - `platform/`
     - [mod.rs](../../services/backend/src/platform/mod.rs) — Expõe persistência e liga os módulos de criptografia, monitoramento e compatibilidade HTTP.
     - `crypto/`
@@ -73,6 +114,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [records.rs](../../services/backend/src/platform/store/records.rs) — Decodifica projeções SQL, restaura valores JSON e omite colunas marcadas como internas.
   - `transport/`
     - [mod.rs](../../services/backend/src/transport/mod.rs) — Define o ponto de acesso aos utilitários comuns de requisição, parâmetros e resposta HTTP.
+    - `documentation/`
+      - [mod.rs](../../services/backend/src/transport/documentation/mod.rs) — Exporta a rota da referência compilada para o roteador da aplicação.
+      - [route.rs](../../services/backend/src/transport/documentation/route.rs) — Entrega o JSON OpenAPI incorporado no Worker sem gerar ou buscar o documento a cada requisição.
     - `request/`
       - [body.rs](../../services/backend/src/transport/request/body.rs) — Lê campos, cabeçalhos, identificadores, JSON e multipart com validação e limites de tamanho.
       - [mod.rs](../../services/backend/src/transport/request/mod.rs) — Expõe os validadores de requisição e separa o tratamento de corpo dos parâmetros de consulta.

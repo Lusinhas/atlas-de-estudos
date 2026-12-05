@@ -1,3 +1,4 @@
+pub(crate) mod documentation;
 pub mod request;
 pub mod response;
 
