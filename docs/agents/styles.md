@@ -148,7 +148,6 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/desktop/](../../services/frontend/src/styles/practice/desktop/)
 
 - [index.ts](../../services/frontend/src/styles/practice/desktop/index.ts) — Reúne os ajustes para desktop dos formulários de prática, das abas da oficina e do arquivo de provas.
-- [archive.css](../../services/frontend/src/styles/practice/desktop/archive.css) — Alinha o rótulo de instituição às opções disponíveis na primeira linha do formulário em telas largas.
 - [frame.css](../../services/frontend/src/styles/practice/desktop/frame.css) — Dimensiona a arte dos banners e as colunas de busca, seleção e filtros de prática no desktop.
 - [writing.css](../../services/frontend/src/styles/practice/desktop/writing.css) — Dimensiona as abas da oficina no desktop e destaca a seção atual por fundo, borda e sombra.
 

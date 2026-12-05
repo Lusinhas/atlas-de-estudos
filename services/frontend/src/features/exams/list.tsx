@@ -66,7 +66,9 @@ export function Exams({
           </div>
         </div>
       </form>
-      <SectionTitle>{formatCount(listing.total)} cadernos</SectionTitle>
+      <SectionTitle>
+        {formatCount(listing.total)} {listing.total === 1 ? "caderno" : "cadernos"}
+      </SectionTitle>
       <ul aria-label="Cadernos de prova" className="pr-list">
         {listing.items.map((exam) => (
           <Row
@@ -76,7 +78,8 @@ export function Exams({
             action="Abrir caderno"
             items={[exam.institution.shortName, exam.year, exam.phase]}
           >
-            {exam.questionCount ?? 0} questões
+            {exam.questionCount ?? 0}{" "}
+            {exam.questionCount === 1 ? "questão" : "questões"}
           </Row>
         ))}
       </ul>

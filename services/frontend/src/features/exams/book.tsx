@@ -44,7 +44,7 @@ export function Book({
       <SectionTitle>
         {original > total
           ? "Questões deste caderno"
-          : `${total} questões neste caderno`}
+          : `${total} ${total === 1 ? "questão" : "questões"} neste caderno`}
       </SectionTitle>
       {original > total && (
         <p className="pr-count">

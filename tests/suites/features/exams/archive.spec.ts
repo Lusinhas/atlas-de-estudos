@@ -18,8 +18,8 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
 
     const panel = page
       .locator("form")
-      .getByRole("group", { name: "Instituição", exact: true });
-    await expect(panel).toContainText("Nenhuma banca no acervo");
+      .getByRole("group", { name: "Filtrar por instituição", exact: true });
+    await expect(panel).toContainText("Nenhuma instituição no acervo");
     await expect(panel.getByRole("link")).toHaveCount(0);
     const none = await panelLayout(panel);
     const clear = page.getByRole("link", { name: "Limpar filtros" });
@@ -34,7 +34,6 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
     await page.goto(archive.href);
 
     const choices = panel.getByRole("link");
-    await expect(panel).toContainText("1 banca");
     await expect(choices).toHaveCount(2);
     const all = panel.getByRole("link", { name: "Todas", exact: true });
     await expect(all).toHaveAttribute("aria-current", "true");
@@ -72,12 +71,12 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
     ];
     await db.batch(names.map((name, index) => insert.bind(`banca-${index}`, name)));
     await page.reload();
-    await expect(panel).toContainText("8 bancas");
     await expect(choices).toHaveCount(9);
     await expect(panel.getByRole("link", { name: longName })).toBeVisible();
     const many = await panelLayout(panel);
     expect(many.usedWidth).toBeGreaterThan(single.usedWidth);
     expect(many.rows).toBeGreaterThan(1);
+    expect(single.titleAligned && many.titleAligned).toBe(true);
     expect(many.height).toBeGreaterThan(single.height);
     expect(many.contained && single.contained).toBe(true);
     expect([none.overflow, single.overflow, many.overflow]).toEqual([

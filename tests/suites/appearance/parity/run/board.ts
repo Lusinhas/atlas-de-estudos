@@ -31,7 +31,11 @@ async function inspectReference(
   destination: string,
 ) {
   const page = reference.page();
-  if (await page.getByRole("group", { name: "Instituição", exact: true }).count()) {
+  if (
+    await page
+      .getByRole("group", { name: "Filtrar por instituição", exact: true })
+      .count()
+  ) {
     return inspectGroup(page, expected, destination);
   }
 
@@ -47,7 +51,10 @@ async function inspectReference(
 }
 
 async function inspectGroup(page: Page, expected: string, destination: string) {
-  const group = page.getByRole("group", { name: "Instituição", exact: true });
+  const group = page.getByRole("group", {
+    name: "Filtrar por instituição",
+    exact: true,
+  });
   await expect(group).toHaveCount(1);
   await expect(group.locator('a[aria-current="true"]')).toHaveCount(1);
   const selected = group.getByRole("link", { name: expected, exact: true });
