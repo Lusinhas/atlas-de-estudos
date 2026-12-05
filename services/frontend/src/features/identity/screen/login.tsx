@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { navigate } from "~/features/identity/access";
-import { Action } from "~/features/identity/controls";
+import { Action, Secret } from "~/features/identity/controls";
 import { MfaChallenge } from "~/features/identity/factors";
 import { destination, type StudentSession, submit } from "~/features/identity/session";
 import { Icon } from "~/ui/elements";
-import { Credentials } from "./register";
+import { Email } from "./register";
 
 export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
   const [state, update] = useState(initial);
@@ -30,11 +30,18 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
           }
         }}
       >
-        <Credentials />
-        <a className="forgot-password" href="/?conta=recuperar">
-          <Icon name="key" size={19} />
-          Esqueci minha senha
-        </a>
+        <Email />
+        <Secret
+          label="Senha"
+          action={
+            <a className="forgot-password" href="/?conta=recuperar">
+              <span>
+                <Icon name="key" size={16} />
+                Esqueci minha senha
+              </span>
+            </a>
+          }
+        />
       </Action>
       {state.registrationOpen && (
         <a href={state.accessRequired ? "/?conta=cadastro" : "/cadastro"}>

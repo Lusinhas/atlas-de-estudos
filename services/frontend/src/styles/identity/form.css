@@ -37,30 +37,34 @@
 .identity .forgot-password {
   display: inline-flex;
   align-items: center;
-  justify-self: end;
-  gap: 0.45rem;
   min-height: 44px;
-  padding: 0.4rem 0.8rem;
+  color: #263f76;
+  font-size: 0.83rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+.identity .forgot-password span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.55rem;
   border: 1px solid #90a5c6;
   border-radius: 8px;
   background: #f1f6ff;
   box-shadow: 0 2px #becde2;
-  color: #263f76;
-  font-size: 0.875rem;
-  font-weight: 650;
-  text-decoration: none;
 }
 @media (hover: hover) {
-  .identity .forgot-password:hover {
+  .identity .forgot-password:hover span {
     border-color: #566fa0;
     background: #e3edff;
   }
 }
 .identity .forgot-password:focus-visible {
+  border-radius: 8px;
   outline: 3px solid var(--blue);
   outline-offset: 3px;
 }
-.identity .forgot-password:active {
+.identity .forgot-password:active span {
   background: #dbe7fb;
   box-shadow: inset 0 1px #98adc9;
 }
