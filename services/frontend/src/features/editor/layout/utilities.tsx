@@ -18,6 +18,9 @@ export function Utilities({ state }: { state: EditorState }) {
   function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const body = new FormData(e.currentTarget);
+    if (upload && !String(body.get("key") ?? "").trim()) {
+      body.delete("key");
+    }
     action.run(async () => {
       const result = await request(
         upload ? "assets" : "institutions",
