@@ -1,7 +1,7 @@
 use crate::openapi::Contract;
 
-mod exams;
 mod components;
+mod exams;
 mod questions;
 mod routes;
 
