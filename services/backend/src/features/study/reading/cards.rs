@@ -1,13 +1,38 @@
 use serde_json::Value;
 
+use super::Navigation;
 use crate::platform::{http::Error, store::Store};
 
-pub fn scope(strategy: bool) -> &'static str {
+pub(super) const STRATEGY_COURSE: &str = "estrategias-de-prova";
+const ORDER: &str = "_coursePosition,_modulePosition,position,id";
+
+fn scope(strategy: bool) -> &'static str {
     if strategy {
-        "courseSlug='estrategias-de-prova'"
+        "courseSlug = ?"
     } else {
-        "courseSlug<>'estrategias-de-prova'"
+        "courseSlug != ?"
     }
+}
+
+pub(super) async fn strategy_navigation(
+    db: &Store,
+    id: &str,
+) -> Result<Navigation, Error> {
+    let query = format!(
+        "WITH sequence AS (
+            SELECT id current, lag(id) OVER path previous, lead(id) OVER path next
+            FROM atlas_lesson WHERE courseSlug = ?1 WINDOW path AS (ORDER BY {ORDER})
+        )
+        SELECT l.* FROM sequence s JOIN atlas_lesson l
+        ON l.id IN (s.previous, s.current, s.next)
+        WHERE s.current = ?2 ORDER BY {ORDER}"
+    );
+    let rows = db.rows(&query, &[STRATEGY_COURSE, id]).await?;
+
+    Ok(
+        Navigation::find(id, rows.iter().map(|lesson| (lesson, None)))
+            .unwrap_or_default(),
+    )
 }
 
 pub async fn list(
@@ -17,7 +42,7 @@ pub async fn list(
     strategy: bool,
 ) -> Result<Value, Error> {
     let mut f = crate::platform::store::Filter::default();
-    f.require(scope(strategy));
+    f.bind(scope(strategy), STRATEGY_COURSE);
 
     for (key, col) in [
         ("course", "courseSlug"),
@@ -28,13 +53,7 @@ pub async fn list(
     }
 
     f.full_text(p, "lessons");
-    db.list(
-        "atlas_lesson",
-        &f,
-        "_coursePosition,_modulePosition,position,id",
-        page,
-    )
-    .await
+    db.list("atlas_lesson", &f, ORDER, page).await
 }
 
 pub async fn facets(db: &Store, strategy: bool) -> Result<Value, Error> {
@@ -45,7 +64,7 @@ pub async fn facets(db: &Store, strategy: bool) -> Result<Value, Error> {
                 "SELECT _area area,_area value,count(*) count FROM atlas_lesson
         WHERE {scope} GROUP BY _area ORDER BY _area"
             ),
-            &[],
+            &[STRATEGY_COURSE],
         )
         .await?;
     let kinds = db
@@ -54,7 +73,7 @@ pub async fn facets(db: &Store, strategy: bool) -> Result<Value, Error> {
                 "SELECT kind,kind value,count(*) count FROM atlas_lesson
         WHERE {scope} GROUP BY kind ORDER BY kind"
             ),
-            &[],
+            &[STRATEGY_COURSE],
         )
         .await?;
     let courses = db
@@ -66,7 +85,7 @@ pub async fn facets(db: &Store, strategy: bool) -> Result<Value, Error> {
         LEFT JOIN atlas_track t ON t.slug=c.slug
         WHERE {scope} GROUP BY c.id ORDER BY c.position,c.title"
             ),
-            &[],
+            &[STRATEGY_COURSE],
         )
         .await?;
 

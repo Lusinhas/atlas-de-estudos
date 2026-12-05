@@ -1,6 +1,7 @@
 use axum::extract::{Path, State};
 use serde_json::{Value, json};
 
+use super::Navigation;
 use crate::platform::store::{Store, text};
 
 #[worker::send]
@@ -53,22 +54,20 @@ pub async fn detail(
     }))
 }
 
-pub fn sequence(course: &Value) -> Vec<(&Value, Option<&Value>)> {
-    let mut entries = Vec::new();
-
-    for stage in course["stages"].as_array().into_iter().flatten() {
-        for lesson in stage["lessons"].as_array().into_iter().flatten() {
-            entries.push((lesson, Some(stage)));
-        }
-    }
-
-    entries.extend(
-        course["complements"]
+pub fn navigation(course: &Value, id: &str) -> Navigation {
+    let stages = course["stages"].as_array().into_iter().flatten();
+    let sequence = stages.flat_map(|stage| {
+        stage["lessons"]
             .as_array()
             .into_iter()
             .flatten()
-            .map(|v| (v, None)),
-    );
+            .map(move |lesson| (lesson, Some(stage)))
+    });
 
-    entries
+    Navigation::find(id, sequence)
+        .or_else(|| {
+            let supplements = course["complements"].as_array().into_iter().flatten();
+            Navigation::find(id, supplements.map(|lesson| (lesson, None)))
+        })
+        .unwrap_or_default()
 }

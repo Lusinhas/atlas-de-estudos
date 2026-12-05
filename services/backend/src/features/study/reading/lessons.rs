@@ -5,7 +5,10 @@ use axum::{
 use worker::{Env, send};
 
 use super::{cards, courses};
-use crate::platform::{http::Reply, store::Store};
+use crate::platform::{
+    http::Reply,
+    store::{Store, text},
+};
 
 #[send]
 pub async fn browse(
@@ -56,29 +59,23 @@ pub async fn detail(
         map.remove("bankExamplesRevised");
     }
 
-    let course =
-        courses::detail(db, crate::platform::store::text(&lesson, "courseSlug"))
-            .await?;
-    let order = courses::sequence(&course);
-    let pos = order
-        .iter()
-        .position(|(item, _)| item["id"] == lesson["id"]);
-    let prev = pos.and_then(|n| n.checked_sub(1)).map(|n| order[n].0);
-    let next = pos.and_then(|n| order.get(n + 1)).map(|entry| entry.0);
-    let stage = pos.and_then(|n| order[n].1).map(|s| {
-        crate::platform::store::object(
-            s,
-            &["id", "slug", "title", "position", "trackSlug"],
-        )
-    });
+    let slug = text(&lesson, "courseSlug");
+    let lesson_id = text(&lesson, "id");
+    let navigation = if slug == cards::STRATEGY_COURSE {
+        cards::strategy_navigation(db, lesson_id).await?
+    } else {
+        let course = courses::detail(db, slug).await?;
+        courses::navigation(&course, lesson_id)
+    };
+
     let assets = crate::features::media::collect(db, &lesson).await?;
 
     Ok(serde_json::json!({
         "lesson": lesson,
         "study": study,
         "assets": assets,
-        "next": next,
-        "previous": prev,
-        "stage": stage
+        "next": navigation.next,
+        "previous": navigation.previous,
+        "stage": navigation.stage
     }))
 }
