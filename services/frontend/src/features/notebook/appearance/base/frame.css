@@ -1,85 +1,89 @@
-.notebook {
+.notebook.page {
+  --nb-gap: clamp(1.35rem, 2.7vw, 2.25rem);
   display: grid;
-  gap: 32px;
   align-content: start;
+  padding-block: 1.1rem 1rem;
 }
 .notebook h2,
 .notebook h3 {
   margin: 0;
 }
-.notebook .nb-breadcrumb {
+.nb-breadcrumb {
   display: flex;
-  gap: 10px;
   align-items: center;
-  font-size: 14px;
+  gap: 0.55rem;
+  margin: 0.4rem 0 1.3rem;
+  font-size: 0.86rem;
+  color: #475a76;
 }
 .nb-breadcrumb a {
+  text-decoration: none;
+  color: #152d90;
   font-weight: 650;
-  color: #244ca6;
 }
-.notebook .hero {
-  margin: 0;
+.notebook > .hero ~ * {
+  margin-top: var(--nb-gap);
 }
-.nb-breadcrumb + .hero {
-  margin-top: -12px;
+.notebook .nb-tools {
+  gap: 0.55rem;
 }
-.nb-tools {
-  align-items: center;
+.notebook .nb-tools .button {
+  gap: 0.61rem;
+  padding: 0.48rem 0.72rem;
+  font-size: 0.9rem;
+  line-height: 1.35;
 }
 .nb-section {
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 14px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid #becfee;
-}
-.nb-section h2,
-.nb-downloads h2 {
-  font-size: clamp(26px, 3vw, 36px);
-}
-.nb-section span {
-  font-size: 14px;
+  gap: 0.6rem 1rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid #c3d2e8;
 }
 .nb-columns {
   display: grid;
-  gap: 16px;
+  gap: 15px;
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .nb-downloads {
+  gap: 16px;
   align-items: start;
 }
 .nb-downloads h2 {
-  border-bottom: 1px solid #d5dff0;
-  margin-bottom: 14px;
-  padding-bottom: 9px;
+  border-bottom: 1px solid #c6d4e7;
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.9rem;
 }
 .nb-spaced,
 .nb-records {
   display: grid;
-  gap: 16px;
-  justify-items: start;
-}
-.nb-records {
-  justify-items: stretch;
-}
-.notebook .panel {
-  min-width: 0;
+  gap: 0.95rem;
 }
 .nb-state,
 .notebook .nb-state h3 {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 0.45rem;
+}
+.nb-state {
+  padding-block: 0.25rem;
+  color: #29466d;
 }
 .notebook .nb-state h3 {
   font:
-    650 14px / 1.4 Inter,
+    650 0.88rem / 1.4 Inter,
     sans-serif;
 }
 .nb-state span {
-  border-left: 1px solid #bacbe8;
-  padding-left: 8px;
+  border-left: 1px solid #b7c5d8;
+  padding-left: 0.65rem;
+  font-size: 0.86rem;
+  color: #415672;
+}
+
+.nb-notice {
+  margin-block-start: 1rem;
 }

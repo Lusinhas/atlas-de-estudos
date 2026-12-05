@@ -1,1 +1,1 @@
-export * from "./page";
+export { Sync } from "./connection";

@@ -2,36 +2,43 @@
 .notebook label {
   display: grid;
   align-content: start;
-  gap: 8px;
+  gap: 0.43rem;
 }
 .notebook form {
   gap: 14px;
 }
 .notebook label {
-  font-size: 14px;
-  font-weight: 650;
+  font-size: 0.89rem;
+  font-weight: 720;
 }
 .notebook :is(input, select, textarea):not([type="radio"]) {
   box-sizing: border-box;
   width: 100%;
-  padding: 10px 12px;
-  border: 1px solid #9eb7e2;
-  border-radius: 7px;
-  color: #1d3557;
-  background: white;
+  padding: 0.74rem 0.85rem;
+  border: 1px solid #778bad;
+  border-radius: 9px;
+  color: var(--ink);
+  box-shadow: inset 0 2px #e5eaf3;
+  background-color: white;
   font: inherit;
-  font-weight: 400;
+  font-weight: 460;
 }
 .notebook textarea {
-  min-height: 85px;
+  min-height: 5.74rem;
+  line-height: 1.55;
   resize: vertical;
 }
 .notebook .button {
   width: fit-content;
   justify-self: start;
+  gap: 0.61rem;
+  padding: 0.62rem 1.1rem;
+  color: #284e91;
+  border-color: #a6b8d0;
+  box-shadow: 0 3px #b5c6dd;
 }
 .notebook .nb-downloads .button {
-  margin-top: 14px;
+  margin-top: 1rem;
 }
 .nb-fold {
   border: 1px solid #bdd0ed;
@@ -40,8 +47,9 @@
   background: white;
 }
 .nb-fold summary {
-  padding: 16px;
-  font-weight: 650;
+  padding: 0.82rem 1.05rem;
+  line-height: 1.65;
+  font-weight: 740;
   background: #e0ebfd;
   cursor: pointer;
 }
@@ -62,10 +70,18 @@
   font-weight: 700;
   margin: 0;
 }
-.notebook .nb-breadcrumb a {
-  text-decoration: none;
+.notebook select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23374e6e' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-position: right 0.8rem center;
+  background-repeat: no-repeat;
 }
-.notebook .hero-image img {
-  box-sizing: border-box;
-  padding: 10px;
+.notebook .nb-columns select {
+  min-height: 2.8rem;
+  padding-right: 2.4rem;
+}
+.notebook .button.primary {
+  color: white;
+  border-color: #264389;
+  box-shadow: 0 3px #1a367d;
 }

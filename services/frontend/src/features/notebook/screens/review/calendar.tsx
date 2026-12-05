@@ -21,7 +21,11 @@ export function Calendar() {
     <>
       <section className="panel" aria-label="Praticar o que está na hora">
         <h2>Praticar o que está na hora</h2>
-        <p>Cada sessão traz até três questões diferentes das já apresentadas.</p>
+        <p role={queried ? "status" : undefined}>
+          {queried && !due.length
+            ? "Nenhuma revisão vence hoje."
+            : "Cada sessão traz até três questões diferentes das já apresentadas."}
+        </p>
         <button
           type="button"
           className="button primary"
@@ -29,20 +33,17 @@ export function Calendar() {
         >
           Consultar revisões de hoje
         </button>
-        {queried &&
-          (due.length ? (
-            <ul>
-              {due.map((step) => (
-                <li key={step.id}>
-                  <a href={`/questoes/${encodeURIComponent(step.id)}`}>
-                    Abrir questão de revisão
-                  </a>
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <p role="status">Nenhuma revisão para hoje.</p>
-          ))}
+        {queried && due.length > 0 && (
+          <ul>
+            {due.map((step) => (
+              <li key={step.id}>
+                <a href={`/questoes/${encodeURIComponent(step.id)}`}>
+                  Abrir questão de revisão
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
       </section>
       <section>
         <div className="nb-section">
