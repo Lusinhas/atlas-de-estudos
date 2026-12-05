@@ -1,5 +1,10 @@
 import { afterEach, expect, mock, spyOn, test } from "bun:test";
-import { archiveSections, exportArchive, planArchive } from "../../src";
+import {
+  type ArchivePartSection,
+  archiveSections,
+  exportArchive,
+  planArchive,
+} from "../../src";
 import { lesson, plan } from "./fixture";
 
 afterEach(() => mock.restore());
@@ -33,6 +38,17 @@ test("keeps an empty catalog ready for a subsequent plan", async () => {
 
   expect(await planArchive({ types: ["lessons"] })).toEqual(plan);
   expect(fetch.mock.calls[0]?.[0]).toBe("/api/admin/export/plan");
+});
+
+test("validates the response against the sections sent in the request", async () => {
+  const fetch = spyOn(globalThis, "fetch").mockResolvedValue(Response.json(plan));
+  const sections: ArchivePartSection[] = ["lessons"];
+
+  const pending = planArchive({ types: sections });
+  sections[0] = "assets";
+
+  expect(await pending).toEqual(plan);
+  expect(fetch.mock.calls[0]?.[0]).toBe("/api/admin/export/plan?types=lessons");
 });
 
 test("rejects inconsistent part ordering, totals, names and destinations", async () => {

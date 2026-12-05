@@ -9,8 +9,9 @@ import {
 type PlanOptions = RequestInit & { types?: readonly ArchivePartSection[] };
 
 export async function planArchive({ types, ...options }: PlanOptions = {}) {
-  const query = sectionQuery(types, "parts");
-  const response = await editorFetch("/export/plan" + query, {
+  const sections = types?.slice();
+  const query = sectionQuery(sections, "parts");
+  const response = await editorFetch(`/export/plan${query}`, {
     ...options,
     method: "GET",
   });
@@ -25,5 +26,5 @@ export async function planArchive({ types, ...options }: PlanOptions = {}) {
     throw error;
   });
 
-  return archivePlan(payload, types);
+  return archivePlan(payload, sections);
 }
