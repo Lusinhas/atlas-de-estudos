@@ -5,6 +5,8 @@
 - Leia [SPEC.md](SPEC.md) e [ARCHITECTURE.md](ARCHITECTURE.md) antes de alterar código, testes, configuração ou documentação. Use a especificação para identificar o comportamento esperado e a arquitetura para localizar a responsabilidade e as dependências.
 - Inspecione os módulos que serão alterados e as fronteiras que a mudança afeta. Confirme os contratos e formatos persistidos antes de implementar.
 
+Para localizar arquivos e rastrear uma mudança até seus testes, consulte o [mapa para agentes](docs/agents/README.md). Ele contém uma árvore anotada por serviço e um percurso para cada recurso da plataforma.
+
 ## Planejar e executar
 
 - Atribua cada serviço de `services/` a um subagente responsável. Quando dividir o trabalho entre domínios do mesmo serviço, mantenha um responsável por domínio e coordene a integração com o responsável pelo serviço.
@@ -14,7 +16,7 @@
 ## Organização do código
 
 - Use nomes em inglês de uma palavra para arquivos e diretórios. Preserve as convenções de extensão das ferramentas, como `.test.ts`.
-- Organize o código por domínio e responsabilidade. Distribua módulos relacionados em uma árvore equilibrada e com poucos itens por nível.
+- Organize o código por domínio e responsabilidade. Use o caminho mais curto que preserve uma responsabilidade clara em cada grupo. Conte a profundidade a partir de `src/`. Prefira um ou dois diretórios. Três são o máximo, inclusive na suíte de sistema. Por exemplo, `src/features/reading/examples/card.tsx` ocupa três níveis.
 - Cada diretório de código ou testes contém um índice e no máximo quatro arquivos além dele. Use `index.ts` no TypeScript, `mod.rs` nos módulos Rust e `lib.rs` na raiz da crate. Um diretório de agrupamento contém apenas esse arquivo e subdiretórios. Um diretório final contém apenas arquivos e inclui pelo menos uma implementação além de `index.ts`.
 - Use o índice como entrada do módulo. Dê um propósito claro a cada arquivo. Divida arquivos grandes por responsabilidade e mantenha as dependências explícitas.
 - Limite o código quebrável a 88 colunas. Distribua assinaturas, tipos, argumentos e propriedades JSX longos em várias linhas. Literais indivisíveis, como URLs e vetores de teste, podem ocupar uma linha maior.
@@ -35,6 +37,7 @@
 - Use variáveis do ambiente para configurar os dois Workers. Centralize a configuração de publicação em `scripts/release/` e mantenha tokens e credenciais S3 fora de configurações geradas e bundles.
 - Mantenha Docker e servidores alternativos fora do projeto.
 - Antes de uma reconstrução integral, crie e verifique um backup recuperável. Quando a solicitação for começar do zero, remova a implementação anterior em uma operação antes de construir a nova.
+- Mantenha monitoramento e alertas opcionais. Nos eventos de erro, use categorias conhecidas e status. Preserve a privacidade dos termos de busca, da sessão editorial e dos dados do cofre.
 - Proteja o acervo, as anotações, as respostas, os rascunhos, o progresso e as frases de sincronização dos estudantes.
 
 ## Experiência visual
@@ -52,7 +55,7 @@
 ## Convenções dos serviços
 
 - A pasta `services/` contém os serviços independentes `backend/` e `frontend/`. Use Rust e Axum no backend e mantenha o TypeScript do site no frontend. Cada serviço tem seu manifesto e lockfile. O Makefile coordena builds e testes a partir da raiz.
-- No backend, mantenha as funcionalidades em `features/` e os mecanismos de HTTP e persistência em `platform/`. No frontend, separe a composição da aplicação em `application/`, as funcionalidades em `features/` e a apresentação compartilhada em `ui/`.
+- No backend, concentre a composição do Worker e do roteador em `application/`. Mantenha as funcionalidades em `features/` e os mecanismos HTTP em `transport/` e a persistência e a criptografia em `platform/`. No frontend, separe a composição da aplicação em `application/`, as funcionalidades em `features/` os componentes compartilhados em `ui/` e as folhas de estilo em `styles/`.
 - No frontend, use `~/` para importar ou reexportar módulos de outra parte de `src/`. Use `./` para arquivos do mesmo diretório e seus descendentes.
 - No Rust, deixe referências qualificadas únicas no local e importe símbolos repetidos no início do módulo. Conte referências em todo o arquivo, inclusive em assinaturas, atributos, derives e macros. Mantenha imports agrupados e glob no início do módulo.
 
@@ -64,4 +67,5 @@
 - No Rust, execute rustfmt e Clippy para o alvo WebAssembly, com avisos tratados como erros. No TypeScript, verifique o Biome e os tipos. Use `make check` e `make test` para validar o conjunto.
 - Escreva testes de sistema independentes em `tests/` na raiz, inclusive fluxos Playwright em desktop e celular.
 - Atualize [SPEC.md](SPEC.md) quando mudar um comportamento, contrato ou limite. Atualize [ARCHITECTURE.md](ARCHITECTURE.md) quando mudar o fluxo entre serviços, as responsabilidades, a persistência ou os controles de acesso. Use os guias em `docs/` para comandos operacionais e verificações.
+- Atualize a árvore anotada ao criar, remover ou mover um arquivo e execute `make check-docs`. Quando o fluxo de um recurso mudar, revise também seu percurso na documentação para agentes.
 - Use [Conventional Commits](https://www.conventionalcommits.org/pt-br/) em todos os commits. Escreva o prefixo `tipo(escopo):` ou `tipo:` seguido de um assunto breve em português, com verbo no infinitivo. Depois do assunto, insira uma linha em branco e escreva um corpo detalhado em português que explique o que mudou e por quê.

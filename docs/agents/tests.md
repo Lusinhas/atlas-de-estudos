@@ -1,6 +1,6 @@
 # Testes de sistema
 
-A suíte reúne testes de navegador, verificações da infraestrutura e comparações com a plataforma publicada. Para executar uma área específica, consulte o [guia de verificação](../verification.md).
+A suíte reúne testes de navegador, verificações da infraestrutura e comparações com a plataforma publicada. Para executar uma área específica, consulte o [guia de verificação](../guides/verification.md).
 
 ## tests/
 

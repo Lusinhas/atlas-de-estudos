@@ -1,0 +1,40 @@
+# Monitorar falhas e receber avisos
+
+O Atlas funciona com os registros de aplicação e os avisos desligados. São duas escolhas independentes. O **Workers Logs** guarda os eventos emitidos pelos Workers. O **Cloudflare Alerts** avalia uma contagem e avisa o destino que você cadastrar. A plataforma Cloudflare também fornece métricas operacionais conforme a conta e o plano.
+
+## Ativar ou desligar os registros
+
+1. Para publicar pelo GitHub, abra o ambiente `production` em **Settings → Environments** e adicione a variável `ATLAS_MONITORING` com valor `1`. Na publicação manual, use `ATLAS_MONITORING=1` no `.env` da raiz.
+2. Publique normalmente. A opção passa a valer quando a nova configuração dos Workers entra em produção.
+3. No painel da Cloudflare, abra **Workers & Pages**, escolha o Worker e acesse **Observability → Logs**. Procure a categoria indicada na tabela. Um pedido concluído com sucesso não gera evento de erro do Atlas.
+4. Para desligar, defina a variável como `0` e publique de novo. Os eventos já armazenados seguem a retenção da conta.
+
+| Categoria | O que investigar |
+| --- | --- |
+| `api` | O backend respondeu com HTTP 5xx. O evento contém o status e um identificador aleatório gerado pelo servidor, também enviado no cabeçalho `X-Request-Id`. |
+| `maintenance` | A limpeza agendada de mídias falhou. Confira os bindings de banco e armazenamento do backend. |
+| `api_binding`, `asset_binding` | O frontend não conseguiu consultar o serviço da API ou entregar um recurso estático. Confira os bindings e as versões publicadas. |
+| `ssr_data`, `ssr_render` | O frontend encontrou uma falha ao preparar os dados ou renderizar a página no servidor. Confira a versão em **Deployments** e reproduza o fluxo com um acervo local. |
+
+O código emite categoria e status. Os eventos HTTP do backend incluem também o identificador da requisição. A configuração desliga os logs de invocação, os traces e o recurso Issues, e solicita a remoção dos parâmetros de consulta. O JavaScript entregue ao estudante não instala um coletor de telemetria. A Cloudflare administra os metadados de execução, o acesso e a retenção dos registros hospedados. [Funcionamento dos Workers Logs](https://developers.cloudflare.com/workers/observability/logs/workers-logs/) · [Métricas do runtime](https://developers.cloudflare.com/workers/observability/metrics-and-analytics/)
+
+## Conectar um webhook
+
+Um webhook é um endereço que aceita avisos por HTTP. Quem administra o serviço de destino deve fornecer a URL HTTPS e informar se ele usa um segredo de autenticação. Alguns serviços incluem uma credencial na própria URL. Guarde essa URL como uma senha.
+
+1. Preencha `CLOUDFLARE_ACCOUNT_ID`, os nomes dos dois Workers e `WEB_DOMAIN` no arquivo `.env` local. Em um terminal na raiz, execute `make alerts-plan`. Ele mostra as consultas com o domínio e os Workers da sua instalação. Essa etapa é local e pode ser feita antes de cadastrar o webhook.
+2. Na conta da Cloudflare, crie um token específico com a permissão **Notifications Write**. Coloque-o em `CLOUDFLARE_ALERTS_TOKEN` no `.env`. Preencha `ATLAS_ALERTS_WEBHOOK_URL` e, quando o receptor exigir uma chave, `ATLAS_ALERTS_WEBHOOK_SECRET`. O destino genérico pode conferir o cabeçalho `cf-webhook-auth`.
+3. Execute `make alerts` para cadastrar o destino na Cloudflare. O comando pode ser repetido. Se houver conflito entre nome e endereço, ele informa o problema para você conferir em **Alerts → Destinations**. A Cloudflare não devolve o valor do segredo já salvo.
+4. No painel, abra **Alerts → Monitors → Create a Monitor**, escolha **Threshold** e use a primeira consulta de `make alerts-plan`. Ela conta respostas HTTP 5xx no domínio público. Escolha o destino criado, o limite e a frequência. Use a prévia para confirmar que sua conta tem dados para aquele domínio. Isso também se aplica a endereços `workers.dev`.
+5. Para acompanhar falhas tratadas pela aplicação, ative os registros e repita o passo anterior com a segunda consulta. Confira na descoberta de campos do seu dataset como a categoria do evento aparece. A janela sugerida é de 15 minutos. O plano e as permissões determinam quais datasets ficam disponíveis.
+6. Abra o histórico em **Alerts** e confira os avisos recebidos. Se quiser testar uma entrega real, use a opção de teste do painel com o responsável pelo destino. Para desligar os avisos, desative os monitores ou retire a associação com o webhook.
+
+As consultas retornam uma contagem agregada. O aviso pode trazer nome do monitor, estado e horário. Use os lembretes para controlar a repetição. Um evento de encerramento, quando entregue, indica recuperação. Se precisar confirmar a disponibilidade, confira o histórico, o gráfico e uma requisição a `/api/health`. Um monitor por contagem de erros precisa de tráfego para produzir sinal.
+
+[Configuração de monitores](https://developers.cloudflare.com/notifications/monitors/) · [Destinos de webhook](https://developers.cloudflare.com/notifications/get-started/configure-webhooks/) · [Formato dos avisos](https://developers.cloudflare.com/notifications/reference/webhook-payload-schema/)
+
+## Verificar sem acionar um destino de verdade
+
+Rode `make test-operations` para conferir configuração, colisões e respostas da API com transporte simulado. `make test` acrescenta os contratos locais dos Workers e os fluxos de uso no navegador. O deploy não chama `make alerts`. O token de notificações e a URL do destinatário ficam fora dos bundles dos Workers.
+
+[Verificações do projeto](verification.md) · [Índice dos guias](README.md)

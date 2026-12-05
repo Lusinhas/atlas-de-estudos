@@ -22,7 +22,7 @@ A fonte de títulos Atlas Incisa é gerada a partir da Bricolage Grotesque, dist
 
 Depois da primeira compilação, execute `ATLAS_ASSET_OFFLINE=1 make build-frontend` para usar apenas o cache. Use `ATLAS_ASSET_CACHE` para compartilhar um diretório de cache entre checkouts.
 
-[Catálogo das ilustrações](../services/frontend/scripts/assets/catalog/stickers.tsv) · [Fontes e licenças](../services/frontend/scripts/assets/catalog/fonts.ts)
+[Catálogo das ilustrações](../../services/frontend/scripts/assets/catalog/stickers.tsv) · [Fontes e licenças](../../services/frontend/scripts/assets/catalog/fonts.ts)
 
 ## Separar uma experiência dos seus estudos
 

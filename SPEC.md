@@ -39,12 +39,12 @@ Remover um aparelho desfaz seu vínculo no cadastro. Quem conserva a frase de si
 
 A área editorial exige uma sessão válida. Operações de escrita no navegador verificam origem e CSRF. Quando um registro usa revisão editorial, envie a revisão recebida no detalhe para atualizar o registro. Se outra edição já mudou a revisão, a API rejeita a alteração.
 
-Ao exportar, o plano informa os nomes e a ordem dos volumes. Baixe os volumes a partir desse plano e conserve a ordem na importação. O formato é TAR.GZ. O leitor de importação aceita até 32 MiB descompactados e até 8.192 arquivos por volume. Veja o procedimento operacional para preparar uma instalação ou recuperar dados. [Operação](docs/operations.md)
+Ao exportar, o plano informa os nomes e a ordem dos volumes. Baixe os volumes a partir desse plano e conserve a ordem na importação. O formato é TAR.GZ. O leitor de importação aceita até 32 MiB descompactados e até 8.192 arquivos por volume. Veja o procedimento operacional para preparar uma instalação ou recuperar dados. [Operação](docs/guides/operations.md)
 
 A mídia registrada no acervo fica disponível pela sua chave em `/api/assets/{key}` assim que o envio ou a importação é concluído, inclusive quando vinculada a um rascunho. A API pública devolve os dados necessários para exibir a mídia e reserva o caminho de origem do arquivo para a transferência editorial autenticada.
 
 ## Verificação
 
-Os testes de sistema executam Workers com D1 e R2 locais e exercitam a interface em Chromium. Os resultados de comparação correspondem ao acervo, às páginas e às condições registradas pela execução. [Guia de verificação](docs/verification.md)
+Os testes de sistema executam Workers com D1 e R2 locais e exercitam a interface em Chromium. Os resultados de comparação correspondem ao acervo, às páginas e às condições registradas pela execução. [Guia de verificação](docs/guides/verification.md)
 
 Consulte o fluxo entre serviços, a persistência e a organização dos módulos. [Arquitetura](ARCHITECTURE.md)

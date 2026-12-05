@@ -16,15 +16,30 @@ Navegador ── HTTPS ── Frontend ── binding API ── Backend Rust / 
 | --- | --- |
 | Navegação, página inicial, busca ou painel editorial | [Frontend](services/frontend/src) |
 | Markdown, matemática ou componentes compartilhados | [Conteúdo rico](services/frontend/src/ui/content) e [componentes](services/frontend/src/ui/elements) |
-| Curso, leitura, exercícios e treino | [Estudo](services/frontend/src/features/study) |
-| Provas, questões, correção e redação | [Prática](services/frontend/src/features/practice) |
-| Anotações, revisão, leituras sem rede e aparelhos | [Caderno](services/frontend/src/features/notebook) |
+| Curso, leitura, exercícios e treino | [Cursos](services/frontend/src/features/study), [leitura](services/frontend/src/features/reading) e [treino](services/frontend/src/features/training) |
+| Provas, questões, correção e redação | [Provas](services/frontend/src/features/exams), [questões](services/frontend/src/features/questions), [simulados](services/frontend/src/features/simulations) e [redação](services/frontend/src/features/writing) |
+| Anotações, revisão, leituras sem rede e aparelhos | [Caderno](services/frontend/src/features/notebook), [leituras offline](services/frontend/src/features/offline) e [aparelhos](services/frontend/src/features/vault) |
 | Consultas públicas e validação das respostas de simulado | [Funcionalidades do backend](services/backend/src/features) |
-| HTTP, persistência e respostas de erro | [Infraestrutura do backend](services/backend/src/platform) |
+| Eventos do Worker e composição das rotas Axum | [Aplicação do backend](services/backend/src/application) |
+| HTTP, persistência e respostas de erro | [Transporte HTTP](services/backend/src/transport) e [infraestrutura do backend](services/backend/src/platform) |
 | Sessões editoriais, importação e sincronização | [Contas](services/backend/src/features/account), [editor](services/backend/src/features/editor), [arquivo](services/backend/src/features/archive) e [cofres](services/backend/src/features/vault) |
 | Desenvolvimento local e publicação dos Workers | [Comandos do Bun](scripts) |
 
-Cada serviço tem seu manifesto e lockfile. No frontend, `application/` compõe a aplicação no Worker e no navegador, `features/` reúne os fluxos de estudo e `ui/` reúne a apresentação compartilhada. No backend, `features/` concentra as regras do produto, `platform/` concentra a infraestrutura comum e `migrations/` evolui o esquema persistido.
+Cada serviço tem seu manifesto e lockfile. No frontend, `application/` compõe a aplicação no Worker e no navegador, `features/` reúne os fluxos de estudo `ui/` reúne os componentes compartilhados e `styles/` organiza as folhas de estilo por responsabilidade. No backend, `application/` combina as rotas de cada domínio e conecta o Worker aos eventos de requisição e manutenção agendada. `features/` concentra as regras do produto, `transport/` trata requisições e respostas HTTP, `platform/` concentra persistência e criptografia e `migrations/` evolui o esquema persistido.
+
+## Organização dos testes de sistema
+
+A raiz de `tests/` reúne os manifestos e as configurações do Bun, Biome, TypeScript e Playwright. O código fica em três áreas.
+
+| Para trabalhar em… | Abra |
+| --- | --- |
+| Navegação, caderno, prática e estudo do ponto de vista do estudante | [Jornadas por funcionalidade](tests/src/features/) |
+| Renderização, capturas de tela e comparação de regiões com a produção | [Verificação da aparência](tests/src/appearance/) |
+| Servidores locais, dados temporários, publicação e regras de estrutura | [Infraestrutura de testes](tests/src/platform/) |
+
+Nos serviços e na suíte de sistema, os caminhos de código têm até três diretórios abaixo de `src/`. A verificação de estrutura confere esse limite.
+
+Os testes próprios de cada serviço continuam junto ao respectivo código. A suíte Rust do backend cobre os contratos HTTP, inclusive quando usa a infraestrutura local de Workers.
 
 ## Persistência e consultas
 
@@ -40,7 +55,7 @@ A API editorial verifica as sessões e a expiração no backend. O servidor arma
 
 A chave AES-GCM e a credencial de acesso ao cofre são derivadas no navegador a partir da frase de sincronização. O serviço persiste os registros cifrados e controla o acesso por cofre e aparelho. A interface oferece ao titular uma ação explícita para revelar a frase.
 
-A configuração de publicação fica em `scripts/release/`. O Worker do frontend recebe o tráfego público e usa o binding `API` para chegar ao backend. Use o runtime local de Workers para desenvolver ou testar os dois serviços. Veja os comandos e permissões de publicação e recuperação. [Operação](docs/operations.md) · [Verificação](docs/verification.md)
+A configuração de publicação fica em `scripts/release/`. O Worker do frontend recebe o tráfego público e usa o binding `API` para chegar ao backend. Use o runtime local de Workers para desenvolver ou testar os dois serviços. Veja os comandos e permissões de publicação e recuperação. [Operação](docs/guides/operations.md) · [Verificação](docs/guides/verification.md)
 
 ## Referências de implementação
 

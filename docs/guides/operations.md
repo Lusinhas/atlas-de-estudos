@@ -23,7 +23,7 @@ Configure o ambiente **production** em *Settings → Environments* do repositór
 
 Antes da primeira publicação, confirme que o ID do D1 e o nome do R2 apontam para o acervo existente. Se o ambiente exigir aprovação, o GitHub aguarda a liberação antes de entregar o token ao job. Uma revisão que já saiu da ponta da `master` é recusada antes da migração.
 
-[Verificação no GitHub](../.github/workflows/verify.yml) · [Publicação com Wrangler](../.github/workflows/deploy.yml)
+[Verificação no GitHub](../../.github/workflows/verify.yml) · [Publicação com Wrangler](../../.github/workflows/deploy.yml)
 
 ## Preparar e publicar manualmente
 
@@ -35,12 +35,14 @@ cp -n .env.example .env
 
 Preencha `.env` com os destinos da sua instalação. O Bun lê esse arquivo ao executar os comandos de publicação do Makefile. Com uma sessão interativa do Wrangler, o campo de token pode ficar em branco. Para autenticação por token, preencha `CLOUDFLARE_API_TOKEN`. O Git ignora o arquivo local.
 
-[Modelo de configuração](../.env.example)
+[Modelo de configuração](../../.env.example)
 
 1. Autentique o Wrangler na conta de destino. Anote as versões ativas dos Workers e confirme a janela de recuperação do D1. Preserve uma cópia dos objetos de mídia do R2 correspondente ao catálogo.
 2. Aplique as migrações em uma cópia local do banco existente. Abra uma aula, uma prova e uma imagem conhecida nessa cópia. Use o mesmo domínio público ao atualizar a instalação para conservar o acesso ao armazenamento do navegador.
 3. Execute `make plan`. O Wrangler empacota os Workers em modo de simulação. Confira os bindings e os nomes dos recursos.
 4. Com o destino confirmado, `make migrate-remote` aplica o esquema e `make deploy` publica os serviços na ordem backend, frontend. O domínio personalizado aponta para o frontend.
+
+Para habilitar registros de falhas ou receber avisos agregados em um webhook, consulte as opções de monitoramento. [Monitoramento e avisos](monitoring.md)
 
 ## Recuperação
 

@@ -11,13 +11,14 @@ O workflow **Atlas** roda nas pull requests. Em um push na `master`, o workflow 
 | Compilação dos Workers | Compila o backend WebAssembly em release, prepara o frontend e guarda os arquivos dos dois Workers. |
 | Contratos da API e testes Bun | Executa os binários Rust já compilados contra os Workers com D1 e R2 locais, os testes do frontend e os dos comandos de publicação. |
 | Navegador no computador e Navegador no celular | Cada runner percorre a suíte Playwright completa de um dispositivo. As duas execuções rodam em paralelo e ambas precisam passar. Um teste Playwright marcado com `.only` faz o CI falhar. |
+| Comparação com produção | Abre o Atlas publicado e o frontend desta revisão com o mesmo acervo público. Confere conteúdo, aparência, posição horizontal e semântica das regiões selecionadas em duas larguras de tela. |
 | Pacotes de produção | Exige o sucesso de todas as etapas, baixa os mesmos Workers em um runner limpo e executa `wrangler deploy --dry-run` para o backend e o frontend. |
 
 Os testes de renderização percorrem 33 telas e estados com um acervo temporário, incluindo as quatro abas da aula. Durante a rolagem, verificam o título, os erros de JavaScript, as requisições, as imagens e a largura da página. O botão de sincronização tem uma imagem de referência para cada tamanho de tela. Em caso de falha visual, o GitHub guarda as capturas para inspeção por sete dias.
 
 Entre execuções, o cache do Cargo reaproveita as dependências compatíveis com a toolchain e o perfil de cada job. Na mesma execução, os testes nativos viajam com suas bibliotecas já vinculadas no arquivo do Nextest. O runner de integração pode executá-los sem compilar Rust. O Worker usa bibliotecas geradas separadamente para WebAssembly. A compilação do frontend começa junto com a do backend e confere o SHA-256 das fontes e ilustrações recuperadas do cache. As auditorias consultam os avisos disponíveis a cada execução. O pacote aprovado é o que segue para a publicação na `master`.
 
-[Workflow de verificação](../.github/workflows/verify.yml) · [Configuração da produção](operations.md)
+[Workflow de verificação](../../.github/workflows/verify.yml) · [Configuração da produção](operations.md)
 
 ## Verificações de desenvolvimento
 
@@ -31,6 +32,7 @@ O primeiro comando prepara o Chromium do Playwright. Em Linux sem as bibliotecas
 
 | Tarefa | Comando |
 | --- | --- |
+| Verificar se cada arquivo do projeto tem uma entrada no mapa para agentes | `make check-docs` |
 | Conferir a árvore de módulos ou o espaçamento | `make check-tree`, `make check-space` |
 | Verificar a formatação e executar Clippy nos testes nativos e no Worker WebAssembly | `make check-rust` |
 | Verificar Biome e tipos | `make check-ts` |
@@ -43,11 +45,28 @@ O primeiro comando prepara o Chromium do Playwright. Em Linux sem as bibliotecas
 
 ## Origem da implementação
 
-O primeiro commit da reconstrução, `e98e480`, tem somente a licença e as instruções de contribuição. Os contratos públicos, os metadados do armazenamento e a observação da plataforma orientam o código novo. As ilustrações, as fontes e o conteúdo educacional conservam sua identidade e seus créditos.
+O primeiro commit da reconstrução tem somente a licença e as instruções de contribuição. Os contratos públicos, os metadados do armazenamento e a observação da plataforma orientam o código novo. As ilustrações, as fontes e o conteúdo educacional conservam sua identidade e seus créditos.
 
 `make check-origin` compara arquivos de fontes e testes contra duas revisões fixas, a antiga `master` e a PR de restauração. Em um clone raso, o comando busca em `origin` apenas as revisões que faltam. Para escolher outras revisões, use `make check-origin REFERENCES="base1 base2"`. A ferramenta compara o conteúdo completo por SHA-256 e procura sequências de 80 tokens iguais. A contagem de semelhanças depende da janela, dos arquivos e das revisões informadas. Uma correspondência merece leitura no contexto, especialmente em tipos públicos, migrações e configurações de ferramentas.
 
-## Comparar duas interfaces
+## Conferir o que deve continuar igual à produção
+
+A partir da raiz do projeto, com as dependências instaladas e acesso à internet, execute a comparação usada pelas pull requests. A primeira linha prepara o navegador.
+
+```sh
+make chromium
+make parity PARITY_BASE=origin/master
+```
+
+O Chromium abre o frontend compilado localmente e a versão publicada em `atlas.lucinhas.workers.dev`. Ambos consultam o acervo público da mesma instalação. O roteiro percorre cada página selecionada em 1440 × 900 e 390 × 844, espera o carregamento das fontes e usa a preferência por movimento reduzido. Os fluxos que gravam dados, como entrar no painel e sincronizar um caderno, são exercitados por `make test` com serviços locais.
+
+A base de comparação indica quais arquivos mudaram. O roteiro sempre verifica regiões protegidas, como a navegação para aulas, as etapas de curso e o texto de um capítulo. Ele também verifica as regiões cadastradas dos componentes que a mudança preserva. Além das rotas fixas, a verificação consulta o catálogo para escolher cursos e aulas de Linguagens, Ciências Humanas e Ciências da Natureza, cadernos de bancas diferentes, questões e propostas de redação. Confere trechos do material nas duas páginas, o que permite identificar uma aula errada mesmo que o layout seja igual. Para executar **todo o inventário**, inclusive as regiões de componentes modificados, use `make parity` sem indicar uma base.
+
+Um endereço inacessível, uma região ausente, uma mudança de texto visível ou de estrutura acessível ou um deslocamento horizontal superior a meio pixel faz a comparação falhar. A verificação de imagem admite até 1% de pixels diferentes por região, com tratamento das pequenas diferenças de rasterização das letras. O relatório registra o caminho da página, o dispositivo e a região. As imagens de referência, as capturas da candidata e os mapas de diferença ficam em `.atlas/parity/`. Em caso de falha no CI, baixe o artefato **comparacao-producao-…** na página da execução.
+
+[Inventário das regiões](../../tests/src/appearance/parity/selection/) · [Descoberta de materiais](../../tests/src/appearance/catalog/) · [Leitura do acervo público](../../tests/src/appearance/hosting/)
+
+## Comparar duas interfaces por página inteira
 
 Use duas instâncias com acervos equivalentes. O exemplo compara a página inicial e a de curso.
 
@@ -60,4 +79,4 @@ Sem `VISUAL_SCREENS`, o comando percorre todas as páginas cadastradas na suíte
 
 O tamanho e o conteúdo dos catálogos afetam a comparação. Confira também a abertura e o fechamento dos painéis, a navegação por teclado e a leitura após desligar a rede. Esses comportamentos podem mudar mesmo com uma imagem estática idêntica.
 
-[Casos visuais](../tests/visual/cases.ts) · [Fluxos Playwright](../tests/browser) · [Verificadores de origem](../scripts/origin)
+[Casos visuais](../../tests/src/appearance/visual/cases/) · [Jornadas dos estudantes](../../tests/src/features/) · [Verificadores de origem](../../scripts/origin)

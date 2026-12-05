@@ -1,0 +1,10 @@
+# Guias do Atlas
+
+| O que quero fazer | Guia |
+| --- | --- |
+| Abrir a plataforma no meu computador e criar um editor local | [Instalação local](local.md) |
+| Conferir uma mudança e comparar as telas com o site publicado | [Verificação](verification.md) |
+| Consultar a configuração dos Workers, preservar arquivos e recuperar dados | [Operação](operations.md) |
+| Receber registros ou avisos opcionais de falha | [Monitoramento e webhooks](monitoring.md) |
+
+[Índice da documentação](../README.md)

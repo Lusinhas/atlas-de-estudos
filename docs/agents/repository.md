@@ -1,0 +1,54 @@
+# Comandos, automação e publicação
+
+O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute `make help` para ver os comandos. Na raiz, [.env.example](../../.env.example) lista as opções que podem ser copiadas para `.env`. O [.gitignore](../../.gitignore) mantém credenciais locais, bancos, uploads e saídas de compilação fora do repositório.
+
+## Automação no GitHub
+
+- **.github/**
+  - **actions/**
+    - **bun/**
+      - [action.yml](../../.github/actions/bun/action.yml) — Prepara o Bun usado pelos scripts, pelo compilador do site e pela suíte de sistema.
+    - **nextest/**
+      - [action.yml](../../.github/actions/nextest/action.yml) — Instala o executor que arquiva e roda os testes nativos Rust nos runners de compilação e integração.
+    - **rust/**
+      - [action.yml](../../.github/actions/rust/action.yml) — Prepara a toolchain, seus alvos e o cache de dependências do Cargo para o job que vai compilar.
+    - **site/**
+      - [action.yml](../../.github/actions/site/action.yml) — Recupera o artefato dos Workers da execução corrente e instala as dependências Bun necessárias para exercitá-lo.
+  - **workflows/**
+    - [verify.yml](../../.github/workflows/verify.yml) — Coordena lint, compilação, testes de contratos, Playwright, comparação pública e simulação de publicação. Une os resultados antes de aprovar o pacote.
+    - [deploy.yml](../../.github/workflows/deploy.yml) — Em um push na branch principal, verifica o commit, confere se ele ainda é a ponta da branch e publica os pacotes aprovados com os destinos do ambiente de produção.
+
+## Ferramentas em Bun
+
+- **scripts/**
+  - [index.ts](../../scripts/index.ts) — Encaminha cada comando do Make para execução local, verificação, comparação de fontes, publicação ou configuração de alertas.
+  - [package.json](../../scripts/package.json) — Declara a versão do gerenciador e as dependências do runtime local e da publicação.
+  - [bun.lock](../../scripts/bun.lock) — Registra as versões resolvidas do Wrangler, Miniflare e suas dependências para reproduzir o ambiente de automação.
+  - **alerts/**
+    - [index.ts](../../scripts/alerts/index.ts) — Distingue o plano local do cadastro real, reutiliza um destino compatível e interrompe a operação quando nome e endereço entram em conflito.
+    - [client.ts](../../scripts/alerts/client.ts) — Faz as chamadas autenticadas à API de destinos da Cloudflare e trata as respostas sem divulgar credenciais de webhook.
+    - [options.ts](../../scripts/alerts/options.ts) — Valida conta, Workers, nomes e destinos HTTPS usados pelos comandos de alertas.
+    - [plan.ts](../../scripts/alerts/plan.ts) — Produz consultas agregadas e instruções de configuração e recuperação para os monitores da instalação.
+  - **local/**
+    - [index.ts](../../scripts/local/index.ts) — Inicia os serviços ou despacha o provisionamento editorial e as migrações conforme o comando local solicitado.
+    - [account.ts](../../scripts/local/account.ts) — Cria o editor com uma senha aleatória e hash Argon2id. Aplica a operação em um D1 local com estado isolável.
+    - [config.ts](../../scripts/local/config.ts) — Lê e valida os descritores dos Workers e resolve o diretório de persistência e a porta local.
+    - [host.ts](../../scripts/local/host.ts) — Conecta os dois Workers, o binding de serviço, os assets, D1 e R2 dentro do Miniflare.
+    - [service.ts](../../scripts/local/service.ts) — Localiza o bundle de cada Worker, inclui os módulos WebAssembly e prepara as opções usadas pelo runtime.
+  - **origin/**
+    - [index.ts](../../scripts/origin/index.ts) — Conduz a conferência com revisões de referência e apresenta o número de coincidências.
+    - [compare.ts](../../scripts/origin/compare.ts) — Compara o conteúdo e as sequências de tokens para identificar arquivos ou trechos iguais entre revisões.
+    - [references.ts](../../scripts/origin/references.ts) — Indica as revisões de comparação e torna as fontes de referência disponíveis em clones rasos.
+    - [repository.ts](../../scripts/origin/repository.ts) — Lê arquivos autorais no diretório de trabalho e recupera os blobs históricos em lote pelo Git.
+  - **release/**
+    - [index.ts](../../scripts/release/index.ts) — Gera configurações temporárias específicas da instalação e chama o Wrangler para migrar, simular ou publicar os serviços na ordem correta.
+    - [command.ts](../../scripts/release/command.ts) — Executa o Wrangler instalado pelo projeto com Bun e propaga falhas de saída.
+    - [options.ts](../../scripts/release/options.ts) — Valida os identificadores do banco e do bucket, os dois nomes de Worker e a origem HTTPS.
+    - [monitoring.ts](../../scripts/release/monitoring.ts) — Traduz a escolha de monitoramento em um binding explícito e nas opções de privacidade do Workers Logs.
+  - **verify/**
+    - [index.ts](../../scripts/verify/index.ts) — Aplica os verificadores às árvores dos serviços, scripts, testes e documentação.
+    - [layout.ts](../../scripts/verify/layout.ts) — Confere profundidade, índices, nomes e separação entre módulos finais e diretórios de agrupamento.
+    - [manual.ts](../../scripts/verify/manual.ts) — Compara os caminhos versionáveis da suíte, dos serviços e das ferramentas com as folhas descritas nos mapas para agentes.
+    - [spacing.ts](../../scripts/verify/spacing.ts) — Encontra blocos de código e declarações que precisam do espaço previsto nas regras de legibilidade.
+
+[Mapa para agentes](README.md) · [Comandos de verificação](../guides/verification.md)
