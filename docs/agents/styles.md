@@ -35,13 +35,13 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/account/index.ts) — Reúne as folhas da página Minha conta.
 - [settings.css](../../services/frontend/src/styles/account/settings.css) — Organiza o cabeçalho, os dados da conta e a alteração de senha.
 - [methods.css](../../services/frontend/src/styles/account/methods.css) — Apresenta os métodos de segurança disponíveis e cadastrados.
-- [dialog.css](../../services/frontend/src/styles/account/dialog.css) — Posiciona o conteúdo e as ações dos diálogos de segurança.
+- [dialog.css](../../services/frontend/src/styles/account/dialog.css) — Posiciona o conteúdo e as ações dos diálogos de segurança e anima a abertura da configuração de fatores.
 
 ## [enrollment/](../../services/frontend/src/styles/enrollment/)
 
 - [index.ts](../../services/frontend/src/styles/enrollment/index.ts) — Carrega os estilos do cadastro e da confirmação do e-mail.
 - [forms.css](../../services/frontend/src/styles/enrollment/forms.css) — Alinha as ações de entrada e cadastro e seus estados de foco.
-- [status.css](../../services/frontend/src/styles/enrollment/status.css) — Apresenta o formulário de cadastro e os estados da confirmação por e-mail.
+- [status.css](../../services/frontend/src/styles/enrollment/status.css) — Apresenta o formulário de cadastro e anima a entrada do conteúdo na confirmação por e-mail.
 
 ## [identity/](../../services/frontend/src/styles/identity/)
 

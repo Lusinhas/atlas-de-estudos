@@ -7,6 +7,7 @@ export function Dialog({
   children,
   glyph,
   focusStep,
+  animate,
 }: {
   title: string;
   close: () => void;
@@ -14,6 +15,7 @@ export function Dialog({
   children: ReactNode;
   glyph: ReactNode;
   focusStep: boolean;
+  animate?: boolean;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
@@ -41,6 +43,7 @@ export function Dialog({
     <dialog
       ref={ref}
       className="account-dialog"
+      data-enter={animate || undefined}
       aria-labelledby={label}
       onCancel={(event) => {
         event.preventDefault();

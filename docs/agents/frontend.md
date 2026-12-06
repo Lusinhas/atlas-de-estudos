@@ -271,7 +271,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [inbox.tsx](../../services/frontend/src/features/identity/screen/inbox.tsx) — Apresenta instruções para confirmar o e-mail e permite reenvio depois do cadastro na mesma aba.
 - [login.tsx](../../services/frontend/src/features/identity/screen/login.tsx) — Autentica com e-mail e senha e abre o desafio de segundo fator quando a API exige.
 - [register.tsx](../../services/frontend/src/features/identity/screen/register.tsx) — Renderiza os campos de credenciais e o cadastro de estudante conforme a política da instalação.
-- [verify.tsx](../../services/frontend/src/features/identity/screen/verify.tsx) — Retira o token do fragmento da URL e confirma sob ação explícita ou solicita novo e-mail.
+- [verify.tsx](../../services/frontend/src/features/identity/screen/verify.tsx) — Retira o token do fragmento da URL e anima o conteúdo ao passar das instruções à verificação e à confirmação do e-mail.
 
 **[features/identity/session/](../../services/frontend/src/features/identity/session/)**
 

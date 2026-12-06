@@ -6,6 +6,65 @@ import { enrollPasskey, enrollTotp } from "./index";
 
 test.use({ trace: "off", screenshot: "off", video: "off" });
 
+test("as janelas de configuração animam a entrada e conservam o foco ao reabrir", async ({
+  page,
+}) => {
+  const site = await studentSite();
+
+  try {
+    await signIn(page, site.origin, site.first);
+    await expect(page.getByRole("heading", { name: "Minha conta" })).toBeVisible();
+    await page.evaluate(() => {
+      document.addEventListener("animationstart", (event) => {
+        if (event.target instanceof HTMLDialogElement && !event.pseudoElement) {
+          event.target.dataset.entered = event.animationName;
+        }
+      });
+    });
+
+    const methods = [
+      ["Cadastrar passkey", "Configurar passkey"],
+      ["Configurar aplicativo autenticador", "Configurar aplicativo autenticador"],
+    ] as const;
+
+    for (const [button, title] of methods) {
+      const opener = page.getByRole("button", { name: button, exact: true });
+      const dialog = page.getByRole("dialog", { name: title, exact: true });
+      await opener.focus();
+
+      for (const reducedMotion of [
+        "no-preference",
+        "no-preference",
+        "reduce",
+      ] as const) {
+        await page.emulateMedia({ reducedMotion });
+        await opener.press("Enter");
+        await expect(dialog).toBeVisible();
+        expect(
+          await dialog.evaluate((node) => node.contains(document.activeElement)),
+        ).toBe(true);
+        const reduced = reducedMotion === "reduce";
+        if (reduced) {
+          await expect(dialog).toHaveCSS("animation-name", "none");
+        } else {
+          await expect(dialog).toHaveAttribute("data-entered", "account-dialog-enter");
+        }
+
+        expect(
+          await dialog.evaluate(
+            (node) => getComputedStyle(node, "::backdrop").animationName,
+          ),
+        ).toBe(reduced ? "none" : "account-backdrop-enter");
+        await page.keyboard.press("Escape");
+        await expect(dialog).toHaveCount(0);
+        await expect(opener).toBeFocused();
+      }
+    }
+  } finally {
+    await closeBrowser(page, site);
+  }
+});
+
 test("o estudante cadastra os dois fatores e escolhe um a cada acesso", async ({
   page,
 }) => {
@@ -64,6 +123,7 @@ test("o estudante confirma a remoção do último fator com a senha", async ({ p
     const remove = page.getByRole("button", { name: "Remover Chave local" });
     await remove.click();
     const dialog = page.getByRole("dialog", { name: "Remover Chave local?" });
+    await expect(dialog).toHaveCSS("animation-name", "none");
     await expect(dialog.getByText(/remover o último método/)).toBeVisible();
     await dialog.getByRole("button", { name: "Cancelar" }).click();
     await expect(remove).toBeFocused();

@@ -67,6 +67,7 @@ export function Enrollment({
       title={remove ? `Remover ${remove.label}?` : `Configurar ${name}`}
       close={close}
       focusStep={!!pending}
+      animate={!remove}
       glyph={
         remove ? (
           <TriangleAlert size={22} aria-hidden="true" />
