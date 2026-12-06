@@ -18,16 +18,18 @@ export function ReferenceCard({ item, open }: { item: Reference; open?: boolean 
   }
 
   return (
-    <details className="pr-card pr-reference">
+    <details className="pr-card pr-reference disclosure">
       <summary>
         <div>
-          <small>{item.author}</small>
+          {item.author && <small>{item.author}</small>}
           <strong>{item.name}</strong>
         </div>
         <AtlasIcon name="down" size={16} />
       </summary>
-      <div className="pr-pad">
-        <Content item={item} />
+      <div className="disclosure-content">
+        <div className="pr-pad">
+          <Content item={item} />
+        </div>
       </div>
     </details>
   );

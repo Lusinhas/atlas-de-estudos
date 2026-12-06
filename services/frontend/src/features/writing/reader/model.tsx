@@ -15,6 +15,12 @@ export function ModelPage({ model: m }: { model: Model }) {
         <article className="pr-card">
           <header className="pr-model-heading">
             <WritingTitle>Texto do modelo</WritingTitle>
+            {m.score != null && (
+              <strong>
+                Nota {m.score}
+                {m.maxScore != null ? ` / ${m.maxScore}` : ""}
+              </strong>
+            )}
           </header>
           <div className="pr-pad">
             <Reading blocks={m.content} />
@@ -32,7 +38,7 @@ export function ModelPage({ model: m }: { model: Model }) {
               <ol>
                 {m.comments?.map((c) => (
                   <li key={c.texto ?? c.text}>
-                    <strong>{c.foco ?? c.focus}</strong>
+                    {(c.foco || c.focus) && <strong>{c.foco ?? c.focus}</strong>}
                     <p>{c.texto ?? c.text}</p>
                   </li>
                 ))}

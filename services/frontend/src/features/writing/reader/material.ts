@@ -22,6 +22,8 @@ export interface Model {
   year: number;
   genre: string;
   author: string;
+  score?: number | null;
+  maxScore?: number | null;
   content?: Block[];
   comments?: { foco?: string; texto?: string; focus?: string; text?: string }[];
   sourceUrl?: string;

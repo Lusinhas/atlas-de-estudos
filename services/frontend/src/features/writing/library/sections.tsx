@@ -1,4 +1,3 @@
-import type { CSSProperties } from "react";
 import type { Counts } from "~/features/writing/reader";
 import { AtlasIcon } from "~/ui/elements";
 
@@ -16,7 +15,7 @@ export const sections = [
     action: "Buscar propostas",
     count: "prompts",
     empty: "Ainda não há propostas de redação publicadas.",
-    unit: "propostas",
+    unit: "proposta",
   },
   {
     name: "Modelos",
@@ -31,7 +30,7 @@ export const sections = [
     action: "Buscar modelos",
     count: "models",
     empty: "Ainda não há modelos comentados publicados.",
-    unit: "modelos",
+    unit: "modelo",
   },
   {
     name: "Repertórios",
@@ -45,7 +44,7 @@ export const sections = [
     action: "Buscar repertório",
     count: "repertoires",
     empty: "Ainda não há repertórios publicados.",
-    unit: "repertórios",
+    unit: "repertório",
   },
 ] as const;
 
@@ -56,29 +55,52 @@ export function Tabs({
   tab: (typeof sections)[number];
   counts: Counts;
 }) {
-  const selected = sections.indexOf(tab);
-
   return (
-    <nav className="pr-tabs" aria-label="Áreas da oficina de redação">
-      {sections.map((s, index) => (
-        <a
-          key={s.path}
-          href={s.path}
-          aria-current={s === tab ? "page" : undefined}
-          style={{ "--tab-distance": selected - index } as CSSProperties}
-        >
-          <i>
-            <AtlasIcon name={s.icon} size={23} />
-          </i>
-          <span>
-            <strong>{s.name}</strong>
-            <small>
-              {s !== tab && "Explorar "}
-              {counts[s.count]} {s.unit}
-            </small>
-          </span>
-        </a>
-      ))}
+    <nav className="pr-tabs" data-tab-strip aria-label="Áreas da oficina de redação">
+      {sections.map((section) => {
+        const active = section === tab;
+        const caption = tabCaption(counts[section.count], section.unit, active);
+        return (
+          <a
+            key={section.path}
+            href={section.path}
+            aria-current={active ? "page" : undefined}
+          >
+            <TabContent section={section} caption={caption} />
+            <span className="pr-tab-face" data-tab-face aria-hidden="true">
+              <TabContent section={section} caption={caption} />
+            </span>
+          </a>
+        );
+      })}
     </nav>
   );
+}
+
+function TabContent({
+  section,
+  caption,
+}: {
+  section: (typeof sections)[number];
+  caption: string;
+}) {
+  return (
+    <>
+      <i>
+        <AtlasIcon name={section.icon} size={23} />
+      </i>
+      <span>
+        <strong>{section.name}</strong>
+        <small>{caption}</small>
+      </span>
+    </>
+  );
+}
+
+function tabCaption(count: number, unit: string, active: boolean) {
+  if (count === 0) {
+    return "Acervo em preparação";
+  }
+
+  return `${active ? "" : "Explorar "}${count} ${unit}${count === 1 ? "" : "s"}`;
 }

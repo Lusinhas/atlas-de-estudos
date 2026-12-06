@@ -19,6 +19,7 @@ export function Draft({ id, title }: { id: string; title: string }) {
   const [saved, cache] = useState<string | null>(null);
   const [notice, show] = useState<{ message: string; tone?: "error" }>();
   const [unavailable, setUnavailable] = useState(false);
+  const [saving, setSaving] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -43,22 +44,26 @@ export function Draft({ id, title }: { id: string; title: string }) {
   }, [id]);
 
   async function save() {
+    setSaving(true);
     try {
       await saveDraft(id, text, title, location.pathname);
       cache(text);
       show({ message: "Rascunho salvo." });
     } catch {
       show({ message: "Não foi possível salvar o rascunho.", tone: "error" });
+    } finally {
+      setSaving(false);
     }
   }
 
   return (
-    <section className="pr-draft" id="rascunho">
+    <section className="pr-draft">
       <h2>Seu rascunho</h2>
       <div className="pr-card">
         <label>
           Texto da redação
           <textarea
+            id="rascunho"
             rows={14}
             value={text}
             readOnly={saved === null}
@@ -68,10 +73,12 @@ export function Draft({ id, title }: { id: string; title: string }) {
         <button
           type="button"
           className="pr-button primary"
-          disabled={saved === null || saved === text}
+          disabled={saving || saved === null || saved === text}
+          aria-busy={saving}
           onClick={save}
         >
-          Salvar rascunho
+          <span aria-hidden={saving}>Salvar rascunho</span>
+          <span aria-hidden={!saving}>Salvando…</span>
         </button>
         {unavailable && <p role="status">Recarregue a página para abrir o rascunho.</p>}
         <Toast

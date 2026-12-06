@@ -22,9 +22,9 @@ export function EssayPage({ essay }: { essay: Essay }) {
         {sections(essay.context ?? []).map((s) => (
           <article
             className={`pr-card ${s.kind === "source" ? "pr-source" : `pr-activity pr-${s.kind}`}`}
-            key={s.title}
+            key={s.title ?? "introdução"}
           >
-            <h3>{s.title}</h3>
+            {s.title && <h3>{s.title}</h3>}
             <EssayReading section={s} theme={essay.theme} />
           </article>
         ))}
@@ -38,7 +38,7 @@ export function EssayPage({ essay }: { essay: Essay }) {
 }
 
 interface EssaySection {
-  title: string;
+  title?: string;
   kind: "source" | "instruction" | "theme";
   blocks: Block[];
 }
@@ -101,7 +101,11 @@ function sections(blocks: Block[]) {
       !section ||
       (section.blocks.at(-1)?.type === "source" && block.type === "paragraph")
     ) {
-      section = { title: "Orientação de escrita", kind: "instruction", blocks: [] };
+      section = {
+        title: section ? "Orientação de escrita" : undefined,
+        kind: "instruction",
+        blocks: [],
+      };
       result.push(section);
     }
 

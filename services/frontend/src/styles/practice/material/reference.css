@@ -25,6 +25,9 @@
   background: #f9fbff;
   border-bottom-color: #c9d7ea;
 }
+.practice .pr-reference:not([open]) summary:is(:hover, :focus-visible) {
+  background: #e3edfc;
+}
 .pr-reference[open] summary svg {
   transform: rotate(180deg);
 }

@@ -1,5 +1,15 @@
 .pr-model-grid {
-  grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 2.1fr) minmax(240px, 1fr);
+  gap: clamp(16px, 2.7vw, 32px);
+}
+.pr-model-grid:not(:has(.pr-sidebar :is(li, a))) {
+  grid-template-columns: minmax(0, 800px);
+  justify-content: center;
+}
+.pr-model-grid .pr-sidebar:not(:has(li, a)),
+.pr-model-grid .pr-sidebar > section:not(:has(a)),
+.pr-model-grid .pr-sidebar > details:not(:has(li)) {
+  display: none;
 }
 .pr-model-grid > article {
   overflow: hidden;
@@ -8,9 +18,17 @@
 }
 .pr-model-heading {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12.8px;
   background: #edf4ff;
   border-bottom: 1px solid #d1dfef;
   padding: 13.44px clamp(16px, 1.9vw, 24.8px);
+}
+.pr-model-heading > strong {
+  color: #3c5c95;
+  font-size: 13.44px;
 }
 .practice .pr-model-heading .pr-tool-title {
   margin: 0;
@@ -34,10 +52,12 @@
 }
 .pr-model-grid .pr-reading .rich p {
   color: #19275a;
-  text-indent: var(--pr-indent);
   font-size: 16.8px;
   line-height: 1.72;
   margin: 0;
+}
+.pr-model-grid .rich[data-paragraph-role="body"] > p {
+  text-indent: var(--pr-indent);
 }
 .pr-model-grid .pr-reading > * + * {
   margin-top: 15.456px;
