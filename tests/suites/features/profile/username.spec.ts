@@ -77,6 +77,33 @@ test("os formulários da conta expandem e recolhem pelo teclado", async ({ page 
         const animations = details.getAnimations({ subtree: true });
         await Promise.all(animations.map((animation) => animation.finished));
       });
+      const form = panel.locator("form");
+      await expect(form).toHaveCSS("border-radius", "0px");
+      await expect(summary).toHaveCSS("border-radius", "10px");
+      const save = form.getByRole("button", { name: /^Salvar/ });
+      await save.focus();
+      const fit = await save.evaluate((button) => {
+        const wrapper = button.closest(".disclosure-content");
+        const form = button.closest("form");
+        if (!wrapper || !form) {
+          throw new Error("O botão Salvar precisa estar dentro da seção expansível.");
+        }
+
+        const frame = wrapper.getBoundingClientRect();
+        const bounds = button.getBoundingClientRect();
+        const css = getComputedStyle(button);
+        const outline = parseFloat(css.outlineWidth) + parseFloat(css.outlineOffset);
+
+        return {
+          divider: Math.abs(frame.width - form.getBoundingClientRect().width) < 1,
+          focus:
+            css.outlineStyle === "solid" &&
+            bounds.left - frame.left >= outline &&
+            frame.bottom - bounds.bottom >= outline,
+        };
+      });
+      expect(fit).toEqual({ divider: true, focus: true });
+
       await summary.press("Space");
       await expect(panel).toHaveAttribute("data-test-transition", "closing");
       await expect(field).toBeHidden();
