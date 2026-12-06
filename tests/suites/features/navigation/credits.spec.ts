@@ -10,11 +10,16 @@ test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ p
     name: "Ilustrações de Stickers no Flaticon",
   });
   const credits = about.getByRole("link", { name: "Obras e licenças" });
-  const end = await about.evaluate((section) => ({
-    card: section.getBoundingClientRect().bottom,
-    main: section.closest("main")?.getBoundingClientRect().bottom,
-  }));
-  expect(end.card).toBe(end.main);
+  const gap = await about.evaluate((section) => {
+    const main = section.closest("main");
+    if (!main) {
+      throw new Error("A seção precisa estar no conteúdo principal.");
+    }
+
+    return main.getBoundingClientRect().bottom - section.getBoundingClientRect().bottom;
+  });
+  expect(gap).toBeGreaterThanOrEqual(16);
+  expect(gap).toBeLessThanOrEqual(24);
 
   await expect(author).toBeVisible();
   await expect(author).toHaveAttribute(
