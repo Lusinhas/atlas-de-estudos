@@ -357,5 +357,6 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
     - **structure/**
 
+      - [parity.test.ts](../../tests/suites/platform/structure/parity.test.ts) — Verifica a ordem das etapas e a interrupção da paridade ao ocorrer uma falha.
       - [layout.test.ts](../../tests/suites/platform/structure/layout.test.ts) — Confere profundidade, índices e agrupamento. Exercita a regra que mantém as suítes e suas referências visuais dentro de tests/suites/.
       - [origin.test.ts](../../tests/suites/platform/structure/origin.test.ts) — Verifica quais endereços podem ser usados como origem local nas suítes com operações de escrita.

@@ -132,7 +132,7 @@ O tamanho e o conteúdo dos catálogos afetam a comparação. Confira também a 
 
 ## Explorar as interações automaticamente
 
-`make parity` executa a comparação de regiões e a exploração de interações. As duas verificações rodam mesmo quando uma detecta diferenças. Para executar só uma parte, use `make parity-regions` ou `make parity-interactions`.
+`make parity` executa a comparação de regiões e a exploração de interações. A exploração começa após a aprovação das regiões. Se a comparação falhar, o comando termina e preserva o relatório dessa etapa. Para executar só uma parte, use `make parity-regions` ou `make parity-interactions`.
 
 A etapa publicada abre páginas sem credenciais e permite apenas leituras. As etapas descartáveis usam Workers históricos e da candidata, com D1 e R2 novos por caminho explorado e dados fictícios equivalentes nos fluxos comuns. O navegador abre um contexto independente para cada lado. As URLs e os cookies são válidos apenas até o descarte do par.
 

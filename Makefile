@@ -144,10 +144,8 @@ endif
 .PHONY: parity-regions parity-interactions parity-full
 
 parity: ## Medir a paridade de regiões e explorar as interações.
-	+@regions=0; interactions=0; \
-		$(MAKE) PREBUILT=1 parity-regions || regions=$$?; \
-		$(MAKE) PREBUILT=1 parity-interactions || interactions=$$?; \
-		test "$$regions" -eq 0 && test "$$interactions" -eq 0
+	+$(MAKE) PREBUILT=1 parity-regions
+	+$(MAKE) PREBUILT=1 parity-interactions
 
 parity-regions: ## Comparar as regiões públicas inalteradas com a produção.
 	$(BUN) tests/suites/appearance/parity/index.ts

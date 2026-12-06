@@ -256,9 +256,10 @@ jobs:
             mkdir -p "$destination"
             cp -an "services/frontend/dist/$directory/." "$destination/"
           done
-      - name: Comparar as regiões e explorar as interações
-        if: always() && !cancelled()
-        run: make PREBUILT=1 parity
+      - name: Comparar as regiões com produção
+        run: make PREBUILT=1 parity-regions
+      - name: Explorar as interações após aprovação das regiões
+        run: make PREBUILT=1 parity-interactions
       - name: Guardar as capturas comparadas e o relatório
         if: failure()
         uses: actions/upload-artifact@v7.0.2
