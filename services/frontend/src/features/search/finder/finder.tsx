@@ -1,6 +1,7 @@
 import { type KeyboardEvent, useEffect, useRef, useState } from "react";
 import { AtlasIcon } from "~/ui/elements";
 import { useMatches } from "./control";
+import { nextIndex, useSearchShortcut } from "./keys";
 import { Options } from "./options";
 
 export function Finder({ initial }: { initial: string }) {
@@ -9,42 +10,26 @@ export function Finder({ initial }: { initial: string }) {
   const [active, setActive] = useState(-1);
   const input = useRef<HTMLInputElement>(null);
   const { items, label } = useMatches(term, open === true);
+  useSearchShortcut(input);
 
   useEffect(() => {
-    function shortcut(event: globalThis.KeyboardEvent) {
-      const el = event.target as HTMLElement;
-
-      if (el.matches("input,textarea,select") || el.isContentEditable) {
-        return;
-      }
-
-      if (
-        event.key === "/" ||
-        ((event.ctrlKey || event.metaKey) && event.key === "k")
-      ) {
-        event.preventDefault();
-        input.current?.focus();
-      }
+    if (input.current) {
+      setTerm(input.current.value);
     }
-
-    window.addEventListener("keydown", shortcut);
-
-    return () => window.removeEventListener("keydown", shortcut);
   }, []);
 
+  function show(value: string) {
+    setTerm(value);
+    setOpen(true);
+  }
+
   function navigate(event: KeyboardEvent<HTMLInputElement>) {
-    if (event.key === "Escape") {
-      event.preventDefault();
-      setOpen(false);
-      setActive(-1);
-    } else if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+    if (event.key === "ArrowDown" || event.key === "ArrowUp") {
       event.preventDefault();
       setOpen(true);
 
       const forward = event.key === "ArrowDown";
-      setActive((i) =>
-        forward ? Math.min(i + 1, items.length - 1) : Math.max(0, i - 1),
-      );
+      setActive((current) => nextIndex(current, items.length, forward));
     } else if (event.key === "Enter" && open && items[active]) {
       event.preventDefault();
       location.assign(items[active].href);
@@ -61,29 +46,38 @@ export function Finder({ initial }: { initial: string }) {
           setActive(-1);
         }
       }}
+      onKeyDown={(event) => {
+        if (event.key === "Escape" && open) {
+          event.preventDefault();
+          input.current?.focus();
+          setOpen(false);
+          setActive(-1);
+        }
+      }}
     >
       <input
         type="search"
         role="combobox"
         ref={input}
         aria-label="Buscar em todo o Atlas"
+        aria-keyshortcuts="/ Control+k Meta+k"
         aria-expanded={open === true}
         aria-controls="search-list"
         aria-autocomplete="list"
         aria-activedescendant={
-          open && active >= 0 ? `search-result-${active}` : undefined
+          open && items[active] ? `search-result-${active}` : undefined
         }
         autoComplete="off"
         name="busca"
         placeholder="Encontre aulas, temas e questões"
-        value={term}
+        defaultValue={initial}
         onChange={(e) => {
-          setTerm(e.target.value);
+          show(e.currentTarget.value);
           setActive(-1);
-          setOpen(true);
         }}
         maxLength={160}
-        onFocus={() => setOpen(true)}
+        onFocus={(event) => show(event.currentTarget.value)}
+        onClick={(event) => show(event.currentTarget.value)}
         onKeyDown={navigate}
       />
       <kbd>/</kbd>

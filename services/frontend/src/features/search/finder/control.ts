@@ -1,33 +1,39 @@
 import { useEffect, useState } from "react";
 import { type Result, search, starters } from "~/features/search/query/model";
 
+interface Matches {
+  query: string;
+  items: Result[];
+  label: string;
+}
+
 export function useMatches(text: string, visible: boolean) {
-  const [items, setItems] = useState<Result[]>([]);
-  const [label, setLabel] = useState("");
-  const basic = text.trim().length < 2;
+  const [matches, setMatches] = useState<Matches>();
+  const query = text.trim();
 
   useEffect(() => {
-    if (basic || !visible) {
+    if (query.length < 2 || !visible) {
       return;
     }
 
     const controller = new AbortController();
-    setItems([]);
-    setLabel("Buscando…");
 
     const timer = setTimeout(async () => {
       try {
-        const next = await search(text, fetch, 3, controller.signal);
+        const items = await search(query, fetch, 3, controller.signal);
 
         if (!controller.signal.aborted) {
-          setItems(next);
-          setLabel(
-            next.length ? `${next.length} sugestões` : "Nenhuma sugestão encontrada",
-          );
+          setMatches({
+            query,
+            items,
+            label: items.length
+              ? `${items.length} sugestões`
+              : "Nenhuma sugestão encontrada",
+          });
         }
       } catch {
         if (!controller.signal.aborted) {
-          setLabel("Busca indisponível");
+          setMatches({ query, items: [], label: "Busca indisponível" });
         }
       }
     }, 160);
@@ -36,11 +42,11 @@ export function useMatches(text: string, visible: boolean) {
       clearTimeout(timer);
       controller.abort();
     };
-  }, [text, visible, basic]);
+  }, [query, visible]);
 
-  return {
-    items: basic ? starters : items,
-    label: basic ? "Sugestões para começar" : label,
-    basic,
-  };
+  if (query.length < 2) {
+    return { items: starters, label: "Sugestões para começar" };
+  }
+
+  return matches?.query === query ? matches : { items: [], label: "Buscando…" };
 }

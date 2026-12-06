@@ -679,6 +679,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [control.ts](../../services/frontend/src/features/search/finder/control.ts) — Atualiza as sugestões conforme o termo digitado e gerencia a opção selecionada.
 - [finder.tsx](../../services/frontend/src/features/search/finder/finder.tsx) — Abre a busca rápida do cabeçalho e conecta teclado, campo e lista de sugestões.
 - [index.ts](../../services/frontend/src/features/search/finder/index.ts) — Expõe o componente de busca rápida `Finder`.
+- [keys.ts](../../services/frontend/src/features/search/finder/keys.ts) — Focaliza o campo por atalho e calcula o próximo item da lista ao usar as setas.
 - [options.tsx](../../services/frontend/src/features/search/finder/options.tsx) — Apresenta as sugestões navegáveis com a opção ativa da busca rápida.
 
 **[features/search/query/](../../services/frontend/src/features/search/query/)**

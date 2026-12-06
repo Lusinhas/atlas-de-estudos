@@ -92,6 +92,9 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [availability.spec.ts](../../tests/suites/features/recovery/availability.spec.ts) — Verifica que, sem remetente, o login omite a recuperação, links diretos mostram indisponibilidade, e o Worker não cria tokens.
       - [presentation.spec.ts](../../tests/suites/features/recovery/presentation.spec.ts) — Distinge falha temporária de link vencido e verifica ações, estado do formulário e dica da senha.
 
+    - **search/**
+      - [finder.spec.ts](../../tests/suites/features/search/finder.spec.ts) — Exercita teclado, respostas concorrentes e o texto digitado antes de carregar o cabeçalho.
+
     - **study/**
 
       - [activities.spec.ts](../../tests/suites/features/study/activities.spec.ts) — Verifica número, título e duração na mesma linha do treino, com abertura da aula por toque ou teclado e preservação do progresso.

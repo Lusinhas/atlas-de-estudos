@@ -11,14 +11,16 @@ export function loadSearch(url: URL, api: Api) {
 export function SearchPage({ url, data }: PageProps) {
   const term = new URL(url).searchParams.get("busca") ?? "";
   const results = data as Result[];
+  const count = results.length;
+  const unit = count === 1 ? "resultado" : "resultados";
 
   return (
     <div className="wrap page search-page">
       <Crumb label="Busca" />
       <PageHeader
         title="Busca no acervo"
-        image="/art/sections/search.png"
         description="Procure aulas, questões, propostas de redação e estratégias de prova."
+        image="/art/sections/search.png"
       />
       <div className="search-body">
         <form className="search-tools" action="/busca">
@@ -38,9 +40,9 @@ export function SearchPage({ url, data }: PageProps) {
           </button>
         </form>
         {term && (
-          <p>
-            {results.length
-              ? `Mostrando ${results.length} resultados para “${term}”.`
+          <p role="status">
+            {count
+              ? `Mostrando ${count} ${unit} para “${term}”.`
               : `Nenhum resultado para “${term}”. Experimente outro termo.`}
           </p>
         )}
