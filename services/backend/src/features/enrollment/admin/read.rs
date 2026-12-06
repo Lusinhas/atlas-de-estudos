@@ -19,19 +19,18 @@ pub(super) async fn list(State(env): State<Env>, req: Request) -> Result<Respons
     let size = page(req.uri(), "pageSize", 25, 100)?;
     let search = query(req.uri(), "search").unwrap_or_default();
     let filter = "FROM student_users WHERE instr(lower(email),lower(?))>0";
-    let count = db
-        .one(
-            &format!("SELECT count(*) AS total {filter}"),
+    let select = format!(
+        "SELECT {FIELDS}
+         {filter}
+         ORDER BY created_at DESC,id
+         LIMIT ? OFFSET ?"
+    );
+    let (total, items) = db
+        .counted_page(
+            filter,
             &[json!(search)],
-        )
-        .await?
-        .ok_or_else(Failure::missing)?;
-    let items = db
-        .rows(
-            &format!(
-                "SELECT {FIELDS} {filter} ORDER BY created_at DESC,id LIMIT ? OFFSET ?"
-            ),
-            &[json!(search), json!(size), json!((page_no - 1) * size)],
+            &select,
+            &[json!(size), json!((page_no - 1) * size)],
         )
         .await?;
 
@@ -39,7 +38,7 @@ pub(super) async fn list(State(env): State<Env>, req: Request) -> Result<Respons
         200,
         json!({
             "items": items.into_iter().map(student).collect::<Vec<_>>(),
-            "total": count["total"],
+            "total": total,
             "page": page_no,
             "pageSize": size
         }),

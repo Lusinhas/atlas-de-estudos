@@ -46,14 +46,8 @@ impl Store {
             statements.push(self.prepare(sql, bindings)?);
         }
 
-        let results = self.0.batch(statements).await?;
-        let mut rows: [Vec<Value>; N] = std::array::from_fn(|_| Vec::new());
-
-        for (page, result) in rows.iter_mut().zip(results) {
-            *page = result.results::<Value>()?.into_iter().map(decode).collect();
-        }
-
-        Ok(rows)
+        let pages = read_batch(&self.0, statements).await?;
+        Ok(pages.map(|rows| rows.into_iter().map(decode).collect()))
     }
 
     pub async fn list(
@@ -90,4 +84,19 @@ impl Store {
             "pageSize": size
         }))
     }
+}
+
+pub(super) async fn read_batch<const N: usize>(
+    db: &worker::D1Database,
+    statements: Vec<worker::D1PreparedStatement>,
+) -> worker::Result<[Vec<Value>; N]> {
+    let results = db.batch(statements).await?;
+    let pages = results
+        .into_iter()
+        .map(|result| result.results())
+        .collect::<worker::Result<Vec<_>>>()?;
+
+    pages
+        .try_into()
+        .map_err(|_| worker::Error::from("D1 batch result count mismatch"))
 }

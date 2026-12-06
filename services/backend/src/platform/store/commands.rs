@@ -19,6 +19,25 @@ impl Db {
         Ok(self.sql(query, args)?.all().await?.results()?)
     }
 
+    pub async fn counted_page(
+        &self,
+        source: &str,
+        filters: &[Value],
+        select: &str,
+        paging: &[Value],
+    ) -> Result<(u64, Vec<Value>)> {
+        let count = self.sql(&format!("SELECT count(*) AS total {source}"), filters)?;
+        let items = self.sql(select, &[filters, paging].concat())?;
+        let [counts, items] =
+            super::database::read_batch(&self.0, vec![count, items]).await?;
+        let total = counts
+            .first()
+            .and_then(|row| row["total"].as_u64())
+            .ok_or_else(|| worker::Error::from("D1 count result missing"))?;
+
+        Ok((total, items))
+    }
+
     pub async fn one(&self, query: &str, args: &[Value]) -> Result<Option<Value>> {
         Ok(self.sql(query, args)?.first(None).await?)
     }

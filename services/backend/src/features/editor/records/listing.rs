@@ -48,30 +48,19 @@ pub(super) async fn list(State(env): State<Env>, req: Request) -> Result<Respons
         "FROM {} WHERE ?1='' OR id=?1 COLLATE NOCASE OR instr(lower({terms}),lower(?1))>0",
         s.table
     );
-    let term = json!(search);
-    let total = db
-        .one(
-            &format!("SELECT count(*) AS n {filter}"),
-            std::slice::from_ref(&term),
-        )
-        .await?
-        .unwrap()["n"]
-        .as_u64()
-        .unwrap_or_default();
-    let items = db
-        .rows(
-            &format!(
-                "SELECT x.*,r.revision AS revision{columns}
-                 FROM (SELECT * {filter} ORDER BY {order},id LIMIT ?2 OFFSET ?3) x
-                 LEFT JOIN editorial_revisions r ON r.resource=?4 AND r.id=x.id
-                 {joins} ORDER BY x.{order},x.id"
-            ),
-            &[
-                term,
-                json!(limit),
-                json!((current - 1) * limit),
-                json!(s.name),
-            ],
+    let select = format!(
+        "SELECT x.*,r.revision AS revision{columns}
+         FROM (SELECT * {filter} ORDER BY {order},id LIMIT ?2 OFFSET ?3) x
+         LEFT JOIN editorial_revisions r ON r.resource=?4 AND r.id=x.id
+         {joins}
+         ORDER BY x.{order},x.id"
+    );
+    let (total, items) = db
+        .counted_page(
+            &filter,
+            &[json!(search)],
+            &select,
+            &[json!(limit), json!((current - 1) * limit), json!(s.name)],
         )
         .await?;
 

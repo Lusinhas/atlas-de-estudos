@@ -22,24 +22,19 @@ pub(super) async fn list(State(env): State<Env>, req: Request) -> Result<Respons
         WHERE instr(lower(action||' '||resource_type||' '||coalesce({resource},'')),
                     lower(?1)) > 0"
     );
-    let total = db
-        .one(
-            &format!("SELECT count(*) AS total {source}"),
-            std::slice::from_ref(&term),
-        )
-        .await?
-        .and_then(|row| row["total"].as_u64())
-        .unwrap_or_default();
-
-    let rows = db
-        .rows(
-            &format!(
-                "SELECT id,action,resource_type AS resourceType,
-                {resource} AS resourceId,
-                created_at AS createdAt
-                {source} ORDER BY created_at DESC,id DESC LIMIT ?2 OFFSET ?3"
-            ),
-            &[term, json!(size), json!((current - 1) * size)],
+    let select = format!(
+        "SELECT id,action,resource_type AS resourceType,
+                {resource} AS resourceId,created_at AS createdAt
+         {source}
+         ORDER BY created_at DESC,id DESC
+         LIMIT ?2 OFFSET ?3"
+    );
+    let (total, rows) = db
+        .counted_page(
+            &source,
+            &[term],
+            &select,
+            &[json!(size), json!((current - 1) * size)],
         )
         .await?;
 
