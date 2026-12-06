@@ -2,7 +2,6 @@ import type { ReactNode } from "react";
 import type { Snapshot } from "~/application/routing";
 import { readerPath } from "~/features/notebook/worker/policy";
 import { Header, Missing, sectionLink } from "~/ui";
-import { Footer } from "~/ui/footer";
 
 export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) {
   const url = new URL(page.url);
@@ -42,7 +41,6 @@ export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) 
           screen
         )}
       </main>
-      <Footer path={url.pathname} />
     </>
   );
 }

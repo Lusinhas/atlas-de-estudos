@@ -1,5 +1,5 @@
 .rich {
-  color: #263959;
+  color: var(--text);
   line-height: 1.65;
   overflow-wrap: anywhere;
 }
@@ -17,19 +17,19 @@
 .rich figure {
   padding: 12px;
   border-radius: 9px;
-  background: #f8fbff;
+  background: var(--inset);
 }
 .rich figcaption,
 .rich caption {
   padding: 8px;
-  color: #435779;
+  color: var(--muted);
   font-size: 0.9em;
 }
 .rich aside,
 .rich blockquote {
   padding: 15px 20px;
-  background: #eef4ff;
-  border-left: 4px solid #607ed2;
+  background: var(--wash);
+  border-left: 4px solid #6487c4;
 }
 .rich .katex-display,
 .rich-table,
@@ -44,14 +44,36 @@
 .rich th,
 .rich td {
   text-align: left;
-  border: 1px solid #b4c6de;
+  border: 1px solid var(--border);
   padding: 0.55em 0.8em;
 }
 .rich th {
-  background: #e3eeff;
+  background: var(--wash);
 }
 .rich th p,
 .rich td p,
 .rich li p:only-child {
   margin: 0;
+}
+
+.study-object {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  color: #d6e5ff;
+}
+
+.study-object canvas,
+.study-object .study-still {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  filter: drop-shadow(4px 7px 0 #0d152b5e);
+}
+
+.study-object:not([data-ready]) canvas,
+.study-object[data-ready] .study-still {
+  visibility: hidden;
 }

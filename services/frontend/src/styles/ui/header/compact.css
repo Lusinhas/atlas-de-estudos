@@ -1,67 +1,93 @@
-@media (max-width: 660px) {
-  .mast-tools .edit {
-    width: 39px;
-    padding: 0;
+.mast-menu {
+  display: none;
+}
+.mast-shell .mast-tools a:is(.edit, .account) {
+  width: 40px;
+  padding: 0;
+}
+.mast-shell .mast-tools :is(.edit, .account) .control-label {
+  display: none;
+}
+.mast-shell:has(.mast-tools > a:nth-child(4)) .mast-desktop a {
+  gap: 4px;
+  padding-inline: 5px;
+}
+@media (max-width: 1220px) {
+  .mast-shell {
+    min-height: 63px;
   }
-  .mast-tools .edit .control-label {
+  .mast-desktop {
+    display: none;
+  }
+  .mast-menu {
+    display: block;
+  }
+  .mast-shell .mast-tools > :is(.edit, .account) {
     display: none;
   }
 }
-
-@media (max-width: 420px) {
-  .mast-tools {
-    column-gap: 4px;
+@media (max-width: 650px) {
+  .mast-shell {
+    gap: 6px;
+    min-height: 62px;
   }
-  .mast-tools a:is(.notebook, .account) {
-    width: 39px;
+  .mast-shell .brand img {
+    width: 33px;
+    height: 33px;
+  }
+  .mast-shell .brand span {
+    font-size: 1.85rem;
+  }
+  .mast-shell .brand small {
+    font-size: 0.51rem;
+  }
+  .mast-shell .mast-actions {
+    gap: 6px;
+  }
+  .mast-shell .mast-trigger {
+    min-height: 40px;
+    padding-inline: 8px;
+  }
+  .mast-find-trigger kbd {
+    display: none;
+  }
+  .mast-shell .mast-tools:where(:not(:has(.login))),
+  .mast-shell .mast-tools > a:where(:not(.login)) {
+    display: none;
+  }
+  .mast-shell .mast-tools {
+    border: 0;
+    background: transparent;
+  }
+  .mast-shell .mast-tools a.login {
+    width: 38px;
+    min-height: 38px;
     padding: 0;
+    border: 1px solid var(--field-border);
+    border-radius: 7px;
   }
-  .mast-tools :is(.notebook, .account) .control-label {
+  .mast-shell .mast-tools .login .control-label {
     display: none;
   }
 }
-@media (max-width: 390px) {
-  .mast-tools a.devices {
-    max-width: 93px;
-    padding-inline: 4px;
-    line-height: 1.06;
-    text-align: left;
-    white-space: normal;
-  }
-  .sections a {
-    column-gap: 4px;
+@media (max-width: 355px) {
+  .mast-actions:has(.login) .mast-trigger span {
+    display: none;
   }
 }
-@media (max-width: 370px) {
-  .mast-tools:has(> a:nth-child(4)) {
-    --sync-width: 39px;
-    --sync-padding: 0;
-    --sync-glyph: 19px;
-    --sync-label: none;
-    --sync-compact: inline;
+@media (min-width: 1221px) and (max-width: 1320px) {
+  .mast-shell {
+    gap: 12px;
   }
-  .mast-tools a.devices {
-    width: var(--sync-width, auto);
-    padding-inline: var(--sync-padding, 4px);
+  .mast-desktop a {
+    gap: 4px;
+    padding-inline: 5px;
   }
-  .mast-tools .devices svg {
-    width: var(--sync-glyph, 15px);
-    height: var(--sync-glyph, 15px);
+  .mast-shell .mast-tools:has(> a:nth-child(4)) .notebook {
+    width: 40px;
+    padding: 0;
   }
-  .mast-tools .devices .control-label,
-  .mast-tools .devices .wide-stroke {
-    display: var(--sync-label, inline);
-  }
-  .mast-tools .devices .compact-stroke {
-    display: var(--sync-compact, none);
-  }
-}
-@media (max-width: 319px) {
-  .mast-tools {
-    --sync-width: 39px;
-    --sync-padding: 0;
-    --sync-glyph: 19px;
-    --sync-label: none;
-    --sync-compact: inline;
+  .mast-shell .mast-tools:has(> a:nth-child(4)) .notebook .control-label {
+    display: none;
   }
 }

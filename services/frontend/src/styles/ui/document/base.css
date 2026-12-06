@@ -1,17 +1,37 @@
 :root {
-  --ink: #19275a;
-  --text: #203652;
-  --muted: #47577a;
-  --blue: #2648cc;
-  --border: #b5c9eb;
-  --shadow: #9db5de;
-  --display: "Atlas Incisa", Inter, sans-serif;
+  color-scheme: dark;
+  --ink: #eff3fa;
+  --text: #d0d9e7;
+  --muted: #a5b3c6;
+  --blue: #a5bfff;
+  --action: #2b458c;
+  --action-hover: #354f9b;
+  --border: #414a57;
+  --field-border: #747d8a;
+  --shadow: #0a0c10;
+  --paper: #22272e;
+  --surface: #181c22;
+  --wash: #232e40;
+  --inset: #1b2027;
+
+  --stage-ink: #f3f7ff;
+  --stage-muted: #c8d6f0;
+  --stage-rule: #536b9a;
+  --stage-paper: #18243d;
+  --stage-field:
+    linear-gradient(109deg, var(--paper) 24%, #22272edf 56%, #263e6988),
+    radial-gradient(#abc7ff55 1px, transparent 1.15px) 0 0 / 8px 8px, var(--stage-paper);
+  --ease: cubic-bezier(0.2, 0.75, 0.25, 1);
+  --typeface: "Instrument Sans";
+  --pixel: "Atlas Incisa Pixel", "Atlas Incisa", var(--typeface), sans-serif;
+  --mono: ui-monospace, "Liberation Mono", Consolas, monospace;
+  --display: "Atlas Incisa", var(--typeface), sans-serif;
   color: var(--ink);
   font:
-    16px Inter,
+    16px var(--typeface),
     system-ui,
     sans-serif;
-  background: #edf3ff;
+  background: var(--surface);
 }
 * {
   box-sizing: border-box;
@@ -49,7 +69,7 @@ p {
   line-height: 1.6;
 }
 a {
-  color: #284e91;
+  color: var(--blue);
   text-underline-offset: 3px;
 }
 button,

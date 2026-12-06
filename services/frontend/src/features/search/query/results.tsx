@@ -1,8 +1,8 @@
 import type { Api, PageProps } from "~/application/routing";
 import { Crumb } from "~/ui/common";
-import { PageHeader } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 import { Groups } from "./groups";
-import { pageLimit, type Result, search } from "./model";
+import { pageLimit, type Result, search, starters } from "./model";
 
 export function loadSearch(url: URL, api: Api) {
   return search(url.searchParams.get("busca") ?? "", api, pageLimit);
@@ -17,12 +17,16 @@ export function SearchPage({ url, data }: PageProps) {
   return (
     <div className="wrap page search-page">
       <Crumb label="Busca" />
-      <PageHeader
-        title="Busca no acervo"
-        description="Procure aulas, questões, propostas de redação e estratégias de prova."
-        image="/art/sections/search.png"
-      />
-      <div className="search-body">
+      <div className="search-console">
+        <header className="search-heading">
+          <div>
+            <h1>Busca no acervo</h1>
+            <p>Procure aulas, questões, propostas de redação e estratégias de prova.</p>
+          </div>
+          <span className="search-emblem" aria-hidden="true">
+            <AtlasIcon name="search" size={38} />
+          </span>
+        </header>
         <form className="search-tools" action="/busca">
           <label>
             Tema ou palavra
@@ -36,17 +40,36 @@ export function SearchPage({ url, data }: PageProps) {
             />
           </label>
           <button type="submit" className="button primary">
+            <AtlasIcon name="search" size={18} />
             Buscar no Atlas
           </button>
         </form>
-        {term && (
-          <p role="status">
-            {count
-              ? `Mostrando ${count} ${unit} para “${term}”.`
-              : `Nenhum resultado para “${term}”. Experimente outro termo.`}
-          </p>
+      </div>
+      <div className="search-body">
+        {count ? (
+          <>
+            <p className="search-count" role="status">
+              Mostrando {count} {unit} para “{term}”.
+            </p>
+            <Groups results={results} term={term} />
+          </>
+        ) : (
+          <section className="search-start">
+            <h2>{term ? "Nenhum resultado" : "Explore o acervo"}</h2>
+            {term && <p role="status">Experimente outro tema ou palavra.</p>}
+            <div className="search-shortcuts">
+              {starters.map((item) => (
+                <a href={item.href} key={item.href}>
+                  <span className={`cue ${item.icon}`}>
+                    <AtlasIcon name={item.icon} size={18} />
+                  </span>
+                  <span>{item.title}</span>
+                  <AtlasIcon name="arrow" size={16} />
+                </a>
+              ))}
+            </div>
+          </section>
         )}
-        <Groups results={results} term={term} />
       </div>
     </div>
   );

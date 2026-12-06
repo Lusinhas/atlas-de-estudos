@@ -5,7 +5,7 @@
   .mast-tools a,
   .sections a,
   .disclosure .press-feedback {
-    --press-curve: cubic-bezier(0.2, 0.75, 0.2, 1);
+    --press-curve: var(--ease);
     translate: 0;
     transition:
       translate 135ms var(--press-curve),
@@ -37,7 +37,7 @@
   gap: inherit;
   pointer-events: none;
 }
-.sections-painted .section-window {
+.sections-painted .sections .section-window {
   display: block;
 }
 .section-cut {
@@ -46,25 +46,25 @@
   display: grid;
   place-items: center;
   gap: inherit;
-  background: white;
-  color: #203b9b;
+  color: var(--ink);
 }
 @media (prefers-reduced-motion: no-preference) {
   .section-moving {
     --section-property: clip-path;
   }
   .section-cut {
-    transition: var(--section-property, none) 245ms cubic-bezier(0.24, 0.72, 0.26, 1)
+    transition: var(--section-property, none) 245ms var(--ease)
       var(--section-delay, 0ms);
   }
 }
 @media (hover: hover) {
   .sections a:hover {
-    background: #445fce;
-    box-shadow: 0 3px #203581;
+    background-color: var(--wash);
+    color: white;
   }
   .mast-tools a:is(:hover, [data-pointer-arrival]) {
-    box-shadow: 0 4px #132768;
+    background-color: var(--utility-hover);
+    color: var(--utility-ink, white);
   }
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
@@ -84,9 +84,7 @@
     transition-duration: 45ms;
   }
 }
+.mast-tools a:active,
 .sections a:active {
-  box-shadow: 0 1px #83b2ee;
-}
-.mast-tools a:active {
-  box-shadow: 0 2px #132768;
+  box-shadow: inset 0 1px #0d1e4566;
 }

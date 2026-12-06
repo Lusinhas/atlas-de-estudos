@@ -1,37 +1,31 @@
 @media (prefers-reduced-motion: no-preference) {
-  .welcome-copy {
-    animation: welcome 360ms cubic-bezier(0.2, 0.75, 0.2, 1) both;
+  .welcome-copy,
+  .poster-object {
+    animation: welcome-arrival 410ms cubic-bezier(0.2, 0.75, 0.2, 1) both;
   }
-  .poster img {
-    animation: settle 450ms cubic-bezier(0.2, 0.75, 0.2, 1) both;
+  .poster-object {
+    animation-delay: 60ms;
   }
-  @keyframes welcome {
+  @keyframes welcome-arrival {
     from {
       opacity: 0;
-      transform: translateY(9px);
+      translate: 0 10px;
     }
     to {
       opacity: 1;
-      transform: translateY(0);
-    }
-  }
-  @keyframes settle {
-    from {
-      opacity: 0;
-      transform: translateY(9px) rotate(-2deg);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0) rotate(0);
+      translate: 0 0;
     }
   }
 }
-
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .poster {
-    transition: transform 180ms cubic-bezier(0.2, 0.75, 0.2, 1);
+  .poster,
+  .poster-object {
+    transition: transform 250ms cubic-bezier(0.2, 0.75, 0.2, 1);
   }
   .poster-mount:hover .poster {
-    transform: rotate(0.7deg) translateY(-3px);
+    transform: translateY(-3px);
+  }
+  .poster-mount:hover .poster-object {
+    transform: translate(2px, -5px);
   }
 }

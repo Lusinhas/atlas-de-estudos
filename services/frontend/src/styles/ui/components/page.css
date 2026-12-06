@@ -8,10 +8,11 @@
   font-size: 0.86rem;
   color: var(--muted);
   margin: 0.4rem 0 1.3rem;
+  font-family: var(--mono);
 }
 .crumb a {
   text-decoration: none;
-  color: #152d90;
+  color: var(--blue);
   font-weight: 650;
   border-radius: 4px;
 }
@@ -19,10 +20,9 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   overflow: hidden;
-  border: 2px solid #29417d;
-  background: #c9e2ff;
-  border-radius: 17px;
-  box-shadow: 3px 5px #29417d;
+  border: 1px solid var(--border);
+  background: var(--paper);
+  border-radius: 7px;
 }
 .hero:has(> .hero-image) {
   grid-template-columns: minmax(0, 1fr) minmax(180px, 27.55%);
@@ -41,7 +41,7 @@
 .hero p {
   max-width: 65ch;
   margin: 0.8rem 0 0;
-  color: #32476b;
+  color: var(--muted);
   font-size: clamp(1rem, 1.25vw, 1.12rem);
 }
 .hero-image {
@@ -49,11 +49,12 @@
   display: grid;
   place-items: center;
   background:
-    radial-gradient(#80afe9 1.5px, transparent 1.5px) 0 0 / 12px 12px,
-    #9ecaff;
-  border-left: 2px solid #29417d;
+    linear-gradient(#86a9f128 1px, transparent 1px) 0 0 / 22px 22px,
+    linear-gradient(90deg, #86a9f128 1px, transparent 1px) 0 0 / 22px 22px,
+    var(--wash);
+  border-left: 1px solid var(--border);
 }
-.hero-image img {
+.hero-image > img {
   width: 90%;
   height: 100%;
   max-height: 212px;
@@ -63,10 +64,9 @@
 .panel,
 .result {
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: 11px;
   padding: 24px;
-  box-shadow: 0 2px #bacedf;
-  background: white;
+  background: var(--paper);
 }
 .panel h2,
 .result-group h2 {

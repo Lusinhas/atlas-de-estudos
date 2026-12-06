@@ -23,12 +23,12 @@ export function useMatches(text: string, visible: boolean) {
         const items = await search(query, fetch, 3, controller.signal);
 
         if (!controller.signal.aborted) {
+          const { length } = items;
+          const suggestions = length === 1 ? "sugestão" : "sugestões";
           setMatches({
             query,
             items,
-            label: items.length
-              ? `${items.length} sugestões`
-              : "Nenhuma sugestão encontrada",
+            label: length ? `${length} ${suggestions}` : "Nenhuma sugestão encontrada",
           });
         }
       } catch {

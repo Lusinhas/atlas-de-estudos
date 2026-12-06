@@ -1,4 +1,5 @@
 import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { StudyObject } from "~/ui/sculpture";
 
 export function Welcome({ guest = false }: { guest?: boolean }) {
   const introduction =
@@ -8,16 +9,17 @@ export function Welcome({ guest = false }: { guest?: boolean }) {
     : "Um só lugar para entender, praticar e revisar.";
 
   return (
-    <section className="welcome">
+    <section className="welcome" aria-labelledby="welcome-title">
       <div className="wrap welcome-grid">
         <div className="welcome-copy">
-          <h1>
-            Seu mundo
-            <br />
-            de <em>estudos.</em>
+          <h1 id="welcome-title">
+            <span>Seu mundo</span>{" "}
+            <span>
+              de <em>estudos.</em>
+            </span>
           </h1>
-          <p>{`${introduction} ${invitation}`}</p>
-          <div className="actions">
+          <p className="welcome-introduction">{`${introduction} ${invitation}`}</p>
+          <div className="actions welcome-actions">
             <ButtonLink href="#plataforma" primary press>
               Conhecer o Atlas <AtlasIcon name="arrow" size={19} />
             </ButtonLink>
@@ -28,15 +30,9 @@ export function Welcome({ guest = false }: { guest?: boolean }) {
         </div>
         <div className="poster-mount">
           <div className="poster">
-            <div>
-              <img
-                width={512}
-                height={512}
-                fetchPriority="high"
-                decoding="async"
-                src="/art/sections/student.png"
-                alt=""
-              />
+            <div className="poster-frame" aria-hidden="true" />
+            <div className="poster-object">
+              <StudyObject kind="books" />
             </div>
           </div>
         </div>

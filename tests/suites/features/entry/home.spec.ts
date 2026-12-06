@@ -48,7 +48,9 @@ test.describe("instalação de acesso protegido", () => {
     }
     expect(requests.filter((path) => path !== "/api/student/session")).toEqual([]);
 
-    const login = page.getByRole("banner").getByRole("link", { name: "Entrar" });
+    const login = page
+      .getByRole("banner")
+      .getByRole("link", { name: "Entrar", exact: true });
     await expect(login).toHaveAttribute("title", "Entrar");
     await expect(login.locator("svg")).toBeVisible();
     await expect(login.getByText("Entrar", { exact: true })).toBeVisible({
@@ -146,12 +148,12 @@ test.describe("instalação de acesso protegido", () => {
   });
 });
 
-test("o cartaz e a ficha do Início respondem ao mouse e preservam o ícone alinhado", async ({
+test("o cartaz e a ficha do Início respondem ao mouse e respeitam o movimento reduzido", async ({
   page,
   hasTouch,
 }) => {
   await page.goto("/");
-  const icon = page.locator(".note-icon");
+  await expect(page.locator(".note-intro > span > svg")).toHaveCount(0);
   const pieces = [page.locator(".poster"), page.locator(".note-sheet")];
 
   for (const reducedMotion of ["no-preference", "reduce"] as const) {
@@ -171,17 +173,9 @@ test("o cartaz e a ficha do Início respondem ao mouse e preservam o ícone alin
         expect(active).not.toBe(rest);
       }
 
-      await expect(icon).toHaveCSS("transform", "none");
       await page.mouse.move(0, 0);
       expect(await settledTransform(piece)).toBe(rest);
     }
-
-    if (hasTouch) {
-      await icon.tap();
-    } else {
-      await icon.hover();
-    }
-    expect(await settledTransform(icon)).toBe("none");
   }
 });
 

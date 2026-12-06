@@ -1,74 +1,139 @@
 .finder {
-  position: relative;
+  --finder-gutter: 0.75rem;
+  --finder-gap: 0.75rem;
+  --finder-icon-size: 2rem;
+  display: grid;
+  min-width: 0;
+  color: var(--ink);
+}
+.finder-field {
   display: flex;
   align-items: center;
-  gap: 0.45rem;
-  height: 43px;
+  gap: var(--finder-gap);
+  min-height: 54px;
   min-width: 0;
-  padding: 3px;
-  border: 2px solid #162c7d;
-  border-radius: 11px;
-  background: white;
-  color: var(--ink);
-  box-shadow: 0 3px #142874;
+  padding: 5px calc(var(--finder-gutter) - 1px);
+  border: 1px solid var(--field-border);
+  border-radius: 8px;
+  background: var(--inset);
 }
-.finder:focus-within {
-  outline: 2px solid #b7e3ff;
-  outline-offset: 3px;
+.finder-cue {
+  display: grid;
+  flex: none;
+  width: var(--finder-icon-size);
+  place-items: center;
+  color: var(--blue);
+}
+.finder-field:focus-within {
+  outline: 2px solid var(--blue);
+  outline-offset: 1px;
+  background: var(--paper);
 }
 .finder input[type="search"] {
   flex: 1;
+  min-width: 0;
+  padding: 0.35rem 0;
   border: 0;
-  padding: 1px 0 1px 0.8rem;
   outline: none;
+  color: inherit;
   background: transparent;
-  font-size: 0.92rem;
+  font-size: 1rem;
   font-weight: 500;
 }
 .finder input::placeholder {
-  color: #556383;
+  color: var(--muted);
 }
-.finder kbd {
-  padding: 0 0.37rem;
-  border: 1px solid #c4cee1;
-  border-radius: 4px;
-  background: #edf1fa;
-  font:
-    600 0.8rem Inter,
-    sans-serif;
+.search-dialog {
+  --search-inset: clamp(0.75rem, 4vw, 1.25rem);
+  --search-control-size: 3.25rem;
+  position: fixed;
+  inset: 0;
+  width: min(36rem, calc(100% - 1.5rem));
+  max-height: calc(88dvh - 1rem);
+  margin: 10dvh auto auto;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #536a8b;
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow:
+    0 7px 0 #0a0c1090,
+    0 28px 90px #000a;
 }
-.finder > button,
-.finder-glyph {
+
+.search-dialog::backdrop {
+  background: #0a0c10cb;
+}
+
+.search-dialog-close {
+  position: absolute;
+  inset: var(--search-inset) var(--search-inset) auto auto;
+}
+
+.search-dialog-close button {
   display: grid;
+  width: var(--search-control-size);
+  height: var(--search-control-size);
   place-items: center;
-  width: 35px;
-  height: 33px;
-  border: 0;
-  border-radius: 7px;
-  background: #334ec4;
-  color: white;
+  border: 1px solid var(--field-border);
+  border-radius: 8px;
+  color: var(--ink);
+  background: var(--inset);
 }
-.finder-login {
-  justify-content: space-between;
-  min-height: 44px;
-  padding-inline-start: 0.95rem;
-  color: #435776;
-  text-decoration: none;
-  font-size: 0.92rem;
-  font-weight: 500;
+.search-dialog-close button:is(:hover, :focus-visible) {
+  background: var(--wash);
 }
-.finder-login .finder-glyph {
-  flex: none;
-  align-self: stretch;
-  width: 37px;
-  height: auto;
+.search-dialog > search {
+  display: block;
+  padding: var(--search-inset);
 }
-.finder-login:is(:hover, :focus-visible) {
-  color: #203d88;
-  background: #f4f8ff;
+.search-dialog .finder-field {
+  min-height: var(--search-control-size);
+  margin-inline-end: calc(var(--search-control-size) + 10px);
 }
-@media (max-width: 810px) {
-  .finder-login {
-    min-height: 46px;
+.search-dialog .finder-field:focus-within {
+  outline-offset: -2px;
+}
+
+@media (max-width: 480px) {
+  .search-dialog {
+    --search-control-size: 3rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .search-dialog {
+    opacity: 0;
+    translate: 0 -6px;
+    transition:
+      opacity 155ms ease,
+      translate 185ms var(--ease),
+      display 185ms allow-discrete,
+      overlay 185ms allow-discrete;
+  }
+  .search-dialog[open] {
+    opacity: 1;
+    translate: 0;
+  }
+  .search-dialog::backdrop {
+    opacity: 0;
+    transition:
+      opacity 185ms ease,
+      display 185ms allow-discrete,
+      overlay 185ms allow-discrete;
+  }
+  .search-dialog[open]::backdrop {
+    opacity: 1;
+  }
+  @starting-style {
+    .search-dialog[open] {
+      opacity: 0;
+      translate: 0 -6px;
+    }
+    .search-dialog[open]::backdrop {
+      opacity: 0;
+    }
   }
 }

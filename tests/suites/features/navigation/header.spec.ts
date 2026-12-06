@@ -61,7 +61,7 @@ test("a ilustração entra uma vez e respeita a preferência de movimento", asyn
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto("/");
 
-  const artwork = page.locator('main img[src$="/student.png"]');
+  const artwork = page.locator(".poster-object");
   const duration = () =>
     artwork.evaluate((node) => {
       const style = getComputedStyle(node);
@@ -71,14 +71,14 @@ test("a ilustração entra uma vez e respeita a preferência de movimento", asyn
       };
     });
 
-  expect(await duration()).toEqual({ duration: "0.45s", repeats: "1" });
+  expect(await duration()).toEqual({ duration: "0.41s", repeats: "1" });
   const title = page.getByRole("heading", { level: 1 });
 
   expect(
     await title.evaluate(
       (node) => getComputedStyle(node.parentElement ?? node).animationDuration,
     ),
-  ).toBe("0.36s");
+  ).toBe("0.41s");
 
   await page.emulateMedia({ reducedMotion: "reduce" });
   await expect

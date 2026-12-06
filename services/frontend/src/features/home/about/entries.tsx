@@ -42,11 +42,11 @@ export function entries(access?: Access): Question[] {
       "essay",
       "Quem criou as ilustrações e as fontes do Atlas?",
       <>
-        As ilustrações são de{" "}
+        Os modelos 3D são do Atlas. As demais ilustrações são de{" "}
         <a href={illustrationCredit.artistUrl}>{illustrationCredit.artist}</a>. O Atlas
-        usa as fontes <a href="/fonts/inter/OFL.txt">Inter</a> e{" "}
-        <a href="/fonts/incisa/OFL.txt">Atlas Incisa</a>, adaptada de Bricolage
-        Grotesque.
+        usa <a href="/fonts/instrument/OFL.txt">Instrument Sans</a> e{" "}
+        <a href="/fonts/incisa/OFL.txt">Atlas Incisa</a> em duas versões, derivadas de
+        Bricolage Grotesque.
       </>,
       "Obras e licenças",
       illustrationCredit.worksUrl,

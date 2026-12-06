@@ -4,10 +4,41 @@ test("a busca do cabeçalho percorre as sugestões e fecha ao pressionar Escape"
   page,
 }) => {
   await page.route("**/api/search?*", (route) => route.fulfill({ json: {} }));
+  await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
   await page.goto("/");
   const header = page.getByRole("banner");
   const search = header.getByRole("combobox", { name: "Buscar em todo o Atlas" });
 
+  await header.getByLabel("Abrir busca", { exact: true }).click();
+  const menu = header.getByRole("dialog", { name: "Buscar no Atlas" });
+  await expect(menu.getByRole("heading")).toHaveCount(0);
+  await expect(menu.getByRole("button")).toHaveCount(1);
+  await expect(menu).toHaveCSS("color-scheme", "dark");
+  await expect(search).toBeFocused();
+  const [field, close] = await Promise.all([
+    menu.locator(".finder-field").boundingBox(),
+    menu.getByRole("button", { name: "Fechar busca" }).boundingBox(),
+  ]);
+  if (!field || !close) {
+    throw new Error("O campo e o botão de fechar precisam estar visíveis.");
+  }
+  expect(close.y).toBeCloseTo(field.y, 0);
+  expect(close.height).toBe(field.height);
+
+  await expect(menu.getByRole("option")).toHaveCount(3);
+  const alignment = await menu.evaluate((dialog) => {
+    const left = (selector: string) =>
+      dialog.querySelector(selector)?.getBoundingClientRect().left;
+
+    return {
+      fieldIcon: left(".finder-cue"),
+      resultIcon: left(".cue"),
+      input: left("input"),
+      resultText: left(".match"),
+    };
+  });
+  expect(alignment.fieldIcon).toBe(alignment.resultIcon);
+  expect(alignment.input).toBe(alignment.resultText);
   await search.press("ArrowUp");
   await expect(
     header.getByRole("option", { name: /Oficina de redação/ }),
@@ -27,10 +58,16 @@ test("a busca do cabeçalho percorre as sugestões e fecha ao pressionar Escape"
   await expect(search).not.toHaveAttribute("aria-activedescendant", /./);
 
   await search.press("Tab");
-  await expect(header.getByRole("button", { name: "Buscar no acervo" })).toBeFocused();
+  await expect(
+    menu.getByRole("link", { name: "Ver todos os resultados" }),
+  ).toBeFocused();
   await page.keyboard.press("Escape");
   await expect(search).toBeFocused();
   await expect(search).toHaveAttribute("aria-expanded", "false");
+  await expect(header.getByRole("option")).toHaveCount(0);
+  await page.keyboard.press("Escape");
+  await expect(search).toBeHidden();
+  await expect(header.getByLabel("Abrir busca", { exact: true })).toBeFocused();
 });
 
 test("uma resposta antiga não repõe as sugestões depois de mudar a consulta", async ({
@@ -52,6 +89,7 @@ test("uma resposta antiga não repõe as sugestões depois de mudar a consulta",
 
   try {
     await page.goto("/");
+    await page.getByLabel("Abrir busca", { exact: true }).click();
     const search = page.getByRole("combobox", { name: "Buscar em todo o Atlas" });
     const request = page.waitForRequest((value) =>
       value.url().includes("search=primeira"),
@@ -61,6 +99,7 @@ test("uma resposta antiga não repõe as sugestões depois de mudar a consulta",
     await search.fill("segunda");
     const current = page.getByRole("option", { name: /Aula segunda/ });
     await expect(current).toBeVisible();
+    await expect(page.getByRole("banner").getByRole("status")).toHaveText("1 sugestão");
     earlier.resolve();
     await search.press("ArrowDown");
     await expect(current).toHaveAttribute("aria-selected", "true");
@@ -81,6 +120,7 @@ test("a busca conserva o texto digitado antes de o JavaScript carregar", async (
 
   try {
     await page.goto("/", { waitUntil: "commit" });
+    await page.getByLabel("Abrir busca", { exact: true }).click();
     const search = page.getByRole("combobox", { name: "Buscar em todo o Atlas" });
     const term = "digitado antes de carregar";
     await search.fill(term);
@@ -91,38 +131,41 @@ test("a busca conserva o texto digitado antes de o JavaScript carregar", async (
     await expect(search).toHaveValue(term);
     await search.press("Enter");
     await expect.poll(() => new URL(page.url()).searchParams.get("busca")).toBe(term);
+    await expect(
+      page.getByRole("heading", { name: "Nenhum resultado", exact: true }),
+    ).toBeVisible();
     await expect(page.getByRole("main").getByRole("status")).toHaveText(
-      `Nenhum resultado para “${term}”. Experimente outro termo.`,
+      "Experimente outro tema ou palavra.",
     );
   } finally {
     assets.resolve();
   }
 });
 
-test("a busca muda de espaçamento aos 691 pixels com ou sem ilustração", async ({
+test("a busca mantém tema e ação na mesma superfície em telas estreitas", async ({
   page,
 }) => {
-  let available = false;
-  await page.route("**/art/sections/search.png", (route) =>
-    available
-      ? route.fulfill({
-          contentType: "image/svg+xml",
-          body: '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"/>',
-        })
-      : route.fulfill({ status: 404, body: "" }),
-  );
-  await page.setViewportSize({ width: 690, height: 900 });
   await page.goto("/busca");
+  const frame = page.locator(".search-console");
+  const field = frame.getByRole("searchbox", { name: "Tema ou palavra" });
+  const button = frame.getByRole("button", { name: "Buscar no Atlas" });
 
-  await expect(page.locator(".hero-image")).toHaveCount(0);
-  const copy = page.locator(".search-page .hero-copy");
-  await expect(copy).toHaveCSS("padding", "21px");
+  for (const width of [320, 390, 690, 691, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    await expect(field).toBeVisible();
+    await expect(button).toBeVisible();
 
-  await page.setViewportSize({ width: 691, height: 900 });
-  await expect(copy).toHaveCSS("padding", "25px");
+    const [bounds, input, action] = await Promise.all([
+      frame.boundingBox(),
+      field.boundingBox(),
+      button.boundingBox(),
+    ]);
+    if (!bounds || !input || !action) {
+      throw new Error("O campo e a ação precisam caber no painel de busca.");
+    }
 
-  available = true;
-  await page.reload();
-  await expect(page.locator(".hero-image img")).toBeVisible();
-  await expect(copy).toHaveCSS("padding", "25px");
+    expect(input.x + input.width).toBeLessThanOrEqual(bounds.x + bounds.width);
+    expect(action.x + action.width).toBeLessThanOrEqual(bounds.x + bounds.width);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width);
+  }
 });

@@ -1,51 +1,56 @@
 .mast {
   position: relative;
   z-index: 5;
-  color: white;
-  background: #243caa;
+  --mast-edge: #f5f8ff;
+  --rail-ink: #e0ebff;
+  color: var(--mast-edge);
+  background: var(--inset);
 }
-
-.mast-row {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
+.mast:has(> .mast-shell) {
+  --mast-edge: var(--ink);
+  --rail-ink: var(--text);
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, var(--paper), var(--inset));
+  box-shadow:
+    inset 0 1px #ffffff0d,
+    0 2px #0a0c1099;
+}
+.mast-shell {
+  display: flex;
   align-items: center;
-  column-gap: clamp(15px, 2.2vw, 32px);
-  min-height: 78px;
+  justify-content: space-between;
+  gap: clamp(12px, 1.55vw, 22px);
+  min-height: 74px;
+  padding-block: 8px;
 }
-
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  color: white;
+  gap: 9px;
+  color: var(--mast-edge);
   text-decoration: none;
   white-space: nowrap;
 }
-
 .brand img {
-  width: 43px;
-  height: 43px;
-  border: 1px solid #99adff;
-  border-radius: 12px;
-  box-shadow: 0 3px #0d2068;
+  flex: none;
+  width: 41px;
+  height: 41px;
 }
-
 .brand span {
   display: flex;
   flex-direction: column;
-  font: 800 2rem / 0.87 var(--display);
-  letter-spacing: -0.04em;
+  font: 400 2.28rem / 0.87 var(--pixel);
 }
-
 .brand small {
-  margin-top: 5px;
-  font:
-    650 0.62rem / 1 Inter,
-    sans-serif;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
+  margin-top: 4px;
+  color: inherit;
+  font: 550 0.63rem / 1.1 var(--typeface);
+  letter-spacing: 0.055em;
 }
-
-.global-search {
+.mast-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
   min-width: 0;
 }

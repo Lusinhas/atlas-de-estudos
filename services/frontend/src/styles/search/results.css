@@ -8,11 +8,9 @@
   gap: 0.6rem 1rem;
   align-items: center;
   justify-content: space-between;
-  padding-bottom: 0.6rem;
-  border-bottom: 1px solid #c9d6e7;
+  padding-inline: 0.15rem;
 }
 .result-group > header .button {
-  box-shadow: 0 3px #a7bbda;
   padding: 0.62rem 1.1rem;
 }
 .result-group > header h2 {
@@ -22,34 +20,47 @@
 }
 .result-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 15px;
+  grid-template-columns: minmax(0, 1fr);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--paper);
+  box-shadow: 0 2px var(--shadow);
 }
 .result {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.9rem 1.05rem;
+  padding: 1.15rem 0.85rem;
   gap: 12px;
   color: var(--text);
   text-decoration: none;
-  border: 1px solid #b5c7de;
-  border-radius: 13px;
-  box-shadow: 0 2px #c5d4e9;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  background: transparent;
   overflow-wrap: anywhere;
-  --ease: cubic-bezier(0.2, 0.75, 0.2, 1);
-  transition:
-    translate 135ms var(--ease),
-    box-shadow 135ms var(--ease);
+}
+.result:first-child {
+  border-start-start-radius: 9px;
+  border-start-end-radius: 9px;
+}
+.result:last-child {
+  border-bottom: 0;
+  border-end-start-radius: 9px;
+  border-end-end-radius: 9px;
 }
 .result:is(:hover, :focus-visible) {
-  translate: 0 -1px;
-  box-shadow: 0 3px #c5d4e9;
+  background-color: var(--wash);
 }
-.result:active {
-  translate: 0 1px;
-  transition-duration: 45ms;
-  box-shadow: 0 1px #c5d4e9;
+@media (prefers-reduced-motion: no-preference) {
+  .result {
+    transition: background-color 160ms var(--ease);
+  }
+  .result > svg {
+    transition: translate 160ms var(--ease);
+  }
+  .result:is(:hover, :focus-visible) > svg {
+    translate: 3px;
+  }
 }
 .result[data-question] {
   display: grid;
@@ -69,17 +80,17 @@
 }
 .result > svg {
   flex: none;
-  color: #315795;
+  color: var(--blue);
 }
 .result small {
   display: block;
   margin-bottom: 0.3rem;
-  color: #456093;
-  font-weight: 730;
+  color: var(--muted);
+  font-weight: 650;
 }
 .result h3 {
   font:
-    660 1.05rem / 1.35 Inter,
+    660 1.05rem / 1.35 var(--typeface),
     sans-serif;
   letter-spacing: -0.02em;
 }
@@ -88,17 +99,9 @@
   font-weight: 620;
   line-height: 1.45;
 }
-@media (prefers-reduced-motion: reduce) {
-  .result:is(:hover, :active, :focus-visible) {
-    translate: none;
-  }
-}
 @media (max-width: 690px) {
   .result-group > header {
     align-items: start;
-  }
-  .result-grid {
-    grid-template-columns: minmax(0, 1fr);
   }
   .result {
     padding: 1rem;

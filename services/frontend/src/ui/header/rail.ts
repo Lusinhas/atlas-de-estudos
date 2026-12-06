@@ -4,17 +4,23 @@ export function carryRailPosition() {
   const rail = document.querySelector<HTMLElement>(".sections > .wrap");
   const navigation = window.navigation;
 
-  if (!rail || !navigation) {
+  if (!rail) {
     return;
   }
 
-  const previous = navigation.activation?.from?.getState()?.atlasRail;
+  const previous = navigation?.activation?.from?.getState()?.atlasRail;
 
   if (typeof previous === "number") {
     rail.scrollLeft = previous;
   }
 
-  navigation.addEventListener("navigate", () => {
+  const selected = rail.querySelector<HTMLAnchorElement>("[aria-current]");
+  if (selected) {
+    revealSelected(rail, selected);
+    void document.fonts.ready.then(() => revealSelected(rail, selected));
+  }
+
+  navigation?.addEventListener("navigate", () => {
     const state = navigation.currentEntry?.getState();
 
     if (rail.scrollLeft || state?.atlasRail) {
@@ -25,17 +31,30 @@ export function carryRailPosition() {
   });
 }
 
+function revealSelected(rail: HTMLElement, selected: HTMLElement) {
+  const view = rail.getBoundingClientRect();
+  const item = selected.getBoundingClientRect();
+  const padding = Number.parseFloat(getComputedStyle(rail).paddingRight);
+
+  if (item.right > view.right - padding) {
+    rail.scrollLeft += item.right - view.right + padding;
+  } else if (item.left < view.left + padding) {
+    rail.scrollLeft -= view.left + padding - item.left;
+  }
+}
+
 export function paintSections(source: number | null) {
   const rail = document.querySelector<HTMLElement>(".sections > .wrap");
   const links = [
     ...document.querySelectorAll<HTMLAnchorElement>(".sections a[data-section]"),
   ];
   const selected = links.find((link) => link.hasAttribute("aria-current"));
-  if (!rail || !selected) {
+  if (!rail?.clientWidth || !selected) {
     return;
   }
 
   const root = document.documentElement;
+  const radius = getComputedStyle(selected).borderTopLeftRadius;
   const measure = (target: HTMLElement, moving = false) => {
     const marker = target.getBoundingClientRect();
     const bleed = (Number.parseFloat(getComputedStyle(rail).columnGap) || 0) / 2;
@@ -46,7 +65,7 @@ export function paintSections(source: number | null) {
       const right = box.right - marker.right + bleed;
       return [
         `--section-${link.dataset.section}-clip`,
-        `inset(0px ${right}px 0px ${left}px round 10px)`,
+        `inset(0px ${right}px 0px ${left}px round ${radius})`,
       ] as const;
     });
     if (positions.every(([key, clip]) => root.style.getPropertyValue(key) === clip)) {

@@ -134,3 +134,30 @@ test("a equipe busca uma aula, registra uma instituição e confere a auditoria"
   await expect(history.getByRole("listitem")).toHaveCount(1);
   await expect(creation.getByText("Instituição", { exact: true })).toBeVisible();
 });
+
+test("a equipe limpa a busca vazia e retorna de um registro ausente", async ({
+  page,
+  site,
+}) => {
+  const session = await page.request.post(`${site.origin}/api/admin/login`, {
+    headers: { Origin: site.origin },
+    data: { username: editor, password: site.password },
+  });
+  expect(session.ok()).toBe(true);
+  await page.goto(`${site.origin}/admin/questoes?busca=sem-resultados-editoriais`);
+
+  const results = page.locator(".editor-records").getByRole("status");
+  await expect(results).toHaveText("Nenhum registro encontrado.");
+  await page.getByRole("link", { name: "Limpar busca" }).click();
+  await expect(page).toHaveURL(`${site.origin}/admin/questoes`);
+  await expect(page.getByRole("list", { name: "Registros editoriais" })).toBeVisible();
+
+  const path = "/admin/questoes/00000000-0000-4000-8000-000000000000";
+  const missing = await page.goto(site.origin + path);
+  expect(missing?.status()).toBe(404);
+  await expect(
+    page.getByRole("heading", { name: "Conteúdo não encontrado" }),
+  ).toBeVisible();
+  await page.getByRole("link", { name: "Voltar à área editorial" }).click();
+  await expect(page.getByRole("list", { name: "Coleções editoriais" })).toBeVisible();
+});

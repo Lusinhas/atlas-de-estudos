@@ -6,14 +6,10 @@ export function Questions({ access }: { access?: Access }) {
 
   return (
     <section className="wrap faqs" aria-labelledby="sobre-o-atlas">
-      <div className="faq-art">
-        <h2 id="sobre-o-atlas">Sobre o Atlas</h2>
-        <img loading="lazy" decoding="async" src="/art/sections/home-faq.png" alt="" />
-      </div>
+      <h2 id="sobre-o-atlas">Sobre o Atlas</h2>
       <div className="faq-items">
-        <h3>Dúvidas frequentes</h3>
         {items.map(([icon, title, text, link, href]) => (
-          <details key={icon} className="disclosure" data-panel-colors>
+          <details key={icon} className="disclosure">
             <summary>
               <span className="faq-label">
                 <span className="faq-icon">

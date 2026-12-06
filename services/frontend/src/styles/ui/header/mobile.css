@@ -1,92 +1,87 @@
-@media (min-width: 811px) and (max-width: 1050px) {
-  .mast-tools .edit {
-    width: 43px;
-    padding: 0;
+.mast-menu {
+  position: static;
+}
+.mast-popover {
+  position: absolute;
+  z-index: 2;
+  inset: calc(100% + 8px) max(18px, (100% - 1224px) / 2) auto auto;
+  width: min(390px, calc(100% - 36px));
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--paper);
+  box-shadow: 0 12px 28px #0008;
+}
+.mast-menu-nav,
+.mast-menu-tools {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px;
+}
+.mast-menu-tools {
+  margin-top: 7px;
+  padding-top: 7px;
+  border-top: 1px solid var(--border);
+}
+.mast-menu-tools:not(:has(:is(.account, .edit))) {
+  display: none;
+}
+.mast-menu a {
+  justify-content: start;
+  min-height: 45px;
+  padding: 0.5rem;
+  border: 1px solid transparent;
+  color: var(--ink);
+  font-weight: 650;
+}
+.mast-menu [aria-current] {
+  border-color: #536e9e;
+  color: var(--blue);
+  background: #283c5c;
+}
+.mast-menu-tools a {
+  border-color: var(--border);
+  font-size: 0.9rem;
+}
+.mast-menu-tools :is(.notebook, .devices, .login) {
+  display: none;
+}
+.mast-menu a:is(:hover, :focus-visible) {
+  border-color: var(--field-border);
+  background: var(--wash);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .mast-menu::details-content {
+    transition: content-visibility 185ms allow-discrete;
   }
-  .mast-tools .edit .control-label {
-    display: none;
+  .mast-popover {
+    opacity: 1;
+    translate: 0;
+    transition:
+      opacity 150ms ease,
+      translate 185ms var(--ease);
+  }
+  details:not([open]) > .mast-popover {
+    opacity: 0;
+    translate: 0 -6px;
+    pointer-events: none;
   }
 }
 
-@media (max-width: 940px) {
-  .mast-row {
-    gap: 15px;
+@media (max-width: 650px) {
+  .mast-menu-tools {
+    grid-template-columns: minmax(0, 1fr);
   }
-  .mast-tools a:not(.edit) {
-    padding-inline: 0.65rem;
+  .mast-menu-tools :is(.devices, .notebook) {
+    display: inline-flex;
   }
-}
-@media (max-width: 810px) {
-  .mast-row {
-    grid-template-columns: minmax(0, max-content) auto;
-    padding-block: 12px;
+  .mast-menu-tools .control-label {
+    display: inline;
   }
-  .mast-row .brand {
-    justify-self: start;
-    white-space: normal;
-  }
-  .mast-row .brand img {
-    flex: none;
-  }
-  .mast-row .global-search {
-    grid-row: 2;
-    grid-column: 1 / -1;
-  }
-  .mast-tools .edit {
-    padding-inline: 0.65rem;
-  }
-}
-
-@media (max-width: 720px) {
-  .sections a {
-    padding-inline: 0.67rem;
-    font-size: 0.85rem;
-  }
-  .mast-row {
-    gap: 10px;
-  }
-  .brand img {
-    width: 34px;
-    height: 34px;
-  }
-  .brand span {
-    font-size: 1.6rem;
-  }
-  .brand small {
-    font-size: 0.5rem;
-  }
-  .mast-tools {
-    gap: 5px;
-  }
-  .mast-tools a,
-  .mast-tools a:not(.edit),
-  .mast-tools .edit {
-    min-height: 39px;
-    gap: 4px;
-    padding: 0.35rem 0.55rem;
-    font-size: 0.74rem;
-  }
-  .mast-tools svg {
-    width: 15px;
-    height: 15px;
-  }
-  .mast-tools :is(.notebook, .edit) svg {
-    height: 19px;
-  }
-  .mast-tools a.login {
-    width: 39px;
-    padding: 0;
-  }
-  .mast-tools .login svg {
-    width: 19px;
-    height: 19px;
-  }
-  .mast-tools .login .control-label {
+  .mast-menu-tools .compact-stroke {
     display: none;
   }
-  .sections > div {
-    width: 100%;
-    margin: 0;
-    padding-inline: 18px;
+  .mast-menu-tools:not(:has(:is(.account, .edit))) {
+    display: grid;
   }
 }

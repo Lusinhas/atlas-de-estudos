@@ -1,4 +1,6 @@
-import { Finder } from "~/features/search/finder";
+import { Menu } from "lucide-react";
+import type { KeyboardEvent } from "react";
+import { SearchMenu } from "~/features/search/finder";
 import { Brand } from "~/ui/common";
 import { AtlasIcon } from "~/ui/elements";
 import { Links } from "./links";
@@ -14,40 +16,69 @@ export function Header({
   locked?: boolean;
   signedIn?: boolean;
 }) {
+  const path = url.pathname;
+  const tools = {
+    path,
+    tools: true,
+    editorial,
+    account: signedIn ? ("account" as const) : locked ? ("login" as const) : undefined,
+  };
+  const term = path === "/busca" ? (url.searchParams.get("busca") ?? "") : "";
+
   return (
     <header className="mast">
-      <div className="wrap mast-row">
+      <div className="wrap mast-shell">
         <Brand />
-        <search className="global-search">
+        <nav aria-label="Seções de estudo" className="sections mast-desktop">
+          <div className="wrap">
+            <Links path={path} />
+          </div>
+        </nav>
+        <div className="mast-actions">
           {locked ? (
-            <a className="finder finder-login" href="/busca">
-              Entre para pesquisar no acervo
-              <span className="finder-glyph">
-                <AtlasIcon name="search" size={20} />
-              </span>
+            <a
+              className="mast-trigger"
+              href="/busca"
+              aria-label="Entre para pesquisar no acervo"
+            >
+              <AtlasIcon name="search" size={19} />
+              <span>Buscar</span>
             </a>
           ) : (
-            <Finder
-              initial={
-                url.pathname === "/busca" ? (url.searchParams.get("busca") ?? "") : ""
-              }
-            />
+            <SearchMenu initial={term} />
           )}
-        </search>
-        <div className="mast-tools">
-          <Links
-            path={url.pathname}
-            tools
-            editorial={editorial}
-            account={signedIn ? "account" : locked ? "login" : undefined}
-          />
+          <div className="mast-tools">
+            <Links {...tools} />
+          </div>
+          <details className="mast-menu" name="atlas-header" onKeyDown={dismissPanel}>
+            <summary className="mast-trigger" aria-label="Menu">
+              <Menu size={19} aria-hidden="true" />
+              <span>Menu</span>
+            </summary>
+            <div className="mast-popover">
+              <nav aria-label="Seções de estudo" className="mast-menu-nav">
+                <Links path={path} />
+              </nav>
+              <div className="mast-menu-tools">
+                <Links {...tools} />
+              </div>
+            </div>
+          </details>
         </div>
       </div>
-      <nav aria-label="Seções de estudo" className="sections">
-        <div className="wrap">
-          <Links path={url.pathname} />
-        </div>
-      </nav>
     </header>
   );
+}
+
+function dismissPanel(event: KeyboardEvent<HTMLDetailsElement>) {
+  if (event.key !== "Escape" || event.defaultPrevented) {
+    return;
+  }
+
+  const panel = event.currentTarget;
+  if (panel.open) {
+    event.preventDefault();
+    panel.open = false;
+    panel.querySelector("summary")?.focus();
+  }
 }

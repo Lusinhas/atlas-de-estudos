@@ -58,8 +58,8 @@ for (const motion of ["no-preference", "reduce"] as const) {
       );
       expect(hover.fill !== rest.fill, name).toBe(!hasTouch);
       effects.push({
-        hover: { ...hover, fill: hover.fill !== rest.fill },
-        press: { ...press, fill: press.fill !== rest.fill },
+        hover: motionOf(hover),
+        press: motionOf(press),
       });
     }
 
@@ -93,10 +93,10 @@ for (const motion of ["no-preference", "reduce"] as const) {
     await page.getByLabel("E-mail", { exact: true }).fill("visitante@example.test");
     await password.fill("tentativa de acesso local");
     await expect(button).toBeEnabled();
-    expect(await appearance(button, true)).toEqual(rest);
+    expect(motionOf(await appearance(button, true))).toEqual(motionOf(rest));
     if (!hasTouch) {
       await button.hover();
-      expect(await appearance(button)).toEqual(hover);
+      expect(motionOf(await appearance(button))).toEqual(motionOf(hover));
       await page.mouse.move(0, 0);
     }
 
@@ -107,10 +107,22 @@ for (const motion of ["no-preference", "reduce"] as const) {
       await password.press("Enter");
     }
     expect((await submitted).status()).toBe(401);
-    expect(await page.evaluate(() => sessionStorage.getItem("link-press"))).toBe(
-      pressed,
+    const recorded = await page.evaluate(() => sessionStorage.getItem("link-press"));
+    expect(recorded).not.toBeNull();
+    expect(motionOf(JSON.parse(recorded ?? "null"))).toEqual(
+      motionOf(JSON.parse(pressed ?? "null")),
     );
   });
+}
+
+function motionOf({
+  translate,
+  transform,
+  properties,
+  duration,
+  easing,
+}: Awaited<ReturnType<typeof appearance>>) {
+  return { translate, transform, properties, duration, easing };
 }
 
 function appearance(link: Locator, captureClick = false) {

@@ -1,33 +1,33 @@
 .button {
-  --button-shadow: #a7bbda;
-  --button-hover: #ecf3ff;
+  --button-shadow: var(--shadow);
+  --button-hover: var(--wash);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 9px;
   min-height: 42px;
   padding: 9px 18px;
-  border: 1px solid #9fb5d5;
-  border-radius: 11px;
-  background: white;
-  color: #284e91;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--paper);
+  color: var(--blue);
   font-weight: 670;
   line-height: 1.2;
   text-decoration: none;
-  box-shadow: 0 3px #a6bce2;
+  box-shadow: 0 2px var(--button-shadow);
   text-align: center;
 }
 .button.primary {
-  --button-shadow: #1a367d;
-  --button-hover: #203eaf;
+  --button-shadow: #142f74;
+  --button-hover: var(--action-hover);
   color: white;
-  border-color: #264389;
-  background: var(--blue);
-  box-shadow: 0 4px #1a2d6a;
+  border-color: #5979dc;
+  background: var(--action);
+  box-shadow: 0 2px var(--button-shadow);
 }
 @media (hover: hover) {
   .button:hover:where(:not([data-press], :disabled, [aria-disabled="true"])) {
-    box-shadow: 0 5px var(--button-shadow);
+    box-shadow: 0 3px var(--button-shadow);
   }
 }
 .button:active:where(:not([data-press], :disabled, [aria-disabled="true"])) {
@@ -35,11 +35,11 @@
 }
 .button[data-press] {
   transform: none;
-  box-shadow: 0 3px var(--button-shadow);
+  box-shadow: 0 2px var(--button-shadow);
 }
 @media (hover: hover) {
   .button[data-press]:hover:where(:not(:disabled)) {
-    box-shadow: 0 5px var(--button-shadow);
+    box-shadow: 0 3px var(--button-shadow);
     background-color: var(--button-hover);
   }
 }
@@ -54,8 +54,8 @@
 @media (prefers-reduced-motion: no-preference) {
   .button {
     transition:
-      transform 135ms,
-      box-shadow 135ms,
+      transform 135ms var(--ease),
+      box-shadow 135ms var(--ease),
       background-color 135ms;
   }
   @media (hover: hover) and (pointer: fine) {
@@ -69,7 +69,7 @@
   .button[data-press] {
     transition-property: translate, box-shadow, background-color, border-color, color;
     transition-duration: 145ms;
-    transition-timing-function: cubic-bezier(0.2, 0.75, 0.2, 1);
+    transition-timing-function: var(--ease);
   }
   .button[data-press]:is(:active, [data-pressed]) {
     translate: 0 2px;
@@ -83,15 +83,15 @@
 ) {
   max-width: 100%;
   min-width: 0;
-  border: 1px solid #a1b5d7;
-  border-radius: 9px;
-  background: #fff;
+  border: 1px solid var(--field-border);
+  border-radius: 8px;
+  background: var(--inset);
   padding: 10px 13px;
   color: var(--text);
 }
 input::placeholder,
 textarea::placeholder {
-  color: #526587;
+  color: var(--muted);
   opacity: 1;
 }
 textarea {
@@ -121,5 +121,5 @@ textarea {
 .eyebrow {
   font-weight: 720;
   font-size: 0.82rem;
-  color: #354e87;
+  color: var(--muted);
 }

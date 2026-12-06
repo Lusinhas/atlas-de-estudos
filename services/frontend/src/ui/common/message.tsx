@@ -34,11 +34,16 @@ export function Missing({
 }) {
   const retry = status >= 500 ? url : undefined;
   const unknown = status === 404 && !section;
+  const editorial = section?.href === "/admin";
   const title = problemTitle(status, !!section);
-  const message = unknown
+  const missing = unknown
     ? "Este endereço não corresponde a uma página do Atlas."
-    : status === 404
-      ? "Confira o endereço ou encontre o conteúdo pela busca."
+    : editorial
+      ? "Confira o endereço ou volte à área editorial."
+      : "Confira o endereço ou encontre o conteúdo pela busca.";
+  const message =
+    status === 404
+      ? missing
       : "Houve uma falha ao carregar a página. Você pode tentar novamente.";
   const search = (
     <ButtonLink href="/busca" primary={status === 404 && !unknown}>
@@ -59,9 +64,12 @@ export function Missing({
                 Tentar novamente
               </ButtonLink>
             )}
-            {!unknown && search}
-            <ButtonLink href="/" primary={unknown}>
-              Voltar ao início
+            {!editorial && !unknown && search}
+            <ButtonLink
+              href={editorial ? "/admin" : "/"}
+              primary={unknown || (editorial && !retry)}
+            >
+              {editorial ? "Voltar à área editorial" : "Voltar ao início"}
             </ButtonLink>
             {unknown && search}
           </div>

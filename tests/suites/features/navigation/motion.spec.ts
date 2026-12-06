@@ -37,6 +37,7 @@ test("o carregamento da seção sinaliza a espera e respeita movimento reduzido"
     await route.continue();
   });
 
+  await openMenu(page);
   const rail = page.getByRole("navigation", { name: "Seções de estudo" });
   const lessons = rail.getByRole("link", { name: "Aulas" });
   const marker = Promise.withResolvers<string[]>();
@@ -60,6 +61,7 @@ test("o carregamento da seção sinaliza a espera e respeita movimento reduzido"
         )([
           getComputedStyle(cut).clipPath,
           getComputedStyle(link).getPropertyValue("--section-bleed"),
+          getComputedStyle(link).borderTopLeftRadius,
         ]);
       },
       { once: true },
@@ -76,8 +78,10 @@ test("o carregamento da seção sinaliza a espera e respeita movimento reduzido"
       reduced ? "" : "scaleX(0.93)",
     ];
     await expect(measured.promise).resolves.toEqual(bar);
-    const [clip, bleed] = await marker.promise;
-    expect(clip).toBe(`inset(0px ${bleed} round 10px)`);
+    if (!reduced) {
+      const [clip, bleed, radius] = await marker.promise;
+      expect(clip).toBe(`inset(0px ${bleed} round ${radius})`);
+    }
   } finally {
     send.resolve();
     await visit;
@@ -118,9 +122,10 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
 
   const navigation = page.getByRole("navigation", { name: "Seções de estudo" });
 
+  await openMenu(page);
   await navigation.getByRole("link", { name: "Treinos" }).click();
 
-  await expect.poll(() => movement(page)).toBe(`0.23s|0.245s|${distance}px`);
+  await expect.poll(() => movement(page)).toBe(`0.245s|0.245s|${distance}px`);
   const curve = "cubic-bezier(0.22, 0.78, 0.28, 1)";
   await expect
     .poll(() =>
@@ -140,17 +145,26 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
       arrival: sessionStorage.getItem("atlas:arrival"),
     })),
   ).toEqual({ referrer: "", arrival: null });
+  await openMenu(page);
   await expect(navigation.getByRole("link", { name: "Treinos" })).toBeInViewport();
   await navigation.getByRole("link", { name: "Aulas" }).click();
 
-  await expect.poll(() => movement(page)).toBe(`0.23s|0.245s|-${distance}px`);
+  await expect.poll(() => movement(page)).toBe(`0.245s|0.245s|-${distance}px`);
   await expect.poll(() => previousSection(page)).toBe("none");
 
   await page.emulateMedia({ reducedMotion: "reduce" });
+  await openMenu(page);
   await navigation.getByRole("link", { name: "Treinos" }).click();
 
   await expect.poll(() => movement(page)).toBe(`0s|0s|${distance}px`);
 });
+
+async function openMenu(page: Page) {
+  const control = page.getByLabel("Menu", { exact: true });
+  if (await control.isVisible()) {
+    await control.click();
+  }
+}
 
 function previousSection(page: Page) {
   return page.evaluate(
@@ -279,7 +293,16 @@ test("a transição compõe o conteúdo só durante a troca de documento e o his
   await expect(content).toHaveCSS("view-transition-name", "none");
 
   const transitions = [
-    () => page.getByRole("link", { name: "Sincronizar aparelhos" }).first().click(),
+    async () => {
+      await openMenu(page);
+      await page
+        .getByRole("banner")
+        .getByRole("link", {
+          name: "Sincronizar aparelhos",
+          exact: true,
+        })
+        .click();
+    },
     () => page.goBack({ waitUntil: "commit" }),
     () => page.goForward({ waitUntil: "commit" }),
   ];

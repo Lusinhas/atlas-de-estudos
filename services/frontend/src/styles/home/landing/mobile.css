@@ -1,37 +1,44 @@
-@media (min-width: 691px) and (max-width: 860px) {
-  .welcome-grid {
-    min-height: 0;
-    gap: 24px;
-  }
-}
-@media (max-width: 860px) {
+@media (max-width: 910px) {
   .welcome h1 {
-    font-size: clamp(3.8rem, 8vw, 5.2rem);
-  }
-}
-@media (max-width: 690px) {
-  .welcome h1 {
-    font-size: clamp(3.6rem, 13vw, 5.2rem);
-  }
-  .welcome-grid {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    min-height: 0;
-    gap: 31px;
-    padding-block: 31px 39px;
-  }
-  .welcome .actions {
-    margin-top: 1.2rem;
-  }
-  .poster-mount {
-    width: min(92%, 390px);
-    align-self: center;
+    font-size: clamp(2.65rem, 6.2vw, 4.1rem);
   }
   .poster {
-    padding: 9px;
+    aspect-ratio: 1.06;
   }
-  .poster > div {
-    aspect-ratio: 1.72;
+}
+@media (max-width: 680px) {
+  .welcome-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+    padding-block: 29px 31px;
+  }
+  .welcome-copy,
+  .poster-mount {
+    grid-column: 1;
+  }
+  .welcome-copy {
+    grid-row: 1;
+  }
+  .poster-mount {
+    grid-row: 2;
+  }
+  .welcome h1 {
+    font-size: clamp(3.05rem, 2.15rem + 4.35vw, 4.4rem);
+    line-height: 0.89;
+  }
+  .welcome-introduction {
+    margin-top: 16px;
+  }
+  .poster {
+    aspect-ratio: 1.82;
+  }
+  .poster-object .study-object {
+    width: min(72%, 380px);
+  }
+}
+@media (max-width: 515px) {
+  .welcome-actions .button {
+    padding-inline: 0.7rem;
+    font-size: 0.91rem;
   }
 }

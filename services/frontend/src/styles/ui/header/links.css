@@ -1,87 +1,145 @@
 .mast-tools {
   display: flex;
   justify-content: flex-end;
-  gap: 9px;
+  border: 1px solid #566171;
+  border-radius: 6px;
+  background: var(--inset);
 }
 .mast-tools a,
-.sections a {
+.sections a,
+.mast-trigger,
+.mast-menu a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 7px;
-  border-radius: 10px;
+  gap: 6px;
+  border-radius: 7px;
   white-space: nowrap;
   text-decoration: none;
 }
+.mast-tools a,
+.mast-trigger {
+  --utility-active: #283c5c;
+  --utility-hover: var(--wash);
+  --utility-ink: var(--ink);
+  min-height: 40px;
+  padding: 0.4rem 0.58rem;
+  border: 1px solid var(--border);
+  background: var(--inset);
+  color: var(--text);
+  font: 630 0.85rem / 1.25 var(--typeface);
+}
 .mast-tools a {
-  --utility-paper: white;
   overflow: clip;
-  min-height: 43px;
-  padding: 0.5rem 0.88rem;
-  border: 1px solid #12266e;
-  color: #1c368e;
-  background: var(--utility-paper);
-  box-shadow: 0 3px #132768;
-  font-size: 0.88rem;
-  font-weight: 760;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
 }
-.mast-tools .devices {
-  --utility-paper: #c6e4ff;
+.mast-tools :where(a) + a {
+  border-inline-start: 1px solid var(--border);
 }
-.mast-tools:where(:has([aria-current])) a:where(:not([aria-current])) {
-  background: linear-gradient(to right, var(--utility-paper), var(--utility-paper))
-    border-box;
+.mast-tools a:where(:first-child) {
+  border-start-start-radius: 5px;
+  border-end-start-radius: 5px;
+}
+.mast-tools a:where(:last-child) {
+  border-start-end-radius: 5px;
+  border-end-end-radius: 5px;
+}
+.mast-tools :where(.control-face) svg {
+  color: var(--blue);
+}
+.mast-tools [aria-current] {
+  --utility-hover: #344e74;
+  background: var(--utility-active);
 }
 .mast-tools .compact-stroke {
   display: none;
-  stroke-width: 1.7;
 }
-.mast-tools [aria-current] {
-  border-color: #172e67;
-  color: #1c368e;
-  background: #223b7d;
+.mast-trigger {
+  cursor: pointer;
 }
-.mast-tools .utility-ink {
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  color: white;
-  pointer-events: none;
+.mast-find-trigger {
+  gap: 7px;
+  min-height: 42px;
+  padding-inline: 10px 8px;
+  border-color: #61738e;
+  border-radius: 6px;
+  background: var(--wash);
+  box-shadow: inset 0 1px #bfd1f115;
 }
-.sections {
-  border-block: 1px solid #667ad6;
-  border-bottom-color: #223998;
-  background: #314cc2;
+.mast-find-trigger > svg {
+  color: var(--blue);
+}
+.mast-find-trigger kbd {
+  display: grid;
+  place-items: center;
+  min-width: 20px;
+  min-height: 21px;
+  margin-inline-start: 2px;
+  border: 1px solid #61738e;
+  border-radius: 4px;
+  background: var(--inset);
+  font: 640 0.79rem / 1 var(--mono);
+}
+.mast-trigger::-webkit-details-marker {
+  display: none;
+}
+.mast-trigger:is(:hover, :focus-visible),
+details[open] > .mast-trigger {
+  background: var(--utility-hover);
+  border-color: var(--blue);
 }
 .sections > div {
   display: flex;
   align-items: center;
   overflow-x: auto;
   scrollbar-width: none;
-  gap: clamp(6px, 0.6vw, 8px);
-  min-height: 56px;
-  padding-bottom: 2px;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--surface);
 }
 .sections a {
   position: relative;
   flex: none;
-  min-height: 40px;
-  padding: 0 0.88rem;
+  min-height: 36px;
+  gap: 6px;
+  padding-inline: clamp(7px, 0.62vw, 10px);
   border: 1px solid transparent;
-  color: white;
-  background: #3b55c5;
-  box-shadow: 0 2px #203581;
-  font-size: 0.92rem;
-  font-weight: 700;
-  line-height: 1.2;
+  border-radius: 4px;
+  color: var(--rail-ink);
+  font: 650 0.9rem / 1.2 var(--typeface);
 }
 .sections [aria-current] {
-  border-color: white;
-  background-color: white;
-  color: #203b9b;
+  color: var(--ink);
+  background: #2a3950;
+  box-shadow: inset 0 -2px var(--blue);
+}
+.mast-desktop .section-cut {
+  background: #2a3950;
+  box-shadow: inset 0 -3px var(--blue);
 }
 .sections-painted .sections a[aria-current] {
-  border-color: transparent;
-  background-color: #3b55c5;
-  color: white;
+  background: transparent;
+  box-shadow: none;
+  color: var(--rail-ink);
+}
+.mast-desktop {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+.mast-desktop > .wrap {
+  justify-content: safe center;
+  width: 100%;
+}
+.mast-desktop .control-face > svg {
+  color: var(--muted);
+}
+@media (hover: hover) {
+  .mast-shell .mast-desktop a:hover {
+    background: var(--wash);
+    color: var(--ink);
+  }
 }

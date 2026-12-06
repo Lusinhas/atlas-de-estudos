@@ -2,6 +2,16 @@ import { type RefObject, useEffect } from "react";
 
 export function useSearchShortcut(input: RefObject<HTMLInputElement | null>) {
   useEffect(() => {
+    const dialog = input.current?.closest("dialog");
+    const trigger = document.getElementById("atlas-search-trigger");
+
+    function show() {
+      if (dialog && !dialog.open) {
+        dialog.showModal();
+      }
+      input.current?.focus();
+    }
+
     function focus(event: KeyboardEvent) {
       const target = event.target;
       if (
@@ -16,13 +26,21 @@ export function useSearchShortcut(input: RefObject<HTMLInputElement | null>) {
         ((event.ctrlKey || event.metaKey) && event.key === "k")
       ) {
         event.preventDefault();
-        input.current?.focus();
+        show();
       }
+    }
+
+    const nativeCommands = "commandForElement" in HTMLButtonElement.prototype;
+    if (!nativeCommands) {
+      trigger?.addEventListener("click", show);
     }
 
     window.addEventListener("keydown", focus);
 
-    return () => window.removeEventListener("keydown", focus);
+    return () => {
+      window.removeEventListener("keydown", focus);
+      trigger?.removeEventListener("click", show);
+    };
   }, [input]);
 }
 

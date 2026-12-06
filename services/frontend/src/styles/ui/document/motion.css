@@ -5,14 +5,14 @@ main:is([aria-busy="true"], :has([data-catalog-results][aria-busy="true"]))::bef
   inset: 0 0 auto;
   height: 3px;
   pointer-events: none;
-  background: #a6ddff;
+  background: #6b95ed;
   transform-origin: left;
 }
 
 @media (prefers-reduced-motion: no-preference) {
   :root {
-    --atlas-arrival-time: 230ms;
-    --atlas-arrival-curve: cubic-bezier(0.2, 0.8, 0.2, 1);
+    --atlas-arrival-time: 245ms;
+    --atlas-arrival-curve: var(--ease);
   }
   .section-arrival {
     --atlas-arrival-curve: cubic-bezier(0.22, 0.78, 0.28, 1);
@@ -27,7 +27,7 @@ main:is([aria-busy="true"], :has([data-catalog-results][aria-busy="true"]))::bef
     view-transition-name: atlas-page;
   }
   :where(:root:active-view-transition) .mast-tools .selected-face {
-    background: #223b7d;
+    background: var(--utility-active);
     view-transition-name: atlas-utility;
   }
   main:is([aria-busy="true"], :has([data-catalog-results][aria-busy="true"]))::before {
@@ -100,11 +100,11 @@ main:is([aria-busy="true"], :has([data-catalog-results][aria-busy="true"]))::bef
   }
   @keyframes atlas-select {
     from {
-      background: #223b7d;
+      background: var(--utility-active);
       transform: translateX(var(--previous-x, 0)) scaleX(var(--previous-width, 1));
     }
     to {
-      background: #223b7d;
+      background: var(--utility-active);
     }
   }
 }

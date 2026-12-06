@@ -40,8 +40,10 @@ export function sectionSlide(from: number, to: number, distance: number) {
 }
 
 export function sectionOrder(path: string) {
+  const destination = path === "/simulados" ? "/provas" : path;
+
   return destinations.findIndex(
-    ([href]) => path === href || path.startsWith(`${href}/`),
+    ([href]) => destination === href || destination.startsWith(`${href}/`),
   );
 }
 
@@ -81,14 +83,15 @@ export function Links({
         ? personal
         : sections;
 
+  const current = sectionOrder(path);
+
   return links.map(([href, label, icon]) => {
     if (href === "/admin" && !editorial) {
       return null;
     }
 
-    const active = path === href || path.startsWith(`${href}/`);
+    const active = path === href || (current >= 0 && sectionOrder(href) === current);
     const sync = icon === "devices";
-    const login = icon === "login";
 
     const content = (
       <>
@@ -106,21 +109,14 @@ export function Links({
         href={href}
         key={href}
         aria-label={label}
-        title={sync || login ? label : undefined}
+        title={tools ? label : undefined}
         className={icon}
         aria-current={active ? "page" : undefined}
         data-section={tools ? undefined : icon}
       >
         <span className="control-face">{content}</span>
         {tools ? (
-          active && (
-            <>
-              <i className="selected-face" aria-hidden="true" />
-              <span className="control-face utility-ink" aria-hidden="true" inert>
-                {content}
-              </span>
-            </>
-          )
+          active && <i className="selected-face" aria-hidden="true" />
         ) : (
           <span className="section-window" inert aria-hidden="true">
             <span
