@@ -10,6 +10,8 @@ import { Resources } from "./resources";
 
 export function QuestionPage({ q, url }: { q: Question; url: URL }) {
   const numeric = propositions(q).length > 0;
+  const booklet = url.searchParams.get("caderno") ?? url.searchParams.get("examId");
+  const context = booklet ? `?${new URLSearchParams({ caderno: booklet })}` : "";
   const board = q.exam.institution.shortName;
   const statement = numeric
     ? q.statement?.filter((b) => b.type !== "subitems")
@@ -60,14 +62,7 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
             {q.nextQuestionId && (
               <a
                 className="pr-button primary"
-                href={
-                  "/questoes/" +
-                  q.nextQuestionId +
-                  (url.searchParams.has("caderno")
-                    ? "?caderno=" +
-                      encodeURIComponent(url.searchParams.get("caderno") ?? "")
-                    : "")
-                }
+                href={`/questoes/${q.nextQuestionId}${context}`}
               >
                 Próxima questão
                 <AtlasIcon name="arrow" size={16} />
@@ -75,7 +70,7 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
             )}
           </nav>
         </div>
-        <Resources q={q} />
+        <Resources q={q} href={url.pathname + context} />
       </div>
     </Frame>
   );

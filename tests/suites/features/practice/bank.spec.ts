@@ -21,6 +21,28 @@ test("o formulário mantém a fase de um link mesmo sem ela no catálogo", async
   await expect(phase).toHaveValue("Etapa única");
 });
 
+test("responder preserva a marca de revisão feita em outra aba", async ({
+  page,
+  context,
+}) => {
+  const path = `/questoes/${question}`;
+  await page.goto(path);
+  const answer = page.getByRole("radio", { name: /A Um/ });
+  await answer.check();
+
+  const second = await context.newPage();
+  await second.goto(path);
+  const review = second.getByRole("checkbox", { name: "Revisar depois" });
+  await review.click();
+  await expect(review).toBeChecked();
+  await second.close();
+
+  await page.getByRole("button", { name: "Registrar resposta" }).click();
+  await expect(page.getByText("Resposta incorreta", { exact: true })).toBeVisible();
+  await page.reload();
+  await expect(page.getByRole("checkbox", { name: "Revisar depois" })).toBeChecked();
+});
+
 test("as pistas e o motivo do erro acompanham a questão até o caderno", async ({
   page,
 }) => {

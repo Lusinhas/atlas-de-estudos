@@ -88,4 +88,6 @@ test("sum answer keys display every accepted assertion and the total", () => {
   };
 
   expect(answerKey(q)).toBe("01 + 02 + 16 = 19");
+  expect(grade(q, "19", "later")).toBe(true);
+  expect(grade(q, "03", "later")).toBe(false);
 });

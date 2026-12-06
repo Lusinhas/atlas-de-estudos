@@ -64,7 +64,6 @@ export function useAttempt(q: Question) {
         url: location.pathname + location.search,
         subject: q.subject?.name,
         subjectSlug: q.subject?.slug,
-        reviewLater: review,
       });
       report({ correct, value });
       warn("");

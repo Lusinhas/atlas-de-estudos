@@ -28,8 +28,14 @@ export function grade(q: Question, choice: string, self: string): boolean | null
   }
 
   if (propositions(q).length) {
-    const answer = q.metadata?.transcription?.officialAnswer ?? q.answer;
-    return Number(choice) === Number.parseInt(answer ?? "", 10);
+    const key = q.metadata?.transcription;
+    const total = Number.parseInt(key?.officialAnswer ?? q.answer ?? "", 10);
+    if (Number.isFinite(total)) {
+      return Number(choice) === total;
+    }
+
+    const codes = key?.correctAssertionCodes;
+    return codes?.length ? Number(choice) === sum(codes) : null;
   }
 
   if (q.choices?.length) {

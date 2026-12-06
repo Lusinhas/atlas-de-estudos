@@ -4,6 +4,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import type { Exam } from "~/features/exams";
 import { Book } from "~/features/exams";
 import type { Question } from "~/features/questions/reader";
+import { QuestionPage } from "~/features/questions/reader";
 
 test("a booklet row preserves the selected variant when opening a question", () => {
   const exam: Exam = {
@@ -32,4 +33,16 @@ test("a booklet row preserves the selected variant when opening a question", () 
   );
 
   expect(html).toContain('href="/questoes/compartilhada?caderno=segunda-versao"');
+
+  for (const parameter of ["caderno", "examId"]) {
+    const url = new URL("https://atlas.example/questoes/compartilhada");
+    url.searchParams.set(parameter, exam.id);
+    const reader = renderToStaticMarkup(
+      createElement(QuestionPage, {
+        url,
+        q: { ...question, nextQuestionId: "proxima" },
+      }),
+    );
+    expect(reader).toContain('href="/questoes/proxima?caderno=segunda-versao"');
+  }
 });

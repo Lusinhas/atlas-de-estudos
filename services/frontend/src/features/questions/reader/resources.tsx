@@ -4,7 +4,7 @@ import { AtlasIcon } from "~/ui/elements";
 import { caption, examLink, Outside } from "~/ui/practice";
 import type { Question } from "./question";
 
-export function Resources({ q }: { q: Question }) {
+export function Resources({ q, href }: { q: Question; href: string }) {
   const [text, set] = useState("");
   const [saved, cache] = useState<string | null>(null);
   const [message, show] = useState("");
@@ -38,7 +38,7 @@ export function Resources({ q }: { q: Question }) {
         q.id,
         text,
         `${exam} · Questão ${q.code ?? q.number}`,
-        location.pathname,
+        href,
       );
       cache(text);
       show("Anotação salva.");
