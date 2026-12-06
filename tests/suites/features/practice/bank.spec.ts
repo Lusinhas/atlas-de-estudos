@@ -26,10 +26,13 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
   page,
   context,
 }) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
   const path = `/questoes/${question}`;
   await page.goto(path);
   const answer = page.getByRole("radio", { name: /A Um/ });
   await answer.check();
+  const badge = answer.locator("..").locator("strong");
+  await expect(badge).toHaveCSS("animation-name", "mark-alternative");
 
   const second = await context.newPage();
   await second.goto(path);
@@ -38,8 +41,50 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
   await expect(review).toBeChecked();
   await second.close();
 
+  const form = page.locator(".pr-answer");
+  await form.evaluate((node) => {
+    node.addEventListener("transitionrun", (event) => {
+      if (
+        event instanceof TransitionEvent &&
+        event.propertyName === "grid-template-rows" &&
+        event.target instanceof HTMLElement
+      ) {
+        event.target.dataset.expanding = "true";
+      }
+    });
+  });
   await page.getByRole("button", { name: "Registrar resposta" }).click();
   await expect(page.getByText("Resposta incorreta", { exact: true })).toBeVisible();
+  await expect(form.locator(".pr-answer-reveal[data-expanding]")).toHaveCount(2);
+  await expect(form.getByText("Sua resposta", { exact: true })).toHaveCount(0);
+  await expect(form.getByRole("radio", { name: /B Dois Gabarito/ })).toBeVisible();
+  await expect(answer).toBeChecked();
+
+  const reason = form.getByRole("radio", { name: "Cálculo" });
+  await reason.press("Space");
+  await expect(reason).toBeFocused();
+  const reasonLabel = reason.locator("..");
+  await expect(reasonLabel).toHaveCSS("outline-width", "3px");
+  await expect
+    .poll(() =>
+      reasonLabel.evaluate((label) => {
+        const slot = label.closest(".pr-answer-reveal > div")?.getBoundingClientRect();
+        const box = label.getBoundingClientRect();
+        const css = getComputedStyle(label);
+        const inset =
+          Number.parseFloat(css.outlineWidth) + Number.parseFloat(css.outlineOffset);
+
+        return (
+          !!slot &&
+          box.top - inset >= slot.top &&
+          box.right + inset <= slot.right &&
+          box.bottom + inset <= slot.bottom &&
+          box.left - inset >= slot.left
+        );
+      }),
+    )
+    .toBe(true);
+
   await page.reload();
   await expect(page.getByRole("checkbox", { name: "Revisar depois" })).toBeChecked();
 });
@@ -123,6 +168,10 @@ test("as pistas e o motivo do erro acompanham a questão até o caderno", async 
 
   await page.getByRole("radio", { name: /A Um/ }).check();
   await page.getByRole("button", { name: "Registrar resposta" }).click();
+  await expect(page.locator(".pr-answer-reveal").first()).toHaveCSS(
+    "transition-property",
+    "all",
+  );
   await page.getByRole("radio", { name: "Cálculo" }).check();
   await page.getByRole("button", { name: "Salvar motivo" }).click();
 

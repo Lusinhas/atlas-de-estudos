@@ -21,31 +21,37 @@ export function Feedback({
     <div role="status">
       {unavailable && <p>Não foi possível consultar a resposta anterior.</p>}
       {result && (
-        <div className="pr-response" data-grade={String(grade)}>
-          <i>
-            <Icon name={grade === false ? "close" : "check"} size={18} />
-          </i>
+        <div className="pr-answer-reveal">
           <div>
-            <strong>
-              {result.correct === null
-                ? "Resposta registrada"
-                : result.correct
-                  ? "Resposta correta"
-                  : "Resposta incorreta"}
-            </strong>
-            <p>
-              {hasKey ? `Você marcou ${result.value}.` : "Sua resposta foi registrada."}
-            </p>
+            <div className="pr-response" data-grade={String(grade)}>
+              <i>
+                <Icon name={grade === false ? "close" : "check"} size={18} />
+              </i>
+              <div>
+                <strong>
+                  {result.correct === null
+                    ? "Resposta registrada"
+                    : result.correct
+                      ? "Resposta correta"
+                      : "Resposta incorreta"}
+                </strong>
+                <p>
+                  {hasKey
+                    ? `Você marcou ${result.value}.`
+                    : "Sua resposta foi registrada."}
+                </p>
+              </div>
+              {key && (
+                <span>
+                  Gabarito{" "}
+                  <span>
+                    {key.terms && `${key.terms} = `}
+                    <b>{key.label}</b>
+                  </span>
+                </span>
+              )}
+            </div>
           </div>
-          {key && (
-            <span>
-              Gabarito{" "}
-              <span>
-                {key.terms && `${key.terms} = `}
-                <b>{key.label}</b>
-              </span>
-            </span>
-          )}
         </div>
       )}
     </div>

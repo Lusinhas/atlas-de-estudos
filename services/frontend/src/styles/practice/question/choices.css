@@ -93,7 +93,7 @@
 }
 .pr-alternatives .pr-choice {
   display: grid;
-  grid-template-columns: 29.6px minmax(0, 1fr) 100.8px;
+  grid-template-columns: 29.6px minmax(0, 1fr);
   align-items: center;
   gap: 12px;
   min-height: 48px;
@@ -122,9 +122,11 @@
 }
 @media (max-width: 680px) {
   .pr-alternatives .pr-choice {
-    grid-template-columns: 29.6px minmax(0, 1fr) 24px;
     padding-inline: 8px 12px;
   }
+}
+.pr-alternatives .pr-choice:has(> :where(.pr-choice-key)) {
+  grid-template-columns: 29.6px minmax(0, 1fr) auto;
 }
 .pr-choice:has(input:focus-visible) {
   outline: 3px solid #456ae4;
@@ -135,4 +137,30 @@
 .pr-options .pr-choice:has(input:checked) {
   background: #edf4ff;
   border-color: #547aca;
+}
+.pr-alternatives .pr-choice:has(input:checked) > strong {
+  border-color: #2f53ac;
+  background: #2f53ac;
+  color: white;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pr-alternatives .pr-choice {
+    transition:
+      background-color 180ms ease-out,
+      border-color 180ms ease-out;
+  }
+  .pr-alternatives .pr-choice > strong {
+    transition:
+      background-color 180ms ease-out,
+      border-color 180ms ease-out,
+      color 180ms ease-out;
+  }
+  .pr-alternatives .pr-choice:has(input:checked) > strong {
+    animation: mark-alternative 220ms cubic-bezier(0.2, 0.75, 0.2, 1);
+  }
+  @keyframes mark-alternative {
+    45% {
+      scale: 1.1;
+    }
+  }
 }

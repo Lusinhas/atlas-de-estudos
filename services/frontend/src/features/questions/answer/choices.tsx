@@ -32,12 +32,9 @@ export function Alternatives({
               <img src={c.asset.url} alt={c.asset.alt ?? ""} />
             )}
           </div>
-          {keys &&
-            (keys.includes(c.letter.toUpperCase())
-              ? "Gabarito"
-              : selected === c.letter
-                ? "Sua resposta"
-                : "")}
+          {keys?.includes(c.letter.toUpperCase()) && (
+            <span className="pr-choice-key">Gabarito</span>
+          )}
         </label>
       ))}
     </fieldset>

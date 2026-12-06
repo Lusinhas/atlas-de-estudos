@@ -184,7 +184,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/question/](../../services/frontend/src/styles/practice/question/)
 
 - [index.ts](../../services/frontend/src/styles/practice/question/index.ts) — Agrupa a identidade da questão, o painel de resolução, a coluna auxiliar e as opções de resposta.
-- [choices.css](../../services/frontend/src/styles/practice/question/choices.css) — Desenha as alternativas de resposta, as assertivas de somatória e o destaque da opção marcada.
+- [choices.css](../../services/frontend/src/styles/practice/question/choices.css) — Desenha as alternativas e assertivas de somatória e anima o destaque da opção marcada.
 - [identity.css](../../services/frontend/src/styles/practice/question/identity.css) — Apresenta o número da questão, a banca, o ano, a fase e a linha de metadados no cabeçalho.
 - [reader.css](../../services/frontend/src/styles/practice/question/reader.css) — Posiciona o painel de resolução e formata o título com lápis, o enunciado, as citações e as legendas de figura.
 - [sidebar.css](../../services/frontend/src/styles/practice/question/sidebar.css) — Distribui as anotações, o acesso ao caderno da prova e os estados dos botões na coluna auxiliar.
@@ -192,7 +192,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/response/](../../services/frontend/src/styles/practice/response/)
 
 - [index.ts](../../services/frontend/src/styles/practice/response/index.ts) — Carrega os estados de resposta, a correção, a explicação do gabarito e o controle de revelar a resolução.
-- [controls.css](../../services/frontend/src/styles/practice/response/controls.css) — Organiza os controles para registrar uma resposta e marcar revisão, incluindo foco e seleção.
+- [controls.css](../../services/frontend/src/styles/practice/response/controls.css) — Organiza o registro e a revisão da resposta e anima a expansão do resultado e da classificação do erro.
 - [explanation.css](../../services/frontend/src/styles/practice/response/explanation.css) — Apresenta o gabarito, o texto da explicação e o rodapé com acesso à fonte da resolução.
 - [grade.css](../../services/frontend/src/styles/practice/response/grade.css) — Distingue acerto e erro no resultado da correção e dá destaque ao resumo das escolhas.
 - [solution.css](../../services/frontend/src/styles/practice/response/solution.css) — Desenha o cabeçalho expansível de resolução e seu botão de abrir ou recolher, inclusive a versão compacta.

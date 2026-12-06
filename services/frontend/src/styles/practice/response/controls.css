@@ -61,3 +61,22 @@
   border-color: #94a4be;
   box-shadow: 0 3px #a0aec7;
 }
+@media (prefers-reduced-motion: no-preference) {
+  .pr-answer-reveal {
+    display: grid;
+    grid-template-rows: 1fr;
+    transition:
+      grid-template-rows 260ms cubic-bezier(0.2, 0.75, 0.2, 1),
+      opacity 190ms ease-out;
+  }
+  .pr-answer-reveal > div {
+    min-block-size: 0;
+    overflow: clip;
+  }
+  @starting-style {
+    .pr-answer-reveal {
+      grid-template-rows: 0fr;
+      opacity: 0;
+    }
+  }
+}

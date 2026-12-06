@@ -48,7 +48,13 @@ export function Answer({ question: q }: { question: Question }) {
       </div>
       <Feedback question={q} {...attempt} />
       <Toast message={attempt.error} tone="error" dismiss={attempt.dismissError} />
-      {attempt.result?.correct === false && <Reason id={q.id} />}
+      {attempt.result?.correct === false && (
+        <div className="pr-answer-reveal">
+          <div>
+            <Reason id={q.id} />
+          </div>
+        </div>
+      )}
     </div>
   );
 }
