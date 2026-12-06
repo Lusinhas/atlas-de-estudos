@@ -63,6 +63,7 @@ test("publica o backend antes do frontend e preserva os bindings da instalação
     expect([command, flag, ...extra]).toEqual(["deploy", "--config"]);
     const config = await Bun.file(path).json();
     names.push(config.name);
+    expect(config.preview_urls).toBe(false);
     expect(config.vars.ATLAS_MONITORING).toBe("0");
     expect(config.observability.logs.enabled).toBe(false);
 
@@ -73,6 +74,7 @@ test("publica o backend antes do frontend e preserva os bindings da instalação
         { binding: "MEDIA", bucket_name: settings.ATLAS_R2_BUCKET },
       ]);
     } else {
+      expect(config.workers_dev).toBe(true);
       expect(config.services).toEqual([
         { binding: "API", service: settings.ATLAS_BACKEND_WORKER },
       ]);

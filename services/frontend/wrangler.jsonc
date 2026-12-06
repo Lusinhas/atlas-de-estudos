@@ -2,6 +2,7 @@
   "name": "atlas-frontend",
   "main": "build/index.js",
   "compatibility_date": "2026-01-01",
+  "preview_urls": false,
   "observability": {
     "enabled": false,
     "redact_query_string": true,
