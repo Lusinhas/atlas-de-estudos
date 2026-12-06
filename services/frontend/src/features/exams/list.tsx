@@ -10,7 +10,6 @@ import {
   formatCount,
   Pages,
   Row,
-  SectionTitle,
 } from "~/ui/practice";
 import type { Exam } from "./booklet";
 import { Institutions } from "./institutions";
@@ -30,11 +29,7 @@ export function Exams({
         title="Arquivo de provas"
         art="exams.webp"
         description="Consulte cadernos e gabaritos de cada edição do vestibular."
-      >
-        <a className="pr-button pr-banner-action" href="/simulados">
-          Explorar simulados <Icon name="arrow" size={17} />
-        </a>
-      </Banner>
+      />
       <form
         action="/provas"
         className="pr-form pr-archive"
@@ -74,9 +69,14 @@ export function Exams({
         </div>
       </form>
       <section className="pr-archive-results" data-catalog-results tabIndex={-1}>
-        <SectionTitle>
-          {`${formatCount(listing.total)} ${listing.total === 1 ? "caderno" : "cadernos"}`}
-        </SectionTitle>
+        <header className="pr-section pr-archive-heading">
+          <h2>
+            {formatCount(listing.total)} {listing.total === 1 ? "caderno" : "cadernos"}
+          </h2>
+          <a className="pr-button" href="/simulados">
+            Explorar simulados <Icon name="arrow" size={17} />
+          </a>
+        </header>
         <ul aria-label="Cadernos de prova" className="pr-list">
           {listing.items.map((exam) => (
             <Row

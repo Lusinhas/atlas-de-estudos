@@ -2,8 +2,21 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
 }
-.pr-archive {
-  margin-bottom: 0;
+.practice > .pr-archive.pr-form {
+  display: grid;
+  gap: var(--pr-gap);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.pr-archive > .pr-fields {
+  padding: clamp(15.2px, 1.8vw, 23.2px);
+  border: 1px solid var(--pr-line);
+  border-radius: 13px;
+  background: white;
+  box-shadow: 0 2px var(--pr-shadow);
 }
 .pr-archive-results {
   display: grid;
@@ -13,61 +26,122 @@
 .pr-archive-results > :is(.pr-section, .pr-pager) {
   margin: 0;
 }
+.pr-archive-heading {
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 9px 16px;
+}
 .pr-institution-group {
+  position: relative;
   min-inline-size: 0;
-  margin: 0 0 16px;
-  padding: 0 0 16px;
-  border: 0;
-  border-bottom: 1px solid #d5e0ef;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #aabfdd;
+  border-radius: 15px;
+  background: #f9fbff;
+  box-shadow: 0 3px #c3d3eb;
 }
 .pr-institution-group legend {
-  margin: 0 0 8px;
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
   padding: 0;
-  color: #233d66;
-  font-size: 16px;
-  font-weight: 650;
-  line-height: 1.35;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
-.pr-institution-empty {
-  color: #596d88;
-  font-size: 13px;
-  font-weight: 480;
+.pr-institution-shelf {
+  display: grid;
+  grid-template-columns: minmax(0, 23%) minmax(0, 1fr);
+  gap: clamp(19.2px, 3vw, 40px);
+  align-items: center;
+  padding: clamp(17.6px, 2.6vw, 32px);
 }
-.pr-institution-options {
+.pr-institution-intro {
+  display: grid;
+  gap: 10px;
+}
+.pr-institution-intro > div {
   display: flex;
   flex-wrap: wrap;
-  gap: 7px;
+  align-items: baseline;
+  gap: 6.4px 9px;
 }
-.pr-institution-options :is(a, label) {
-  position: relative;
-  gap: 7px;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-block-size: 44px;
-  min-inline-size: 44px;
-  max-inline-size: 100%;
-  padding: 7px 13px;
-  border: 1px solid #b5c7df;
-  border-radius: 8px;
-  background: #fff;
-  color: #344c72;
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 1.35;
-  overflow-wrap: anywhere;
+.pr-institution-glyph {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  color: #35589b;
+  background: #dce9ff;
+}
+.practice .pr-institution-intro h2 {
+  flex-basis: 100%;
+  max-width: 12em;
+  margin: 0;
+  letter-spacing: -0.04em;
+  font:
+    730 clamp(19.2px, 2vw, 26.4px) / 1.2 Inter,
+    sans-serif;
+}
+.pr-institution-intro p {
+  margin: 0;
+  color: #47577a;
+  font-size: 13.6px;
+}
+.pr-institution-intro a {
+  color: #26458b;
+  font-size: 13px;
+  font-weight: 650;
+  text-underline-offset: 2px;
+}
+.pr-institution-intro a[aria-current] {
+  color: #536780;
   text-decoration: none;
 }
-.pr-institution-options :is(a, label):hover {
-  border-color: #7898c6;
-  background: #f4f8ff;
+.pr-institution-options {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
 }
-.pr-institution-options :is(a[aria-current], label:has(:checked)) {
-  border-color: #6d8acc;
-  box-shadow: inset 0 0 0 1px #6d8acc;
-  background: #e5edff;
-  color: #1e408b;
+.pr-institution-options label {
+  --institution-shadow: #c8d9ed;
+  --institution-depth: 2px;
+  --institution-press: cubic-bezier(0.2, 0.75, 0.2, 1);
+  position: relative;
+  gap: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-block-size: 44px;
+  min-inline-size: 0;
+  padding: 8px 11px;
+  border: 1px solid #b6c8e2;
+  border-radius: 8px;
+  background: white;
+  color: #344d7b;
+  font-size: 14.08px;
+  font-weight: 640;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  box-shadow: 0 var(--institution-depth) var(--institution-shadow);
+}
+@media (hover: hover) {
+  .pr-institution-options label:hover {
+    --institution-shadow: #9ab1d8;
+    --institution-depth: 3px;
+    background: #eaf2ff;
+  }
+}
+.pr-institution-options label:active {
+  --institution-depth: 1px;
+}
+.pr-institution-options label:has(:checked) {
+  border-color: #2c50ac;
+  background: #2c50ac;
+  color: white;
 }
 .pr-institution-options input {
   position: absolute;
@@ -82,21 +156,21 @@
   display: grid;
   flex: none;
   place-items: center;
-  width: 16px;
-  height: 16px;
-  border: 1px solid #889db9;
-  border-radius: 5px;
+  width: 15px;
+  height: 15px;
+  border: 1px solid #b6c6df;
+  border-radius: 50%;
 }
 .pr-institution-mark svg {
   opacity: 0;
   transform: scale(0.65);
 }
-.pr-institution-options :checked + .pr-institution-mark {
-  border-color: #365bae;
-  background: #365bae;
-  color: #fff;
+.pr-institution-options :checked ~ .pr-institution-mark {
+  border-color: white;
+  background: white;
+  color: #234695;
 }
-.pr-institution-options :checked + .pr-institution-mark svg {
+.pr-institution-options :checked ~ .pr-institution-mark svg {
   opacity: 1;
   transform: scale(1);
 }
@@ -105,7 +179,23 @@
   outline-offset: 2px;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .pr-institution-options :is(a, label),
+  .pr-institution-options label {
+    transition:
+      translate 135ms var(--institution-press),
+      box-shadow 135ms var(--institution-press),
+      background-color 135ms,
+      border-color 135ms,
+      color 135ms;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .pr-institution-options label:hover {
+      translate: 0 -1px;
+    }
+  }
+  .pr-institution-options label:active {
+    translate: 0 1px;
+    transition-duration: 40ms;
+  }
   .pr-institution-mark {
     transition:
       background-color 160ms ease-out,
@@ -116,6 +206,23 @@
     transition:
       transform 180ms cubic-bezier(0.2, 0.75, 0.2, 1),
       opacity 140ms ease-out;
+  }
+}
+@media (max-width: 800px) {
+  .pr-institution-shelf {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pr-institution-intro {
+    grid-template-columns: 36px minmax(0, 1fr);
+    align-items: center;
+  }
+  .practice .pr-institution-intro h2 {
+    max-width: none;
+  }
+}
+@media (max-width: 520px) {
+  .pr-institution-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 .pr-archive .pr-actions {

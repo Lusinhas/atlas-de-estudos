@@ -5,17 +5,20 @@ export async function panelLayout(panel: Locator) {
   const { overflow } = await viewport(panel.page(), 0);
   const measurements = await panel.evaluate((region) => {
     const bounds = region.getBoundingClientRect();
-    const links = [...region.querySelectorAll("a, label")];
-    const title = region.querySelector("legend")?.getBoundingClientRect();
+    const links = [...region.querySelectorAll(".pr-institution-options label")];
+    const title = region
+      .querySelector(".pr-institution-intro")
+      ?.getBoundingClientRect();
     const first = links[0]?.getBoundingClientRect();
+    const stacked = matchMedia("(max-width: 800px)").matches;
 
     return {
       titleAligned:
         !!title &&
         !!first &&
-        Math.abs(title.left - first.left) < 1 &&
-        first.top >= title.bottom &&
-        first.top - title.bottom <= 10,
+        (stacked
+          ? Math.abs(title.left - first.left) < 1 && first.top >= title.bottom
+          : first.left >= title.right && first.top < title.bottom),
       width: bounds.width,
       viewport: window.innerWidth,
       usedWidth: links.reduce(
