@@ -1,6 +1,5 @@
 import { expect } from "@playwright/test";
-import { mailSite } from "~/platform/mail";
-import { test } from "~/platform/tls";
+import { test } from "~/platform/mail/site";
 
 import { checkPending, enter, privateAddress, register } from "./index";
 
@@ -8,9 +7,8 @@ test.use({ trace: "off", video: "off", screenshot: "off" });
 
 test("o cadastro reenvia a confirmação da própria conta e permite entrar após verificar", async ({
   page,
-  localCertificate,
+  site,
 }) => {
-  await using site = await mailSite(localCertificate);
   const db = await site.host.getD1Database("DB", "atlas-backend");
   const email = `${crypto.randomUUID()}@example.test`;
   const password = crypto.randomUUID();
@@ -76,6 +74,6 @@ test("o cadastro reenvia a confirmação da própria conta e permite entrar apó
       .click();
     await enter(page, email, password);
   } finally {
-    await page.close();
+    await page.context().close();
   }
 });

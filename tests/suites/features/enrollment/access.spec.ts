@@ -8,19 +8,26 @@ import { signInManager } from "./manager";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
-test("o acesso protegido retorna à questão da prova após autenticar o estudante", async ({
-  page,
-}) => {
-  const site = await fixture(0, true, true);
+test.describe("retorno ao acervo protegido", () => {
+  let site: Awaited<ReturnType<typeof fixture>>;
   const email = `${crypto.randomUUID()}@example.test`;
-  const db = await site.host.getD1Database("DB", "atlas-backend");
 
-  try {
+  test.beforeAll(async () => {
+    site = await fixture(0, true, true);
+    const db = await site.host.getD1Database("DB", "atlas-backend");
     await db
       .prepare(`INSERT INTO student_users (id,email,password_hash,email_verified)
       SELECT ?,?,password_hash,1 FROM admin_users WHERE username=?`)
       .bind(crypto.randomUUID(), email, editor)
       .run();
+  });
+  test.afterAll(async () => {
+    await site?.close();
+  });
+
+  test("o acesso protegido retorna à questão da prova após autenticar o estudante", async ({
+    page,
+  }) => {
     await page.goto(`${site.origin}/?conta=cadastro`);
     await expect(page.getByRole("heading", { name: "Cadastro fechado" })).toBeVisible();
     await expect(page.getByRole("button", { name: "Criar conta" })).toHaveCount(0);
@@ -37,9 +44,7 @@ test("o acesso protegido retorna à questão da prova após autenticar o estudan
     await expect(page.getByRole("heading", { name: /questão/i }).first()).toBeVisible();
     expect((await sessionCookie(page))?.expires).toBe(-1);
     expect((await page.goto(`${site.origin}/admin`))?.status()).toBe(403);
-  } finally {
-    await closeBrowser(page, site);
-  }
+  });
 });
 
 test("o cadastro aberto pela administração permite entrar sem confirmar o e-mail", async ({

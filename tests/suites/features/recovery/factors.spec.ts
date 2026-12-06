@@ -2,8 +2,7 @@ import { expect, type Page } from "@playwright/test";
 import { enrollPasskey, enrollTotp } from "~/features/identity";
 import { code, passkeys } from "~/features/identity/authenticator";
 import { learner, sessionCookie, signIn } from "~/features/identity/fixture";
-import { mailSite } from "~/platform/mail";
-import { test } from "~/platform/tls";
+import { test } from "~/platform/mail/site";
 import { accountState, openLink, rejectLinkAlone, requestLink } from "./index";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
@@ -15,12 +14,8 @@ const scenarios = [
 ];
 
 for (const scenario of scenarios) {
-  test(`o estudante recupera a conta com ${scenario.name}`, async ({
-    page,
-    localCertificate,
-  }) => {
+  test(`o estudante recupera a conta com ${scenario.name}`, async ({ page, site }) => {
     test.setTimeout(90_000);
-    await using site = await mailSite(localCertificate);
     const user = await learner(site);
     const replacement = crypto.randomUUID();
 
@@ -68,7 +63,7 @@ for (const scenario of scenarios) {
         links: 0,
       });
     } finally {
-      await page.close();
+      await page.context().close();
     }
   });
 }

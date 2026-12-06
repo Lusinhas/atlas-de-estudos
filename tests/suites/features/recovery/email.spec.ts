@@ -1,17 +1,15 @@
 import { expect } from "@playwright/test";
 import { learner, sessionCookie } from "~/features/identity/fixture";
-import { mailSite } from "~/platform/mail";
-import { test } from "~/platform/tls";
+import { test } from "~/platform/mail/site";
 import { openLink, requestLink } from "./index";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
 test("o estudante recupera a senha pelo endereço enviado e retorna à conta", async ({
   page,
-  localCertificate,
+  site,
 }) => {
   test.setTimeout(90_000);
-  await using site = await mailSite(localCertificate);
   const { email } = await learner(site);
   const replacement = crypto.randomUUID();
 
@@ -93,6 +91,6 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     );
     expect(disclosed).toBe(false);
   } finally {
-    await page.close();
+    await page.context().close();
   }
 });

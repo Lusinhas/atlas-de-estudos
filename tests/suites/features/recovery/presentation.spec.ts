@@ -1,16 +1,14 @@
 import { expect } from "@playwright/test";
 import { learner } from "~/features/identity/fixture";
-import { mailSite } from "~/platform/mail";
-import { test } from "~/platform/tls";
+import { test } from "~/platform/mail/site";
 import { requestLink } from "./index";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
 test("a recuperação distingue falha de rede de um link que deixou de valer", async ({
   page,
-  localCertificate,
+  site,
 }) => {
-  await using site = await mailSite(localCertificate);
   const { email } = await learner(site);
 
   try {
@@ -48,6 +46,6 @@ test("a recuperação distingue falha de rede de um link que deixou de valer", a
     await expect(password).toHaveCount(0);
     await expect(replacement).toHaveAttribute("href", "/?conta=recuperar");
   } finally {
-    await page.close();
+    await page.context().close();
   }
 });
