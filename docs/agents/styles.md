@@ -35,7 +35,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/account/index.ts) — Reúne as folhas da página Minha conta.
 - [settings.css](../../services/frontend/src/styles/account/settings.css) — Organiza o cabeçalho, os dados da conta e a alteração de senha.
 - [methods.css](../../services/frontend/src/styles/account/methods.css) — Apresenta os métodos de segurança disponíveis e cadastrados.
-- [dialog.css](../../services/frontend/src/styles/account/dialog.css) — Posiciona o conteúdo e as ações dos diálogos de segurança e anima a abertura da configuração de fatores.
+- [dialog.css](../../services/frontend/src/styles/account/dialog.css) — Posiciona o conteúdo e as ações dos diálogos de segurança e anima a abertura e o fechamento da configuração de fatores.
 
 ## [enrollment/](../../services/frontend/src/styles/enrollment/)
 

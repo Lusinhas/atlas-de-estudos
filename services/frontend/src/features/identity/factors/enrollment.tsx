@@ -27,8 +27,11 @@ export function Enrollment({
 }) {
   const [busy, setBusy] = useState(false);
   const [pending, setPending] = useState<Pending | null>(null);
+  const [closing, setClosing] = useState<"cancel" | "complete" | null>(null);
   const { method, remove } = selection;
   const name = method === "totp" ? "aplicativo autenticador" : "passkey";
+  const finish =
+    closing === "cancel" ? close : closing === "complete" ? complete : undefined;
 
   async function confirm(data: FormData, signal: AbortSignal) {
     const password = String(data.get("password") ?? "");
@@ -58,16 +61,29 @@ export function Enrollment({
     }
 
     if (!signal.aborted) {
-      complete();
+      if (remove) {
+        complete();
+      } else {
+        setClosing("complete");
+      }
+    }
+  }
+
+  function cancel() {
+    if (remove) {
+      close();
+    } else {
+      setClosing((current) => current ?? "cancel");
     }
   }
 
   return (
     <Dialog
       title={remove ? `Remover ${remove.label}?` : `Configurar ${name}`}
-      close={close}
+      close={cancel}
       focusStep={!!pending}
       animate={!remove}
+      finish={finish}
       glyph={
         remove ? (
           <TriangleAlert size={22} aria-hidden="true" />
@@ -83,7 +99,8 @@ export function Enrollment({
         key={pending ? "confirmation" : "password"}
         perform={confirm}
         onBusy={setBusy}
-        cancel={close}
+        cancel={cancel}
+        submitDisabled={closing !== null}
         variant={remove ? "danger" : "primary"}
         label={remove ? "Remover método" : pending ? "Confirmar e ativar" : "Continuar"}
       >

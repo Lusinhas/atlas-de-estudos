@@ -8,6 +8,7 @@ export function Dialog({
   glyph,
   focusStep,
   animate,
+  finish,
 }: {
   title: string;
   close: () => void;
@@ -16,6 +17,7 @@ export function Dialog({
   glyph: ReactNode;
   focusStep: boolean;
   animate?: boolean;
+  finish?: () => void;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
@@ -39,15 +41,36 @@ export function Dialog({
     }
   }, [focusStep]);
 
+  useEffect(() => {
+    if (!finish || !ref.current) {
+      return;
+    }
+
+    let cancelled = false;
+    const animations = ref.current.getAnimations();
+    void Promise.allSettled(animations.map((animation) => animation.finished)).then(
+      () => {
+        if (!cancelled) {
+          finish();
+        }
+      },
+    );
+
+    return () => {
+      cancelled = true;
+    };
+  }, [finish]);
+
   return (
     <dialog
       ref={ref}
       className="account-dialog"
-      data-enter={animate || undefined}
+      data-motion={animate || undefined}
+      data-closing={finish ? true : undefined}
       aria-labelledby={label}
       onCancel={(event) => {
         event.preventDefault();
-        if (!busy) {
+        if (!busy && !finish) {
           close();
         }
       }}

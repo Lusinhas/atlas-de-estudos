@@ -6,7 +6,7 @@ import { enrollPasskey, enrollTotp } from "./index";
 
 test.use({ trace: "off", screenshot: "off", video: "off" });
 
-test("as janelas de configuração animam a entrada e conservam o foco ao reabrir", async ({
+test("as janelas de configuração animam a entrada e a saída e devolvem o foco", async ({
   page,
 }) => {
   const site = await studentSite();
@@ -16,8 +16,19 @@ test("as janelas de configuração animam a entrada e conservam o foco ao reabri
     await expect(page.getByRole("heading", { name: "Minha conta" })).toBeVisible();
     await page.evaluate(() => {
       document.addEventListener("animationstart", (event) => {
-        if (event.target instanceof HTMLDialogElement && !event.pseudoElement) {
-          event.target.dataset.entered = event.animationName;
+        const dialog = event.target;
+        if (dialog instanceof HTMLDialogElement && !event.pseudoElement) {
+          if (event.animationName === "account-dialog-enter") {
+            dialog.dataset.entered = event.animationName;
+          } else if (event.animationName === "account-dialog-leave") {
+            document.documentElement.dataset.dialogExit = String(
+              dialog.matches(":modal"),
+            );
+            document.documentElement.dataset.backdropExit = getComputedStyle(
+              dialog,
+              "::backdrop",
+            ).animationName;
+          }
         }
       });
     });
@@ -32,10 +43,10 @@ test("as janelas de configuração animam a entrada e conservam o foco ao reabri
       const dialog = page.getByRole("dialog", { name: title, exact: true });
       await opener.focus();
 
-      for (const reducedMotion of [
-        "no-preference",
-        "no-preference",
-        "reduce",
+      for (const [reducedMotion, cancel] of [
+        ["no-preference", false],
+        ["no-preference", true],
+        ["reduce", false],
       ] as const) {
         await page.emulateMedia({ reducedMotion });
         await opener.press("Enter");
@@ -55,9 +66,30 @@ test("as janelas de configuração animam a entrada e conservam o foco ao reabri
             (node) => getComputedStyle(node, "::backdrop").animationName,
           ),
         ).toBe(reduced ? "none" : "account-backdrop-enter");
-        await page.keyboard.press("Escape");
+        const pageRoot = page.locator("html");
+        await pageRoot.evaluate((root) => {
+          root.removeAttribute("data-dialog-exit");
+          root.removeAttribute("data-backdrop-exit");
+        });
+        if (cancel) {
+          await dialog.getByRole("button", { name: "Cancelar" }).click();
+        } else {
+          await page.keyboard.press("Escape");
+        }
+
+        if (!reduced) {
+          await expect(pageRoot).toHaveAttribute("data-dialog-exit", "true");
+          await expect(pageRoot).toHaveAttribute(
+            "data-backdrop-exit",
+            "account-backdrop-leave",
+          );
+        }
+
         await expect(dialog).toHaveCount(0);
         await expect(opener).toBeFocused();
+        if (reduced) {
+          await expect(pageRoot).not.toHaveAttribute("data-dialog-exit");
+        }
       }
     }
   } finally {

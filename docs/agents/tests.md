@@ -49,7 +49,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [authenticator.ts](../../tests/suites/features/identity/authenticator.ts) — Instala um autenticador CTAP2 virtual no Chromium e gera códigos TOTP a partir da chave temporária do teste.
       - [fixture.ts](../../tests/suites/features/identity/fixture.ts) — Prepara estudantes sintéticos em um D1 isolado e facilita o login e o encerramento de sessão pela interface.
       - [index.ts](../../tests/suites/features/identity/index.ts) — Cadastra o aplicativo autenticador e a passkey pela interface e verifica os métodos efetivamente registrados.
-      - [mfa.spec.ts](../../tests/suites/features/identity/mfa.spec.ts) — Confere a abertura e o foco dos diálogos de configuração, o cadastro de passkey e TOTP e o login com segunda etapa.
+      - [mfa.spec.ts](../../tests/suites/features/identity/mfa.spec.ts) — Confere a abertura, o fechamento e a devolução do foco nos diálogos de configuração, o cadastro de passkey e TOTP e o login com segunda etapa.
       - [privacy.spec.ts](../../tests/suites/features/identity/privacy.spec.ts) — Alterna dois estudantes, verifica a separação das anotações e acompanha a atualização do caderno em outra aba sem BroadcastChannel.
     - **navigation/**
 
