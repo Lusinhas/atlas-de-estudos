@@ -45,7 +45,7 @@ async function materialize(file: Asset, cache: AssetCache) {
   const bytes = await cache.read(file);
   const content =
     file.path === "fonts/incisa/latin.woff2" ? await incisa(bytes) : bytes;
-  await emit(file.path, content);
+  await emit(file, content, cache);
 }
 
 function art(file: Asset) {

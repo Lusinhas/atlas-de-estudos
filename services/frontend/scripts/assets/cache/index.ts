@@ -20,14 +20,10 @@ export class AssetCache {
 
   async read({ url, hash, algorithm = "sha256" }: Source, load = () => download(url)) {
     const path = join(this.root, hash);
-    const file = Bun.file(path);
+    const available = await verified(path, hash, algorithm);
 
-    if (await file.exists()) {
-      const bytes = await file.bytes();
-
-      if (digest(algorithm, bytes) === hash) {
-        return bytes;
-      }
+    if (available) {
+      return available;
     }
 
     if (this.offline) {
@@ -40,16 +36,53 @@ export class AssetCache {
       throw new Error(`Os bytes de ${url} diferem do digest registrado.`);
     }
 
-    const temporary = `${path}.${crypto.randomUUID()}.tmp`;
+    await write(path, bytes);
 
-    try {
-      await Bun.write(temporary, bytes);
-      await rename(temporary, path);
-    } finally {
-      await rm(temporary, { force: true });
+    return bytes;
+  }
+
+  async variant(source: string, hash: string, encode: () => Promise<Uint8Array>) {
+    const path = join(this.root, `webp-v1-${source}-${hash}`);
+    const available = await verified(path, hash);
+
+    if (available) {
+      return available;
+    }
+
+    const bytes = await encode();
+
+    if (digest("sha256", bytes) === hash) {
+      await write(path, bytes);
     }
 
     return bytes;
+  }
+}
+
+async function verified(
+  path: string,
+  hash: string,
+  algorithm: Source["algorithm"] = "sha256",
+) {
+  const file = Bun.file(path);
+
+  if (await file.exists()) {
+    const bytes = await file.bytes();
+
+    if (digest(algorithm, bytes) === hash) {
+      return bytes;
+    }
+  }
+}
+
+async function write(path: string, bytes: Uint8Array) {
+  const temporary = `${path}.${crypto.randomUUID()}.tmp`;
+
+  try {
+    await Bun.write(temporary, bytes);
+    await rename(temporary, path);
+  } finally {
+    await rm(temporary, { force: true });
   }
 }
 

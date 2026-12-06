@@ -1,0 +1,60 @@
+import { expect, test } from "bun:test";
+import { resizeArt } from "../../scripts/assets/raster";
+
+test("resizes both axes without bleeding hidden colors into translucent edges", () => {
+  const source = Uint8Array.of(
+    255,
+    0,
+    0,
+    0,
+    0,
+    120,
+    225,
+    133,
+    0,
+    240,
+    122,
+    255,
+    207,
+    21,
+    5,
+    255,
+    37,
+    201,
+    61,
+    71,
+    237,
+    0,
+    0,
+    0,
+  );
+
+  expect(resizeArt(source, 3, 2, 2, 3)).toEqual(
+    Uint8Array.of(
+      0,
+      90,
+      255,
+      17,
+      0,
+      208,
+      148,
+      248,
+      152,
+      50,
+      54,
+      117,
+      0,
+      224,
+      148,
+      117,
+      185,
+      47,
+      7,
+      216,
+      0,
+      2,
+      0,
+      0,
+    ),
+  );
+});

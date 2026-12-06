@@ -33,7 +33,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [index.ts](../../services/frontend/scripts/assets/catalog/index.ts) — Converte as linhas do catálogo de ilustrações em endereços de download e as reúne com as entradas de fontes.
 - [credits.ts](../../services/frontend/scripts/assets/catalog/credits.ts) — Produz o texto de atribuição das ilustrações e indica a licença e os créditos das fontes locais.
 - [fonts.ts](../../services/frontend/scripts/assets/catalog/fonts.ts) — Fixa as origens e os hashes dos arquivos de Inter e Bricolage Grotesque e das respectivas licenças OFL.
-- [stickers.tsv](../../services/frontend/scripts/assets/catalog/stickers.tsv) — Registra, por ilustração, o caminho de destino, a página da obra, a descrição em português e o SHA-256 esperado.
+- [stickers.tsv](../../services/frontend/scripts/assets/catalog/stickers.tsv) — Registra o caminho, a página da obra, a descrição e o SHA-256 de origem. As ilustrações convertidas incluem também o SHA-256 da variante WebP.
 
 #### [scripts/assets/output/](../../services/frontend/scripts/assets/output/)
 
@@ -42,6 +42,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [image.ts](../../services/frontend/scripts/assets/output/image.ts) — Converte as ilustrações para WebP, redimensionando as artes de trilha e centralizando as demais sobre fundo transparente.
 - [math.ts](../../services/frontend/scripts/assets/output/math.ts) — Copia o CSS e as fontes KaTeX e combina os avisos de nome reservado incorporados nos TTF com o texto completo da OFL.
 - [swagger.ts](../../services/frontend/scripts/assets/output/swagger.ts) — Confere a versão e o hash do JavaScript, depois copia o Swagger UI, seus avisos oficiais e as licenças dos componentes para a documentação da API.
+
+#### [scripts/assets/raster/](../../services/frontend/scripts/assets/raster/)
+
+- [index.ts](../../services/frontend/scripts/assets/raster/index.ts) — Redimensiona a arte com alfa pré-multiplicado para preservar as bordas semitransparentes.
+- [lanczos.ts](../../services/frontend/scripts/assets/raster/lanczos.ts) — Aplica o filtro Lanczos de três lóbulos a um eixo e transpõe os pixels para a segunda passagem.
 
 #### [scripts/assets/swagger/](../../services/frontend/scripts/assets/swagger/)
 
@@ -73,6 +78,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ## [tests/](../../services/frontend/tests/)
 
+
+### [tests/assets/](../../services/frontend/tests/assets/)
+
+- [cache.test.ts](../../services/frontend/tests/assets/cache.test.ts) — Garante a separação por origem e a recuperação de variantes corrompidas mesmo sem rede.
+- [resize.test.ts](../../services/frontend/tests/assets/resize.test.ts) — Confere a reamostragem dos dois eixos e a transparência nas bordas coloridas.
 
 ### [tests/catalog/](../../services/frontend/tests/catalog/)
 
