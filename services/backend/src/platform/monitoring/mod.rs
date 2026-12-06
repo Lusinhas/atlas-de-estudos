@@ -1,6 +1,6 @@
 mod incident;
 
-pub(crate) use incident::Incident;
+pub(crate) use incident::{Dependency, Incident};
 use worker::wasm_bindgen::JsCast;
 
 #[derive(Clone, serde::Serialize)]

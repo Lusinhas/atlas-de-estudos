@@ -12,11 +12,18 @@ O Atlas funciona com os registros de aplicação e os avisos desligados. São du
 | Categoria | O que investigar |
 | --- | --- |
 | `api` | O backend respondeu com HTTP 5xx. O evento contém o status e um identificador aleatório gerado pelo servidor, também enviado no cabeçalho `X-Request-Id`. |
-| `maintenance` | A limpeza agendada de mídias falhou. Confira os bindings de banco e armazenamento do backend. |
+| `health` | A API de prontidão respondeu com HTTP 503. O campo `dependency` indica `database`, `storage` ou `databaseAndStorage`. |
+| `maintenance` | Uma limpeza agendada de mídia ou de registros temporários de contas falhou. Confira os serviços de persistência do backend. |
 | `api_binding`, `asset_binding` | O frontend não conseguiu consultar o serviço da API ou entregar um recurso estático. Confira os bindings e as versões publicadas. |
 | `ssr_data`, `ssr_render` | O frontend encontrou uma falha ao preparar os dados ou renderizar a página no servidor. Confira a versão em **Deployments** e reproduza o fluxo com um acervo local. |
 
 O código emite categoria e status. Os eventos HTTP do backend incluem também o identificador da requisição. A configuração desliga os logs de invocação, os traces e o recurso Issues, e solicita a remoção dos parâmetros de consulta. O JavaScript entregue ao estudante não instala um coletor de telemetria. A Cloudflare administra os metadados de execução, o acesso e a retenção dos registros hospedados.
+
+### Localizar uma falha do frontend
+
+Abra a aba **Rede** do navegador, selecione a resposta e copie o cabeçalho `X-Request-Id`. Pesquise esse valor no campo `requestId` dos registros do Worker. Quando o frontend gera a falha, ele cria o identificador. Se uma chamada a `/api/` recebe a resposta diretamente do backend, o cabeçalho conserva o identificador desse serviço. O identificador permanece disponível na resposta mesmo com os registros desligados.
+
+Cada evento de falha do frontend contém `category`, `status`, `requestId` e `durationMs`. A duração mede os milissegundos desde o início da requisição nesse Worker até a detecção da falha. Os campos se limitam a esses quatro valores. Uma falha ao consultar a sessão pode manter o Início disponível em modo restrito com HTTP 200. Nesse caso, o cabeçalho da página permite localizar o erro da consulta.
 
 | Documentação da Cloudflare | O que consultar |
 | --- | --- |
@@ -46,9 +53,15 @@ As consultas retornam uma contagem agregada. O aviso pode trazer nome do monitor
 
 Rode `make test-operations` para conferir configuração, colisões e respostas da API com transporte simulado. `make test` acrescenta os contratos locais dos Workers e os fluxos de uso no navegador. O deploy não chama `make alerts`. O token de notificações e a URL do destinatário ficam fora dos bundles dos Workers.
 
+## Distinguir indisponibilidade de falha na jornada
+
+`ATLAS_PROBE_ORIGIN=https://estudos.example.org make probe-health` mede a resposta de `/api/health` pelo frontend. Cada GET tem prazo de cinco segundos. Quando o serviço está degradado, há falha de transporte ou a borda responde 502, 503 ou 504, a sonda repete a leitura uma vez após 750 ms. O resultado `recovered` conserva a falha inicial e a confirmação bem-sucedida. Falhas persistentes, redirecionamentos e respostas incompatíveis encerram a verificação com erro.
+
+No workflow **Disponibilidade do Atlas**, o artefato de cada execução guarda por 30 dias as amostras de prontidão e, quando a prontidão passa, o resultado da jornada. `health.json` registra horário UTC, duração por tentativa, HTTP, estado de D1/R2 e o identificador de requisição quando fornecido no formato UUID. Use esse identificador para localizar o evento nos Workers Logs. O arquivo `journey.json` registra também a duração do acesso, da abertura da aula, da persistência no caderno e da saída. Uma frequência horária pode deixar indisponibilidades curtas entre amostras.
+
 ## Conferir se um estudante consegue ler e anotar
 
-O endpoint de saúde verifica o acesso do backend ao D1 e a configuração do binding de mídia. Uma aula pode responder com HTTP 200 e ainda ter um leitor que falha ao abrir ou um botão que perdeu a capacidade de salvar. A sonda verifica esses dois comportamentos com o Chromium e funciona com os registros dos Workers desligados.
+O endpoint `GET /api/health` verifica se o D1 consegue ler a configuração básica criada pela migração e se o R2 responde a uma consulta de metadados. Ele responde com HTTP 200 quando ambos estão prontos e 503 quando algum deles falha. O acervo vazio pode estar pronto. A mídia informa `configured` quando a consulta funciona, `missing` quando falta o binding e `down` quando o armazenamento não responde à consulta. O endpoint não grava nem lista objetos. Uma aula pode responder com HTTP 200 e ainda ter um leitor que falha ao abrir ou um botão que perdeu a capacidade de salvar. A sonda verifica esses dois comportamentos com o Chromium e funciona com os registros dos Workers desligados.
 
 Para conferir uma instalação com pelo menos uma aula publicada, execute a partir da raiz. Substitua a origem pelo endereço do seu Atlas, sem caminho, consulta nem credenciais.
 

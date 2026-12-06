@@ -9,13 +9,24 @@ pub(crate) struct Incident<'a> {
     status: u16,
     #[serde(skip_serializing_if = "Option::is_none")]
     request_id: Option<&'a RequestId>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    dependency: Option<Dependency>,
 }
 
 #[derive(Serialize)]
 #[serde(rename_all = "lowercase")]
 enum Category {
     Api,
+    Health,
     Maintenance,
+}
+
+#[derive(Clone, Copy, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) enum Dependency {
+    Database,
+    Storage,
+    DatabaseAndStorage,
 }
 
 impl<'a> Incident<'a> {
@@ -24,7 +35,17 @@ impl<'a> Incident<'a> {
             category: Category::Api,
             status,
             request_id: Some(id),
+            dependency: None,
         })
+    }
+
+    pub(crate) fn health(dependency: Dependency, id: &'a RequestId) -> Self {
+        Self {
+            category: Category::Health,
+            status: 503,
+            request_id: Some(id),
+            dependency: Some(dependency),
+        }
     }
 
     pub(crate) fn maintenance() -> Self {
@@ -32,6 +53,7 @@ impl<'a> Incident<'a> {
             category: Category::Maintenance,
             status: 500,
             request_id: None,
+            dependency: None,
         }
     }
 

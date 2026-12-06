@@ -8,12 +8,16 @@ import { readerPath } from "~/features/notebook/worker/policy";
 import { isSectionPage } from "~/ui/header/links";
 import { Preload } from "./preload";
 
-export function documentResponse(page: Snapshot, method: string) {
+export function documentResponse(page: Snapshot, method: string, requestId?: string) {
   const markup = method === "HEAD" ? null : renderToString(<Document page={page} />);
   const body = markup === null ? null : `<!doctype html>${markup}`;
 
   const headers = new Headers(documentHeaders);
   headers.set("vary", "Cookie");
+
+  if (requestId) {
+    headers.set("x-request-id", requestId);
+  }
 
   if (page.student?.id || page.student?.restricted) {
     headers.set("cache-control", "private, no-store");

@@ -8,11 +8,15 @@ test("a sonda confirma leitura e reabertura da anotação no Worker local", asyn
   baseURL,
   viewport,
 }) => {
-  expect(await probe(browser, baseURL ?? "", viewport)).toEqual({
+  const result = await probe(browser, baseURL ?? "", viewport);
+  expect(result).toMatchObject({
     status: "ok",
     lesson: "ok",
     notebook: "ok",
   });
+  for (const stage of ["access", "lesson", "notebook", "logout"] as const) {
+    expect(result.durationMs[stage]).toBeGreaterThanOrEqual(0);
+  }
 });
 
 test("a sonda distingue falha ao abrir a aula de falha ao reabrir o caderno", async ({
@@ -40,13 +44,13 @@ test("a sonda distingue falha ao abrir a aula de falha ao reabrir o caderno", as
   });
 
   try {
-    expect(await probe(browser, server.url.origin, viewport)).toEqual({
+    expect(await probe(browser, server.url.origin, viewport)).toMatchObject({
       status: "failed",
       lesson: "failed",
       notebook: "skipped",
     });
     unavailable = "/caderno";
-    expect(await probe(browser, server.url.origin, viewport)).toEqual({
+    expect(await probe(browser, server.url.origin, viewport)).toMatchObject({
       status: "failed",
       lesson: "ok",
       notebook: "failed",

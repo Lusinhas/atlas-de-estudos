@@ -27,7 +27,7 @@ pub(super) fn register(doc: &mut Contract) {
                         },
                         "storage": {
                             "type": "string",
-                            "enum": ["configured", "missing"]
+                            "enum": ["configured", "missing", "down"]
                         }
                     })
                 )

@@ -2,7 +2,7 @@ use std::sync::Arc;
 
 use worker::{Env, event, web_sys};
 
-use crate::platform::monitoring::{Incident, RequestId};
+use crate::platform::monitoring::{Dependency, Incident, RequestId};
 
 #[event(fetch)]
 async fn fetch(
@@ -11,11 +11,16 @@ async fn fetch(
     context: worker::Context,
 ) -> worker::Result<web_sys::Response> {
     let id = RequestId::generate();
-    let response = dispatch(request, env.clone(), id.clone(), context)
+    let (response, dependency) = dispatch(request, env.clone(), id.clone(), context)
         .await
-        .unwrap_or_else(|_| unavailable(&id));
+        .unwrap_or_else(|_| (unavailable(&id), None));
 
-    if let Some(incident) = Incident::api(response.status(), &id) {
+    let incident = match dependency {
+        Some(dependency) => Some(Incident::health(dependency, &id)),
+        None => Incident::api(response.status(), &id),
+    };
+
+    if let Some(incident) = incident {
         incident.emit(&env);
     }
 
@@ -27,7 +32,7 @@ async fn dispatch(
     env: Env,
     id: RequestId,
     context: worker::Context,
-) -> worker::Result<web_sys::Response> {
+) -> worker::Result<(web_sys::Response, Option<Dependency>)> {
     let mut request = worker::request_from_wasm(request)?;
     request.extensions_mut().insert(id);
     request.extensions_mut().insert(Arc::new(context));
@@ -35,7 +40,9 @@ async fn dispatch(
     let service = super::routing::service(env);
     let response = tower::ServiceExt::oneshot(service, request).await?;
 
-    worker::response_to_wasm(response)
+    let dependency = response.extensions().get::<Dependency>().copied();
+
+    Ok((worker::response_to_wasm(response)?, dependency))
 }
 
 fn unavailable(id: &RequestId) -> web_sys::Response {

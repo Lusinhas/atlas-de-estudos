@@ -454,6 +454,11 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [material.ts](../../tests/suites/platform/fixtures/material.ts) — Prepara atividades de leitura, treino e redação no D1 local e grava no R2 a figura usada nos testes.
       - [recovery.ts](../../tests/suites/platform/fixtures/recovery.ts) — Prepara hashes de códigos descartáveis, com expirações distintas, e uma segunda credencial sintética para testar recuperação e MFA.
       - [students.ts](../../tests/suites/platform/fixtures/students.ts) — Prepara estudantes, sessões e confirmações descartáveis no D1 temporário dos contratos de acesso.
+    - **health/**
+
+      - [index.ts](../../tests/suites/platform/health/index.ts) — Lê a prontidão e confere status, cache privado, identificador da requisição e o formato público.
+      - [readiness.spec.ts](../../tests/suites/platform/health/readiness.spec.ts) — Usa Workers locais para conferir prontidão com acervo vazio, configuração D1 removida e ausência de R2.
+
     - **hosting/**
 
       - [browser.ts](../../tests/suites/platform/hosting/browser.ts) — Inicia os Workers do Playwright, sinaliza prontidão depois de aplicar as migrações e preparar o acervo e encerra os serviços ao receber um sinal.
@@ -471,6 +476,12 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
     - **probe/**
 
       - [index.ts](../../tests/suites/platform/probe/index.ts) — Valida a origem, lê a configuração opcional de autenticação e traduz o resultado da sonda em um código de saída e JSON sem dados da sessão.
+      - **availability/**
+
+        - [index.ts](../../tests/suites/platform/probe/availability/index.ts) — Mede a prontidão com confirmação limitada de falhas transitórias.
+        - [check.ts](../../tests/suites/platform/probe/availability/check.ts) — Verifica HTTP e dependências e registra duração e identificador de servidor.
+        - [check.test.ts](../../tests/suites/platform/probe/availability/check.test.ts) — Exercita degradação, recuperação, timeout e respostas inválidas.
+
       - **checks/**
 
         - [identity.spec.ts](../../tests/suites/platform/probe/checks/identity.spec.ts) — Verifica as requisições permitidas no modo restrito, a rejeição de contas da equipe e de segundo fator e o encerramento da sessão temporária.

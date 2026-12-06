@@ -23,13 +23,29 @@ jobs:
         with:
           persist-credentials: false
       - uses: ./.github/actions/bun
-      - name: Preparar o Chromium
+      - run: bun run --bun bun install --cwd tests --frozen-lockfile
+      - name: Medir D1 e R2 pelo domínio público
+        id: readiness
+        shell: bash
+        env:
+          ATLAS_PROBE_ORIGIN: ${{ vars.ATLAS_PROBE_ORIGIN }}
         run: |
-          bun run --bun bun install --cwd tests --frozen-lockfile
-          bun run --cwd tests chromium --with-deps --only-shell
+          mkdir -p "$RUNNER_TEMP/atlas-monitor"
+          bun tests/suites/platform/probe/availability/index.ts | tee "$RUNNER_TEMP/atlas-monitor/health.json"
+      - name: Preparar o Chromium
+        run: bun run --cwd tests chromium --with-deps --only-shell
       - name: Conferir a jornada no site configurado
         env:
           ATLAS_PROBE_ORIGIN: ${{ vars.ATLAS_PROBE_ORIGIN }}
           ATLAS_PROBE_EMAIL: ${{ secrets.ATLAS_PROBE_EMAIL }}
           ATLAS_PROBE_PASSWORD: ${{ secrets.ATLAS_PROBE_PASSWORD }}
-        run: make probe
+        shell: bash
+        run: bun tests/suites/platform/probe/index.ts | tee "$RUNNER_TEMP/atlas-monitor/journey.json"
+      - name: Preservar as medições desta execução
+        if: ${{ !cancelled() && steps.readiness.outcome != 'skipped' }}
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: disponibilidade-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/atlas-monitor/
+          if-no-files-found: error
+          retention-days: 30

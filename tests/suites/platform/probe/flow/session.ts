@@ -13,10 +13,11 @@ export interface Report {
   status: "disabled" | "configuration" | "restricted" | "ok" | "failed";
   lesson: Check;
   notebook: Check;
+  durationMs: Partial<Record<"access" | "lesson" | "notebook" | "logout", number>>;
 }
 
 export function report(status: Report["status"]): Report {
-  return { status, lesson: "skipped", notebook: "skipped" };
+  return { status, lesson: "skipped", notebook: "skipped", durationMs: {} };
 }
 
 export async function probe(
@@ -27,6 +28,17 @@ export async function probe(
 ): Promise<Report> {
   const access = new PublicAccess(origin(address));
   const result = report("failed");
+  const measure = async <T>(
+    stage: keyof Report["durationMs"],
+    check: () => Promise<T>,
+  ) => {
+    const start = performance.now();
+    try {
+      return await check();
+    } finally {
+      result.durationMs[stage] = Math.round(performance.now() - start);
+    }
+  };
   const context = await browser.newContext({
     acceptDownloads: false,
     serviceWorkers: "block",
@@ -43,9 +55,10 @@ export async function probe(
   const deadline = setTimeout(() => void stop(), 45_000);
 
   try {
-    const state = await identity.start(credentials);
+    const state = await measure("access", () => identity.start(credentials));
     if (state !== "ready") {
-      return report(state);
+      result.status = state;
+      return result;
     }
 
     context.setDefaultTimeout(7_000);
@@ -57,10 +70,10 @@ export async function probe(
     const page = await context.newPage();
 
     result.lesson = "failed";
-    const path = await openLesson(page, access);
+    const path = await measure("lesson", () => openLesson(page, access));
     result.lesson = "ok";
     result.notebook = "failed";
-    await notebook(page, access, path);
+    await measure("notebook", () => notebook(page, access, path));
     result.notebook = "ok";
     result.status = "ok";
   } catch {
@@ -68,7 +81,7 @@ export async function probe(
   } finally {
     clearTimeout(deadline);
     await stop();
-    await identity.close().catch(() => {
+    await measure("logout", () => identity.close()).catch(() => {
       result.status = "failed";
     });
   }

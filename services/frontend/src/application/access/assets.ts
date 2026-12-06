@@ -7,6 +7,7 @@ export async function protectedAsset(
   runtime: WorkerRuntime,
   serve: (restricted: boolean) => Response | Promise<Response>,
 ) {
+  let stage: "ssr_data" | "ssr_render" = "ssr_data";
   try {
     const url = new URL(request.url);
     const { redirect, student } = await authorize(url, pageApi(request, runtime));
@@ -26,6 +27,7 @@ export async function protectedAsset(
       return privateRedirect(redirect);
     }
 
+    stage = "ssr_render";
     const original = await serve(restricted);
     const response = new Response(original.body, original);
     response.headers.set("vary", "Cookie");
@@ -33,6 +35,7 @@ export async function protectedAsset(
 
     return response;
   } catch {
-    return unavailable(request.method, "text");
+    const requestId = runtime.requestId ?? runtime.failure(stage, 503);
+    return unavailable(request.method, "text", requestId);
   }
 }

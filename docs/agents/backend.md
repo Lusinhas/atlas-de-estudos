@@ -295,7 +295,8 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [secret.rs](../../services/backend/src/features/factors/totp/secret.rs) — Cifra os segredos TOTP com AES-GCM e os vincula à conta antes de persistir.
     - `library/`
       - [catalog.rs](../../services/backend/src/features/library/catalog.rs) — Agrupa as questões por banca, ano, área ou assunto, com contagens intermediárias por prova ou assunto.
-      - [discovery.rs](../../services/backend/src/features/library/discovery.rs) — Atende saúde do Worker, busca multirrecurso e consulta de dados para o painel público.
+      - [discovery.rs](../../services/backend/src/features/library/discovery.rs) — Atende busca multirrecurso e consulta de dados para o painel público.
+      - [health.rs](../../services/backend/src/features/library/health.rs) — Verifica a configuração básica do D1 e consulta metadados do R2. Marca a dependência indisponível para os logs opcionais.
       - [mod.rs](../../services/backend/src/features/library/mod.rs) — Registra saúde, descoberta, busca, totais do catálogo e instituições.
     - `media/`
       - [assets.rs](../../services/backend/src/features/media/assets.rs) — Agrupa mídias citadas pelos documentos e devolve uma projeção pública sem caminhos físicos ou de importação.

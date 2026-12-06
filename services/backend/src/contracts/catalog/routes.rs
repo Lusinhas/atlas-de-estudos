@@ -13,6 +13,9 @@ pub(super) fn register(doc: &mut Contract) {
         vec![],
         &[],
     );
+    health["description"] = json!(
+        "Consulta a configuração mínima do banco e testa uma leitura de metadados de mídia."
+    );
     health["responses"]["503"] = health["responses"]["200"].clone();
     health["responses"]["503"]["description"] =
         json!("Um componente do serviço está indisponível.");

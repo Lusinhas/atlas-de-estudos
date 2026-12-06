@@ -42,6 +42,10 @@ O contrato OpenAPI do acervo está em `/api/openapi.json` e pode ser consultado 
 
 - [Referência da API](docs/guides/api.md)
 
+`GET /api/health` verifica a configuração mínima do banco e tenta consultar metadados no armazenamento de mídia. O acervo vazio pode estar pronto. A rota responde sem autenticação e sem cache, com `200` para `ok` ou `503` para `degraded`. A resposta informa somente estados genéricos dos componentes.
+
+Com o monitoramento habilitado, o Worker do frontend registra categoria, status, identificador de requisição e duração até a falha. A resposta inclui o identificador gerado pelo serviço que detectou o erro. Os eventos de prontidão da API identificam a dependência indisponível. Esses eventos omitem URLs, termos de busca, credenciais e conteúdo das contas.
+
 As listagens paginadas devolvem `items`, `page`, `pageSize` e `total`. Cada recurso tem filtros próprios. As consultas públicas de catálogo que usam a paginação comum aceitam `page` de 1 a 10.000 e `pageSize` de 1 a 100, com padrão de 24 itens. A API identifica a requisição pelo cabeçalho `X-Request-Id`. As respostas de erro em JSON trazem `error.code`, `error.message` e `error.requestId`.
 
 | Operação | Contrato |

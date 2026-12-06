@@ -13,6 +13,7 @@ export function request(path: string, method = "GET") {
     headers: {
       cookie: `atlas_admin_session=${marker}`,
       referer: `https://x/${marker}`,
+      "x-request-id": marker,
     },
     body: method === "POST" ? marker : undefined,
   });

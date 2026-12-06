@@ -28,6 +28,7 @@ WHERE accountTag = '${site.account}'
   AND scriptName IN ('${site.frontend}', '${site.backend}')
   AND (
     attributes['category'] = 'api' OR attributes['category'] = 'maintenance'
+    OR attributes['category'] = 'health'
     OR attributes['category'] = 'api_binding' OR attributes['category'] = 'asset_binding'
     OR attributes['category'] = 'ssr_data' OR attributes['category'] = 'ssr_render'
   )

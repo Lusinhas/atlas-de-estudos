@@ -86,6 +86,12 @@ export async function load(request: Request, runtime: WorkerRuntime) {
       }
     }
   } catch (error) {
+    const code = Number((error as { status?: number })?.status);
+    const httpError = Number.isInteger(code) && code >= 400 && code < 600;
+    if (!httpError) {
+      runtime.failure("ssr_data", 503);
+    }
+
     if (!state.student && url.pathname === "/" && !accountEntry(url)) {
       state.student = { restricted: true, editorial: false };
       state.data = { accessRequired: true };
@@ -93,14 +99,7 @@ export async function load(request: Request, runtime: WorkerRuntime) {
       return state;
     }
 
-    const code = Number((error as { status?: number })?.status);
-
-    if (Number.isInteger(code) && code >= 400 && code < 600) {
-      state.status = code;
-    } else {
-      state.status = 503;
-      runtime.failure("ssr_data", state.status);
-    }
+    state.status = httpError ? code : 503;
   }
 
   state.title ||= pageTitle(url, state.status, state.data);

@@ -54,17 +54,17 @@ async function documentRequest(request: Request, url: URL, runtime: WorkerRuntim
 
     return result instanceof Response
       ? result
-      : documentResponse(result, request.method);
+      : documentResponse(result, request.method, runtime.requestId);
   } catch {
-    runtime.failure("ssr_render", 503);
+    const requestId = runtime.failure("ssr_render", 503);
 
     try {
       const title = pageTitle(url, 503);
       const page = { url: url.href, status: 503, title, data: null };
 
-      return documentResponse(page, request.method);
+      return documentResponse(page, request.method, requestId);
     } catch {
-      return unavailable(request.method, "html");
+      return unavailable(request.method, "html", requestId);
     }
   }
 }

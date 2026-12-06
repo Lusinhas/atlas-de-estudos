@@ -20,16 +20,19 @@ export const documentHeaders = {
   ].join("; "),
 };
 
-export function unavailable(method: string, format: "json" | "html" | "text") {
+export function unavailable(
+  method: string,
+  format: "json" | "html" | "text",
+  requestId: string,
+) {
   const status = 503;
   const message = "Serviço temporariamente indisponível.";
   const headers = new Headers(documentHeaders);
+  headers.set("x-request-id", requestId);
   let body = message;
 
   if (format === "json") {
-    const requestId = crypto.randomUUID();
     headers.set("content-type", "application/json; charset=utf-8");
-    headers.set("x-request-id", requestId);
     body = JSON.stringify({ error: { code: "unavailable", message, requestId } });
   } else if (format === "html") {
     body = `<!doctype html><html lang="pt-BR"><title>${message}</title><p>${message}</p></html>`;

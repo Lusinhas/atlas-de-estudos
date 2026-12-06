@@ -156,6 +156,11 @@ parity-interactions: ## Explorar páginas e estados com orçamento e relatório 
 
 parity-full: parity-interactions
 
+probe-health: ## Medir a prontidão do D1 e do R2 pelo domínio do Atlas.
+	$(BUN) tests/suites/platform/probe/availability/index.ts
+
+.PHONY: probe-health
+
 probe: ## Conferir uma aula e o caderno em um navegador temporário.
 	$(BUN) tests/suites/platform/probe/index.ts
 

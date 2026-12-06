@@ -1,4 +1,4 @@
-use super::{Incident, RequestId, incident::enabled};
+use super::{Dependency, Incident, RequestId, incident::enabled};
 use serde_json::{json, to_value};
 
 #[test]
@@ -47,4 +47,25 @@ fn monitoring_requires_an_explicit_opt_in() {
     }
 
     assert!(enabled(Some("1")));
+}
+
+#[test]
+fn health_errors_name_only_the_dependency_that_failed() {
+    let id = RequestId("5e3f7062-8f76-4ed3-babc-72cec31de061".into());
+
+    for (dependency, name) in [
+        (Dependency::Database, "database"),
+        (Dependency::Storage, "storage"),
+        (Dependency::DatabaseAndStorage, "databaseAndStorage"),
+    ] {
+        assert_eq!(
+            to_value(Incident::health(dependency, &id)).unwrap(),
+            json!({
+                "category": "health",
+                "status": 503,
+                "requestId": id.as_str(),
+                "dependency": name
+            })
+        );
+    }
 }

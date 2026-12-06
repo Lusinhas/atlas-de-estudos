@@ -13,27 +13,57 @@ export interface Environment {
 type Failure = "api_binding" | "asset_binding" | "ssr_data" | "ssr_render";
 
 export class WorkerRuntime {
-  constructor(private readonly env: Environment) {}
+  private readonly started?: number;
+  private incidentId?: string;
+  private backendId?: string;
+
+  constructor(private readonly env: Environment) {
+    if (env.ATLAS_MONITORING === "1") {
+      this.started = performance.now();
+    }
+  }
+
+  get requestId() {
+    return this.incidentId ?? this.backendId;
+  }
 
   async forward(binding: "API" | "ASSETS", request: Request) {
     try {
+      if (request.headers.has("x-request-id")) {
+        const headers = new Headers(request.headers);
+        headers.delete("x-request-id");
+        request = new Request(request, { headers });
+      }
+
       const response = await this.env[binding].fetch(request);
 
-      if (binding === "ASSETS" && response.status >= 500) {
-        this.failure("asset_binding", response.status);
+      if (response.status >= 500) {
+        if (binding === "ASSETS") {
+          const outgoing = new Response(response.body, response);
+          outgoing.headers.set(
+            "x-request-id",
+            this.failure("asset_binding", response.status),
+          );
+          return outgoing;
+        }
+
+        this.backendId ??= response.headers.get("x-request-id") ?? undefined;
       }
 
       return response;
     } catch {
-      this.failure(binding === "API" ? "api_binding" : "asset_binding", 503);
-
-      return unavailable(request.method, binding === "API" ? "json" : "text");
+      const id = this.failure(binding === "API" ? "api_binding" : "asset_binding", 503);
+      return unavailable(request.method, binding === "API" ? "json" : "text", id);
     }
   }
 
   failure(category: Failure, status: number) {
-    if (this.env.ATLAS_MONITORING === "1") {
-      console.error({ category, status });
+    this.incidentId ??= crypto.randomUUID();
+    if (this.started !== undefined) {
+      const durationMs = Math.round(performance.now() - this.started);
+      console.error({ category, status, requestId: this.incidentId, durationMs });
     }
+
+    return this.incidentId;
   }
 }

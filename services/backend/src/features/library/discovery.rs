@@ -1,8 +1,6 @@
 use axum::{
     Json,
     extract::{RawQuery, State},
-    http::StatusCode,
-    response::IntoResponse,
 };
 use serde_json::json;
 use worker::{Env, send};
@@ -20,35 +18,6 @@ use crate::{
 
 fn now() -> String {
     worker::js_sys::Date::new_0().to_iso_string().into()
-}
-
-#[send]
-pub async fn health(State(env): State<Env>) -> axum::response::Response {
-    let database = match Store::open(&env) {
-        Ok(db) => db.one("SELECT 1 ready", &[]).await.is_ok(),
-        Err(_) => false,
-    };
-    let storage = env.bucket("MEDIA").is_ok();
-    let ok = database && storage;
-    let status = if ok {
-        StatusCode::OK
-    } else {
-        StatusCode::SERVICE_UNAVAILABLE
-    };
-
-    (
-        status,
-        Json(json!({
-            "status": if ok { "ok" } else { "degraded" },
-            "version": "1",
-            "time": now(),
-            "services": {
-                "database": if database { "up" } else { "down" },
-                "storage": if storage { "configured" } else { "missing" }
-            }
-        })),
-    )
-        .into_response()
 }
 
 #[send]
