@@ -16,7 +16,7 @@ Os avisos transitórios das ações aparecem no canto superior direito. A entrad
 - Os treinos apresentam etapas e atividades de acordo com o catálogo publicado. A oficina de redação reúne propostas, modelos, repertórios e materiais para praticar.
 - O caderno guarda anotações e registros de estudo no navegador. A tela de revisões oferece atividades a partir dos registros do estudante. A biblioteca offline permite preparar conjuntos antes de perder a conexão e abrir o material baixado no leitor independente.
 - A sincronização usa um cofre vinculado à frase do estudante. A interface permite conectar ou remover aparelhos e excluir o cofre. A sincronização envia registros cifrados e recebe os registros alterados por páginas.
-- Na página inicial, a seção “Sobre o Atlas” oferece o catálogo de créditos das ilustrações e as licenças das fontes.
+- Na página inicial, a seção “Sobre o Atlas” reúne os créditos em uma pergunta das dúvidas frequentes. A resposta identifica as ilustrações e as fontes e dá acesso às obras e às licenças.
 
 ## Contas de estudantes
 
