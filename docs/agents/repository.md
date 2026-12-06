@@ -18,7 +18,7 @@ O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute
       - [action.yml](../../.github/actions/site/action.yml) — Recupera o artefato dos Workers, instala as dependências Bun necessárias para testes ou publicação e prepara as ilustrações verificadas no runner.
   - **workflows/**
     - [monitor.yml](../../.github/workflows/monitor.yml) — Quando a instalação habilita a sonda, abre uma aula e verifica a gravação local do caderno em navegador temporário, com conta de teste opcional para acervo restrito.
-    - [verify.yml](../../.github/workflows/verify.yml) — Coordena lint, compilação, testes de contratos, Playwright, comparação pública e simulação de publicação. Une os resultados antes de aprovar o pacote.
+    - [verify.yml](../../.github/workflows/verify.yml) — Coordena lint, compilação, testes de contratos, Playwright e simulação de publicação. Une os resultados antes de aprovar o pacote.
     - [deploy.yml](../../.github/workflows/deploy.yml) — Em um push na branch principal, verifica o commit, confere se ele ainda é a ponta da branch e publica os pacotes aprovados com os destinos do ambiente de produção.
 
 ## Ferramentas em Bun

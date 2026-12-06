@@ -1,1 +1,0 @@
-export { PublicCatalog } from "./catalog";

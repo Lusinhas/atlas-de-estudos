@@ -1,7 +1,10 @@
 import { availableParallelism } from "node:os";
 import { defineConfig } from "@playwright/test";
-import { chromiumOptions } from "./suites/appearance/visual/capture/browser";
-import { fixtureReady, localOrigin } from "./suites/platform/hosting/local";
+import {
+  chromiumOptions,
+  fixtureReady,
+  localOrigin,
+} from "./suites/platform/hosting/local";
 
 const port = Bun.env.ATLAS_TEST_PORT || "8791";
 const baseURL = localOrigin(Bun.env.ATLAS_TEST_URL || `http://127.0.0.1:${port}`);
@@ -11,7 +14,7 @@ export default defineConfig({
   globalSetup: "./suites/platform/database/index.ts",
   testMatch: "**/*.spec.ts",
   forbidOnly: Boolean(Bun.env.CI),
-  snapshotPathTemplate: "{testDir}/appearance/snapshots/{projectName}/{arg}{ext}",
+  snapshotPathTemplate: "{testDir}/{testFileDir}/snapshots/{projectName}/{arg}{ext}",
   updateSnapshots: "none",
   fullyParallel: true,
   workers: Math.min(4, availableParallelism()),

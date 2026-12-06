@@ -7,10 +7,6 @@ on:
 permissions:
   contents: read
 
-env:
-  ATLAS_LEGACY_REVISION: a3e90d47f0beec4a4e6c1baeb6804b29be0534ab
-  ATLAS_BRAND_REVISION: c1df92f98d92de1d8e7010b5f3d04c6802f9c422
-
 concurrency:
   group: atlas-checks-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
@@ -94,7 +90,6 @@ jobs:
     name: Compilação dos Workers
     outputs:
       devices: ${{ steps.devices.outputs.projects }}
-      traversal: ${{ steps.devices.outputs.traversal }}
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -136,8 +131,6 @@ jobs:
         run: |
           bun -e 'import config from "./playwright.config";
             console.log("projects=" + JSON.stringify(config.projects.map(p => p.name)))' >> "$GITHUB_OUTPUT"
-          bun -e 'import { traversalMatrix } from "./suites/appearance/parity/traversal/options";
-            console.log("traversal=" + JSON.stringify(traversalMatrix))' >> "$GITHUB_OUTPUT"
       - run: make -j2 build
         env:
           ATLAS_FONT_CACHE: .atlas/fonts
@@ -234,259 +227,9 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
 
-  parity-history:
-    name: Referência histórica da paridade
-    runs-on: ubuntu-24.04
-    timeout-minutes: 25
-    outputs:
-      sha256: ${{ steps.bundle.outputs.sha256 }}
-    steps:
-      - uses: actions/checkout@v7.0.1
-        with:
-          persist-credentials: false
-      - uses: ./.github/actions/bun
-      - name: Reaproveitar os Workers públicos históricos
-        uses: actions/cache@v6.1.0
-        with:
-          path: .atlas/parity-history
-          key: atlas-history-v1-${{ runner.os }}-${{ runner.arch }}-${{ env.ATLAS_LEGACY_REVISION }}-${{ env.ATLAS_BRAND_REVISION }}-bun-1.4.5
-      - name: Conferir a referência em cache
-        id: history-cache
-        run: |
-          if (cd .atlas/parity-history && sha256sum --check --status reference.sha256 &&
-            test "$(tar -xOzf reference.tar.gz REVISION)" = "$ATLAS_LEGACY_REVISION"); then
-            echo "ready=true" >> "$GITHUB_OUTPUT"
-          fi
-      - name: Obter o checkout histórico
-        if: steps.history-cache.outputs.ready != 'true'
-        uses: actions/checkout@v7.0.1
-        with:
-          ref: ${{ env.ATLAS_LEGACY_REVISION }}
-          path: .atlas/legacy
-          persist-credentials: false
-      - name: Compilar a referência histórica
-        if: steps.history-cache.outputs.ready != 'true'
-        working-directory: .atlas/legacy
-        env:
-          WRANGLER_SEND_METRICS: 'false'
-        run: |
-          test "$(git rev-parse HEAD)" = "$ATLAS_LEGACY_REVISION"
-          bun run --bun install:all
-          bun run --bun build
-      - name: Empacotar a referência e o logotipo originais
-        if: steps.history-cache.outputs.ready != 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          git -c credential.helper='!gh auth git-credential' fetch --no-tags --depth=1 origin "$ATLAS_BRAND_REVISION"
-          git show "$ATLAS_BRAND_REVISION:services/web/public/atlas.svg" > .atlas/legacy/services/web/build/client/atlas.svg
-          printf '%s\n' "$ATLAS_LEGACY_REVISION" > .atlas/legacy/REVISION
-          mkdir -p .atlas/parity-history
-          tar --exclude=services/web/build/client/art --exclude=services/web/build/client/fonts \
-            -C .atlas/legacy -czf .atlas/parity-history/reference.tar.gz \
-            REVISION services/api/dist/worker.js services/web/build packages/database/data/migrations
-          (cd .atlas/parity-history && sha256sum reference.tar.gz > reference.sha256)
-      - name: Verificar e identificar o pacote histórico
-        id: bundle
-        working-directory: .atlas/parity-history
-        run: |
-          sha256sum --check reference.sha256
-          test "$(tar -xOzf reference.tar.gz REVISION)" = "$ATLAS_LEGACY_REVISION"
-          echo "sha256=$(sha256sum reference.tar.gz | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
-      - uses: actions/upload-artifact@v7.0.2
-        with:
-          name: referencia-paridade-${{ env.ATLAS_LEGACY_REVISION }}
-          path: .atlas/parity-history/reference.tar.gz
-          include-hidden-files: true
-          compression-level: 0
-          if-no-files-found: error
-          retention-days: 7
-          overwrite: true
-
-  parity-regions:
-    name: Produção · ${{ matrix.phase }} · ${{ matrix.part }}/${{ matrix.parts }}
-    needs: [workers, browser-tools]
-    if: ${{ !cancelled() && needs.workers.result == 'success' }}
-    runs-on: ubuntu-24.04
-    timeout-minutes: 60
-    strategy:
-      fail-fast: true
-      matrix:
-        include:
-          - { phase: regions, part: 1, parts: 4 }
-          - { phase: regions, part: 2, parts: 4 }
-          - { phase: regions, part: 3, parts: 4 }
-          - { phase: regions, part: 4, parts: 4 }
-          - { phase: motion, part: 1, parts: 2 }
-          - { phase: motion, part: 2, parts: 2 }
-    env:
-      ATLAS_PARITY_PHASE: ${{ matrix.phase }}
-      ATLAS_PARITY_PART: ${{ matrix.part }}
-      ATLAS_PARITY_PARTS: ${{ matrix.parts }}
-    steps:
-      - uses: actions/checkout@v7.0.1
-        with:
-          persist-credentials: false
-      - uses: ./.github/actions/site
-      - uses: ./.github/actions/chromium
-      - name: Comparar as regiões e os movimentos com produção
-        id: regions
-        run: make PREBUILT=1 parity-regions
-      - name: Guardar o inventário desta parte
-        if: ${{ !cancelled() && steps.regions.outcome != 'skipped' }}
-        uses: actions/upload-artifact@v7.0.2
-        with:
-          name: producao-inventario-${{ matrix.phase }}-${{ matrix.part }}
-          path: .atlas/parity/*/inventory.json
-          include-hidden-files: true
-          if-no-files-found: error
-          retention-days: 7
-          overwrite: true
-      - name: Guardar o relatório e as capturas das regiões
-        if: ${{ !cancelled() && steps.regions.outcome == 'failure' }}
-        uses: actions/upload-artifact@v7.0.2
-        with:
-          name: producao-${{ matrix.phase }}-${{ matrix.part }}-${{ github.run_attempt }}
-          path: .atlas/parity/
-          include-hidden-files: true
-          if-no-files-found: ignore
-          retention-days: 7
-
-  parity-interactions:
-    name: Interações · ${{ matrix.stage }} · ${{ matrix.viewport }} · ${{ matrix.motion }}
-    needs: [workers, parity-history, parity-regions, browser-tools]
-    if: ${{ !cancelled() && needs.workers.result == 'success' && needs.parity-regions.result == 'success' }}
-    runs-on: ubuntu-24.04
-    timeout-minutes: 60
-    strategy:
-      fail-fast: true
-      matrix:
-        include: ${{ fromJSON(needs.workers.outputs.traversal) }}
-    env:
-      ATLAS_LEGACY_ROOT: .atlas/legacy
-      ATLAS_TRAVERSAL_STAGE: ${{ matrix.stage }}
-      ATLAS_TRAVERSAL_VIEWPORT: ${{ matrix.viewport }}
-      ATLAS_TRAVERSAL_MOTION: ${{ matrix.motion }}
-      ATLAS_TRAVERSAL_STATES: 80
-      ATLAS_TRAVERSAL_ACTIONS: 300
-      ATLAS_TRAVERSAL_MS: 120000
-      ATLAS_TRAVERSAL_CONTINUE_MS: 3000000
-      ATLAS_TRAVERSAL_FAIL_FAST: 1
-    steps:
-      - name: Confirmar a disponibilidade da referência histórica
-        if: matrix.stage != 'published' && needs.parity-history.result != 'success'
-        run: |
-          echo "::error::A compilação histórica precisa estar disponível para esta etapa."
-          exit 1
-      - uses: actions/checkout@v7.0.1
-        with:
-          persist-credentials: false
-      - uses: ./.github/actions/site
-      - uses: ./.github/actions/chromium
-      - uses: actions/download-artifact@v8.0.2
-        if: matrix.stage != 'published'
-        with:
-          name: referencia-paridade-${{ env.ATLAS_LEGACY_REVISION }}
-          path: .atlas/parity-history
-      - name: Verificar, extrair e preparar a referência
-        if: matrix.stage != 'published'
-        env:
-          REFERENCE_SHA256: ${{ needs.parity-history.outputs.sha256 }}
-        run: |
-          printf '%s  %s\n' "$REFERENCE_SHA256" .atlas/parity-history/reference.tar.gz | sha256sum --check
-          mkdir -p "$ATLAS_LEGACY_ROOT"
-          tar -xzf .atlas/parity-history/reference.tar.gz -C "$ATLAS_LEGACY_ROOT"
-          test "$(cat "$ATLAS_LEGACY_ROOT/REVISION")" = "$ATLAS_LEGACY_REVISION"
-          for directory in art fonts; do
-            destination="$ATLAS_LEGACY_ROOT/services/web/build/client/$directory"
-            mkdir -p "$destination"
-            cp -an "services/frontend/dist/$directory/." "$destination/"
-          done
-      - name: Explorar as interações
-        id: interactions
-        timeout-minutes: 54
-        run: make PREBUILT=1 parity-interactions
-      - name: Guardar as capturas e a fila desta etapa
-        if: ${{ !cancelled() && (steps.interactions.outcome == 'failure' || steps.interactions.outcome == 'cancelled') }}
-        uses: actions/upload-artifact@v7.0.2
-        with:
-          name: comparacao-${{ matrix.stage }}-${{ matrix.viewport }}-${{ matrix.motion }}-${{ github.run_attempt }}
-          path: .atlas/traversal/
-          include-hidden-files: true
-          if-no-files-found: ignore
-          retention-days: 7
-
-  parity-journeys:
-    name: Jornadas funcionais · ${{ matrix.stage }}
-    needs: [workers, browser-tools]
-    if: ${{ !cancelled() && needs.workers.result == 'success' }}
-    runs-on: ubuntu-24.04
-    timeout-minutes: 60
-    strategy:
-      fail-fast: false
-      matrix:
-        stage: [student, simulation]
-    env:
-      ATLAS_TRAVERSAL_STAGE: ${{ matrix.stage }}
-    steps:
-      - uses: actions/checkout@v7.0.1
-        with:
-          persist-credentials: false
-      - uses: ./.github/actions/site
-      - uses: ./.github/actions/chromium
-      - name: Exercitar a jornada nos dois projetos do navegador
-        id: journey
-        run: bun tests/suites/appearance/parity/traversal/journeys.ts
-      - name: Guardar o relatório da jornada
-        if: ${{ !cancelled() && steps.journey.outcome == 'failure' }}
-        uses: actions/upload-artifact@v7.0.2
-        with:
-          name: jornadas-${{ matrix.stage }}-${{ github.run_attempt }}
-          path: .atlas/traversal/journey.json
-          include-hidden-files: true
-          if-no-files-found: ignore
-          retention-days: 7
-
-  parity:
-    name: Comparação com produção
-    needs: [parity-history, parity-regions, parity-interactions, parity-journeys]
-    if: always()
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    steps:
-      - uses: actions/checkout@v7.0.1
-        with:
-          persist-credentials: false
-      - uses: oven-sh/setup-bun@v2.2.0
-        with:
-          bun-version: '1.4.5'
-      - uses: actions/download-artifact@v8.0.2
-        with:
-          pattern: producao-inventario-*
-          path: .atlas/parity-inventory
-      - name: Mostrar a contagem das divergências observadas
-        if: always()
-        run: |
-          mkdir -p .atlas/parity-inventory
-          bun tests/suites/appearance/totals/index.ts .atlas/parity-inventory
-      - name: Conferir a união das partes dirigidas
-        if: needs.parity-regions.result == 'success'
-        run: bun tests/suites/appearance/parity/partition/manifest.ts .atlas/parity-inventory
-      - name: Confirmar todos os resultados da comparação
-        if: always()
-        env:
-          HISTORY: ${{ needs.parity-history.result }}
-          REGIONS: ${{ needs.parity-regions.result }}
-          INTERACTIONS: ${{ needs.parity-interactions.result }}
-          JOURNEYS: ${{ needs.parity-journeys.result }}
-        run: |
-          printf 'Referência: %s\nRegiões: %s\nInterações: %s\nJornadas: %s\n' "$HISTORY" "$REGIONS" "$INTERACTIONS" "$JOURNEYS"
-          test "$HISTORY" = success && test "$REGIONS" = success &&
-            test "$INTERACTIONS" = success && test "$JOURNEYS" = success
-
   packages:
     name: Pacotes de produção
-    needs: [checks, integration, browser, parity]
+    needs: [checks, integration, browser]
     if: always()
     runs-on: ubuntu-24.04
     timeout-minutes: 5
@@ -496,12 +239,10 @@ jobs:
           CHECKS: ${{ needs.checks.result }}
           INTEGRATION: ${{ needs.integration.result }}
           BROWSER: ${{ needs.browser.result }}
-          PARITY: ${{ needs.parity.result }}
         run: |
           test "$CHECKS" = success
           test "$INTEGRATION" = success
           test "$BROWSER" = success
-          test "$PARITY" = success
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false

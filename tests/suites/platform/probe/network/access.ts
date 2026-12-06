@@ -1,7 +1,6 @@
 import { isIP } from "node:net";
 import type { Route } from "@playwright/test";
-import { asset } from "~/appearance/parity/session/assets";
-import { read } from "~/appearance/parity/session/read";
+import { asset, read } from "./resources";
 
 const segment = /^[a-z0-9][a-z0-9-]{0,160}$/;
 
@@ -73,7 +72,7 @@ export class PublicAccess {
 
     try {
       const cookie = kind === "document" || kind === "json" ? session : undefined;
-      await route.fulfill(await read(url, kind, () => false, signal, cookie));
+      await route.fulfill(await read(url, kind, signal, cookie));
     } catch {
       await route.abort("failed").catch(() => {});
     }

@@ -85,7 +85,7 @@ A mídia registrada no acervo fica disponível pela sua chave em `/api/assets/{k
 
 ## Verificação
 
-Os testes de sistema executam Workers com D1 e R2 locais e exercitam a interface em Chromium. Os resultados de comparação correspondem ao acervo, às páginas e às condições registradas pela execução.
+Os testes de sistema executam Workers com D1 e R2 locais e exercitam a interface em Chromium.
 
 - [Guia de verificação](docs/guides/verification.md)
 - [Arquitetura dos serviços e da persistência](ARCHITECTURE.md) — Fluxo entre serviços, persistência e organização dos módulos.

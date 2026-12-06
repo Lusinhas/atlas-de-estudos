@@ -1,5 +1,5 @@
 import { test as base } from "@playwright/test";
-import { chromiumOptions } from "~/appearance/visual/capture/browser";
+import { chromiumOptions } from "~/platform/hosting/local";
 import { type Certificate, certificate } from "./certificate";
 
 export { listener } from "./listener";

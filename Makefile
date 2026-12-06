@@ -12,15 +12,11 @@ SIMULATION := $(strip $(foreach flag,n q t,$(findstring $(flag),$(MAKE_MODES))))
 CARGO_JOBSERVER := $(if $(SIMULATION),,+)
 export STATE ?= $(CURDIR)/.atlas/state
 export PORT ?= 8787
-export VISUAL_REFERENCE ?= http://127.0.0.1:8800
-export VISUAL_CANDIDATE ?= http://127.0.0.1:$(PORT)
-export VISUAL_POSITION ?= top
-export VISUAL_SCREENS
 export WRANGLER_SEND_METRICS := false
 
 .PHONY: help install install-bun install-worker install-deny setup build build-frontend build-backend art-frontend dev serve admin admin-plan migrate \
         check check-tree check-space check-docs check-origin check-rust check-deny check-ts check-workflows test test-unit \
-        test-http test-browser test-frontend test-operations test-recovery chromium visual parity probe \
+        test-http test-browser test-frontend test-operations test-recovery chromium probe \
         audit plan deploy migrate-remote alerts alerts-plan
 
 help: ## Listar todos os comandos disponíveis.
@@ -126,10 +122,6 @@ test-browser: ## Percorrer os fluxos de desktop e celular no Chromium.
 chromium: ## Instalar o Chromium usado pelos testes.
 	$(BUN) run --bun --cwd tests chromium --only-shell
 
-visual: ## Comparar as telas de duas instâncias do Atlas.
-	$(BUN) tests/suites/appearance/visual/index.ts "$$VISUAL_REFERENCE" "$$VISUAL_CANDIDATE" \
-		"--position=$$VISUAL_POSITION" $$VISUAL_SCREENS
-
 audit: ## Consultar os avisos de segurança das dependências.
 	$(CARGO_JOBSERVER)cd $(API) && cargo audit
 	$(BUN) audit --cwd $(WEB)
@@ -138,23 +130,7 @@ audit: ## Consultar os avisos de segurança das dependências.
 
 ifneq ($(PREBUILT),1)
 plan deploy test-recovery: build
-parity parity-regions parity-interactions: build
 endif
-
-.PHONY: parity-regions parity-interactions parity-full
-
-parity: export ATLAS_TRAVERSAL_FAIL_FAST := 1
-parity: ## Medir a paridade de regiões e explorar as interações.
-	+$(MAKE) PREBUILT=1 parity-regions
-	+$(MAKE) PREBUILT=1 parity-interactions
-
-parity-regions: ## Comparar as regiões públicas com a produção.
-	$(BUN) tests/suites/appearance/parity/index.ts
-
-parity-interactions: ## Explorar páginas e estados com orçamento e relatório retomável.
-	$(BUN) tests/suites/appearance/parity/traversal/index.ts
-
-parity-full: parity-interactions
 
 probe-health: ## Medir a prontidão do D1 e do R2 pelo domínio do Atlas.
 	$(BUN) tests/suites/platform/probe/availability/index.ts

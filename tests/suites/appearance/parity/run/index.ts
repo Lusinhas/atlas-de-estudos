@@ -1,1 +1,0 @@
-export { inspectDevice } from "./device";

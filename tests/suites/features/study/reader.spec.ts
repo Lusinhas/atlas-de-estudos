@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { routes } from "~/appearance/rendering/routes";
+import { routes } from "~/features/rendering/routes";
 
 test("a conclusão da leitura e da verificação libera a aula rápida neste aparelho", async ({
   page,

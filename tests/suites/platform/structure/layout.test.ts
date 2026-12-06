@@ -24,19 +24,22 @@ function verify(paths: string[], needsIndex: boolean) {
   }
 }
 
-test("a paridade e seus arquivos de referência pertencem à árvore de suítes", () => {
+test("os testes e suas imagens locais pertencem à árvore de suítes", () => {
   expect(
     suiteDirectories([
       "tests/playwright.config.ts",
       "tests/bun.lock",
-      "tests/suites/appearance/parity/index.ts",
-      "tests/suites/appearance/snapshots/celular/inicio.png",
+      "tests/suites/features/exams/archive.spec.ts",
+      "tests/suites/features/exams/snapshots/celular/instituicoes-uma.png",
     ]),
   ).toEqual([]);
 
   expect(
-    suiteDirectories(["tests/parity/frame.ts", "tests/parity/captures/inicio.png"]),
-  ).toEqual(["Mova tests/parity/ para dentro de tests/suites/."]);
+    suiteDirectories([
+      "tests/exams/archive.spec.ts",
+      "tests/exams/snapshots/instituicoes-uma.png",
+    ]),
+  ).toEqual(["Mova tests/exams/ para dentro de tests/suites/."]);
 });
 
 test("as fontes operacionais ficam em scripts/src junto de seu domínio", () => {

@@ -4,7 +4,16 @@ export async function register(page: Page, email: string, password: string) {
   await page.getByRole("link", { name: "Criar conta", exact: true }).click();
   await page.getByLabel("E-mail", { exact: true }).fill(email);
   await page.getByLabel("Senha", { exact: true }).fill(password);
-  await page.getByRole("button", { name: "Criar conta", exact: true }).click();
+  const [response] = await Promise.all([
+    page.waitForResponse(
+      (res) =>
+        res.request().method() === "POST" &&
+        new URL(res.url()).pathname === "/api/student/register",
+    ),
+    page.getByRole("button", { name: "Criar conta", exact: true }).click(),
+  ]);
+  expect(response.status()).toBe(202);
+  expect(await response.json()).toEqual({ ok: true });
 }
 
 export async function enter(page: Page, email: string, password: string) {

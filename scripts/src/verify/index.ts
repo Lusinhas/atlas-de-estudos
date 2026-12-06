@@ -5,13 +5,7 @@ import { layout, scriptDirectories, suiteDirectories } from "./layout";
 import { inventory } from "./manual";
 import { separation } from "./spacing";
 
-const independentSuites = [
-  "features",
-  "appearance/rendering",
-  "appearance/parity/checks",
-  "platform/release",
-  "platform/structure",
-];
+const independentSuites = ["features", "platform/release", "platform/structure"];
 
 function testIndex(path: string) {
   const scope = relative("tests/suites", path);

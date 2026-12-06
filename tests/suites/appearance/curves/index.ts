@@ -1,1 +1,0 @@
-export { compareMotion } from "./comparison";

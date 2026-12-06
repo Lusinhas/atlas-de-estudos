@@ -60,11 +60,10 @@ O endereço do leitor conserva o modo por meio do parâmetro público `modo`. A 
 | Exercícios | Apresenta práticas e, quando presente, a aferição. A correção no servidor confere a versão, os IDs e as escolhas e devolve o resultado da atividade. | [Exercícios](../../services/frontend/src/features/reading/actions/exercises.tsx)<br>[Aferição no backend](../../services/backend/src/features/practice/assessments/) |
 | Aula rápida | Abre uma leitura resumida depois que a leitura foi marcada como concluída e a aferição foi aprovada neste aparelho. O progresso usado pelo controle fica no caderno. | [Aula rápida](../../services/frontend/src/features/reading/screen/quick.tsx)<br>[Estado de progresso](../../services/frontend/src/features/reading/actions/progress.ts) |
 
-Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da leitura rápida. A comparação de catálogo descobre aulas publicadas antes de validar o conteúdo das abas.
+Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da leitura rápida.
 
 - [Navegação Rust](../../services/backend/tests/catalog/navigation.rs)
 - [Jornada do leitor](../../tests/suites/features/study/reader.spec.ts)
-- [Amostragem de aulas](../../tests/suites/appearance/catalog/study/study.test.ts)
 
 ## Estratégias, treinos e treino surpresa
 
@@ -81,7 +80,7 @@ O treino surpresa usa itens publicados da disciplina. O navegador registra a ati
 - [Apresentação do desafio](../../services/frontend/src/features/training/challenge/)
 - [Restrição de download](../../services/frontend/src/features/offline/download/restriction.ts)
 
-Verificação direcionada. Confira a retomada, a pausa e o agrupamento por etapa com dados locais antes de comparar a aparência com um catálogo publicado.
+Verificação direcionada. Confira a retomada, a pausa e o agrupamento por etapa com o acervo local de teste.
 
 - [Estado de treino](../../services/frontend/tests/study/training/state.test.ts)
 - [Agrupamento curricular](../../services/backend/tests/catalog/stages.rs)
@@ -131,9 +130,8 @@ A biblioteca de redações reúne propostas, modelos e repertórios. Propostas v
 - [Atividade da oficina de redação](../../services/frontend/src/features/writing/activity/)
 - [Coleções no backend](../../services/backend/src/features/writing/works.rs)
 
-Verificação direcionada. A suíte de catálogo percorre propostas, textos e modelos publicados e os testes de fronteira verificam os filtros de escrita.
+Verificação direcionada. Confira os filtros de eixos, temas e anos e a leitura de propostas e redações com o acervo local.
 
-- [Descoberta das coleções](../../tests/suites/appearance/catalog/practice/practice.test.ts)
 - [Filtros de redação](../../services/backend/tests/catalog/boundaries.rs)
 
 ## Caderno, revisões e caderno de erros

@@ -31,14 +31,13 @@ Cada serviço tem seu manifesto e lockfile. No frontend, `application/` compõe 
 
 ## Organização dos testes de sistema
 
-A raiz de `tests/` reúne os manifestos e as configurações do Bun, Biome, TypeScript e Playwright. As suítes ficam em `tests/suites/`, agrupadas em três áreas.
+A raiz de `tests/` reúne os manifestos e as configurações do Bun, Biome, TypeScript e Playwright. As suítes de funcionalidades e de infraestrutura ficam em `tests/suites/`.
 
-A comparação com produção começa em [`tests/suites/appearance/parity/`](tests/suites/appearance/parity/). O comando `make check-tree` verifica que `suites/` é o único subdiretório versionado de `tests/`.
+O comando `make check-tree` verifica que `suites/` é o único subdiretório versionado de `tests/`.
 
 | Para trabalhar em… | Abra |
 | --- | --- |
 | Navegação, caderno, prática e estudo do ponto de vista do estudante | [Jornadas por funcionalidade](tests/suites/features/) |
-| Renderização, capturas de tela e comparação de regiões com a produção | [Verificação da aparência](tests/suites/appearance/) |
 | Servidores locais, dados temporários, publicação e regras de estrutura | [Infraestrutura de testes](tests/suites/platform/) |
 
 O limite é de três diretórios abaixo de `src/` nos serviços e de `tests/suites/` na suíte de sistema. A verificação de estrutura confere esse limite.

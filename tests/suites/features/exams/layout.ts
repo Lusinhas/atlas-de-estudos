@@ -1,9 +1,8 @@
-import { expect, type Locator, test } from "@playwright/test";
-import { PNG } from "pngjs";
-import { viewport } from "~/appearance/visual/capture/viewport";
+import { expect, type Locator } from "@playwright/test";
+import { viewport } from "~/features/rendering/viewport";
 
 export async function panelLayout(panel: Locator) {
-  const { overflow } = await viewport(panel.page(), { top: 0 });
+  const { overflow } = await viewport(panel.page(), 0);
   const measurements = await panel.evaluate((region) => {
     const bounds = region.getBoundingClientRect();
     const links = [...region.querySelectorAll("a, label")];
@@ -53,12 +52,13 @@ export async function compareBoardSnapshot(panel: Locator, name: string) {
     () => matchMedia("(prefers-reduced-motion: reduce)").matches,
   );
   await page.emulateMedia({ reducedMotion: "reduce" });
-  let bytes: Buffer;
   try {
     await page.evaluate(() => document.fonts.ready);
     await panel.scrollIntoViewIfNeeded();
     await page.mouse.move(0, 0);
-    bytes = await panel.screenshot({
+    await expect(panel).toHaveScreenshot(name, {
+      maxDiffPixels: 0,
+      threshold: 0,
       animations: "disabled",
       caret: "hide",
       scale: "css",
@@ -66,13 +66,4 @@ export async function compareBoardSnapshot(panel: Locator, name: string) {
   } finally {
     await page.emulateMedia({ reducedMotion: reduced ? "reduce" : "no-preference" });
   }
-
-  expect(bytes).toMatchSnapshot(name, { maxDiffPixels: 0, threshold: 0 });
-
-  const expected = PNG.sync.read(
-    Buffer.from(await Bun.file(test.info().snapshotPath(name)).arrayBuffer()),
-  );
-  const rendered = PNG.sync.read(bytes);
-  expect([rendered.width, rendered.height]).toEqual([expected.width, expected.height]);
-  expect(rendered.data.equals(expected.data), name).toBe(true);
 }
