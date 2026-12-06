@@ -16,12 +16,16 @@
   gap: 10.4px;
 }
 .pr-answer .pr-actions :is(.pr-button, label) {
+  --answer-shadow: #9aaed1;
+  --answer-depth: 3px;
+  --answer-press: cubic-bezier(0.2, 0.75, 0.2, 1);
   min-height: 44px;
   padding: 8px 11.2px;
   font:
     660 14.88px / 1.25 Inter,
     sans-serif;
   border-radius: 9px;
+  box-shadow: 0 var(--answer-depth) var(--answer-shadow);
 }
 .pr-answer .pr-actions label {
   position: relative;
@@ -32,7 +36,6 @@
   color: #405b8b;
   border: 1px solid #acbfdf;
   background: #f5f8ff;
-  box-shadow: 0 3px 0 #9aaed1;
   cursor: pointer;
 }
 .pr-answer .pr-actions label input {
@@ -49,9 +52,10 @@
   outline-offset: 1px;
 }
 .pr-answer .pr-actions label:has(input:checked) {
-  color: #26448f;
+  --answer-shadow: #617fb5;
+  color: #21458d;
   background: #dce8ff;
-  border-color: #647fb9;
+  border-color: #5877b7;
 }
 .pr-answer > [role="status"]:empty {
   display: none;
@@ -61,7 +65,63 @@
   border-color: #94a4be;
   box-shadow: 0 3px #a0aec7;
 }
+.pr-answer .pr-actions .pr-button:enabled {
+  --answer-shadow: #253c81;
+  border-color: #192d76;
+}
+@media (hover: hover) {
+  .pr-answer .pr-actions :is(.pr-button:enabled, label):hover {
+    --answer-depth: 4px;
+  }
+  .pr-answer .pr-actions .pr-button:enabled:hover {
+    background: #203eaf;
+  }
+  .pr-answer .pr-actions label:not(:has(input:checked)):hover {
+    background: #e9f0ff;
+    border-color: #718cc1;
+  }
+}
+.pr-answer
+  .pr-actions
+  :is(.pr-button:enabled, label):is(
+    :active,
+    [data-pressed],
+    :has(input[data-pressed])
+  ) {
+  --answer-depth: 1px;
+}
+@media (max-width: 360px) {
+  .pr-answer .pr-actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
+  .pr-answer .pr-actions :is(.pr-button:enabled, label) {
+    transition:
+      translate 145ms var(--answer-press),
+      box-shadow 145ms var(--answer-press),
+      background-color 145ms,
+      border-color 145ms,
+      color 145ms;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .pr-answer .pr-actions .pr-button:enabled:hover {
+      translate: 0 -2px;
+    }
+    .pr-answer .pr-actions label:hover {
+      translate: 0 -1px;
+    }
+  }
+  .pr-answer
+    .pr-actions
+    :is(.pr-button:enabled, label):is(
+      :active,
+      [data-pressed],
+      :has(input[data-pressed])
+    ) {
+    translate: 0 2px;
+    transition-duration: 30ms;
+  }
   .pr-answer-reveal {
     display: grid;
     grid-template-rows: 1fr;
@@ -72,6 +132,7 @@
   .pr-answer-reveal > div {
     min-block-size: 0;
     overflow: clip;
+    overflow-clip-margin: 2px;
   }
   @starting-style {
     .pr-answer-reveal {

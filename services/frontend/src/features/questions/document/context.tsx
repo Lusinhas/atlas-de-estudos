@@ -1,6 +1,6 @@
 import { keyed } from "~/ui/common/keys";
 import { Prose } from "~/ui/content/prose";
-import { AtlasIcon } from "~/ui/elements";
+import { AtlasIcon, PanelSummary } from "~/ui/elements";
 import type { Block } from "~/ui/practice/layout";
 import { DocumentBody } from "./body";
 
@@ -21,19 +21,12 @@ export function Context({ blocks }: { blocks: Block[] }) {
 
   return keyed(documents).map(({ key, value }) => (
     <details className="pr-context disclosure" key={key} open>
-      <summary>
-        <span className="pr-context-icon">
-          <AtlasIcon name="book" size={19} />
-        </span>
+      <PanelSummary>
         <h3>
           <Prose compact text={value.title} />
         </h3>
-        <span className="pr-context-toggle">
-          <span>Ler texto</span>
-          <span>Recolher texto</span>
-          <AtlasIcon name="down" size={16} />
-        </span>
-      </summary>
+        <AtlasIcon name="down" size={16} />
+      </PanelSummary>
       <div className="disclosure-content">
         <div className="pr-document">
           <DocumentBody blocks={value.body} />

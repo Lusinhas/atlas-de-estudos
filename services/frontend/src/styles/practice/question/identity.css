@@ -76,3 +76,12 @@
   border-radius: 50%;
   background: #7891ad;
 }
+@media (max-width: 416px) {
+  .practice .pr-question-head h1 {
+    width: 75.2px;
+  }
+  .pr-question-head .pr-meta {
+    --fact-spacing: 14.72px;
+    row-gap: 5.76px;
+  }
+}

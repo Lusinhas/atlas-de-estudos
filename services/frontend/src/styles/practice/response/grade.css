@@ -1,24 +1,26 @@
 .pr-response {
-  --result-ink: #31537f;
+  --result-ink: #304c80;
+  --result-border: #b3c3dc;
   display: grid;
   grid-template-columns: 32px minmax(0, 1fr) auto;
   align-items: center;
   gap: 10.4px;
   padding: 13.6px 16px;
-  border-radius: 10px;
-  border: 1px solid #aabedb;
-  background: #eef4fc;
+  border-radius: 11px;
+  border: 1px solid var(--result-border);
+  background: var(--result-surface, #f0f5fc);
   color: var(--result-ink);
+  box-shadow: 0 2px var(--result-border);
 }
-.pr-response[data-grade="false"] {
+:is(.pr-response, .pr-choice)[data-grade="false"] {
   --result-ink: #904330;
-  background: #fcf3ee;
-  border-color: #cca18d;
+  --result-border: #cca18d;
+  --result-surface: #fcf3ee;
 }
-.pr-response[data-grade="true"] {
-  --result-ink: #246552;
-  background: #eaf5f0;
-  border-color: #a4c6b8;
+:is(.pr-response, .pr-choice)[data-grade="true"] {
+  --result-ink: #14634f;
+  --result-border: #7baf9f;
+  --result-surface: #edf8f3;
 }
 .pr-response i {
   display: grid;
@@ -33,6 +35,9 @@
   font-size: 13.76px;
   margin: 3px 0 0;
 }
+.pr-response > span {
+  font-weight: 660;
+}
 .pr-response > span,
 .pr-response > span span {
   display: inline-flex;
@@ -43,6 +48,10 @@
   font-size: 12.8px;
 }
 .pr-response b {
+  display: inline-grid;
+  place-items: center;
+  min-inline-size: 32px;
+  min-block-size: 32px;
   border: 1px solid #849bb9;
   border-radius: 6px;
   padding: 2px 7.2px;
@@ -55,7 +64,7 @@
     padding-inline: 11.2px;
   }
   .pr-response > span {
-    grid-column: 1 / -1;
+    grid-column: 2;
   }
 }
 .pr-selection {

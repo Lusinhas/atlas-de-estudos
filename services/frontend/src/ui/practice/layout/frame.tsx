@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Illustration } from "~/ui/elements";
 
 interface FrameProps {
   label: string;
@@ -35,11 +36,7 @@ export function Banner({ title, description, art, compact, children }: BannerPro
         <p>{description}</p>
         {children}
       </div>
-      {art && (
-        <figure>
-          <img src={`/art/sections/${art}`} alt="" />
-        </figure>
-      )}
+      {art && <Illustration key={art} src={`/art/sections/${art}`} />}
     </header>
   );
 }

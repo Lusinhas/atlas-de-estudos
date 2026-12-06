@@ -6,6 +6,7 @@
   .practice .pr-banner:has(> figure) {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(180px, 0.38fr);
+    min-height: 205px;
   }
   .practice .pr-banner > div {
     padding: clamp(25px, 3.3vw, 48px);

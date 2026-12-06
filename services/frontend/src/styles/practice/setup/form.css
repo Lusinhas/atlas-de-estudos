@@ -24,6 +24,8 @@
 .sim-setup.pr-form {
   padding: 0;
   overflow: clip;
+  border-color: #bbcbe4;
+  border-radius: 15px;
 }
 .sim-filters,
 .sim-plan {

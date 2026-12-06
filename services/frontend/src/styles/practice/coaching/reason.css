@@ -44,6 +44,15 @@
   margin: 0;
   accent-color: #3054b4;
 }
+@media (hover: hover) {
+  .pr-reason-choices label:hover {
+    border-color: #829cc9;
+    background: #f0f5fd;
+  }
+}
+.pr-reason-choices label:active {
+  box-shadow: inset 0 1px #acbfdf;
+}
 .pr-reason-choices label:has(:checked) {
   color: #253f81;
   border-color: #6888ca;
@@ -52,6 +61,14 @@
 .pr-reason-choices label:has(:focus-visible) {
   outline: 3px solid #456ae4;
   outline-offset: 2px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pr-reason-choices label {
+    transition:
+      background-color 150ms ease,
+      border-color 150ms ease,
+      box-shadow 150ms ease;
+  }
 }
 .pr-reason-save {
   display: flex;

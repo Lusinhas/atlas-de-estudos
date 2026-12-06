@@ -80,7 +80,13 @@ export function Reading({ blocks }: { blocks?: Block[] }) {
           );
         }
 
-        return <RichText key={key} value={block} />;
+        return (
+          <RichText
+            key={key}
+            value={block}
+            paragraphRole={block.type === "paragraph" ? block.role : undefined}
+          />
+        );
       })}
     </div>
   );

@@ -3,6 +3,9 @@
   padding-top: 12.8px;
   margin-top: clamp(15.2px, 1.35vw, 17.92px);
 }
+.pr-explanation footer:empty {
+  display: none;
+}
 .pr-explanation footer .pr-button {
   display: inline-grid;
   grid-template-columns: auto minmax(0, 1fr) auto;

@@ -24,6 +24,9 @@
   border-color: #264389;
   box-shadow: 0 2px 0 #1a367d;
 }
+.pr-book-sources:empty {
+  display: none;
+}
 .practice .pr-book-sources > .pr-button {
   padding-block: 9.92px;
   border-color: #9fb5d5;
@@ -116,12 +119,5 @@
       border-color 180ms ease,
       color 160ms ease,
       box-shadow 180ms ease-out;
-  }
-  .pr-tabs a[aria-current] {
-    view-transition-name: writing-tab;
-  }
-  ::view-transition-group(writing-tab) {
-    animation-duration: 245ms;
-    animation-timing-function: cubic-bezier(0.24, 0.72, 0.26, 1);
   }
 }

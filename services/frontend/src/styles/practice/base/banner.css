@@ -4,7 +4,6 @@
   background: #c9e2ff;
   border-radius: 17px;
   box-shadow: 3px 5px 0 #29417d;
-  min-height: 172px;
   overflow: hidden;
   margin-bottom: var(--pr-gap);
 }

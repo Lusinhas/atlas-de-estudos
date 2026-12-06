@@ -94,7 +94,9 @@ export function Resources({ q, href }: { q: Question; href: string }) {
               {q.exam.institution.shortName} {q.exam.year}
             </strong>
             <p>
-              {q.exam.phase} · {caption(q.exam.booklet)}
+              {[q.exam.phase, caption(q.exam.booklet) || q.exam.title]
+                .filter(Boolean)
+                .join(" · ")}
             </p>
           </div>
         </div>

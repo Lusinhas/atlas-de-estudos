@@ -1,4 +1,5 @@
 import type { Choice, Question } from "~/features/questions/reader";
+import { Icon } from "~/ui/elements";
 import { Reading } from "~/ui/practice/layout/blocks";
 import { propositions, sum } from "./grading";
 
@@ -7,36 +8,48 @@ export function Alternatives({
   selected,
   onChange,
   keys,
+  incorrect,
 }: {
   choices: Choice[];
   selected: string;
   onChange: (v: string) => void;
   keys?: string[];
+  incorrect?: string;
 }) {
   return (
     <fieldset className="pr-options pr-alternatives">
       <legend>Escolha uma alternativa</legend>
-      {choices.map((c) => (
-        <label key={c.letter} className="pr-choice">
-          <input
-            type="radio"
-            name="alternativa"
-            value={c.letter}
-            checked={c.letter === selected}
-            onChange={() => onChange(c.letter)}
-          />
-          <strong>{c.letter}</strong>
-          <div>
-            <Reading blocks={c.content} />
-            {c.asset?.url && !c.content.some((b) => b.type === "figure") && (
-              <img src={c.asset.url} alt={c.asset.alt ?? ""} />
+      {choices.map((choice) => {
+        const letter = choice.letter;
+        const key = keys?.includes(letter.toUpperCase());
+        const grade = key ? "true" : letter === incorrect ? "false" : undefined;
+
+        return (
+          <label key={letter} className="pr-choice" data-grade={grade}>
+            <input
+              type="radio"
+              name="alternativa"
+              value={letter}
+              checked={letter === selected}
+              onChange={() => onChange(letter)}
+            />
+            <strong>{letter}</strong>
+            <div>
+              <Reading blocks={choice.content} />
+              {choice.asset?.url &&
+                !choice.content.some((b) => b.type === "figure") && (
+                  <img src={choice.asset.url} alt={choice.asset.alt ?? ""} />
+                )}
+            </div>
+            {grade && (
+              <span className="pr-choice-key">
+                <Icon name={key ? "check" : "close"} size={16} />
+                {key && <span>Gabarito</span>}
+              </span>
             )}
-          </div>
-          {keys?.includes(c.letter.toUpperCase()) && (
-            <span className="pr-choice-key">Gabarito</span>
-          )}
-        </label>
-      ))}
+          </label>
+        );
+      })}
     </fieldset>
   );
 }

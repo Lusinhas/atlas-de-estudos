@@ -1,6 +1,6 @@
 import type { Question } from "~/features/questions/reader";
 import { Feedback, useAttempt, Written } from "~/features/questions/record";
-import { AtlasIcon, Toast } from "~/ui/elements";
+import { AtlasIcon, Icon, Toast, usePress } from "~/ui/elements";
 import { Alternatives, SumChoices } from "./choices";
 import { acceptedLetters } from "./grading";
 import { Reason } from "./reason";
@@ -8,6 +8,8 @@ import { Reason } from "./reason";
 export function Answer({ question: q }: { question: Question }) {
   const attempt = useAttempt(q);
   const blocked = attempt.numeric ? !attempt.codes.length : !attempt.value;
+  const submit = usePress<HTMLButtonElement>(!blocked && !attempt.saving);
+  const review = usePress<HTMLInputElement>(true);
 
   return (
     <div className="pr-answer">
@@ -19,6 +21,9 @@ export function Answer({ question: q }: { question: Question }) {
           selected={attempt.choice}
           onChange={attempt.choose}
           keys={attempt.result?.correct != null ? acceptedLetters(q) : undefined}
+          incorrect={
+            attempt.result?.correct === false ? attempt.result.value : undefined
+          }
         />
       ) : (
         <Written {...attempt} />
@@ -27,6 +32,7 @@ export function Answer({ question: q }: { question: Question }) {
         <button
           type="button"
           className="pr-button primary"
+          ref={submit}
           onClick={attempt.submit}
           disabled={attempt.saving || blocked}
         >
@@ -38,11 +44,16 @@ export function Answer({ question: q }: { question: Question }) {
         </button>
         <label>
           <input
+            ref={review}
             type="checkbox"
             checked={attempt.review}
             onChange={(event) => attempt.toggle(event.target.checked)}
           />
-          <AtlasIcon name="bookmark" size={17} />
+          {attempt.review ? (
+            <Icon name="check" size={17} />
+          ) : (
+            <AtlasIcon name="bookmark" size={17} />
+          )}
           Revisar depois
         </label>
       </div>

@@ -1,44 +1,53 @@
 .pr-context {
-  --pr-inset: clamp(13.6px, 2.2vw, 20.8px);
+  --pr-document-inset: clamp(16px, 2.2vw, 20.8px);
+  --pr-document-block: 12.8px;
   margin: clamp(13.12px, 1.6vw, 18.56px) 0 clamp(13.12px, 1.1vw, 15.84px);
-  border: 1px solid #adc2df;
-  border-radius: 13px;
+  border: 1px solid #c0d0e8;
+  border-radius: 11px;
   overflow: clip;
-  box-shadow: 0 2px 0 var(--pr-shadow);
-  background: white;
+  background: #f6f9ff;
   font-size: 16.64px;
 }
 .practice .pr-context > summary {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  gap: 10.4px;
-  min-height: 56px;
-  padding: 10px var(--pr-inset);
-  background: #f0f5fd;
-  color: #243f67;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10.24px 14.72px 10.24px 16px;
+  background: #eaf1fc;
+  color: #354e78;
+  font-size: 14.72px;
+  font-weight: 740;
+}
+.practice .pr-context[open] > summary {
+  box-shadow: inset 0 -1px #9db1d1;
 }
 .practice .pr-context > summary::after {
   content: none;
 }
-.practice .pr-context > summary:is(:hover, :focus-visible) {
-  background: #e6effc;
+@media (hover: hover) {
+  .practice .pr-context > summary:hover {
+    background: #e0ecfc;
+  }
 }
 .practice .pr-context > summary:focus-visible {
-  border-radius: 11px;
   outline: 2px solid #294cae;
   outline-offset: -3px;
 }
-.pr-context-icon {
-  display: grid;
-  place-items: center;
-  inline-size: 34px;
-  block-size: 34px;
-  border-radius: 8px;
-  background: #dfeafb;
-  color: #2b5088;
+.practice .pr-context > summary:is(:active, [data-pressed]) {
+  background: #d6e5fa;
+  box-shadow: inset 0 2px #a5b9de;
 }
-.pr-context summary h3,
+.pr-context summary > svg {
+  flex: none;
+}
+.pr-context summary h3 {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  overflow-wrap: anywhere;
+}
 .pr-context .pr-document :is(h3, h4) {
   margin: 0;
   color: #213e61;
@@ -47,42 +56,17 @@
     sans-serif;
   letter-spacing: -0.014em;
 }
-.pr-context-toggle {
-  display: grid;
-  grid-template-columns: auto auto;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 8px;
-  border: 1px solid #b5c9e5;
-  border-radius: 8px;
-  background: white;
-  color: #284c83;
-  font:
-    650 13.44px / 1.4 Inter,
-    sans-serif;
-}
-.pr-context-toggle > span {
-  grid-area: 1 / 1;
-}
-.pr-context:not([open]) .pr-context-toggle > span:nth-child(2),
-.pr-context[open] .pr-context-toggle > span:first-child {
-  visibility: hidden;
-}
-.pr-context[open] .pr-context-toggle > svg {
+.pr-context[open] > summary > svg {
   transform: rotate(180deg);
-}
-@media (max-width: 420px) {
-  .practice .pr-context > summary {
-    grid-template-columns: auto minmax(0, 1fr);
-  }
-  .pr-context-toggle {
-    grid-column: 2;
-    justify-self: start;
-  }
 }
 @media (prefers-reduced-motion: no-preference) {
   .practice .pr-context > summary {
-    transition: background-color 150ms ease;
+    transition:
+      background-color 150ms ease,
+      box-shadow 150ms ease;
+  }
+  .practice .pr-context > summary:is(:active, [data-pressed]) {
+    transition-duration: 45ms;
   }
 }
 .pr-document {
@@ -90,8 +74,12 @@
   grid-template-columns: minmax(0, 1fr);
   overflow-wrap: anywhere;
   gap: 0.72em;
-  padding: 13.6px var(--pr-inset);
-  border-top: 1px solid #d5e2f1;
+  margin: 16px clamp(13.6px, 2.2vw, 16px);
+  padding: var(--pr-document-block) var(--pr-document-inset);
+  border: 1px solid var(--pr-line);
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 2px var(--pr-shadow);
 }
 .pr-document .rich,
 .pr-document blockquote,
@@ -108,9 +96,9 @@
   border: none;
 }
 .pr-citations {
-  background: white;
-  margin: 0 calc(0px - var(--pr-inset)) -13.6px;
-  padding: 8.8px var(--pr-inset);
+  margin-inline: calc(0px - var(--pr-document-inset));
+  margin-block-end: calc(0px - var(--pr-document-block));
+  padding: 8.8px var(--pr-document-inset);
   border-top: 1px solid #d5e2f1;
   color: #47577a;
   font-size: 0.85em;

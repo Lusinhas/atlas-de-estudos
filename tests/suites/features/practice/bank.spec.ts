@@ -22,6 +22,49 @@ test("o formulário mantém a fase de um link mesmo sem ela no catálogo", async
   await expect(phase).toHaveValue("Etapa única");
 });
 
+test("a busca demorada mostra a faixa até a chegada dos resultados", async ({
+  page,
+}) => {
+  const term = "termo-sem-questoes";
+  const reduced = page.viewportSize()?.width === 390;
+  await page.emulateMedia({ reducedMotion: reduced ? "reduce" : "no-preference" });
+  await page.goto("/questoes");
+
+  const send = Promise.withResolvers<void>();
+  await page.route(
+    (url) => url.pathname === "/questoes" && url.searchParams.get("busca") === term,
+    async (route) => {
+      await send.promise;
+      await route.continue();
+    },
+  );
+  const main = page.getByRole("main");
+  const results = main.locator("[data-catalog-results]");
+  await main.getByRole("searchbox", { name: "Pesquisar" }).fill(term);
+  const search = main.getByRole("button", { name: "Buscar questões" }).click();
+
+  try {
+    await expect(results).toHaveAttribute("aria-busy", "true");
+    expect(
+      await main.evaluate((node) => {
+        const bar = getComputedStyle(node, "::before");
+        return [bar.content, bar.position, bar.height, bar.animationName];
+      }),
+    ).toEqual(['""', "fixed", "3px", reduced ? "none" : "atlas-loading"]);
+  } finally {
+    send.resolve();
+    await search;
+  }
+
+  await expect(results.getByRole("status")).toHaveText(
+    "Nenhuma questão corresponde a esses filtros.",
+  );
+  await expect(results).not.toHaveAttribute("aria-busy", "true");
+  expect(
+    await main.evaluate((node) => getComputedStyle(node, "::before").content),
+  ).toBe("none");
+});
+
 test("responder preserva a marca de revisão feita em outra aba", async ({
   page,
   context,
@@ -57,8 +100,14 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
   await expect(page.getByText("Resposta incorreta", { exact: true })).toBeVisible();
   await expect(form.locator(".pr-answer-reveal[data-expanding]")).toHaveCount(2);
   await expect(form.getByText("Sua resposta", { exact: true })).toHaveCount(0);
-  await expect(form.getByRole("radio", { name: /B Dois Gabarito/ })).toBeVisible();
   await expect(answer).toBeChecked();
+  const key = form.getByRole("radio", { name: /B Dois Gabarito/ });
+  await expect(key).toBeVisible();
+  await expect(answer.locator("..")).toHaveCSS(
+    "background-color",
+    "rgb(252, 243, 238)",
+  );
+  await expect(key.locator("..")).toHaveCSS("background-color", "rgb(237, 248, 243)");
 
   const reason = form.getByRole("radio", { name: "Cálculo" });
   await reason.press("Space");
@@ -105,6 +154,9 @@ test("o material de apoio recolhe e reabre pelo teclado", async ({ page }) => {
     const summary = panel.locator("summary");
     const support = panel.getByText(text, { exact: true });
     await expect(support).toBeVisible();
+    await page.setViewportSize({ width: 320, height: 640 });
+    await expect(summary).toHaveCSS("height", "44px");
+    await expect(summary).toHaveAccessibleName("Material de apoio");
     await panel.evaluate((details) => {
       details.addEventListener("transitionrun", (event) => {
         if (
@@ -122,11 +174,11 @@ test("o material de apoio recolhe e reabre pelo teclado", async ({ page }) => {
     await summary.press("Space");
     await expect(panel).toHaveAttribute("data-test-transition", "closing");
     await expect(support).toBeHidden();
-    await expect(summary.getByText("Ler texto", { exact: true })).toBeVisible();
+    await expect(panel).not.toHaveAttribute("open");
     await summary.press("Enter");
     await expect(panel).toHaveAttribute("data-test-transition", "opening");
     await expect(support).toBeVisible();
-    await expect(summary.getByText("Recolher texto", { exact: true })).toBeVisible();
+    await expect(panel).toHaveAttribute("open", "");
     await expect(summary).toBeFocused();
 
     await page.emulateMedia({ reducedMotion: "reduce" });
@@ -137,6 +189,8 @@ test("o material de apoio recolhe e reabre pelo teclado", async ({ page }) => {
         (details) => getComputedStyle(details, "::details-content").transitionDuration,
       ),
     ).toBe("0s");
+    await summary.getByText("Material de apoio", { exact: true }).click();
+    await expect(support).toBeVisible();
   } finally {
     await closeBrowser(page, site);
   }

@@ -9,12 +9,13 @@
     flex: none;
     width: 100%;
   }
-  .pr-filter-grid {
-    grid-template-columns: 1fr;
+}
+@media (max-width: 810px) {
+  .pr-question-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 @media (max-width: 800px) {
-  .pr-question-grid,
   .pr-model-grid {
     grid-template-columns: minmax(0, 1fr);
   }

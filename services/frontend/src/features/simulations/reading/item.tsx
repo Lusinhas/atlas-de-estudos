@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Alternatives } from "~/features/questions";
+import { Context } from "~/features/questions/document";
 import { type Detail, detail } from "~/features/simulations/session";
 import { Reading } from "~/ui/practice/layout/blocks";
 
@@ -39,15 +40,15 @@ export function ItemReader({
   return (
     <>
       {question && (
-        <>
-          <Reading blocks={question.context} />
+        <div className="sim-question-content">
+          {question.context && <Context blocks={question.context} />}
           <Reading blocks={question.statement} />
           <Alternatives
             choices={question.choices}
             selected={selection}
             onChange={choose}
           />
-        </>
+        </div>
       )}
       <p role="status">{error}</p>
     </>

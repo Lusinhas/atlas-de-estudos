@@ -21,6 +21,11 @@
   color: #233e66;
   margin: 0 0 10.88px;
 }
+.pr-explanation > p {
+  margin: 12px 0 0;
+  padding-inline-start: 12.8px;
+  border-inline-start: 2px solid #afc3dd;
+}
 .pr-key,
 .pr-key > span {
   display: flex;
