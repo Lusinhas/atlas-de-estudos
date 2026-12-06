@@ -20,7 +20,7 @@ Na primeira compilação, o frontend baixa os arquivos identificados pelo catál
 
 As ilustrações de Stickers no Flaticon têm licença própria. Preserve o crédito visível ao publicar o site. Para redistribuir as imagens do cache ou do build como arquivos independentes, obtenha autorização do Flaticon.
 
-A fonte de títulos Atlas Incisa é gerada a partir da Bricolage Grotesque, distribuída sob a SIL Open Font License. O build fixa o tamanho óptico e a largura, preserva o peso variável e aplica o desenho do Atlas a seis letras. As fontes necessárias vêm de endereços públicos, inclusive em uma instalação nova.
+A fonte de títulos Atlas Incisa é gerada a partir da Bricolage Grotesque, distribuída sob a SIL Open Font License. O build fixa o tamanho óptico e a largura, preserva o peso variável e aplica o desenho do Atlas a seis letras. A Atlas Incisa Pixel conserva o desenho e os avanços dos glifos de destaque e refaz as curvas em uma grade de 32 células por em. As fontes necessárias vêm de endereços públicos, inclusive em uma instalação nova.
 
 Depois da primeira compilação, execute `ATLAS_ASSET_OFFLINE=1 make build-frontend` para usar apenas o cache. O cache das fontes e ilustrações e o dos avisos de licença são independentes. O cache de recursos também guarda as variantes WebP que correspondem ao hash do catálogo. Compilações seguintes verificam esses arquivos antes de usá-los. Para reaproveitar os caches entre cópias do projeto, configure `ATLAS_ASSET_CACHE` e `ATLAS_NOTICE_CACHE`, respectivamente. Para exigir o uso local apenas dos avisos, execute `ATLAS_NOTICE_OFFLINE=1 make build-frontend`. Se um arquivo faltar, faça uma compilação com acesso à internet para completar o cache.
 

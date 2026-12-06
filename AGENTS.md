@@ -43,10 +43,10 @@
 ## Experiência visual
 
 - Trate o Atlas como uma plataforma de estudos para muitos alunos. Use português claro e profissional nos títulos, instruções e ações.
-- Use azul e branco como cores principais. Distribua cores complementares coerentes pelas áreas e mantenha contraste suficiente nos textos e controles.
+- Use azul-carvão próximo do cinza nas superfícies principais do tema escuro do Atlas e azul-escuro mais saturado nos controles e realces. Mantenha contraste suficiente nos textos e controles.
 - Use tipografia sans-serif com identidade própria, hierarquia forte, espaço de leitura e ilustrações com acabamento de quadrinhos. Use artes já publicadas na internet com licença de uso e crédito correspondente. Tome o cartaz ilustrado fornecido pelo usuário como referência de estilo.
 - Aplique a direção visual a todas as páginas, incluindo leitura, busca, provas, redação, treino, caderno, sincronização e administração.
-- Use navegação superior em duas faixas. A primeira reúne marca, busca, caderno e sincronização. A segunda reúne as seções de estudo. A seleção deve ocupar o botão inteiro com um retângulo branco arredondado e pouco espaço entre itens. Evite barra lateral de navegação e sublinhados de seleção.
+- Use uma barra superior com marca, seções de estudo, busca e atalhos pessoais. Em telas estreitas, reúna as seções num menu na mesma barra. Destaque a seção atual com uma superfície azul contrastante e preserve o acesso pelo teclado, inclusive à busca.
 - Prefira caixas e botões retangulares com cantos moderadamente arredondados, sombras e profundidade ilustrada. Mantenha essa profundidade nos estados de foco, passagem do ponteiro e pressão.
 - Nomeie cada ação de forma explícita, inclusive “Sincronizar aparelhos”. Dê destaque visual aos controles de abertura, às perguntas frequentes e aos seletores.
 - Faça transições intencionais nas mudanças de página, abertura de painéis, cliques, seleção e redimensionamento. Respeite a preferência por movimento reduzido.

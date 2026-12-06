@@ -23,6 +23,13 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [index.ts](../../services/frontend/scripts/assets/index.ts) — Processa artes e fontes verificadas em lotes, separa o cache de fontes do CI e repõe apenas as ilustrações e a ficha de créditos quando o restante do frontend já foi compilado.
 
+### [assets/models/](../../services/frontend/assets/models/)
+
+- [books.webp](../../services/frontend/assets/models/books.webp) — Quadro inicial da pilha de livros da página inicial.
+- [notebook.webp](../../services/frontend/assets/models/notebook.webp) — Quadro inicial do caderno com lápis.
+- [practice.webp](../../services/frontend/assets/models/practice.webp) — Quadro inicial da ficha de simulado.
+- [shelf.webp](../../services/frontend/assets/models/shelf.webp) — Quadro inicial da estante da biblioteca.
+
 #### [scripts/assets/cache/](../../services/frontend/scripts/assets/cache/)
 
 - [index.ts](../../services/frontend/scripts/assets/cache/index.ts) — Verifica cada cópia por SHA-256, substitui arquivos do cache de forma atômica e exige uma cópia válida no modo offline.
@@ -32,7 +39,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [index.ts](../../services/frontend/scripts/assets/catalog/index.ts) — Converte as linhas do catálogo de ilustrações em endereços de download e as reúne com as entradas de fontes.
 - [credits.ts](../../services/frontend/scripts/assets/catalog/credits.ts) — Produz o texto de atribuição das ilustrações e indica a licença e os créditos das fontes locais.
-- [fonts.ts](../../services/frontend/scripts/assets/catalog/fonts.ts) — Fixa as origens e os hashes dos arquivos de Inter e Bricolage Grotesque e das respectivas licenças OFL.
+- [fonts.ts](../../services/frontend/scripts/assets/catalog/fonts.ts) — Fixa as origens e os hashes dos arquivos de Instrument Sans e Bricolage Grotesque e das respectivas licenças OFL.
 - [stickers.tsv](../../services/frontend/scripts/assets/catalog/stickers.tsv) — Registra o caminho, a página da obra, a descrição e o SHA-256 de origem. As ilustrações convertidas incluem também o SHA-256 da variante WebP.
 
 #### [scripts/assets/output/](../../services/frontend/scripts/assets/output/)
@@ -42,6 +49,13 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [image.ts](../../services/frontend/scripts/assets/output/image.ts) — Converte as ilustrações para WebP, redimensionando as artes de trilha e centralizando as demais sobre fundo transparente.
 - [math.ts](../../services/frontend/scripts/assets/output/math.ts) — Copia o CSS e as fontes KaTeX e combina os avisos de nome reservado incorporados nos TTF com o texto completo da OFL.
 - [swagger.ts](../../services/frontend/scripts/assets/output/swagger.ts) — Confere a versão e o hash do JavaScript, depois copia o Swagger UI, seus avisos oficiais e as licenças dos componentes para a documentação da API.
+
+#### [scripts/assets/pixel/](../../services/frontend/scripts/assets/pixel/)
+
+- [index.ts](../../services/frontend/scripts/assets/pixel/index.ts) — Gera a versão pixelada da Atlas Incisa a partir do peso de destaque e preserva as métricas da fonte.
+- [boundary.ts](../../services/frontend/scripts/assets/pixel/boundary.ts) — Une as arestas do desenho rasterizado em contornos com degraus e espaços internos.
+- [outline.ts](../../services/frontend/scripts/assets/pixel/outline.ts) — Converte as curvas quadráticas OpenType em um caminho SVG para amostragem.
+- [raster.ts](../../services/frontend/scripts/assets/pixel/raster.ts) — Amostra cada glifo em uma grade de pixels e converte a silhueta novamente em contornos OpenType.
 
 #### [scripts/assets/raster/](../../services/frontend/scripts/assets/raster/)
 
@@ -58,7 +72,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 #### [scripts/assets/typeface/](../../services/frontend/scripts/assets/typeface/)
 
 - [index.ts](../../services/frontend/scripts/assets/typeface/index.ts) — Produz Atlas Incisa a partir da matriz Bricolage Grotesque, aplicando os ajustes de contorno, métrica e nome e codificando o WOFF2.
-- [names.ts](../../services/frontend/scripts/assets/typeface/names.ts) — Reescreve os registros de identificação da tabela de nomes OpenType para a família Atlas Incisa.
+- [names.ts](../../services/frontend/scripts/assets/typeface/names.ts) — Reescreve os registros de identificação da tabela de nomes OpenType para as duas versões de Atlas Incisa.
 - [outlines.ts](../../services/frontend/scripts/assets/typeface/outlines.ts) — Ajusta pontos específicos dos contornos de letras como A, E, F e T usados na tipografia dos títulos.
 - [weights.ts](../../services/frontend/scripts/assets/typeface/weights.ts) — Define os pontos de apoio que interpolam a barra do T entre os pesos leve e pesado de Atlas Incisa.
 

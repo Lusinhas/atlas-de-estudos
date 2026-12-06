@@ -6,8 +6,10 @@ Os avisos transitórios das ações aparecem no canto superior direito, com um f
 
 ## Estudo e prática
 
+- A interface usa tema escuro no acervo, no caderno, nas contas e na área editorial.
 - A biblioteca reúne aulas e estratégias. Em `/aulas`, o filtro de formato aceita `formato` e o nome antigo `tipos`. Se ambos estiverem no endereço, `formato` prevalece, inclusive quando estiver vazio. O curso organiza as aulas publicadas por etapa e exibe o material complementar separadamente. O leitor apresenta a sequência do curso, referências, exemplos e atividades quando o acervo oferece esses dados.
-- Na busca do cabeçalho, as setas percorrem as sugestões em ciclo. Escape fecha a lista e volta ao campo quando usado dentro da busca. Uma resposta atrasada não substitui os resultados do termo atual, e o campo conserva o texto digitado antes de carregar o JavaScript.
+- O cabeçalho reúne navegação e atalhos numa barra. O botão **Menu** abre as seções nas telas estreitas. **Buscar** abre um menu de busca em diálogo modal. Os atalhos por teclado focam o campo dentro do menu.
+- Na busca do cabeçalho, as setas percorrem as sugestões em ciclo. Escape fecha as sugestões e devolve o foco ao campo. Com as sugestões fechadas, Escape recolhe a busca e devolve o foco ao botão. Uma resposta atrasada não substitui os resultados do termo atual, e o campo conserva o texto digitado antes de carregar o JavaScript.
 - “Limpar filtros” aparece ao editar uma busca ou seleção nos catálogos de aulas, questões, provas e redações, e no caderno ao filtrar registros. O controle tem a mesma animação de entrada nessas telas e aparece imediatamente quando o movimento está reduzido. Os filtros de catálogo também podem ser limpos por navegação nativa com JavaScript desativado.
 - No arquivo de provas, é possível combinar várias instituições. Os resultados incluem os cadernos de qualquer instituição marcada. A opção “Todas” limpa a seleção e conserva a busca e o ano. O endereço permite compartilhar os filtros.
 - Ao filtrar ou paginar cadernos de provas, questões e redações, a faixa no topo indica o carregamento e os itens que saem e entram têm transições curtas. Os resultados em comum conservam sua posição relativa na nova ordenação e seus detalhes abertos. Com movimento reduzido, a faixa fica estática e a troca é imediata.
@@ -21,7 +23,8 @@ Os avisos transitórios das ações aparecem no canto superior direito, com um f
 - O caderno guarda anotações e registros de estudo no navegador. A tela de revisões oferece atividades a partir dos registros do estudante. Ao remover um registro, a confirmação anima a saída antes de atualizar a lista e move o foco para **Seus registros**. A biblioteca offline permite preparar conjuntos antes de perder a conexão e abrir o material baixado no leitor independente.
 - A sincronização usa um cofre vinculado à frase do estudante. A interface permite conectar ou remover aparelhos e excluir o cofre. Os painéis de sincronização abrem e fecham com uma transição. As janelas de confirmação do caderno animam a entrada e o cancelamento. Com movimento reduzido, essas mudanças são imediatas. A sincronização envia registros cifrados e recebe os registros alterados por páginas.
 - Na página inicial, a seção “Sobre o Atlas” reúne os créditos em uma pergunta das dúvidas frequentes. A resposta identifica as ilustrações e as fontes e dá acesso às obras e às licenças.
-- O rodapé abre os créditos das ilustrações em um painel junto ao botão. Escape e o botão de fechar recolhem o painel e devolvem o foco ao controle quando ele estava nos créditos. Com movimento reduzido, a mudança é imediata.
+
+O Início, a biblioteca, o caderno e a preparação do simulado exibem modelos 3D com rotação em tempo real quando o navegador oferece WebGL. A rotação fica suspensa com movimento reduzido, fora da tela ou em uma aba oculta.
 
 ## Contas de estudantes
 
@@ -101,6 +104,8 @@ Uma questão admite uma resolução. Clientes editoriais podem enviá-la como `s
 O painel editorial reúne coleções, ferramentas e uma busca paginada de registros. Nas quatro coleções principais, a busca mostra os registros mais recentes primeiro e desempata pelo identificador. A listagem de aulas identifica o curso e a unidade. A de questões identifica a instituição, o ano e o enunciado. A administração também pode consultar o histórico paginado de alterações do acervo e de entradas e saídas da equipe. As coleções aceitam links de edição com o identificador no caminho ou no parâmetro histórico `id`. A área editorial exige uma sessão válida. Operações de escrita no navegador verificam origem e CSRF. Quando um registro usa revisão editorial, envie a revisão recebida no detalhe para atualizar o registro. Se outra edição já mudou a revisão, a API rejeita a alteração.
 
 A troca da senha editorial exige a senha atual e uma sessão ativa até a gravação. Quando a troca é concluída, a API encerra as sessões anteriores e devolve uma nova sessão.
+
+A busca editorial oferece **Limpar busca** quando um filtro não encontra registros. As páginas de erro da administração mantêm um atalho de volta ao painel editorial.
 
 O login admite até 12 tentativas por janela de dez minutos, com contadores separados por endereço de rede e nome de usuário. Os identificadores dos contadores mudam a cada janela, e uma tarefa agendada remove os contadores vencidos em lotes, preservando o limite em vigor.
 

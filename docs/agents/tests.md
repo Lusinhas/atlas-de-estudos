@@ -6,7 +6,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
 - [biome.json](../../tests/biome.json) — Define as regras de formatação, análise estática e organização dos imports aplicadas à suíte.
 - [bun.lock](../../tests/bun.lock) — Fixa as versões e a integridade das dependências que o Bun instala para os testes.
-- [package.json](../../tests/package.json) — Declara Playwright, TypeScript e as dependências dos testes. Expõe os comandos de instalação do Chromium e execução dos testes de navegador.
+- [package.json](../../tests/package.json) — Declara as dependências dos testes e expõe os comandos de instalação do Chromium, testes de navegador e auditoria visual.
 - [playwright.config.ts](../../tests/playwright.config.ts) — Configura os projetos de celular e computador, o servidor local, os rastros de falha e as imagens de referência.
 - [tsconfig.json](../../tests/tsconfig.json) — Habilita a checagem estrita da suíte e resolve os atalhos de importação para os testes e os scripts do projeto.
 - **suites/**
@@ -26,6 +26,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **entry/**
       - [home.spec.ts](../../tests/suites/features/entry/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público e segue os caminhos voluntário e protegido de entrada.
       - [links.spec.ts](../../tests/suites/features/entry/links.spec.ts) — Compara os efeitos de ponteiro e pressão dos atalhos da capa e do botão Entrar com o botão Conhecer o Atlas. Exercita navegação e envio do formulário por teclado ou toque.
+      - [sculpture.spec.ts](../../tests/suites/features/entry/sculpture.spec.ts) — Confere WebGL e a rotação com e sem a preferência de movimento reduzido.
       - [team.spec.ts](../../tests/suites/features/entry/team.spec.ts) — Verifica o acesso da equipe em instalação de leitura aberta, a rejeição da senha e a entrada no painel ao corrigi-la.
 
     - **exams/**
@@ -190,3 +191,11 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [layout.test.ts](../../tests/suites/platform/structure/layout.test.ts) — Confere profundidade, índices e agrupamento. Exercita a regra que mantém as suítes e suas referências visuais dentro de tests/suites/.
       - [origin.test.ts](../../tests/suites/platform/structure/origin.test.ts) — Verifica quais endereços podem ser usados como origem local nas suítes com operações de escrita.
       - [sources.test.ts](../../tests/suites/platform/structure/sources.test.ts) — Confere a comparação de trechos de 80 tokens entre arquivos e revisões.
+
+    - **visual/**
+
+      - [index.ts](../../tests/suites/platform/visual/index.ts) — Percorre as rotas em diferentes larguras e reúne as diferenças em um relatório.
+      - [artifacts.ts](../../tests/suites/platform/visual/artifacts.ts) — Grava as capturas, seus inventários e os mapas de pixels divergentes.
+      - [catalog.ts](../../tests/suites/platform/visual/catalog.ts) — Define a cobertura por rota e prepara a questão com duas fontes no acervo temporário.
+      - [document.ts](../../tests/suites/platform/visual/document.ts) — Levanta a estrutura, a acessibilidade, as medidas e os estilos do documento renderizado.
+      - [journey.ts](../../tests/suites/platform/visual/journey.ts) — Opera painéis e questões e registra as dimensões e os quadros das animações.

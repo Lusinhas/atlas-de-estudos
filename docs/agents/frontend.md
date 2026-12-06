@@ -132,6 +132,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/editor/layout/](../../services/frontend/src/features/editor/layout/)**
 
+- [banner.tsx](../../services/frontend/src/features/editor/layout/banner.tsx) — Monta a abertura compartilhada pelas telas de entrada e de trabalho da área editorial.
 - [dashboard.tsx](../../services/frontend/src/features/editor/layout/dashboard.tsx) — Exibe o painel inicial da administração com atalhos aos recursos editoriais.
 - [editor.tsx](../../services/frontend/src/features/editor/layout/editor.tsx) — Seleciona a tela administrativa a partir da sessão, do recurso e da operação solicitada.
 - [index.ts](../../services/frontend/src/features/editor/layout/index.ts) — Expõe o componente que decide entre login, painel e edição de um recurso.
@@ -221,7 +222,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/home/landing/](../../services/frontend/src/features/home/landing/)**
 
 - [index.ts](../../services/frontend/src/features/home/landing/index.ts) — Expõe a abertura da página inicial e os atalhos para os caminhos de estudo.
-- [paths.tsx](../../services/frontend/src/features/home/landing/paths.tsx) — Monta os cartões que levam às principais áreas de estudo.
+- [paths.tsx](../../services/frontend/src/features/home/landing/paths.tsx) — Monta os cartões inteiramente clicáveis que levam à biblioteca, às provas e à oficina de redação.
 - [welcome.tsx](../../services/frontend/src/features/home/landing/welcome.tsx) — Apresenta o título, a ilustração e a ação principal da capa.
 
 </details>
@@ -955,6 +956,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [indicator.ts](../../services/frontend/src/ui/tabs/indicator.ts) — Mede os recortes do indicador e considera as quebras de linha e a preferência de movimento.
 - [history.ts](../../services/frontend/src/ui/tabs/history.ts) — Guarda os caminhos da aba de origem e da escolhida até a chegada da página ou o cancelamento da navegação.
 
+**[ui/sculpture/](../../services/frontend/src/ui/sculpture/)**
+
+- [index.tsx](../../services/frontend/src/ui/sculpture/index.tsx) — Carrega a cena em tela e suspende a rotação conforme visibilidade e preferência de movimento.
+- [display.ts](../../services/frontend/src/ui/sculpture/display.ts) — Define a resolução da cena e aplica retícula à iluminação WebGL.
+- [model.ts](../../services/frontend/src/ui/sculpture/model.ts) — Constrói os modelos tridimensionais dos livros, da estante, do caderno e do simulado.
+- [scene.ts](../../services/frontend/src/ui/sculpture/scene.ts) — Renderiza a cena em WebGL com Three.js, controla a rotação e libera a geometria ao sair.
+
 **[ui/common/](../../services/frontend/src/ui/common/)**
 
 - [brand.tsx](../../services/frontend/src/ui/common/brand.tsx) — Compõe a marca do Atlas utilizada na navegação.
@@ -979,15 +987,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, a ilustração, os ícones e o aviso compartilhado.
 - [symbols.tsx](../../services/frontend/src/ui/elements/symbols.tsx) — Define os traços dos pictogramas próprios do Atlas e os apresenta como SVG.
 
-**[ui/footer/](../../services/frontend/src/ui/footer/)**
-
-- [index.ts](../../services/frontend/src/ui/footer/index.ts) — Expõe o rodapé da estrutura compartilhada.
-- [bar.tsx](../../services/frontend/src/ui/footer/bar.tsx) — Reúne a marca e os atalhos para aulas, caderno, sincronização e créditos.
-- [credits.tsx](../../services/frontend/src/ui/footer/credits.tsx) — Abre os créditos das ilustrações no painel nativo do rodapé.
-
 **[ui/header/](../../services/frontend/src/ui/header/)**
 
-- [header.tsx](../../services/frontend/src/ui/header/header.tsx) — Compõe as duas faixas de navegação e mostra a busca interativa ou o atalho de entrada conforme a sessão.
+- [header.tsx](../../services/frontend/src/ui/header/header.tsx) — Compõe a barra única, os painéis de navegação e busca e o atalho de entrada conforme a sessão.
 - [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho e os mecanismos de ordem e posicionamento da faixa de seções.
 - [links.tsx](../../services/frontend/src/ui/header/links.tsx) — Define os destinos, a ordem das seções e os links pessoais exibidos na navegação.
 - [pointer.ts](../../services/frontend/src/ui/header/pointer.ts) — Conserva o realce do atalho pessoal sob o mouse ao trocar de página e o libera ao mover o ponteiro.

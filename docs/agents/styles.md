@@ -20,7 +20,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ## [documentation/](../../services/frontend/src/styles/documentation/)
 
 - [index.ts](../../services/frontend/src/styles/documentation/index.ts) — Reúne os estilos do documento técnico e da interface Swagger.
-- [layout.css](../../services/frontend/src/styles/documentation/layout.css) — Adapta as faixas de navegação do Atlas e o espaço da página ao modo de consulta da API.
+- [layout.css](../../services/frontend/src/styles/documentation/layout.css) — Organiza as faixas de navegação e a abertura da documentação com o acesso à especificação OpenAPI.
 - [viewer.css](../../services/frontend/src/styles/documentation/viewer.css) — Ajusta controles, foco e colunas do Swagger às dimensões do conteúdo e da tela.
 
 ## [verification/](../../services/frontend/src/styles/verification/)
@@ -75,9 +75,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [home/about/](../../services/frontend/src/styles/home/about/)
 
 - [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega cartões de estudo, apresentação do caderno, ilustração das dúvidas e itens do acordeão do início.
-- [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Posiciona a ilustração das perguntas frequentes.
+- [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Define a largura e o espaçamento da seção Sobre o Atlas em uma coluna.
 - [notebook.css](../../services/frontend/src/styles/home/about/notebook.css) — Formata a chamada para o caderno, o botão de acesso e a folha ilustrada que demonstra os registros.
-- [paths.css](../../services/frontend/src/styles/home/about/paths.css) — Distribui os cartões de caminhos de estudo e ajusta as cores, ilustrações e ações de cada cartão.
+- [paths.css](../../services/frontend/src/styles/home/about/paths.css) — Distribui o cartão em destaque ao lado dos demais caminhos e desenha os estados de foco, passagem do ponteiro e pressão.
 - [questions.css](../../services/frontend/src/styles/home/about/questions.css) — Desenha os itens de perguntas frequentes, seus ícones e os controles de abrir e fechar cada resposta.
 
 ### [home/landing/](../../services/frontend/src/styles/home/landing/)
@@ -85,8 +85,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/home/landing/index.ts) — Carrega a grade de boas-vindas, o cartaz, suas animações e os ajustes para telas estreitas.
 - [mobile.css](../../services/frontend/src/styles/home/landing/mobile.css) — Reposiciona o cartaz e redimensiona o título e os botões da abertura conforme a largura disponível.
 - [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Anima a entrada do texto de boas-vindas e o assentamento da ilustração quando o visitante permite movimento.
-- [poster.css](../../services/frontend/src/styles/home/landing/poster.css) — Monta o cartaz do início com moldura, a imagem interna e as duas decorações sobrepostas.
-- [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Compõe a abertura do início com título, trecho em destaque, descrição e linha de ações.
+- [poster.css](../../services/frontend/src/styles/home/landing/poster.css) — Compõe a ilustração do início com linhas orbitais e uma trama pontilhada.
+- [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Define o painel azul da abertura, a grade de fundo e a composição de título, descrição e ações.
 
 ## [notebook/](../../services/frontend/src/styles/notebook/)
 
@@ -150,7 +150,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [practice/desktop/](../../services/frontend/src/styles/practice/desktop/)
 
-- [index.ts](../../services/frontend/src/styles/practice/desktop/index.ts) — Reúne os ajustes para desktop dos formulários de prática, das abas da oficina e do arquivo de provas.
+- [index.ts](../../services/frontend/src/styles/practice/desktop/index.ts) — Reúne os ajustes de composição dos catálogos, dos formulários de prática e das abas da oficina.
+- [catalog.css](../../services/frontend/src/styles/practice/desktop/catalog.css) — Separa ferramentas de busca e resultados, dispõe fichas de catálogo e destaca o acesso aos simulados.
 - [frame.css](../../services/frontend/src/styles/practice/desktop/frame.css) — Dimensiona a arte dos banners e as colunas de busca, seleção e filtros de prática no desktop.
 - [writing.css](../../services/frontend/src/styles/practice/desktop/writing.css) — Dimensiona as abas da oficina no desktop e destaca a seção atual por fundo, borda e sombra.
 
@@ -293,7 +294,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/components/](../../services/frontend/src/styles/ui/components/)
 
 - [index.ts](../../services/frontend/src/styles/ui/components/index.ts) — Carrega botões e campos, layout de página, adaptações móveis e formatação de conteúdo rico.
-- [content.css](../../services/frontend/src/styles/ui/components/content.css) — Apresenta conteúdo rico com tabelas, fórmulas KaTeX, imagens, citações e rolagem dos blocos largos.
+- [content.css](../../services/frontend/src/styles/ui/components/content.css) — Apresenta conteúdo rico e define a escala pixelada e o controle dos objetos 3D.
 - [controls.css](../../services/frontend/src/styles/ui/components/controls.css) — Define estados de botões, grupos de ações e o aspecto compartilhado dos campos de formulário.
 - [mobile.css](../../services/frontend/src/styles/ui/components/mobile.css) — Adapta a abertura ilustrada, os painéis e as ações da página indisponível a telas estreitas.
 - [page.css](../../services/frontend/src/styles/ui/components/page.css) — Compõe a navegação por caminho, o banner, os painéis e os estados vazio e de página indisponível.
@@ -303,23 +304,16 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/ui/document/index.ts) — Carrega as fontes, os estilos básicos, os recursos de acessibilidade e as transições de página.
 - [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo ao receber foco e respeita as preferências de movimento e os limites da página.
 - [base.css](../../services/frontend/src/styles/ui/document/base.css) — Define as cores do tema, a tipografia geral, o dimensionamento dos elementos e a largura do conteúdo.
-- [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais Inter normal e itálica e Atlas Incisa com pesos variáveis.
+- [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais Instrument Sans, Atlas Incisa e Atlas Incisa Pixel.
 - [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Define as transições entre páginas e a faixa de carregamento da navegação e dos catálogos.
-
-### [ui/footer/](../../services/frontend/src/styles/ui/footer/)
-
-- [index.ts](../../services/frontend/src/styles/ui/footer/index.ts) — Carrega os estilos do rodapé.
-- [bar.css](../../services/frontend/src/styles/ui/footer/bar.css) — Organiza a marca e os atalhos nas larguras de computador e celular.
-- [credits.css](../../services/frontend/src/styles/ui/footer/credits.css) — Posiciona o painel de créditos e anima sua abertura e seu fechamento.
-- [motion.css](../../services/frontend/src/styles/ui/footer/motion.css) — Define o relevo dos controles e a transição do atalho ativo entre páginas.
 
 ### [ui/header/](../../services/frontend/src/styles/ui/header/)
 
-- [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega as duas faixas do cabeçalho, os estados dos links e suas versões móveis e compactas.
+- [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega a barra única do cabeçalho, os estados dos links e os painéis compactos.
 - [brand.css](../../services/frontend/src/styles/ui/header/brand.css) — Alinha a marca, seu subtítulo e a busca global na faixa superior do cabeçalho.
 - [compact.css](../../services/frontend/src/styles/ui/header/compact.css) — Abrevia os controles editoriais e do caderno e reduz o espaço da marca nos menores tamanhos de tela.
-- [links.css](../../services/frontend/src/styles/ui/header/links.css) — Alinha os atalhos de caderno e sincronização e destaca a seção ativa na segunda faixa de navegação.
-- [mobile.css](../../services/frontend/src/styles/ui/header/mobile.css) — Reposiciona busca, marca e atalhos do cabeçalho em tablets e celulares, antes dos ajustes mais compactos.
+- [links.css](../../services/frontend/src/styles/ui/header/links.css) — Alinha os atalhos de caderno e sincronização e destaca a seção ativa na barra única de navegação.
+- [mobile.css](../../services/frontend/src/styles/ui/header/mobile.css) — Estiliza o menu expansível de navegação e os atalhos pessoais em telas menores.
 
 ### [ui/interaction/](../../services/frontend/src/styles/ui/interaction/)
 

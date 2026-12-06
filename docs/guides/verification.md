@@ -44,6 +44,7 @@ Os dois primeiros comandos preparam o Chromium do Playwright e instalam a versã
 | Verificar Biome e tipos | `make check-ts` |
 | Executar testes Rust de domínio e migrações e testes Bun do frontend | `make test-unit` |
 | Testar a API via HTTP em Rust e a interface em Chromium após compilar | `make test-http`, `make test-browser` |
+| Auditar a interface a partir do build local | `bun run --cwd tests audit-design` |
 | Conferir a sintaxe e as expressões do GitHub Actions | `make check-workflows`, com actionlint instalado |
 | Testar a ordem de publicação, os bindings e a interrupção após falha | `make test-operations` |
 | Exportar, restaurar e verificar um acervo de teste em dois ambientes locais | `make test-recovery` |
@@ -51,6 +52,18 @@ Os dois primeiros comandos preparam o Chromium do Playwright e instalam a versã
 | Consultar avisos das dependências | `make audit`, com cargo-audit instalado |
 
 O cenário de recuperação de senha usa o executável `openssl` para emitir um certificado de curta duração para `127.0.0.1`. O navegador reconhece a chave desse cenário e o cliente da caixa de saída verifica o certificado. Os Workers e as mensagens do Miniflare ficam no computador do teste.
+
+## Auditoria visual
+
+Compile o projeto com `make build` e prepare o Chromium com `make chromium`. A auditoria abre os Workers locais com um acervo temporário e visita as rotas públicas e os estados autenticados de conta e administração em quatro larguras. O relatório inclui o HTML renderizado, a árvore de acessibilidade, medidas, fontes, estilos, capturas completas e detalhes dos elementos interativos. As jornadas da questão e da conta também registram os quadros e as dimensões durante as animações, com e sem movimento reduzido.
+
+```sh
+bun run --cwd tests audit-design
+bun run --cwd tests audit-design --current http://127.0.0.1:8791 \
+  --reference http://127.0.0.1:8792 --width 390 --follow-links --out /tmp/atlas-auditoria
+```
+
+As sessões de teste são criadas quando a auditoria inicia o próprio fixture. Para comparar versões, sirva o mesmo acervo sintético nas duas origens locais. Use `--route` e `--width` quantas vezes forem necessárias para limitar o recorte. O modo `--follow-links` explora links internos e lista as rotas restantes quando alcança `--limit`. O processo retorna código 1 quando há diferenças, erros na execução ou rotas pendentes no modo de exploração. O caminho do `relatorio.json` aparece ao final da execução.
 
 ## Política de dependências Rust
 
