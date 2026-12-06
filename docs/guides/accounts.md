@@ -18,9 +18,13 @@ No modo restrito, entre pelo **Início** com o e-mail e a senha da sua conta. A 
 
 No painel administrativo, abra o menu da conta e selecione **Contas e acesso**. Em **Acesso à plataforma**, marque **Permitir que estudantes criem contas** para abrir o cadastro no site. Todo cadastro feito pelo visitante recebe o cargo **Estudante**. Com o cadastro fechado, use **Criar conta de estudante** no painel para cadastrar uma pessoa. A troca de cargo ou a desativação encerra as sessões daquela conta.
 
+Para abrir o cadastro pela configuração do ambiente, use `ATLAS_STUDENT_REGISTRATION_OPEN=1` no Worker do backend. Em desenvolvimento, inicie com `ATLAS_STUDENT_REGISTRATION_OPEN=1 make dev`. Para publicar pelo GitHub Actions, adicione a variável ao ambiente `production` e execute o fluxo de publicação. Use `0` para fechar o cadastro. Qualquer valor preenchido bloqueia a opção no painel. Para voltar à preferência salva, deixe a variável vazia ou remova-a da configuração. O Atlas conserva a preferência salva e continua aplicando a política de confirmação de e-mail.
+
 Quando o cadastro exige confirmação, o site abre **Confira seu e-mail**. Quem acabou de se cadastrar pode solicitar outro envio nessa tela. O endereço fica apenas na memória da aba até sair desse fluxo ou recarregar a página.
 
 Desmarque **Exigir login para acessar o acervo** para permitir leitura anônima. Nesse modo, o painel usa as credenciais editoriais próprias, definidas no provisionamento. Para voltar ao modo restrito, mantenha pelo menos um administrador ativo, com o e-mail confirmado se essa política estiver ligada. Antes de salvar, confirme que consegue entrar com essa conta.
+
+Para usar o modo aberto pela configuração do ambiente, defina `ATLAS_STUDENT_ACCESS_REQUIRED=0` no Worker do backend. Em desenvolvimento, inicie com `ATLAS_STUDENT_ACCESS_REQUIRED=0 make dev`. No GitHub Actions, adicione a variável ao ambiente `production` e execute o fluxo de publicação. Use `1` para exigir login. Qualquer valor preenchido bloqueia a opção no painel. Para voltar à preferência salva, deixe a variável vazia ou remova-a da configuração. O modo aberto libera a leitura do acervo e continua exigindo credenciais editoriais no painel.
 
 ## Escolher uma nova senha
 
@@ -33,6 +37,8 @@ O cadastro, a criação pelo painel, a troca e a recuperação usam a mesma veri
 Na entrada, marque **Lembrar de mim** para manter a sessão ao fechar e reabrir o navegador, até completar oito horas após concluir o login. A opção começa desmarcada. Nesse caso, o navegador recebe um cookie de sessão e pode preservá-lo se tiver restauração de abas ativa. O limite de oito horas vale nos dois casos. Enquanto a segunda etapa estiver pendente, o login tem cinco minutos para ser concluído e o cookie continua sendo de sessão.
 
 ## Confirmar endereços de e-mail
+
+No Worker do backend, use `ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED=1` para exigir confirmação ou `0` para dispensá-la. Um valor preenchido bloqueia essa opção no painel. Deixe a variável vazia ou ausente para voltar à preferência salva. No GitHub Actions, configure-a no ambiente `production`.
 
 1. No painel da Cloudflare, configure o **Email Sending** e verifique o domínio do remetente. No plano gratuito, o serviço só envia para destinatários verificados na Cloudflare. Para cadastrar estudantes com endereços arbitrários, use o plano pago.
 2. Configure `STUDENT_EMAIL_FROM` com o endereço autorizado e `WEB_DOMAIN` com a origem HTTPS do frontend. No GitHub Actions, use as variáveis do ambiente `production`. A publicação configura o binding `STUDENT_EMAIL` e fornece a origem ao Worker do backend.

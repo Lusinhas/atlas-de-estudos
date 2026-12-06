@@ -10,6 +10,9 @@ O Worker público atende o domínio do Atlas. Seu binding `API` chama o backend.
 | `ATLAS_R2_BUCKET` | Nome do bucket. Também aceita `R2_BUCKET`. |
 | `WEB_DOMAIN` | Domínio HTTPS do frontend para as verificações de origem. |
 | `STUDENT_EMAIL_FROM` | Remetente opcional autorizado no Cloudflare Email Service para as confirmações. |
+| `ATLAS_STUDENT_REGISTRATION_OPEN` | Use `1` para abrir o cadastro público ou `0` para fechá-lo. Deixe a variável vazia para aplicar a preferência salva no D1. |
+| `ATLAS_STUDENT_ACCESS_REQUIRED` | Use `0` para permitir leitura anônima do acervo ou `1` para exigir login. Deixe a variável vazia para aplicar a preferência salva no D1. |
+| `ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED` | Use `1` para exigir confirmação de e-mail ou `0` para dispensá-la. Deixe a variável vazia para aplicar a preferência salva no D1. |
 
 ## Publicação automática pelo GitHub
 
@@ -22,7 +25,7 @@ Configure o ambiente **production** em *Settings → Environments* do repositór
 | Em `production` | O que cadastrar |
 | --- | --- |
 | Environment secrets | `CLOUDFLARE_API_TOKEN` com acesso para publicar os Workers e aplicar as migrações no D1 da instalação |
-| Environment variables | `CLOUDFLARE_ACCOUNT_ID` e os nomes dos Workers, do D1 e do R2, `WEB_DOMAIN` e, se usados, `STUDENT_EMAIL_FROM` e `ATLAS_MONITORING` |
+| Environment variables | `CLOUDFLARE_ACCOUNT_ID`, os nomes dos Workers, do D1 e do R2, `WEB_DOMAIN` e as opções da tabela acima usadas pela instalação. |
 
 Antes da primeira publicação, confirme que o ID do D1 e o nome do R2 apontam para o acervo existente. Se o ambiente exigir aprovação, o GitHub aguarda a liberação antes de entregar o token ao job. Uma revisão que já saiu da ponta da `master` é recusada antes da migração.
 

@@ -40,3 +40,21 @@ export async function configFor(name: "frontend" | "backend") {
 
   return { folder, path, value };
 }
+
+export function studentPolicyBindings() {
+  const names = [
+    "ATLAS_STUDENT_REGISTRATION_OPEN",
+    "ATLAS_STUDENT_ACCESS_REQUIRED",
+    "ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED",
+  ];
+  const bindings: Record<string, string> = {};
+
+  for (const name of names) {
+    const value = Bun.env[name];
+    if (value !== undefined) {
+      bindings[name] = value;
+    }
+  }
+
+  return bindings;
+}

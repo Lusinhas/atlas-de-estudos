@@ -78,6 +78,9 @@ Na raiz do projeto, execute `cp -n .env.example .env`. Abra o arquivo `.env` em 
 | `ATLAS_R2_BUCKET` | Nome exato do bucket R2 que contém ou receberá as mídias. |
 | `WEB_DOMAIN` | Origem HTTPS usada pelos estudantes, por exemplo `https://estudos.example.org`, sem caminho ou parâmetros. |
 | `STUDENT_EMAIL_FROM` | Endereço autorizado no Cloudflare Email Sending para enviar links de recuperação de senha e de confirmação de cadastro. Preencha se quiser oferecer esses envios. |
+| `ATLAS_STUDENT_REGISTRATION_OPEN` | Variável opcional do ambiente `production`. Use `1` para abrir o cadastro público ou `0` para fechá-lo. Se a variável estiver ausente, o GitHub Actions publica um valor vazio e prevalece a preferência salva no painel. |
+| `ATLAS_STUDENT_ACCESS_REQUIRED` | Variável opcional do ambiente `production`. Use `0` para liberar a leitura anônima do acervo ou `1` para exigir login. Se a variável estiver ausente, o GitHub Actions publica um valor vazio e prevalece a preferência salva no painel. |
+| `ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED` | Variável opcional do ambiente `production`. Use `1` para exigir confirmação de e-mail ou `0` para dispensá-la. Se a variável estiver ausente, o GitHub Actions publica um valor vazio e prevalece a preferência salva no painel. |
 | `CLOUDFLARE_API_TOKEN` | Deixe vazio se fez login no navegador. Para publicação por automação, é o token secreto da Cloudflare. |
 
 Rode as duas consultas abaixo. O nome e o UUID do banco e o nome do bucket devem aparecer na conta escolhida. Em uma atualização, compare esses valores com os recursos ligados ao site atual. Um UUID válido de outro banco pode levar a um site saudável com o acervo errado. A listagem de buckets exige acesso de leitura ao R2. Se o token de publicação tiver escopo mais restrito, faça essa conferência pelo painel com sua conta.

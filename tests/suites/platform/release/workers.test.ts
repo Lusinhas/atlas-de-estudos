@@ -9,6 +9,9 @@ const settings = {
   ATLAS_R2_BUCKET: "test-media",
   WEB_DOMAIN: "https://atlas.example.org",
   ATLAS_MONITORING: "0",
+  ATLAS_STUDENT_REGISTRATION_OPEN: "1",
+  ATLAS_STUDENT_ACCESS_REQUIRED: "0",
+  ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED: "1",
 };
 const previous = Object.fromEntries(
   Object.keys(settings).map((key) => [key, Bun.env[key]]),
@@ -70,11 +73,17 @@ test("publica o backend antes do frontend e preserva os bindings da instalação
     if (config.name === settings.ATLAS_BACKEND_WORKER) {
       expect(config.keep_vars).toBe(true);
       expect(config.vars.WEB_ORIGIN).toBe(settings.WEB_DOMAIN);
+      expect(config.vars.ATLAS_STUDENT_REGISTRATION_OPEN).toBe("1");
+      expect(config.vars.ATLAS_STUDENT_ACCESS_REQUIRED).toBe("0");
+      expect(config.vars.ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED).toBe("1");
       expect(config.r2_buckets).toEqual([
         { binding: "MEDIA", bucket_name: settings.ATLAS_R2_BUCKET },
       ]);
     } else {
       expect(config.workers_dev).toBe(true);
+      expect(config.vars.ATLAS_STUDENT_REGISTRATION_OPEN).toBeUndefined();
+      expect(config.vars.ATLAS_STUDENT_ACCESS_REQUIRED).toBeUndefined();
+      expect(config.vars.ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED).toBeUndefined();
       expect(config.services).toEqual([
         { binding: "API", service: settings.ATLAS_BACKEND_WORKER },
       ]);
@@ -85,6 +94,28 @@ test("publica o backend antes do frontend e preserva os bindings da instalação
     settings.ATLAS_BACKEND_WORKER,
     settings.ATLAS_FRONTEND_WORKER,
   ]);
+});
+
+test("encaminha valores vazios para devolver o controle ao painel", async () => {
+  Bun.env.ATLAS_STUDENT_REGISTRATION_OPEN = "";
+  Bun.env.ATLAS_STUDENT_ACCESS_REQUIRED = "";
+  Bun.env.ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED = "";
+
+  try {
+    await release("plan", async ([, , path]) => {
+      const config = await Bun.file(path).json();
+      if (config.name === settings.ATLAS_BACKEND_WORKER) {
+        expect(config.vars.ATLAS_STUDENT_REGISTRATION_OPEN).toBe("");
+        expect(config.vars.ATLAS_STUDENT_ACCESS_REQUIRED).toBe("");
+        expect(config.vars.ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED).toBe("");
+      }
+    });
+  } finally {
+    Bun.env.ATLAS_STUDENT_REGISTRATION_OPEN = settings.ATLAS_STUDENT_REGISTRATION_OPEN;
+    Bun.env.ATLAS_STUDENT_ACCESS_REQUIRED = settings.ATLAS_STUDENT_ACCESS_REQUIRED;
+    Bun.env.ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED =
+      settings.ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED;
+  }
 });
 
 test("ativa somente os logs solicitados nos dois Workers de produção", async () => {

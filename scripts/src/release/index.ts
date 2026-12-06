@@ -1,6 +1,6 @@
 import { unlink } from "node:fs/promises";
 
-import { monitoring, wrangler } from "../workers";
+import { monitoring, studentPolicyBindings, wrangler } from "../workers";
 import { target } from "./options";
 import { sender } from "./sender";
 
@@ -25,6 +25,7 @@ export async function release(action: Operation, execute = wrangler) {
         ...(email.binding && { send_email: [email.binding] }),
         vars: {
           ATLAS_MONITORING: flag,
+          ...studentPolicyBindings(),
           ...(email.address && { STUDENT_EMAIL_FROM: email.address }),
           ...(setup.origin && { WEB_ORIGIN: setup.origin }),
         },

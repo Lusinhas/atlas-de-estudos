@@ -42,7 +42,7 @@ O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute
       - [index.ts](../../scripts/src/local/index.ts) — Inicia os serviços ou despacha o provisionamento editorial e as migrações conforme o comando local solicitado.
       - [account.ts](../../scripts/src/local/account.ts) — Provisiona as contas iniciais na instalação D1 local.
       - [config.ts](../../scripts/src/local/config.ts) — Obtém a porta e o diretório de estado da instalação local.
-      - [host.ts](../../scripts/src/local/host.ts) — Conecta os dois Workers, o binding de serviço, os assets, D1 e R2 dentro do Miniflare.
+      - [host.ts](../../scripts/src/local/host.ts) — Conecta os dois Workers, o binding de serviço, os assets, D1 e R2 dentro do Miniflare e encaminha as políticas locais de conta ao backend.
       - [key.ts](../../scripts/src/local/key.ts) — Cria atomicamente uma chave aleatória no diretório de estado local e a reutiliza nas próximas execuções.
     - **notices/**
       - [index.ts](../../scripts/src/notices/index.ts) — Reúne o aviso de dependências, a licença do Atlas e os avisos da biblioteca padrão no artefato do backend.

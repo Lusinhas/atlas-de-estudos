@@ -2,7 +2,7 @@ import { join } from "node:path";
 
 import { convertV4MiniflareOptions, Miniflare } from "miniflare";
 
-import { worker } from "../workers";
+import { studentPolicyBindings, worker } from "../workers";
 import { location } from "./config";
 import { localKey } from "./key";
 
@@ -40,6 +40,7 @@ export async function localOptions({ state, port } = location()) {
     ...back.options.bindings,
     ATLAS_STUDENT_MFA_KEY: await localKey(state),
     ATLAS_STUDENT_LOCAL: "1",
+    ...studentPolicyBindings(),
   };
   back.options.d1Databases = { DB: database.database_id || database.database_name };
   back.options.r2Buckets = { MEDIA: Bun.env.ATLAS_LOCAL_BUCKET || bucket.bucket_name };

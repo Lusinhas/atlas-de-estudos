@@ -17,11 +17,13 @@ try {
   }
 
   const restricted = Bun.env.ATLAS_TEST_RESTRICTED === "1";
+  const storedOpen = Bun.env.ATLAS_TEST_STORED_OPEN === "1";
+  const verifyEmail = Bun.env.ATLAS_TEST_VERIFY_EMAIL === "1";
   const recoveryMode = Bun.env.ATLAS_TEST_PASSWORD_RESET;
   const webOrigin =
     recoveryMode === "enabled" ? "https://recovery.example.invalid" : undefined;
   let recoveryKey: string | undefined;
-  const server = await fixture(0, true, restricted, async (options) => {
+  const server = await fixture(0, true, restricted && !storedOpen, async (options) => {
     if (recoveryMode === "enabled" || recoveryMode === "disabled") {
       recoveryKey = await localKey(options.state);
     }
@@ -40,9 +42,20 @@ try {
       )
       .bind("synthetic-legacy-session-id")
       .run();
-    const student = restricted
-      ? await students(server.host, Bun.env.ATLAS_TEST_VERIFY_EMAIL === "1")
-      : undefined;
+    const student = restricted ? await students(server.host, verifyEmail) : undefined;
+    if (verifyEmail && Bun.env.ATLAS_STUDENT_REGISTRATION_OPEN === "1") {
+      await db
+        .prepare("UPDATE student_settings SET registration_open=0 WHERE id=1")
+        .run();
+    }
+
+    if (storedOpen && verifyEmail && student) {
+      await db
+        .prepare("UPDATE student_users SET role='admin',email_verified=0 WHERE email=?")
+        .bind(student.publisher)
+        .run();
+    }
+
     const reset =
       student && recoveryKey
         ? await recovery(server.host, student.email, recoveryKey)

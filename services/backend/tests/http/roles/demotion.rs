@@ -3,7 +3,7 @@ use serde_json::json;
 use crate::{
     access,
     contracts::Session,
-    host::{Site, json_body},
+    host::{Fixture, Site, json_body},
 };
 
 pub(super) fn verify(
@@ -42,4 +42,30 @@ pub(super) fn verify(
     assert_eq!(logout.status(), 200);
     assert_eq!(site.get("/api/catalog", &panel).status(), 401);
     super::patch(site, editor_path, &panel, "admin", 401);
+}
+
+#[test]
+fn runtime_required_access_preserves_the_last_verified_administrator() {
+    let (fixture, site) = Fixture::persisted_open_catalog("1", true);
+    let student = site.settings.student.as_ref().unwrap();
+    let admin = super::panel(&site, &student.admin, "admin");
+    let headers = super::headers(&admin);
+    let policy = "/api/admin/student-settings";
+    let denied = site.write("PATCH", policy, &headers, json!({"accessRequired":false}));
+    assert_eq!(denied.status(), 409);
+    assert_eq!(json_body(denied)["error"]["code"], "POLICY_LOCKED");
+
+    let changed =
+        site.write("PATCH", policy, &headers, json!({"registrationOpen":false}));
+    assert_eq!(changed.status(), 200);
+    let body = json_body(changed);
+    assert_eq!(body["accessRequired"], false);
+    assert_eq!(body["accessRequiredOverride"], true);
+    assert_eq!(body["registrationOpen"], false);
+
+    let target = super::account_path(&site, &student.admin, &admin);
+    let refused = site.write("PATCH", &target, &headers, json!({"disabled":true}));
+    assert_eq!(refused.status(), 409);
+    assert_eq!(site.get("/api/admin/me", &headers).status(), 200);
+    fixture.finish();
 }
