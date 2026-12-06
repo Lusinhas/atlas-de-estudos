@@ -3,7 +3,7 @@ use axum::http::header::{CONTENT_DISPOSITION, CONTENT_TYPE};
 use axum::response::{IntoResponse, Response};
 use serde_json::json;
 
-use super::plan::verify;
+use super::verify;
 use crate::features::account::authorize;
 use crate::features::archive::format::{Manifest, Package, table};
 use crate::platform::store::Db;

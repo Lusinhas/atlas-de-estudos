@@ -1,4 +1,6 @@
-use crate::features::archive::format::{Manifest, Package, Part, table, unpack};
+use crate::features::archive::format::{
+    Manifest, Package, Part, sections, table, unpack,
+};
 use flate2::read::GzDecoder;
 use std::io::Read;
 
@@ -52,6 +54,38 @@ fn archive_catalog_only_contains_public_material() {
 
     assert!(!table("assets").unwrap().projection().contains("object_key"));
     assert!(unpack(b"arbitrary file").is_err());
+}
+
+#[test]
+fn selected_sections_follow_archive_order_and_resolve_table_names() {
+    let chosen = sections(Some("essay_prompts,assets,essays")).unwrap();
+    assert_eq!(
+        chosen
+            .iter()
+            .map(|table| table.section())
+            .collect::<Vec<_>>(),
+        ["assets", "essays"]
+    );
+    assert_eq!(sections(None).unwrap()[0].name, "institutions");
+    for rejected in ["", "assets,", "question_solutions", "unknown"] {
+        assert!(sections(Some(rejected)).is_err());
+    }
+}
+
+#[test]
+fn volume_limits_allow_the_boundary_and_keep_large_single_rows_together() {
+    let mut part = Part::new(0);
+    assert!(!part.split_before(9 * 1024 * 1024));
+    part.add(10, None);
+    assert!(!part.split_before(8 * 1024 * 1024 - 12));
+    assert!(part.split_before(8 * 1024 * 1024 - 11));
+
+    for _ in 1..63 {
+        part.add(10, None);
+    }
+    assert!(!part.split_before(10));
+    part.add(10, None);
+    assert!(part.split_before(10));
 }
 
 #[test]

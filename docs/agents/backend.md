@@ -183,7 +183,8 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `format/`
         - [mod.rs](../../services/backend/src/features/archive/format/mod.rs) — Apresenta o contrato comum de tabelas, manifestos, volumes e rotinas TAR.GZ ao módulo de armazenamento.
         - [package.rs](../../services/backend/src/features/archive/format/package.rs) — Monta o TAR.GZ com manifesto, registros e mídia, contabilizando cabeçalhos e preenchimento de cada entrada.
-        - [receipt.rs](../../services/backend/src/features/archive/format/receipt.rs) — Modela manifesto, versão, volume e métricas de tamanho usadas pelo plano de exportação.
+        - [part.rs](../../services/backend/src/features/archive/format/part.rs) — Calcula as divisões por quantidade e tamanho e descreve cada volume para download.
+        - [receipt.rs](../../services/backend/src/features/archive/format/receipt.rs) — Define o manifesto, a versão, os arquivos de conteúdo e a identificação do volume no pacote.
         - [unpack.rs](../../services/backend/src/features/archive/format/unpack.rs) — Descompacta arquivos sob limites de tamanho e entradas e valida caminhos e duplicatas antes de ler o manifesto.
       - `restore/`
         - [children.rs](../../services/backend/src/features/archive/restore/children.rs) — Restaura alternativas e resolução pertencentes a uma questão importada.
@@ -194,8 +195,8 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [download.rs](../../services/backend/src/features/archive/store/download.rs) — Valida revisão e faixa do volume, lê linhas e objetos R2 correspondentes e entrega o TAR.GZ para download.
         - [import.rs](../../services/backend/src/features/archive/store/import.rs) — Valida sessão e arquivo enviado, interpreta as seções do manifesto e registra a restauração em lote com auditoria.
         - [media.rs](../../services/backend/src/features/archive/store/media.rs) — Escreve mídia importada em local provisório e condiciona a publicação ao journal e à revisão do objeto anterior.
-        - [mod.rs](../../services/backend/src/features/archive/store/mod.rs) — Expõe as operações autenticadas de planejar, baixar e restaurar volumes.
-        - [plan.rs](../../services/backend/src/features/archive/store/plan.rs) — Particiona o acervo em volumes limitados e fornece a revisão usada para impedir misturar lotes de catálogos diferentes.
+        - [mod.rs](../../services/backend/src/features/archive/store/mod.rs) — Conecta as operações de transferência e confere a revisão comum ao plano e ao download.
+        - [plan.rs](../../services/backend/src/features/archive/store/plan.rs) — Percorre as seções escolhidas, ordena os volumes e soma os registros de cada seção.
     - `bank/`
       - [mod.rs](../../services/backend/src/features/bank/mod.rs) — Registra as rotas públicas de listagem e detalhe de questões e provas.
       - `listing/`
