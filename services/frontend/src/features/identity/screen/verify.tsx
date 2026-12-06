@@ -4,6 +4,7 @@ import { useFragment } from "~/features/identity/access";
 import { Action } from "~/features/identity/controls";
 import { IdentityPanel } from "~/features/identity/layout/status";
 import { submit } from "~/features/identity/session";
+import { ButtonLink } from "~/ui/elements";
 
 export function Verify() {
   const [token, clear] = useFragment();
@@ -19,9 +20,9 @@ export function Verify() {
         <>
           <p role="status">Você já pode entrar no Atlas com seu e-mail e senha.</p>
           <div className="actions">
-            <a className="button primary" href="/?conta=entrar">
+            <ButtonLink href="/?conta=entrar" primary press>
               Entrar
-            </a>
+            </ButtonLink>
           </div>
         </>
       ) : token ? (
@@ -43,9 +44,9 @@ export function Verify() {
         <>
           <p>Abra o link de verificação enviado ao seu e-mail.</p>
           <div className="actions">
-            <a className="button primary" href="/">
+            <ButtonLink href="/" primary press>
               Voltar ao início
-            </a>
+            </ButtonLink>
           </div>
         </>
       )}

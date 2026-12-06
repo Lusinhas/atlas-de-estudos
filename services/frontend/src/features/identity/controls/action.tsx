@@ -1,5 +1,5 @@
 import { type FormEvent, type ReactNode, useEffect, useRef, useState } from "react";
-import { Toast } from "~/ui/elements";
+import { Toast, usePress } from "~/ui/elements";
 
 export function Action({
   label,
@@ -16,6 +16,8 @@ export function Action({
   onBusy?: (busy: boolean) => void;
   children?: ReactNode;
 }) {
+  const press = variant === "primary";
+  const control = usePress<HTMLButtonElement>(press);
   const active = useRef<AbortController | null>(null);
   const [ready, setReady] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -65,7 +67,9 @@ export function Action({
 
   const send = (
     <button
+      ref={control}
       type="submit"
+      data-press={press || undefined}
       className={`button ${variant === "danger" ? "account-danger" : variant}`}
       disabled={!ready || busy}
     >

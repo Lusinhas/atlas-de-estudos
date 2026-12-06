@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Action, Secret } from "~/features/identity/controls";
 import { IdentityPanel } from "~/features/identity/layout/status";
 import { type StudentSession, submit } from "~/features/identity/session";
+import { ButtonLink } from "~/ui/elements";
 
 export function Email() {
   return (
@@ -41,9 +42,9 @@ export function Register({
           normalmente.
         </p>
         <div className="actions">
-          <a className="button primary" href="/">
+          <ButtonLink href="/" primary press>
             Voltar ao início
-          </a>
+          </ButtonLink>
           <a className="identity-text" href={login}>
             Entrar
           </a>
@@ -57,9 +58,9 @@ export function Register({
       <IdentityPanel title="Cadastro recebido" icon={CircleCheck}>
         <p role="status">Solicitação recebida. Entre com seu e-mail e senha.</p>
         <div className="actions">
-          <a className="button primary" href={login}>
+          <ButtonLink href={login} primary press>
             Entrar
-          </a>
+          </ButtonLink>
         </div>
       </IdentityPanel>
     );

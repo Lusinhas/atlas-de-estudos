@@ -3,6 +3,7 @@ import { Action } from "~/features/identity/controls";
 import { Email } from "~/features/identity/screen/register";
 import { IdentityError, submit } from "~/features/identity/session";
 import { RecoveryStatus, RecoveryUnavailable } from "~/features/identity/verification";
+import { ButtonLink } from "~/ui/elements";
 
 export const recoveryLink = "/?conta=recuperar";
 const login = "/?conta=entrar";
@@ -43,9 +44,9 @@ export function Recover({ available }: { available: boolean }) {
             Se houver uma conta com esse e-mail, você receberá um link para criar uma
             nova senha.
           </RecoveryStatus>
-          <a className="button primary" href={login}>
+          <ButtonLink href={login} primary press>
             Voltar para o login
-          </a>
+          </ButtonLink>
         </>
       ) : (
         <>

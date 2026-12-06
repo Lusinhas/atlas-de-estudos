@@ -2,6 +2,7 @@ import { CircleAlert, KeyRound, MailCheck, Smartphone } from "lucide-react";
 import type { ReactNode } from "react";
 import { Secret } from "~/features/identity/controls";
 import { Code } from "~/features/identity/totp";
+import { ButtonLink, usePress } from "~/ui/elements";
 
 const recoveryLink = "/?conta=recuperar";
 
@@ -28,6 +29,8 @@ export function RecoveryFields({ method }: { method: "none" | "passkey" | "totp"
 }
 
 export function RecoveryProblem({ retry }: { retry?: () => void }) {
+  const control = usePress<HTMLButtonElement>(Boolean(retry));
+
   return (
     <>
       <RecoveryStatus
@@ -40,13 +43,19 @@ export function RecoveryProblem({ retry }: { retry?: () => void }) {
           : "O link expirou, já foi usado ou está incompleto."}
       </RecoveryStatus>
       {retry ? (
-        <button type="button" className="button primary" onClick={retry}>
+        <button
+          ref={control}
+          type="button"
+          className="button primary"
+          data-press
+          onClick={retry}
+        >
           Tentar novamente
         </button>
       ) : (
-        <a className="button primary" href={recoveryLink}>
+        <ButtonLink href={recoveryLink} primary press>
           Solicitar novo link
-        </a>
+        </ButtonLink>
       )}
     </>
   );
@@ -89,9 +98,9 @@ export function RecoveryUnavailable() {
         A recuperação por e-mail não está disponível nesta instalação. Se precisar de
         ajuda, fale com a equipe responsável.
       </RecoveryStatus>
-      <a className="button primary" href="/?conta=entrar">
+      <ButtonLink href="/?conta=entrar" primary press>
         Voltar para o login
-      </a>
+      </ButtonLink>
     </>
   );
 }

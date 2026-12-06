@@ -2,6 +2,7 @@ import { Mail } from "lucide-react";
 import { Action } from "~/features/identity/controls";
 import { IdentityPanel } from "~/features/identity/layout/status";
 import { submit } from "~/features/identity/session";
+import { ButtonLink } from "~/ui/elements";
 
 export function Inbox({ recipient }: { recipient?: string }) {
   return (
@@ -11,9 +12,9 @@ export function Inbox({ recipient }: { recipient?: string }) {
         válido por 30 minutos.
       </p>
       <div className="actions">
-        <a className="button primary" href="/">
+        <ButtonLink href="/" primary press>
           Voltar ao início
-        </a>
+        </ButtonLink>
         {recipient && (
           <div className="identity-secondary">
             <Action

@@ -48,7 +48,7 @@ export function PanelSummary({
   );
 }
 
-function usePress<T extends HTMLElement>(enabled: boolean) {
+export function usePress<T extends HTMLElement>(enabled: boolean) {
   const reference = useRef<T>(null);
   useEffect(() => {
     if (enabled && reference.current) {
