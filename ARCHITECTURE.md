@@ -52,6 +52,8 @@ A consulta de um curso combina os módulos, os vínculos editoriais e a ordem de
 
 O navegador usa IndexedDB para o caderno e a leitura offline. Um Service Worker com escopo restrito ao caminho do leitor offline prepara os recursos que a leitura precisa acessar sem conexão. O build com Bun distribui o JavaScript por seção. O HTML antecipa módulos via `modulepreload`, e arquivos com hash no nome podem usar cache imutável.
 
+O identificador do estudante separa os cadernos no IndexedDB. O login e a saída avisam as abas por BroadcastChannel e gravam uma revisão aleatória no localStorage da origem. Ao restaurar uma página pública pelo histórico, o navegador compara essa revisão para decidir se precisa carregar o perfil atual. As páginas privadas sempre consultam a sessão de novo.
+
 ## Documentação HTTP e controle de acesso
 
 O build da API gera a especificação com Utoipa e a incorpora ao Worker como conteúdo estático. O Swagger UI é servido pelo frontend em `/api/docs` e lê `/api/openapi.json` da mesma origem. A lista de operações de integração determina quais esquemas podem aparecer nessa resposta. O controle de acesso ao acervo se aplica também aos pedidos diretos ao backend.
