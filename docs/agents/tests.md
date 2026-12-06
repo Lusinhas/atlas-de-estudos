@@ -156,6 +156,11 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [catalog.ts](../../tests/suites/appearance/parity/states/catalog.ts) — Abre filtros, etapas, resoluções e comentários de itens públicos.
         - [platform.ts](../../tests/suites/appearance/parity/states/platform.ts) — Confere as perguntas frequentes, o foco de busca e caderno e o hover da capa.
         - [reading.ts](../../tests/suites/appearance/parity/states/reading.ts) — Exercita os controles internos de leitura e, em loopback, persiste e reabre uma anotação descartável.
+      - **settling/**
+
+        - [index.ts](../../tests/suites/appearance/parity/settling/index.ts) — Aguarda a atividade inicial da rede e repete a descoberta quando a hidratação altera a apresentação durante a leitura dos controles.
+        - [signature.ts](../../tests/suites/appearance/parity/settling/signature.ts) — Calcula no navegador a assinatura da estrutura visível, das propriedades visuais e dos valores dos campos.
+        - [settling.spec.ts](../../tests/suites/appearance/parity/settling/settling.spec.ts) — Introduz um botão durante a descoberta e exige que o inventário e a assinatura representem o mesmo estado final.
       - **session/**
 
         - [access.ts](../../tests/suites/appearance/parity/session/access.ts) — Decide quais documentos, respostas de API e ativos a sessão pode acessar segundo sua origem, caminho e tipo.
