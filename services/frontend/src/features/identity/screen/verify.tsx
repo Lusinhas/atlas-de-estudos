@@ -6,7 +6,7 @@ import { IdentityPanel } from "~/features/identity/layout/status";
 import { submit } from "~/features/identity/session";
 import { ButtonLink } from "~/ui/elements";
 
-export function Verify() {
+export function Verify({ login }: { login: string }) {
   const [token, clear] = useFragment();
   const [confirmed, confirm] = useState(false);
   const done = !token && confirmed;
@@ -15,12 +15,13 @@ export function Verify() {
     <IdentityPanel
       title={done ? "E-mail confirmado" : "Verificar e-mail"}
       icon={done ? MailCheck : Mail}
+      backToLogin={done ? undefined : login}
     >
       {done ? (
         <>
           <p role="status">Você já pode entrar no Atlas com seu e-mail e senha.</p>
           <div className="actions">
-            <ButtonLink href="/?conta=entrar" primary press>
+            <ButtonLink href={login} primary press>
               Entrar
             </ButtonLink>
           </div>
@@ -41,14 +42,7 @@ export function Verify() {
           />
         </>
       ) : (
-        <>
-          <p>Abra o link de verificação enviado ao seu e-mail.</p>
-          <div className="actions">
-            <ButtonLink href="/" primary press>
-              Voltar ao início
-            </ButtonLink>
-          </div>
-        </>
+        <p>Abra o link de verificação enviado ao seu e-mail.</p>
       )}
     </IdentityPanel>
   );

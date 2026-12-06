@@ -25,30 +25,22 @@ export function Credentials({ creating = false }: { creating?: boolean }) {
 
 export function Register({
   state,
+  login,
   onRegistered,
 }: {
   state: StudentSession;
+  login: string;
   onRegistered: (email: string) => void;
 }) {
   const [sent, confirm] = useState(false);
 
-  const login = state.accessRequired ? "/?conta=entrar" : "/entrar";
-
   if (!state.registrationOpen) {
     return (
-      <IdentityPanel title="Cadastro fechado" icon={LockKeyhole}>
+      <IdentityPanel title="Cadastro fechado" icon={LockKeyhole} backToLogin={login}>
         <p>
           Novas contas não estão sendo aceitas no momento. Quem já tem conta pode entrar
           normalmente.
         </p>
-        <div className="actions">
-          <ButtonLink href="/" primary press>
-            Voltar ao início
-          </ButtonLink>
-          <a className="identity-text" href={login}>
-            Entrar
-          </a>
-        </div>
       </IdentityPanel>
     );
   }
@@ -67,7 +59,11 @@ export function Register({
   }
 
   return (
-    <IdentityPanel title="Criar conta de estudante" icon={UserRoundPlus} back>
+    <IdentityPanel
+      title="Criar conta de estudante"
+      icon={UserRoundPlus}
+      backToLogin={login}
+    >
       <Action
         label="Criar conta"
         perform={async (form, signal) => {
@@ -85,9 +81,6 @@ export function Register({
       >
         <Credentials creating />
       </Action>
-      <p className="identity-switch">
-        Já tem conta? <a href={login}>Entrar</a>
-      </p>
     </IdentityPanel>
   );
 }

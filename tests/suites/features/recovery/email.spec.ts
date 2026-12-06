@@ -19,9 +19,14 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     await page.goto(origin);
     await page.getByRole("link", { name: "Entrar", exact: true }).click();
     await page.getByRole("link", { name: "Esqueci minha senha" }).click();
+    const back = page
+      .getByRole("main")
+      .getByRole("link", { name: "Voltar para o login" });
+    await expect(back).toHaveClass("identity-back");
+    await expect(back).toHaveAttribute("href", "/?conta=entrar");
     const link = await requestLink(page, site, email);
-    await page.getByRole("link", { name: "Voltar ao início" }).click();
-    await expect(page).toHaveURL(`${origin}/`);
+    await back.click();
+    await expect(page).toHaveURL(`${origin}/?conta=entrar`);
 
     const token = link.hash.slice(1);
     let disclosed = false;

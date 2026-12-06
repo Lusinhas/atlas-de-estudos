@@ -249,8 +249,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/identity/layout/index.ts) — Expõe o componente de identidade para o navegador e o Worker.
 - [route.ts](../../services/frontend/src/features/identity/layout/route.ts) — Resolve o título e a etapa de conta exibidos na página inicial e nas rotas de identidade.
 - [navigation.ts](../../services/frontend/src/features/identity/layout/navigation.ts) — Mantém o endereço de confirmação em memória e acompanha a mudança de etapa na aba.
-- [status.tsx](../../services/frontend/src/features/identity/layout/status.tsx) — Compõe o painel de cadastro e estados de confirmação com título e ações acessíveis.
-- [page.tsx](../../services/frontend/src/features/identity/layout/page.tsx) — Seleciona o formulário de entrada, cadastro, confirmação de e-mail ou recuperação de senha e monta a área ilustrada da conta.
+- [status.tsx](../../services/frontend/src/features/identity/layout/status.tsx) — Compõe o painel de cadastro e confirmação e compartilha o link de retorno no topo das telas de conta.
+- [page.tsx](../../services/frontend/src/features/identity/layout/page.tsx) — Seleciona a etapa exibida, determina a rota de entrada conforme a política de acesso e monta a área ilustrada da conta.
 
 **[features/identity/account/](../../services/frontend/src/features/identity/account/)**
 

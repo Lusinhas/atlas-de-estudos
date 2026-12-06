@@ -3,10 +3,10 @@ import { Account } from "~/features/identity/account";
 import { Recover, Reset } from "~/features/identity/recovery";
 import { Inbox, Login, Register, Verify } from "~/features/identity/screen";
 import type { StudentSession } from "~/features/identity/session";
-import { Icon } from "~/ui/elements";
 
 import { useSignupNavigation } from "./navigation";
 import { titles } from "./route";
+import { IdentityBack } from "./status";
 
 export function Identity({ url: address, data }: PageProps) {
   const state = data as StudentSession;
@@ -14,28 +14,27 @@ export function Identity({ url: address, data }: PageProps) {
     address,
     state.authenticated,
   );
+  const login = state.accessRequired ? "/?conta=entrar" : "/entrar";
 
   if (screen === "conta") {
     return <Account initial={state} />;
   }
 
   if (screen === "cadastro") {
-    return <Register state={state} onRegistered={registered} />;
+    return <Register state={state} login={login} onRegistered={registered} />;
   }
 
   if (screen === "confira-email") {
-    return <Inbox recipient={recipient} />;
+    return <Inbox login={login} recipient={recipient} />;
   }
 
   if (screen === "verificar") {
-    return <Verify />;
+    return <Verify login={login} />;
   }
 
   return (
     <div className="wrap identity">
-      <a className="identity-back" href="/">
-        <Icon name="back" size={16} /> Voltar ao início
-      </a>
+      <IdentityBack login={screen === "entrar" ? undefined : login} />
       <div className="identity-card" data-screen={screen}>
         <div className="identity-visual" aria-hidden="true">
           <img src="/art/sections/home-write.png" alt="" fetchPriority="high" />

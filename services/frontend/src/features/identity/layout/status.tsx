@@ -2,15 +2,24 @@ import type { LucideIcon } from "lucide-react";
 import { type ReactNode, useEffect, useRef } from "react";
 import { Icon } from "~/ui/elements";
 
+export function IdentityBack({ login }: { login?: string }) {
+  return (
+    <a className="identity-back" href={login ?? "/"}>
+      <Icon name="back" size={16} />
+      {login ? "Voltar para o login" : "Voltar ao início"}
+    </a>
+  );
+}
+
 export function IdentityPanel({
   title,
   icon: Emblem,
-  back,
+  backToLogin,
   children,
 }: {
   title: string;
   icon: LucideIcon;
-  back?: boolean;
+  backToLogin?: string;
   children: ReactNode;
 }) {
   const heading = useRef<HTMLHeadingElement>(null);
@@ -26,11 +35,7 @@ export function IdentityPanel({
 
   return (
     <div className="wrap identity identity-flow">
-      {back && (
-        <a className="identity-back" href="/">
-          <Icon name="back" size={16} /> Voltar ao início
-        </a>
-      )}
+      {backToLogin && <IdentityBack login={backToLogin} />}
       <section className="panel identity-panel" aria-labelledby="identity-title">
         <header className="identity-heading">
           <span aria-hidden="true">

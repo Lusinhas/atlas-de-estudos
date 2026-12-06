@@ -18,7 +18,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **enrollment/**
 
       - [access.spec.ts](../../tests/suites/features/enrollment/access.spec.ts) — Confere o cadastro fechado, o retorno à questão protegida e as políticas de acervo, cadastro e confirmação definidas pelo ambiente sem alterar as preferências salvas.
-      - [confirmation.spec.ts](../../tests/suites/features/enrollment/confirmation.spec.ts) — Cadastra e confirma uma conta pela caixa local, testa o reenvio contextual e abre o link na mesma aba sem expor e-mail ou código.
+      - [confirmation.spec.ts](../../tests/suites/features/enrollment/confirmation.spec.ts) — Cadastra e confirma uma conta pela caixa local, testa o retorno ao login e o reenvio contextual e abre o link na mesma aba sem expor e-mail ou código.
       - [index.ts](../../tests/suites/features/enrollment/index.ts) — Preenche o cadastro público e confere o bloqueio de contas pendentes e a privacidade do endereço no navegador.
       - [manager.ts](../../tests/suites/features/enrollment/manager.ts) — Prepara um administrador no D1 da suíte e autentica sua sessão pela página inicial.
       - [roles.spec.ts](../../tests/suites/features/enrollment/roles.spec.ts) — Cria um editor pela interface, usa a mesma sessão no painel e verifica o bloqueio da gestão de contas.
@@ -86,7 +86,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [username.spec.ts](../../tests/suites/features/profile/username.spec.ts) — Salva e remove o nome de usuário pelo perfil e confirma a persistência após recarregar.
 
     - **recovery/**
-      - [email.spec.ts](../../tests/suites/features/recovery/email.spec.ts) — Redefine a senha por e-mail, valida a leitura dos fatores e as proteções do cookie persistente por HTTPS e encerra a sessão.
+      - [email.spec.ts](../../tests/suites/features/recovery/email.spec.ts) — Retorna ao login após solicitar recuperação, redefine a senha por e-mail e confere os fatores e o cookie persistente por HTTPS.
       - [factors.spec.ts](../../tests/suites/features/recovery/factors.spec.ts) — Redefine a senha com TOTP e passkey reais e confere a preservação da senha, da sessão e do link quando falta a comprovação.
       - [index.ts](../../tests/suites/features/recovery/index.ts) — Abre o link entregue por e-mail, lê os métodos exigidos e verifica no D1 o estado da conta após cada tentativa.
       - [availability.spec.ts](../../tests/suites/features/recovery/availability.spec.ts) — Verifica que, sem remetente, o login omite a recuperação, links diretos mostram indisponibilidade, e o Worker não cria tokens.

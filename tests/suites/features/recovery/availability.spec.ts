@@ -25,11 +25,18 @@ test("uma instalação sem remetente não oferece nem inicia recuperação", asy
   await page.goto(`${site.origin}/?conta=recuperar`);
   await expect(page.getByRole("alert")).toContainText("Recuperação indisponível");
   await expect(page.getByLabel("E-mail", { exact: true })).toHaveCount(0);
+  const back = page
+    .getByRole("main")
+    .getByRole("link", { name: "Voltar para o login" });
+  await expect(back).toHaveClass("identity-back");
 
   await page.goto(`${site.origin}/?conta=redefinir#${crypto.randomUUID()}`);
   await expect(page).toHaveURL(`${site.origin}/?conta=redefinir`);
   await expect(page.getByRole("alert")).toContainText("Recuperação indisponível");
   await expect(page.getByLabel("Nova senha", { exact: true })).toHaveCount(0);
+  await expect(back).toHaveClass("identity-back");
+  await back.click();
+  await expect(page).toHaveURL(`${site.origin}/?conta=entrar`);
 
   const db = await site.host.getD1Database("DB", "atlas-backend");
   for (const address of [email, "unknown@example.test"]) {

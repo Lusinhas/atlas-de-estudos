@@ -33,6 +33,9 @@ test.describe("retorno ao acervo protegido", () => {
     await page.goto(`${site.origin}/?conta=cadastro`);
     await expect(page.getByRole("heading", { name: "Cadastro fechado" })).toBeVisible();
     await expect(page.getByRole("button", { name: "Criar conta" })).toHaveCount(0);
+    await expect(
+      page.getByRole("main").getByRole("link", { name: "Voltar para o login" }),
+    ).toHaveAttribute("href", "/?conta=entrar");
     const path = `/questoes/${question}?caderno=${exam}`;
     await page.goto(`${site.origin + path}&busca=anotacao`);
     await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
@@ -172,6 +175,13 @@ test("o ambiente libera o acervo aos visitantes e preserva o controle de acesso 
       (await page.request.get(`${origin}/api/admin/student-settings`)).status(),
     ).toBe(401);
     expect((await page.request.get(`${origin}/api/student/mfa`)).status()).toBe(401);
+    await page.goto(`${origin}/?conta=recuperar`);
+    const back = page
+      .getByRole("main")
+      .getByRole("link", { name: "Voltar para o login" });
+    await expect(back).toHaveClass("identity-back");
+    await back.click();
+    await expect(page).toHaveURL(`${origin}/entrar`);
 
     const session = await page.request.post(`${origin}/api/admin/login`, {
       headers: { Origin: origin },

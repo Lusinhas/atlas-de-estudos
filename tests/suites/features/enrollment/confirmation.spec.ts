@@ -24,12 +24,20 @@ test("o cadastro reenvia a confirmação da própria conta e permite entrar apó
       .run();
     await page.goto(`${site.origin}/?conta=entrar`);
     await expect(page.getByRole("link", { name: /reenviar/i })).toHaveCount(0);
+    await page.getByRole("link", { name: "Criar conta", exact: true }).click();
+    const back = page
+      .getByRole("main")
+      .getByRole("link", { name: "Voltar para o login" });
+    await expect(back).toHaveClass("identity-back");
+    await back.click();
+    await expect(page).toHaveURL(`${site.origin}/?conta=entrar`);
     await register(page, email, password);
 
     await expect(
       page.getByRole("heading", { name: "Confira seu e-mail" }),
     ).toBeVisible();
     await expect(page).toHaveURL(`${site.origin}/?conta=confira-email`);
+    await expect(back).toHaveAttribute("href", "/?conta=entrar");
     await expect(page.getByLabel("E-mail", { exact: true })).toHaveCount(0);
     await checkPending(page, email, password);
     const first = await site.inbox.link(email, "verificar");
@@ -50,6 +58,7 @@ test("o cadastro reenvia a confirmação da própria conta e permite entrar apó
     ).toBeVisible();
     await expect(page.getByRole("button", { name: /reenviar/i })).toHaveCount(0);
     await page.goto(`${site.origin}/?conta=verificar`);
+    await expect(back).toHaveAttribute("href", "/?conta=entrar");
     const verify = page.getByRole("button", { name: "Verificar e-mail" });
     await expect(verify).toHaveCount(0);
     await expect(page.getByRole("button", { name: /reenviar/i })).toHaveCount(0);

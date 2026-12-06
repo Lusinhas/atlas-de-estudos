@@ -3,10 +3,8 @@ import { Action } from "~/features/identity/controls";
 import { Email } from "~/features/identity/screen/register";
 import { IdentityError, submit } from "~/features/identity/session";
 import { RecoveryStatus, RecoveryUnavailable } from "~/features/identity/verification";
-import { ButtonLink } from "~/ui/elements";
 
 export const recoveryLink = "/?conta=recuperar";
-const login = "/?conta=entrar";
 
 export function Recover({ available }: { available: boolean }) {
   const [result, setResult] = useState<"sent" | "unavailable">();
@@ -39,25 +37,15 @@ export function Recover({ available }: { available: boolean }) {
   return (
     <section className="panel verification-panel recovery-reset">
       {result === "sent" ? (
-        <>
-          <RecoveryStatus heading="Confira sua caixa de entrada" sent>
-            Se houver uma conta com esse e-mail, você receberá um link para criar uma
-            nova senha.
-          </RecoveryStatus>
-          <ButtonLink href={login} primary press>
-            Voltar para o login
-          </ButtonLink>
-        </>
+        <RecoveryStatus heading="Confira sua caixa de entrada" sent>
+          Se houver uma conta com esse e-mail, você receberá um link para criar uma nova
+          senha.
+        </RecoveryStatus>
       ) : (
-        <>
-          <Action label="Enviar link de recuperação" perform={send}>
-            <p>Informe o e-mail usado para entrar no Atlas.</p>
-            <Email />
-          </Action>
-          <a className="recovery-other" href={login}>
-            Voltar para o login
-          </a>
-        </>
+        <Action label="Enviar link de recuperação" perform={send}>
+          <p>Informe o e-mail usado para entrar no Atlas.</p>
+          <Email />
+        </Action>
       )}
     </section>
   );

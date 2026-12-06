@@ -51,9 +51,3 @@
   background: white;
   box-shadow: 0 2px #c3d1e6;
 }
-.identity-text {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  font-weight: 650;
-}

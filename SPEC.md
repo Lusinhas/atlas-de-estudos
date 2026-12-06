@@ -22,6 +22,8 @@ Os avisos transitórios das ações aparecem no canto superior direito, com um f
 
 Os botões principais dos fluxos de entrada, cadastro, confirmação e recuperação de conta usam o mesmo efeito de pressão do botão **Conhecer o Atlas**. Com movimento reduzido, a sombra indica a pressão sem deslocar o botão.
 
+A navegação de retorno fica no topo das telas de conta. A tela de entrada volta ao Início. As telas de cadastro, confirmação e recuperação voltam à entrada quando oferecem esse retorno.
+
 Uma instalação nova exige conta de estudante para ler o acervo. Com o controle ligado, somente o Início abre para visitantes. A abertura de `/` exibe a página inicial completa, com as seções, artes e perguntas frequentes. O login aparece quando a pessoa escolhe **Entrar** ou tenta abrir um recurso protegido. No cabeçalho do visitante, a busca oferece entrada com retorno à página de pesquisa. Links diretos e consultas à API respeitam a exigência de sessão, inclusive ao pedir uma mídia ou o Swagger. O administrador pode abrir a leitura anônima, liberar o cadastro público e exigir a confirmação do endereço de e-mail. O cadastro público e a confirmação começam desligados. Enquanto o cadastro estiver fechado, o painel editorial continua podendo criar contas. Se a política exigir confirmação de e-mail e o envio estiver indisponível, o servidor bloqueia a criação da conta. A conta que aguarda confirmação só pode entrar depois de validar o endereço.
 
 O Worker do backend abre o cadastro público com `ATLAS_STUDENT_REGISTRATION_OPEN=1` e fecha com `0`. A exigência de confirmação de e-mail e o controle de acesso ao acervo são independentes dessa variável.
