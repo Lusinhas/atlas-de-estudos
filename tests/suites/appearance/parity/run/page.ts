@@ -1,4 +1,6 @@
 import type { Page } from "@playwright/test";
+import { compareApprovedPage } from "~/appearance/approved";
+import { archiveControls, withArchiveControls } from "~/appearance/archives/scope";
 import { compareRegion } from "~/appearance/capture";
 import type { CatalogPage } from "~/appearance/catalog";
 import { measureLayout } from "~/appearance/parity/layout";
@@ -33,7 +35,27 @@ export async function inspectScreen(
     return [{ name: "steps" in screen ? "estado" : "rota", issues, pixels: null }];
   }
 
+  const [{ page: reference }, { page: candidate }] = sessions;
+  const landmarks =
+    "steps" in screen
+      ? []
+      : screen.regions.filter((region) => region.kind !== "institution-link");
+  const readiness = await Promise.allSettled(
+    sessions.flatMap(({ page }) =>
+      landmarks.map(({ selector }) =>
+        page.locator(selector).first().waitFor({ state: "visible", timeout: 5000 }),
+      ),
+    ),
+  );
+  const page = await compareApprovedPage(reference, candidate, `${prefix}-page`);
+  if (readiness.some((result) => result.status === "rejected")) {
+    page.issues.push("a página não exibiu todas as regiões esperadas antes da captura");
+  }
+
   const results = [];
+  results.push({ name: "pagina-inteira", pixels: null, ...page });
+
+  const archive = await archiveControls(reference, candidate);
   for (const region of screen.regions) {
     const { name, expected } = region;
     const [left, right] = sessions.map(({ page }, side) =>
@@ -41,21 +63,39 @@ export async function inspectScreen(
         ? stateRegion(page, side ? "candidate" : "reference", region.target)
         : page.locator(region.selector),
     );
+    const shared = () =>
+      compareRegion(left, right, `${prefix}-${name}`, {
+        horizontal: true,
+        expected,
+        motion: "motion" in screen ? screen.motion : undefined,
+      });
     const comparison =
       "kind" in region && region.kind === "institution-link"
-        ? await compareBoard(left, right.page(), expected, screen.path)
-        : await compareRegion(left, right, `${prefix}-${name}`, {
-            horizontal: true,
+        ? await compareBoard(
+            left,
+            right.page(),
             expected,
-            motion: "motion" in screen ? screen.motion : undefined,
-          });
+            screen.path,
+            `${prefix}-${name}`,
+          )
+        : archive
+          ? await withArchiveControls(archive, shared)
+          : await shared();
 
-    results.push({ name, ...comparison });
+    results.push({
+      name,
+      ...(comparison ?? { issues: ["região incompleta"], pixels: null }),
+    });
   }
 
   if ("steps" in screen) {
-    const [{ page: reference }, { page: candidate }] = sessions;
-    results.push(...(await measureLayout(reference, candidate, screen, prefix)));
+    const check = () => measureLayout(reference, candidate, screen, prefix);
+    const layout = archive ? await withArchiveControls(archive, check) : await check();
+    results.push(
+      ...(layout ?? [
+        { name: "geometria", issues: ["medida incompleta"], pixels: null },
+      ]),
+    );
   }
 
   return results;
@@ -74,6 +114,10 @@ async function navigate(page: Page, origin: string, path: string) {
 
   const main = page.getByRole("main");
   await main.getByRole("heading", { level: 1 }).first().waitFor();
+  await main
+    .getByRole("status")
+    .filter({ hasText: "Consultando o estado desta disciplina no caderno" })
+    .waitFor({ state: "hidden", timeout: 10_000 });
 
   if (url.searchParams.get("modo") === "exercicios") {
     await main

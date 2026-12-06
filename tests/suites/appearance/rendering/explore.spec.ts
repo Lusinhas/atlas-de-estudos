@@ -146,11 +146,16 @@ test("a exploração pública segue os controles exclusivos e mantém a gravaç�
           receivedWrites++;
         }
 
+        const path = new URL(request.url).pathname;
+        if (path === "/indisponivel") {
+          return new Response(null, { status: 503 });
+        }
+
         const button = exclusive
-          ? `<button onclick="this.textContent='Detalhe exclusivo'; this.onclick=() => { this.remove(); fetch('/mudanca',{method:'POST'}).catch(() => {}) }">Ver opções</button>`
+          ? `<button onclick="this.textContent='Detalhe exclusivo'; this.onclick=() => { this.remove(); fetch('/indisponivel'); fetch('/mudanca',{method:'POST'}).catch(() => {}) }">Ver opções</button>`
           : "";
         const markup =
-          new URL(request.url).pathname === "/admin"
+          path === "/admin"
             ? "<h1>Administração</h1>"
             : `<h1>Leitura</h1><a href="/admin">Entrar</a>${button}`;
         return new Response(`<!doctype html><main>${markup}</main>`, {
@@ -212,6 +217,13 @@ test("a exploração pública segue os controles exclusivos e mantém a gravaç�
     expect(report.deferred).toContain(
       "candidate requisição POST bloqueada pela política de exploração",
     );
+    expect(report.network?.filter((request) => request.method === "POST")).toEqual([]);
+    expect(report.network).toContainEqual({
+      side: "candidate",
+      method: "GET",
+      path: "/indisponivel",
+      status: 503,
+    });
     expect(receivedWrites).toBe(0);
   } finally {
     await Promise.all([sessions.reference.close(), sessions.candidate.close()]);
@@ -272,3 +284,53 @@ test("a fila preserva âncoras de leitura e recusa fragmentos ou retornos que ca
     expect(() => route(origin + path)).toThrow("destino com parâmetros pessoais");
   }
 });
+
+for (const reason of ["interrupção", "tempo"] as const) {
+  test(`preserva o menu da ação interrompida por ${reason}`, async ({
+    browser,
+  }, info) => {
+    const reference = host(false);
+    const candidate = host(false);
+    const sessions = await pages(browser, info);
+    const deadline = new AbortController();
+    const paused = Promise.withResolvers<void>();
+    let began = false;
+    try {
+      const report = await explore(sessions, {
+        paths: ["/"],
+        referenceOrigin: reference.url.origin,
+        candidateOrigin: candidate.url.origin,
+        mode: "disposable",
+        output: info.outputDir,
+        limits: { states: 3, actions: 3, milliseconds: 6000 },
+        signal: deadline.signal,
+        async observeAction() {
+          began = true;
+          if (reason === "interrupção") {
+            deadline.abort();
+          }
+
+          await paused.promise;
+        },
+        compareMotion: () => [],
+        compareLayout: async () => ({ issues: [] }),
+      });
+
+      expect(began).toBe(true);
+      expect(report.stopped).toBe(reason);
+      expect(report.actions).toEqual([]);
+      expect(report.blocked).toEqual([]);
+      expect(report.issues).toEqual([]);
+      expect(report.pending).toHaveLength(1);
+      expect(report.pending[0].remaining).toBeGreaterThan(0);
+      expect(report.pending[0].done).toEqual([]);
+    } finally {
+      paused.resolve();
+      await Promise.allSettled([
+        sessions.reference.close(),
+        sessions.candidate.close(),
+      ]);
+      await Promise.all([reference.stop(true), candidate.stop(true)]);
+    }
+  });
+}

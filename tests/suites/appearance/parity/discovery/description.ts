@@ -36,19 +36,32 @@ export function describe([element]: Element[]) {
       (node instanceof HTMLTextAreaElement ? node.labels : []) ??
       []),
   ];
-  const label = (el: HTMLLabelElement) => {
-    const clone = el.cloneNode(true) as HTMLLabelElement;
-    for (const field of clone.querySelectorAll(
-      "input,select,textarea,button,[aria-hidden=true]",
-    )) {
+  const text = (el: Element, exclude: string) => {
+    if (!el.querySelector(exclude)) {
+      return el.textContent;
+    }
+
+    const clone = el.cloneNode(true) as Element;
+    for (const field of clone.querySelectorAll(exclude)) {
       field.remove();
     }
 
     return clone.textContent;
   };
+  const hidden = "[hidden],[inert],[aria-hidden=true]";
+  const childControls =
+    "a[href],button,input,select,textarea,summary,[role=button],[role=link]";
+  const contents =
+    !role && ["div", "span", "section", "main", "search", "nav"].includes(tag)
+      ? `${hidden},${childControls}`
+      : hidden;
   const name =
     labelled(node) ||
-    clean(labels.map(label).join(" ")) ||
+    clean(
+      labels
+        .map((label) => text(label, `input,select,textarea,button,${hidden}`))
+        .join(" "),
+    ) ||
     (input
       ? clean(
           input.alt ||
@@ -57,7 +70,7 @@ export function describe([element]: Element[]) {
       : "") ||
     (select || input || node.isContentEditable || node instanceof HTMLTextAreaElement
       ? ""
-      : clean(node.textContent)) ||
+      : clean(text(node, contents))) ||
     clean(
       node.getAttribute("title") ||
         node.getAttribute("placeholder") ||
@@ -96,6 +109,7 @@ export function describe([element]: Element[]) {
 
   const route = url(node.getAttribute("href"));
   const contexts: string[] = [];
+  let nearestGroup = "";
   const parent = (el: Element) =>
     el.parentElement ?? (el.getRootNode() as ShadowRoot).host ?? null;
   for (let el = parent(node); el; el = parent(el)) {
@@ -115,6 +129,7 @@ export function describe([element]: Element[]) {
         ? el.querySelector("strong,h3,h4,th,a[href]")
         : null;
       const group = title || (first !== node ? clean(first?.textContent) : "");
+      nearestGroup ||= group;
       if (group || el.matches("header,main,footer,nav,dialog,form")) {
         contexts.unshift(group || el.localName);
       }
@@ -183,6 +198,7 @@ export function describe([element]: Element[]) {
     role,
     name,
     context: contexts.join(" › "),
+    group: nearestGroup,
     destination: route,
     value,
     checked,

@@ -31,7 +31,7 @@ export function deferred(control: Control, mode: "public" | "disposable") {
 }
 
 async function nativeOptions(control: Control) {
-  return control.locator.evaluate((node) => {
+  return control.source.evaluate((node) => {
     if (!(node instanceof HTMLSelectElement)) {
       return null;
     }
@@ -52,12 +52,11 @@ async function nativeOptions(control: Control) {
 
 async function variants(control: Control, note: (message: string) => void) {
   const result: Variant[] = [];
-  const add = (operation: Operation, key = operation as string, value?: string[]) => {
-    result.push({ key, operation, value });
-  };
-  const behavior = await control.locator.evaluate((node) => {
-    const css = getComputedStyle(node);
-    const rect = node.getBoundingClientRect();
+  const behavior = await control.locator.evaluate((hit) => {
+    const node = hit instanceof HTMLLabelElement ? (hit.control ?? hit) : hit;
+    const css = getComputedStyle(hit);
+    const rect = hit.getBoundingClientRect();
+    const exposed = node.checkVisibility({ visibilityProperty: true });
     const fixed = css.position === "fixed";
     const right = fixed ? rect.right : rect.right + scrollX;
     const bottom = fixed ? rect.bottom : rect.bottom + scrollY;
@@ -69,26 +68,72 @@ async function variants(control: Control, note: (message: string) => void) {
       rect.width > 0 &&
       rect.height > 0;
     return {
+      exposed,
+      writable:
+        node instanceof HTMLInputElement
+          ? !node.readOnly &&
+            [
+              "text",
+              "search",
+              "email",
+              "url",
+              "tel",
+              "number",
+              "date",
+              "time",
+              "datetime-local",
+              "month",
+              "week",
+            ].includes(node.type)
+          : node instanceof HTMLTextAreaElement
+            ? !node.readOnly
+            : (node as HTMLElement).isContentEditable,
+      unboundedNumber:
+        (node instanceof HTMLInputElement &&
+          node.type === "number" &&
+          (!node.min || !node.max)) ||
+        (node.getAttribute("role") === "spinbutton" &&
+          (!node.hasAttribute("aria-valuemin") || !node.hasAttribute("aria-valuemax"))),
       keyboard:
-        (node as HTMLElement).tabIndex >= 0 ||
-        (node as HTMLElement).isContentEditable ||
-        node.localName === "summary",
+        exposed &&
+        ((node as HTMLElement).tabIndex >= 0 ||
+          node.hasAttribute("tabindex") ||
+          (node as HTMLElement).isContentEditable),
       hover: pointer && matchMedia("(hover: hover)").matches,
       pointer,
     };
   });
+  const add = (operation: Operation, key = operation as string, value?: string[]) => {
+    if (
+      !behavior.keyboard &&
+      ["focus", "key", "enter", "escape", "space"].includes(operation)
+    ) {
+      return;
+    }
+
+    result.push({ key, operation, value });
+  };
   if (behavior.pointer) {
     add("click");
   } else if (behavior.keyboard) {
     add("focus");
   }
 
-  if (control.tag === "select") {
+  if (behavior.unboundedNumber) {
+    note(
+      "campo numérico sem ambos os limites declarados; as setas podem criar novos estados",
+    );
+  }
+
+  if (control.tag === "select" && behavior.exposed) {
     const field = await nativeOptions(control);
     if (!field) {
       note("select sem opções identificáveis");
     } else {
-      for (const [index, option] of field.options.entries()) {
+      const ordered = [...field.options.entries()].sort(
+        ([, left], [, right]) => Number(left.selected) - Number(right.selected),
+      );
+      for (const [index, option] of ordered) {
         if (!option.enabled) {
           continue;
         }
@@ -115,7 +160,7 @@ async function variants(control: Control, note: (message: string) => void) {
       add("key", key, [key]);
     }
 
-    const continuous = await control.locator.evaluate(
+    const continuous = await control.source.evaluate(
       (node) => !(node instanceof HTMLInputElement) || node.step === "any",
     );
     if (continuous) {
@@ -123,27 +168,8 @@ async function variants(control: Control, note: (message: string) => void) {
         "intervalo contínuo; percursos discretos por teclado não esgotam os valores",
       );
     }
-  } else if (
-    control.editable ||
-    control.tag === "textarea" ||
-    [
-      "text",
-      "search",
-      "email",
-      "url",
-      "tel",
-      "number",
-      "date",
-      "time",
-      "range",
-      "datetime-local",
-      "month",
-      "week",
-    ].includes(control.type)
-  ) {
-    note(
-      "domínio de entrada livre ou paramétrico; foram exercitados valores representativos",
-    );
+  } else if (behavior.writable && behavior.exposed) {
+    note("entrada livre ou paramétrica; a fila usa valores representativos");
     const examples: Record<string, string> = {
       email: "aluno@example.invalid",
       url: "https://example.invalid/",
@@ -154,12 +180,9 @@ async function variants(control: Control, note: (message: string) => void) {
       "datetime-local": "2026-01-15T12:30",
       month: "2026-01",
       week: "2026-W03",
-      range: "50",
     };
     add("fill", "preencher", [examples[control.type] ?? "Atlas"]);
-    if (control.type !== "range") {
-      add("fill", "esvaziar", [""]);
-    }
+    add("fill", "esvaziar", [""]);
     add("enter");
     add("escape");
   } else {
@@ -241,19 +264,24 @@ export async function stepsFor(
   return steps.values();
 }
 
-export async function perform(control: Control, operation: Operation, data?: string[]) {
-  const item = control.locator;
+export async function perform(
+  control: Control,
+  operation: Operation,
+  data?: string[],
+  observedNavigation = false,
+) {
+  const item = control.source;
   switch (operation) {
     case "key":
       return item.press(data?.[0] ?? "Enter", { timeout: 3000 });
     case "back":
       throw new Error("A volta usa o histórico da página.");
     case "click":
-      return item.click({ timeout: 3000 });
+      return control.locator.click({ timeout: 3000, noWaitAfter: observedNavigation });
     case "focus":
       return item.focus({ timeout: 3000 });
     case "hover":
-      return item.hover({ timeout: 3000 });
+      return control.locator.hover({ timeout: 3000 });
     case "enter":
       return item.press("Enter", { timeout: 3000 });
     case "space":

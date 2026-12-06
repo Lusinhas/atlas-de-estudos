@@ -1,6 +1,8 @@
 import { join } from "node:path";
 import type { Dialog, Request, Response, Route } from "@playwright/test";
+import { serveArtwork } from "~/appearance/hosting/artwork";
 import type { Control } from "~/appearance/parity/discovery";
+import { remaining } from "~/appearance/parity/scheduling";
 import {
   type ExplorationOptions,
   type ExplorationReport,
@@ -87,11 +89,18 @@ async function guards<T>(
   }
   report.network ??= [];
   const network = report.network;
+  report.denied ??= [];
+  const denied = report.denied;
   for (const side of sides) {
     const context = sessions[side].context();
+    const refused = new WeakSet<Request>();
     const origin =
       side === "reference" ? options.referenceOrigin : options.candidateOrigin;
     const record = (request: Request, status: number | null) => {
+      if (options.signal?.aborted) {
+        return;
+      }
+
       const url = new URL(request.url());
       const path = url.origin === origin ? url.pathname : "[externo]";
 
@@ -117,7 +126,10 @@ async function guards<T>(
       }
     };
     const failed = (request: Request) => {
-      if (request.failure()?.errorText !== "net::ERR_ABORTED") {
+      if (
+        !refused.has(request) &&
+        request.failure()?.errorText !== "net::ERR_ABORTED"
+      ) {
         record(request, null);
       }
     };
@@ -136,12 +148,13 @@ async function guards<T>(
     const guard = async (request: Route) => {
       const req = request.request();
       const address = new URL(req.url());
-      const publicWrite =
-        options.mode === "public" && !["GET", "HEAD"].includes(req.method());
+      const publicWrite = options.mode === "public" && req.method() !== "GET";
       const outbound =
-        options.mode === "disposable" &&
-        address.origin !== origin &&
-        ["http:", "https:"].includes(address.protocol);
+        address.origin !== origin && ["http:", "https:"].includes(address.protocol);
+      if (outbound && (await serveArtwork(request, address))) {
+        return;
+      }
+
       let forbidden = false;
       if (req.isNavigationRequest() && ["http:", "https:"].includes(address.protocol)) {
         try {
@@ -157,6 +170,18 @@ async function guards<T>(
       }
 
       if (publicWrite || outbound || forbidden) {
+        refused.add(req);
+        const method = req.method();
+        const path = outbound ? "[externo]" : address.pathname;
+        if (
+          !denied.some(
+            (entry) =>
+              entry.side === side && entry.method === method && entry.path === path,
+          )
+        ) {
+          denied.push({ side, method, path });
+        }
+
         append(
           report.deferred,
           `${side} requisição ${req.method()} bloqueada pela política de exploração`,
@@ -190,6 +215,13 @@ export async function explore<T>(
   delete report.stopped;
   const baseline = { states: report.states.length, actions: report.actions.length };
   const deadline = performance.now() + options.limits.milliseconds;
+  const outside = options.signal;
+  const budget = new AbortController();
+  const stopped = () => (outside?.aborted ? "interrupção" : "tempo");
+  options = {
+    ...options,
+    signal: outside ? AbortSignal.any([outside, budget.signal]) : budget.signal,
+  };
   let active = {
     sessions,
     options,
@@ -197,16 +229,32 @@ export async function explore<T>(
   };
   let cleanup = await guards(sessions, options, report);
   const menus = new Map<string, { key: string; step: Step }[]>();
+  let stopAction: (() => void) | undefined;
+  let shutdown: Promise<unknown> | undefined;
+  const interrupt = () => {
+    stopAction?.();
+    shutdown ??= Promise.allSettled(
+      sides.map((side) => active.sessions[side].context().close()),
+    );
+  };
+  options.signal?.addEventListener("abort", interrupt, { once: true });
+  const timer =
+    options.limits.milliseconds <= 2_147_483_647
+      ? setTimeout(() => budget.abort(), Math.max(0, deadline - performance.now()))
+      : undefined;
+  timer?.unref();
 
   async function release() {
-    await Promise.allSettled([...cleanup.map((close) => close()), active.release?.()]);
+    await shutdown;
+    await Promise.allSettled(cleanup.map((close) => close()));
+    await active.release?.();
   }
 
   try {
     await options.onProgress?.(report);
     while (report.pending.length) {
       if (options.signal?.aborted) {
-        report.stopped = "interrupção";
+        report.stopped = stopped();
         break;
       }
 
@@ -263,6 +311,7 @@ export async function explore<T>(
           continue;
         }
         node.state = current.id;
+        node.observation = current.observation;
         if (!known) {
           if (report.states.length - baseline.states >= options.limits.states) {
             report.stopped = "estados";
@@ -303,8 +352,16 @@ export async function explore<T>(
           menus.set(menuKey, menu);
         }
 
-        const entries = menu.filter(({ key }) => !node.done.includes(key));
+        const entries = remaining(menu, node, report);
         if (entries.length) {
+          node.remaining = entries.length;
+          if (!known) {
+            await options.onProgress?.({
+              ...report,
+              pending: [node, ...report.pending],
+            });
+          }
+
           const { step, key } = entries[0];
           const targets: Partial<Record<Side, Control>> = {};
           for (const side of node.sides) {
@@ -315,13 +372,33 @@ export async function explore<T>(
               );
             }
           }
-          await exercise(active.sessions, active.options, report, node, step, targets);
+
+          options.signal?.throwIfAborted();
+          const interrupted = Promise.withResolvers<void>();
+          stopAction = interrupted.resolve;
+          try {
+            await Promise.race([
+              exercise(active.sessions, active.options, report, node, step, targets),
+              interrupted.promise,
+            ]);
+          } finally {
+            stopAction = undefined;
+          }
+
+          options.signal?.throwIfAborted();
           node.done.push(key);
           if (entries.length > 1) {
+            node.remaining = entries.length - 1;
             report.pending.push(node);
           }
         }
       } catch (error) {
+        if (options.signal?.aborted) {
+          report.pending.unshift(node);
+          report.stopped = stopped();
+          break;
+        }
+
         const reason = failure(error);
         report.blocked.push({ visit: node, reason });
         append(report.issues, `${node.path}: ${reason}`);
@@ -329,6 +406,8 @@ export async function explore<T>(
       await options.onProgress?.(report);
     }
   } finally {
+    clearTimeout(timer);
+    options.signal?.removeEventListener("abort", interrupt);
     await release();
   }
   report.complete =
@@ -338,7 +417,9 @@ export async function explore<T>(
     !report.network?.length &&
     !report.deferred.length &&
     !report.limitations.length &&
-    !report.actions.some((action) => action.outcome !== "compared");
+    !report.actions.some(
+      (action) => action.outcome !== "compared" && action.outcome !== "redesigned",
+    );
   await options.onProgress?.(report);
   return report;
 }

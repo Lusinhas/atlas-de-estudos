@@ -5,7 +5,10 @@ export const stateTimeout = 12_000;
 export type Target = string | { reference: string; candidate: string };
 export type Side = "reference" | "candidate";
 export type Step =
-  | { method: "click" | "focus" | "hover" | "open"; target: Target }
+  | {
+      method: "click" | "focus" | "keyboard-focus" | "hover" | "hold" | "open";
+      target: Target;
+    }
   | { method: "fill" | "select" | "value"; target: Target; value: string }
   | { method: "wait"; target: Target }
   | { method: "reload" };
@@ -47,9 +50,14 @@ export async function applySteps(
         await summary.click({ timeout });
         break;
       }
+      case "keyboard-focus":
+        await page.keyboard.press("Tab");
+        await control.focus({ timeout });
+        break;
       case "focus":
         await control.focus({ timeout });
         break;
+      case "hold":
       case "hover":
         await control.evaluate((node) => {
           node.scrollIntoView({
@@ -59,6 +67,10 @@ export async function applySteps(
           });
         });
         await control.hover({ timeout });
+        if (step.method === "hold") {
+          await page.mouse.down();
+        }
+
         await control.evaluate(
           async (node) => {
             await new Promise<void>((resolve) =>
@@ -91,7 +103,8 @@ export async function applySteps(
     }
   }
 
-  if (steps.at(-1)?.method !== "hover") {
+  const last = steps.at(-1)?.method;
+  if (last !== "hover" && last !== "hold") {
     await page.mouse.move(0, 0);
   }
 }

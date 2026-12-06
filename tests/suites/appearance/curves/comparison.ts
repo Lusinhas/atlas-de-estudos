@@ -1,5 +1,7 @@
-import type { MotionTrace, Track } from "./values";
-import { tolerance } from "./values";
+import type { MotionTrace, Track } from "~/appearance/movement/values";
+import { tolerance } from "~/appearance/movement/values";
+
+import { align, distance, type Sampled } from "./intervals";
 
 export function compareMotion(before: MotionTrace, after: MotionTrace): string[] {
   if (Boolean(before.departure) !== Boolean(after.departure)) {
@@ -38,14 +40,18 @@ function continuous(trace: MotionTrace): MotionTrace {
 
 function comparePhase(before: MotionTrace, after: MotionTrace) {
   const grid = [...new Set([...before.times, ...after.times])].sort((a, b) => a - b);
-  const reference = distinct(resample(before, grid));
-  const candidate = distinct(resample(after, grid));
+  const reference = distinct(align(before, grid));
+  const candidate = distinct(align(after, grid));
   const unmatched = new Set(candidate);
   const issues: string[] = [];
 
   for (const track of reference) {
     const similar = [...unmatched]
-      .filter((other) => other.property === track.property)
+      .filter(
+        (other) =>
+          other.property === track.property &&
+          (!track.landmark || !other.landmark || track.landmark === other.landmark),
+      )
       .sort((a, b) => distance(track, a) - distance(track, b));
     const match = similar.find((other) => equivalent(track, other));
     if (match) {
@@ -66,37 +72,13 @@ function comparePhase(before: MotionTrace, after: MotionTrace) {
   return issues;
 }
 
-function resample(trace: MotionTrace, grid: number[]) {
-  return trace.tracks.map((track) => {
-    const times = track.at ?? trace.times;
-    const samples = grid.map((time) => {
-      const next = times.findIndex((at) => at >= time);
-      if (next < 0) {
-        return track.samples[track.samples.length - 1];
-      }
-
-      if (times[next] === time || next === 0) {
-        return track.samples[next];
-      }
-
-      const fraction = (time - times[next - 1]) / (times[next] - times[next - 1]);
-      return (
-        track.samples[next - 1] +
-        fraction * (track.samples[next] - track.samples[next - 1])
-      );
-    });
-
-    return { ...track, samples };
-  });
-}
-
 function related(a: Track, b: Track) {
   return (
     a.scope && b.scope && (a.scope.startsWith(b.scope) || b.scope.startsWith(a.scope))
   );
 }
 
-function distinct(tracks: Track[]) {
+function distinct(tracks: Sampled[]) {
   return tracks.filter(
     (track, i) =>
       !tracks
@@ -110,7 +92,7 @@ function distinct(tracks: Track[]) {
   );
 }
 
-function equivalent(a: Track, b: Track) {
+function equivalent(a: Sampled, b: Sampled) {
   const timing =
     a.duration === undefined ||
     b.duration === undefined ||
@@ -118,11 +100,8 @@ function equivalent(a: Track, b: Track) {
   return timing && distance(a, b) <= tolerance(a.property);
 }
 
-function distance(a: Track, b: Track) {
-  return Math.max(...a.samples.map((value, i) => Math.abs(value - b.samples[i])));
-}
-
 function label(track: Track) {
   const duration = track.duration === undefined ? "rAF" : `${track.duration}ms`;
-  return `${track.target} / ${track.property} (${duration}, ${track.samples.join(", ")})`;
+  const target = track.landmark ? `${track.landmark} · ${track.target}` : track.target;
+  return `${target} / ${track.property} (${duration}, ${track.samples.join(", ")})`;
 }

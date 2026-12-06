@@ -8,7 +8,9 @@ import {
   Response as WorkerResponse,
 } from "miniflare";
 import { unstable_splitSqlQuery } from "wrangler";
-import { seed, seedEditor } from "~/platform/fixtures/catalog";
+import { storageHost } from "~/platform/database/worker";
+import { seed } from "~/platform/fixtures/catalog";
+import { snapshot } from "./snapshot";
 
 type Metadata = {
   compatibility_date?: string;
@@ -84,29 +86,37 @@ export async function legacyPlan(directory: string, revision: string) {
   return { front, back, migrations };
 }
 
-export async function legacyHost(
-  { front, back, migrations }: Awaited<ReturnType<typeof legacyPlan>>,
-  password: string,
+export function legacyCatalog(plan: Awaited<ReturnType<typeof legacyPlan>>) {
+  return snapshot(
+    (state) => legacyHost(plan, state),
+    async (host) => {
+      const db = await host.getD1Database("DB", plan.back.name);
+      for (const statements of plan.migrations) {
+        await db.batch(statements.map((sql) => db.prepare(sql)));
+      }
+
+      await seed(host);
+    },
+    (state) => storageHost(state, plan.back),
+  );
+}
+
+async function legacyHost(
+  { front, back }: Awaited<ReturnType<typeof legacyPlan>>,
+  state: string,
 ) {
   const host = new Miniflare(
     convertV4MiniflareOptions({
       host: "127.0.0.1",
       port: 0,
+      resourcePersistencePath: join(state, "v3"),
       workers: [front, back],
     }),
   );
 
   try {
-    const origin = (await host.ready).origin;
-    const db = await host.getD1Database("DB", back.name);
-
-    for (const statements of migrations) {
-      await db.batch(statements.map((sql) => db.prepare(sql)));
-    }
-
-    await seed(host);
-    await seedEditor(host, password);
-    return { origin, close: () => host.dispose() };
+    await host.ready;
+    return host;
   } catch (error) {
     await host.dispose();
     throw error;

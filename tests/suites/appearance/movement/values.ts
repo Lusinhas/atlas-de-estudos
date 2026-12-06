@@ -1,6 +1,7 @@
 export type Track = {
   target: string;
   scope?: string;
+  landmark?: "header" | "main" | "footer";
   scripted?: boolean;
   at?: number[];
   property: string;
@@ -12,7 +13,19 @@ export type MotionTrace = {
   times: number[];
   tracks: Track[];
   departure?: MotionTrace;
+  unavailable?: { time: number; message: string };
 };
+
+const unavailableTitles = [
+  "O acervo está indisponível",
+  "Conteúdo indisponível",
+  "Serviço temporariamente indisponível",
+];
+
+export const unavailableTitle = new RegExp(
+  `^(?:${unavailableTitles.join("|")})\\.?$`,
+  "i",
+);
 
 export const times = [0, 24, 48, 80, 120, 160, 200, 250, 330, 450, 620, 850];
 

@@ -2,6 +2,12 @@ import type { ReadCatalog } from "~/appearance/catalog";
 import { record, rows, slug, text } from "~/appearance/catalog/fields";
 import { questions } from "./reading";
 
+export const examResults = {
+  kind: "exam-results" as const,
+  name: "todos-os-cadernos",
+  selector: "main form + :is(section, [data-catalog-results])",
+};
+
 export async function book(
   read: ReadCatalog,
   board: string,
@@ -58,6 +64,7 @@ export async function book(
         expected: label,
         kind: "institution-link" as const,
       },
+      examResults,
       { name: "caderno", selector: `main a[href="${path}"] h3`, expected: printed },
     ],
   };

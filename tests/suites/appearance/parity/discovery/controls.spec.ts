@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { perform, stepsFor } from "~/appearance/parity/exploration/actions";
 import { discover, pairControls } from ".";
 import { describe } from "./description";
 
@@ -122,6 +123,7 @@ test("o painel aberto revela as escolhas e a redescoberta acompanha seu estado",
     <button popovertarget="painel">Abrir opções</button>
     <div id="painel" popover>
       <label for="aprovado">Aprovado</label><input type="checkbox" id="aprovado" style="opacity:0">
+      <label for="copia">Guardar cópia</label><input type="checkbox" id="copia" style="display:none">
       <input aria-label="Quantidade" type="range" value="4">
       <div role="tab" aria-selected="true" tabindex="0">Resposta</div>
       <label for="grupo">Grupos</label>
@@ -132,11 +134,27 @@ test("o painel aberto revela as escolhas e a redescoberta acompanha seu estado",
   expect(before).toHaveLength(1);
   await before[0].locator.click();
   const after = await discover(page);
-  expect(after).toHaveLength(5);
+  expect(after).toHaveLength(6);
   expect(after.find((item) => item.name === "Abrir opções")?.state).toBe(
     "popover=true",
   );
-  await after.find((item) => item.name === "Aprovado")?.locator.click();
+  const boxes = after.filter((control) => control.type === "checkbox");
+  expect(boxes.map((control) => control.name)).toEqual(["Aprovado", "Guardar cópia"]);
+  const [transparent, hidden] = boxes;
+  for (const control of boxes) {
+    const menu = Array.from(
+      await stepsFor({ candidate: control }, () => {}),
+      (step) => step.operation,
+    );
+    expect(menu).toContain("click");
+    expect(menu.includes("space")).toBe(control === transparent);
+  }
+  await perform(transparent, "focus");
+  await expect(transparent.source).toBeFocused();
+  await perform(transparent, "space");
+  await expect(transparent.source).toBeChecked();
+  await perform(hidden, "click");
+  await expect(hidden.source).toBeChecked();
   await after.find((item) => item.name === "Grupos")?.locator.selectOption(["a", "b"]);
   const selected = await discover(page);
   expect(selected.find((item) => item.name === "Aprovado")?.checked).toBe(true);
@@ -144,4 +162,72 @@ test("o painel aberto revela as escolhas e a redescoberta acompanha seu estado",
   expect(selected.find((item) => item.name === "Resposta")?.state).toBe(
     "selected=true",
   );
+});
+
+test("distingue campos homônimos quando os grupos mudam de posição e contêiner", async ({
+  page,
+}) => {
+  const form = (name: string) =>
+    `<form method="post"><h3>${name}</h3><label>Nome do aparelho<input></label></form>`;
+  const fields = (names: string[]) => names.map(form).join("");
+  await page.setContent(
+    `<main><section><h2>Caderno</h2>${fields(["Primeiro", "Anterior", "Existente"])}</section></main>`,
+  );
+  const original = await discover(page);
+  await page.setContent(
+    `<main>${fields(["Existente", "Adicional", "Primeiro"])}</main>`,
+  );
+  const { pairs, issues } = pairControls(original, await discover(page));
+  expect(
+    pairs.map(({ reference, candidate }) => [reference.group, candidate.group]),
+  ).toEqual([
+    ["Primeiro", "Primeiro"],
+    ["Existente", "Existente"],
+  ]);
+  expect(issues).toEqual([
+    expect.stringMatching(/ausente.*Anterior/),
+    expect.stringMatching(/extra.*Adicional/),
+  ]);
+});
+
+test("o contêiner com evento próprio e o link interno mantêm identidades distintas", async ({
+  page,
+}) => {
+  await page.setContent(
+    '<div id="trilho"><a href="https://example.test/curso">Estudar</a></div><search tabindex="-1" onpointerdown="this.focus()"><input type="search" aria-label="Busca"><input aria-label="Consulta anterior" readonly></search>',
+  );
+  await page.locator("#trilho").evaluate((rail) => {
+    rail.addEventListener("pointerdown", () => rail.setAttribute("data-usado", ""));
+  });
+  const controls = await discover(page);
+  const links = controls.filter(({ role }) => role === "link");
+  expect(links.map(({ name }) => name)).toEqual(["Estudar"]);
+  const rail = controls.find(({ tag }) => tag === "div");
+  expect(rail?.role).toBe("generic");
+  const operations = async (candidate: (typeof controls)[number] | undefined) =>
+    Array.from(await stepsFor({ candidate }, () => {}), (step) => step.operation);
+  const railActions = await operations(rail);
+  expect(railActions).toContain("click");
+  expect(railActions).not.toContain("enter");
+  const landmark = controls.find(({ tag }) => tag === "search");
+  expect(landmark?.name).toBe("");
+  const regionActions = await operations(landmark);
+  expect(regionActions).toContain("focus");
+  expect(regionActions).not.toContain("fill");
+  expect(await operations(controls.find(({ name }) => name === "Busca"))).toContain(
+    "fill",
+  );
+  const readOnlyActions = await operations(
+    controls.find(({ name }) => name === "Consulta anterior"),
+  );
+  expect(readOnlyActions).toContain("focus");
+  expect(readOnlyActions).not.toContain("fill");
+
+  await page.setContent(
+    '<section aria-label="Portal"><a href="https://example.test/curso">Ler curso</a></section>',
+  );
+  const current = await discover(page);
+  const result = pairControls(links, current);
+  expect(result.pairs).toHaveLength(1);
+  expect(result.issues).toEqual([expect.stringMatching(/nome acessível, contexto/)]);
 });

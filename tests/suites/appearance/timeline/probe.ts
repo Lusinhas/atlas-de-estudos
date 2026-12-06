@@ -5,8 +5,10 @@ declare global {
     atlasMotion?: {
       watch(owner: Element, pseudo: string, field: string, span: number): void;
       reset(): void;
-      sample(time: number): number;
-      finish(): Track[];
+      seek(time: number): void;
+      sample(time: number): Promise<{ finished: boolean; deadlines: number[] }>;
+      refresh(time: number): number[];
+      finish(settle?: boolean): Track[];
       dispose(): void;
     };
   }
@@ -60,13 +62,23 @@ export function installProbe() {
     }
   }
 
-  function sample(time: number) {
+  function seek(time: number) {
     prepare();
     changes(mutations.takeRecords());
-    const horizon = effects.sample(time);
+    effects.sample(time);
+  }
+
+  async function sample(time: number) {
+    seek(time);
     readings.sample();
 
-    return horizon;
+    return effects.settle(time);
+  }
+
+  function refresh(time: number) {
+    const deadlines = effects.sample(time);
+    readings.seed();
+    return deadlines;
   }
 
   function shadows(root: Element | Document | ShadowRoot) {
@@ -96,9 +108,10 @@ export function installProbe() {
     shadows(document);
   }
 
-  function finish() {
+  function finish(settle = true) {
     mutations.disconnect();
-    effects?.finish();
+    if (settle) effects?.finish();
+
     return readings?.finish() ?? [];
   }
 
@@ -120,7 +133,9 @@ export function installProbe() {
   window.atlasMotion = {
     watch,
     reset,
+    seek,
     sample,
+    refresh,
     finish,
     dispose: () => mutations.disconnect(),
   };

@@ -13,9 +13,31 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
   - **appearance/**
 
+    - **approved/**
+
+      - [index.ts](../../tests/suites/appearance/approved/index.ts) — Mantém o raster bruto, as diferenças esperadas do rodapé e as divergências residuais da página.
+      - [stamp.ts](../../tests/suites/appearance/approved/stamp.ts) — Confere a orientação publicada e as dimensões do selo do caderno na página inicial.
+      - [attribution.ts](../../tests/suites/appearance/approved/attribution.ts) — Cruza as coordenadas dos mapas brutos e normalizados para medir o efeito da retirada do rodapé.
+      - [candidate.ts](../../tests/suites/appearance/approved/candidate.ts) — Reutiliza o quadro estático da candidata na segunda comparação do rodapé, com limite de memória.
+      - [footer.ts](../../tests/suites/appearance/approved/footer.ts) — Identifica o rodapé global legado e restaura seu estilo e a rolagem depois da medição.
+    - **archives/**
+      - [scope.ts](../../tests/suites/appearance/archives/scope.ts) — Identifica os controles redesenhados de provas e compara os campos e os resultados no fluxo comum.
+
+
+      - [reflow.spec.ts](../../tests/suites/appearance/archives/reflow.spec.ts) — Altera o tamanho do seletor, a posição da lista e um pixel do caderno para conferir o limite da comparação.
+      - [index.ts](../../tests/suites/appearance/archives/index.ts) — Expõe o recorte intencional da comparação histórica da página de provas.
+    - **boards/**
+
+      - [index.ts](../../tests/suites/appearance/boards/index.ts) — Identifica os controles do filtro de instituições pelos grupos, nomes e destinos das duas versões, prevê a seleção depois de cada gesto e abre o mesmo resultado na outra origem.
+      - [interaction.spec.ts](../../tests/suites/appearance/boards/interaction.spec.ts) — Exercita o hover, a seleção múltipla, a limpeza e o retorno às provas, com uma alteração fora do filtro para conferir se ela é detectada.
     - **capture/**
 
-      - [index.ts](../../tests/suites/appearance/capture/index.ts) — Coordena a comparação de uma região entre duas páginas, grava as capturas e relata diferenças de estrutura e de imagem.
+      - [index.ts](../../tests/suites/appearance/capture/index.ts) — Expõe a comparação dirigida de regiões renderizadas.
+      - **compare/**
+
+        - [index.ts](../../tests/suites/appearance/capture/compare/index.ts) — Prepara as regiões pareadas, verifica o conteúdo esperado e solicita a comparação das capturas.
+        - [images.ts](../../tests/suites/appearance/capture/compare/images.ts) — Compara raster exato, estilos pintados e diferenças perceptuais e relaciona suas evidências.
+        - [pair.ts](../../tests/suites/appearance/capture/compare/pair.ts) — Executa a preparação e a captura em paralelo e identifica a origem de falhas.
       - **dom/**
 
         - [index.ts](../../tests/suites/appearance/capture/dom/index.ts) — Obtém a geometria da região no documento, seus estilos computados e a visibilidade de texto ou desenho.
@@ -25,7 +47,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [index.ts](../../tests/suites/appearance/capture/frame/index.ts) — Reúne as operações de preparar a região, capturar o recorte e comparar sua estrutura e seus pixels.
         - [alignment.ts](../../tests/suites/appearance/capture/frame/alignment.ts) — Alinha o documento ou o popover fixo à grade de pixels e verifica a geometria antes e depois da restauração.
         - [pixels.ts](../../tests/suites/appearance/capture/frame/pixels.ts) — Compara as cores dos recortes em PNG e trata a suavização de bordas em coordenadas fracionárias.
-        - [region.ts](../../tests/suites/appearance/capture/frame/region.ts) — Localiza uma única região visível, valida seu conteúdo, calcula o retângulo de captura e rejeita imagens vazias ou cortadas.
+        - [region.ts](../../tests/suites/appearance/capture/frame/region.ts) — Localiza uma única região visível, valida seu conteúdo, calcula o retângulo de captura e sinaliza imagens vazias ou cortadas, preservando os pixels capturados.
         - [semantics.ts](../../tests/suites/appearance/capture/frame/semantics.ts) — Compara os papéis de acessibilidade, seus estados, o texto, as dimensões e, quando exigida, a posição horizontal.
     - **catalog/**
 
@@ -50,6 +72,9 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
     - **hosting/**
 
       - [index.ts](../../tests/suites/appearance/hosting/index.ts) — Inicia o candidato com a mesma superfície anônima, usando o catálogo remoto permitido no modo aberto e Workers com D1 local no modo restrito.
+      - **artwork/**
+        - [index.ts](../../tests/suites/appearance/hosting/artwork/index.ts) — Resolve no disco as ilustrações permitidas e confere o resumo SHA-256 do catálogo antes de atender o navegador.
+        - [policy.spec.ts](../../tests/suites/appearance/hosting/artwork/policy.spec.ts) — Confere a imagem recebida e o bloqueio de origens e ativos desconhecidos nos modos público e descartável.
       - **catalog/**
 
         - [catalog.test.ts](../../tests/suites/appearance/hosting/catalog/catalog.test.ts) — Testa a adaptação dos dois contratos públicos e o bloqueio de métodos de escrita, rotas privadas e imagens alheias ao acervo.
@@ -65,8 +90,9 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
         - [candidate.ts](../../tests/suites/appearance/hosting/replicas/candidate.ts) — Inicia a candidata isolada e carrega os dados fictícios de acesso.
         - [index.ts](../../tests/suites/appearance/hosting/replicas/index.ts) — Prepara réplicas históricas e candidatas com origens de loopback e estado novo.
-        - [isolation.test.ts](../../tests/suites/appearance/hosting/replicas/isolation.test.ts) — Confere a origem das réplicas e os limites de leitura da sessão pública.
-        - [legacy.ts](../../tests/suites/appearance/hosting/replicas/legacy.ts) — Serve os artefatos históricos e carrega as migrações históricas em um D1 descartável.
+        - [isolation.test.ts](../../tests/suites/appearance/hosting/replicas/isolation.test.ts) — Confere origens, cópias independentes do D1 e R2 e limites de leitura da sessão pública.
+        - [legacy.ts](../../tests/suites/appearance/hosting/replicas/legacy.ts) — Carrega os artefatos, as migrações e o acervo da revisão histórica numa instalação local.
+        - [snapshot.ts](../../tests/suites/appearance/hosting/replicas/snapshot.ts) — Semeia o acervo uma vez, fecha o Worker e clona seu armazenamento para cada visita isolada.
 
       - **resources/**
 
@@ -75,39 +101,96 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [media.ts](../../tests/suites/appearance/hosting/resources/media.ts) — Registra as imagens identificadas no conteúdo publicado e permite que o comparador solicite as mídias correspondentes.
         - [query.ts](../../tests/suites/appearance/hosting/resources/query.ts) — Valida os filtros permitidos para cada recurso e traduz os nomes de parâmetros entre versões da API.
         - [transport.ts](../../tests/suites/appearance/hosting/resources/transport.ts) — Carrega arquivos e respostas da API, reutiliza leituras e descobre imagens a partir dos documentos JSON retornados.
+    - **credits/**
+      - [index.ts](../../tests/suites/appearance/credits/index.ts) — Reproduz a atribuição das ilustrações após a última pergunta e restaura a referência após a captura.
+      - [links.ts](../../tests/suites/appearance/credits/links.ts) — Define os dois destinos publicados e o desenho responsivo dos créditos.
+      - [links.spec.ts](../../tests/suites/appearance/credits/links.spec.ts) — Verifica que um pixel alterado dentro de um crédito continua reprovando a comparação da página.
+
+    - **curves/**
+
+      - [index.ts](../../tests/suites/appearance/curves/index.ts) — Expõe a comparação de trajetórias visuais.
+      - [comparison.ts](../../tests/suites/appearance/curves/comparison.ts) — Compara direção, duração e fases do movimento e distingue elementos irmãos.
+      - [intervals.ts](../../tests/suites/appearance/curves/intervals.ts) — Compara as amostras coincidentes e delimita os valores nos horários observados por apenas um lado.
+      - [intervals.test.ts](../../tests/suites/appearance/curves/intervals.test.ts) — Rejeita alterações medidas e valores fora da faixa sem pressupor progressão linear entre quadros.
+    - **footer/**
+
+      - [index.ts](../../tests/suites/appearance/footer/index.ts) — Reconhece exclusivamente a diferença de cor de Comentários causada pela remoção do rodapé móvel.
+      - [capture.ts](../../tests/suites/appearance/footer/capture.ts) — Mede o ponteiro antes do clique e os limites de rolagem e do painel após o recolhimento.
+      - [geometry.ts](../../tests/suites/appearance/footer/geometry.ts) — Confere se devolver o espaço medido do rodapé manteria o controle sob o ponteiro.
+      - [palette.ts](../../tests/suites/appearance/footer/palette.ts) — Compara as cores reais do controle aberto e fechado em repouso e sob o ponteiro.
+      - [footer.test.ts](../../tests/suites/appearance/footer/footer.test.ts) — Rejeita regressões de cor ou geometria independentes do rodapé e movimentos de outros componentes.
+
+    - **footage/**
+
+      - [index.ts](../../tests/suites/appearance/footage/index.ts) — Expõe a captura e a comparação dos pixels pintados durante as interações.
+      - [canvas.spec.ts](../../tests/suites/appearance/footage/canvas.spec.ts) — Detecta um único pixel que muda no meio da animação e volta ao estado original.
+      - [frames.ts](../../tests/suites/appearance/footage/frames.ts) — Pareia os instantes realmente observados, separa exposições incertas e localiza o quadro mais divergente.
+      - [delta.ts](../../tests/suites/appearance/footage/delta.ts) — Mede diferenças de variação em cada canal RGBA e localiza a área e os instantes afetados.
+      - [comparison.ts](../../tests/suites/appearance/footage/comparison.ts) — Compara instantes comuns, assinala os que não têm par e guarda as evidências da fase divergente.
+    - **compositor/**
+
+      - [index.ts](../../tests/suites/appearance/compositor/index.ts) — Expõe a criação de páginas com compositor controlado.
+      - [target.ts](../../tests/suites/appearance/compositor/target.ts) — Prepara uma página do Chromium Headless Shell para emitir quadros por comando.
+      - [controller.ts](../../tests/suites/appearance/compositor/controller.ts) — Coordena o relógio e os quadros do documento de saída.
+      - [fixture.ts](../../tests/suites/appearance/compositor/fixture.ts) — Dá ao Chromium uma navegação real com um desenho de um pixel entre quadros.
+      - [departure.spec.ts](../../tests/suites/appearance/compositor/departure.spec.ts) — Confere um único pixel transitório antes de uma navegação real com o compositor controlado.
+
+    - **recording/**
+
+      - [index.ts](../../tests/suites/appearance/recording/index.ts) — Expõe a leitura e o armazenamento das capturas temporais.
+      - [archive.test.ts](../../tests/suites/appearance/recording/archive.test.ts) — Confere o compartilhamento simultâneo de imagens e o limite após retomar uma execução.
+      - [camera.ts](../../tests/suites/appearance/recording/camera.ts) — Registra PNGs do compositor nos instantes do relógio controlado.
+      - [archive.ts](../../tests/suites/appearance/recording/archive.ts) — Compartilha imagens idênticas pelo conteúdo e limita os PNGs por execução, inclusive ao retomar uma exploração interrompida.
     - **movement/**
 
       - [index.ts](../../tests/suites/appearance/movement/index.ts) — Sincroniza o relógio das duas implementações com ações de navegador e coleta as trajetórias.
-      - [comparison.ts](../../tests/suites/appearance/movement/comparison.ts) — Compara a direção, a duração e os pontos intermediários das trajetórias e distingue elementos irmãos.
       - [compositor.ts](../../tests/suites/appearance/movement/compositor.ts) — Controla os efeitos nativos que o Chromium executa no conteúdo de elementos expansíveis e em shadow DOM.
       - [probe.spec.ts](../../tests/suites/appearance/movement/probe.spec.ts) — Detecta animações ausentes ou alteradas em um painel irmão, em um elemento criado por JavaScript e no conteúdo nativo de details.
       - [values.ts](../../tests/suites/appearance/movement/values.ts) — Define o formato das amostras e as tolerâncias por propriedade visual.
     - **paint/**
 
       - [index.ts](../../tests/suites/appearance/paint/index.ts) — Expõe a leitura dos valores que o navegador efetivamente pinta.
+      - [compare.ts](../../tests/suites/appearance/paint/compare.ts) — Relaciona tintas por elemento e posição e relata diferenças acompanhadas de mudança no recorte rasterizado.
       - [dependencies.ts](../../tests/suites/appearance/paint/dependencies.ts) — Relaciona variáveis CSS às propriedades que as consomem nas folhas de estilo e no próprio elemento.
       - [style.ts](../../tests/suites/appearance/paint/style.ts) — Converte transformações, dimensões e cores computadas em valores comparáveis.
+      - [surface.ts](../../tests/suites/appearance/paint/surface.ts) — Observa cores efetivas de descendentes, pseudoelementos e formas SVG no Chromium.
     - **passage/**
 
       - [index.ts](../../tests/suites/appearance/passage/index.ts) — Expõe a observação de uma navegação entre documentos ou feita pelo roteador.
-      - [departure.ts](../../tests/suites/appearance/passage/departure.ts) — Coleta o movimento no documento de saída enquanto a resposta da rota está pendente.
-      - [observer.ts](../../tests/suites/appearance/passage/observer.ts) — Registra as amostras da página de origem antes de o navegador substituí-la.
+      - [departure.ts](../../tests/suites/appearance/passage/departure.ts) — Limita a espera pelos quadros do documento de saída enquanto a requisição está retida.
+      - [observer.ts](../../tests/suites/appearance/passage/observer.ts) — Identifica a rota selecionada e mede as amostras do documento antes de ele ser substituído.
       - [navigation.spec.ts](../../tests/suites/appearance/passage/navigation.spec.ts) — Reproduz a mesma navegação por roteador e por troca de documento e compara as duas fases.
-      - [requests.ts](../../tests/suites/appearance/passage/requests.ts) — Adia a resposta de leitura durante a medição e devolve a requisição ao interceptador de segurança.
+      - [requests.ts](../../tests/suites/appearance/passage/requests.ts) — Segura requisições de navegação e aguarda a resposta e o DOM do novo documento antes de medir a chegada.
     - **playback/**
 
       - [index.ts](../../tests/suites/appearance/playback/index.ts) — Expõe o relógio e a captura de quadros usados pelo comparador temporal.
       - [clock.ts](../../tests/suites/appearance/playback/clock.ts) — Instala os instrumentos do navegador e coordena o relógio das páginas da mesma origem.
+      - [clock.spec.ts](../../tests/suites/appearance/playback/clock.spec.ts) — Verifica a retomada das amostras diante de relógios divergentes na navegação.
+      - [sequence.spec.ts](../../tests/suites/appearance/playback/sequence.spec.ts) — Compara efeitos encadeados e atrasos de CSS e detecta diferenças na hora de início do segundo efeito.
       - [sample.ts](../../tests/suites/appearance/playback/sample.ts) — Posiciona as animações nos instantes definidos e coleta os valores visuais de cada documento.
+    - **raster/**
+
+      - [index.ts](../../tests/suites/appearance/raster/index.ts) — Expõe a comparação exata de capturas e da página inteira.
+      - [measure.ts](../../tests/suites/appearance/raster/measure.ts) — Conta mudanças em RGBA e pinta a extensão, a severidade e os pixels sem par no mapa.
+      - [page.ts](../../tests/suites/appearance/raster/page.ts) — Compara as faixas do documento e agrega seus mapas e coordenadas.
+      - [report.ts](../../tests/suites/appearance/raster/report.ts) — Define as métricas e a paleta, agrega as faixas alteradas e formata o diagnóstico.
+      - [tile.ts](../../tests/suites/appearance/raster/tile.ts) — Aguarda fontes e imagens preguiçosas, captura faixas com memória limitada e grava os mapas alterados.
     - **parity/**
 
       - [index.ts](../../tests/suites/appearance/parity/index.ts) — Executa a paridade com produção em duas larguras e registra se o relatório cobre o acervo público ou a capa de uma instalação restrita.
       - **checks/**
 
         - [capture.spec.ts](../../tests/suites/appearance/parity/checks/capture.spec.ts) — Testa o detector de alterações de texto, estilo e acessibilidade, além da rejeição de regiões ausentes, ambíguas ou vazias.
-        - [colors.spec.ts](../../tests/suites/appearance/parity/checks/colors.spec.ts) — Testa cores, bordas suavizadas e deslocamento horizontal com elementos em posições fracionárias e páginas de alturas diferentes.
+        - [colors.spec.ts](../../tests/suites/appearance/parity/checks/colors.spec.ts) — Confere diferenças sutis em cores de texto, bordas, foco, hover, gradientes, pseudoelementos e SVG, além do alinhamento fracionário.
         - [states.spec.ts](../../tests/suites/appearance/parity/checks/states.spec.ts) — Compara o sumário aberto, verifica a restauração da geometria e detecta texto alterado dentro do popover.
         - [surface.ts](../../tests/suites/appearance/parity/checks/surface.ts) — Abre páginas locais simuladas com um controle de dimensões conhecidas para os testes do comparador.
+      - **diagnostics/**
+
+        - [index.ts](../../tests/suites/appearance/parity/diagnostics/index.ts) — Pinta um pixel sintético para as regressões raster.
+        - [footer.spec.ts](../../tests/suites/appearance/parity/diagnostics/footer.spec.ts) — Aprova a remoção isolada do rodapé e rejeita um único pixel residual.
+        - [institutions.spec.ts](../../tests/suites/appearance/parity/diagnostics/institutions.spec.ts) — Confere o reconhecimento da troca de papel e da legenda sem esconder cor incorreta nem pintura fora do grupo.
+        - [stamp.spec.ts](../../tests/suites/appearance/parity/diagnostics/stamp.spec.ts) — Confere a orientação aprovada do selo e detecta alterações de cor dentro dele.
+        - [raster.spec.ts](../../tests/suites/appearance/parity/diagnostics/raster.spec.ts) — Detecta uma alteração de um canal em canvas dentro da região e abaixo da dobra, além de conferir um pixel alfa.
       - **exploration/**
 
         - [actions.ts](../../tests/suites/appearance/parity/exploration/actions.ts) — Identifica gestos aplicáveis a cada controle, percorre as opções dos seletores e executa as ações de teclado ou ponteiro.
@@ -117,11 +200,18 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [state.ts](../../tests/suites/appearance/parity/exploration/state.ts) — Reconstrói o caminho de cada sessão e identifica estados pela rota, pelos controles expostos e pela apresentação renderizada.
       - **geometry/**
 
-        - [index.ts](../../tests/suites/appearance/parity/geometry/index.ts) — Compara a composição e a janela capturada depois de cada ação explorada.
+        - [index.ts](../../tests/suites/appearance/parity/geometry/index.ts) — Compara a composição, a janela capturada e as faixas da página depois de cada ação explorada.
         - [anchors.ts](../../tests/suites/appearance/parity/geometry/anchors.ts) — Identifica componentes semânticos visíveis, dimensões, foco e vizinhos na árvore.
         - [compare.ts](../../tests/suites/appearance/parity/geometry/compare.ts) — Relaciona os componentes equivalentes e detecta alteração de presença, dimensão ou foco.
         - [gaps.ts](../../tests/suites/appearance/parity/geometry/gaps.ts) — Compara espaçamentos e as faixas pintadas entre componentes vizinhos.
         - [geometry.spec.ts](../../tests/suites/appearance/parity/geometry/geometry.spec.ts) — Detecta uma divisão ausente mesmo quando a diferença ocupa menos de 1% da janela.
+      - **institutions/**
+        - [palette.ts](../../tests/suites/appearance/parity/institutions/palette.ts) — Confere a cor, a forma e a marca de seleção de cada instituição.
+        - [snapshot.ts](../../tests/suites/appearance/parity/institutions/snapshot.ts) — Compara os pixels do painel com a revisão publicada e identifica a repintura observada após rolagem.
+
+        - [index.ts](../../tests/suites/appearance/parity/institutions/index.ts) — Confere a lista, os identificadores, a seleção e a aparência dos controles de instituições nas duas versões.
+        - [observation.ts](../../tests/suites/appearance/parity/institutions/observation.ts) — Lê a legenda, as opções e as caixas visíveis de cada grupo.
+        - [report.ts](../../tests/suites/appearance/parity/institutions/report.ts) — Identifica mudanças esperadas de papel e legenda após a validação, preservando divergências de pixels.
       - **layout/**
 
         - [index.ts](../../tests/suites/appearance/parity/layout/index.ts) — Executa as medições de layout por pares em ambas as origens.
@@ -129,6 +219,13 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [distance.ts](../../tests/suites/appearance/parity/layout/distance.ts) — Mede a distância vertical entre as bordas de dois componentes explícitos.
         - [divider.ts](../../tests/suites/appearance/parity/layout/divider.ts) — Compara a cor, a espessura e a posição da divisória em uma faixa pintada.
         - [measure.spec.ts](../../tests/suites/appearance/parity/layout/measure.spec.ts) — Confere deslocamento relativo e equivalência entre divisórias desenhadas em CSS.
+      - **continuation/**
+
+        - [index.ts](../../tests/suites/appearance/parity/continuation/index.ts) — Expõe a retomada automática da travessia por fatias.
+        - [frontier.ts](../../tests/suites/appearance/parity/continuation/frontier.ts) — Conta ações já planejadas, visitas ainda sem inventário e regressões acumuladas em cada checkpoint.
+        - [slices.ts](../../tests/suites/appearance/parity/continuation/slices.ts) — Retoma a fila mesmo após diferenças e conserva as falhas das fatias anteriores. Informa o limite de tempo ou a ausência de avanço no checkpoint.
+        - [slices.test.ts](../../tests/suites/appearance/parity/continuation/slices.test.ts) — Confere retomada em duas fatias, divergência real, falta de equivalente e prazo operacional.
+
       - **discovery/**
 
         - [controls.spec.ts](../../tests/suites/appearance/parity/discovery/controls.spec.ts) — Testa a descoberta após abrir um painel, os controles em shadow DOM e frames, as duplicatas e as opções inacessíveis.
@@ -139,21 +236,29 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - **motion/**
 
         - [index.ts](../../tests/suites/appearance/parity/motion/index.ts) — Compara ações nos dois sentidos com movimento normal e reduzido, em cada dispositivo.
-        - [action.ts](../../tests/suites/appearance/parity/motion/action.ts) — Prepara a página, escolhe o controle visível e executa a interação de ida e volta.
+        - [availability.ts](../../tests/suites/appearance/parity/motion/availability.ts) — Sinaliza páginas de erro da aplicação e arquiva a imagem quando disponível.
+        - [availability.spec.ts](../../tests/suites/appearance/parity/motion/availability.spec.ts) — Confere a indisponibilidade da página acompanhada de HTTP 200 e de uma captura.
+      - [action.ts](../../tests/suites/appearance/parity/motion/action.ts) — Prepara a página, escolhe o controle visível e executa a interação de ida e volta.
         - [cases.ts](../../tests/suites/appearance/parity/motion/cases.ts) — Relaciona os controles do início, das aulas, do banco de questões e da navegação que recebem medições dirigidas.
+      - **partition/**
+
+        - [index.ts](../../tests/suites/appearance/parity/partition/index.ts) — Expõe a seleção das partes dirigidas do workflow.
+        - [cases.ts](../../tests/suites/appearance/parity/partition/cases.ts) — Reúne as verificações de regiões e movimento por dispositivo, origem e escopo de acesso.
+        - [inventory.test.ts](../../tests/suites/appearance/parity/partition/inventory.test.ts) — Confere que as partes repartem toda a cobertura e que uma parte inválida ou vazia é identificada.
+        - [manifest.ts](../../tests/suites/appearance/parity/partition/manifest.ts) — Confere a cobertura combinada dos casos, a ausência de duplicatas e a consistência do catálogo entre runners.
+        - [slice.ts](../../tests/suites/appearance/parity/partition/slice.ts) — Ordena casos por custo estimado e distribui cada um em uma única parte.
+
       - **run/**
 
         - [board.ts](../../tests/suites/appearance/parity/run/board.ts) — Confere nome, destino, foco e dimensões da banca selecionada no painel remodelado.
         - [device.ts](../../tests/suites/appearance/parity/run/device.ts) — Abre as sessões de referência e da candidata em uma largura, percorre os casos e identifica os resultados por tela e dispositivo.
-        - [index.ts](../../tests/suites/appearance/parity/run/index.ts) — Seleciona a comparação integral ou calcula no Git os arquivos alterados desde a revisão indicada em PARITY_BASE.
-        - [page.ts](../../tests/suites/appearance/parity/run/page.ts) — Valida a navegação nas duas sessões, aguarda os controles iniciais e as fontes e compara as regiões da página.
+        - [index.ts](../../tests/suites/appearance/parity/run/index.ts) — Expõe o executor de casos por dispositivo.
+        - [page.ts](../../tests/suites/appearance/parity/run/page.ts) — Valida a navegação nas duas sessões, aguarda os controles iniciais e as fontes e compara as regiões e a pintura da página estática inteira.
       - **selection/**
 
-        - [domains.ts](../../tests/suites/appearance/parity/selection/domains.ts) — Relaciona mudanças em fontes e estilos às telas afetadas de busca, provas, redação e caderno, incorporando as regras de estudo.
-        - [index.ts](../../tests/suites/appearance/parity/selection/index.ts) — Monta a lista de regiões por tela para uma execução integral ou para um conjunto de arquivos alterados.
+        - [index.ts](../../tests/suites/appearance/parity/selection/index.ts) — Reúne as rotas e todas as regiões públicas para a comparação.
         - [regions.ts](../../tests/suites/appearance/parity/selection/regions.ts) — Define os seletores e os nomes das regiões permanentes e das regiões de conteúdo de cada tela.
-        - [selection.test.ts](../../tests/suites/appearance/parity/selection/selection.test.ts) — Confere o inventário de rotas e verifica quais regiões continuam em comparação diante de mudanças em diferentes módulos.
-        - [study.ts](../../tests/suites/appearance/parity/selection/study.ts) — Mapeia módulos de biblioteca, curso, leitura e treinamento às páginas que suas alterações podem afetar.
+        - [selection.test.ts](../../tests/suites/appearance/parity/selection/selection.test.ts) — Confere rotas, regiões e seletores do inventário completo, incluindo páginas modificadas.
       - **states/**
 
         - [index.ts](../../tests/suites/appearance/parity/states/index.ts) — Monta os estados internos fixos e os descobertos no acervo e aguarda cada estado nas duas origens.
@@ -161,6 +266,10 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [catalog.ts](../../tests/suites/appearance/parity/states/catalog.ts) — Abre filtros, etapas, resoluções e comentários de itens públicos.
         - [platform.ts](../../tests/suites/appearance/parity/states/platform.ts) — Confere as perguntas frequentes, o foco de busca e caderno e o hover da capa.
         - [reading.ts](../../tests/suites/appearance/parity/states/reading.ts) — Exercita os controles internos de leitura e, em loopback, persiste e reabre uma anotação descartável.
+      - **scheduling/**
+
+        - [index.ts](../../tests/suites/appearance/parity/scheduling/index.ts) — Ordena o menu de cada estado levando em conta os controles e as modalidades já exercitados, inclusive em outras rotas.
+        - [priority.test.ts](../../tests/suites/appearance/parity/scheduling/priority.test.ts) — Confere a prioridade de uma ação de conteúdo diante do mesmo link de navegação e preserva as opções que ainda aguardam execução.
       - **settling/**
 
         - [index.ts](../../tests/suites/appearance/parity/settling/index.ts) — Aguarda a atividade inicial da rede e repete a descoberta quando a hidratação altera a apresentação durante a leitura dos controles.
@@ -177,6 +286,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
         - [hosts.ts](../../tests/suites/appearance/parity/traversal/hosts.ts) — Abre sessões de leitura pública ou descarta o estado local ao fechar o par.
         - [index.ts](../../tests/suites/appearance/parity/traversal/index.ts) — Executa as etapas, dispositivos e modos de movimento e agrega os resultados.
+        - [journeys.ts](../../tests/suites/appearance/parity/traversal/journeys.ts) — Executa as jornadas de conta e simulado da candidata em Workers descartáveis e registra cada resultado por dispositivo.
         - [options.ts](../../tests/suites/appearance/parity/traversal/options.ts) — Define as rotas iniciais, os limites e a revisão de referência da exploração.
         - [report.ts](../../tests/suites/appearance/parity/traversal/report.ts) — Grava resultados e checkpoints e identifica etapas incompletas.
 
@@ -186,10 +296,17 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [page.ts](../../tests/suites/appearance/rendering/page.ts) — Observa erros de página e de rede e confere o conteúdo renderizado enquanto percorre a área visível.
       - [routes.spec.ts](../../tests/suites/appearance/rendering/routes.spec.ts) — Executa a verificação de renderização das rotas locais nos dispositivos configurados pelo Playwright.
       - [routes.ts](../../tests/suites/appearance/rendering/routes.ts) — Relaciona as rotas e o conteúdo esperado pelos testes locais de renderização.
+    - **shortcuts/**
+
+      - [compact.spec.ts](../../tests/suites/appearance/shortcuts/compact.spec.ts) — Confere o deslocamento aprovado do cabeçalho e rejeita uma cor incorreta no próprio ícone.
+      - [index.ts](../../tests/suites/appearance/shortcuts/index.ts) — Reproduz a largura e o ícone aprovados do atalho móvel na referência para medir o deslocamento dos dois controles.
     - **snapshots/**
 
       - **celular/**
 
+        - [arquivo-todas.png](../../tests/suites/appearance/snapshots/celular/arquivo-todas.png) — Registra a seleção publicada de instituições sem filtro no catálogo de produção para celular.
+        - [arquivo-afa.png](../../tests/suites/appearance/snapshots/celular/arquivo-afa.png) — Registra a seleção publicada de instituições com AFA no catálogo de produção para celular.
+        - [arquivo-enem.png](../../tests/suites/appearance/snapshots/celular/arquivo-enem.png) — Registra a seleção publicada de instituições com Enem no catálogo de produção para celular.
         - [instituicoes-marcadas.png](../../tests/suites/appearance/snapshots/celular/instituicoes-marcadas.png) — Guarda a aparência publicada do filtro de instituições com mais de uma banca marcada no celular.
         - [instituicoes-muitas.png](../../tests/suites/appearance/snapshots/celular/instituicoes-muitas.png) — Guarda a aparência publicada do filtro de instituições com várias bancas e nomes longos no celular.
         - [instituicoes-nenhuma.png](../../tests/suites/appearance/snapshots/celular/instituicoes-nenhuma.png) — Guarda a aparência publicada do filtro de instituições quando o acervo está vazio no celular.
@@ -197,17 +314,41 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
         - [sincronizar.png](../../tests/suites/appearance/snapshots/celular/sincronizar.png) — Guarda o recorte de referência de 39 × 39 pixels do atalho de sincronização no cabeçalho móvel.
       - **computador/**
 
+        - [arquivo-todas.png](../../tests/suites/appearance/snapshots/computador/arquivo-todas.png) — Registra a seleção publicada de instituições sem filtro no catálogo de produção para computador.
+        - [arquivo-afa.png](../../tests/suites/appearance/snapshots/computador/arquivo-afa.png) — Registra a seleção publicada de instituições com AFA no catálogo de produção para computador.
+        - [arquivo-enem.png](../../tests/suites/appearance/snapshots/computador/arquivo-enem.png) — Registra a seleção publicada de instituições com Enem no catálogo de produção para computador.
         - [instituicoes-marcadas.png](../../tests/suites/appearance/snapshots/computador/instituicoes-marcadas.png) — Guarda a aparência publicada do filtro de instituições com mais de uma banca marcada no computador.
         - [instituicoes-muitas.png](../../tests/suites/appearance/snapshots/computador/instituicoes-muitas.png) — Guarda a aparência publicada do filtro de instituições com várias bancas e nomes longos no computador.
         - [instituicoes-nenhuma.png](../../tests/suites/appearance/snapshots/computador/instituicoes-nenhuma.png) — Guarda a aparência publicada do filtro de instituições quando o acervo está vazio no computador.
         - [instituicoes-uma.png](../../tests/suites/appearance/snapshots/computador/instituicoes-uma.png) — Guarda a aparência publicada do filtro de instituições quando há uma única banca no computador.
         - [sincronizar.png](../../tests/suites/appearance/snapshots/computador/sincronizar.png) — Guarda o recorte de referência de 209 × 44 pixels do botão de sincronização com ícone e texto no computador.
+      - **treinos/**
+        - [fracoes-1440-1.png](../../tests/suites/appearance/snapshots/treinos/fracoes-1440-1.png) — Guarda o recorte compacto de Aulas na etapa de Frações em computador.
+        - [fracoes-1440-2.png](../../tests/suites/appearance/snapshots/treinos/fracoes-1440-2.png) — Guarda o recorte compacto de Exercícios do Atlas na etapa de Frações em computador.
+        - [fracoes-1440-3.png](../../tests/suites/appearance/snapshots/treinos/fracoes-1440-3.png) — Guarda o recorte compacto de Questões de vestibular na etapa de Frações em computador.
+        - [fracoes-390-1.png](../../tests/suites/appearance/snapshots/treinos/fracoes-390-1.png) — Guarda o recorte compacto de Aulas na etapa de Frações em celular.
+        - [fracoes-390-2.png](../../tests/suites/appearance/snapshots/treinos/fracoes-390-2.png) — Guarda o recorte compacto de Exercícios do Atlas na etapa de Frações em celular.
+        - [fracoes-390-3.png](../../tests/suites/appearance/snapshots/treinos/fracoes-390-3.png) — Guarda o recorte compacto de Questões de vestibular na etapa de Frações em celular.
+        - [porcentagens-1440-1.png](../../tests/suites/appearance/snapshots/treinos/porcentagens-1440-1.png) — Guarda o recorte compacto de Aulas na etapa de Porcentagens em computador.
+        - [porcentagens-1440-2.png](../../tests/suites/appearance/snapshots/treinos/porcentagens-1440-2.png) — Guarda o recorte compacto de Exercícios do Atlas na etapa de Porcentagens em computador.
+        - [porcentagens-1440-3.png](../../tests/suites/appearance/snapshots/treinos/porcentagens-1440-3.png) — Guarda o recorte compacto de Questões de vestibular na etapa de Porcentagens em computador.
+        - [porcentagens-390-1.png](../../tests/suites/appearance/snapshots/treinos/porcentagens-390-1.png) — Guarda o recorte compacto de Aulas na etapa de Porcentagens em celular.
+        - [porcentagens-390-2.png](../../tests/suites/appearance/snapshots/treinos/porcentagens-390-2.png) — Guarda o recorte compacto de Exercícios do Atlas na etapa de Porcentagens em celular.
+        - [porcentagens-390-3.png](../../tests/suites/appearance/snapshots/treinos/porcentagens-390-3.png) — Guarda o recorte compacto de Questões de vestibular na etapa de Porcentagens em celular.
+
     - **timeline/**
 
       - [index.ts](../../tests/suites/appearance/timeline/index.ts) — Expõe os instrumentos que o Playwright instala no documento observado.
       - [effects.ts](../../tests/suites/appearance/timeline/effects.ts) — Localiza os efeitos nativos e os posiciona no instante de cada medição.
       - [observations.ts](../../tests/suites/appearance/timeline/observations.ts) — Registra a trajetória das propriedades dos elementos e dos seus pseudo-elementos.
       - [probe.ts](../../tests/suites/appearance/timeline/probe.ts) — Observa mutações da página e acompanha a geometria dos controles durante a ação.
+    - **training/**
+      - [index.ts](../../tests/suites/appearance/training/index.ts) — Expõe o recorte dos cards de atividades na comparação histórica do treino.
+      - [scope.ts](../../tests/suites/appearance/training/scope.ts) — Confere o raster com uma versão compacta independente e restaura as listas após capturar o espaço externo.
+      - [activity.ts](../../tests/suites/appearance/training/activity.ts) — Lê os grupos e a sequência das atividades em cada apresentação.
+      - [row.ts](../../tests/suites/appearance/training/row.ts) — Confere texto, metadados, destinos e estado dos controles das atividades.
+      - [scope.spec.ts](../../tests/suites/appearance/training/scope.spec.ts) — Rejeita mudanças em exercícios, mudanças de cor na lista e deslocamentos ou mudanças de um pixel fora dela.
+
     - **visual/**
 
       - [index.ts](../../tests/suites/appearance/visual/index.ts) — Compara duas origens fornecidas na linha de comando, salva capturas por tela e posição e escreve o relatório da execução.
@@ -318,6 +459,9 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [site.ts](../../tests/suites/platform/mail/site.ts) — Prepara e encerra a instância HTTPS de cada jornada de cadastro ou recuperação antes e depois das ações de navegador.
       - [index.ts](../../tests/suites/platform/mail/index.ts) — Liga o envio de e-mail à caixa de saída de uma instância local e aguarda as requisições HTTPS antes de encerrar os Workers.
       - [inbox.ts](../../tests/suites/platform/mail/inbox.ts) — Lê mensagens novas na caixa local por HTTPS e confere destinatário, rota e origem dos links de cadastro e recuperação.
+    - **partition/**
+
+      - [index.ts](../../tests/suites/platform/partition/index.ts) — Distribui os arquivos descobertos pelo Playwright entre os executores de CI por área e quantidade de casos. Mantém juntos os cenários do mesmo arquivo.
     - **probe/**
 
       - [index.ts](../../tests/suites/platform/probe/index.ts) — Valida a origem, lê a configuração opcional de autenticação e traduz o resultado da sonda em um código de saída e JSON sem dados da sessão.

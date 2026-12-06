@@ -1,6 +1,7 @@
 import { expect, type Locator } from "@playwright/test";
 import { PNG } from "pngjs";
 import { inspect, RegionError, visibleText } from "~/appearance/capture/dom";
+import { readPaint } from "~/appearance/paint";
 import { pending } from "~/appearance/visual/capture";
 import { aligned } from "./alignment";
 import { painted } from "./pixels";
@@ -66,7 +67,7 @@ export async function capture(shot: Region, other: Region, file: string) {
     width: edge(dom.width, other.dom.width),
     height: edge(dom.height, other.dom.height),
   };
-  const bytes = await aligned(shot, async () => {
+  const { bytes, paint } = await aligned(shot, async () => {
     const fixed = await region.evaluate((node) => {
       if (getComputedStyle(node).position !== "fixed") {
         return null;
@@ -76,7 +77,7 @@ export async function capture(shot: Region, other: Region, file: string) {
       return { x: Math.round(left), y: Math.round(top) };
     });
 
-    return region.page().screenshot({
+    const bytes = await region.page().screenshot({
       path: file,
       clip: fixed ? { ...clip, ...fixed } : clip,
       fullPage: !fixed,
@@ -85,14 +86,15 @@ export async function capture(shot: Region, other: Region, file: string) {
       caret: "hide",
       timeout,
     });
+
+    return { bytes, paint: await readPaint(region) };
   });
   const image = PNG.sync.read(bytes);
 
-  if (image.width !== clip.width || image.height !== clip.height || !painted(image)) {
-    throw new RegionError("região recortada ou sem conteúdo visual");
-  }
+  const valid =
+    image.width === clip.width && image.height === clip.height && painted(image);
 
-  return image;
+  return { image, paint, valid };
 }
 
 function edge(own: number, paired: number) {

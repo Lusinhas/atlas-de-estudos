@@ -1,4 +1,5 @@
 import type { Page } from "@playwright/test";
+import type { ArchiveStep } from "~/appearance/boards";
 
 export const sides = ["reference", "candidate"] as const;
 export type Side = (typeof sides)[number];
@@ -28,9 +29,13 @@ export type Endpoint = {
 };
 export type Step = {
   operation: Operation;
+  archive?: ArchiveStep;
   reference?: Endpoint;
   candidate?: Endpoint;
 };
+export type Observation = Partial<
+  Record<Side, { route: string; controls: string; surface: string }>
+>;
 export type Visit = {
   path: string;
   sides: Side[];
@@ -38,23 +43,29 @@ export type Visit = {
   state?: string;
   returnTo?: Partial<Record<Side, string>>;
   done: string[];
+  remaining?: number;
+  observation?: Observation;
 };
 export type ActionResult = {
   state: string;
   step: Step;
-  outcome: "compared" | "unpaired" | "failed";
+  outcome: "compared" | "candidate-only" | "redesigned" | "unpaired" | "failed";
   next?: string;
   routes?: Partial<Record<Side, string>>;
   issues: string[];
   evidence?: string;
   motion?: Partial<Record<Side, unknown>>;
+  footage?: unknown;
   layout?: unknown;
 };
+type RequestPath = { side: Side; method: string; path: string };
+
 export type ExplorationReport = {
   complete: boolean;
   stopped?: string;
   blocked: { visit: Visit; reason: string }[];
-  network?: { side: Side; method: string; path: string; status: number | null }[];
+  network?: (RequestPath & { status: number | null })[];
+  denied?: RequestPath[];
   states: {
     id: string;
     routes: Partial<Record<Side, string>>;
@@ -71,6 +82,8 @@ export type ExplorationReport = {
 };
 export type ExplorationOptions<T> = {
   paths: string[];
+  candidateOnly?: boolean;
+  interceptNavigation?: boolean;
   referenceOrigin: string;
   candidateOrigin: string;
   mode: "public" | "disposable";
@@ -92,6 +105,11 @@ export type ExplorationOptions<T> = {
     navigation?: boolean,
   ): Promise<T>;
   compareMotion(reference: T, candidate: T): string[];
+  compareFrames?(
+    reference: T,
+    candidate: T,
+    prefix: string,
+  ): Promise<{ issues: string[] }>;
   compareLayout(
     reference: Page,
     candidate: Page,

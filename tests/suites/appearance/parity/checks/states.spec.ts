@@ -1,5 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { compareRegion } from "~/appearance/capture";
+import { checkBoardAppearance } from "~/appearance/parity/institutions/palette";
+import { approvedBoard } from "~/appearance/parity/institutions/snapshot";
 import { compareBoard } from "~/appearance/parity/run/board";
 import { Access } from "~/appearance/parity/session/access";
 import { reveal, type StateCase } from "~/appearance/parity/states";
@@ -92,6 +94,16 @@ test("o roteiro só lê dados de navegação para os destinos permitidos", () =>
   );
   expect(resource("/treinos/matematica.data?etapa=outra")).toBeUndefined();
   expect(resource("/admin.data")).toBeUndefined();
+  expect(resource("/_.data?_routes=root")).toBeUndefined();
+  const home = new Access(origin, ["/", "/treinos/matematica?etapa=exemplo"]);
+  expect(home.resource(new URL("/_.data?_routes=root", origin), false, "fetch")).toBe(
+    "router",
+  );
+  const batch = new URL(
+    "/__manifest?paths=%2Fadmin,%2F,%2Ftreinos&version=9fa66cea",
+    origin,
+  );
+  expect(home.manifest(batch)?.searchParams.get("paths")).toBe("/,/treinos");
   expect(
     resource("/__manifest?paths=%2Ftreinos%2C%2Ftreinos%2Fmatematica&version=9fa66cea"),
   ).toBe("json");
@@ -101,4 +113,41 @@ test("o roteiro só lê dados de navegação para os destinos permitidos", () =>
       "https://atlas.lucinhas.workers.dev/treinos/matematica.data?etapa=exemplo",
     ),
   ).toBeUndefined();
+});
+
+test("uma alteração de cor continua sendo regressão no seletor redesenhado", async ({
+  page,
+}) => {
+  await page.goto("/provas");
+  const group = page.getByRole("group", { name: "Filtrar por instituição" });
+  await expect(group.getByRole("checkbox").first()).toBeVisible();
+  expect(await checkBoardAppearance(group)).toEqual([]);
+  await group.getByRole("link", { name: "Todas" }).evaluate((node) => {
+    node.style.color = "rgb(31, 64, 139)";
+  });
+  expect(await checkBoardAppearance(group)).toContain(
+    "Todas: color esperado rgb(30, 64, 139), encontrado rgb(31, 64, 139)",
+  );
+});
+
+test("um único pixel do novo painel de instituições impede a aprovação", async ({
+  page,
+}, info) => {
+  const path = info.snapshotPath("arquivo-todas.png");
+  const bytes = Buffer.from(await Bun.file(path).arrayBuffer());
+  await page.setContent(`<style>
+    body{margin:0}div{position:relative;width:max-content}img{display:block}
+  </style><div role="group"><img src="data:image/png;base64,${bytes.toString("base64")}"></div>`);
+  const group = page.getByRole("group");
+  await group.locator("img").evaluate((image: HTMLImageElement) => image.decode());
+  const destination = "https://atlas.example/provas";
+  const prefix = info.outputPath("instituicoes");
+  expect((await approvedBoard(group, destination, prefix)).issues).toEqual([]);
+  await page.addStyleTag({
+    content:
+      'div::after{content:"";position:absolute;inset:0 auto auto 0;width:1px;height:1px;background:magenta}',
+  });
+  expect((await approvedBoard(group, destination, prefix)).issues[0]).toMatch(
+    /: 1 de /,
+  );
 });

@@ -1,10 +1,12 @@
 import { createHash } from "node:crypto";
 import type { Page } from "@playwright/test";
+import { arrive, choices } from "~/appearance/boards";
 import { type Control, discover, pairControls } from "~/appearance/parity/discovery";
 import { stableSurface } from "~/appearance/parity/settling";
 import { perform } from "./actions";
 import {
   type ExplorationOptions,
+  type Observation,
   type Sessions,
   type Side,
   type Step,
@@ -47,6 +49,7 @@ export function route(address: string) {
 
 export async function inventory(sessions: Sessions, active: Side[]) {
   const result: Inventory = {};
+  const observation: Observation = {};
   const routes: Partial<Record<Side, string>> = {};
   const keys = await Promise.all(
     active.map(async (side) => {
@@ -54,21 +57,26 @@ export async function inventory(sessions: Sessions, active: Side[]) {
       const { content, controls } = await stableSurface(page, () => discover(page));
       result[side] = controls;
       routes[side] = route(page.url());
-      return [
-        side,
-        routes[side],
-        controls.map((control) => [control.key, control.state]),
-        content,
-      ];
+      const choices = controls.map((control) => [control.key, control.state]);
+      observation[side] = {
+        route: routes[side],
+        controls: digest(choices),
+        surface: content,
+      };
+      return [side, routes[side], choices, content];
     }),
   );
-  return { id: digest(keys), routes, controls: result };
+  return { id: digest(keys), routes, controls: result, observation };
 }
 
-export function paired(controls: Inventory) {
+export async function paired(controls: Inventory) {
   const reference = controls.reference ?? [];
   const candidate = controls.candidate ?? [];
-  const match = pairControls(reference, candidate);
+  const archive = await choices(reference, candidate);
+  const match = pairControls(
+    reference.filter((c) => !archive.has(c)),
+    candidate.filter((c) => !archive.has(c)),
+  );
   const handled = new Set(
     match.pairs.flatMap((pair) => [pair.reference, pair.candidate]),
   );
@@ -83,13 +91,17 @@ export function paired(controls: Inventory) {
 
   return {
     pairs,
+    archive,
     issues: controls.reference && controls.candidate ? match.issues : [],
   };
 }
 
 export async function replay<T>(
   sessions: Sessions,
-  options: ExplorationOptions<T>,
+  options: Pick<
+    ExplorationOptions<T>,
+    "authorize" | "referenceOrigin" | "candidateOrigin"
+  >,
   node: Visit,
 ) {
   await Promise.all(
@@ -115,21 +127,36 @@ export async function replay<T>(
       }
 
       for (const step of node.steps) {
-        await replayStep(page, step, side);
+        await replayStep(page, step, side, origin);
       }
     }),
   );
   const state = await inventory(sessions, node.sides);
   if (node.state && state.id !== node.state) {
-    throw new Error("o estado reconstruído diverge do estado anteriormente observado");
+    const different = node.sides.flatMap((side) => {
+      const before = node.observation?.[side];
+      const after = state.observation[side];
+      if (!before || !after) {
+        return [];
+      }
+
+      return (["route", "controls", "surface"] as const)
+        .filter((field) => before[field] !== after[field])
+        .map((field) => `${side}.${field}`);
+    });
+    const detail = different.length ? `: ${different.join(", ")}` : "";
+    throw new Error(
+      `o estado reconstruído diverge do estado anteriormente observado${detail}`,
+    );
   }
 
   return state;
 }
 
-async function replayStep(page: Page, step: Step, side: Side) {
+async function replayStep(page: Page, step: Step, side: Side, origin: string) {
   const endpoint = step[side];
   if (!endpoint) {
+    if (step.archive) await arrive(page, step.archive, side, origin);
     return;
   }
 
@@ -141,7 +168,8 @@ async function replayStep(page: Page, step: Step, side: Side) {
   const deadline = performance.now() + 3500;
   let control: Control | undefined;
   do {
-    control = (await discover(page)).find((item) => item.key === endpoint.key);
+    const { controls } = await stableSurface(page, () => discover(page));
+    control = controls.find((item) => item.key === endpoint.key);
     if (!control && performance.now() < deadline) {
       await page.evaluate(
         () => new Promise<void>((done) => requestAnimationFrame(() => done())),
@@ -153,11 +181,17 @@ async function replayStep(page: Page, step: Step, side: Side) {
   }
   await perform(control, step.operation, endpoint.value);
   await page.waitForLoadState("domcontentloaded", { timeout: 5000 });
+  if (step.archive) await arrive(page, step.archive, side, origin);
 }
 
 export async function back(page: Page, expected: string) {
-  await page.goBack({ waitUntil: "domcontentloaded", timeout: 5000 });
-  if (route(page.url()) !== expected) {
-    throw new Error("o histórico não retornou à rota de origem");
+  const origin = new URL(page.url()).origin;
+  const arrival = (url: URL) => url.origin === origin && route(url.href) === expected;
+  const commit = { waitUntil: "commit", timeout: 5000 } as const;
+  if (arrival(new URL(page.url()))) {
+    await page.waitForURL((url) => !arrival(url), commit);
   }
+
+  await page.goBack(commit);
+  await page.waitForURL(arrival, commit);
 }

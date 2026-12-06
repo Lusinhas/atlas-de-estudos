@@ -2,8 +2,7 @@ import { expect, test } from "bun:test";
 import { screens } from "~/appearance/visual/cases";
 import { casesFor } from "./index";
 
-const directory = "services/frontend/src/features";
-const full = casesFor([], true);
+const full = casesFor();
 
 test("inventaria rotas públicas equivalentes com nomes e regiões únicos", () => {
   const expected = Object.entries(screens)
@@ -20,74 +19,16 @@ test("inventaria rotas públicas equivalentes com nomes e regiões únicos", () 
   }
 });
 
-test("mantém a cobertura quando o diff só toca arquivos comuns ou documentação", () => {
-  expect(casesFor([], false)).toEqual(full);
-  expect(
-    casesFor(
-      [
-        "docs/guides/features/home/landing/welcome.tsx",
-        "services/frontend/src/styles/ui/document/palette.css",
-        "services/backend/src/transport/response/status.rs",
-        ".github/workflows/ci.yml",
-      ],
-      false,
-    ),
-  ).toEqual(full);
-});
-
-test("exclui apenas a atividade de redação cujo componente mudou", () => {
-  const paths = [`${directory}/writing/activity/page.tsx`];
-
-  expect(casesFor(paths, false)).toEqual(full.filter(({ name }) => name !== "oficina"));
-  expect(casesFor(paths, true)).toEqual(full);
-});
-
-test("protege a navegação e a leitura mesmo quando todos os seus módulos mudam", () => {
-  const changes = [
-    "home/landing/paths.tsx",
-    "study/course/catalog.tsx",
-    "reading/screen/page.tsx",
-  ].map((file) => `${directory}/${file}`);
-  const active = casesFor(changes, false);
-  const names = (page: string) =>
-    active.find(({ name }) => name === page)?.regions.map(({ name }) => name);
-
-  expect(names("inicio")).toEqual(["titulo", "apresentacao", "navegacao-aulas"]);
-  expect(names("curso")).toEqual(["etapas", "objetivo", "primeira-etapa"]);
-  expect(names("leitura")).toEqual(["titulo-capitulo", "orientacao"]);
-  expect(names("exemplos")).toBeUndefined();
-  expect(names("biblioteca")).toEqual(["secao", "introducao"]);
-});
-
-test("distingue a listagem do banco e a leitura de cada prova ou questão", () => {
-  const changes = [
-    `${directory}/exams/list.tsx`,
-    "services/backend/src/features/bank/reading/content.rs",
-  ];
-
-  expect(casesFor(changes, false)).toEqual(
-    full.filter(({ name }) => !["provas", "questao"].includes(name)),
+test("confere o inventário completo das lições, provas, questões e oficina", () => {
+  const regions = Object.fromEntries(
+    full.map((entry) => [entry.name, entry.regions.map((region) => region.name)]),
   );
-});
-
-test("mantém a seção e os cartões iniciais em alterações à apresentação ou às dúvidas", () => {
-  const changes = [
-    `${directory}/home/landing/welcome.tsx`,
-    `${directory}/home/about/questions.tsx`,
-    `${directory}/notebook/review/errors.tsx`,
-  ];
-
-  expect(casesFor(changes, false)).toEqual(full);
-});
-
-test("preserva os títulos da oficina quando apenas as linhas de repertório mudam", () => {
-  const changes = [`${directory}/writing/library/reference.tsx`];
-  const selected = casesFor(changes, false);
-  const expected = full.map((page) =>
-    page.name === "repertorios"
-      ? { ...page, regions: page.regions.filter(({ name }) => name === "secao") }
-      : page,
-  );
-
-  expect(selected).toEqual(expected);
+  expect(regions.curso).toEqual(["etapas", "objetivo", "primeira-etapa", "titulo"]);
+  expect(regions.leitura).toEqual(["titulo-capitulo", "orientacao", "titulo"]);
+  expect(regions.exemplos).toContain("primeiro-item");
+  expect(regions.provas).toContain("banca-padrao");
+  expect(regions.provas).toContain("todos-os-cadernos");
+  expect(regions.questao).toContain("secao");
+  expect(regions.repertorios).toContain("primeiro-repertorio");
+  expect(regions.oficina).toEqual(["titulo", "secao"]);
 });

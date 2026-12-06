@@ -4,33 +4,50 @@ import {
   Miniflare,
   Response as WorkerResponse,
 } from "miniflare";
-import { editor } from "~/platform/fixtures/catalog";
-import { fixture } from "~/platform/hosting";
+import { migrate } from "~/platform/database/schema";
+import { storageHost } from "~/platform/database/worker";
+import { editor, seed, seedEditor } from "~/platform/fixtures/catalog";
+import { snapshot } from "./snapshot";
 
 export const student = "estudante@example.invalid";
 
-export async function candidateHost(restricted: boolean) {
-  const site = await fixture(0, true, restricted, isolated);
+export function candidateCatalog() {
+  return snapshot(
+    isolated,
+    async (host) => {
+      await migrate(await host.getD1Database("DB", "atlas-backend"));
+      await seed(host);
+    },
+    async (state) => {
+      const { workers } = await localOptions({ state, port: 0 });
+      const database = workers.find((worker) => worker.d1Databases);
+      if (!database) {
+        throw new Error("A candidata precisa de um Worker com D1.");
+      }
 
-  try {
-    if (restricted) {
-      const db = await site.host.getD1Database("DB", "atlas-backend");
-      await db
-        .prepare(`INSERT INTO student_users(id,email,password_hash,email_verified)
-          SELECT 'replica-student',?,password_hash,1 FROM admin_users WHERE username=?`)
-        .bind(student, editor)
-        .run();
-    }
+      return storageHost(state, database);
+    },
+  );
+}
 
-    return site;
-  } catch (error) {
-    await site.close();
-    throw error;
+export async function identify(host: Miniflare, password: string, restricted: boolean) {
+  await seedEditor(host, password);
+  const db = await host.getD1Database("DB", "atlas-backend");
+  if (restricted) {
+    await db
+      .prepare(`INSERT INTO student_users(id,email,password_hash,email_verified)
+        SELECT 'replica-student',?,password_hash,1 FROM admin_users WHERE username=?`)
+      .bind(student, editor)
+      .run();
+  } else {
+    await db
+      .prepare("UPDATE student_settings SET access_required = 0 WHERE id = 1")
+      .run();
   }
 }
 
-async function isolated(site: { state: string; port: number }) {
-  const options = await localOptions(site);
+async function isolated(state: string) {
+  const options = await localOptions({ state, port: 0 });
   for (const worker of options.workers) {
     worker.outboundService = () => new WorkerResponse(null, { status: 403 });
   }

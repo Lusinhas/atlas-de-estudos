@@ -1,7 +1,75 @@
 import { expect, test } from "bun:test";
+import type { Miniflare } from "miniflare";
 import { Access } from "~/appearance/parity/session/access";
 import { read } from "~/appearance/parity/session/read";
-import { prepareReplicas } from ".";
+import {
+  candidateOnly,
+  coverage,
+  failures,
+  outcome,
+} from "~/appearance/parity/traversal/report";
+import { storageHost } from "~/platform/database/worker";
+import { historicalFeature, prepareReplicas } from ".";
+import { snapshot } from "./snapshot";
+
+test("distingue rota histórica ausente, erro de origem e exploração parcial", async () => {
+  const host = Bun.serve({
+    hostname: "127.0.0.1",
+    port: 0,
+    fetch(request) {
+      const path = new URL(request.url).pathname;
+      return new Response(null, {
+        status: path === "/" || path === "/conta" ? 200 : 404,
+        headers: { "Content-Type": "text/html" },
+      });
+    },
+  });
+
+  try {
+    const origin = host.url.origin;
+    expect(await historicalFeature(origin, "student")).toBeUndefined();
+    const withoutEquivalent = await historicalFeature(origin, "simulation");
+    expect(withoutEquivalent).toEqual({ path: "/simulados", status: 404 });
+    const report = candidateOnly(["/simulados"], "sem equivalente no site antigo");
+    report.states.push({
+      id: "inicial",
+      controls: 1,
+      routes: { candidate: "/simulados" },
+    });
+    const entry = {
+      viewport: "desktop",
+      motion: "reduce",
+      stage: "simulation",
+      report,
+    };
+    expect(failures(entry)).toBe(true);
+    expect(failures({ ...entry, withoutEquivalent })).toBe(true);
+    report.pending.length = 0;
+    expect(failures({ ...entry, withoutEquivalent })).toBe(false);
+    expect(coverage([{ ...entry, withoutEquivalent }], 1, true)).toEqual({
+      checksPassed: true,
+      complete: false,
+      comparedSegments: 0,
+    });
+    expect(coverage([{ ...entry, withoutEquivalent }], 1, false).checksPassed).toBe(
+      false,
+    );
+    expect(outcome({ ...entry, withoutEquivalent })).toBe(
+      "sem equivalente no site antigo",
+    );
+    expect(failures({ ...entry, withoutEquivalent, error: "Falha no Worker." })).toBe(
+      true,
+    );
+    report.issues.push("A candidata não abriu a página.");
+    expect(failures({ ...entry, withoutEquivalent })).toBe(true);
+    host.reload({ fetch: () => new Response(null, { status: 404 }) });
+    await expect(historicalFeature(origin, "simulation")).rejects.toThrow("Início");
+    host.reload({ fetch: () => new Response(null, { status: 503 }) });
+    await expect(historicalFeature(origin, "simulation")).rejects.toThrow("HTTP 503");
+  } finally {
+    await host.stop(true);
+  }
+});
 
 test("cada reset mantém o par anterior isolado até seu descarte", async () => {
   let port = 21999;
@@ -54,6 +122,34 @@ test("origens públicas, compartilhadas e pares iguais são recusados", async ()
     await expect(replicas.reset("/admin", "editor")).rejects.toThrow();
     expect(released).toBe(true);
   }
+});
+
+test("aguarda o descarte de todas as visitas mesmo se uma falhar", async () => {
+  const remaining = Promise.withResolvers<void>();
+  let finished = false;
+  const replicas = await prepareReplicas({
+    prepared: async (path) => ({
+      reference: "http://127.0.0.1:22001",
+      candidate: "http://127.0.0.1:22002",
+      close: async () => {
+        if (path === "/aulas") {
+          throw new Error("Falha de descarte.");
+        }
+
+        await remaining.promise;
+        finished = true;
+      },
+    }),
+  });
+  await replicas.reset("/aulas");
+  await replicas.reset("/provas");
+  const closed = replicas.close().catch((error: unknown) => {
+    expect(finished).toBe(true);
+    return error;
+  });
+  await Bun.sleep(0);
+  remaining.resolve();
+  expect(await closed).toBeInstanceOf(AggregateError);
 });
 
 test("a sessão de produção só amplia navegações dentro da origem de leitura", () => {
@@ -118,3 +214,60 @@ test("a leitura descoberta restringe formulários e descarta cookies da resposta
     host.stop(true);
   }
 });
+
+test("cada visita parte do mesmo acervo e mantém as próprias escritas em D1 e R2", async () => {
+  let populations = 0;
+  const database = (host: Miniflare) => host.getD1Database("DB", "catalog");
+  const media = async (host: Miniflare) => {
+    const { MEDIA } = await host.getBindings<{
+      MEDIA: {
+        get(key: string): Promise<{ text(): Promise<string> } | null>;
+        put(key: string, value: string): Promise<unknown>;
+      };
+    }>("catalog");
+    return MEDIA;
+  };
+  const storage = await snapshot(
+    (directory) =>
+      storageHost(directory, {
+        name: "catalog",
+        compatibilityDate: "2025-01-01",
+        d1Databases: { DB: "catalog" },
+        r2Buckets: { MEDIA: "drawings" },
+      }),
+    async (host) => {
+      populations++;
+      const db = await database(host);
+      await db.exec(
+        "CREATE TABLE lessons (name TEXT); INSERT INTO lessons VALUES ('Escala');",
+      );
+      await (await media(host)).put("mapa", "original");
+    },
+  );
+
+  const unchanged = async (host: Miniflare) => {
+    const db = await database(host);
+    expect(await db.prepare("SELECT name FROM lessons").first("name")).toBe("Escala");
+    const bucket = await media(host);
+    const image = await bucket.get("mapa");
+    expect(await image?.text()).toBe("original");
+  };
+  try {
+    const left = await storage.open(unchanged);
+    try {
+      const db = await database(left.host);
+      await db.prepare("DELETE FROM lessons").run();
+      await (await media(left.host)).put("mapa", "editado");
+      const right = await storage.open(unchanged);
+      await right.close();
+    } finally {
+      await left.close();
+    }
+
+    const resumed = await storage.open(unchanged);
+    await resumed.close();
+    expect(populations).toBe(1);
+  } finally {
+    await storage.close();
+  }
+}, 60000);

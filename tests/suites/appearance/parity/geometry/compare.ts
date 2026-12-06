@@ -26,6 +26,13 @@ export function compareAnchors(reference: Observation, candidate: Observation) {
     if (first.focus !== second.focus) {
       issues.push(`foco diferente em ${key}`);
     }
+
+    if (
+      (first.options || second.options) &&
+      JSON.stringify(first.options) !== JSON.stringify(second.options)
+    ) {
+      issues.push(`opções diferentes em ${key}`);
+    }
   }
 
   for (const key of right.keys()) {

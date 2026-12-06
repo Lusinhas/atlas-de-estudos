@@ -6,7 +6,12 @@ import { scanFrame } from "./scan";
 export { pairControls } from "./pairing";
 
 type Details = NonNullable<ReturnType<typeof describe>>;
-export type Control = Details & { locator: Locator; frame: string; key: string };
+export type Control = Details & {
+  locator: Locator;
+  source: Locator;
+  frame: string;
+  key: string;
+};
 
 export async function discover(page: Page): Promise<Control[]> {
   const chromium = page.context().browser()?.browserType().name() === "chromium";
@@ -35,12 +40,19 @@ export async function discover(page: Page): Promise<Control[]> {
 
           const locator =
             entry.target === entry.source ? source : frame.locator(entry.target);
-          const semantic = await accessible(source, data);
+          const semantic = await accessible(frame, source, data);
           if (!semantic) {
             return;
           }
 
-          const control = { ...data, ...semantic, locator, frame: path.name, key: "" };
+          const control = {
+            ...data,
+            ...semantic,
+            locator,
+            source,
+            frame: path.name,
+            key: "",
+          };
           control.key = identity(control);
 
           return control;
@@ -62,7 +74,7 @@ export async function discover(page: Page): Promise<Control[]> {
   return result;
 }
 
-async function accessible(locator: Locator, data: Details) {
+async function accessible(frame: Frame, locator: Locator, data: Details) {
   const inputRoles: Record<string, string> = {
     checkbox: "checkbox",
     radio: "radio",
@@ -97,7 +109,18 @@ async function accessible(locator: Locator, data: Details) {
     node?.role && !["text", "fragment", "generic"].includes(node.role) ? node.role : "";
   const fallback =
     data.tag === "summary" || data.tag === "button" ? "button" : "generic";
-  return { role: data.role || role || fallback, name: node?.name || data.name };
+  if (!data.role && role && !["a", "button", "select", "summary"].includes(data.tag)) {
+    const ownRole = frame.getByRole(role as Parameters<Frame["getByRole"]>[0]);
+    if (!(await locator.and(ownRole).count())) {
+      return { role: fallback, name: data.name };
+    }
+  }
+
+  const landmark = ["main", "navigation", "search", "form", "banner"].includes(role);
+  return {
+    role: data.role || role || fallback,
+    name: node?.name || (landmark ? "" : data.name),
+  };
 }
 
 type FramePath = { name: string; route: number[] };

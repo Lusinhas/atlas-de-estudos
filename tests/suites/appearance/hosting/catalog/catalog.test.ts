@@ -1,5 +1,10 @@
 import { expect, test } from "bun:test";
-import { isPublicRead, production } from "~/appearance/hosting/resources";
+import {
+  isPublicRead,
+  PublicFiles,
+  production,
+  publicUrl,
+} from "~/appearance/hosting/resources";
 import { PublicCatalog } from "./catalog";
 
 function request(path: string, method = "GET") {
@@ -103,4 +108,30 @@ test("o navegador reconhece as duas versões das leituras públicas", () => {
   expect(allowed("/api/acervo/midia/b341a1b68811f8cf0ab8657d.png")).toBe(true);
   expect(allowed("/api/busca?busca=história&token=local")).toBe(false);
   expect(allowed("/api/painel")).toBe(false);
+});
+
+test("traduz os filtros do acervo de acordo com a coleção e mantém combinações", () => {
+  const translate = (path: string) => publicUrl(new URL(path, production), true);
+  expect(
+    translate("/api/lessons?areas=matematica&course=matematica&kinds=base")?.search,
+  ).toBe("?area=matematica&curso=matematica&tipos=base");
+  expect(
+    translate("/api/questions?areas=humanas&sort=oldest&hasSolution=true")?.search,
+  ).toBe("?areas=humanas&ordem=antigas&comResolucao=1");
+  expect(translate("/api/exams?institutions=afa&institutions=enem")?.search).toBe(
+    "?instituicoes=afa&instituicoes=enem",
+  );
+  expect(translate("/api/questions?course=matematica")).toBeNull();
+  expect(translate("/api/lessons?token=Atlas")).toBeNull();
+});
+
+test("repete uma leitura pública transitória e conserva erros de acesso", async () => {
+  const status = [502, 200, 403];
+  const files = new PublicFiles(async () => {
+    const next = status.shift();
+    return Response.json({ items: [] }, { status: next });
+  });
+  expect((await files.get(`${production}/api/aulas`)).status).toBe(200);
+  await expect(files.get(`${production}/api/provas`)).rejects.toThrow("HTTP 403");
+  expect(status).toHaveLength(0);
 });

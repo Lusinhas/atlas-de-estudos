@@ -147,7 +147,7 @@ parity: ## Medir a paridade de regiões e explorar as interações.
 	+$(MAKE) PREBUILT=1 parity-regions
 	+$(MAKE) PREBUILT=1 parity-interactions
 
-parity-regions: ## Comparar as regiões públicas inalteradas com a produção.
+parity-regions: ## Comparar as regiões públicas com a produção.
 	$(BUN) tests/suites/appearance/parity/index.ts
 
 parity-interactions: ## Explorar páginas e estados com orçamento e relatório retomável.

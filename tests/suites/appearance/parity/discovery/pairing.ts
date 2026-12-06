@@ -34,8 +34,15 @@ export function pairControls(reference: Control[], candidate: Control[]) {
   const right = new Set(candidate);
   const pairs: Pair[] = [];
   const issues: string[] = [];
+  const repeatedNames = new Set(
+    [...group(left, named), ...group(right, named)]
+      .filter(([, items]) => items.length > 1)
+      .map(([name]) => name),
+  );
+  const uniqueName = (item: Control) =>
+    !item.name || Boolean(item.destination) || !repeatedNames.has(named(item));
 
-  function match(key: Index, duplicates = false) {
+  function match(key: Index, duplicates = false, compareContext = false) {
     const targets = group(right, key);
     for (const [mark, sources] of group(left, key)) {
       const matches = targets.get(mark);
@@ -50,6 +57,10 @@ export function pairControls(reference: Control[], candidate: Control[]) {
         left.delete(source);
         right.delete(target);
         const changed = differences(source, target);
+        if (compareContext && source.context !== target.context) {
+          changed.push("contexto");
+        }
+
         if (changed.length) {
           issues.push(`Controle alterado ${caption(source)}: ${changed.join(", ")}.`);
         }
@@ -63,13 +74,19 @@ export function pairControls(reference: Control[], candidate: Control[]) {
 
   match((item) => tuple(identity(item), item.field, qualifier(item)), true);
   match(identity);
-  match(exact);
+  match((item) => (item.name && item.group ? tuple(exact(item), item.group) : ""));
+  match((item) => (uniqueName(item) ? exact(item) : ""));
   match((item) => (item.name ? tuple(named(item), item.context) : ""));
-  match((item) => (item.name ? named(item) : ""));
+  match((item) => (item.name && uniqueName(item) ? named(item) : ""));
   match((item) =>
     item.destination
       ? tuple(item.frame, item.role, item.destination, item.context)
       : "",
+  );
+  match(
+    (item) => (item.destination ? tuple(item.frame, item.role, item.destination) : ""),
+    false,
+    true,
   );
   for (const item of left) {
     issues.push(`Controle ausente na candidata: ${caption(item)}`);

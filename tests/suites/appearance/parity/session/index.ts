@@ -1,4 +1,5 @@
 import type { Browser } from "@playwright/test";
+import { newControlledPage } from "~/appearance/compositor";
 import { Access } from "./access";
 import { Traffic } from "./traffic";
 
@@ -20,6 +21,7 @@ export async function openPage(
   paths: string[],
   discovering = false,
   session = reader(origin, paths, discovering),
+  controlled = false,
 ) {
   const context = await browser.newContext({
     viewport,
@@ -38,7 +40,7 @@ export async function openPage(
     await context.route(/.*/, (route) => session.traffic.handle(route));
 
     return {
-      page: await context.newPage(),
+      page: controlled ? await newControlledPage(context) : await context.newPage(),
       failures: session.failures,
       authorize: session.authorize,
       close: () => context.close(),
@@ -49,3 +51,5 @@ export async function openPage(
     throw error;
   }
 }
+
+export { routerDocument } from "./assets";

@@ -34,9 +34,23 @@ const writable: Stage[] = [
   { id: "simulation", paths: ["/simulados"] },
 ];
 
+export const traversalMatrix = ["published", ...writable.map(({ id }) => id)].flatMap(
+  (stage) =>
+    environments.map(({ viewport, motion }) => ({
+      stage,
+      viewport,
+      motion,
+    })),
+);
+
 export async function settings(accessRequired: boolean) {
   const root = Bun.env.ATLAS_LEGACY_ROOT;
   const revision = Bun.env.ATLAS_LEGACY_REVISION;
+  const viewport = Bun.env.ATLAS_TRAVERSAL_VIEWPORT;
+  const motion = Bun.env.ATLAS_TRAVERSAL_MOTION;
+  const continuation = Bun.env.ATLAS_TRAVERSAL_CONTINUE_MS;
+  const continueMilliseconds =
+    continuation === undefined ? undefined : positive(continuation);
   const output = resolve(Bun.env.ATLAS_TRAVERSAL_OUT || ".atlas/traversal");
   const budget = {
     states: positive(Bun.env.ATLAS_TRAVERSAL_STATES),
@@ -51,8 +65,27 @@ export async function settings(accessRequired: boolean) {
       !Bun.env.ATLAS_TRAVERSAL_STAGE || stage.id === Bun.env.ATLAS_TRAVERSAL_STAGE,
   );
 
-  if (!stages.length) {
-    throw new Error("Etapa de travessia desconhecida.");
+  const selected = environments.filter(
+    (item) =>
+      (!viewport || item.viewport === viewport) && (!motion || item.motion === motion),
+  );
+
+  if (!stages.length || !selected.length) {
+    throw new Error(
+      "Etapa, viewport ou preferência de movimento de travessia desconhecido.",
+    );
+  }
+
+  if (
+    continueMilliseconds !== undefined &&
+    (stages.length !== 1 ||
+      selected.length !== 1 ||
+      continueMilliseconds <= budget.milliseconds ||
+      continueMilliseconds > 2_147_483_647)
+  ) {
+    throw new Error(
+      "A continuação exige uma etapa e um prazo maior que o primeiro orçamento.",
+    );
   }
 
   const builds = {
@@ -73,7 +106,10 @@ export async function settings(accessRequired: boolean) {
     output,
     builds,
     budget,
+    continueMilliseconds,
     stages,
+    environments: selected,
+    ownsJourneys: !motion,
     before,
     resume: Bun.env.ATLAS_TRAVERSAL_RESUME === "1",
     revision: Bun.spawnSync(["git", "rev-parse", "HEAD"], { stderr: "ignore" })

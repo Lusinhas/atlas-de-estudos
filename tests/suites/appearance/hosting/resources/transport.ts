@@ -25,13 +25,14 @@ export class PublicFiles {
   }
 
   private async download(url: string, image: boolean): Promise<Resource> {
-    const response = await this.transfer(url, {
+    const options: RequestInit = {
       method: "GET",
       credentials: "omit",
       redirect: "error",
       headers: { Accept: image ? "image/*" : "application/json" },
       signal: AbortSignal.timeout(12_000),
-    });
+    };
+    const response = await this.request(url, options);
 
     if (response.status !== 200 && response.status !== 404) {
       throw new Error(`O acervo público respondeu com HTTP ${response.status}.`);
@@ -61,5 +62,26 @@ export class PublicFiles {
     }
 
     return { body, type, status: response.status, hasItems };
+  }
+
+  private async request(url: string, options: RequestInit) {
+    try {
+      const response = await this.transfer(url, options);
+      if (
+        ![502, 503, 504].includes(response.status) ||
+        response.headers.has("retry-after")
+      ) {
+        return response;
+      }
+
+      await response.body?.cancel();
+    } catch (error) {
+      if (options.signal?.aborted || !(error instanceof TypeError)) {
+        throw error;
+      }
+    }
+
+    await Bun.sleep(150);
+    return this.transfer(url, options);
   }
 }

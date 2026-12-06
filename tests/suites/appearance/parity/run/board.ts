@@ -1,10 +1,12 @@
 import { expect, type Locator, type Page } from "@playwright/test";
+import { compareRegion } from "~/appearance/capture";
 
 export async function compareBoard(
   reference: Locator,
   candidate: Page,
   expected: string | undefined,
   destination: string,
+  prefix?: string,
 ) {
   if (!expected) {
     return { issues: ["banca sem nome publicado"], pixels: null };
@@ -15,13 +17,38 @@ export async function compareBoard(
     inspectGroup(candidate, expected, destination),
   ]);
 
+  const issues = checks.flatMap((check, side) =>
+    check.status === "rejected"
+      ? [`${side ? "candidata" : "referência"}: ${check.reason}`]
+      : [],
+  );
+
+  if (!prefix || issues.length) {
+    return { issues, pixels: null };
+  }
+
+  const group = candidate.getByRole("group", { name: "Filtrar por instituição" });
+  const previous = reference
+    .page()
+    .getByRole("group", { name: "Filtrar por instituição" });
+  if (await previous.count()) {
+    return compareRegion(previous, group, prefix);
+  }
+
+  const former = reference
+    .page()
+    .locator('main section[aria-labelledby="exam-boards"]');
+  const labels = await former.getByRole("link").allTextContents();
+  const current = await group.locator("label").allTextContents();
+  const names = (items: string[]) => items.map((item) => item.trim()).sort();
+  if (JSON.stringify(names(labels)) !== JSON.stringify(names(current))) {
+    return { issues: ["a lista de instituições mudou"], pixels: null };
+  }
+
   return {
-    issues: checks.flatMap((check, side) =>
-      check.status === "rejected"
-        ? [`${side ? "candidata" : "referência"}: ${check.reason}`]
-        : [],
-    ),
+    issues: [],
     pixels: null,
+    excludedFromLegacy: ["Seletor de instituições"],
   };
 }
 

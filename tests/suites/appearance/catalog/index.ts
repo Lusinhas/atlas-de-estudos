@@ -10,7 +10,7 @@ export type CatalogPage = {
     name: string;
     selector: string;
     expected?: string;
-    kind?: "institution-link";
+    kind?: "institution-link" | "exam-results";
   }[];
 };
 

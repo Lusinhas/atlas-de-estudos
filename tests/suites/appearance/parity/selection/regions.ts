@@ -1,13 +1,9 @@
+import type { CatalogPage } from "~/appearance/catalog";
+import { examResults } from "~/appearance/catalog/practice/exams";
 import type { screens } from "~/appearance/visual/cases";
 
 export type Screen = keyof typeof screens;
-export type Domain = { screens: Screen[]; source: RegExp; regions?: string[] };
-export type Region = {
-  name: string;
-  selector: string;
-  expected?: string;
-  kind?: "institution-link";
-};
+export type Region = CatalogPage["regions"][number];
 
 const heading = { name: "titulo", selector: "main h1:visible" };
 const introduction = { name: "introducao", selector: "main p:visible >> nth=0" };
@@ -78,6 +74,7 @@ export const content: Partial<Record<Screen, Region[]>> = {
   estrategia: [heading, chapter],
   provas: [
     heading,
+    examResults,
     {
       name: "banca-padrao",
       selector: 'main section[aria-labelledby="exam-boards"]',

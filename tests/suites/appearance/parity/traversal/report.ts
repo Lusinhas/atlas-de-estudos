@@ -6,8 +6,10 @@ export interface Segment {
   stage: string;
   viewport: string;
   motion: string;
-  referenceUnavailable?: string;
+  withoutEquivalent?: { path: string; status: number };
   error?: string;
+  slices?: number;
+  continuation?: string;
   report?: ExplorationReport;
 }
 
@@ -54,12 +56,59 @@ export function candidateOnly(paths: string[], reason: string): ExplorationRepor
 }
 
 export function failures(segment: Segment) {
-  if (segment.error || segment.referenceUnavailable || !segment.report) {
+  if (segment.error || !segment.report) {
     return true;
   }
 
   const report = segment.report;
+  if (segment.withoutEquivalent) {
+    return (
+      !report.states.length ||
+      !!report.pending.length ||
+      !!report.blocked.length ||
+      !!report.network?.length ||
+      !!report.issues.length ||
+      report.actions.some((action) => action.outcome !== "candidate-only")
+    );
+  }
+
   return !report.complete || !!report.issues.length;
+}
+
+export function outcome(segment: Segment) {
+  if (segment.error) {
+    return "falha da travessia";
+  }
+
+  if (segment.withoutEquivalent) {
+    return segment.continuation
+      ? `sem equivalente no site antigo · ${segment.continuation}`
+      : "sem equivalente no site antigo";
+  }
+
+  if (segment.continuation) {
+    return `pendências · ${segment.continuation}`;
+  }
+
+  if (failures(segment)) return "pendências";
+  return segment.report?.actions.some((action) => action.outcome === "redesigned")
+    ? "parte comparável verificada · seletor de instituições conferido à parte"
+    : "comparação concluída";
+}
+
+export function coverage(
+  segments: Segment[],
+  planned: number,
+  journeysPassed: boolean,
+) {
+  const checksPassed =
+    journeysPassed && segments.length === planned && !segments.some(failures);
+  return {
+    checksPassed,
+    complete: checksPassed && segments.every((run) => run.report?.complete),
+    comparedSegments: segments.filter((run) => run.report && !run.withoutEquivalent)
+      .length,
+  };
 }
 
 export function message(error: unknown) {

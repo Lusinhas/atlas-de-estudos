@@ -1,4 +1,5 @@
 import type { Route } from "@playwright/test";
+import { serveArtwork } from "~/appearance/hosting/artwork";
 import type { Access } from "./access";
 import { type Download, read } from "./read";
 
@@ -13,10 +14,18 @@ export class Traffic {
 
   async handle(route: Route) {
     const request = route.request();
-    const url = new URL(request.url());
+    const original = new URL(request.url());
     const navigation = request.isNavigationRequest();
     const type = request.resourceType();
+    const url =
+      request.method() === "GET" && (type === "fetch" || type === "xhr")
+        ? (this.access.manifest(original) ?? original)
+        : original;
     const kind = this.access.resource(url, navigation, type);
+    if (!kind && (await serveArtwork(route, url))) {
+      return;
+    }
+
     if (request.method() !== "GET" || !kind) {
       if (navigation || request.method() !== "GET") {
         this.failures?.add(`${request.method()} ${url.pathname}`);

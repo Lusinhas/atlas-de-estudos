@@ -1,24 +1,31 @@
-export function arm({ token, times }: { token: string; times: number[] }) {
+export function arm({
+  token,
+  times,
+  pixels,
+  manual,
+}: {
+  token: string;
+  times: number[];
+  pixels: boolean;
+  manual: boolean;
+}) {
   window.atlasDisarm?.();
   window.atlasDestination = undefined;
   const controller = new AbortController();
   const options = { signal: controller.signal };
-  const scheduler = (
-    window as unknown as {
-      scheduler: {
-        postTask(task: () => void, options: { delay: number }): Promise<void>;
-      };
-    }
-  ).scheduler;
 
   async function collect() {
     controller.abort();
     void window.atlasDeparture?.(token);
-    await scheduler.postTask(() => undefined, { delay: 0 });
+    if (manual && window.atlasStartFrames) {
+      window.atlasStartFrames(token, times);
+      return;
+    }
+
+    await scheduler.postTask(() => undefined);
     const start = new Event("frame").timeStamp;
     const observed = [];
     const schedule = [...times];
-    let horizon = schedule[schedule.length - 1];
 
     for (const time of schedule) {
       const delay = Math.max(
@@ -30,9 +37,21 @@ export function arm({ token, times }: { token: string; times: number[] }) {
       }
 
       observed.push(new Event("frame").timeStamp - start);
-      horizon = Math.max(horizon, window.atlasMotion?.sample(time) ?? 0);
-      if (time === times[times.length - 1] && horizon > time) {
-        schedule.push(horizon);
+      const pulse = await window.atlasMotion?.sample(time);
+      if (pulse?.finished) {
+        await scheduler.postTask(() => undefined);
+        pulse.deadlines.push(...(window.atlasMotion?.refresh(time) ?? []));
+      }
+
+      for (const end of pulse?.deadlines ?? []) {
+        if (end > time && !schedule.includes(end)) {
+          schedule.push(end);
+        }
+      }
+
+      schedule.sort((a, b) => a - b);
+      if (pixels) {
+        void window.atlasDeparture?.(token, time, new Event("frame").timeStamp - start);
       }
     }
 
@@ -47,53 +66,49 @@ export function arm({ token, times }: { token: string; times: number[] }) {
     void window.atlasDeparture?.(token, { times: schedule, tracks });
   }
 
-  window.addEventListener("beforeunload", collect, options);
-  window.addEventListener(
-    "popstate",
-    () => {
-      window.atlasDestination = location.href;
+  function select(event: Event) {
+    if (event.type === "beforeunload") {
       void collect();
-    },
-    options,
-  );
-  document.addEventListener(
-    "submit",
-    (event) => {
-      const form = event.target;
-      if (form instanceof HTMLFormElement && form.method === "get") {
-        const action = new URL(form.action);
-        if (action.origin === location.origin) {
-          window.atlasDestination = action.href;
-          void collect();
-        }
-      }
-    },
-    { ...options, capture: true },
-  );
-  document.addEventListener(
-    "click",
-    (event) => {
-      const anchor = event
-        .composedPath()
-        .find((node) => node instanceof HTMLAnchorElement);
-      if (
-        !(anchor instanceof HTMLAnchorElement) ||
-        (anchor.target && anchor.target !== "_self") ||
-        anchor.hasAttribute("download")
-      ) {
-        return;
-      }
+      return;
+    }
 
-      const next = new URL(anchor.href);
-      if (
-        next.origin === location.origin &&
-        (next.pathname !== location.pathname || next.search !== location.search)
-      ) {
-        window.atlasDestination = next.href;
-        void collect();
-      }
-    },
-    { ...options, capture: true },
-  );
+    const anchor = event
+      .composedPath()
+      .find((node) => node instanceof HTMLAnchorElement);
+    const form = event.target;
+    const link =
+      anchor instanceof HTMLAnchorElement &&
+      (!anchor.target || anchor.target === "_self") &&
+      !anchor.hasAttribute("download");
+    const address =
+      event.type === "popstate"
+        ? location.href
+        : event.type === "click" && link
+          ? anchor.href
+          : event.type === "submit" &&
+              form instanceof HTMLFormElement &&
+              form.method === "get"
+            ? form.action
+            : undefined;
+    if (!address) {
+      return;
+    }
+
+    const next = new URL(address);
+    if (
+      next.origin === location.origin &&
+      (event.type !== "click" ||
+        next.pathname !== location.pathname ||
+        next.search !== location.search)
+    ) {
+      window.atlasDestination = next.href;
+      void collect();
+    }
+  }
+
+  for (const event of ["beforeunload", "popstate", "submit", "click"]) {
+    window.addEventListener(event, select, { ...options, capture: true });
+  }
+
   window.atlasDisarm = () => controller.abort();
 }

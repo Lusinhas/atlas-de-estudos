@@ -13,7 +13,31 @@ const stageHeading = 'main h2:has-text("Porcentagens, potências e notação cie
 const stage = `${screens.matematica}?etapa=matematica-porcentagens-potencias-e-notacao-cientifica`;
 const lessonLink = 'main li a[href^="/aulas/matematica/"]';
 
+const readingRow = `a[href="${screens.leitura}"]`;
+const readingStage = `main details:has(li > ${readingRow})`;
+const courseRow = `${readingStage} li > ${readingRow}`;
+
 export const catalogStates: StateCase[] = [
+  ...(["hover", "keyboard-focus", "hold"] as const).map(
+    (method): StateCase => ({
+      name: `curso-linha-da-aula-${method}`,
+      path: screens.curso,
+      only: method === "keyboard-focus" ? undefined : "desktop",
+      steps: [
+        { method: "open", target: readingStage },
+        { method, target: courseRow },
+      ],
+      state: courseRow,
+      regions: [
+        { name: "linha", target: courseRow },
+        { name: "numero", target: `${courseRow} > :first-child` },
+        { name: "titulo", target: `${courseRow} > strong` },
+        ...(method === "keyboard-focus"
+          ? []
+          : [{ name: "ler-aula", target: `${courseRow} > :last-child` }]),
+      ],
+    }),
+  ),
   {
     name: "treino-etapa-alterada",
     path: screens.matematica,

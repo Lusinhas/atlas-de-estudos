@@ -15,6 +15,7 @@ declare global {
     atlasObservations: () => {
       watch(element: Element, pseudo?: string, field?: string, duration?: number): void;
       sample(): void;
+      seed(): void;
       finish(): Track[];
     };
   }
@@ -52,12 +53,23 @@ export function installObservations() {
       watched.set(element, pseudos);
     }
 
-    function record(reading: Reading) {
+    function record(reading: Reading, seed: boolean) {
       const { element, pseudo, values, fields } = reading;
       const next =
-        element.isConnected && element.getClientRects().length > 0
+        element.isConnected &&
+        (!values.size || element.checkVisibility({ contentVisibilityAuto: true }))
           ? window.atlasStyles.values(element, pseudo, [...fields], reading.general)
           : {};
+
+      if (seed) {
+        for (const [key, current] of Object.entries(next)) {
+          if (!values.has(key)) {
+            values.set(key, Array<number>(count).fill(current));
+          }
+        }
+
+        return;
+      }
 
       for (const [key, list] of values) {
         if (!(key in next)) {
@@ -72,14 +84,16 @@ export function installObservations() {
       }
     }
 
-    function sample() {
+    function acquire(seed: boolean) {
       for (const pseudos of watched.values()) {
         for (const reading of pseudos.values()) {
-          record(reading);
+          record(reading, seed);
         }
       }
 
-      count++;
+      if (!seed) {
+        count++;
+      }
     }
 
     function ancestry(element: Element) {
@@ -92,6 +106,12 @@ export function installObservations() {
       }
 
       return `/${path.reverse().join("/")}/`;
+    }
+
+    function landmark(element: Element): Track["landmark"] {
+      if (element.closest('[role="main"], main')) return "main";
+      if (element.closest('[role="banner"], header')) return "header";
+      if (element.closest('[role="contentinfo"], footer')) return "footer";
     }
 
     function finish() {
@@ -115,6 +135,7 @@ export function installObservations() {
             tracks.push({
               target,
               scope: ancestry(element),
+              landmark: landmark(element),
               scripted: scripted.has(property.split("[")[0]) || undefined,
               property,
               duration,
@@ -127,6 +148,6 @@ export function installObservations() {
       return tracks;
     }
 
-    return { watch, sample, finish };
+    return { watch, sample: () => acquire(false), seed: () => acquire(true), finish };
   };
 }

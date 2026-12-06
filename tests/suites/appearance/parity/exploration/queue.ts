@@ -1,4 +1,5 @@
 import { join } from "node:path";
+import { afterChoice, arrive } from "~/appearance/boards";
 import type { Control } from "~/appearance/parity/discovery";
 import { deferred, perform, stepsFor } from "./actions";
 import type {
@@ -46,7 +47,7 @@ export async function plan<T>(
     return [{ step, key: digest(step) }];
   }
 
-  const { pairs, issues } = paired(controls);
+  const { pairs, issues, archive } = await paired(controls);
   for (const issue of issues) {
     append(report.issues, `${node.state}: ${issue}`);
   }
@@ -56,31 +57,17 @@ export async function plan<T>(
     const batch = pairs.slice(offset, offset + 8);
     const menus = await Promise.all(batch.map((pair) => readTargets(pair, node.sides)));
     for (const menu of menus) {
+      const control = menu.pair.reference ?? menu.pair.candidate;
+      const choice = control && archive.get(control);
+      if (choice) {
+        for (const step of menu.steps)
+          step.archive = afterChoice(choice, step.operation);
+      }
       entries.push(...(await authorizeSteps(menu, node, options, report)));
     }
   }
 
-  const reached = new Set(
-    report.states.flatMap((state) => Object.values(state.routes)),
-  );
-  function priority(step: Step) {
-    const endpoint = step.reference ?? step.candidate;
-    if (
-      step.operation === "click" &&
-      endpoint?.destination &&
-      !reached.has(endpoint.destination)
-    ) {
-      return 0;
-    }
-
-    if (["click", "select", "fill"].includes(step.operation)) {
-      return 1;
-    }
-
-    return step.operation === "focus" ? 2 : 3;
-  }
-
-  return entries.sort((a, b) => priority(a.step) - priority(b.step));
+  return entries;
 }
 
 type Entry = { step: Step; key: string };
@@ -198,13 +185,20 @@ export async function exercise<T>(
   targets: Partial<Record<Side, Control>>,
 ) {
   const active = node.sides.filter((side) => !!step[side]);
+  const observed = step.archive ? node.sides : active;
   const record: ActionResult = {
     state: node.state ?? "",
     step,
-    outcome: active.length === 2 ? "compared" : "unpaired",
+    outcome: step.archive
+      ? "redesigned"
+      : active.length === 2
+        ? "compared"
+        : options.candidateOnly && active[0] === "candidate"
+          ? "candidate-only"
+          : "unpaired",
     issues: [],
   };
-  if (active.length === 1 && node.sides.length === 2) {
+  if (!step.archive && active.length === 1 && node.sides.length === 2) {
     record.issues.push(`A interação só pôde ser exercitada em ${active[0]}.`);
   }
 
@@ -213,7 +207,7 @@ export async function exercise<T>(
     options.output,
     `action-${report.actions.length + 1}-${digest(step).slice(0, 12)}`,
   );
-  const sources = new Map(active.map((side) => [side, route(pages[side].url())]));
+  const sources = new Map(observed.map((side) => [side, route(pages[side].url())]));
   const before = new Map(
     active.map((side) => [side, new Set(pages[side].context().pages())]),
   );
@@ -236,26 +230,68 @@ export async function exercise<T>(
       if (!control) {
         throw new Error("controle ausente na execução");
       }
+
+      const navigation =
+        Boolean(control.destination || control.formMethod?.toLowerCase() === "get") &&
+        ["click", "enter", "space"].includes(step.operation);
       traces[side] = await options.observeAction(
         pages[side],
-        () => perform(control, step.operation, step[side]?.value),
-        Boolean(control.destination || control.formMethod?.toLowerCase() === "get") &&
-          ["click", "enter", "space"].includes(step.operation),
+        () =>
+          perform(
+            control,
+            step.operation,
+            step[side]?.value,
+            navigation && options.interceptNavigation,
+          ),
+        navigation,
       );
     }),
   );
+  if (options.signal?.aborted) {
+    return;
+  }
+
   for (const [index, outcome] of outcomes.entries()) {
     if (outcome.status === "rejected") {
       record.outcome = "failed";
       record.issues.push(`Falha em ${active[index]}: ${failure(outcome.reason)}`);
     }
   }
-  record.motion = traces;
+  record.motion = structuredClone(traces);
   try {
     if (record.outcome === "compared") {
       record.issues.push(
         ...options.compareMotion(traces.reference as T, traces.candidate as T),
       );
+      const footage = await options.compareFrames?.(
+        traces.reference as T,
+        traces.candidate as T,
+        `${prefix}-movimento`,
+      );
+      record.footage = footage;
+      record.issues.push(...(footage?.issues ?? []));
+    }
+
+    if (record.outcome === "redesigned" && step.archive) {
+      const side = step.archive.side;
+      const other = side === "reference" ? "candidate" : "reference";
+      const origin =
+        side === "reference" ? options.referenceOrigin : options.candidateOrigin;
+      const mirror =
+        other === "reference" ? options.referenceOrigin : options.candidateOrigin;
+      await arrive(pages[side], step.archive, side, origin);
+      const actual = route(pages[side].url());
+      if (
+        options.authorize &&
+        !(await options.authorize(new URL(actual, mirror).href, other))
+      )
+        throw new Error("O filtro não está autorizado na página de comparação.");
+      await arrive(pages[other], { ...step.archive, path: actual }, other, mirror);
+      step = { ...step, archive: { ...step.archive, path: actual } };
+      record.step = step;
+    }
+
+    if (record.outcome === "compared" || record.outcome === "redesigned") {
       record.evidence = prefix;
       const layout = await options.compareLayout(
         pages.reference,
@@ -266,7 +302,7 @@ export async function exercise<T>(
       record.issues.push(...layout.issues);
     }
 
-    const next = await inventory(pages, active);
+    const next = await inventory(pages, observed);
     record.next = next.id;
     record.routes = next.routes;
     for (const [side, path] of Object.entries(next.routes)) {
@@ -280,21 +316,22 @@ export async function exercise<T>(
     ) {
       report.pending.push({
         path: node.path,
-        sides: active,
+        sides: observed,
         steps: [...node.steps, step],
         state: next.id,
+        observation: next.observation,
         done: [],
       });
     }
 
     if (record.outcome !== "failed" && step.operation !== "back") {
       const returnTo = Object.fromEntries(
-        active.flatMap((side) => {
+        observed.flatMap((side) => {
           const source = sources.get(side);
           return source && source !== next.routes[side] ? [[side, source]] : [];
         }),
       );
-      const navigated = active.filter((side) => returnTo[side]);
+      const navigated = observed.filter((side) => returnTo[side]);
       const scheduled = report.pending.some(
         (visit) =>
           visit.state === next.id &&
@@ -309,9 +346,10 @@ export async function exercise<T>(
       if (navigated.length && !scheduled && !covered) {
         report.pending.push({
           path: node.path,
-          sides: active,
+          sides: observed,
           steps: [...node.steps, step],
           state: next.id,
+          observation: next.observation,
           returnTo,
           done: [],
         });
@@ -357,6 +395,11 @@ export async function exercise<T>(
     record.outcome = "failed";
     record.issues.push(failure(error));
   }
+
+  if (options.signal?.aborted) {
+    return;
+  }
+
   report.actions.push(record);
   for (const issue of record.issues) {
     append(report.issues, `${node.state} ${step.operation}: ${issue}`);

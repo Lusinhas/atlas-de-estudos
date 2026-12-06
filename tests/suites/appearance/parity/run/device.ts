@@ -64,6 +64,14 @@ export async function inspectDevice(
 
       const prefix = `${output}/${device.name}-${screen.name}`;
       const regions = await inspectScreen(sessions, screen, prefix);
+      if ("steps" in screen && screen.steps.at(-1)?.method === "hold") {
+        await Promise.all(
+          sessions.map(async ({ page }) => {
+            await page.mouse.move(0, 0);
+            await page.mouse.up();
+          }),
+        );
+      }
 
       for (const region of regions) {
         results.push({

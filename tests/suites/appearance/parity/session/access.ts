@@ -1,5 +1,11 @@
 import { isPublicRead, production } from "~/appearance/hosting/resources/contract";
-import { art, asset, type Kind, routerManifest } from "./assets";
+import {
+  asset,
+  type Kind,
+  restrictManifest,
+  routerDocument,
+  routerManifest,
+} from "./assets";
 
 const sections = new Set([
   "aulas",
@@ -67,13 +73,20 @@ export class Access {
     return true;
   }
 
-  resource(url: URL, navigation: boolean, type: string): Kind | undefined {
-    if (url.username || url.password) {
-      return;
+  manifest(url: URL) {
+    if (
+      !this.discovering &&
+      url.origin === this.origin &&
+      !url.username &&
+      !url.password
+    ) {
+      return restrictManifest(url, this.pages);
     }
+  }
 
-    if (url.origin !== this.origin) {
-      return !navigation && type === "image" && art(url) ? "image" : undefined;
+  resource(url: URL, navigation: boolean, type: string): Kind | undefined {
+    if (url.origin !== this.origin || url.username || url.password) {
+      return;
     }
 
     if (navigation) {
@@ -88,16 +101,8 @@ export class Access {
     }
 
     if (url.pathname.endsWith(".data") && (type === "fetch" || type === "xhr")) {
-      const page = new URL(url);
-      page.pathname = page.pathname.slice(0, -5);
-      const routes = page.searchParams.get("_routes");
-
-      if (routes && !/^[a-z0-9_,-]{1,180}$/i.test(routes)) {
-        return;
-      }
-
-      page.searchParams.delete("_routes");
-      return this.pages.has(address(page)) ? "router" : undefined;
+      const page = routerDocument(url);
+      return page && this.pages.has(address(page)) ? "router" : undefined;
     }
 
     if (url.pathname.startsWith("/api/")) {
