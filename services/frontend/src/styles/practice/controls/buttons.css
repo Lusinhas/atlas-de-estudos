@@ -37,6 +37,11 @@
 .practice .pr-form .pr-button {
   min-height: 44px;
 }
+.practice .pr-button[data-clear] {
+  font-weight: 670;
+  border-color: #9fb5d5;
+  box-shadow: 0 2px #a7bbda;
+}
 .practice .pr-button:disabled {
   color: #4c607b;
   background: #dde5f2;

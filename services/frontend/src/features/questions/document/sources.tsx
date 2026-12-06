@@ -9,8 +9,12 @@ export function Sources({ blocks }: { blocks: Block[] }) {
         <p key={key}>
           {value.url && /^https?:\/\//i.test(value.url) ? (
             <a href={value.url} target="_blank" rel="noreferrer">
-              <Prose compact="label" text={value.text ?? value.url} />
-              {value.provider && ` · ${value.provider}`}
+              <Prose
+                compact="label"
+                text={[value.text ?? value.url, value.provider]
+                  .filter(Boolean)
+                  .join(" · ")}
+              />
             </a>
           ) : (
             <Prose compact="citation" text={value.text} />

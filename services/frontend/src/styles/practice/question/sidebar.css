@@ -2,11 +2,14 @@
   display: grid;
   gap: 20px;
 }
-.pr-sidebar .pr-card {
-  overflow: hidden;
-}
 .pr-sidebar .pr-card + .pr-card {
   margin: 0;
+}
+.pr-model-grid .pr-sidebar .pr-card {
+  overflow: hidden;
+}
+.pr-question-grid .pr-sidebar .pr-card:not(.pr-exam-note) {
+  overflow: clip;
 }
 
 .practice .pr-sidebar h2 {

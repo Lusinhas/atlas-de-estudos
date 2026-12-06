@@ -502,6 +502,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [filters.tsx](../../services/frontend/src/features/questions/bank/filters.tsx) — Constrói os campos de busca do banco de questões a partir das opções de filtro disponíveis.
 - [index.ts](../../services/frontend/src/features/questions/bank/index.ts) — Expõe o componente `Bank`, entrada da lista de questões.
 - [list.tsx](../../services/frontend/src/features/questions/bank/list.tsx) — Exibe questões paginadas, seus metadados e os filtros da consulta atual.
+        - [selection.ts](../../services/frontend/src/features/questions/bank/selection.ts) — Separa os tipos de questão da redação e conserva os filtros compatíveis no link para a oficina.
 
 **[features/questions/document/](../../services/frontend/src/features/questions/document/)**
 
@@ -956,7 +957,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/media/](../../services/frontend/src/ui/media/)**
 
 - [address.ts](../../services/frontend/src/ui/media/address.ts) — Normaliza endereços locais de mídia e resolve fontes de imagem aceitas pela interface.
-- [index.ts](../../services/frontend/src/ui/media/index.ts) — Expõe a normalização de caminhos do acervo e a seleção de fontes de imagem.
+- [dimensions.ts](../../services/frontend/src/ui/media/dimensions.ts) — Associa as dimensões fornecidas pelo catálogo às imagens dos materiais para reservar o espaço da figura antes do carregamento.
+- [index.ts](../../services/frontend/src/ui/media/index.ts) — Expõe as dimensões das figuras do catálogo e a seleção de endereços de imagem aceitos pela interface.
 
 **[ui/practice/](../../services/frontend/src/ui/practice/)**
 

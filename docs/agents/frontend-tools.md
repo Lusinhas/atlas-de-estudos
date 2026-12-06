@@ -92,7 +92,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 ### [tests/content/](../../services/frontend/tests/content/)
 
 - [content.test.ts](../../services/frontend/tests/content/content.test.ts) — Verifica tabelas, fórmulas, valores monetários e escape de marcação, além da hierarquia dos títulos e dos parágrafos, listas e links do texto simples.
-- [media.test.ts](../../services/frontend/tests/content/media.test.ts) — Confere o reconhecimento de mídia do acervo e a preservação das imagens editoriais com endereço HTTPS.
+- [media.test.ts](../../services/frontend/tests/content/media.test.ts) — Verifica as dimensões das figuras renderizadas, a leitura de mídia do acervo e a preservação das imagens editoriais HTTPS.
 
 ### [tests/editor/](../../services/frontend/tests/editor/)
 

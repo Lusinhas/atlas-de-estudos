@@ -20,6 +20,9 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
     .locator("form")
     .getByRole("group", { name: "Filtrar por instituição", exact: true });
   await expect(panel).toContainText("Nenhuma instituição no acervo");
+  await expect(page.locator("main").getByRole("status")).toHaveText(
+    "Nenhum caderno encontrado para essa seleção.",
+  );
   await expect(panel.getByRole("link")).toHaveCount(0);
   const none = await panelLayout(panel);
   await compareBoardSnapshot(panel, "instituicoes-nenhuma.png");

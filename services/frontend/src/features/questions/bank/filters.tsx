@@ -40,7 +40,9 @@ export function Filters({
       label={label}
       name={name}
       initial={get(name)}
-      options={(facets[key] ?? []).map(option)}
+      options={(facets[key] ?? [])
+        .filter((item) => key !== "kinds" || item.kind !== "redacao")
+        .map(option)}
     />
   ));
 

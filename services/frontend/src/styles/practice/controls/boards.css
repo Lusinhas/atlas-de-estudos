@@ -1,3 +1,18 @@
+.practice:has(> .pr-archive) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.pr-archive {
+  margin-bottom: 0;
+}
+.pr-archive-results {
+  display: grid;
+  gap: 14.4px;
+  margin-top: var(--pr-gap);
+}
+.pr-archive-results > :is(.pr-section, .pr-pager) {
+  margin: 0;
+}
 .pr-institution-group {
   min-inline-size: 0;
   margin: 0 0 16px;

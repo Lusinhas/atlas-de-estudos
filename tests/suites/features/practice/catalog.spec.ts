@@ -23,6 +23,30 @@ test("o catálogo preserva a busca global e normaliza os filtros nativos", async
   expect(errors).toEqual([]);
 });
 
+test("as coleções explicam uma busca sem resultados e a questão de redação encaminha à oficina", async ({
+  page,
+}) => {
+  const query = "consulta-sem-correspondencia";
+  await page.goto(`/questoes?busca=${query}`);
+  const notice = page.locator("main").getByRole("status");
+  await expect(notice).toHaveText("Nenhuma questão corresponde a esses filtros.");
+
+  await page.goto(`/questoes?tipos=redacao&anos=2026&busca=${query}&dificuldades=alta`);
+  const workshop = notice.getByRole("link", {
+    name: "propostas de redação na oficina",
+  });
+  await expect(workshop).toHaveAttribute("href", `/redacoes?anos=2026&busca=${query}`);
+  await workshop.click();
+  await expect(page.getByRole("heading", { name: "Oficina de redação" })).toBeVisible();
+
+  const text = "Nenhum resultado nesta seleção. Ajuste a busca ou limpe os filtros.";
+  await expect(notice).toHaveText(text);
+  for (const path of ["/redacoes/modelos", "/redacoes/repertorios"]) {
+    await page.goto(`${path}?busca=${query}`);
+    await expect(notice).toHaveText(text);
+  }
+});
+
 test.describe("catálogo sem JavaScript", () => {
   test.use({ javaScriptEnabled: false });
 

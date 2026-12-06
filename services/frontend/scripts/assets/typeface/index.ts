@@ -40,7 +40,16 @@ export async function incisa(source: Uint8Array) {
     throw new Error("Falta o glifo de dois-pontos na matriz de Atlas Incisa.");
   }
 
-  required(tables, "hmtx").writeInt16BE(17, 4 * colon + 2);
+  // Os dois componentes usam o contorno do ponto deslocado duas unidades à direita.
+  const left = 17;
+  const offsets = required(tables, "loca");
+  const start =
+    indexFormat === 0
+      ? 2 * offsets.readUInt16BE(colon * 2)
+      : offsets.readUInt32BE(colon * 4);
+  required(tables, "glyf").writeInt16BE(left, start + 2);
+  required(tables, "hmtx").writeInt16BE(left, 4 * colon + 2);
+
   interpolateCrossbar(
     required(tables, "gvar"),
     glyphs.findIndex((glyph) => glyph.name === "T"),

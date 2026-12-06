@@ -34,9 +34,6 @@
   .practice .pr-fields label {
     flex: 1 1 145px;
   }
-  .practice .pr-fields[action^="/redacoes"] > .pr-button {
-    margin-block-end: 2px;
-  }
   .practice .pr-fields label:has(input[type="search"]) {
     flex: 3 1 145px;
   }

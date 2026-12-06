@@ -9,9 +9,6 @@
     flex: none;
     width: 100%;
   }
-  .pr-fields > .pr-button {
-    align-self: flex-start;
-  }
   .pr-filter-grid {
     grid-template-columns: 1fr;
   }
@@ -35,10 +32,9 @@
     padding: 13.6px 15.2px;
     gap: 8px;
   }
-  .pr-fields > .pr-button.primary {
-    margin-bottom: 2px;
-  }
-  .pr-fields[action="/redacoes/repertorios"] > .pr-button {
-    align-self: stretch;
+}
+@media (max-width: 630px) {
+  .pr-fields[action="/redacoes/repertorios"] .pr-actions > .pr-button {
+    flex: 1 1 auto;
   }
 }

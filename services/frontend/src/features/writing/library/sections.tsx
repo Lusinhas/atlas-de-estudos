@@ -15,6 +15,7 @@ export const sections = [
     search: "Tema da proposta",
     action: "Buscar propostas",
     count: "prompts",
+    empty: "Ainda não há propostas de redação publicadas.",
     unit: "propostas",
   },
   {
@@ -29,6 +30,7 @@ export const sections = [
     search: "Autor, título ou tema",
     action: "Buscar modelos",
     count: "models",
+    empty: "Ainda não há modelos comentados publicados.",
     unit: "modelos",
   },
   {
@@ -42,6 +44,7 @@ export const sections = [
     search: "Autor, obra ou ideia",
     action: "Buscar repertório",
     count: "repertoires",
+    empty: "Ainda não há repertórios publicados.",
     unit: "repertórios",
   },
 ] as const;

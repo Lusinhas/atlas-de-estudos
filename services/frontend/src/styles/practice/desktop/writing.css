@@ -15,7 +15,7 @@
   }
   .practice .pr-tabs strong {
     font:
-      680 18.56px / 1.25 Inter,
+      680 clamp(16px, 1.4vw, 18.56px) / 1.25 Inter,
       sans-serif;
   }
   .practice .pr-tabs small {

@@ -15,6 +15,7 @@ import {
   Workshop,
 } from "~/features/writing";
 import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
+import { ImageDimensions, type ImageMetadata, imageDimensions } from "~/ui/media";
 import { Frame } from "~/ui/practice";
 
 interface Results<T> {
@@ -80,7 +81,13 @@ export function Page({
   }
 
   if (sub && sub !== "modelos" && sub !== "repertorios") {
-    return <EssayPage essay={(data as { essay: Essay }).essay} />;
+    const { essay, assets } = data as { essay: Essay; assets?: ImageMetadata[] };
+
+    return (
+      <ImageDimensions value={imageDimensions(assets)}>
+        <EssayPage essay={essay} />
+      </ImageDimensions>
+    );
   }
 
   return <Workshop url={url} {...(data as Results<Essay | Model | Reference>)} />;

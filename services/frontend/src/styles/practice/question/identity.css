@@ -1,6 +1,6 @@
 .pr-question-head {
   display: flex;
-  overflow: hidden;
+  overflow: clip;
   border-radius: 15px;
   border: 1px solid var(--pr-line);
   background: #f9fcff;
@@ -51,7 +51,9 @@
   color: #536780;
 }
 .pr-question-head .pr-meta {
-  gap: 4.8px 19.52px;
+  overflow: clip;
+  --fact-spacing: 19.52px;
+  gap: 4.8px var(--fact-spacing);
 }
 .pr-question-head .pr-meta > span {
   color: #375372;
@@ -66,7 +68,7 @@
 .pr-question-head .pr-meta > span + span::before {
   content: "";
   position: absolute;
-  inset-inline-start: -9.76px;
+  inset-inline-start: calc(var(--fact-spacing) / -2);
   top: 50%;
   width: 3.52px;
   height: 3.52px;

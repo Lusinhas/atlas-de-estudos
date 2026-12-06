@@ -12,8 +12,11 @@ import {
   SectionTitle,
 } from "~/ui/practice";
 import { Filters } from "./filters";
+import { questionSelection } from "./selection";
 
 export function Bank({ url, listing }: { url: URL; listing: Listing<Question> }) {
+  const { filters, workshop } = questionSelection(url);
+
   return (
     <Frame label="Questões">
       <Banner
@@ -21,7 +24,7 @@ export function Bank({ url, listing }: { url: URL; listing: Listing<Question> })
         description="Resolva questões de vestibular e acompanhe seu raciocínio."
         art="questions.webp"
       />
-      <Filters url={url} facets={listing.facets ?? {}} />
+      <Filters url={filters} facets={listing.facets ?? {}} />
       <div data-catalog-results tabIndex={-1}>
         <SectionTitle>
           {listing.total === 1
@@ -52,7 +55,17 @@ export function Bank({ url, listing }: { url: URL; listing: Listing<Question> })
             </Row>
           ))}
         </ul>
-        {listing.total === 0 && <p>Nenhuma questão encontrada.</p>}
+        {!listing.items.length && (
+          <p className="pr-catalog-notice" role="status">
+            {workshop ? (
+              <>
+                Consulte as <a href={workshop}>propostas de redação na oficina</a>.
+              </>
+            ) : (
+              "Nenhuma questão corresponde a esses filtros."
+            )}
+          </p>
+        )}
         <Pages url={url} {...listing} />
       </div>
     </Frame>

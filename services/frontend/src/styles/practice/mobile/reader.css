@@ -48,6 +48,7 @@
     width: 75.2px;
   }
   .pr-question-head .pr-meta {
-    gap: 5.76px 14.72px;
+    --fact-spacing: 14.72px;
+    row-gap: 5.76px;
   }
 }

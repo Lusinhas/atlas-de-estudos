@@ -73,7 +73,7 @@ export function Exams({
           </div>
         </div>
       </form>
-      <div data-catalog-results tabIndex={-1}>
+      <section className="pr-archive-results" data-catalog-results tabIndex={-1}>
         <SectionTitle>
           {`${formatCount(listing.total)} ${listing.total === 1 ? "caderno" : "cadernos"}`}
         </SectionTitle>
@@ -86,13 +86,20 @@ export function Exams({
               action="Abrir caderno"
               items={[exam.institution.shortName, exam.year, exam.phase]}
             >
-              {exam.questionCount ?? 0}{" "}
-              {exam.questionCount === 1 ? "questão" : "questões"}
+              <p className="pr-question-count">
+                {exam.questionCount ?? 0}{" "}
+                {exam.questionCount === 1 ? "questão" : "questões"}
+              </p>
             </Row>
           ))}
         </ul>
+        {!listing.items.length && (
+          <p className="pr-catalog-notice" role="status">
+            Nenhum caderno encontrado para essa seleção.
+          </p>
+        )}
         <Pages url={url} {...listing} />
-      </div>
+      </section>
     </Frame>
   );
 }
