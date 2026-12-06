@@ -215,6 +215,7 @@ jobs:
     env:
       ATLAS_LEGACY_ROOT: .atlas/legacy
       ATLAS_LEGACY_REVISION: a3e90d47f0beec4a4e6c1baeb6804b29be0534ab
+      ATLAS_BRAND_REVISION: c1df92f98d92de1d8e7010b5f3d04c6802f9c422
       ATLAS_TRAVERSAL_STATES: 80
       ATLAS_TRAVERSAL_ACTIONS: 300
       ATLAS_TRAVERSAL_MS: 120000
@@ -245,7 +246,11 @@ jobs:
           bun run install:all
           bun run --bun build
       - name: Preparar os recursos estáticos comuns
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          git -c credential.helper='!gh auth git-credential' fetch --no-tags --depth=1 origin "$ATLAS_BRAND_REVISION"
+          git show "$ATLAS_BRAND_REVISION:services/web/public/atlas.svg" > "$ATLAS_LEGACY_ROOT/services/web/build/client/atlas.svg"
           for directory in art fonts; do
             destination="$ATLAS_LEGACY_ROOT/services/web/build/client/$directory"
             mkdir -p "$destination"

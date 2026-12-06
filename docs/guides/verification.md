@@ -143,12 +143,15 @@ bun run install:all
 bun run --bun build
 ```
 
-Na raiz da candidata, configure as duas entradas e execute a exploração. O checkout histórico não inclui a distribuição de ilustrações e fontes. Assim como no CI, compartilhe esses recursos do build local sem sobrescrever arquivos do checkout histórico, mantendo seus Workers e migrações originais.
+Na raiz da candidata, configure as duas entradas e execute a exploração. O checkout histórico não inclui a distribuição de ilustrações e fontes. Assim como no CI, compartilhe esses recursos do build local sem sobrescrever arquivos do checkout histórico, mantendo seus Workers e migrações originais. O logotipo histórico vem do commit em que esse arquivo foi publicado no Git.
 
 ```sh
 export ATLAS_LEGACY_ROOT=/caminho/do/checkout-historico
 export ATLAS_LEGACY_REVISION=a3e90d47f0beec4a4e6c1baeb6804b29be0534ab
 make build
+git fetch --no-tags --depth=1 origin c1df92f98d92de1d8e7010b5f3d04c6802f9c422
+git show c1df92f98d92de1d8e7010b5f3d04c6802f9c422:services/web/public/atlas.svg \
+  > "$ATLAS_LEGACY_ROOT/services/web/build/client/atlas.svg"
 for directory in art fonts; do
   destination="$ATLAS_LEGACY_ROOT/services/web/build/client/$directory"
   mkdir -p "$destination"
