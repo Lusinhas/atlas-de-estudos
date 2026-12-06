@@ -126,3 +126,26 @@ test("interrompe a publicação no primeiro erro e remove a configuração tempo
   expect(paths[0]).toMatch(/^services\/backend\//);
   expect(await Bun.file(paths[0]).exists()).toBe(false);
 });
+
+test("valida a origem dos links de e-mail antes de chamar o Wrangler", async () => {
+  const previousSender = Bun.env.STUDENT_EMAIL_FROM;
+  Bun.env.STUDENT_EMAIL_FROM = "contas@atlas.example.org";
+  delete Bun.env.WEB_DOMAIN;
+  let calls = 0;
+
+  try {
+    await expect(
+      release("plan", async () => {
+        calls++;
+      }),
+    ).rejects.toThrow("WEB_DOMAIN");
+    expect(calls).toBe(0);
+  } finally {
+    Bun.env.WEB_DOMAIN = settings.WEB_DOMAIN;
+    if (previousSender === undefined) {
+      delete Bun.env.STUDENT_EMAIL_FROM;
+    } else {
+      Bun.env.STUDENT_EMAIL_FROM = previousSender;
+    }
+  }
+});

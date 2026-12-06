@@ -28,12 +28,9 @@ export class ProbeIdentity {
     }
 
     const response = await this.send("session");
-    if (response.status === 404) {
-      return "ready";
-    }
-
     if (!response.ok) {
-      return "failed";
+      await response.body?.cancel();
+      return response.status === 404 ? "ready" : "failed";
     }
 
     const policy = await response.json();
@@ -71,15 +68,15 @@ export class ProbeIdentity {
     this.session =
       tokens.length === 1 ? `atlas_student_session=${tokens[0]}` : undefined;
 
+    await response.body?.cancel();
     if (!response.ok || !this.session) {
-      await response.body?.cancel();
-      return "configuration";
+      return accessFailure(response.status);
     }
 
-    await response.body?.cancel();
     const status = await this.send("session");
     if (!status.ok) {
-      return "configuration";
+      await status.body?.cancel();
+      return accessFailure(status.status);
     }
 
     const user = await status.json();
@@ -99,4 +96,8 @@ export class ProbeIdentity {
   ) {
     return request(this.address, path, signal, this.session, body);
   }
+}
+
+function accessFailure(status: number) {
+  return status === 408 || status === 429 || status >= 500 ? "failed" : "configuration";
 }

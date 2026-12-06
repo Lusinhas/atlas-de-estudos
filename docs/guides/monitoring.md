@@ -79,7 +79,7 @@ Em uma instalação restrita, use uma conta de teste dedicada com papel `student
 | `ok` | 0 | A aula e a anotação passaram. |
 | `disabled` | 0 | A origem da sonda está vazia. |
 | `restricted` | 1 | A instalação exige login e as credenciais opcionais estão ausentes. |
-| `failed` | 1 | Uma etapa ou a preparação falhou. Confira `lesson` e `notebook` para identificar a etapa. |
+| `failed` | 1 | Uma etapa ou a preparação falhou. No login e na consulta da sessão, HTTP 408, 429 ou 5xx indica falha do serviço. Confira as etapas e suas durações no relatório. |
 | `configuration` | 2 | A origem é inválida, só uma credencial foi fornecida, a conta foi recusada ou exige segundo fator. |
 
 Uma aula publicada é necessária para a verificação. Em um teste manual no próprio computador, use uma origem de loopback como `http://127.0.0.1:8787`. No CI, a origem precisa ser HTTPS.

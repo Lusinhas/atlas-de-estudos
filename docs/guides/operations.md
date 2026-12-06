@@ -52,7 +52,7 @@ Preencha `.env` com os destinos da sua instalação. O Bun lê esse arquivo ao e
 
 ## Configurar o e-mail e o segundo fator
 
-Para confirmar endereços de e-mail, configure o Cloudflare Email Service para a origem remetente e publique com `STUDENT_EMAIL_FROM`. O Wrangler vincula o serviço de envio apenas ao Worker do backend e limita o remetente ao endereço configurado. No painel de estudantes, habilite a confirmação depois de validar a entrega.
+Para confirmar endereços de e-mail, configure o Cloudflare Email Service para a origem remetente e publique com `STUDENT_EMAIL_FROM`. Os links de confirmação e de recuperação usam `WEB_DOMAIN`. Quando o remetente está configurado, a simulação e a publicação exigem essa origem antes de chamar o Wrangler. O Wrangler vincula o serviço de envio apenas ao Worker do backend e limita o remetente ao endereço configurado. No painel de estudantes, habilite a confirmação depois de validar a entrega.
 
 Para permitir TOTP, gere 32 bytes aleatórios em hexadecimal, totalizando 64 caracteres, e salve o valor como segredo `ATLAS_STUDENT_MFA_KEY` no Worker do backend. Use **Settings → Variables and Secrets** no painel da Cloudflare ou a entrada padrão de `wrangler secret put`. Guarde uma cópia privada da chave junto das instruções de recuperação do ambiente. O deploy preserva o segredo configurado no Worker. Ao recuperar um D1 que contém autenticadores TOTP, restaure a chave original.
 

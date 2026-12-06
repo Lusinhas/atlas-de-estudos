@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 type Environment = Record<string, string | undefined>;
 
 const worker = /^[a-z][a-z0-9-]{0,61}[a-z0-9]$/;
+const label = /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/;
 
 export function installation(env: Environment) {
   const account = env.CLOUDFLARE_ACCOUNT_ID ?? "";
@@ -76,8 +77,10 @@ function https(value: string | undefined, key: string) {
     url.password ||
     url.hash ||
     url.port ||
-    !/^(?:[a-z0-9-]+\.)+[a-z0-9-]+$/.test(url.hostname) ||
-    url.hostname.endsWith(".localhost")
+    !/\.[a-z][a-z0-9-]*$/.test(url.hostname) ||
+    url.hostname.length > 253 ||
+    !url.hostname.split(".").every((part) => label.test(part)) ||
+    /(?:^|\.)(?:localhost|local|internal|home\.arpa)$/.test(url.hostname)
   ) {
     throw new Error(`Confira ${key}: use HTTPS em um domínio público, na porta 443.`);
   }

@@ -76,3 +76,15 @@ test("exige o token específico de alertas e um destino HTTPS", () => {
     }).secret,
   ).toBeUndefined();
 });
+
+test("recusa endereços locais e domínios inválidos no plano e no webhook", () => {
+  for (const host of ["127.0.0.1", "atlas.local", "srv.internal", "-atlas.test"]) {
+    expect(() => hostname(host)).toThrow("WEB_DOMAIN");
+    expect(() =>
+      destination({
+        CLOUDFLARE_ALERTS_TOKEN: crypto.randomUUID(),
+        ATLAS_ALERTS_WEBHOOK_URL: `https://${host}/receber`,
+      }),
+    ).toThrow("ATLAS_ALERTS_WEBHOOK_URL");
+  }
+});

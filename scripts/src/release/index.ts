@@ -9,6 +9,10 @@ type Operation = "plan" | "deploy" | "migrate-remote";
 export async function release(action: Operation, execute = wrangler) {
   const setup = target();
   const email = sender();
+  if (email.address && !setup.origin) {
+    throw new Error("Configure WEB_DOMAIN para enviar links por STUDENT_EMAIL_FROM.");
+  }
+
   const { flag, observability } = monitoring();
   const cleanup: string[] = [];
 
