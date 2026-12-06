@@ -285,6 +285,13 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [destination.test.ts](../../tests/suites/platform/alerts/destination.test.ts) — Verifica cadastro e reutilização do destino de alertas, tratamento de conflitos e proteção de credenciais nas mensagens de erro.
       - [index.ts](../../tests/suites/platform/alerts/index.ts) — Fornece os identificadores de conta e Workers usados nas consultas e destinos simulados dos testes de alertas.
       - [plan.test.ts](../../tests/suites/platform/alerts/plan.test.ts) — Confere o escopo das consultas agregadas por host e Worker e a rejeição de valores inválidos antes de formar o SQL.
+    - **database/**
+
+      - [schema.ts](../../tests/suites/platform/database/schema.ts) — Aplica os arquivos de migração em ordem pelo binding D1 da fixture e registra cada arquivo no mesmo lote.
+      - [index.ts](../../tests/suites/platform/database/index.ts) — Prepara uma base D1 sem contas com as migrações reais da API e remove a cópia de referência ao final da execução do navegador.
+      - [copy.test.ts](../../tests/suites/platform/database/copy.test.ts) — Verifica a independência das cópias do D1 e preserva o estado de uma visita que já recebeu escritas.
+      - [copy.ts](../../tests/suites/platform/database/copy.ts) — Cria uma cópia privada do esquema D1 para cada instância de teste.
+      - [worker.ts](../../tests/suites/platform/database/worker.ts) — Inicia o Worker mínimo de armazenamento para preparar D1 e R2 pelo runtime real.
     - **fixtures/**
 
       - [catalog.ts](../../tests/suites/platform/fixtures/catalog.ts) — Define os registros de prova, questão e aula e prepara o catálogo e a conta editorial para os testes locais.
@@ -298,7 +305,6 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [http.ts](../../tests/suites/platform/hosting/http.ts) — Controla pela entrada e saída padrão a instância local solicitada pelos testes de contrato HTTP em Rust.
       - [index.ts](../../tests/suites/platform/hosting/index.ts) — Prepara o D1 temporário e o acervo dos testes e fecha a página do navegador antes de liberar os Workers e o disco.
       - [local.ts](../../tests/suites/platform/hosting/local.ts) — Valida origens de loopback para suítes que gravam dados e define o sinal de prontidão aguardado pelo Playwright.
-      - [schema.ts](../../tests/suites/platform/hosting/schema.ts) — Aplica os arquivos de migração em ordem pelo binding D1 da fixture e registra cada arquivo no mesmo lote.
     - **mail/**
       - [index.ts](../../tests/suites/platform/mail/index.ts) — Liga o envio de e-mail à caixa de saída de uma instância local e aguarda as requisições HTTPS antes de encerrar os Workers.
       - [inbox.ts](../../tests/suites/platform/mail/inbox.ts) — Lê mensagens novas na caixa local por HTTPS e confere destinatário, rota e origem dos links de cadastro e recuperação.

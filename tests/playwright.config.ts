@@ -8,6 +8,7 @@ const baseURL = localOrigin(Bun.env.ATLAS_TEST_URL || `http://127.0.0.1:${port}`
 
 export default defineConfig({
   testDir: "suites",
+  globalSetup: "./suites/platform/database/index.ts",
   testMatch: "**/*.spec.ts",
   forbidOnly: Boolean(Bun.env.CI),
   snapshotPathTemplate: "{testDir}/appearance/snapshots/{projectName}/{arg}{ext}",

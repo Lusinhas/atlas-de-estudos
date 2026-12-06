@@ -5,8 +5,9 @@ import { join } from "node:path";
 
 import type { Page } from "@playwright/test";
 import { startLocal } from "@scripts/local/host";
+import { copySchema } from "~/platform/database/copy";
+import { migrate } from "~/platform/database/schema";
 import { seed, seedEditor } from "~/platform/fixtures/catalog";
-import { migrate } from "./schema";
 
 export async function fixture(
   port = 0,
@@ -29,9 +30,13 @@ export async function fixture(
   };
 
   try {
+    const copied = await copySchema(state);
     host = await create({ state, port });
     const db = await host.getD1Database("DB", "atlas-backend");
-    await migrate(db);
+    if (!copied) {
+      await migrate(db);
+    }
+
     const password = randomBytes(20).toString("hex");
     await seedEditor(host, password);
 
