@@ -47,6 +47,7 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
 
 test("o leitor mantém a resolução, os atalhos do sumário e as anotações locais", async ({
   page,
+  hasTouch,
 }) => {
   await page.goto(routes.exemplos);
   const summary = page.getByText("Ver resolução e resposta", { exact: true });
@@ -89,10 +90,22 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
   await page.keyboard.press("Escape");
   await expect(contents).not.toBeVisible();
   await expect(trigger).toBeFocused();
-  await trigger.click();
+  if (hasTouch) {
+    await trigger.tap();
+  } else {
+    await trigger.click();
+  }
+  await expect(contents).toBeVisible();
+  await contents.evaluate(async (menu) => {
+    await Promise.all(menu.getAnimations().map((animation) => animation.finished));
+  });
   const first = contents.getByRole("link").first();
   const anchor = await first.getAttribute("href");
-  await first.click();
+  if (hasTouch) {
+    await first.tap();
+  } else {
+    await first.click();
+  }
   await expect(page).toHaveURL(new RegExp(`${anchor}$`));
   await expect(contents).not.toBeVisible();
 
