@@ -82,6 +82,11 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [compositor.ts](../../tests/suites/appearance/movement/compositor.ts) — Controla os efeitos nativos que o Chromium executa no conteúdo de elementos expansíveis e em shadow DOM.
       - [probe.spec.ts](../../tests/suites/appearance/movement/probe.spec.ts) — Detecta animações ausentes ou alteradas em um painel irmão, em um elemento criado por JavaScript e no conteúdo nativo de details.
       - [values.ts](../../tests/suites/appearance/movement/values.ts) — Define o formato das amostras e as tolerâncias por propriedade visual.
+    - **paint/**
+
+      - [index.ts](../../tests/suites/appearance/paint/index.ts) — Expõe a leitura dos valores que o navegador efetivamente pinta.
+      - [dependencies.ts](../../tests/suites/appearance/paint/dependencies.ts) — Relaciona variáveis CSS às propriedades que as consomem nas folhas de estilo e no próprio elemento.
+      - [style.ts](../../tests/suites/appearance/paint/style.ts) — Converte transformações, dimensões e cores computadas em valores comparáveis.
     - **passage/**
 
       - [index.ts](../../tests/suites/appearance/passage/index.ts) — Expõe a observação de uma navegação entre documentos ou feita pelo roteador.
@@ -195,7 +200,6 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [effects.ts](../../tests/suites/appearance/timeline/effects.ts) — Localiza os efeitos nativos e os posiciona no instante de cada medição.
       - [observations.ts](../../tests/suites/appearance/timeline/observations.ts) — Registra a trajetória das propriedades dos elementos e dos seus pseudo-elementos.
       - [probe.ts](../../tests/suites/appearance/timeline/probe.ts) — Observa mutações da página e acompanha a geometria dos controles durante a ação.
-      - [style.ts](../../tests/suites/appearance/timeline/style.ts) — Converte transformações, dimensões e cores computadas em valores comparáveis.
     - **visual/**
 
       - [index.ts](../../tests/suites/appearance/visual/index.ts) — Compara duas origens fornecidas na linha de comando, salva capturas por tela e posição e escreve o relatório da execução.

@@ -34,8 +34,9 @@ export function installEffects() {
       const names = new Set(
         effect.getKeyframes().flatMap((frame) => Object.keys(frame)),
       );
-      if ([...names].some((key) => key.startsWith("--"))) {
-        window.atlasStyles.affected(effect.target, (el, pseudo, key) =>
+      const variables = [...names].filter((key) => key.startsWith("--"));
+      if (variables.length) {
+        window.atlasStyles.affected(effect.target, variables, (el, pseudo, key) =>
           watch(el, pseudo, key, span),
         );
       }

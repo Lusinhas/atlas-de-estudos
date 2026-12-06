@@ -125,3 +125,33 @@ test("mede o efeito visível de variáveis CSS em um descendente", async ({ page
   expect(trace.tracks[0].target).toBe("span");
   expect(trace.tracks[0].samples.at(-1)).toBe(40);
 });
+
+test("mede a propriedade que consome a variável em uma caixa interna", async ({
+  page,
+}) => {
+  await page.setContent(`
+    <style>
+      @property --alpha { syntax: "<number>"; inherits: true; initial-value: 0 }
+      aside { width: 100px } span { display: block; width: 50%; opacity: var(--alpha) }
+    </style>
+    <button>Abrir</button><aside><span>Painel</span></aside>`);
+  await page.evaluate(() => {
+    document.querySelector("button")?.addEventListener("click", () =>
+      document.querySelector("aside")?.animate(
+        [
+          { width: "100px", "--alpha": 0 },
+          { width: "200px", "--alpha": 1 },
+        ],
+        { duration: 300, fill: "both" },
+      ),
+    );
+  });
+
+  const trace = await observeAction(page, () => page.getByRole("button").click());
+  expect(trace.tracks.map(({ target, property }) => [target, property]).sort()).toEqual(
+    [
+      ["aside", "width"],
+      ["span", "opacity"],
+    ],
+  );
+});

@@ -27,8 +27,9 @@ export function installProbe() {
     readings.watch(element);
 
     if (style && (element instanceof HTMLElement || element instanceof SVGElement)) {
-      if ([...element.style].some((name) => name.startsWith("--"))) {
-        window.atlasStyles.affected(element, readings.watch);
+      const variables = [...element.style].filter((name) => name.startsWith("--"));
+      if (variables.length) {
+        window.atlasStyles.affected(element, variables, readings.watch);
       }
 
       for (const name of element.style) {
@@ -104,7 +105,7 @@ export function installProbe() {
   function watch(owner: Element, pseudo: string, field: string, span: number) {
     readings ??= window.atlasObservations();
     if (field.startsWith("--")) {
-      window.atlasStyles.affected(owner, (el, layer, key) =>
+      window.atlasStyles.affected(owner, [field], (el, layer, key) =>
         readings.watch(el, layer, key, span),
       );
       return;

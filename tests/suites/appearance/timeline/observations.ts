@@ -4,6 +4,7 @@ type Reading = {
   element: Element;
   pseudo: string;
   fields: Set<string>;
+  general: boolean;
   durations: Map<string, number>;
   scripted: Set<string>;
   values: Map<string, number[]>;
@@ -30,6 +31,7 @@ export function installObservations() {
         element,
         pseudo,
         fields: new Set<string>(),
+        general: false,
         durations: new Map<string, number>(),
         scripted: new Set<string>(),
         values: new Map<string, number[]>(),
@@ -42,6 +44,8 @@ export function installObservations() {
         } else {
           reading.scripted.add(field);
         }
+      } else {
+        reading.general = true;
       }
 
       pseudos.set(pseudo, reading);
@@ -52,7 +56,7 @@ export function installObservations() {
       const { element, pseudo, values, fields } = reading;
       const next =
         element.isConnected && element.getClientRects().length > 0
-          ? window.atlasStyles.values(element, pseudo, [...fields])
+          ? window.atlasStyles.values(element, pseudo, [...fields], reading.general)
           : {};
 
       for (const [key, list] of values) {

@@ -1,14 +1,20 @@
 import type { Page } from "@playwright/test";
+import { installDependencies, installStyles } from "~/appearance/paint";
 import {
   installEffects,
   installObservations,
   installProbe,
-  installStyles,
 } from "~/appearance/timeline";
 
 const installed = new WeakSet<Page>();
 export const clocks = new WeakMap<Page, number>();
-const installers = [installStyles, installObservations, installEffects, installProbe];
+const installers = [
+  installDependencies,
+  installStyles,
+  installObservations,
+  installEffects,
+  installProbe,
+];
 
 export function documents(page: Page) {
   const origin = new URL(page.url()).origin;

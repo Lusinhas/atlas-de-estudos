@@ -3,10 +3,16 @@ type Values = Record<string, number>;
 declare global {
   interface Window {
     atlasStyles: {
-      values(element: Element, pseudo: string, keys: string[]): Values;
+      values(
+        element: Element,
+        pseudo: string,
+        keys: string[],
+        general: boolean,
+      ): Values;
       channels(key: string): string[];
       affected(
         element: Element,
+        names: string[],
         watch: (target: Element, pseudo: string, key: string) => void,
       ): void;
     };
@@ -57,11 +63,19 @@ export function installStyles() {
     return [rgba[0] * alpha, rgba[1] * alpha, rgba[2] * alpha, alpha].join(" ");
   }
 
-  function values(element: Element, pseudo: string, keys: string[]) {
+  function values(element: Element, pseudo: string, keys: string[], general: boolean) {
     const css = getComputedStyle(element, pseudo || null);
-    const result = transform(css);
+    const fields = new Set(general ? [...transforms, ...positional, ...keys] : keys);
+    const result: Values = {};
+    if (transforms.some((key) => fields.has(key))) {
+      for (const [key, value] of Object.entries(transform(css))) {
+        if (fields.has(key)) {
+          result[key] = value;
+        }
+      }
+    }
 
-    for (const key of new Set([...positional, ...keys])) {
+    for (const key of fields) {
       if (transforms.includes(key)) {
         continue;
       }
@@ -88,16 +102,16 @@ export function installStyles() {
 
   function affected(
     element: Element,
+    names: string[],
     watch: (target: Element, pseudo: string, key: string) => void,
   ) {
-    const fields = [
-      "clipPath",
-      "backgroundColor",
-      "color",
-      "boxShadow",
-      ...positional,
-      ...transforms,
-    ];
+    const scope = element.getRootNode();
+    const root = scope instanceof ShadowRoot ? scope : element.ownerDocument;
+    const fields = window.atlasDependencies(root, names);
+    if (!fields.length) {
+      return;
+    }
+
     for (const target of [element, ...element.querySelectorAll("*")]) {
       for (const pseudo of ["", "::before", "::after"]) {
         if (
