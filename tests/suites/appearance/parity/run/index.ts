@@ -25,7 +25,7 @@ export async function inspectExtraWidths(
   const intermediate = await inspectDevice(
     browser,
     candidate,
-    layoutCases,
+    [...layoutCases, tableOfContents],
     { name: "intermediario", viewport: { width: 900, height: 900 } },
     output,
   );

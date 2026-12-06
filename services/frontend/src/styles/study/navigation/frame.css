@@ -6,6 +6,7 @@
   align-items: start;
 }
 .st-reading {
+  container: reader-column / inline-size;
   grid-row: 2;
   grid-column: 1;
   min-width: 0;
