@@ -35,3 +35,9 @@ export function clearInstitutions(url: URL) {
 
   return cleared;
 }
+
+export function clearState(params: URLSearchParams, names: string[]) {
+  return names.some((name) => params.getAll(name).some((value) => value.trim()))
+    ? "active"
+    : "empty";
+}

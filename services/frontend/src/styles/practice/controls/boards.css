@@ -106,9 +106,6 @@
 .pr-archive .pr-actions {
   padding-bottom: 2px;
 }
-.pr-archive:not(:has(input[placeholder]:not(:placeholder-shown))) [data-clear="empty"] {
-  display: none;
-}
 .pr-archive input:focus-visible {
   outline: 2px solid #5279b0;
   outline-offset: 1px;

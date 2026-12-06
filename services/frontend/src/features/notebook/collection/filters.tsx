@@ -1,3 +1,4 @@
+import { useRef } from "react";
 import { collections } from "./model";
 
 type Props = {
@@ -8,16 +9,23 @@ type Props = {
 };
 
 export function Filters({ group, query, setGroup, setQuery }: Props) {
+  const collection = useRef<HTMLSelectElement>(null);
+
   function clear() {
     setGroup("all");
     setQuery("");
+    collection.current?.focus();
   }
 
   return (
     <div className="nb-filters">
       <label>
         Coleção
-        <select value={group} onChange={(event) => setGroup(event.target.value)}>
+        <select
+          ref={collection}
+          value={group}
+          onChange={(event) => setGroup(event.target.value)}
+        >
           {Object.entries(collections).map(([key, label]) => (
             <option value={key} key={key}>
               {label}
@@ -39,7 +47,7 @@ export function Filters({ group, query, setGroup, setQuery }: Props) {
         />
       </label>
       {(query || group !== "all") && (
-        <button type="button" className="button" onClick={clear}>
+        <button type="button" className="button" data-clear="active" onClick={clear}>
           Limpar filtros
         </button>
       )}

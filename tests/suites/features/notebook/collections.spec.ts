@@ -33,12 +33,18 @@ test("o caderno conserva uma anotação e permite encontrá-la e removê-la", as
     "href",
     `/questoes/${question}`,
   );
+  const clear = reopened.getByRole("button", { name: "Limpar filtros" });
+  await expect(clear).toHaveCount(0);
+  await reopened.emulateMedia({ reducedMotion: "no-preference" });
   await reopened.getByRole("combobox", { name: "Coleção" }).selectOption("review");
+  await expect(clear).toHaveCSS("animation-name", "filters-enter");
 
   await expect(
     reopened.getByText("Nenhum registro corresponde à seleção."),
   ).toBeVisible();
-  await reopened.getByRole("button", { name: "Limpar filtros" }).click();
+  await clear.click();
+  await expect(clear).toHaveCount(0);
+  await expect(reopened.getByRole("combobox", { name: "Coleção" })).toBeFocused();
   await reopened.getByRole("searchbox", { name: "Procurar no caderno" }).fill("ESCALA");
   await note.getByRole("button", { name: "Remover registro" }).click();
 

@@ -1,4 +1,5 @@
 import type { Institution, Listing } from "~/features/practice/transport";
+import { clearState } from "~/ui/catalog/query";
 import { Icon } from "~/ui/elements";
 import {
   Banner,
@@ -34,7 +35,12 @@ export function Exams({
           Explorar simulados <Icon name="arrow" size={17} />
         </a>
       </Banner>
-      <form action="/provas" className="pr-form pr-archive" data-catalog-filter>
+      <form
+        action="/provas"
+        className="pr-form pr-archive"
+        data-catalog-filter
+        data-filters
+      >
         <Institutions url={url} items={boards.items} />
         <div className="pr-fields">
           <Field
@@ -56,7 +62,11 @@ export function Exams({
             <a
               href="/provas"
               className="pr-button"
-              data-clear={url.search ? "active" : "empty"}
+              data-clear={clearState(url.searchParams, [
+                "busca",
+                "anos",
+                "instituicoes",
+              ])}
             >
               Limpar filtros
             </a>

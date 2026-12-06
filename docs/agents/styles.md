@@ -314,4 +314,5 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Aplica os estados interativos após a composição das faixas de navegação em `ui/index.ts`.
 - [controls.css](../../services/frontend/src/styles/ui/interaction/controls.css) — Desenha as faces dos controles do cabeçalho nos estados de seleção, passagem do ponteiro e pressão.
 - [disclosure.css](../../services/frontend/src/styles/ui/interaction/disclosure.css) — Anima a altura, a opacidade e a seta dos painéis nativos da FAQ, da prática e da leitura nos dois sentidos.
+- [filters.css](../../services/frontend/src/styles/ui/interaction/filters.css) — Mostra a ação de limpar ao detectar campos ativos ou rascunhos, anima sua entrada e respeita a preferência de movimento reduzido.
 - [toast.css](../../services/frontend/src/styles/ui/interaction/toast.css) — Posiciona o aviso transitório, indica o foco e respeita áreas seguras e movimento reduzido.

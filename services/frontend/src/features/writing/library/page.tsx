@@ -1,6 +1,7 @@
 import type { Label, Listing } from "~/features/practice/transport";
 import { activityPath, activityTitle } from "~/features/writing/activity";
 import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
+import { clearState } from "~/ui/catalog/query";
 import { Banner, Field, Frame, Pages, Row, SectionTitle, Select } from "~/ui/practice";
 import { writingRow } from "./rows";
 import { sections, Tabs } from "./sections";
@@ -33,7 +34,12 @@ export function Workshop({ url, listing, boards, library }: Props) {
       <Banner {...tab} />
       <Tabs tab={tab} counts={library.counts} />
       <SectionTitle>{tab.heading}</SectionTitle>
-      <form className="pr-form pr-fields" action={tab.path} data-catalog-filter>
+      <form
+        className="pr-form pr-fields"
+        action={tab.path}
+        data-catalog-filter
+        data-filters
+      >
         <Field name="busca" label="Pesquisar" initial={term} placeholder={tab.search} />
         {first && (
           <>
@@ -57,13 +63,16 @@ export function Workshop({ url, listing, boards, library }: Props) {
         <button type="submit" className="pr-button primary">
           {tab.action}
         </button>
-        {(term ||
-          url.searchParams.has("instituicoes") ||
-          url.searchParams.has("anos")) && (
-          <a href={tab.path} className="pr-button">
-            Limpar filtros
-          </a>
-        )}
+        <a
+          href={tab.path}
+          className="pr-button"
+          data-clear={clearState(
+            url.searchParams,
+            first ? ["busca", "instituicoes", "anos"] : ["busca"],
+          )}
+        >
+          Limpar filtros
+        </a>
       </form>
       <ul className="pr-list" aria-label={first ? "Resultados da busca" : tab.title}>
         {hasActivity && (

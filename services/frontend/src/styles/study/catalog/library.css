@@ -167,11 +167,6 @@
   color: white;
   box-shadow: 0 2px #1a367d;
 }
-.st-form:not(:has(input:not(:placeholder-shown), option:checked:not([value=""])))
-  .st-filter-actions
-  a:not([data-applied]) {
-  display: none;
-}
 @media (max-width: 800px) {
   .st-areas,
   .st-courses {

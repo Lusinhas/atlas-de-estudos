@@ -238,6 +238,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
     - **practice/**
 
       - [bank.spec.ts](../../tests/suites/features/practice/bank.spec.ts) — Testa o filtro de fase e acompanha a revelação de pistas e a classificação de erros até o caderno.
+      - [filters.spec.ts](../../tests/suites/features/practice/filters.spec.ts) — Confere a animação ao preencher, o foco, o espaço liberado e a limpeza nativa dos seis catálogos em movimento reduzido.
       - [simulation.spec.ts](../../tests/suites/features/practice/simulation.spec.ts) — Verifica limites e correção automática do modo cronometrado, retomada e entrega manual após seis horas no modo sem prazo.
       - [catalog.spec.ts](../../tests/suites/features/practice/catalog.spec.ts) — Verifica a busca global, o envio dos filtros e a abertura das opções adicionais pelo teclado com JavaScript desativado.
     - **recovery/**

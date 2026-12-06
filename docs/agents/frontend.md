@@ -892,7 +892,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/catalog/index.ts) — Reúne a inicialização dos catálogos no navegador e as páginas próximas na navegação.
 - [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca global e envia os filtros preenchidos dos catálogos de prática.
-- [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário e lê filtros de instituições repetidos ou separados por vírgulas.
+- [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário, identifica os filtros aplicados e lê instituições repetidas ou separadas por vírgulas.
 - [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Atualiza os cadernos ao marcar instituições e restaura os filtros ao navegar pelo histórico.
 - [pagination.ts](../../services/frontend/src/ui/catalog/pagination.ts) — Seleciona os extremos e a vizinhança da página atual em tempo constante.
 

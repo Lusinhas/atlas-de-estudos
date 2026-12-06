@@ -1,4 +1,5 @@
 import { areas, type Collection, kinds } from "~/features/study/course";
+import { clearState } from "~/ui/catalog/query";
 import { Icon } from "~/ui/elements";
 
 export function Filter({
@@ -15,7 +16,7 @@ export function Filter({
   ] as [string, string, [string, string][]][];
 
   return (
-    <form action="/aulas" className="st-form st-box">
+    <form action="/aulas" className="st-form st-box" data-filters>
       <label>
         Pesquisar
         <input
@@ -48,7 +49,7 @@ export function Filter({
         <a
           className="st-btn"
           href="/aulas"
-          data-applied={Array.from(params.values()).some(Boolean) || undefined}
+          data-clear={clearState(params, ["busca", ...fields.map(([, name]) => name)])}
         >
           Limpar filtros
         </a>

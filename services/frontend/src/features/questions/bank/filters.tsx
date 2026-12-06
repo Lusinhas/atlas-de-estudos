@@ -1,5 +1,6 @@
 import { SlidersHorizontal } from "lucide-react";
 import type { Label } from "~/features/practice/transport";
+import { clearState } from "~/ui/catalog/query";
 import { Icon } from "~/ui/elements";
 import { caption, Field, Select } from "~/ui/practice";
 
@@ -45,7 +46,12 @@ export function Filters({
   ));
 
   return (
-    <form action="/questoes" className="pr-form pr-filter" data-catalog-filter>
+    <form
+      action="/questoes"
+      className="pr-form pr-filter"
+      data-catalog-filter
+      data-filters
+    >
       <div className="pr-fields">
         <Field
           name="busca"
@@ -95,11 +101,18 @@ export function Filters({
         <button type="submit" className="pr-button primary">
           Buscar questões
         </button>
-        {url.search && (
-          <a className="pr-button" href="/questoes">
-            Limpar filtros
-          </a>
-        )}
+        <a
+          className="pr-button"
+          href="/questoes"
+          data-clear={clearState(url.searchParams, [
+            "busca",
+            "ordem",
+            "comResolucao",
+            ...fields.map(([, name]) => name),
+          ])}
+        >
+          Limpar filtros
+        </a>
       </div>
     </form>
   );
