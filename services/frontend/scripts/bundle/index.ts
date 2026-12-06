@@ -32,7 +32,13 @@ export async function bundles() {
 
   await Bun.write(
     "dist/_headers",
-    "/modules/*\n  Cache-Control: public, max-age=31536000, immutable\n",
+    [
+      "/modules/*",
+      "  Cache-Control: public, max-age=31536000, immutable",
+      "/*.txt",
+      "  Content-Type: text/plain; charset=utf-8",
+      "",
+    ].join("\n"),
   );
   await writeNotices([client, viewer, offline, server]);
   await clean();
