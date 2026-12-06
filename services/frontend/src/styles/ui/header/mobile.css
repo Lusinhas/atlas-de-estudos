@@ -73,15 +73,15 @@
   .mast-tools :is(.notebook, .edit) svg {
     height: 19px;
   }
-  .mast-tools a.devices {
+  .mast-tools a:is(.devices, .login) {
     width: 39px;
     padding: 0;
   }
-  .mast-tools .devices svg {
+  .mast-tools :is(.devices, .login) svg {
     width: 19px;
     height: 19px;
   }
-  .mast-tools .devices .control-label,
+  .mast-tools :is(.devices, .login) .control-label,
   .mast-tools .wide-stroke {
     display: none;
   }

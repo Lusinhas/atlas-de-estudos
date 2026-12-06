@@ -48,9 +48,12 @@ test.describe("instalação de acesso protegido", () => {
     }
     expect(requests.filter((path) => path !== "/api/student/session")).toEqual([]);
 
-    const login = page.getByRole("link", { name: "Entrar", exact: true });
+    const login = page.getByRole("banner").getByRole("link", { name: "Entrar" });
     await expect(login).toHaveAttribute("title", "Entrar");
-    await expect(login).toHaveText("");
+    await expect(login.locator("svg")).toBeVisible();
+    await expect(login.getByText("Entrar", { exact: true })).toBeVisible({
+      visible: (page.viewportSize()?.width ?? 0) > 720,
+    });
     await login.click();
     await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
     await page.getByRole("link", { name: "Voltar ao início" }).click();

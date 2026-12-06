@@ -84,7 +84,7 @@ export function Links({
           size={tools ? 19 : 16}
           compact={sync ? "sync" : undefined}
         />
-        {!login && <span className="control-label">{label}</span>}
+        <span className="control-label">{label}</span>
       </>
     );
 
