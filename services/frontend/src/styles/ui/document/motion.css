@@ -12,28 +12,31 @@ main[aria-busy="true"]::before {
 @media (prefers-reduced-motion: no-preference) {
   :root {
     --atlas-arrival-time: 230ms;
+    --atlas-arrival-curve: cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .section-arrival {
+    --atlas-arrival-curve: cubic-bezier(0.22, 0.78, 0.28, 1);
   }
 
   @view-transition {
     navigation: auto;
+    types: atlas-navigation;
   }
 
-  main {
+  :where(:root:active-view-transition) main {
     view-transition-name: atlas-page;
   }
-  .sections .selected-face {
-    view-transition-name: atlas-tab;
-  }
-  .mast-tools .selected-face {
+  :where(:root:active-view-transition) .mast-tools .selected-face {
+    background: #223b7d;
     view-transition-name: atlas-utility;
-  }
-  .control-face {
-    view-transition-class: atlas-label;
   }
   main[aria-busy="true"]::before {
     animation: atlas-loading 1.2s ease-in-out infinite alternate;
   }
 
+  ::view-transition {
+    pointer-events: none;
+  }
   ::view-transition-group(root),
   ::view-transition-new(root),
   ::view-transition-group(atlas-page) {
@@ -45,27 +48,31 @@ main[aria-busy="true"]::before {
   ::view-transition-old(atlas-page) {
     animation: atlas-leave 100ms ease-out both;
   }
+  .section-arrival::view-transition-old(atlas-page),
+  :root:where([data-section-page]):active-view-transition-type(
+    atlas-navigation
+  )::view-transition-old(atlas-page) {
+    display: none;
+    animation: none;
+  }
   .arriving #atlas {
     animation: atlas-viewport var(--atlas-arrival-time);
   }
   ::view-transition-new(atlas-page),
   .arriving main {
-    animation: atlas-arrive var(--atlas-arrival-time) cubic-bezier(0.2, 0.8, 0.2, 1)
-      both;
+    animation: atlas-arrive var(--atlas-arrival-time) var(--atlas-arrival-curve) both;
   }
-  .arriving .selected-face {
+  .arriving main {
+    animation-fill-mode: backwards;
+  }
+  .arriving .mast-tools .selected-face {
     transform-origin: left;
-    animation: atlas-select 245ms cubic-bezier(0.2, 0.75, 0.2, 1) both;
+    animation: atlas-select 245ms cubic-bezier(0.2, 0.75, 0.2, 1) backwards;
   }
-  ::view-transition-group(atlas-tab),
   ::view-transition-group(atlas-utility) {
     z-index: 1;
     animation-duration: 245ms;
     animation-timing-function: cubic-bezier(0.2, 0.75, 0.2, 1);
-  }
-  ::view-transition-group(.atlas-label) {
-    z-index: 2;
-    animation-duration: 245ms;
   }
   @keyframes atlas-viewport {
     from,
@@ -78,7 +85,7 @@ main[aria-busy="true"]::before {
       transform: scaleX(0.12);
     }
     to {
-      transform: scaleX(1);
+      transform: scaleX(0.93);
     }
   }
   @keyframes atlas-leave {
@@ -93,7 +100,11 @@ main[aria-busy="true"]::before {
   }
   @keyframes atlas-select {
     from {
+      background: #223b7d;
       transform: translateX(var(--previous-x, 0)) scaleX(var(--previous-width, 1));
+    }
+    to {
+      background: #223b7d;
     }
   }
 }

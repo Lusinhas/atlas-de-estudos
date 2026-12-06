@@ -14,7 +14,7 @@
   gap: 0.55rem;
   margin: 0.4rem 0 1.3rem;
   font-size: 0.86rem;
-  color: #475a76;
+  color: var(--muted);
 }
 .nb-breadcrumb a {
   text-decoration: none;
@@ -50,7 +50,7 @@
   gap: 0.6rem 1rem;
   margin-bottom: 0.9rem;
   padding-bottom: 0.6rem;
-  border-bottom: 1px solid #c3d2e8;
+  border-bottom: 1px solid #c9d6e7;
 }
 .nb-columns {
   display: grid;
@@ -69,15 +69,16 @@
   display: grid;
   gap: 0.95rem;
 }
-.nb-state,
-.notebook .nb-state h3 {
+.nb-state {
   display: flex;
   align-items: center;
-  gap: 0.45rem;
-}
-.nb-state {
+  flex-wrap: wrap;
+  gap: 0.3rem 0.45rem;
   padding-block: 0.25rem;
   color: #29466d;
+}
+.nb-state svg {
+  color: #3e659c;
 }
 .notebook .nb-state h3 {
   font:
@@ -85,10 +86,12 @@
     sans-serif;
 }
 .nb-state span {
-  border-left: 1px solid #b7c5d8;
-  padding-left: 0.65rem;
+  border-left: 1px solid #a9bed6;
+  padding-left: 0.55rem;
+  line-height: 1.4;
+  font-weight: 450;
   font-size: 0.86rem;
-  color: #415672;
+  color: #435976;
 }
 
 .nb-notice {

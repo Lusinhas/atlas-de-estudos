@@ -3,8 +3,8 @@
   grid-template-columns: minmax(0, 0.35fr) minmax(0, 1fr);
   overflow: hidden;
   background: white;
-  border: 1px solid #b7c9e1;
-  border-radius: 12px;
+  border: 1px solid #b5c7de;
+  border-radius: 13px;
   box-shadow: 0 2px #c5d4e9;
 }
 .nb-empty > div:last-child {
@@ -19,7 +19,8 @@
   letter-spacing: -0.025em;
 }
 .nb-empty p {
-  max-width: 560px;
+  max-width: 56ch;
+  color: var(--muted);
   margin: 0.65rem 0 1.25rem;
   line-height: 1.6;
 }
@@ -29,9 +30,7 @@
 .nb-illustration {
   display: grid;
   place-items: center;
-  background:
-    radial-gradient(#a1b9d8 1.4px, transparent 1.7px) 0 0 / 13px 13px,
-    #e4edfa;
+  background: #e2ebfc radial-gradient(#a1bfee 1.4px, transparent 1.5px) 0 0 / 13px 13px;
 }
 .nb-illustration img {
   width: min(144px, 60%);

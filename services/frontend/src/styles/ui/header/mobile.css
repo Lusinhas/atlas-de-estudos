@@ -69,6 +69,9 @@
     width: 15px;
     height: 15px;
   }
+  .mast-tools :is(.notebook, .edit) svg {
+    height: 19px;
+  }
   .mast-tools a.devices {
     width: 39px;
     padding: 0;
@@ -85,7 +88,7 @@
     display: inline;
   }
   .sections > div {
-    width: max-content;
+    width: 100%;
     margin: 0;
     padding-inline: 18px;
   }

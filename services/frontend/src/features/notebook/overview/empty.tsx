@@ -1,4 +1,4 @@
-import { ButtonLink, Icon } from "~/ui/elements";
+import { AtlasIcon, ButtonLink } from "~/ui/elements";
 
 export function EmptyBook() {
   return (
@@ -14,7 +14,7 @@ export function EmptyBook() {
         </p>
         <div className="actions">
           <ButtonLink primary href="/aulas">
-            <Icon name="lesson" size={18} />
+            <AtlasIcon name="lesson" size={19} />
             Explorar aulas
           </ButtonLink>
           <ButtonLink href="/questoes">Praticar questões</ButtonLink>

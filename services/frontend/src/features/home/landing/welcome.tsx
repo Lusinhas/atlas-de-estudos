@@ -1,4 +1,4 @@
-import { ButtonLink, Icon } from "~/ui/elements";
+import { AtlasIcon, ButtonLink } from "~/ui/elements";
 
 export function Welcome({ guest = false }: { guest?: boolean }) {
   const introduction =
@@ -18,11 +18,11 @@ export function Welcome({ guest = false }: { guest?: boolean }) {
           </h1>
           <p>{`${introduction} ${invitation}`}</p>
           <div className="actions">
-            <ButtonLink href="#plataforma" primary>
-              Conhecer o Atlas <Icon name="arrow" size={19} />
+            <ButtonLink href="#plataforma" primary press>
+              Conhecer o Atlas <AtlasIcon name="arrow" size={19} />
             </ButtonLink>
-            <ButtonLink href="/aulas">
-              <Icon name={guest ? "lock" : "lesson"} size={19} /> Explorar aulas
+            <ButtonLink href="/aulas" press>
+              <AtlasIcon name={guest ? "lock" : "lesson"} size={19} /> Explorar aulas
             </ButtonLink>
           </div>
         </div>
@@ -30,6 +30,8 @@ export function Welcome({ guest = false }: { guest?: boolean }) {
           <div className="poster">
             <div>
               <img
+                width={512}
+                height={512}
                 fetchPriority="high"
                 decoding="async"
                 src="/art/sections/student.png"

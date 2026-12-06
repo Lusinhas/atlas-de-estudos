@@ -1,11 +1,18 @@
 import { expect, type Locator, test } from "@playwright/test";
 
-import { closeBrowser, fixture } from "~/platform/hosting";
+import { fixture } from "~/platform/hosting";
 
-test("o visitante conhece o Atlas e escolhe quando entrar", async ({ page }) => {
-  const site = await fixture(0, true, true);
+test.describe("instalação de acesso protegido", () => {
+  let site: Awaited<ReturnType<typeof fixture>>;
 
-  try {
+  test.beforeAll(async () => {
+    site = await fixture(0, true, true);
+  });
+  test.afterAll(async () => {
+    await site?.close();
+  });
+
+  test("o visitante conhece o Atlas e escolhe quando entrar", async ({ page }) => {
     const db = await site.host.getD1Database("DB", "atlas-backend");
     const markers = await db
       .prepare("SELECT title FROM lessons UNION SELECT title FROM exams")
@@ -60,9 +67,7 @@ test("o visitante conhece o Atlas e escolhe quando entrar", async ({ page }) => 
     await page.getByRole("link", { name: "Explorar aulas" }).click();
     await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
     expect(new URL(page.url()).searchParams.get("next")).toBe("/aulas");
-  } finally {
-    await closeBrowser(page, site);
-  }
+  });
 });
 
 test("o cartaz e a ficha do Início respondem ao mouse e preservam o ícone alinhado", async ({

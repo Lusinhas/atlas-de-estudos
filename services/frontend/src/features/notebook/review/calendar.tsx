@@ -29,33 +29,35 @@ export function Calendar() {
     <>
       <section className="panel nb-review" aria-label="Praticar o que está na hora">
         <h2>Praticar o que está na hora</h2>
-        <p role={queried ? "status" : undefined}>
-          {queried && !due.length
-            ? "Nenhuma revisão vence hoje."
-            : "Cada sessão traz até três questões diferentes das já apresentadas."}
-        </p>
-        <button
-          type="button"
-          className="button primary"
-          disabled={status === "pending"}
-          aria-busy={status === "pending"}
-          onClick={consult}
-        >
-          {status === "pending"
-            ? "Consultando revisões…"
-            : "Consultar revisões de hoje"}
-        </button>
-        {queried && due.length > 0 && (
-          <ul>
-            {due.map((step) => (
-              <li key={step.id}>
-                <a href={`/questoes/${encodeURIComponent(step.id)}`}>
-                  Abrir questão de revisão
-                </a>
-              </li>
-            ))}
-          </ul>
-        )}
+        <div className="nb-review-session">
+          <p role={queried ? "status" : undefined}>
+            {queried && !due.length
+              ? "Nenhuma revisão vence hoje."
+              : "Cada sessão traz até três questões diferentes das já apresentadas."}
+          </p>
+          <button
+            type="button"
+            className="button primary"
+            disabled={status === "pending"}
+            aria-busy={status === "pending"}
+            onClick={consult}
+          >
+            {status === "pending"
+              ? "Consultando revisões…"
+              : "Consultar revisões de hoje"}
+          </button>
+          {queried && due.length > 0 && (
+            <ul>
+              {due.map((step) => (
+                <li key={step.id}>
+                  <a href={`/questoes/${encodeURIComponent(step.id)}`}>
+                    Abrir questão de revisão
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
       </section>
       <section>
         <div className="nb-section">

@@ -1,15 +1,9 @@
 @media (max-width: 680px) {
-  .notebook .nb-state {
-    display: grid;
-    justify-items: start;
-    gap: 0.3rem;
-  }
   .notebook .nb-section:has(.nb-state) {
     display: grid;
     gap: 0.6rem;
   }
-  .notebook .nb-state span {
-    padding-left: 0.53rem;
-    line-height: 1.4;
+  .notebook .nb-account {
+    width: 100%;
   }
 }

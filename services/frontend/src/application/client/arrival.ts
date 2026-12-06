@@ -4,17 +4,26 @@ import { sectionOrder } from "~/ui/header";
 const key = "atlas:arrival";
 
 export function rememberDeparture() {
+  let target: string | undefined;
   if (Reflect.has(window, "onpageswap")) {
+    window.navigation?.addEventListener(
+      "navigate",
+      ({ destination, downloadRequest }) => {
+        target =
+          destination.sameDocument || downloadRequest ? undefined : destination.url;
+      },
+    );
     window.addEventListener("pageswap", ({ activation }) => {
-      if (activation?.navigationType !== "reload") {
-        save(activation?.entry.url);
+      if (activation && activation.navigationType !== "reload") {
+        save(activation.entry.url ?? target);
       }
+
+      target = undefined;
     });
 
     return;
   }
 
-  let target: string | undefined;
   document.addEventListener("click", (event) => {
     target = undefined;
     const link = event.target instanceof Element && event.target.closest("a[href]");

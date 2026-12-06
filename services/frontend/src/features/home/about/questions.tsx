@@ -1,5 +1,5 @@
 import type { StudentSession } from "~/features/identity/session";
-import { ButtonLink, Icon } from "~/ui/elements";
+import { AtlasIcon, ButtonLink } from "~/ui/elements";
 
 const faqs = [
   [
@@ -60,9 +60,9 @@ export function Questions({ access }: { access?: Access }) {
   const items = access ? [faqs[0], accountGuide(access), faqs[2]] : faqs;
 
   return (
-    <section className="wrap faqs">
+    <section className="wrap faqs" aria-labelledby="sobre-o-atlas">
       <div className="faq-art">
-        <h2>Sobre o Atlas</h2>
+        <h2 id="sobre-o-atlas">Sobre o Atlas</h2>
         <img loading="lazy" decoding="async" src="/art/sections/home-faq.png" alt="" />
       </div>
       <div className="faq-items">
@@ -72,11 +72,11 @@ export function Questions({ access }: { access?: Access }) {
             <summary>
               <span className="faq-label">
                 <span className="faq-icon">
-                  <Icon name={icon} size={19} />
+                  <AtlasIcon name={icon} size={19} />
                 </span>
                 {title}
               </span>
-              <Icon name="down" size={16} />
+              <AtlasIcon name="down" size={16} />
             </summary>
             <div className="disclosure-content">
               <div className="faq-answer">

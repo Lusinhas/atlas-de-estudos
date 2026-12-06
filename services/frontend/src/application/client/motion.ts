@@ -1,4 +1,10 @@
-import { alignSelection, carryRailPosition, sectionOrder } from "~/ui/header";
+import {
+  alignSelection,
+  carryRailPosition,
+  paintSections,
+  sectionOrder,
+  sectionSlide,
+} from "~/ui/header";
 
 import { rememberDeparture, takeDeparture } from "./arrival";
 
@@ -25,24 +31,35 @@ export function entryMotion() {
   });
   window.addEventListener("pageshow", ready);
 
-  function arrive() {
-    const before = takeDeparture();
-    if (before === null) {
+  const before = takeDeparture();
+  paintSections(before);
+
+  function arrive(source = before) {
+    const slide = source === null ? undefined : sectionSlide(source, after);
+    root.classList.toggle("section-arrival", slide !== undefined);
+    if (source === null) {
       return;
     }
 
-    const back = before >= 0 && after >= 0 && after < before;
-    root.style.setProperty("--arrival-offset", back ? "-36px" : "36px");
-    alignSelection(before);
+    let offset = slide ?? (after >= 0 && after < source ? -36 : 36);
+    const activation = window.navigation?.activation;
+    if (slide && activation?.navigationType === "traverse" && activation.from) {
+      offset = activation.entry.index < activation.from.index ? -36 : 36;
+    }
+
+    root.style.setProperty("--arrival-offset", `${offset}px`);
+    alignSelection(source);
     root.classList.add("arriving");
   }
 
-  arrive();
-  window.addEventListener("pagereveal", ({ viewTransition }) => {
-    arrive();
+  function reveal(viewTransition: ViewTransition | null) {
+    arrive(takeDeparture() ?? before);
     if (viewTransition) {
       root.classList.remove("arriving");
       void viewTransition.ready.catch(() => root.classList.add("arriving"));
     }
-  });
+  }
+
+  reveal(document.activeViewTransition);
+  window.addEventListener("pagereveal", ({ viewTransition }) => reveal(viewTransition));
 }

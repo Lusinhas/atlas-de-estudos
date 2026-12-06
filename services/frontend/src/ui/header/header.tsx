@@ -1,6 +1,6 @@
 import { Finder } from "~/features/search/finder";
 import { Brand } from "~/ui/common";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 import { Links } from "./links";
 
 export function Header({
@@ -23,7 +23,7 @@ export function Header({
             <a className="finder finder-login" href="/busca">
               Entre para pesquisar no acervo
               <span className="finder-glyph">
-                <Icon name="search" size={20} />
+                <AtlasIcon name="search" size={20} />
               </span>
             </a>
           ) : (

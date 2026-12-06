@@ -71,8 +71,7 @@
   flex: none;
   color: var(--blue);
 }
-.note-sheet small,
-.note-sheet strong {
+.note-sheet small {
   display: block;
 }
 .note-sheet small {
@@ -83,6 +82,7 @@
     transition: transform 250ms cubic-bezier(0.2, 0.75, 0.2, 1);
   }
   .note-mount:hover .note-sheet {
+    will-change: transform;
     transform: rotate(-1deg);
   }
 }

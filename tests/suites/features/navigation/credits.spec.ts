@@ -5,9 +5,7 @@ test.use({ javaScriptEnabled: false });
 test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("contentinfo")).toHaveCount(0);
-  const about = page.locator("section").filter({
-    has: page.getByRole("heading", { name: "Sobre o Atlas" }),
-  });
+  const about = page.getByRole("region", { name: "Sobre o Atlas" });
   const author = about.getByRole("link", {
     name: "Ilustrações de Stickers no Flaticon",
   });

@@ -31,11 +31,11 @@
 .notebook .button {
   width: fit-content;
   justify-self: start;
-  gap: 0.61rem;
+  gap: 0.55rem;
   padding: 0.62rem 1.1rem;
   color: #284e91;
-  border-color: #a6b8d0;
-  box-shadow: 0 3px #b5c6dd;
+  border-color: #9fb5d5;
+  box-shadow: 0 3px #a7bbda;
 }
 .notebook .nb-downloads .button {
   margin-top: 1rem;
@@ -56,7 +56,7 @@
   min-height: 54px;
   line-height: normal;
   font-weight: 740;
-  background: #e0ebfd;
+  background: #e0ebff;
   cursor: pointer;
 }
 .nb-fold summary svg {

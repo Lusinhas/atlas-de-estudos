@@ -1,7 +1,7 @@
 import { Collection } from "~/features/notebook/collection";
 import { snapshot } from "~/features/notebook/local";
 import { Notice, useLoad } from "~/features/notebook/shared";
-import { ButtonLink, Icon } from "~/ui/elements";
+import { AtlasIcon, ButtonLink } from "~/ui/elements";
 import { Compose } from "./compose";
 import { EmptyBook } from "./empty";
 
@@ -20,10 +20,10 @@ export function Book({ manual }: { manual: boolean }) {
     <>
       <nav className="actions nb-tools" aria-label="Ferramentas do caderno">
         <ButtonLink href="/caderno/revisao">
-          <Icon name="history" size={17} /> Revisão espaçada
+          <AtlasIcon name="history" size={17} /> Revisão espaçada
         </ButtonLink>
         <ButtonLink href="/caderno/sem-rede">
-          <Icon name="download" size={17} /> Estudar sem rede
+          <AtlasIcon name="download" size={17} /> Estudar sem rede
         </ButtonLink>
         {errors && <ButtonLink href="/caderno/erros">Caderno de erros</ButtonLink>}
       </nav>
@@ -31,7 +31,7 @@ export function Book({ manual }: { manual: boolean }) {
         <div className="nb-section">
           <h2>Seus registros</h2>
           <ButtonLink href="/sincronizar">
-            <Icon name="devices" size={18} />
+            <AtlasIcon name="devices" size={19} />
             Sincronizar aparelhos
           </ButtonLink>
         </div>

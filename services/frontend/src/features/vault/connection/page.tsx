@@ -1,7 +1,7 @@
 import { Notice } from "~/features/notebook/shared";
 import { restoreLink, synchronize } from "~/features/vault";
 import { Manage } from "~/features/vault/devices";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 import { ConnectForm } from "./forms";
 import { useSync } from "./state";
 
@@ -14,10 +14,8 @@ export function Sync() {
           <h2>{linked ? "Aparelhos conectados" : "Conectar seu caderno"}</h2>
           <div className="nb-account">
             <div className="nb-state">
-              <h3>
-                {!linked && <Icon name="notebook" size={16} />}
-                {linked ? "Caderno conectado" : "Caderno neste aparelho"}
-              </h3>
+              {!linked && <AtlasIcon name="notebook" size={17} />}
+              <h3>{linked ? "Caderno conectado" : "Caderno neste aparelho"}</h3>
               <span role="status">
                 {linked ? "Sincronizado" : "Sincronização desativada"}
               </span>
@@ -73,7 +71,7 @@ export function Sync() {
       <details className="nb-fold">
         <summary>
           Como a sincronização protege meu caderno?
-          <Icon name="down" size={16} />
+          <AtlasIcon name="down" size={16} />
         </summary>
         <p>
           Seu navegador cifra o conteúdo antes do envio. A frase permite conectar outro

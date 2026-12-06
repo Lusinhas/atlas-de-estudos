@@ -39,17 +39,26 @@
   font-weight: 720;
   line-height: 1.15;
 }
+.nb-review > .nb-review-session {
+  display: grid;
+  margin: 0;
+  gap: 0.85rem;
+}
 .notebook .panel.nb-review {
   justify-items: stretch;
 }
+.nb-review-session > p,
 .notebook .panel[aria-label] > p {
   margin: 0;
   line-height: 1.55;
 }
 .notebook .nb-downloads .panel {
+  border-color: #bdcede;
+  border-radius: 12px;
   padding: clamp(14.4px, 2vw, 20px);
 }
 .notebook .nb-columns form.panel {
+  align-self: stretch;
   padding: clamp(16px, 2vw, 26px);
   gap: 1rem;
 }

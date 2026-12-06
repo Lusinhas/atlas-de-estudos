@@ -19,7 +19,7 @@ import {
   Star,
   X,
 } from "lucide-react";
-import { DrawIcon, strokes } from "./symbols";
+import { artwork, DrawIcon, strokes } from "./symbols";
 
 const icons = {
   arrow: ArrowRight,
@@ -58,4 +58,27 @@ export function Icon({ name, size = 18, compact }: IconProps) {
   const Glyph = icons[name as keyof typeof icons] ?? BookOpen;
 
   return <Glyph size={size} strokeWidth={1.8} aria-hidden="true" />;
+}
+
+export function AtlasIcon({ name, size = 18, compact }: IconProps) {
+  const stroke = artwork[name];
+
+  return stroke ? (
+    <DrawIcon
+      stroke={stroke}
+      size={size}
+      weight={1.65}
+      compact={compact && strokes[compact]}
+    />
+  ) : (
+    <Icon name={name} size={size} />
+  );
+}
+
+export function FoldArrow() {
+  return (
+    <span className="st-fold-arrow" aria-hidden="true">
+      <ChevronDown size={16} strokeWidth={1.65} />
+    </span>
+  );
 }

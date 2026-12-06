@@ -1,7 +1,7 @@
 import { sectionOrder } from "./links";
 
 export function carryRailPosition() {
-  const rail = document.querySelector<HTMLElement>(".sections");
+  const rail = document.querySelector<HTMLElement>(".sections > .wrap");
   const navigation = window.navigation;
 
   if (!rail || !navigation) {
@@ -25,8 +25,98 @@ export function carryRailPosition() {
   });
 }
 
+export function paintSections(source: number | null) {
+  const rail = document.querySelector<HTMLElement>(".sections > .wrap");
+  const links = [
+    ...document.querySelectorAll<HTMLAnchorElement>(".sections a[data-section]"),
+  ];
+  const selected = links.find((link) => link.hasAttribute("aria-current"));
+  if (!rail || !selected) {
+    return;
+  }
+
+  const root = document.documentElement;
+  const measure = (target: HTMLElement, moving = false) => {
+    const marker = target.getBoundingClientRect();
+    const bleed = (Number.parseFloat(getComputedStyle(rail).columnGap) || 0) / 2;
+    root.style.setProperty("--section-bleed", `${bleed}px`);
+    const positions = links.map((link) => {
+      const box = link.getBoundingClientRect();
+      const left = marker.left - box.left + bleed;
+      const right = box.right - marker.right + bleed;
+      return [
+        `--section-${link.dataset.section}-clip`,
+        `inset(0px ${right}px 0px ${left}px round 10px)`,
+      ] as const;
+    });
+    if (positions.every(([key, clip]) => root.style.getPropertyValue(key) === clip)) {
+      return;
+    }
+
+    root.classList.toggle("section-moving", moving);
+    for (const [key, clip] of positions) {
+      root.style.setProperty(key, clip);
+    }
+  };
+  let active = selected;
+  const find = (order: number | null) =>
+    links.find((link) => sectionOrder(link.pathname) === order);
+  const previous = find(source);
+  measure(previous ?? selected);
+  root.classList.add("sections-painted");
+  if (previous && previous !== selected) {
+    if (window.navigation) {
+      // A faixa já se movia enquanto o navegador aguardava o próximo documento.
+      root.style.setProperty("--section-delay", `-${performance.now()}ms`);
+    }
+
+    const cut = selected.querySelector(".section-cut");
+    if (cut) {
+      getComputedStyle(cut).getPropertyValue("clip-path");
+    }
+    measure(selected, true);
+  }
+
+  const restore = () => {
+    active = selected;
+    measure(active);
+  };
+  window.navigation?.addEventListener("navigate", (event) => {
+    if (
+      !event.canIntercept ||
+      event.destination.sameDocument ||
+      event.downloadRequest
+    ) {
+      return;
+    }
+
+    const target = find(sectionOrder(new URL(event.destination.url).pathname));
+    if (!target) {
+      return;
+    }
+
+    root.style.removeProperty("--section-delay");
+    active = target;
+    measure(active, true);
+    event.signal.addEventListener("abort", restore, { once: true });
+  });
+  window.addEventListener("pageshow", (event) => {
+    if (event.persisted) {
+      restore();
+    }
+  });
+
+  const observer = new ResizeObserver(() => measure(active));
+  observer.observe(rail);
+  for (const link of links) {
+    observer.observe(link);
+  }
+}
+
 export function alignSelection(source: number) {
-  const selected = document.querySelector<HTMLAnchorElement>(".mast a[aria-current]");
+  const selected = document.querySelector<HTMLAnchorElement>(
+    ".mast-tools a[aria-current]",
+  );
   const marker = selected?.querySelector<HTMLElement>(".selected-face");
   const links = selected?.parentElement?.querySelectorAll<HTMLAnchorElement>("a");
 

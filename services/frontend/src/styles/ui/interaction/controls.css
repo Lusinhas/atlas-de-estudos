@@ -3,7 +3,8 @@
 }
 @media (prefers-reduced-motion: no-preference) {
   .mast-tools a,
-  .sections a {
+  .sections a,
+  .disclosure .press-feedback {
     --press-curve: cubic-bezier(0.2, 0.75, 0.2, 1);
     translate: 0;
     transition:
@@ -22,18 +23,40 @@
   justify-content: center;
   gap: inherit;
 }
-.selected-face {
+.mast-tools .selected-face {
   position: absolute;
-  inset: -1px;
+  inset: 0;
   border-radius: inherit;
   pointer-events: none;
 }
-.sections .selected-face {
-  background: white;
+.section-window {
+  display: none;
+  position: absolute;
+  z-index: 2;
+  inset: -1px calc(-1px - var(--section-bleed));
+  gap: inherit;
+  pointer-events: none;
 }
-.mast-tools .selected-face {
+.sections-painted .section-window {
+  display: block;
+}
+.section-cut {
+  position: absolute;
   inset: 0;
-  background: #223b7d;
+  display: grid;
+  place-items: center;
+  gap: inherit;
+  background: white;
+  color: #203b9b;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .section-moving {
+    --section-property: clip-path;
+  }
+  .section-cut {
+    transition: var(--section-property, none) 245ms cubic-bezier(0.24, 0.72, 0.26, 1)
+      var(--section-delay, 0ms);
+  }
 }
 @media (hover: hover) {
   .sections a:hover {
@@ -51,6 +74,10 @@
   }
 }
 @media (prefers-reduced-motion: no-preference) {
+  .disclosure .press-feedback:is(:active, [data-pressed]),
+  .disclosure summary:is(:active, [data-pressed]) .press-feedback {
+    transition-duration: 45ms;
+  }
   .mast-tools a:active,
   .sections a:active {
     translate: 0 1px;

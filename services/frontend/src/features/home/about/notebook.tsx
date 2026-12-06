@@ -1,4 +1,4 @@
-import { ButtonLink, Icon } from "~/ui/elements";
+import { AtlasIcon, ButtonLink } from "~/ui/elements";
 
 const items = [
   ["edit", "Anotações de aula", "Suas ideias junto da leitura."],
@@ -11,7 +11,7 @@ export function Notebook() {
     <section className="wrap note-feature">
       <div className="note-intro">
         <span className="note-icon">
-          <Icon name="notebook" size={30} />
+          <AtlasIcon name="notebook" size={30} />
         </span>
         <h2>Um caderno que acompanha você.</h2>
         <p>
@@ -19,7 +19,7 @@ export function Notebook() {
           progresso com a frase de sincronização.
         </p>
         <ButtonLink href="/caderno">
-          Conhecer o caderno <Icon name="arrow" size={19} />
+          Conhecer o caderno <AtlasIcon name="arrow" size={19} />
         </ButtonLink>
       </div>
       <div className="note-mount">
@@ -28,7 +28,7 @@ export function Notebook() {
           <ul>
             {items.map(([icon, name, text]) => (
               <li key={icon}>
-                <Icon name={icon} size={29} />
+                <AtlasIcon name={icon} size={29} />
                 <span>
                   <strong>{name}</strong>
                   <small>{text}</small>

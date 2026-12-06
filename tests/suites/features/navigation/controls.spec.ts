@@ -47,25 +47,47 @@ test("o atalho de sincronização usa um símbolo no celular e um rótulo no des
   await expect(shortcut).toHaveAttribute("aria-current", "page");
 });
 
-test("cada formulário de sincronização mantém margens internas iguais", async ({
+test("os painéis de sincronização alinham as colunas e acomodam o conteúdo no celular", async ({
   page,
 }) => {
   await page.goto("/sincronizar");
+  await page.evaluate(() => document.fonts.ready);
 
   const forms = page.locator(".nb-columns form");
   await expect(forms).toHaveCount(2);
+  const [create, join] = await forms.evaluateAll((panels) =>
+    panels.map((panel) => {
+      const title = panel.querySelector("h3");
+      const action = panel.querySelector("button");
+      if (!title || !action) {
+        throw new Error(
+          "Cada painel de sincronização precisa de um título e uma ação.",
+        );
+      }
 
-  for (const form of await forms.all()) {
-    const difference = await form.evaluate((panel) => {
-      const first = panel.firstElementChild?.getBoundingClientRect();
-      const last = panel.lastElementChild?.getBoundingClientRect();
       const bounds = panel.getBoundingClientRect();
+      return {
+        left: bounds.left,
+        top: bounds.top,
+        bottom: bounds.bottom,
+        leading: title.getBoundingClientRect().top - bounds.top,
+        trailing: bounds.bottom - action.getBoundingClientRect().bottom,
+      };
+    }),
+  );
+  const mobile = page.viewportSize()?.width === 390;
+  const inset = mobile ? 17 : 27;
+  expect(create.leading).toBeCloseTo(inset, 0);
+  expect(join.leading).toBeCloseTo(inset, 0);
+  expect(join.trailing).toBeCloseTo(inset, 0);
 
-      return first && last
-        ? Math.abs(first.top - bounds.top - (bounds.bottom - last.bottom))
-        : Infinity;
-    });
-
-    expect(difference).toBeLessThan(1);
+  if (mobile) {
+    expect(create.trailing).toBeCloseTo(inset, 0);
+    expect(join.left).toBeCloseTo(create.left, 0);
+    expect(join.top - create.bottom).toBeCloseTo(15, 0);
+  } else {
+    expect(join.top).toBeCloseTo(create.top, 0);
+    expect(join.bottom).toBeCloseTo(create.bottom, 0);
+    expect(create.trailing).toBeGreaterThan(join.trailing);
   }
 });

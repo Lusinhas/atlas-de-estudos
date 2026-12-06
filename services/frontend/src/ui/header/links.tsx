@@ -1,4 +1,4 @@
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 
 const sections = [
   ["/", "Início", "home"],
@@ -15,6 +15,27 @@ const personal = [
 ] as const;
 
 const destinations = [...sections, ...personal];
+
+export function isSectionPage(path: string) {
+  return path !== "/admin" && destinations.some(([href]) => href === path);
+}
+
+export function sectionSlide(from: number, to: number) {
+  const source = destinations[from]?.[0];
+  const target = destinations[to]?.[0];
+  if (
+    !source ||
+    !target ||
+    source === target ||
+    source === "/admin" ||
+    target === "/admin"
+  ) {
+    return;
+  }
+
+  // O caderno e a sincronização ocupam a mesma posição após as seções de estudo.
+  return Math.min(to, sections.length) < Math.min(from, sections.length) ? -36 : 36;
+}
 
 export function sectionOrder(path: string) {
   return destinations.findIndex(
@@ -54,6 +75,17 @@ export function Links({
     const sync = icon === "devices";
     const login = icon === "login";
 
+    const content = (
+      <>
+        <AtlasIcon
+          name={icon}
+          size={tools ? 19 : 16}
+          compact={sync ? "sync" : undefined}
+        />
+        {!login && <span className="control-label">{label}</span>}
+      </>
+    );
+
     return (
       <a
         href={href}
@@ -62,19 +94,28 @@ export function Links({
         title={sync || login ? label : undefined}
         className={icon}
         aria-current={active ? "page" : undefined}
+        data-section={tools ? undefined : icon}
       >
-        <span
-          className="control-face"
-          style={{ viewTransitionName: `atlas-${tools ? "tool" : "section"}-${icon}` }}
-        >
-          <Icon
-            name={icon}
-            size={tools ? 19 : 16}
-            compact={sync ? "sync" : undefined}
-          />
-          {!login && <span className="control-label">{label}</span>}
-        </span>
-        {active && <i className="selected-face" aria-hidden="true" />}
+        <span className="control-face">{content}</span>
+        {tools ? (
+          active && (
+            <>
+              <i className="selected-face" aria-hidden="true" />
+              <span className="control-face utility-ink" aria-hidden="true" inert>
+                {content}
+              </span>
+            </>
+          )
+        ) : (
+          <span className="section-window" inert aria-hidden="true">
+            <span
+              className={active ? "section-cut selected-face" : "section-cut"}
+              style={{ clipPath: `var(--section-${icon}-clip)` }}
+            >
+              <span className="control-face">{content}</span>
+            </span>
+          </span>
+        )}
       </a>
     );
   });

@@ -1,4 +1,4 @@
-import { ButtonLink, Icon } from "~/ui/elements";
+import { AtlasIcon, ButtonLink } from "~/ui/elements";
 
 const cards = [
   [
@@ -44,7 +44,7 @@ export function Paths() {
               <p>{text}</p>
               <ButtonLink href={href}>
                 {action}
-                <Icon name="arrow" size={16} />
+                <AtlasIcon name="arrow" size={16} />
               </ButtonLink>
             </div>
           </article>

@@ -1,7 +1,5 @@
-.poster-mount {
-  transform: rotate(2.4deg);
-}
 .poster {
+  transform: rotate(2.4deg);
   position: relative;
   width: 100%;
   padding: 12px;
@@ -13,6 +11,8 @@
     5px 6px #9cb5d5;
 }
 .poster > div {
+  position: relative;
+  overflow: hidden;
   width: 100%;
   aspect-ratio: 1.38;
   border: 1px solid #b0c9e8;
@@ -28,6 +28,7 @@
   );
 }
 .poster img {
+  position: relative;
   filter: drop-shadow(3px 7px 0 #52719b40);
   width: 78%;
   height: 91%;
@@ -37,6 +38,7 @@
 .poster::after {
   content: "";
   position: absolute;
+  z-index: 1;
   border: 1px solid #92afd0;
   width: 69px;
   height: 20px;

@@ -1,3 +1,3 @@
 export * from "./header";
-export { sectionOrder } from "./links";
+export { isSectionPage, sectionOrder, sectionSlide } from "./links";
 export * from "./rail";

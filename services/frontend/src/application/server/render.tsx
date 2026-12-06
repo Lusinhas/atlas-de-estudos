@@ -5,6 +5,7 @@ import { isListing } from "~/application/routing/catalog";
 import { documentHeaders } from "~/application/worker";
 import { Identity } from "~/features/identity/layout";
 import { readerPath } from "~/features/notebook/worker/policy";
+import { isSectionPage } from "~/ui/header/links";
 import { Preload } from "./preload";
 
 export function documentResponse(page: Snapshot, method: string) {
@@ -28,13 +29,20 @@ export function documentResponse(page: Snapshot, method: string) {
 }
 
 function Document({ page }: { page: Snapshot }) {
-  const Page = page.landing ? Identity : route(new URL(page.url).pathname).Page;
+  const path = new URL(page.url).pathname;
+  const Page = page.landing ? Identity : route(path).Page;
   const listing = isListing(page);
   const snapshot = listing ? { ...page, data: null } : page;
   const payload = JSON.stringify(snapshot).replace(/</g, "\\u003c");
 
   return (
-    <html lang="pt-BR" data-student={page.student?.id}>
+    <html
+      lang="pt-BR"
+      data-student={page.student?.id}
+      data-section-page={
+        (!page.landing && page.status === 200 && isSectionPage(path)) || undefined
+      }
+    >
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -42,6 +50,12 @@ function Document({ page }: { page: Snapshot }) {
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="stylesheet" href="/math/katex.min.css" />
         <link rel="stylesheet" href="/app.css" />
+        <link
+          rel="expect"
+          href="#conteudo"
+          blocking="render"
+          media="(prefers-reduced-motion: no-preference)"
+        />
         <Preload page={page} listing={listing} />
       </head>
       <body>
