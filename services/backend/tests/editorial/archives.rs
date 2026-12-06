@@ -4,13 +4,20 @@ use std::io::Read;
 
 #[test]
 fn roundtrip_preserves_binary_and_reports_tar_length() {
+    for key in ["a", &"x".repeat(140), &format!("{}/a.png", "z".repeat(110))] {
+        check_media_volume(key);
+    }
+}
+
+fn check_media_volume(key: &str) {
     let section = table("assets").unwrap();
+    let path = format!("media/{key}");
     let rows = br#"[{"id":"a"}]"#.to_vec();
     let media = vec![0, 0, 127, 255];
     let package = Package {
         manifest: Manifest::new(section, "revision", 1),
         rows: rows.clone(),
-        media: [("media/a".into(), media.clone())].into(),
+        media: [(path.clone(), media.clone())].into(),
     };
     let archive = package.encode().unwrap();
     let mut inflated = Vec::new();
@@ -20,7 +27,7 @@ fn roundtrip_preserves_binary_and_reports_tar_length() {
 
     let mut part = Part::new(0);
 
-    part.add(rows.len() - 2, Some(media.len()));
+    part.add(rows.len() - 2, Some((key, media.len())));
 
     let description = part.describe(section, "revision", 1);
 
@@ -28,7 +35,7 @@ fn roundtrip_preserves_binary_and_reports_tar_length() {
     let (_, decoded) = unpack(&archive).unwrap();
 
     assert_eq!(decoded["content/assets.json"], rows);
-    assert_eq!(decoded["media/a"], media);
+    assert_eq!(decoded[&path], media);
 }
 
 #[test]

@@ -53,9 +53,17 @@ impl Part {
         }
     }
 
-    pub fn add(&mut self, length: usize, media: Option<usize>) {
+    pub fn add(&mut self, length: usize, media: Option<(&str, usize)>) {
         self.json_bytes += length + usize::from(self.count > 0);
-        self.media_bytes += media.map(member_size).unwrap_or(0);
+        if let Some((key, bytes)) = media {
+            let path = format!("media/{key}");
+            self.media_bytes += member_size(bytes);
+
+            if tar::Header::new_ustar().set_path(&path).is_err() {
+                self.media_bytes += member_size(path.len() + 1);
+            }
+        }
+
         self.count += 1;
     }
 

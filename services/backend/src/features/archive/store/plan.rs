@@ -64,9 +64,13 @@ async fn partition(
     revision: &str,
     number: usize,
 ) -> Result<Vec<Value>> {
-    let media = if t.name == "assets" { "bytes" } else { "NULL" };
+    let media = if t.name == "assets" {
+        "bytes AS media,key AS mediaKey"
+    } else {
+        "NULL AS media,NULL AS mediaKey"
+    };
     let sql = format!(
-        "SELECT length(cast({} AS blob)) AS size,{media} AS media
+        "SELECT length(cast({} AS blob)) AS size,{media}
         FROM {} ORDER BY {} LIMIT 4096 OFFSET ?",
         t.projection(),
         t.name,
@@ -96,7 +100,7 @@ async fn partition(
                 part = Part::new(offset);
             }
 
-            part.add(size, media);
+            part.add(size, row["mediaKey"].as_str().zip(media));
             offset += 1;
         }
 
