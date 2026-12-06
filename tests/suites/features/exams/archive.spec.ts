@@ -85,7 +85,7 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
   expect(many.usedWidth).toBeGreaterThan(single.usedWidth);
   expect(many.rows).toBeGreaterThan(1);
   expect(single.titleAligned && many.titleAligned).toBe(true);
-  expect(many.height).toBeGreaterThanOrEqual(single.height);
+  expect(many.height).toBeGreaterThan(single.height);
   expect(many.contained && single.contained).toBe(true);
   expect([none.overflow, single.overflow, many.overflow]).toEqual([
     false,
