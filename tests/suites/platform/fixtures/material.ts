@@ -20,6 +20,7 @@ const assessment = [1, 2, 3].map((length) => ({
   prompt: `Se 1 cm representa 10 m, quantos metros correspondem a ${length} cm?`,
   choices: [String(length * 10), String(length * 100)],
   answer: "A",
+  explanation: `Multiplique ${length} por 10 metros por centímetro.`,
 }));
 
 type Database = Awaited<ReturnType<Miniflare["getD1Database"]>>;

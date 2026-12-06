@@ -29,7 +29,7 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
     - **boards/**
 
       - [index.ts](../../tests/suites/appearance/boards/index.ts) — Identifica os controles do filtro de instituições pelos grupos, nomes e destinos das duas versões, prevê a seleção depois de cada gesto e abre o mesmo resultado na outra origem.
-      - [interaction.spec.ts](../../tests/suites/appearance/boards/interaction.spec.ts) — Exercita o hover, a seleção múltipla, a limpeza e o retorno às provas, com uma alteração fora do filtro para conferir se ela é detectada.
+      - [interaction.spec.ts](../../tests/suites/appearance/boards/interaction.spec.ts) — Confere em duas origens locais a passagem do ponteiro, a seleção múltipla, o envio da busca digitada, a limpeza e a reprodução do gesto. Acusa resultados divergentes fora do filtro e marcações incompatíveis com a URL.
     - **capture/**
 
       - [index.ts](../../tests/suites/appearance/capture/index.ts) — Expõe a comparação dirigida de regiões renderizadas.

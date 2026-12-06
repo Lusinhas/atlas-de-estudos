@@ -1,7 +1,7 @@
 import { join } from "node:path";
-import { afterChoice, arrive } from "~/appearance/boards";
+import { afterChoice, arrive, submission } from "~/appearance/boards";
 import type { Control } from "~/appearance/parity/discovery";
-import { deferred, perform, stepsFor } from "./actions";
+import { canNavigate, deferred, perform, stepsFor } from "./actions";
 import type {
   ActionResult,
   ExplorationOptions,
@@ -231,9 +231,13 @@ export async function exercise<T>(
         throw new Error("controle ausente na execução");
       }
 
-      const navigation =
-        Boolean(control.destination || control.formMethod?.toLowerCase() === "get") &&
-        ["click", "enter", "space"].includes(step.operation);
+      if (step.archive && side === "candidate") {
+        const destination = await submission(control, step.archive, step.operation);
+        step = { ...step, archive: { ...step.archive, path: route(destination) } };
+        record.step = step;
+      }
+
+      const navigation = await canNavigate(control, step.operation);
       traces[side] = await options.observeAction(
         pages[side],
         () =>

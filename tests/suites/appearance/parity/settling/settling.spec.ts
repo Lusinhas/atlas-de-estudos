@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { discover } from "~/appearance/parity/discovery";
-import { perform } from "~/appearance/parity/exploration/actions";
+import { canNavigate, perform } from "~/appearance/parity/exploration/actions";
 import { back, inventory, replay } from "~/appearance/parity/exploration/state";
 import { stableSurface } from "./index";
 
@@ -11,7 +11,10 @@ test("o clique de navegação libera a medição antes da chegada retida", async
   const held = Promise.withResolvers<void>();
   const release = Promise.withResolvers<void>();
   await page.route(`${origin}/`, (route) =>
-    route.fulfill({ contentType: "text/html", body: '<a href="/aula">Ler aula</a>' }),
+    route.fulfill({
+      contentType: "text/html",
+      body: '<div role="listbox" aria-label="Opções"><a style="display:block;text-align:center" href="/aula">Ler aula</a></div>',
+    }),
   );
   await page.route(`${origin}/aula`, async (route) => {
     held.resolve();
@@ -19,10 +22,18 @@ test("o clique de navegação libera a medição antes da chegada retida", async
     await route.fulfill({ contentType: "text/html", body: "<h1>Aula</h1>" });
   });
   await page.goto(origin);
-  const [link] = await discover(page);
+  const controls = await discover(page);
+  const container = controls.find((control) => control.role === "listbox");
+  if (!container) throw new Error("Contêiner interativo ausente.");
+  expect(await canNavigate(container, "focus")).toBe(false);
+  const navigation = await canNavigate(container, "click");
+  expect(navigation).toBe(true);
 
   try {
-    await Promise.all([held.promise, perform(link, "click", undefined, true)]);
+    await Promise.all([
+      held.promise,
+      perform(container, "click", undefined, navigation),
+    ]);
     expect(page.url()).toBe(`${origin}/`);
   } finally {
     release.resolve();

@@ -3,6 +3,30 @@ import { withReferenceStyle } from "~/appearance/approved/footer";
 
 type ArchiveControls = { original: Locator; group: Locator; simulation: Locator };
 
+export function archiveLocation(url: URL) {
+  if (url.pathname !== "/provas") {
+    return url.pathname + url.search + url.hash;
+  }
+
+  const query = new URLSearchParams(url.search);
+  query.delete("busca", "");
+  query.delete("anos", "");
+  const boards = query.getAll("instituicoes").flatMap((value) =>
+    value
+      .split(",")
+      .map((item) => item.trim())
+      .filter(Boolean),
+  );
+  query.delete("instituicoes");
+  for (const board of [...new Set(boards)].sort()) {
+    query.append("instituicoes", board);
+  }
+
+  query.sort();
+  const search = query.toString();
+  return url.pathname + (search ? `?${search}` : "") + url.hash;
+}
+
 export async function archiveControls(
   reference: Page,
   candidate: Page,
@@ -11,8 +35,7 @@ export async function archiveControls(
   const current = new URL(candidate.url());
   if (
     original.pathname !== "/provas" ||
-    current.pathname !== original.pathname ||
-    current.search !== original.search
+    archiveLocation(current) !== archiveLocation(original)
   ) {
     return;
   }

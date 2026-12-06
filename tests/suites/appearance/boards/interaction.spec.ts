@@ -1,4 +1,5 @@
-import { expect, type Page, test } from "@playwright/test";
+import { test as base, expect, type Page } from "@playwright/test";
+import { archiveLocation } from "~/appearance/archives/scope";
 import type {
   ExplorationOptions,
   ExplorationReport,
@@ -8,53 +9,73 @@ import type {
 import { exercise, plan } from "~/appearance/parity/exploration/queue";
 import { inventory, replay } from "~/appearance/parity/exploration/state";
 
-const origin = {
-  reference: "http://127.0.0.1:18463",
-  candidate: "http://127.0.0.1:18464",
-};
 const options = [
   ["nova", "Banca Nova"],
   ["futura", "Banca Futura"],
 ];
 
-async function host(page: Page, side: Side) {
-  await page.route(`${origin[side]}/provas**`, async (route) => {
-    const url = new URL(route.request().url());
-    const selected = url.searchParams.getAll("instituicoes");
-    const candidate = side === "candidate";
-    const clear = new URL(url);
-    clear.searchParams.delete("instituicoes");
-    const rows = options
-      .map(([slug, name]) => {
-        const target = new URL(clear);
-        if (!selected.includes(slug)) target.searchParams.set("instituicoes", slug);
-        return candidate
-          ? `<label><input type="checkbox" name="instituicoes" value="${slug}" ${selected.includes(slug) ? "checked" : ""}>${name}</label>`
-          : `<a href="${target.pathname + target.search}" ${selected.includes(slug) ? 'aria-current="true"' : ""}>${name}</a>`;
-      })
-      .join("");
-    const group = candidate
-      ? `<form><fieldset><legend>Filtrar por instituição</legend><a href="${clear.pathname + clear.search}" ${selected.length ? "" : 'aria-current="true"'}>Todas</a>${rows}<button type="button">Outra ação interna</button></fieldset></form>`
-      : `<section aria-labelledby="exam-boards"><h2 id="exam-boards">Escolha uma instituição</h2>${rows}</section>`;
-    await route.fulfill({
-      contentType: "text/html; charset=utf-8",
-      body: `<main><header><h1>Arquivo</h1>${candidate ? '<a href="/simulados">Explorar simulados</a>' : ""}</header>${group}<p id="results">${selected.join(",") || "Todas"}</p><button>Pesquisar</button></main><script>document.addEventListener("change",()=>{const f=document.querySelector("form");location.search=new URLSearchParams(new FormData(f)).toString()});</script>`,
-    });
+function host(side: Side) {
+  return Bun.serve({
+    hostname: "127.0.0.1",
+    port: 0,
+    fetch(request) {
+      const url = new URL(request.url);
+      if (url.pathname !== "/provas") return new Response(null, { status: 404 });
+      const selected = url.searchParams.getAll("instituicoes");
+      const candidate = side === "candidate";
+      const clear = new URL(url);
+      clear.searchParams.delete("instituicoes");
+      const rows = options
+        .map(([slug, name]) => {
+          const target = new URL(clear);
+          if (!selected.includes(slug)) target.searchParams.set("instituicoes", slug);
+          return candidate
+            ? `<label><input type="checkbox" name="instituicoes" value="${slug}" ${selected.includes(slug) ? "checked" : ""}>${name}</label>`
+            : `<a href="${target.pathname + target.search}" ${selected.includes(slug) ? 'aria-current="true"' : ""}>${name}</a>`;
+        })
+        .join("");
+      const term = url.searchParams.get("busca") === "mapa" ? "mapa" : "";
+      const search = `<input aria-label="Tema" name="busca" value="${term}">`;
+      const group = candidate
+        ? `<form>${search}<fieldset><legend>Filtrar por instituição</legend><a href="${clear.pathname + clear.search}" ${selected.length ? "" : 'aria-current="true"'}>Todas</a>${rows}<button type="button">Outra ação interna</button></fieldset></form>`
+        : `${search}<section aria-labelledby="exam-boards"><h2 id="exam-boards">Escolha uma instituição</h2>${rows}</section>`;
+      return new Response(
+        `<main><header><h1>Arquivo</h1>${candidate ? '<a href="/simulados">Explorar simulados</a>' : ""}</header>${group}<p id="results">${selected.join(",") || "Todas"}</p><button>Pesquisar</button></main><script>document.addEventListener("change",event=>{if(event.target.type!=="checkbox")return;const f=document.querySelector("form");location.search=new URLSearchParams(new FormData(f)).toString()});</script>`,
+        { headers: { "Content-Type": "text/html; charset=utf-8" } },
+      );
+    },
   });
 }
 
-test("exercita as instituições de cada versão e verifica o resultado e os controles vizinhos", async ({
-  page,
-  context,
-}, info) => {
-  const sessions = { reference: page, candidate: await context.newPage() };
+type Archive = {
+  origins: Record<Side, string>;
+  sessions: Record<Side, Page>;
+};
+
+const test = base.extend<{ archive: Archive }>({
+  archive: async ({ page }, use) => {
+    const other = await page.context().newPage();
+    const reference = host("reference");
+    const candidate = host("candidate");
+    try {
+      await use({
+        origins: { reference: reference.url.origin, candidate: candidate.url.origin },
+        sessions: { reference: page, candidate: other },
+      });
+    } finally {
+      await Promise.all([other.close(), reference.stop(true), candidate.stop(true)]);
+    }
+  },
+});
+
+async function setup({ origins, sessions }: Archive, output: string, path = "/provas") {
   const cases: ExplorationOptions<null> = {
-    referenceOrigin: origin.reference,
-    candidateOrigin: origin.candidate,
+    referenceOrigin: origins.reference,
+    candidateOrigin: origins.candidate,
     paths: ["/provas"],
     mode: "disposable",
     limits: { states: 20, actions: 20, milliseconds: 30000 },
-    output: info.outputDir,
+    output,
     observeAction: async (_page, act) => {
       await act();
       return null;
@@ -81,27 +102,70 @@ test("exercita as instituições de cada versão e verifica o resultado e os con
     destinations: [],
     pending: [],
   };
-  let visit: Visit = {
-    path: "/provas",
+  const visit: Visit = {
+    path,
     sides: ["reference", "candidate"],
     steps: [],
     done: [],
   };
-  await Promise.all(visit.sides.map((side) => host(sessions[side], side)));
   await Promise.all(
-    visit.sides.map((side) => sessions[side].goto(`${origin[side]}/provas`)),
+    visit.sides.map((side) => sessions[side].goto(new URL(path, origins[side]).href)),
   );
-  const operations = [
-    ["candidate", "hover", "nova"],
-    ["candidate", "click", "nova"],
-    ["candidate", "click", "futura"],
-    ["candidate", "click", ""],
-    ["reference", "click", "nova"],
-  ] as const;
-  for (const [side, op, slug] of operations) {
-    if (op === "hover" && info.project.name === "celular") continue;
+  return { sessions, cases, report, visit };
+}
+
+const scenarios = [
+  {
+    name: "o hover da banca compara qualquer alteração fora do painel",
+    side: "candidate",
+    op: "hover",
+    slug: "nova",
+    current: [],
+    next: [],
+  },
+  {
+    name: "o link original abre a mesma seleção na candidata e no replay",
+    side: "reference",
+    op: "click",
+    slug: "nova",
+    current: [],
+    next: ["nova"],
+  },
+  {
+    name: "a primeira banca ativa um filtro sem esconder os controles vizinhos",
+    side: "candidate",
+    op: "click",
+    slug: "nova",
+    current: [],
+    next: ["nova"],
+  },
+  {
+    name: "selecionar mais uma banca mantém a escolha anterior e pode ser reproduzido",
+    side: "candidate",
+    op: "click",
+    slug: "futura",
+    current: ["nova"],
+    next: ["nova", "futura"],
+  },
+  {
+    name: "Todas limpa as duas instituições e mantém os resultados comparáveis",
+    side: "candidate",
+    op: "click",
+    slug: "",
+    current: ["nova", "futura"],
+    next: [],
+  },
+] as const;
+for (const { name, side, op, slug, current, next } of scenarios) {
+  test(name, async ({ archive }, info) => {
+    const start = new URL("/provas", archive.origins.reference);
+    for (const value of current) start.searchParams.append("instituicoes", value);
+    const { sessions, cases, report, visit } = await setup(
+      archive,
+      info.outputDir,
+      start.pathname + start.search,
+    );
     const state = await inventory(sessions, visit.sides);
-    visit = { ...visit, state: state.id, observation: state.observation };
     const menu = await plan(state.controls, visit, cases, report);
     expect(report.issues).toContainEqual(expect.stringContaining("Outra ação interna"));
     expect(
@@ -113,9 +177,14 @@ test("exercita as instituições de cada versão e verifica o resultado e os con
         step.archive.slug === slug &&
         step.operation === op,
     )?.step;
+    if (op === "hover" && info.project.name === "celular") {
+      expect(step).toBeUndefined();
+      return;
+    }
+
     if (!step?.[side]) throw new Error("A operação aprovada não foi descoberta.");
     const target = state.controls[side]?.find((item) => item.key === step[side]?.key);
-    if (op === "hover")
+    if (op === "hover") {
       await sessions[side]
         .getByRole("checkbox", { name: "Banca Nova" })
         .evaluate((element) =>
@@ -128,27 +197,36 @@ test("exercita as instituições de cada versão e verifica o resultado e os con
             { once: true },
           ),
         );
+    }
+
     await exercise(sessions, cases, report, visit, step, { [side]: target });
     const action = report.actions.at(-1);
-    expect(action?.outcome).toBe("redesigned");
+    expect(action?.outcome, action?.issues.join("\n")).toBe("redesigned");
     expect(action?.issues).toEqual(
       op === "hover" ? ["O resultado fora do seletor mudou."] : [],
     );
-    expect(action?.routes?.reference).toEqual(action?.routes?.candidate);
-    if (op === "hover") {
-      await sessions.candidate.reload();
-    } else if (action) {
-      visit = {
+    expect(archiveLocation(new URL(sessions.reference.url()))).toBe(
+      archiveLocation(new URL(sessions.candidate.url())),
+    );
+    expect(
+      new URL(sessions.candidate.url()).searchParams.getAll("instituicoes").sort(),
+    ).toEqual([...next].sort());
+    if (action && (side === "reference" || slug === "futura")) {
+      const replayed = await replay(sessions, cases, {
         ...visit,
         state: action.next,
-        steps: [...visit.steps, action.step],
-        observation: undefined,
-      };
+        steps: [action.step],
+      });
+      expect(replayed.id).toBe(action.next);
     }
-  }
+  });
+}
 
-  const restored = await replay(sessions, cases, visit);
-  expect(restored.id).toBe(visit.state);
+test("rejeita um estado nativo que contradiz a seleção aplicada ao acervo", async ({
+  archive,
+}, info) => {
+  const { sessions, cases, report, visit } = await setup(archive, info.outputDir);
+  const restored = await inventory(sessions, visit.sides);
   const menu = await plan(restored.controls, visit, cases, report);
   const focus = menu.find(
     ({ step }) =>
@@ -172,4 +250,38 @@ test("exercita as instituições de cada versão e verifica o resultado e os con
       "Os controles de instituições não representam o filtro aplicado aos cadernos.",
     ],
   });
+});
+
+test("a seleção de banca envia também a busca que acaba de ser digitada", async ({
+  archive,
+}, info) => {
+  const {
+    sessions,
+    cases,
+    report,
+    visit: fresh,
+  } = await setup(archive, info.outputDir);
+  await sessions.candidate.getByRole("textbox", { name: "Tema" }).fill("mapa");
+  const draft = await inventory(sessions, fresh.sides);
+  const entries = await plan(draft.controls, fresh, cases, report);
+  const submit = entries.find(
+    ({ step }) =>
+      step.operation === "click" &&
+      step.archive?.side === "candidate" &&
+      step.archive.slug === "futura",
+  )?.step;
+  if (!submit?.candidate)
+    throw new Error(
+      "A opção de instituição não foi descoberta após digitar uma busca.",
+    );
+  const target = draft.controls.candidate?.find(
+    (item) => item.key === submit.candidate?.key,
+  );
+  await exercise(sessions, cases, report, fresh, submit, { candidate: target });
+  expect(report.actions.at(-1)).toMatchObject({ outcome: "redesigned", issues: [] });
+  for (const page of Object.values(sessions)) {
+    const url = new URL(page.url());
+    expect(url.searchParams.get("busca")).toBe("mapa");
+    expect(url.searchParams.getAll("instituicoes")).toEqual(["futura"]);
+  }
 });

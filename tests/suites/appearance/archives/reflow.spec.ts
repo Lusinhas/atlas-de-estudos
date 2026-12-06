@@ -1,6 +1,7 @@
 import { expect, type Page, test } from "@playwright/test";
 import { compareApprovedPage } from "~/appearance/approved";
 import { archiveControls, withArchiveControls } from ".";
+import { archiveLocation } from "./scope";
 
 test("o novo seletor reflui livremente e qualquer pixel da área comum continua medido", async ({
   page,
@@ -87,3 +88,15 @@ async function open(page: Page, candidate: boolean) {
   );
   await page.goto(`${origin}/provas`);
 }
+
+test("o endereço do arquivo preserva todo filtro efetivo e a âncora", () => {
+  const key = (search: string) =>
+    archiveLocation(new URL(`https://atlas.example/provas${search}`));
+  expect(key("?anos=&busca=")).toBe(key(""));
+  expect(key("?instituicoes=enem,afa")).toBe(
+    key("?instituicoes=afa&instituicoes=enem"),
+  );
+  for (const query of ["?busca=Fuvest", "?anos=2027", "?pagina=2", "?extra=", "#fim"]) {
+    expect(key(query)).not.toBe(key(""));
+  }
+});

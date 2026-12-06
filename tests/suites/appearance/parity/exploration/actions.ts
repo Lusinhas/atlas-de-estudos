@@ -264,6 +264,40 @@ export async function stepsFor(
   return steps.values();
 }
 
+export async function canNavigate(control: Control, operation: Operation) {
+  if (!["click", "enter", "space"].includes(operation)) {
+    return false;
+  }
+
+  if (control.destination || control.formMethod?.toLowerCase() === "get") {
+    return true;
+  }
+
+  if (operation !== "click") {
+    return false;
+  }
+
+  return control.locator.evaluate((element) =>
+    Array.from(
+      element.querySelectorAll("a[href],button,input[type=submit],input[type=image]"),
+    ).some((child) => {
+      if (child instanceof HTMLAnchorElement) {
+        return true;
+      }
+
+      const submit =
+        child instanceof HTMLButtonElement || child instanceof HTMLInputElement;
+      return (
+        submit &&
+        (child.type === "submit" || child.type === "image") &&
+        !child.disabled &&
+        child.form &&
+        (child.getAttribute("formmethod") ?? child.form.method).toLowerCase() === "get"
+      );
+    }),
+  );
+}
+
 export async function perform(
   control: Control,
   operation: Operation,

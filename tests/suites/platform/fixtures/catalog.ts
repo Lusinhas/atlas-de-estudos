@@ -60,10 +60,10 @@ export async function seed(host: Miniflare) {
     db
       .prepare(`
         INSERT INTO lessons (
-            id, module_id, slug, title, content, reading_minutes,
+            id, source_key, module_id, slug, title, content, reading_minutes,
             published_at, created_at
         )
-        VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+        VALUES (?, 'unidades', ?, ?, ?, ?, ?, ?, ?)
       `)
       .bind(
         lesson,
