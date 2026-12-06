@@ -3,8 +3,8 @@ import { fixture } from "~/platform/hosting";
 
 type Site = Awaited<ReturnType<typeof fixture>>;
 
-export async function studentSite(catalog = false) {
-  const site = await fixture(0, catalog, true);
+export async function studentSite(catalog = false, accessRequired = true) {
+  const site = await fixture(0, catalog, accessRequired);
   const address = new URL(site.origin);
   address.hostname = "localhost";
 

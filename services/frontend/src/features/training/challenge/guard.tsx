@@ -1,4 +1,5 @@
 import { type ReactNode, useEffect, useMemo, useState } from "react";
+import { openChannel } from "~/features/identity/access";
 import { scoped } from "~/features/identity/session/scope";
 import { type CourseState, fromRecord } from "~/features/training/attempt/model";
 import { TrainingSession } from "~/features/training/attempt/session";
@@ -51,10 +52,12 @@ export function Guard({
     window.addEventListener("atlas-notebook", check);
     window.addEventListener("focus", check);
 
-    const channel = new BroadcastChannel(scoped("atlas-study"));
-    channel.onmessage = check;
+    const channel = openChannel(scoped("atlas-study"));
+    if (channel) {
+      channel.onmessage = check;
+    }
 
-    const notify = () => channel.postMessage("changed");
+    const notify = () => channel?.postMessage("changed");
     window.addEventListener("atlas-notebook", notify);
 
     return () => {
@@ -62,7 +65,7 @@ export function Guard({
       window.removeEventListener("atlas-notebook", check);
       window.removeEventListener("atlas-notebook", notify);
       window.removeEventListener("focus", check);
-      channel.close();
+      channel?.close();
     };
   }, [session, lesson]);
   useEffect(() => {

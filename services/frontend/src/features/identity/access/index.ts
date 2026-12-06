@@ -1,2 +1,3 @@
-export { navigate, watchAccess } from "./browser";
+export { watchAccess } from "./browser";
 export { useFragment } from "./fragment";
+export { navigate, openChannel } from "./tabs";

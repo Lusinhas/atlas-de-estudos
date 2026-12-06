@@ -49,7 +49,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [fixture.ts](../../tests/suites/features/identity/fixture.ts) — Prepara estudantes sintéticos em um D1 isolado e facilita o login e o encerramento de sessão pela interface.
       - [index.ts](../../tests/suites/features/identity/index.ts) — Cadastra o aplicativo autenticador e a passkey pela interface e verifica os métodos efetivamente registrados.
       - [mfa.spec.ts](../../tests/suites/features/identity/mfa.spec.ts) — Confere as duas cerimônias de cadastro de passkey, a provisão TOTP, a rejeição de código reutilizado e a duração do cookie antes e depois da segunda etapa.
-      - [privacy.spec.ts](../../tests/suites/features/identity/privacy.spec.ts) — Alterna dois estudantes no mesmo navegador e verifica a separação e recuperação das anotações pessoais.
+      - [privacy.spec.ts](../../tests/suites/features/identity/privacy.spec.ts) — Alterna dois estudantes, verifica a separação das anotações e acompanha a atualização do caderno em outra aba sem BroadcastChannel.
     - **navigation/**
 
       - [controls.spec.ts](../../tests/suites/features/navigation/controls.spec.ts) — Verifica a imagem do atalho de sincronização, sua adaptação à largura, o foco e a navegação pela tecla Enter.

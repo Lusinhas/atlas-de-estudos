@@ -36,6 +36,8 @@ Em modo restrito, a mesma sessão dá acesso segundo o cargo. O estudante usa o 
 
 No login por e-mail, a opção **Lembrar de mim** permite preservar a sessão após fechar o navegador, dentro do limite de oito horas. Na ausência dessa opção, o navegador recebe um cookie de sessão, que pode ser mantido pela restauração de abas. O cookie da segunda etapa é sempre de sessão e sua credencial pendente continua a vencer após cinco minutos.
 
+Ao entrar ou sair da conta, as demais abas da mesma instalação recarregam a sessão. Ao voltar pelo histórico, o caderno usa o perfil atual do navegador.
+
 ## Interface HTTP
 
 O contrato OpenAPI do acervo está em `/api/openapi.json` e pode ser consultado pelo Swagger em `/api/docs`. A especificação distribuída contém somente operações de integração aprovadas e os esquemas a que elas se referem.

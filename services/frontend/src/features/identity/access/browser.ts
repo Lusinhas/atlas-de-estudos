@@ -1,20 +1,19 @@
 import { cacheName, legacyCache } from "~/features/notebook/worker/policy";
-
-let channel: BroadcastChannel | undefined;
-
-export function navigate(path: string) {
-  channel?.postMessage("changed");
-
-  location.replace(path);
-}
+import { watchSession } from "./tabs";
 
 export function watchAccess(restricted: boolean, authenticated: boolean) {
-  if (typeof BroadcastChannel !== "undefined") {
-    channel = new BroadcastChannel("atlas-student-session");
-    channel.onmessage = () => location.reload();
+  const privatePage = restricted || authenticated;
+  watchSession(privatePage);
+
+  if (!privatePage) {
+    return;
   }
 
-  if ((restricted || authenticated) && "serviceWorker" in navigator) {
+  window.addEventListener("pagehide", () => {
+    document.documentElement.hidden = true;
+  });
+
+  if ("serviceWorker" in navigator) {
     void navigator.serviceWorker
       .getRegistration("/caderno/sem-rede/")
       .then((reader) => {
@@ -25,20 +24,9 @@ export function watchAccess(restricted: boolean, authenticated: boolean) {
       .catch(() => {});
   }
 
-  if ((restricted || authenticated) && "caches" in window) {
+  if ("caches" in window) {
     void Promise.all([caches.delete(cacheName), caches.delete(legacyCache)]).catch(
       () => {},
     );
-  }
-
-  if (restricted || authenticated) {
-    window.addEventListener("pagehide", () => {
-      document.documentElement.hidden = true;
-    });
-    window.addEventListener("pageshow", (event) => {
-      if (event.persisted) {
-        location.reload();
-      }
-    });
   }
 }

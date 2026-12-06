@@ -1,3 +1,4 @@
+import { openChannel } from "~/features/identity/access";
 import { scoped } from "~/features/identity/session/scope";
 import { profile } from "./state";
 
@@ -8,8 +9,8 @@ export async function activeOwner() {
 }
 
 export function announceOwner(owner: string) {
-  if (typeof BroadcastChannel !== "undefined") {
-    const channel = new BroadcastChannel(scoped(name));
+  const channel = openChannel(scoped(name));
+  if (channel) {
     channel.postMessage(owner);
     channel.close();
   } else {
@@ -18,8 +19,8 @@ export function announceOwner(owner: string) {
 }
 
 export function onOwnerChange(listener: (owner: string) => void) {
-  if (typeof BroadcastChannel !== "undefined") {
-    const channel = new BroadcastChannel(scoped(name));
+  const channel = openChannel(scoped(name));
+  if (channel) {
     channel.onmessage = (event) => {
       if (typeof event.data === "string") {
         listener(event.data);
