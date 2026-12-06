@@ -4,6 +4,7 @@ use worker::D1PreparedStatement;
 
 use crate::features::editor::{
     fields::{self, Section},
+    question,
     records::review,
 };
 use crate::platform::store::Db;
@@ -32,7 +33,7 @@ pub(super) fn prepare(
     }
 
     if section.name == "questions" {
-        batch.extend(super::children::replace(db, id, data, previous)?);
+        question::append(db, &mut batch, id, data, previous)?;
     }
 
     batch.push(review::bump(db, section.name, id)?);

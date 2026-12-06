@@ -9,7 +9,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 | Localizar uma rota ou alterar seu envelope | Comece em `src/application/routing.rs`, encontre o roteador da funcionalidade e confira parâmetros e respostas em `src/transport/`. |
 | Alterar a leitura pública | Siga a funcionalidade que forma o resultado e depois a visão D1 em `migrations/`. O banco de questões fica em `bank/`, cursos e treinos em `study/`, redação em `writing/` e descoberta em `library/`. |
 | Trabalhar no caderno ou nas atividades | Use `notebook/` para revisões e pacotes offline, `practice/` para versões e respostas de aferições e simulados, e `vault/` para credenciais, aparelhos e registros cifrados. |
-| Alterar uma gravação editorial | Rastreie a sessão em `account/`, o recurso e sua revisão em `editor/records/`, a validação em `editor/fields/` e o lote D1 em `editor/mutation/`. |
+| Alterar uma gravação editorial | Rastreie a sessão em `account/`, o recurso e sua revisão em `editor/records/`, os campos em `editor/fields/` e o lote D1 em `editor/mutation/`. Para alternativas e resoluções da questão, siga `editor/question/`. |
 | Alterar mídia ou transferência do acervo | Use `media/` para a entrega pública, `editor/media/` para o ciclo de vida dos objetos e `archive/` para o manifesto, o planejamento de volumes e a restauração. |
 | Conferir uma mudança | Use os testes de domínio para regras puras, os testes de banco para migrações e projeções SQL, e a suíte HTTP para percorrer Worker, transporte, armazenamento e autorização juntos. |
 
@@ -226,11 +226,15 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [source.rs](../../services/backend/src/features/editor/media/source.rs) — Valida chaves públicas de mídia e identifica formatos de imagem pelos bytes enviados.
         - [upload.rs](../../services/backend/src/features/editor/media/upload.rs) — Recebe imagem com sessão e CSRF, escreve bytes no R2 e publica o registro no D1 com auditoria.
       - `mutation/`
-        - [children.rs](../../services/backend/src/features/editor/mutation/children.rs) — Substitui alternativas e resolução no mesmo lote da gravação da questão.
-        - [mod.rs](../../services/backend/src/features/editor/mutation/mod.rs) — Expõe criação, edição e remoção e mantém persistência e filhos de questão como auxiliares locais.
+        - [mod.rs](../../services/backend/src/features/editor/mutation/mod.rs) — Expõe as operações de criação, edição e remoção de registros.
         - [remove.rs](../../services/backend/src/features/editor/mutation/remove.rs) — Confere revisão e integridade referencial antes de excluir a linha, seus filhos e a revisão editorial.
-        - [save.rs](../../services/backend/src/features/editor/mutation/save.rs) — Coordena criação e atualização protegidas, validação de campos, normalização da resolução e recibo de auditoria.
+        - [save.rs](../../services/backend/src/features/editor/mutation/save.rs) — Coordena criação e atualização protegidas, validação de campos e recibo de auditoria.
         - [statements.rs](../../services/backend/src/features/editor/mutation/statements.rs) — Constrói instruções parametrizadas de inserção ou atualização com os campos permitidos.
+      - `question/`
+        - [mod.rs](../../services/backend/src/features/editor/question/mod.rs) — Valida as alterações da questão e acrescenta as gravações ao lote editorial.
+        - [choices.rs](../../services/backend/src/features/editor/question/choices.rs) — Identifica edições nas alternativas e valida quantidade, letras distintas e conteúdo.
+        - [solution.rs](../../services/backend/src/features/editor/question/solution.rs) — Compara os dois formatos da resolução com o registro anterior e rejeita edições incompatíveis.
+        - [persist.rs](../../services/backend/src/features/editor/question/persist.rs) — Monta as substituições de alternativas e resolução com os vínculos de mídia e o indicador de resolução.
       - `records/`
         - [mod.rs](../../services/backend/src/features/editor/records/mod.rs) — Registra os métodos permitidos por recurso editorial e a rota de revisão de dicas.
         - [history.rs](../../services/backend/src/features/editor/records/history.rs) — Pagina o histórico de alterações para usuários com permissão administrativa.
