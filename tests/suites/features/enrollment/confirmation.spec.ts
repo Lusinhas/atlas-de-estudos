@@ -36,6 +36,8 @@ test("o cadastro reenvia a confirmação da própria conta e permite entrar apó
     await expect(
       page.getByRole("heading", { name: "Confira seu e-mail" }),
     ).toBeVisible();
+    const step = page.locator(".identity-panel-content");
+    await expect(step).toHaveCSS("animation-name", "identity-step-enter");
     await expect(page).toHaveURL(`${site.origin}/?conta=confira-email`);
     await expect(back).toHaveAttribute("href", "/?conta=entrar");
     await expect(page.getByLabel("E-mail", { exact: true })).toHaveCount(0);
@@ -59,7 +61,6 @@ test("o cadastro reenvia a confirmação da própria conta e permite entrar apó
     await expect(page.getByRole("button", { name: /reenviar/i })).toHaveCount(0);
     await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto(`${site.origin}/?conta=verificar`);
-    const step = page.locator(".identity-verification");
     await expect(step).toHaveCSS("animation-name", "none");
     await expect(back).toHaveAttribute("href", "/?conta=entrar");
     const verify = page.getByRole("button", { name: "Verificar e-mail" });
@@ -68,7 +69,7 @@ test("o cadastro reenvia a confirmação da própria conta e permite entrar apó
     await page.evaluate(() => {
       document.addEventListener("animationstart", (event) => {
         if (
-          event.animationName === "identity-verification-enter" &&
+          event.animationName === "identity-step-enter" &&
           event.target instanceof HTMLElement
         ) {
           event.target.dataset.entered = "";

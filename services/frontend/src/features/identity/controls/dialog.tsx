@@ -7,7 +7,6 @@ export function Dialog({
   children,
   glyph,
   focusStep,
-  animate,
   finish,
 }: {
   title: string;
@@ -16,7 +15,6 @@ export function Dialog({
   children: ReactNode;
   glyph: ReactNode;
   focusStep: boolean;
-  animate?: boolean;
   finish?: () => void;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
@@ -37,7 +35,7 @@ export function Dialog({
 
   useEffect(() => {
     if (focusStep) {
-      heading.current?.focus();
+      heading.current?.focus({ preventScroll: true });
     }
   }, [focusStep]);
 
@@ -65,7 +63,6 @@ export function Dialog({
     <dialog
       ref={ref}
       className="account-dialog"
-      data-motion={animate || undefined}
       data-closing={finish ? true : undefined}
       aria-labelledby={label}
       onCancel={(event) => {
@@ -81,7 +78,14 @@ export function Dialog({
           {title}
         </h2>
       </header>
-      {children}
+      <div
+        key={focusStep ? "confirmation" : "password"}
+        className={
+          focusStep ? "account-dialog-step identity-step" : "account-dialog-step"
+        }
+      >
+        {children}
+      </div>
     </dialog>
   );
 }

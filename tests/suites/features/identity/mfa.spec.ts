@@ -54,11 +54,16 @@ test("as janelas de configuração animam a entrada e a saída e devolvem o foco
         expect(
           await dialog.evaluate((node) => node.contains(document.activeElement)),
         ).toBe(true);
+        await expect(dialog.getByRole("heading", { name: title })).toHaveCSS(
+          "outline-style",
+          "none",
+        );
         const reduced = reducedMotion === "reduce";
         if (reduced) {
           await expect(dialog).toHaveCSS("animation-name", "none");
         } else {
           await expect(dialog).toHaveAttribute("data-entered", "account-dialog-enter");
+          await expect(dialog).toHaveCSS("animation-duration", "0.16s");
         }
 
         expect(
@@ -155,7 +160,7 @@ test("o estudante confirma a remoção do último fator com a senha", async ({ p
     const remove = page.getByRole("button", { name: "Remover Chave local" });
     await remove.click();
     const dialog = page.getByRole("dialog", { name: "Remover Chave local?" });
-    await expect(dialog).toHaveCSS("animation-name", "none");
+    await expect(dialog).toHaveCSS("animation-name", "account-dialog-enter");
     await expect(dialog.getByText(/remover o último método/)).toBeVisible();
     await dialog.getByRole("button", { name: "Cancelar" }).click();
     await expect(remove).toBeFocused();

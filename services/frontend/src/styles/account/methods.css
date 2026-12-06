@@ -4,6 +4,9 @@
 .account-section h2 {
   font-size: clamp(1.15rem, 4.8vw, 1.45rem);
 }
+.account-section h2:focus {
+  outline: none;
+}
 .account-section p {
   margin-block-start: 0.25rem;
 }

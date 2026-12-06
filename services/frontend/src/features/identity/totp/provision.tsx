@@ -38,9 +38,11 @@ export function Provision({ setup }: { setup: Awaited<ReturnType<typeof prepare>
       <div className="totp-instructions">
         <p>Escaneie o código QR com seu aplicativo autenticador.</p>
         <a href={setup.uri}>Abrir no aplicativo autenticador</a>
-        <details>
+        <details className="disclosure">
           <summary>Ver chave para digitação manual</summary>
-          <code>{setup.secret}</code>
+          <div className="disclosure-content">
+            <code>{setup.secret}</code>
+          </div>
         </details>
       </div>
       <fieldset className="recovery-factor">

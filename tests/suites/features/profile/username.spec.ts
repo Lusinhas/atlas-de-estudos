@@ -20,6 +20,13 @@ test("a conta identifica pelo nome, conserva o e-mail de acesso e permite remove
     await form.getByRole("button", { name: "Salvar nome de usuário" }).click();
     await expect(form.getByRole("status")).toHaveText("Nome de usuário salvo.");
     await expect(profile).toContainText(site.first.email);
+    const notice = page.locator(".toast-card", { hasText: "Nome de usuário salvo." });
+    await page.getByRole("button", { name: "Cadastrar passkey" }).press("Enter");
+    const dialog = page.getByRole("dialog", { name: "Configurar passkey" });
+    await expect(dialog.locator(".toast-card")).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(dialog).toHaveCount(0);
+    await expect(notice).toBeVisible();
     await field.fill("Ana_43");
     await expect(form.getByRole("status")).toHaveCount(0);
 
@@ -105,9 +112,13 @@ test("os formulários da conta expandem e recolhem pelo teclado", async ({ page 
       expect(fit).toEqual({ divider: true, focus: true });
 
       await summary.press("Space");
+      await expect(summary).toBeFocused();
+      await page.keyboard.press("Tab");
+      expect(
+        await panel.evaluate((details) => details.contains(document.activeElement)),
+      ).toBe(false);
       await expect(panel).toHaveAttribute("data-test-transition", "closing");
       await expect(field).toBeHidden();
-      await expect(summary).toBeFocused();
     }
 
     await page.emulateMedia({ reducedMotion: "reduce" });

@@ -15,11 +15,13 @@ export function IdentityPanel({
   title,
   icon: Emblem,
   backToLogin,
+  step,
   children,
 }: {
   title: string;
   icon: LucideIcon;
   backToLogin?: string;
+  step?: string;
   children: ReactNode;
 }) {
   const heading = useRef<HTMLHeadingElement>(null);
@@ -28,7 +30,7 @@ export function IdentityPanel({
   useEffect(() => {
     document.title = `${title} · Atlas de Estudos`;
     if (title !== previous.current) {
-      heading.current?.focus();
+      heading.current?.focus({ preventScroll: true });
       previous.current = title;
     }
   }, [title]);
@@ -45,7 +47,9 @@ export function IdentityPanel({
             {title}
           </h1>
         </header>
-        {children}
+        <div className="identity-panel-content identity-step" key={step ?? title}>
+          {children}
+        </div>
       </section>
     </div>
   );

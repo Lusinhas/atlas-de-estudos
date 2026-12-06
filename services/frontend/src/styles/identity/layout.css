@@ -23,6 +23,9 @@
   background: white;
   box-shadow: 3px 6px #293e7b;
 }
+.identity-card:not(:has(.identity-visual)) {
+  grid-template-columns: minmax(0, 1fr);
+}
 .identity-visual {
   position: relative;
   grid-column: 2;
@@ -62,10 +65,18 @@
   align-self: center;
   padding: clamp(32px, 4.8vw, 64px);
 }
+.identity-card:not(:has(.identity-visual)) .identity-content {
+  width: 100%;
+  max-width: 36rem;
+  justify-self: center;
+}
 .identity-content h1 {
   margin-bottom: 1.5rem;
   font-size: clamp(2.35rem, 4.4vw, 3.65rem);
   text-wrap: balance;
+}
+.identity-content h1:focus {
+  outline: none;
 }
 @media (max-width: 680px) {
   main:has(> .identity) {
@@ -120,7 +131,8 @@
   .identity-card[data-screen="entrar"] .identity-visual {
     display: none;
   }
-  .identity-card[data-screen="entrar"] h1 {
+  .identity-card[data-screen="entrar"] h1,
+  .identity-card:not(:has(.identity-visual)) h1 {
     display: block;
     min-height: 0;
     margin-bottom: 1.4rem;

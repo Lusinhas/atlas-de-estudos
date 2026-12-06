@@ -1,4 +1,4 @@
-import { useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { Action } from "~/features/identity/controls";
 import { submit } from "~/features/identity/session";
 import { Code } from "~/features/identity/totp";
@@ -16,6 +16,11 @@ export function MfaChallenge({
   const [busy, setBusy] = useState(false);
   const [choice, setChoice] = useState<Method>();
   const method = choice && methods.includes(choice) ? choice : methods[0];
+  const heading = useRef<HTMLHeadingElement>(null);
+
+  useEffect(() => {
+    heading.current?.focus({ preventScroll: true });
+  }, []);
 
   async function verify(data: FormData, signal: AbortSignal) {
     if (method === "passkey") {
@@ -32,7 +37,9 @@ export function MfaChallenge({
 
   return (
     <section className="panel verification-panel" aria-labelledby={`${id}-title`}>
-      <h2 id={`${id}-title`}>Verificação em duas etapas</h2>
+      <h2 id={`${id}-title`} ref={heading} tabIndex={-1}>
+        Verificação em duas etapas
+      </h2>
       <MethodOptions
         methods={methods}
         selected={method}
@@ -41,14 +48,11 @@ export function MfaChallenge({
         select={setChoice}
       />
       {method ? (
-        <Action
-          key={method}
-          label={methodLabels[method].action}
-          perform={verify}
-          onBusy={setBusy}
-        >
-          {method === "totp" && <Code />}
-        </Action>
+        <div className="identity-step" key={method}>
+          <Action label={methodLabels[method].action} perform={verify} onBusy={setBusy}>
+            {method === "totp" && <Code />}
+          </Action>
+        </div>
       ) : (
         <p role="alert">Reinicie o login para consultar os métodos da conta.</p>
       )}

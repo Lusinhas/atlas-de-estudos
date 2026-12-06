@@ -83,13 +83,20 @@
   cursor: pointer;
   list-style: none;
 }
+.account-disclosure > summary:is(:hover, :focus-visible) .account-summary-action {
+  color: #162e81;
+}
+.account-disclosure > summary:focus-visible {
+  outline: 2px solid #4265a9;
+  outline-offset: 3px;
+}
 .account-disclosure summary::-webkit-details-marker {
   display: none;
 }
 .account-disclosure[open] summary svg.lucide-chevron-down {
   transform: rotate(180deg);
 }
-.account-dialog > .editor-form,
+.account-dialog-step > .editor-form,
 .account-disclosure :where(.disclosure-content) > .editor-form,
 .account-logout > .editor-form {
   border: 0;

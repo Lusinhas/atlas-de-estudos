@@ -7,6 +7,9 @@
   font-size: clamp(1.25rem, 2.5vw, 1.65rem);
   line-height: 1.12;
 }
+.verification-panel h2[tabindex="-1"]:focus {
+  outline: none;
+}
 .identity .verification-panel .editor-form {
   margin: 0;
 }
@@ -75,4 +78,18 @@
   color: #425978;
   font-size: 0.8125rem;
   line-height: 1.35;
+}
+@media (hover: hover) {
+  .verification-option:has(input:not(:checked, :disabled)):hover {
+    border-color: #7594d0;
+    background: #eef4ff;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .verification-option {
+    transition:
+      background-color 180ms ease-out,
+      border-color 180ms ease-out,
+      box-shadow 180ms ease-out;
+  }
 }

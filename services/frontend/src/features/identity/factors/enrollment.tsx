@@ -61,20 +61,12 @@ export function Enrollment({
     }
 
     if (!signal.aborted) {
-      if (remove) {
-        complete();
-      } else {
-        setClosing("complete");
-      }
+      setClosing("complete");
     }
   }
 
   function cancel() {
-    if (remove) {
-      close();
-    } else {
-      setClosing((current) => current ?? "cancel");
-    }
+    setClosing((current) => current ?? "cancel");
   }
 
   return (
@@ -82,7 +74,6 @@ export function Enrollment({
       title={remove ? `Remover ${remove.label}?` : `Configurar ${name}`}
       close={cancel}
       focusStep={!!pending}
-      animate={!remove}
       finish={finish}
       glyph={
         remove ? (
@@ -96,7 +87,6 @@ export function Enrollment({
       busy={busy}
     >
       <Action
-        key={pending ? "confirmation" : "password"}
         perform={confirm}
         onBusy={setBusy}
         cancel={cancel}

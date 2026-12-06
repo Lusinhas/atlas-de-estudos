@@ -73,7 +73,7 @@ export function RecoveryStatus({
   const Glyph = sent ? MailCheck : CircleAlert;
 
   return (
-    <div className="recovery-status" role={sent ? "status" : "alert"}>
+    <div className="recovery-status identity-step" role={sent ? "status" : "alert"}>
       <Glyph size={22} aria-hidden="true" />
       <div>
         <h2>{heading}</h2>

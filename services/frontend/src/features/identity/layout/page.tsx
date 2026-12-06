@@ -3,6 +3,7 @@ import { Account } from "~/features/identity/account";
 import { Recover, Reset } from "~/features/identity/recovery";
 import { Inbox, Login, Register, Verify } from "~/features/identity/screen";
 import type { StudentSession } from "~/features/identity/session";
+import { Illustration } from "~/ui/elements";
 
 import { useSignupNavigation } from "./navigation";
 import { titles } from "./route";
@@ -36,9 +37,12 @@ export function Identity({ url: address, data }: PageProps) {
     <div className="wrap identity">
       <IdentityBack login={screen === "entrar" ? undefined : login} />
       <div className="identity-card" data-screen={screen}>
-        <div className="identity-visual" aria-hidden="true">
-          <img src="/art/sections/home-write.png" alt="" fetchPriority="high" />
-        </div>
+        <Illustration
+          as="div"
+          className="identity-visual"
+          src="/art/sections/home-write.png"
+          priority
+        />
         <section className="identity-content" aria-labelledby="identity-title">
           <h1 id="identity-title" tabIndex={-1}>
             {titles[screen]}
