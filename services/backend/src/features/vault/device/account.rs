@@ -80,22 +80,30 @@ pub async fn erase(State(env): State<Env>, req: Request) -> Result<Response> {
 }
 
 pub async fn status(db: &Db, id: &str) -> Result<Value> {
-    let devices=db.rows("SELECT device_id AS id,name,platform,last_seen_at AS lastSeenAt,
-        created_at AS createdAt FROM vault_devices WHERE vault_id=? ORDER BY created_at,id",
-        &[json!(id)]).await?;
+    let args = [json!(id)];
+    let devices = db
+        .rows(
+            "SELECT device_id AS id, name, platform, last_seen_at AS lastSeenAt,
+                    created_at AS createdAt
+             FROM vault_devices
+             WHERE vault_id = ?
+             ORDER BY created_at, id",
+            &args,
+        )
+        .await?;
     let recent = db
         .one(
-            "SELECT max(server_updated_at) AS lastSyncAt FROM vault_records
-        WHERE vault_id=?",
-            &[json!(id)],
+            "SELECT max(server_updated_at) AS lastSyncAt
+             FROM vault_records
+             WHERE vault_id = ?",
+            &args,
         )
-        .await?
-        .unwrap();
+        .await?;
 
     Ok(json!({
         "id": id,
         "vaultId": id,
         "devices": devices,
-        "lastSyncAt": recent["lastSyncAt"]
+        "lastSyncAt": recent.as_ref().and_then(|row| row.get("lastSyncAt"))
     }))
 }
