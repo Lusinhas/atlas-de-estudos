@@ -272,7 +272,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [frame.css](../../services/frontend/src/styles/study/navigation/frame.css) — Distribui o cabeçalho e as colunas de navegação e leitura e os reorganiza em telas estreitas.
 - [menu.css](../../services/frontend/src/styles/study/navigation/menu.css) — Estiliza as opções de tamanho de texto e os links do sumário do leitor, inclusive no celular.
 - [sequence.css](../../services/frontend/src/styles/study/navigation/sequence.css) — Apresenta as etapas e as aulas na sequência de estudo e distingue o item atual e os grupos expansíveis.
-- [toolbar.css](../../services/frontend/src/styles/study/navigation/toolbar.css) — Posiciona as abas de leitura, exemplos e exercícios e anima o indicador da aba selecionada.
+- [toolbar.css](../../services/frontend/src/styles/study/navigation/toolbar.css) — Posiciona as abas e os controles de tamanho de texto em cada largura da leitura.
 
 ### [study/practice/](../../services/frontend/src/styles/study/practice/)
 

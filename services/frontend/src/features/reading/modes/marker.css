@@ -1,0 +1,33 @@
+.st-mode-ink {
+  display: none;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 0 #193464);
+}
+.st-modes[style] .st-mode-ink,
+.st-mode-paint {
+  position: absolute;
+  inset: 0;
+  display: inherit;
+  gap: inherit;
+  flex-wrap: inherit;
+  grid-template-columns: inherit;
+  align-items: inherit;
+  justify-content: inherit;
+}
+.st-mode-paint {
+  background: #28498e;
+  clip-path: var(--mode-clip);
+}
+.st-mode-paint > span {
+  color: white;
+}
+.st-modes[style] a[aria-current] {
+  background: transparent;
+  box-shadow: none;
+  color: #304a71;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .st-mode-paint {
+    transition: clip-path 245ms cubic-bezier(0.24, 0.72, 0.26, 1);
+  }
+}

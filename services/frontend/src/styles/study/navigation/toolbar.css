@@ -14,6 +14,7 @@
   gap: 4px;
 }
 .st-tabs a,
+.st-mode-paint > span,
 .st-tabs button {
   display: inline-flex;
   align-items: center;
@@ -23,7 +24,7 @@
     660 14.24px / 1.24 Inter,
     sans-serif;
   white-space: nowrap;
-  color: #304b79;
+  color: #304a71;
   border-radius: 7px;
   padding: 6.72px 10.88px;
   border: 1px solid transparent;
@@ -43,39 +44,6 @@
   isolation: isolate;
   min-width: 0;
 }
-.st-modes a {
-  position: relative;
-  z-index: 1;
-  background-color: transparent;
-}
-.st-modes a[aria-current] {
-  background-color: #28498e;
-}
-.st-modes::before {
-  content: "";
-  position: absolute;
-  border-radius: 7px;
-  background: #28498e;
-  box-shadow: 0 2px 0 #192f61;
-  width: var(--ink-width, 0);
-  height: var(--ink-height, 0);
-  top: 0;
-  left: 0;
-  transform: translate(var(--ink-left, 0), var(--ink-top, 0));
-  transition:
-    transform 200ms ease,
-    width 200ms ease,
-    height 200ms ease;
-}
-.st-modes[style] a[aria-current] {
-  background: transparent;
-  box-shadow: none;
-}
-@media (prefers-reduced-motion: reduce) {
-  .st-modes::before {
-    transition: none;
-  }
-}
 @media (max-width: 1010px) {
   .st-tabs {
     flex-wrap: wrap;
@@ -85,7 +53,7 @@
     flex-wrap: wrap;
     justify-content: center;
   }
-  .st-modes a {
+  .st-modes [data-mode] {
     min-width: 0;
     text-align: center;
     white-space: normal;
@@ -106,14 +74,14 @@
   .st-tabs > div {
     flex-wrap: wrap;
   }
-  .st-modes a {
+  .st-modes [data-mode] {
     padding: 8px 4px;
     font-size: 13.76px;
   }
 }
-.st-modes a[data-mode="rapida"] {
+.st-modes [data-mode="rapida"] {
   gap: 5.76px;
 }
-.st-modes a[data-mode="rapida"] svg {
+.st-modes [data-mode="rapida"] svg {
   flex: none;
 }

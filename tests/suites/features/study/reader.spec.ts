@@ -92,22 +92,32 @@ test("as abas se realinham ao trocar o modo e reduzir a largura", async ({ page 
           const modes = nav.querySelector(".st-modes");
           const active = nav.querySelector("[data-mode=exemplos][aria-current=page]");
 
-          if (!modes || !active) {
+          const marker = modes?.querySelector(".st-mode-paint");
+
+          if (!modes || !active || !marker) {
             return false;
           }
 
           const rail = modes.getBoundingClientRect();
           const tab = active.getBoundingClientRect();
-          const highlight = getComputedStyle(modes, "::before");
-          const offset = new DOMMatrix(highlight.transform);
+          const clip = getComputedStyle(marker).clipPath;
+          const inset = clip.match(/^inset\(([^)]*?) round /)?.[1];
+
+          if (!inset) {
+            return false;
+          }
+
+          const [top, right = top, bottom = top, left = right] = inset
+            .split(" ")
+            .map(Number.parseFloat);
 
           return (
             nav.scrollWidth <= nav.clientWidth + 1 &&
             modes.scrollWidth <= modes.clientWidth + 1 &&
-            Math.abs(rail.left + offset.e - tab.left) < 0.5 &&
-            Math.abs(rail.top + offset.f - tab.top) < 0.5 &&
-            Math.abs(Number.parseFloat(highlight.width) - tab.width) < 0.5 &&
-            Math.abs(Number.parseFloat(highlight.height) - tab.height) < 0.5
+            Math.abs(rail.left + left - tab.left) < 0.5 &&
+            Math.abs(rail.top + top - tab.top) < 0.5 &&
+            Math.abs(rail.right - right - tab.right) < 0.5 &&
+            Math.abs(rail.bottom - bottom - tab.bottom) < 0.5
           );
         }),
       )
