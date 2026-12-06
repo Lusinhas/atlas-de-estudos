@@ -25,6 +25,21 @@ test("preserva a saída antes da resposta no roteador e na troca de documento", 
   expect(compareMotion(traces[0], traces[1])).toEqual([]);
 });
 
+test("compara a espera visível quando só um roteador consulta o servidor", () => {
+  const still = { times: [0, 100, 200], tracks: [] };
+  const cached = { ...still, departure: still };
+  expect(compareMotion(still, cached)).toEqual([]);
+
+  const bar = {
+    target: "div",
+    property: "scaleX",
+    duration: 200,
+    samples: [0, 0.5, 1],
+  };
+  const loading = { ...still, departure: { ...still, tracks: [bar] } };
+  expect(compareMotion(still, loading).join(" ")).toContain("scaleX");
+});
+
 async function fixture(page: Page, client: boolean) {
   const origin = "http://127.0.0.1:19049";
   const content = "<main>Destino</main>";

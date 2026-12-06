@@ -2,16 +2,38 @@ import type { MotionTrace, Track } from "./values";
 import { tolerance } from "./values";
 
 export function compareMotion(before: MotionTrace, after: MotionTrace): string[] {
+  if (Boolean(before.departure) !== Boolean(after.departure)) {
+    return comparePhase(continuous(before), continuous(after));
+  }
+
   const issues = comparePhase(before, after);
   if (before.departure && after.departure) {
     const departure = comparePhase(before.departure, after.departure);
     issues.push(...departure.map((issue) => `antes da resposta: ${issue}`));
-  } else if (before.departure || after.departure) {
-    const side = before.departure ? "referência" : "candidata";
-    issues.push(`somente a ${side} aguardou uma resposta de navegação`);
   }
 
   return issues;
+}
+
+function continuous(trace: MotionTrace): MotionTrace {
+  const departure = trace.departure;
+  if (!departure) {
+    return trace;
+  }
+
+  const boundary = departure.times[departure.times.length - 1];
+  const shifted = (times: number[]) => times.map((time) => time + boundary);
+  const times = [...new Set([...departure.times, ...shifted(trace.times)])];
+  const outgoing = departure.tracks.map((track) => ({
+    ...track,
+    at: track.at ?? departure.times,
+  }));
+  const incoming = trace.tracks.map((track) => ({
+    ...track,
+    at: shifted(track.at ?? trace.times),
+  }));
+
+  return { times, tracks: [...outgoing, ...incoming] };
 }
 
 function comparePhase(before: MotionTrace, after: MotionTrace) {
