@@ -1,7 +1,7 @@
 import { Database } from "bun:sqlite";
 import { join } from "node:path";
 
-import { root } from "@scripts/local/config";
+import { root } from "@scripts/workers";
 
 export async function database() {
   const db = new Database(":memory:");

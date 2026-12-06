@@ -1,9 +1,8 @@
 import { basename, dirname, join } from "node:path";
 
 import type { V4ModuleDefinition, V4WorkerOptions } from "miniflare";
-
-import { monitoring } from "../release/monitoring";
 import { configFor } from "./config";
+import { monitoring } from "./monitoring";
 
 async function modules(path: string, wasm: boolean) {
   const entries: V4ModuleDefinition[] = [{ path, type: "ESModule" }];

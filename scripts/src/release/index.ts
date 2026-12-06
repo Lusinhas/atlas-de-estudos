@@ -1,9 +1,8 @@
 import { unlink } from "node:fs/promises";
 
-import { sender } from "../identity";
-import { wrangler } from "./command";
-import { monitoring } from "./monitoring";
+import { monitoring, wrangler } from "../workers";
 import { target } from "./options";
+import { sender } from "./sender";
 
 type Operation = "plan" | "deploy" | "migrate-remote";
 

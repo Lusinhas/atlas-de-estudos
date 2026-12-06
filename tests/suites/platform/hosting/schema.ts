@@ -1,15 +1,15 @@
 import { readdir } from "node:fs/promises";
 import { join } from "node:path";
 
-import { root } from "@scripts/local/config";
-import type { Miniflare } from "@scripts/node_modules/miniflare";
+import { root } from "@scripts/workers";
+import type { Miniflare } from "miniflare";
 
 const directory = join(root, "services/backend/migrations");
 let files: ReturnType<typeof read> | undefined;
 
 async function read() {
   const [{ unstable_splitSqlQuery }, files] = await Promise.all([
-    import("@scripts/node_modules/wrangler"),
+    import("wrangler"),
     readdir(directory),
   ]);
   const names = files.filter((name) => name.endsWith(".sql")).sort();

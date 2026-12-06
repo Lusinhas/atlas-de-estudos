@@ -3,8 +3,8 @@ import { join } from "node:path";
 import type { Miniflare } from "miniflare";
 
 import { accounts } from "../bootstrap";
-import { wrangler } from "../release/command";
-import { configFor, location } from "./config";
+import { configFor } from "../workers";
+import { location } from "./config";
 
 type Database = Awaited<ReturnType<Miniflare["getD1Database"]>>;
 
@@ -44,18 +44,4 @@ export async function provision() {
   } finally {
     await host.dispose();
   }
-}
-
-export async function localDatabase(command: string[]) {
-  const { state } = location();
-  const { path } = await configFor("backend");
-  await wrangler([
-    "d1",
-    ...command,
-    "--config",
-    path,
-    "--local",
-    "--persist-to",
-    state,
-  ]);
 }

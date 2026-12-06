@@ -25,7 +25,7 @@ Navegador ── HTTPS ── Frontend ── binding API ── Backend Rust / 
 | Eventos do Worker e composição das rotas Axum | [Aplicação do backend](services/backend/src/application) |
 | HTTP, persistência e respostas de erro | [Transporte HTTP](services/backend/src/transport) e [infraestrutura do backend](services/backend/src/platform) |
 | Sessões editoriais, importação e sincronização | [Contas](services/backend/src/features/account), [editor](services/backend/src/features/editor), [arquivo](services/backend/src/features/archive) e [cofres](services/backend/src/features/vault) |
-| Desenvolvimento local e publicação dos Workers | [Comandos do Bun](scripts) |
+| Desenvolvimento local e publicação dos Workers | [Comandos do Bun](scripts/src) |
 
 Cada serviço tem seu manifesto e lockfile. No frontend, `application/` compõe a aplicação no Worker e no navegador, `features/` reúne os fluxos de estudo `ui/` reúne os componentes compartilhados e `styles/` organiza as folhas de estilo por responsabilidade. No backend, `application/` combina as rotas de cada domínio e conecta o Worker aos eventos de requisição e manutenção agendada. `features/` concentra as regras do produto, `transport/` trata requisições e respostas HTTP, `platform/` concentra persistência e criptografia e `migrations/` evolui o esquema persistido.
 
@@ -71,7 +71,7 @@ A API editorial verifica as sessões e a expiração no backend. O servidor arma
 
 A chave AES-GCM e a credencial de acesso ao cofre são derivadas no navegador a partir da frase de sincronização. O serviço persiste os registros cifrados e controla o acesso por cofre e aparelho. A interface oferece ao titular uma ação explícita para revelar a frase.
 
-A configuração de publicação fica em `scripts/release/`. O Worker do frontend recebe o tráfego público e usa o binding `API` para chegar ao backend. Use o runtime local de Workers para desenvolver ou testar os dois serviços.
+A configuração de publicação fica em `scripts/src/release/`. O Worker do frontend recebe o tráfego público e usa o binding `API` para chegar ao backend. Use o runtime local de Workers para desenvolver ou testar os dois serviços.
 
 - [Comandos e permissões de publicação e recuperação](docs/guides/operations.md)
 - [Verificação dos Workers locais](docs/guides/verification.md)

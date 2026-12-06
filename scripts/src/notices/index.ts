@@ -4,7 +4,7 @@ import { join, resolve } from "node:path";
 import { cargo, run } from "./cargo";
 import { report } from "./text";
 
-const target = resolve(import.meta.dir, "../../services/backend");
+const target = resolve(import.meta.dir, "../../../services/backend");
 const output = join(target, "build/notices");
 
 const [rust, sysroot] = await Promise.all([

@@ -1,4 +1,6 @@
-import { localDatabase, provision } from "./account";
+import { configFor, wrangler } from "../workers";
+import { provision } from "./account";
+import { location } from "./config";
 import { startLocal } from "./host";
 
 export { startLocal } from "./host";
@@ -11,7 +13,18 @@ export async function runLocal(command: "serve" | "admin" | "migrate", args: str
   }
 
   if (command === "migrate") {
-    return localDatabase(["migrations", "apply", "DB"]);
+    const { path } = await configFor("backend");
+    return wrangler([
+      "d1",
+      "migrations",
+      "apply",
+      "DB",
+      "--config",
+      path,
+      "--local",
+      "--persist-to",
+      location().state,
+    ]);
   }
 
   if (command === "admin") {

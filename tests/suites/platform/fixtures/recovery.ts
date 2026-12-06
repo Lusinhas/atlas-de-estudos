@@ -1,6 +1,6 @@
 import { createCipheriv, createHash, randomBytes } from "node:crypto";
 
-import type { Miniflare } from "@scripts/node_modules/miniflare";
+import type { Miniflare } from "miniflare";
 
 export async function recovery(host: Miniflare, email: string, key: string) {
   const db = await host.getD1Database("DB", "atlas-backend");

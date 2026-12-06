@@ -1,5 +1,5 @@
 export async function wrangler(args: string[]) {
-  const tool = new URL("../node_modules/wrangler/bin/wrangler.js", import.meta.url);
+  const tool = new URL("../../node_modules/wrangler/bin/wrangler.js", import.meta.url);
 
   const child = Bun.spawn([process.execPath, Bun.fileURLToPath(tool), ...args], {
     stdin: "inherit",

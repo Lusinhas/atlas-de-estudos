@@ -1,6 +1,6 @@
 import { createInterface } from "node:readline";
-import { localKey } from "@scripts/identity";
 import { startLocal } from "@scripts/local/host";
+import { localKey } from "@scripts/local/key";
 
 import { editor, question } from "~/platform/fixtures";
 import { recovery } from "~/platform/fixtures/recovery";

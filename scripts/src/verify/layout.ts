@@ -19,6 +19,17 @@ export function suiteDirectories(files: string[]) {
   return Array.from(siblings, (path) => `Mova ${path} para dentro de tests/suites/.`);
 }
 
+export function scriptDirectories(files: string[]) {
+  return files
+    .filter(
+      (path) =>
+        path.startsWith("scripts/") &&
+        !path.startsWith("scripts/src/") &&
+        /\.(?:[cm]?[jt]sx?|sh|rs|css|sql)$/.test(path),
+    )
+    .map((path) => `Mova ${path} para dentro de scripts/src/.`);
+}
+
 export function layout(
   path: string,
   issues: string[],

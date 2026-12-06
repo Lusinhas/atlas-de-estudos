@@ -41,7 +41,7 @@ O gerador usa as dependências instaladas nas versões registradas em `services/
 
 | Backend | O que consultar |
 | --- | --- |
-| [Gerador de avisos](../../scripts/notices/index.ts) | Como a compilação reúne os avisos do backend. |
+| [Gerador de avisos](../../scripts/src/notices/index.ts) | Como a compilação reúne os avisos do backend. |
 | [Proveniência do OpenAPI](api.md) | Gerador do contrato, revisão do metaesquema e licença da cópia de teste. |
 
 ## Ao publicar material de estudo

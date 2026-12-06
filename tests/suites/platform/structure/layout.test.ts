@@ -2,7 +2,7 @@ import { expect, test } from "bun:test";
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
-import { layout, suiteDirectories } from "@scripts/verify/layout";
+import { layout, scriptDirectories, suiteDirectories } from "@scripts/verify/layout";
 import { separation } from "@scripts/verify/spacing";
 
 function verify(paths: string[], needsIndex: boolean) {
@@ -37,6 +37,26 @@ test("a paridade e seus arquivos de referência pertencem à árvore de suítes"
   expect(
     suiteDirectories(["tests/parity/frame.ts", "tests/parity/captures/inicio.png"]),
   ).toEqual(["Mova tests/parity/ para dentro de tests/suites/."]);
+});
+
+test("as fontes operacionais ficam em scripts/src junto de seu domínio", () => {
+  expect(
+    scriptDirectories([
+      "scripts/package.json",
+      "scripts/bun.lock",
+      "scripts/src/index.ts",
+      "scripts/src/workers/config.ts",
+      "services/frontend/scripts/index.ts",
+    ]),
+  ).toEqual([]);
+  expect(
+    scriptDirectories([
+      "scripts/index.ts",
+      "scripts/local/config.ts",
+      "scripts/tool.mjs",
+      "scripts/serve.sh",
+    ]),
+  ).toHaveLength(4);
 });
 
 test("a dispensa de índice não permite misturar cenários e subdiretórios", () => {

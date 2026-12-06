@@ -1,5 +1,5 @@
 import { localOptions } from "@scripts/local/host";
-import { convertV4MiniflareOptions, Miniflare } from "@scripts/node_modules/miniflare";
+import { convertV4MiniflareOptions, Miniflare } from "miniflare";
 import { fixture } from "~/platform/hosting";
 import { type Certificate, listener } from "~/platform/tls";
 

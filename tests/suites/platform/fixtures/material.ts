@@ -1,4 +1,4 @@
-import type { Miniflare } from "@scripts/node_modules/miniflare";
+import type { Miniflare } from "miniflare";
 
 const figure = "medidas/escala.svg";
 const drawing =

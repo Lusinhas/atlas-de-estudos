@@ -6,8 +6,8 @@ import {
   Miniflare,
   type V4WorkerOptions,
   Response as WorkerResponse,
-} from "@scripts/node_modules/miniflare";
-import { unstable_splitSqlQuery } from "@scripts/node_modules/wrangler";
+} from "miniflare";
+import { unstable_splitSqlQuery } from "wrangler";
 import { seed, seedEditor } from "~/platform/fixtures/catalog";
 
 type Metadata = {

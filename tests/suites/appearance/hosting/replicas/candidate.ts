@@ -3,7 +3,7 @@ import {
   convertV4MiniflareOptions,
   Miniflare,
   Response as WorkerResponse,
-} from "@scripts/node_modules/miniflare";
+} from "miniflare";
 import { editor } from "~/platform/fixtures/catalog";
 import { fixture } from "~/platform/hosting";
 

@@ -1,7 +1,7 @@
 import { relative } from "node:path";
 
 import { currentSources, projectFiles } from "../origin/repository";
-import { layout, suiteDirectories } from "./layout";
+import { layout, scriptDirectories, suiteDirectories } from "./layout";
 import { inventory } from "./manual";
 import { separation } from "./spacing";
 
@@ -45,19 +45,8 @@ export async function verify(part?: string) {
     errors.push(...suiteDirectories(files));
     layout("tests/suites", errors, testIndex);
 
-    const groups = new Set<string>();
-
-    for (const path of files) {
-      const group = /^scripts\/[^/]+(?=\/)/.exec(path)?.[0];
-
-      if (group) {
-        groups.add(group);
-      }
-    }
-
-    for (const group of groups) {
-      layout(group, errors);
-    }
+    layout("scripts/src", errors);
+    errors.push(...scriptDirectories(files));
   }
 
   if (part !== "tree") {

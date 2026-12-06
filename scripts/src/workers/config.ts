@@ -1,17 +1,6 @@
 import { resolve } from "node:path";
 
-export const root = Bun.fileURLToPath(new URL("../../", import.meta.url));
-
-export function location() {
-  const state = resolve(root, Bun.env.STATE || ".atlas/state");
-  const port = Number(Bun.env.PORT ?? 8787);
-
-  if (!Number.isInteger(port) || port < 0 || port > 65535) {
-    throw new Error("PORT deve ser um inteiro de 0 a 65535.");
-  }
-
-  return { state, port };
-}
+export const root = Bun.fileURLToPath(new URL("../../../", import.meta.url));
 
 type StaticFiles = {
   directory: string;

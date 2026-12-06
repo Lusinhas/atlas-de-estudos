@@ -2,9 +2,9 @@ import { join } from "node:path";
 
 import { convertV4MiniflareOptions, Miniflare } from "miniflare";
 
-import { localKey } from "../identity";
+import { worker } from "../workers";
 import { location } from "./config";
-import { worker } from "./service";
+import { localKey } from "./key";
 
 export async function startLocal(site = location()) {
   const options = await localOptions(site);

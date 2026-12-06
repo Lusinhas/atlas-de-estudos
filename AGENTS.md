@@ -34,7 +34,7 @@
 
 - Execute o site e a API exclusivamente em Cloudflare Workers. Use D1 para os dados relacionais e R2 para os arquivos. O desenvolvimento local usa o runtime de Workers.
 - Publique a plataforma a partir da raiz com `make deploy`. O domínio público pertence ao Worker do frontend, que encaminha `/api/*` ao Worker do backend pelo binding de serviço `API`.
-- Use variáveis do ambiente para configurar os dois Workers. Centralize a configuração de publicação em `scripts/release/` e mantenha tokens e credenciais S3 fora de configurações geradas e bundles.
+- Use variáveis do ambiente para configurar os dois Workers. Centralize a configuração de publicação em `scripts/src/release/` e mantenha tokens e credenciais S3 fora de configurações geradas e bundles.
 - Mantenha Docker e servidores alternativos fora do projeto.
 - Antes de uma reconstrução integral, crie e verifique um backup recuperável. Quando a solicitação for começar do zero, remova a implementação anterior em uma operação antes de construir a nova.
 - Mantenha monitoramento e alertas opcionais. Nos eventos de erro, use categorias conhecidas e status. Preserve a privacidade dos termos de busca, da sessão editorial e dos dados do cofre.

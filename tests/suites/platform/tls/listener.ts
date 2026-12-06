@@ -1,4 +1,4 @@
-import { CoreHeaders } from "@scripts/node_modules/miniflare";
+import { CoreHeaders } from "miniflare";
 import type { Certificate } from "./certificate";
 
 export function listener(certificate: Certificate) {

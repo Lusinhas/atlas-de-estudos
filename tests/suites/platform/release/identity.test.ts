@@ -2,7 +2,8 @@ import { expect, test } from "bun:test";
 import { mkdtemp, readdir, rm, stat } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { localKey, sender } from "@scripts/identity";
+import { localKey } from "@scripts/local/key";
+import { sender } from "@scripts/release/sender";
 
 test("reutiliza a chave local sem arquivos provisórios em inicializações concorrentes", async () => {
   const folder = await mkdtemp(join(tmpdir(), "atlas-identity-"));

@@ -3,7 +3,7 @@ import { mkdtemp, readFile, rm, stat } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-import { root } from "@scripts/local/config";
+import { root } from "@scripts/workers";
 import { database } from "./database";
 
 const email = "d'angelo@example.invalid";
@@ -13,7 +13,7 @@ let path = "";
 let sql = "";
 
 async function plan() {
-  const child = Bun.spawn([process.execPath, "scripts/index.ts", "admin-plan"], {
+  const child = Bun.spawn([process.execPath, "scripts/src/index.ts", "admin-plan"], {
     cwd: root,
     env: {
       ...Bun.env,

@@ -1,10 +1,10 @@
 import { join } from "node:path";
-import { worker } from "@scripts/local/service";
+import { worker } from "@scripts/workers";
 import {
   convertV4MiniflareOptions,
   Miniflare,
   Response as WorkerResponse,
-} from "@scripts/node_modules/miniflare";
+} from "miniflare";
 import { fixture } from "~/platform/hosting";
 import { PublicCatalog } from "./catalog";
 

@@ -1,4 +1,4 @@
-import type { Miniflare } from "@scripts/node_modules/miniflare";
+import type { Miniflare } from "miniflare";
 import { material } from "./material";
 
 export const exam = "907f834e-7c3f-403e-9b11-3c3dcaefe810";

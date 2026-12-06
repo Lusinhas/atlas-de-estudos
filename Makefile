@@ -43,25 +43,25 @@ install-deny: ## Instalar a versão fixada do cargo-deny para as verificações 
 setup: install migrate ## Instalar as dependências e preparar o banco local.
 
 migrate: ## Aplicar as migrações ao D1 local.
-	$(BUN) scripts/index.ts migrate
+	$(BUN) scripts/src/index.ts migrate
 
 admin: ## Criar o administrador inicial e o editor do modo aberto no banco local.
-	$(BUN) scripts/index.ts admin
+	$(BUN) scripts/src/index.ts admin
 
 admin-plan: ## Preparar o SQL privado para o primeiro administrador de produção.
-	$(BUN) scripts/index.ts admin-plan
+	$(BUN) scripts/src/index.ts admin-plan
 
 serve: ## Iniciar os Workers usando a última compilação.
-	$(BUN) scripts/index.ts serve
+	$(BUN) scripts/src/index.ts serve
 
 dev: build migrate ## Compilar, preparar o banco e iniciar o site local.
-	$(BUN) scripts/index.ts serve
+	$(BUN) scripts/src/index.ts serve
 
 build: build-backend build-frontend ## Compilar o backend e o frontend.
 
 build-backend: ## Compilar a API Rust para WebAssembly.
 	$(CARGO_JOBSERVER)cd $(API) && worker-build --release --locked
-	$(BUN) scripts/notices/index.ts
+	$(BUN) scripts/src/notices/index.ts
 
 build-frontend: ## Compilar o site e preparar fontes e ilustrações.
 	$(BUN) run --bun --cwd $(WEB) build
@@ -72,16 +72,16 @@ art-frontend: ## Preparar as ilustrações de um frontend já compilado.
 check: check-tree check-space check-docs check-rust check-deny check-ts ## Verificar código, tipos e política de dependências.
 
 check-tree: ## Conferir a organização dos módulos e testes.
-	$(BUN) scripts/index.ts verify tree
+	$(BUN) scripts/src/index.ts verify tree
 
 check-docs: ## Conferir se o mapa descreve os arquivos do projeto.
-	$(BUN) scripts/index.ts verify docs
+	$(BUN) scripts/src/index.ts verify docs
 
 check-space: ## Conferir o espaçamento entre blocos de código.
-	$(BUN) scripts/index.ts verify space
+	$(BUN) scripts/src/index.ts verify space
 
 check-origin: ## Comparar as fontes com as revisões de referência.
-	$(BUN) scripts/index.ts origin $(REFERENCES)
+	$(BUN) scripts/src/index.ts origin $(REFERENCES)
 
 check-rust: ## Executar rustfmt e Clippy em código nativo e WebAssembly.
 	$(CARGO_JOBSERVER)cd $(API) && cargo fmt --check
@@ -93,7 +93,7 @@ check-deny: ## Conferir avisos, licenças, versões e origens das crates Rust.
 
 check-ts: ## Executar Biome e verificar os tipos com TypeScript.
 	cd $(WEB) && $(BUN) "$(LINT)" check --error-on-warnings .
-	cd tests && $(BUN) "$(LINT)" check --error-on-warnings . ../scripts
+	cd tests && $(BUN) "$(LINT)" check --error-on-warnings . ../scripts/src ../scripts/package.json
 	cd $(WEB) && $(BUN) ./node_modules/typescript/bin/tsc --noEmit
 	cd tests && $(BUN) ./node_modules/typescript/bin/tsc --noEmit
 
@@ -161,16 +161,16 @@ probe: ## Conferir uma aula e o caderno em um navegador temporário.
 	$(BUN) tests/suites/platform/probe/index.ts
 
 plan: ## Simular a publicação dos dois Workers.
-	$(BUN) scripts/index.ts plan
+	$(BUN) scripts/src/index.ts plan
 
 deploy: ## Publicar os dois Workers no ambiente configurado.
-	$(BUN) scripts/index.ts deploy
+	$(BUN) scripts/src/index.ts deploy
 
 migrate-remote: ## Aplicar as migrações ao D1 remoto configurado.
-	$(BUN) scripts/index.ts migrate-remote
+	$(BUN) scripts/src/index.ts migrate-remote
 
 alerts-plan: ## Exibir o plano local de monitoramento da conta Cloudflare.
-	$(BUN) scripts/index.ts alerts-plan
+	$(BUN) scripts/src/index.ts alerts-plan
 
 alerts: ## Cadastrar o destino de webhook no Cloudflare Alerts.
-	$(BUN) scripts/index.ts alerts
+	$(BUN) scripts/src/index.ts alerts

@@ -22,48 +22,50 @@ O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute
 ## Ferramentas em Bun
 
 - **scripts/**
-  - [index.ts](../../scripts/index.ts) — Encaminha cada comando do Make para execução local, verificação, comparação de fontes, publicação ou configuração de alertas.
   - [package.json](../../scripts/package.json) — Declara a versão do gerenciador e as dependências do runtime local e da publicação.
   - [bun.lock](../../scripts/bun.lock) — Registra as versões resolvidas do Wrangler, Miniflare e suas dependências para reproduzir o ambiente de automação.
-  - **alerts/**
-    - [index.ts](../../scripts/alerts/index.ts) — Distingue o plano local do cadastro real, reutiliza um destino compatível e interrompe a operação quando nome e endereço entram em conflito.
-    - [client.ts](../../scripts/alerts/client.ts) — Faz as chamadas autenticadas à API de destinos da Cloudflare e trata as respostas sem divulgar credenciais de webhook.
-    - [options.ts](../../scripts/alerts/options.ts) — Valida conta, Workers, nomes e destinos HTTPS usados pelos comandos de alertas.
-    - [plan.ts](../../scripts/alerts/plan.ts) — Produz consultas agregadas e instruções de configuração e recuperação para os monitores da instalação.
-  - **bootstrap/**
-    - [index.ts](../../scripts/bootstrap/index.ts) — Reúne a preparação local e a geração do plano de primeiro acesso.
-    - [account.ts](../../scripts/bootstrap/account.ts) — Valida o endereço, gera credenciais com Argon2id e define as inserções condicionais das contas.
-    - [identities.ts](../../scripts/bootstrap/identities.ts) — Prepara identificadores, senhas e parâmetros independentes das identidades administrativa e editorial.
-    - [plan.ts](../../scripts/bootstrap/plan.ts) — Grava o SQL condicionado em arquivo privado novo para aplicação manual no D1 de destino.
-  - **identity/**
-    - [index.ts](../../scripts/identity/index.ts) — Expõe a configuração de e-mail de produção e a chave de proteção usada pelo ambiente local.
-    - [key.ts](../../scripts/identity/key.ts) — Cria atomicamente uma chave aleatória no diretório de estado local e a reutiliza nas próximas execuções.
-    - [sender.ts](../../scripts/identity/sender.ts) — Valida o remetente configurado e restringe o binding de envio a esse endereço.
-  - **local/**
-    - [index.ts](../../scripts/local/index.ts) — Inicia os serviços ou despacha o provisionamento editorial e as migrações conforme o comando local solicitado.
-    - [account.ts](../../scripts/local/account.ts) — Aplica a criação inicial das identidades em um lote atômico no D1 local e conduz as migrações desse banco.
-    - [config.ts](../../scripts/local/config.ts) — Lê e valida os descritores dos Workers e resolve o diretório de persistência e a porta local.
-    - [host.ts](../../scripts/local/host.ts) — Conecta os dois Workers, o binding de serviço, os assets, D1 e R2 dentro do Miniflare.
-    - [service.ts](../../scripts/local/service.ts) — Localiza o bundle de cada Worker, inclui os módulos WebAssembly e prepara as opções usadas pelo runtime.
-  - **notices/**
-    - [index.ts](../../scripts/notices/index.ts) — Reúne o aviso de dependências, a licença do Atlas e os avisos da biblioteca padrão no artefato do backend.
-    - [cargo.ts](../../scripts/notices/cargo.ts) — Seleciona as dependências normais do grafo Cargo para WebAssembly e localiza seus manifestos fixados no lockfile.
-    - [text.ts](../../scripts/notices/text.ts) — Agrupa os textos de licença e os avisos idênticos sem remover suas atribuições a cada pacote.
-  - **origin/**
-    - [index.ts](../../scripts/origin/index.ts) — Conduz a conferência com revisões de referência e apresenta o número de coincidências.
-    - [compare.ts](../../scripts/origin/compare.ts) — Compara o conteúdo e as sequências de tokens para identificar arquivos ou trechos iguais entre revisões.
-    - [references.ts](../../scripts/origin/references.ts) — Indica as revisões de comparação e torna as fontes de referência disponíveis em clones rasos.
-    - [repository.ts](../../scripts/origin/repository.ts) — Lista os arquivos do projeto considerados pelo Git, lê as fontes atuais e recupera em lote o conteúdo das revisões históricas.
-  - **release/**
-    - [index.ts](../../scripts/release/index.ts) — Gera configurações temporárias específicas da instalação e chama o Wrangler para migrar, simular ou publicar os serviços na ordem correta.
-    - [command.ts](../../scripts/release/command.ts) — Executa o Wrangler instalado pelo projeto com Bun e propaga falhas de saída.
-    - [options.ts](../../scripts/release/options.ts) — Valida os identificadores do banco e do bucket, os dois nomes de Worker e a origem HTTPS.
-    - [monitoring.ts](../../scripts/release/monitoring.ts) — Traduz a escolha de monitoramento em um binding explícito e nas opções de privacidade do Workers Logs.
-  - **verify/**
-    - [index.ts](../../scripts/verify/index.ts) — Aplica os verificadores às árvores dos serviços, scripts, testes e documentação.
-    - [layout.ts](../../scripts/verify/layout.ts) — Confere profundidade, índices, nomes e diretórios de agrupamento. Detecta pastas versionáveis ao lado de suites/ na raiz dos testes.
-    - [manual.ts](../../scripts/verify/manual.ts) — Compara os caminhos versionáveis da suíte, dos serviços e das ferramentas com as folhas descritas nos mapas para agentes.
-    - [spacing.ts](../../scripts/verify/spacing.ts) — Encontra blocos de código e declarações que precisam do espaço previsto nas regras de legibilidade.
+  - **src/**
+    - [index.ts](../../scripts/src/index.ts) — Encaminha cada comando do Make para execução local, verificação, comparação de fontes, publicação ou configuração de alertas.
+    - **alerts/**
+      - [index.ts](../../scripts/src/alerts/index.ts) — Distingue o plano local do cadastro real, reutiliza um destino compatível e interrompe a operação quando nome e endereço entram em conflito.
+      - [client.ts](../../scripts/src/alerts/client.ts) — Faz as chamadas autenticadas à API de destinos da Cloudflare e trata as respostas sem divulgar credenciais de webhook.
+      - [options.ts](../../scripts/src/alerts/options.ts) — Valida conta, Workers, nomes e destinos HTTPS usados pelos comandos de alertas.
+      - [plan.ts](../../scripts/src/alerts/plan.ts) — Produz consultas agregadas e instruções de configuração e recuperação para os monitores da instalação.
+    - **bootstrap/**
+      - [index.ts](../../scripts/src/bootstrap/index.ts) — Reúne a preparação local e a geração do plano de primeiro acesso.
+      - [account.ts](../../scripts/src/bootstrap/account.ts) — Valida o endereço, gera credenciais com Argon2id e define as inserções condicionais das contas.
+      - [identities.ts](../../scripts/src/bootstrap/identities.ts) — Prepara identificadores, senhas e parâmetros independentes das identidades administrativa e editorial.
+      - [plan.ts](../../scripts/src/bootstrap/plan.ts) — Grava o SQL condicionado em arquivo privado novo para aplicação manual no D1 de destino.
+    - **local/**
+      - [index.ts](../../scripts/src/local/index.ts) — Inicia os serviços ou despacha o provisionamento editorial e as migrações conforme o comando local solicitado.
+      - [account.ts](../../scripts/src/local/account.ts) — Provisiona as contas iniciais na instalação D1 local.
+      - [config.ts](../../scripts/src/local/config.ts) — Obtém a porta e o diretório de estado da instalação local.
+      - [host.ts](../../scripts/src/local/host.ts) — Conecta os dois Workers, o binding de serviço, os assets, D1 e R2 dentro do Miniflare.
+      - [key.ts](../../scripts/src/local/key.ts) — Cria atomicamente uma chave aleatória no diretório de estado local e a reutiliza nas próximas execuções.
+    - **notices/**
+      - [index.ts](../../scripts/src/notices/index.ts) — Reúne o aviso de dependências, a licença do Atlas e os avisos da biblioteca padrão no artefato do backend.
+      - [cargo.ts](../../scripts/src/notices/cargo.ts) — Seleciona as dependências normais do grafo Cargo para WebAssembly e localiza seus manifestos fixados no lockfile.
+      - [text.ts](../../scripts/src/notices/text.ts) — Agrupa os textos de licença e os avisos idênticos sem remover suas atribuições a cada pacote.
+    - **origin/**
+      - [index.ts](../../scripts/src/origin/index.ts) — Conduz a conferência com revisões de referência e apresenta o número de coincidências.
+      - [compare.ts](../../scripts/src/origin/compare.ts) — Compara o conteúdo e as sequências de tokens para identificar arquivos ou trechos iguais entre revisões.
+      - [references.ts](../../scripts/src/origin/references.ts) — Indica as revisões de comparação e torna as fontes de referência disponíveis em clones rasos.
+      - [repository.ts](../../scripts/src/origin/repository.ts) — Lista os arquivos do projeto considerados pelo Git, lê as fontes atuais e recupera em lote o conteúdo das revisões históricas.
+    - **release/**
+      - [index.ts](../../scripts/src/release/index.ts) — Gera configurações temporárias específicas da instalação e chama o Wrangler para migrar, simular ou publicar os serviços na ordem correta.
+      - [options.ts](../../scripts/src/release/options.ts) — Valida os identificadores do banco e do bucket, os dois nomes de Worker e a origem HTTPS.
+      - [sender.ts](../../scripts/src/release/sender.ts) — Valida o remetente configurado e restringe o binding de envio a esse endereço.
+    - **verify/**
+      - [index.ts](../../scripts/src/verify/index.ts) — Aplica os verificadores às árvores dos serviços, scripts, testes e documentação.
+      - [layout.ts](../../scripts/src/verify/layout.ts) — Confere profundidade, índices, nomes e diretórios de agrupamento. Detecta pastas versionáveis ao lado de suites/ na raiz dos testes.
+      - [manual.ts](../../scripts/src/verify/manual.ts) — Compara os caminhos versionáveis da suíte, dos serviços e das ferramentas com as folhas descritas nos mapas para agentes.
+      - [spacing.ts](../../scripts/src/verify/spacing.ts) — Encontra blocos de código e declarações que precisam do espaço previsto nas regras de legibilidade.
+    - **workers/**
+      - [index.ts](../../scripts/src/workers/index.ts) — Expõe a configuração, o monitoramento e a execução do Wrangler compartilhados pelos comandos.
+      - [command.ts](../../scripts/src/workers/command.ts) — Executa o Wrangler instalado pelo projeto com Bun e propaga falhas de saída.
+      - [config.ts](../../scripts/src/workers/config.ts) — Localiza a raiz do repositório e lê os manifestos dos dois serviços.
+      - [monitoring.ts](../../scripts/src/workers/monitoring.ts) — Traduz a escolha de monitoramento em um binding explícito e nas opções de privacidade do Workers Logs.
+      - [service.ts](../../scripts/src/workers/service.ts) — Localiza o bundle de cada Worker, inclui os módulos WebAssembly e prepara as opções usadas pelo runtime.
 
 - [Mapa para agentes](README.md)
 - [Comandos de verificação](../guides/verification.md)

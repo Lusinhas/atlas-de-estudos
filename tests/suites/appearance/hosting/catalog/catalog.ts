@@ -1,4 +1,4 @@
-import { Response as WorkerResponse } from "@scripts/node_modules/miniflare";
+import { Response as WorkerResponse } from "miniflare";
 import {
   PublicFiles,
   production,
