@@ -30,6 +30,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
     - **exams/**
       - [archive.spec.ts](../../tests/suites/features/exams/archive.spec.ts) — Alterna zero, uma e oito bancas no D1, confere a navegação por instituição e por simulados e exercita filtros de ano e busca.
+      - [booklet.spec.ts](../../tests/suites/features/exams/booklet.spec.ts) — Confere no Worker a sequência de questões distribuídas entre um caderno e seu complemento.
       - [selection.spec.ts](../../tests/suites/features/exams/selection.spec.ts) — Combina instituições e verifica resultados, histórico e animação com e sem preferência por movimento reduzido e envio sem JavaScript.
       - [layout.ts](../../tests/suites/features/exams/layout.ts) — Mede o painel de instituições no Chromium e verifica se todos os nomes e controles couberam nas linhas disponíveis.
       - **snapshots/**
