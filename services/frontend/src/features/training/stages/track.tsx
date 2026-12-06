@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 import type { Course } from "~/features/study/course";
 import { Banner, Link, Trail } from "~/features/study/layout";
-import { descriptions } from "~/features/training/directory/copy";
+import { introductions } from "~/features/training/directory/copy";
 import { Icon } from "~/ui/elements";
 import { groupedActivities } from "./activity";
 import type { Stage } from "./outline";
@@ -18,6 +18,11 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
     stages.find((s) => s.slug === url.searchParams.get("etapa")) ?? stages[0];
   const sections = useMemo(() => groupedActivities(stage?.items), [stage]);
   const { done, error, toggle } = useCourseProgress(stages, url.pathname);
+  const description = track.description?.trim();
+  const introduction =
+    description && description !== `Etapas de ${track.title}.`
+      ? description
+      : (introductions[track.slug] ?? description ?? "");
 
   return (
     <>
@@ -30,13 +35,9 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
       <Banner
         title={track.title}
         image={`/art/tracks/${track.slug}.webp`}
-        description={
-          track.slug === "matematica"
-            ? "Comece por frações e proporções. Use essas relações para modelar o crescimento de uma quantidade e calcular probabilidades."
-            : (descriptions[track.slug] ?? track.description ?? "")
-        }
+        description={introduction}
       />
-      <section className="st-progress st-box">
+      <section className="st-progress st-box" aria-label="Progresso e etapas">
         <div>
           <strong>Seu progresso</strong>
           <small>
@@ -68,31 +69,38 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
         </label>
       </section>
       {error && <p role="status">{error}</p>}
+      {!stage && <p>As atividades deste treino ainda não foram publicadas.</p>}
       {stage && (
-        <section className="st-activities">
+        <section className="st-activities" aria-labelledby="training-stage">
           <header>
-            <h2>{stage.title}</h2>
+            <h2 id="training-stage">{stage.title}</h2>
             <small>
-              <b>{stage.items?.length}</b> atividades
+              <b>{stage.items?.length ?? 0}</b>{" "}
+              {stage.items?.length === 1 ? "atividade" : "atividades"}
             </small>
           </header>
-          {sections.map(([title, items]) => (
-            <section key={title}>
-              <h3>{title}</h3>
-              <ol className="st-box">
+          {sections.map(([title, items], index) => (
+            <section key={title} aria-labelledby={`training-activities-${index + 1}`}>
+              <h3 id={`training-activities-${index + 1}`}>{title}</h3>
+              <ol className="st-box" start={items[0]?.number}>
                 {items.map(({ item, number, destination }) => {
                   const complete = done.has(item.id);
 
                   return (
                     <li
                       key={item.id}
+                      value={number}
                       className={item.question ? "st-question-row" : undefined}
+                      data-essay={!!item.essay || undefined}
+                      data-done={complete || undefined}
                     >
                       <div
                         className="st-activity-name"
                         data-lesson={item.lesson ? true : undefined}
                       >
-                        <b className="st-number">{number}</b>
+                        <b className="st-number" aria-hidden="true">
+                          {number}
+                        </b>
                         {item.lesson ? (
                           <a
                             className="st-lesson-title"
@@ -104,13 +112,17 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
                         ) : (
                           <div>
                             <strong>{destination.title}</strong>
-                            <small>{destination.detail}</small>
+                            {destination.note && <small>{destination.note}</small>}
+                            {destination.detail && <small>{destination.detail}</small>}
                           </div>
                         )}
                         {destination.minutes !== undefined && (
                           <time dateTime={`PT${destination.minutes}M`}>
                             {destination.minutes} min<span> de leitura</span>
                           </time>
+                        )}
+                        {item.lesson && destination.note && (
+                          <p className="st-activity-note">{destination.note}</p>
                         )}
                       </div>
                       <div className="st-activity-actions">

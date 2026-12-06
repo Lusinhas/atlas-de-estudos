@@ -28,25 +28,24 @@
 .st-trail {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8.8px;
   margin: 6.4px 0 20.8px;
   font-size: 13.76px;
   line-height: normal;
-  color: #47577a;
+  color: var(--sub, #47577a);
 }
 .st-trail a {
   color: #152d90;
   font-weight: 650;
+  border-radius: 4px;
 }
-.st-trail > :not(:first-child)::before {
-  content: "/";
-  margin-right: 8.8px;
-  font-weight: 400;
-  color: #53698a;
+.st-trail a:is(:hover, :focus-visible) {
+  background: #dce9fd;
 }
 .st-banner {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 27.5%;
+  grid-template-columns: minmax(0, 1fr) minmax(180px, 0.38fr);
   min-height: 216px;
   background: var(--banner);
   border: 2px solid var(--banner-edge);
@@ -77,17 +76,20 @@
   margin-top: 16px;
 }
 .st-banner figure {
-  align-content: center;
-  padding: 0 16px;
+  display: grid;
+  place-items: center;
+  min-height: 130px;
   border-left: 2px solid var(--banner-edge);
   background-color: var(--banner-art);
-  background-image: radial-gradient(#80afe9 1px, transparent 1px);
+  background-image: radial-gradient(#80afe9 1.5px, transparent 1.5px);
   background-size: 12px 12px;
 }
 .st-banner img {
   display: block;
-  width: 100%;
-  height: 212px;
+  width: 90%;
+  height: 100%;
+  max-height: 212px;
+  padding: 10px;
   object-fit: contain;
 }
 .st-section,
@@ -143,9 +145,11 @@
   .st-banner figure {
     border-left: 0;
     border-top: 2px solid var(--banner-edge);
-    padding: 2px 0;
+    min-height: 0;
+    height: 112px;
   }
   .st-banner img {
+    width: 100%;
     height: 106px;
   }
   .st-section,
@@ -154,7 +158,4 @@
   .st-activities {
     margin-top: 21.6px;
   }
-}
-.st-banner img {
-  padding: 10px;
 }

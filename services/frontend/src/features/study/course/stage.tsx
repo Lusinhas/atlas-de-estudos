@@ -1,8 +1,7 @@
-import { Clock } from "lucide-react";
 import type { Lesson } from "~/features/reading/publication";
 import { Link } from "~/features/study/layout";
 import { lessonLink } from "~/features/study/routing";
-import { Icon } from "~/ui/elements";
+import { DrawIcon } from "~/ui/elements/symbols";
 
 interface Props {
   title: string;
@@ -10,29 +9,46 @@ interface Props {
   slug: string;
   course: string;
   open?: boolean;
+  number?: number;
   train?: string;
 }
 
-export function Directory({ title, lessons, slug, course, open, train }: Props) {
-  const base = lessons.length > 0 && lessons.every((l) => l.kind === "base");
+export function Directory({
+  title,
+  lessons,
+  slug,
+  course,
+  open,
+  train,
+  number,
+}: Props) {
+  const base = lessons.length > 0 && lessons.every((lesson) => lesson.kind === "base");
+  const label = lessons.length === 1 ? "aula" : "aulas";
+  const variant = base ? `${label} base` : label;
+  const quantity = lessons.length.toLocaleString("pt-BR");
+  const name = number ? `Etapa ${number}. ${title}. ${quantity} ${variant}` : undefined;
+
   return (
     <details
       className="st-directory"
       open={open}
       id={`etapa-${slug}`}
-      name={train ? "course-stages" : "course-units"}
+      data-unit={number === undefined || undefined}
     >
-      <summary>
+      <summary aria-label={name}>
         <span className="st-book" aria-hidden="true">
-          <Icon name="lesson" size={18} />
+          <DrawIcon
+            stroke="M3 5.5c3-1.4 6.3-.9 9 1.2 2.7-2.1 6-2.6 9-1.2v13c-3-1.4-6.3-.9-9 1.2-2.7-2.1-6-2.6-9-1.2Z M12 7v12"
+            size={18}
+            weight={1.65}
+          />
         </span>
         <strong>{title}</strong>
         <small>
-          <b>{lessons.length}</b> {lessons.length === 1 ? "aula" : "aulas"}
-          {base ? " base" : ""}
+          <b>{quantity}</b> {variant}
         </small>
         <span className="st-fold">
-          <Icon name="down" size={16} />
+          <DrawIcon stroke="m6 9 6 6 6-6" size={16} weight={1.65} />
         </span>
       </summary>
       <ol aria-label={train ? "Aulas da sequência" : "Aulas da unidade"}>
@@ -44,12 +60,12 @@ export function Directory({ title, lessons, slug, course, open, train }: Props) 
               </b>
               <strong>{lesson.title}</strong>
               <small className="st-time">
-                <Clock size={14} strokeWidth={1.5} aria-hidden="true" />
+                <ReadingIcon kind="clock" />
                 {lesson.readingMinutes} min
               </small>
               <span className="st-open">
                 <span>Ler aula</span>
-                <Icon name="arrow" size={15} />
+                <ReadingIcon kind="arrow" />
               </span>
             </a>
           </li>
@@ -58,12 +74,39 @@ export function Directory({ title, lessons, slug, course, open, train }: Props) 
       {train && (
         <footer>
           <Link href={`/treinos/${train}?etapa=${slug}`}>
-            <Icon name="track" size={17} />
+            <DrawIcon
+              stroke="M5 7h13a3 3 0 0 1 0 6H6a3 3 0 0 0 0 6h11 M4 5l-2 2 2 2 M17 16l3 3-3 3"
+              size={17}
+              weight={1.65}
+            />
             Abrir treino da etapa
-            <Icon name="arrow" size={15} />
+            <DrawIcon stroke="M4 12h15 m-6-6 6 6-6 6" size={15} weight={1.65} />
           </Link>
         </footer>
       )}
     </details>
+  );
+}
+
+function ReadingIcon({ kind }: { kind: "clock" | "arrow" }) {
+  const size = kind === "clock" ? 14 : 15;
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      stroke="currentColor"
+      strokeWidth="1.65"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      fill="none"
+      aria-hidden="true"
+    >
+      {kind === "clock" ? (
+        <path d="M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0ZM12 6v6l4 2" />
+      ) : (
+        <path d="M4 12H19M13 6l6 6-6 6" />
+      )}
+    </svg>
   );
 }

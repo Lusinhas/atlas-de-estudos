@@ -4,21 +4,29 @@ import { type Collection, kinds } from "~/features/study/course";
 import { Section } from "~/features/study/layout";
 import { lessonLink, updated } from "~/features/study/routing";
 import { pageWindow } from "~/ui/catalog/pagination";
-import { Icon } from "~/ui/elements";
+import { DrawIcon } from "~/ui/elements/symbols";
 
 export function Listing({ lesson, strategy }: { lesson: Lesson; strategy?: boolean }) {
+  const details = [
+    strategy ? "" : lesson.course?.title,
+    kinds[lesson.kind ?? "base"],
+    `${lesson.readingMinutes} min`,
+  ].filter(Boolean);
+
   return (
-    <a className="st-listing st-box" href={lessonLink(lesson)}>
+    <a className="st-listing st-catalog-row st-box" href={lessonLink(lesson)}>
       <div>
         <small>
-          <b>{kinds[lesson.kind ?? "base"]}</b>
-          <span>·</span> {lesson.readingMinutes} min
+          {details.map((detail) => (
+            <span key={detail}>{detail}</span>
+          ))}
         </small>
         <h3>{lesson.title}</h3>
         {lesson.subtitle && <p>{lesson.subtitle}</p>}
       </div>
       <span className="st-btn">
-        Ler {strategy ? "estratégia" : "aula"} <Icon name="arrow" size={16} />
+        {strategy ? "Ler estratégia" : "Ler aula"}
+        <DrawIcon stroke="M4 12h15 m-6-6 6 6-6 6" size={16} weight={1.65} />
       </span>
     </a>
   );
@@ -28,11 +36,18 @@ export function Results({ url, data }: { url: URL; data: Collection }) {
   const pages = Math.ceil(data.total / data.pageSize);
 
   return (
-    <Section title={`${data.total} aulas`}>
-      {data.items.map((lesson) => (
-        <Listing key={lesson.id} lesson={lesson} />
-      ))}
-      {!data.items.length && <p>Nenhuma aula nesta página.</p>}
+    <Section title={`${data.total} ${data.total === 1 ? "aula" : "aulas"}`}>
+      {data.items.length ? (
+        <ul className="st-catalog-list" aria-label="Aulas disponíveis">
+          {data.items.map((lesson) => (
+            <li key={lesson.id}>
+              <Listing lesson={lesson} />
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p>Nenhuma aula encontrada. Experimente outro tema.</p>
+      )}
       {pages > 1 && (
         <nav className="st-actions" aria-label="Paginação">
           {pageNumbers(data.page, pages).map((page, index, visible) => (

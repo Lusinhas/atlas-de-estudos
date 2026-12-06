@@ -18,5 +18,5 @@ export interface Activity {
     number: number;
     exam: { year: number; institution: { shortName: string } };
   };
-  essay?: Topic;
+  essay?: Topic & { year?: number };
 }

@@ -4,13 +4,8 @@
   background: white;
   border-radius: 14px;
   box-shadow: 0 2px 0 #c5d4e9;
-  overflow: hidden;
+  overflow: clip;
   margin-bottom: 14.4px;
-}
-.st-module summary {
-  display: flex;
-  align-items: center;
-  gap: 9px;
 }
 .st-directory summary {
   display: grid;
@@ -19,7 +14,8 @@
   gap: 8.8px;
   padding: 12.8px 20px;
   min-height: 60px;
-  color: #183a76;
+  background: #fff;
+  color: #213c68;
 }
 .st-directory summary strong {
   font:
@@ -28,55 +24,46 @@
   letter-spacing: -0.018em;
 }
 .st-directory summary small {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3em;
   margin-left: auto;
   padding: 2.56px 7.68px;
   font:
     400 12.64px / 1.3 Inter,
     sans-serif;
-  color: #426084;
-  background: #eef4fb;
-  border: 1px solid #c4d6ee;
+  color: #486381;
+  background: #f1f6fc;
+  border: 1px solid #cedeef;
   border-radius: 6px;
   white-space: nowrap;
 }
 .st-study summary::-webkit-details-marker {
   display: none;
 }
-.st-module summary::after {
-  content: "";
-  width: 6px;
-  height: 6px;
-  border: solid #406394;
-  border-width: 0 1px 1px 0;
-  transform: rotate(45deg);
-  margin: 0 5px;
-  flex: none;
-}
-.st-module summary::after {
-  margin-left: auto;
-}
-.st-module[open] summary::after {
-  transform: rotate(225deg);
-}
 .st-directory[open] summary {
   background: var(--faint);
+}
+.st-directory > summary:is(:active, [data-press]) {
+  background: #dce9fc;
+  color: #183a76;
 }
 .st-directory .st-fold {
   display: grid;
   color: #49688f;
 }
-.st-directory[open] .st-fold {
-  transform: rotate(180deg);
-}
 .st-directory summary svg {
   stroke-width: 1.65;
+}
+.st-directory[open] .st-fold svg {
+  transform: rotate(180deg);
 }
 .st-directory ol {
   padding: 3.2px 16px;
   list-style: none;
 }
 .st-directory li + li {
-  border-top: 1px solid #dbe5f3;
+  border-top: 1px solid #e0e7f0;
 }
 .st-directory li a {
   display: grid;
@@ -86,14 +73,16 @@
   color: #213b63;
   min-height: 52px;
   padding: 11.2px 6.4px;
-}
-.st-directory li a:hover {
-  background: #eff5ff;
+  border-radius: 8px;
 }
 .st-directory .st-number {
   justify-self: center;
-  color: #395879;
-  border-color: #a0b4cb;
+  color: var(--number-ink, #395879);
+  border-color: var(--number-border, #a0b4cb);
+  font-size: 12.48px;
+  line-height: 1;
+  font-weight: 640;
+  font-variant-numeric: tabular-nums;
   box-shadow: 0 1px #dce6f0;
 }
 .st-directory .st-time {
@@ -111,16 +100,19 @@
   align-items: center;
   gap: 5.6px;
   padding: 3.52px 7.2px;
-  border: 1px solid transparent;
-  color: #345698;
+  border: 1px solid var(--cue-border, transparent);
+  border-radius: 6px;
+  background-color: var(--cue-fill, transparent);
+  color: var(--cue-ink, #345698);
+  box-shadow: 0 var(--cue-depth, 2px) 0 var(--cue-edge, transparent);
   font:
     630 13.44px / 1.4 Inter,
     sans-serif;
 }
 .st-directory footer {
   background: var(--panel);
-  border-top: 1px solid #cfdeef;
-  padding: 10.2px 20px 12.2px;
+  border-top: 1px solid #d5dfed;
+  padding: 10.2px clamp(12px, 1.6vw, 20px) 12.2px;
 }
 @media (max-width: 720px) {
   .st-directory summary {
@@ -138,7 +130,7 @@
     padding: 3.2px 8.8px;
   }
   .st-directory li a {
-    grid-template-columns: 22px minmax(0, 1fr) auto;
+    grid-template-columns: 1.38rem minmax(0, 1fr) auto;
     gap: 3.2px 6.4px;
     padding: 11.2px 0;
   }
@@ -155,15 +147,12 @@
     clip-path: inset(50%);
     white-space: nowrap;
   }
-  .st-directory footer {
-    padding: 10.2px 12px 12.2px;
-  }
 }
 .st-directory li strong {
   flex: 1;
   font-weight: 650;
   line-height: 1.4;
-  color: #213b63;
+  color: var(--lesson-title, #213b63);
 }
 .st-directory[open] {
   border-color: #94abd0;
@@ -176,31 +165,32 @@
   border-color: #bed0e8;
   border-radius: 9px;
 }
-.st-directory summary small {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.2em;
-  color: #486381;
+.st-directory[open] > summary small {
   background: #e0ecfb;
   border-color: #a7bfdc;
+}
+@media (max-width: 520px) {
+  .st-directory summary small {
+    gap: 0.2em;
+  }
 }
 .st-directory summary b {
   color: #244679;
   font-weight: 730;
   font-variant-numeric: tabular-nums;
 }
-.st-directory[name="course-units"] {
+.st-directory[data-unit] {
   margin-bottom: 12.8px;
 }
-.st-directory[name="course-units"] summary {
+.st-directory[data-unit] summary {
   padding-block: 11.2px;
   gap: 10.4px;
 }
-.st-directory[name="course-units"] summary strong {
+.st-directory[data-unit] summary strong {
   font:
-    660 clamp(16px, 1.23vw, 17.6px) / 1.4 Inter,
+    660 clamp(16px, 1.4vw, 17.6px) / 1.4 Inter,
     sans-serif;
-  letter-spacing: normal;
+  letter-spacing: -0.012em;
 }
 .st-directory[open] ol {
   border-top: 1px solid #d3dfef;
@@ -215,4 +205,58 @@
 }
 .st-directory:last-child {
   margin-bottom: 0;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .st-directory li a:hover {
+    --lesson-title: #254da2;
+    --number-ink: #284d82;
+    --number-border: #7590b1;
+    --cue-fill: #eff5ff;
+    --cue-border: #cbdaf0;
+    --cue-edge: #bed0ea;
+    --cue-depth: 3px;
+    --cue-lift: -1px;
+    --cue-arrow: 2px;
+  }
+}
+.st-directory li a:focus-visible {
+  --lesson-title: #254da2;
+  --number-ink: #284d82;
+  --number-border: #5778a8;
+  --cue-fill: #eff5ff;
+  --cue-lift: -1px;
+  --cue-arrow: 2px;
+  outline: none;
+}
+.st-directory a:focus-visible strong {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+.st-directory a:focus-visible .st-open {
+  outline: 2px solid #3158a3;
+  outline-offset: 2px;
+}
+.st-directory li a:active {
+  --cue-ink: #193e84;
+  --cue-fill: #dce9fc;
+  --cue-border: #99b2d8;
+  --cue-edge: #9db7dd;
+  --cue-depth: 1px;
+  --cue-lift: 1px;
+  --cue-arrow: 3px;
+  --cue-duration: 45ms;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .st-open {
+    --cue-motion: cubic-bezier(0.2, 0.75, 0.2, 1);
+    translate: 0 var(--cue-lift, 0px);
+    transition-property: translate, box-shadow, background-color, border-color, color;
+    transition-duration: var(--cue-duration, 135ms);
+    transition-timing-function: var(--cue-motion), var(--cue-motion), ease, ease, ease;
+  }
+  .st-open svg {
+    translate: var(--cue-arrow, 0px) 0;
+    transition: translate 135ms var(--cue-motion);
+  }
 }

@@ -56,7 +56,7 @@
     right: clamp(12px, anchor(right), var(--st-contents-limit));
     position-try-fallbacks: flip-block;
   }
-  @container reader-column (max-width: 664px) {
+  @container reader-column (max-width: 768px) {
     .st-contents {
       right: auto;
       left: clamp(12px, anchor(left), var(--st-contents-limit));
@@ -90,15 +90,15 @@
 }
 .st-contents small {
   color: #526b91;
-  font:
-    600 12px / 1 Inter,
-    sans-serif;
+  font-size: 12px;
+  line-height: 1;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 .st-study .st-contents li a:is(:hover, :focus-visible) {
   background: #eaf1fc;
 }
-@container reader-column (max-width: 664px) {
+@container reader-column (max-width: 768px) {
   .st-tabs > .st-options {
     flex-basis: 100%;
     padding-top: 8px;

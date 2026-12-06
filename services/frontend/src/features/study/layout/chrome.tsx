@@ -1,17 +1,14 @@
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 
 export function Trail({ items }: { items: [string, string?][] }) {
   return (
     <nav aria-label="Caminho da página" className="st-trail">
-      {items.map(([text, href]) =>
-        href ? (
-          <a key={text} href={href}>
-            {text}
-          </a>
-        ) : (
-          <span key={text}>{text}</span>
-        ),
-      )}
+      {items.map(([text, href], index) => (
+        <Fragment key={href ?? text}>
+          {index > 0 && <span aria-hidden="true">/</span>}
+          {href ? <a href={href}>{text}</a> : <span>{text}</span>}
+        </Fragment>
+      ))}
     </nav>
   );
 }

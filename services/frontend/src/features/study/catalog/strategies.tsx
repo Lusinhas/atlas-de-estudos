@@ -1,5 +1,6 @@
 import { type Collection, groups } from "~/features/study/course";
 import { Banner, Section, Trail } from "~/features/study/layout";
+import { DrawIcon } from "~/ui/elements/symbols";
 import { Listing } from "./results";
 
 export function Strategies({ data }: { data: Collection }) {
@@ -16,21 +17,23 @@ export function Strategies({ data }: { data: Collection }) {
         image="/art/sections/strategy.png"
         description="Aprenda a interpretar comandos, comparar alternativas e revisar suas respostas antes de entregar a prova."
       />
-      <Section title={`${data.total} estratégias`}>
+      <Section
+        title={`${data.total} ${data.total === 1 ? "estratégia" : "estratégias"}`}
+      >
         {groups(data.items, (l) => l.module?.title ?? "Estratégias").map(
           ([title, list], i) => (
-            <details
-              key={title}
-              className="st-module"
-              open={i === 0}
-              name="strategy-modules"
-            >
-              <summary>{title}</summary>
-              <div>
+            <details key={title} className="st-module" open={i === 0}>
+              <summary>
+                {title}
+                <DrawIcon stroke="m6 9 6 6 6-6" size={16} weight={1.65} />
+              </summary>
+              <ul className="st-catalog-list" aria-label="Estratégias disponíveis">
                 {list.map((lesson) => (
-                  <Listing key={lesson.id} lesson={lesson} strategy />
+                  <li key={lesson.id}>
+                    <Listing lesson={lesson} strategy />
+                  </li>
                 ))}
-              </div>
+              </ul>
             </details>
           ),
         )}

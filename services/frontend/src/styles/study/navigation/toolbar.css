@@ -1,8 +1,8 @@
 .st-tabs {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  gap: 8px;
+  gap: 7.2px 13.6px;
   padding: 8.8px;
   min-height: 55px;
   background: #f9fbff;
@@ -42,41 +42,36 @@
 .st-modes {
   position: relative;
   isolation: isolate;
+  justify-self: start;
   min-width: 0;
 }
-@media (max-width: 1010px) {
+@container reader-column (max-width: 768px) {
   .st-tabs {
-    flex-wrap: wrap;
-    justify-content: center;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
   }
-  .st-tabs > .st-modes {
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  .st-modes [data-mode] {
-    min-width: 0;
-    text-align: center;
-    white-space: normal;
-  }
-}
-@media (max-width: 840px) {
   .st-tabs > .st-modes {
     display: grid;
-    flex-basis: 100%;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(max-content, 1fr));
+    justify-self: stretch;
   }
 }
-@media (max-width: 720px) {
-  .st-tabs {
-    flex-direction: column;
-    align-items: stretch;
-  }
-  .st-tabs > div {
-    flex-wrap: wrap;
+@container reader-column (max-width: 528px) {
+  .st-tabs > .st-modes {
+    grid-template-columns: repeat(2, minmax(max-content, 1fr));
   }
   .st-modes [data-mode] {
-    padding: 8px 4px;
+    padding-inline: 4px;
     font-size: 13.76px;
+    text-align: center;
+  }
+}
+@container reader-column (max-width: 270px) {
+  .st-tabs > .st-modes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .st-modes [data-mode] {
+    white-space: normal;
   }
 }
 .st-modes [data-mode="rapida"] {
@@ -84,4 +79,5 @@
 }
 .st-modes [data-mode="rapida"] svg {
   flex: none;
+  stroke-width: 1.65;
 }

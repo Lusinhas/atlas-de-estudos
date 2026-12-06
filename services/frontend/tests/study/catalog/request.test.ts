@@ -60,7 +60,7 @@ describe("pesquisa no catálogo", () => {
     expect(legacy).toContain(
       '<option value="exam" selected="">Problemas de prova</option>',
     );
-    expect(legacy).toContain("Nenhuma aula nesta página.");
+    expect(legacy).toContain("Nenhuma aula encontrada. Experimente outro tema.");
     expect(render(address("/aulas?formato=&tipos=exam"))).toContain(
       "Cursos por disciplina",
     );

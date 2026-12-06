@@ -1,6 +1,5 @@
 import { areas, type Collection, kinds } from "~/features/study/course";
 import { clearState } from "~/ui/catalog/query";
-import { Icon } from "~/ui/elements";
 
 export function Filter({
   params,
@@ -22,7 +21,7 @@ export function Filter({
         <input
           type="search"
           name="busca"
-          placeholder="Termo ou título da aula"
+          placeholder="Tema ou título da aula"
           defaultValue={params.get("busca") ?? ""}
         />
       </label>
@@ -38,7 +37,19 @@ export function Filter({
                 </option>
               ))}
             </select>
-            <Icon name="down" size={16} />
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              aria-hidden="true"
+              fill="none"
+              stroke="#384e79"
+              strokeWidth={1.65}
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="m4 6 4 4 4-4" />
+            </svg>
           </span>
         </label>
       ))}

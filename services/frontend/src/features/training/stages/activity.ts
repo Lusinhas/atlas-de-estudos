@@ -14,10 +14,11 @@ export function groupedActivities(items: Activity[] = []) {
 
 function target(item: Activity) {
   if (item.lesson) {
-    const exercise = !!item.note;
+    const exercise = item.note?.trim() === "Exercício do Atlas";
     return {
       title: item.lesson.title,
-      minutes: exercise ? undefined : item.lesson.readingMinutes,
+      minutes: exercise ? undefined : item.lesson.readingMinutes || undefined,
+      note: exercise ? undefined : item.note?.trim(),
       label: exercise ? "Praticar" : "Ler aula",
       group: exercise ? "Exercícios do Atlas" : "Aulas",
       href: lessonLink(item.lesson) + (exercise ? "?modo=exercicios" : ""),
@@ -37,9 +38,10 @@ function target(item: Activity) {
 
   return {
     title: item.essay?.title ?? item.note ?? "Proposta de redação",
-    detail: "Proposta de redação",
+    detail: item.essay?.year?.toString(),
+    note: item.note?.trim(),
     group: "Redações",
-    label: "Escrever",
+    label: "Abrir proposta",
     href: `/redacoes/${item.essay?.id}`,
   };
 }

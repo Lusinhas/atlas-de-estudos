@@ -31,8 +31,7 @@
   cursor: pointer;
   text-align: center;
 }
-.st-study .st-primary,
-.st-banner .st-btn {
+.st-study .st-primary {
   background: #2947c9;
   border: 2px solid #192d72;
   color: white;
@@ -41,7 +40,13 @@
   border-radius: 10px;
   padding: 9px 17px;
 }
-.st-banner .st-btn {
+.st-study .st-banner .st-btn {
+  background: #2648cc;
+  border: 2px solid #192d76;
+  border-radius: 11px;
+  box-shadow: 0 4px #192d76;
+  color: white;
+  padding: 0.62rem 1.1rem;
   font-size: 16px;
   line-height: 1.2;
   min-height: 43px;
@@ -52,6 +57,37 @@
 .st-study .st-btn:active {
   transform: translateY(2px);
   box-shadow: none;
+}
+.st-study a[data-relief] {
+  --card-lift: 0px;
+  box-shadow: 0 calc(2px - var(--card-lift)) var(--card-edge, #c5d4e9);
+  transform: none;
+}
+.st-study a[data-relief]:focus-visible {
+  --card-lift: -1px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .st-study a[data-relief]:hover {
+    --card-lift: -1px;
+  }
+}
+.st-study a[data-relief]:is(:active, [data-press]) {
+  --card-lift: 1px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .st-study a[data-relief] {
+    --card-motion: cubic-bezier(0.2, 0.75, 0.2, 1);
+    translate: 0 var(--card-lift);
+    transition:
+      translate 135ms var(--card-motion),
+      box-shadow 135ms var(--card-motion),
+      background-color 135ms ease,
+      border-color 135ms ease,
+      color 135ms ease;
+  }
+  .st-study a[data-relief]:is(:active, [data-press]) {
+    transition-duration: 45ms;
+  }
 }
 .st-study button:disabled {
   cursor: default;
