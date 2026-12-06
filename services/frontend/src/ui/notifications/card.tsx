@@ -1,8 +1,9 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Icon } from "~/ui/elements/icons";
 import type { Notice } from "./notice";
 
 const icons = { success: "check", error: "alert", info: "info" };
+const displayTime = 6000;
 interface Props {
   notice: Notice;
   leaving: boolean;
@@ -13,6 +14,17 @@ interface Props {
 export function Card({ notice, leaving, close, finish }: Props) {
   const card = useRef<HTMLDivElement>(null);
   const previous = useRef<HTMLElement | null>(null);
+  const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
+
+  useEffect(() => {
+    if (!notice.message || leaving || hovered || focused) {
+      return;
+    }
+
+    const timer = window.setTimeout(close, displayTime);
+    return () => window.clearTimeout(timer);
+  }, [notice, leaving, hovered, focused, close]);
 
   useEffect(() => {
     if (!leaving || !card.current) {
@@ -51,6 +63,12 @@ export function Card({ notice, leaving, close, finish }: Props) {
       className="toast-card"
       data-tone={notice.tone}
       data-closing={leaving || undefined}
+      onPointerEnter={(event) => {
+        if (event.pointerType === "mouse") {
+          setHovered(true);
+        }
+      }}
+      onPointerLeave={() => setHovered(false)}
     >
       <span className="toast-mark">
         <Icon name={icons[notice.tone]} size={20} />
@@ -61,9 +79,11 @@ export function Card({ notice, leaving, close, finish }: Props) {
         className="toast-close"
         aria-label="Fechar aviso"
         onFocus={({ relatedTarget }) => {
+          setFocused(true);
           previous.current =
             relatedTarget instanceof HTMLElement ? relatedTarget : null;
         }}
+        onBlur={() => setFocused(false)}
         onClick={(event) => dismiss(event.currentTarget)}
         onKeyDown={(event) => {
           if (event.key === "Escape") {

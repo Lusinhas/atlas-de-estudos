@@ -122,6 +122,28 @@ test.describe("instalação de acesso protegido", () => {
       await expect(card).toHaveCount(0);
     }
   });
+
+  test("o aviso fecha sozinho depois que o botão perde o foco", async ({ page }) => {
+    await page.clock.install();
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto(`${site.origin}/?conta=entrar`);
+    await page.getByLabel("E-mail", { exact: true }).fill("visitante@example.test");
+    const password = page.getByLabel("Senha", { exact: true });
+    await password.fill("tentativa de acesso local");
+    await page.getByRole("button", { name: "Entrar", exact: true }).press("Enter");
+
+    const card = page.locator('.toast-card[data-tone="error"]');
+    await expect(card).toBeVisible();
+    const close = card.getByRole("button", { name: "Fechar aviso" });
+    await close.focus();
+    await page.clock.fastForward(6000);
+    await expect(close).toBeFocused();
+
+    await password.focus();
+    await page.clock.fastForward(6000);
+    await expect(card).toHaveCount(0);
+    await expect(password).toBeFocused();
+  });
 });
 
 test("o cartaz e a ficha do Início respondem ao mouse e preservam o ícone alinhado", async ({

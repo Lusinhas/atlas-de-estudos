@@ -31,6 +31,8 @@ export function useNotice({ message, tone = "success", dismiss }: ToastProps) {
     return () => window.removeEventListener("pageshow", restore);
   }, [active, dismiss]);
 
+  const close = useCallback(() => setClosing(true), []);
+
   const finish = useCallback(() => {
     setNotice(null);
     if (closing && message) {
@@ -41,7 +43,7 @@ export function useNotice({ message, tone = "success", dismiss }: ToastProps) {
   return {
     notice,
     leaving: closing || !message,
-    close: () => setClosing(true),
+    close,
     finish,
   };
 }

@@ -982,7 +982,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/notifications/](../../services/frontend/src/ui/notifications/)**
 
 - [index.tsx](../../services/frontend/src/ui/notifications/index.tsx) — Anuncia cada mensagem no formulário e exibe seu cartão na pilha de avisos.
-- [card.tsx](../../services/frontend/src/ui/notifications/card.tsx) — Mostra o tom do aviso, trata o fechamento e devolve o foco ao controle anterior.
+- [card.tsx](../../services/frontend/src/ui/notifications/card.tsx) — Mostra o tom do aviso, controla o fechamento automático e devolve o foco ao controle anterior no fechamento manual.
 - [notice.ts](../../services/frontend/src/ui/notifications/notice.ts) — Acompanha a mensagem até o fim da saída e descarta avisos ao restaurar uma página do histórico.
 - [stack.ts](../../services/frontend/src/ui/notifications/stack.ts) — Mantém uma pilha de avisos no canto da tela e a acompanha quando um diálogo modal abre ou fecha.
 

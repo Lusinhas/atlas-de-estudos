@@ -2,7 +2,7 @@
 
 O Atlas reúne aulas, exercícios, treinos, provas, redações e ferramentas de estudo. As páginas e os textos da interface usam português. As rotas HTTP da API e as chaves dos objetos JSON usam inglês. Uma instalação local começa com o catálogo vazio e recebe conteúdo por cadastro editorial ou importação.
 
-Os avisos transitórios das ações aparecem no canto superior direito. A entrada e a saída respeitam a preferência por movimento reduzido. A pessoa pode fechar o aviso e continuar a ação pelo teclado.
+Os avisos transitórios das ações aparecem no canto superior direito, com um fundo que identifica o tipo de mensagem. Eles fecham após seis segundos. A contagem recomeça quando o ponteiro sai do cartão ou o botão de fechar perde o foco, desde que o aviso não esteja mais sob interação. A entrada e a saída respeitam a preferência por movimento reduzido. A pessoa pode fechar o aviso e continuar a ação pelo teclado.
 
 ## Estudo e prática
 
