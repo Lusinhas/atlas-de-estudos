@@ -232,7 +232,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [statements.rs](../../services/backend/src/features/editor/mutation/statements.rs) — Constrói instruções parametrizadas de inserção ou atualização com os campos permitidos.
       - `records/`
         - [mod.rs](../../services/backend/src/features/editor/records/mod.rs) — Registra os métodos permitidos por recurso editorial e a rota de revisão de dicas.
-        - [read.rs](../../services/backend/src/features/editor/records/read.rs) — Consulta listas de edição e detalhes completos com vínculos, revisão e material de apoio.
+        - [history.rs](../../services/backend/src/features/editor/records/history.rs) — Pagina o histórico de alterações para usuários com permissão administrativa.
+        - [listing.rs](../../services/backend/src/features/editor/records/listing.rs) — Pagina os registros editoriais e associa as informações de curso, unidade, instituição e prova aos itens da página.
+        - [read.rs](../../services/backend/src/features/editor/records/read.rs) — Consulta os detalhes de edição com vínculos, revisão e material de apoio.
         - [review.rs](../../services/backend/src/features/editor/records/review.rs) — Calcula e confere revisão editorial, trata a transcrição e aplica alterações de dicas com controle de concorrência.
     - `enrollment/`
       - [mod.rs](../../services/backend/src/features/enrollment/mod.rs) — Combina cadastro e confirmação de estudantes com os controles editoriais de acesso.
@@ -426,6 +428,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [mod.rs](../../services/backend/tests/http/roles/mod.rs) — Abre o painel com a sessão estudantil, confere o cargo e identifica a conta sob administração.
       - [demotion.rs](../../services/backend/tests/http/roles/demotion.rs) — Confere preservação do último administrador e revogação das autorizações após mudança de cargo ou saída.
       - [editing.rs](../../services/backend/tests/http/roles/editing.rs) — Exercita a revisão de uma questão pelo editor e a exigência de cargo administrativo para a gestão de contas.
+      - [history.rs](../../services/backend/tests/http/roles/history.rs) — Confere o acesso administrativo ao histórico, os eventos de entrada e saída e a ocultação de identificadores de sessão na lista e na busca.
     - `host/`
       - [mod.rs](../../services/backend/tests/http/host/mod.rs) — Agrupa o processo local de testes e a interface HTTP usada pelos cenários Rust.
       - [process.rs](../../services/backend/tests/http/host/process.rs) — Inicia a hospedagem de fixtures em Bun, recebe os parâmetros por canal privado e encerra o processo.

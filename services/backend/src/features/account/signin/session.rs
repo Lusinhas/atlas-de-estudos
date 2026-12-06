@@ -21,6 +21,7 @@ pub async fn issue(
         &[id.clone(), user["password_hash"].clone()],
     )?];
 
+    let login = rotation.is_none();
     if let Some((identity, password_hash)) = rotation {
         let account = id.as_str().ok_or_else(Failure::denied)?;
         writes.push(identity.audit(db, "change_password", "admin_users", account)?);
@@ -61,6 +62,16 @@ pub async fn issue(
         WHERE id=?",
         std::slice::from_ref(id),
     )?);
+    if login {
+        writes.push(db.sql(
+            "INSERT INTO admin_audit_log
+                (id,admin_id,action,resource_type,metadata,created_at)
+             VALUES (lower(hex(randomblob(16))),?1,'login','session','{}',
+                     strftime('%Y-%m-%dT%H:%M:%fZ','now'))",
+            std::slice::from_ref(id),
+        )?);
+    }
+
     db.commit(writes).await?;
 
     let mut res = reply(

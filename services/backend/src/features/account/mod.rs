@@ -36,12 +36,13 @@ async fn logout(State(env): State<Env>, req: Request) -> Result<Response> {
         return crate::features::student::logout(State(env), req).await;
     }
 
-    db.run(
+    let audit = user.audit(&db, "logout", "session", "")?;
+    let close = db.sql(
         "UPDATE admin_sessions SET revoked_at=strftime('%Y-%m-%dT%H:%M:%fZ','now')
             WHERE id=?",
         &[user.session.into()],
-    )
-    .await?;
+    )?;
+    db.commit(vec![audit, close]).await?;
 
     let mut response = reply(200, json!({ "ok": true }));
     session::cookies(&mut response, &req, "", "", 0)?;

@@ -1,3 +1,5 @@
+mod history;
+mod listing;
 pub(super) mod read;
 pub(super) mod review;
 
@@ -19,7 +21,7 @@ pub fn routes() -> Router<Env> {
         "modules",
     ] {
         let url = format!("/api/admin/{name}");
-        let mut list = get(read::list);
+        let mut list = get(listing::list);
 
         if !matches!(name, "modules" | "assets") {
             list = list.post(mutation::create);
@@ -40,5 +42,7 @@ pub fn routes() -> Router<Env> {
         router = router.route(&format!("{url}/{{id}}"), item);
     }
 
-    router.route("/api/admin/questions/{id}/hints", patch(review::hints))
+    router
+        .route("/api/admin/audit", get(history::list))
+        .route("/api/admin/questions/{id}/hints", patch(review::hints))
 }

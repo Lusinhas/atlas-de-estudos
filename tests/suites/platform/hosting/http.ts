@@ -31,6 +31,15 @@ try {
 
   try {
     const { origin, password } = server;
+    const db = await server.host.getD1Database("DB", "atlas-backend");
+    await db
+      .prepare(
+        `INSERT INTO admin_audit_log
+         (id, action, resource_type, resource_id, metadata, created_at)
+         VALUES ('synthetic-audit-event', 'legacy', 'session', ?, '{}', '2025-01-01')`,
+      )
+      .bind("synthetic-legacy-session-id")
+      .run();
     const student = restricted
       ? await students(server.host, Bun.env.ATLAS_TEST_VERIFY_EMAIL === "1")
       : undefined;

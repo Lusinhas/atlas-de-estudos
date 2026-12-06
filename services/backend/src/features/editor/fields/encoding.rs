@@ -28,8 +28,8 @@ pub fn decode(row: &Value) -> Value {
             }
 
             let val = match k.as_str() {
-                "content" | "context" | "statement" | "metadata" | "steps"
-                | "parts" => v
+                "content" | "context" | "institution" | "statement" | "metadata"
+                | "steps" | "parts" => v
                     .as_str()
                     .and_then(|s| serde_json::from_str(s).ok())
                     .unwrap_or_else(|| v.clone()),

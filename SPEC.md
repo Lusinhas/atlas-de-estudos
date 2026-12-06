@@ -65,7 +65,7 @@ Remover um aparelho desfaz seu vínculo no cadastro. Quem conserva a frase de si
 
 ## Área editorial e transferência
 
-A área editorial exige uma sessão válida. Operações de escrita no navegador verificam origem e CSRF. Quando um registro usa revisão editorial, envie a revisão recebida no detalhe para atualizar o registro. Se outra edição já mudou a revisão, a API rejeita a alteração.
+A API editorial oferece busca paginada e identifica o curso e a unidade das aulas, além da instituição e do ano das questões. A administração pode consultar o histórico paginado das alterações do acervo e das sessões editoriais legadas. A área editorial exige uma sessão válida. Operações de escrita no navegador verificam origem e CSRF. Quando um registro usa revisão editorial, envie a revisão recebida no detalhe para atualizar o registro. Se outra edição já mudou a revisão, a API rejeita a alteração.
 
 A troca da senha editorial exige a senha atual e uma sessão ativa até a gravação. Quando a troca é concluída, a API encerra as sessões anteriores e devolve uma nova sessão.
 

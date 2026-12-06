@@ -1,7 +1,10 @@
 mod demotion;
 mod editing;
+mod history;
 
 use serde_json::json;
+
+pub(super) use history::verify_sessions;
 
 use crate::{
     access,
@@ -14,6 +17,7 @@ pub(super) fn verify(site: &Site) -> Session {
     let admin = panel(site, &student.admin, "admin");
     let editor = panel(site, &student.publisher, "editor");
 
+    history::verify_access(site, &admin, &editor);
     let editor_path = account_path(site, &student.publisher, &admin);
     editing::verify(site, &editor, &editor_path);
     demotion::verify(site, &admin, &editor, &editor_path);

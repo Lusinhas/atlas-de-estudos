@@ -6,53 +6,10 @@ use worker::Env;
 use crate::features::account::authorize;
 use crate::features::editor::fields::{Section, decode, section};
 use crate::platform::store::Db;
-use crate::transport::request::{page, query};
 use crate::transport::response::{Failure, Result, reply};
 
 pub fn resource(req: &Request) -> Result<Section> {
     section(req.uri().path().split('/').nth(3).unwrap_or(""))
-}
-
-#[worker::send]
-pub async fn list(State(env): State<Env>, req: Request) -> Result<Response> {
-    let db = Db::open(&env)?;
-    authorize(&db, &req, &env).await?;
-
-    let s = resource(&req)?;
-    let page_no = page(req.uri(), "page", 1, 10000)?;
-    let limit = page(req.uri(), "pageSize", 25, 100)?;
-    let search = query(req.uri(), "search").unwrap_or_default();
-    let filter = format!(
-        "FROM {} WHERE instr(lower({}),lower(?))>0",
-        s.table, s.search
-    );
-    let total = db
-        .one(&format!("SELECT count(*) AS n {filter}"), &[json!(search)])
-        .await?
-        .unwrap()["n"]
-        .as_u64()
-        .unwrap_or_default();
-    let items = db
-        .rows(
-            &format!(
-                "SELECT *, (SELECT revision FROM editorial_revisions WHERE resource=? AND id={}.id) AS revision {filter} ORDER BY {},id LIMIT ? OFFSET ?",
-                s.table,
-                s.search
-            ),
-            &[json!(s.name), json!(search), json!(limit), json!((page_no - 1) * limit)],
-        )
-        .await?;
-
-    Ok(reply(
-        200,
-        json!({
-            "items": items.iter().map(decode).collect::<Vec<_>>(),
-            "total": total,
-            "page": page_no,
-            "pageSize": limit,
-            "pageCount": total.div_ceil(limit as u64)
-        }),
-    ))
 }
 
 #[worker::send]
