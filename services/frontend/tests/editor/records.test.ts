@@ -63,3 +63,36 @@ test("uma revisão do texto mantém a ordem publicada e os vínculos das alterna
     ],
   });
 });
+
+test("os tipos renderizados pelo editor preservam o contrato dos valores ao salvar", () => {
+  const form = new FormData();
+  form.set("year", "2026");
+  form.set("code", "0002");
+  form.set("context", "Primeira linha.\n\nSegunda linha.");
+
+  expect(values(form, ["year", "code", "context"])).toEqual({
+    year: 2026,
+    code: "0002",
+    context: [
+      { type: "paragraph", text: "Primeira linha." },
+      { type: "paragraph", text: "Segunda linha." },
+    ],
+  });
+
+  const empty = new FormData();
+  expect(
+    values(empty, ["year", "context"], { year: 2026, context: ["Antes"] }),
+  ).toEqual({
+    year: null,
+    context: [],
+  });
+
+  const year = renderToStaticMarkup(
+    createElement(Input, { name: "year", value: 2026 }),
+  );
+  const code = renderToStaticMarkup(
+    createElement(Input, { name: "code", value: "0002" }),
+  );
+  expect(year).toContain('type="number"');
+  expect(code).toContain('type="text"');
+});

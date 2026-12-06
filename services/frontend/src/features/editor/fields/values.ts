@@ -1,6 +1,6 @@
 import type { Row } from "~/features/editor/session";
 
-import { structured } from "./schema";
+import { type FieldName, inputType } from "./schema";
 
 export function display(value: unknown): string {
   if (!Array.isArray(value)) {
@@ -28,14 +28,27 @@ export function blocks(value: string) {
     : [];
 }
 
-export function letters(choices: unknown) {
-  const rows: Row[] = Array.isArray(choices) ? choices : [];
-  return [
-    ...new Set([...rows.map((row) => String(row.letter)), "A", "B", "C", "D", "E"]),
-  ];
+export function alternatives(value: unknown) {
+  const rows: Row[] = Array.isArray(value) ? value : [];
+  const options = new Map<string, Row | undefined>();
+
+  for (const row of rows) {
+    const letter = String(row.letter);
+    if (!options.has(letter)) {
+      options.set(letter, row);
+    }
+  }
+
+  for (const letter of ["A", "B", "C", "D", "E"]) {
+    if (!options.has(letter)) {
+      options.set(letter, undefined);
+    }
+  }
+
+  return options;
 }
 
-export function values(form: FormData, fields: string[], original?: Row) {
+export function values(form: FormData, fields: readonly FieldName[], original?: Row) {
   const output: Row = {};
 
   for (const key of fields) {
@@ -54,13 +67,7 @@ export function values(form: FormData, fields: string[], original?: Row) {
         output.choices = next;
       }
     } else if (raw !== display(original?.[key])) {
-      output[key] = structured.includes(key)
-        ? blocks(raw)
-        : raw === ""
-          ? null
-          : ["number", "year"].includes(key)
-            ? Number(raw)
-            : raw;
+      output[key] = fieldValue(key, raw);
     }
   }
 
@@ -73,11 +80,22 @@ export function values(form: FormData, fields: string[], original?: Row) {
   return output;
 }
 
+function fieldValue(name: FieldName, raw: string) {
+  const type = inputType(name);
+  if (type === "textarea") {
+    return blocks(raw);
+  }
+
+  if (raw === "") {
+    return null;
+  }
+
+  return type === "number" ? Number(raw) : raw;
+}
+
 function choices(form: FormData, previous: unknown) {
-  const list: Row[] = Array.isArray(previous) ? previous : [];
   let changed = false;
-  const next = letters(list).flatMap((letter) => {
-    const old = list.find((c) => c.letter === letter);
+  const next = [...alternatives(previous)].flatMap(([letter, old]) => {
     const text = String(form.get(`choice-${letter}`) ?? "");
 
     if (text === display(old?.content)) {

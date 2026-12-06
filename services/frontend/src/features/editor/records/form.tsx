@@ -16,7 +16,7 @@ export function RecordForm({ state }: { state: EditorState }) {
   const action = useAction();
   const draft = useDraft(item);
   const formRef = useRef<HTMLFormElement>(null);
-  const fields = fieldSets[resource].split(" ");
+  const fields = fieldSets[resource];
   const verify = draft.baseline && ["questions", "essays"].includes(resource);
   const back = `/admin/${section}`;
 

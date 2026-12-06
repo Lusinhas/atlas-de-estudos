@@ -1,4 +1,4 @@
-import { display, labels } from "~/features/editor/fields";
+import { display, type FieldName, labels } from "~/features/editor/fields";
 import type { Row } from "~/features/editor/session";
 
 export function Conflict({
@@ -7,7 +7,7 @@ export function Conflict({
   adopt,
 }: {
   remote: Row;
-  fields: string[];
+  fields: readonly FieldName[];
   adopt: () => void;
 }) {
   return (

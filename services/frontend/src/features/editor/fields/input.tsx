@@ -1,10 +1,10 @@
 import { useId } from "react";
 import type { Row } from "~/features/editor/session";
-import { labels, structured } from "./schema";
-import { display, letters } from "./values";
+import { type FieldName, inputType, labels } from "./schema";
+import { alternatives, display } from "./values";
 
 interface Field {
-  name: string;
+  name: FieldName;
   value: unknown;
   options?: Row[];
   choices?: unknown;
@@ -16,18 +16,19 @@ export function Input({ name, value, options, section, choices }: Field) {
   const label =
     name === "context" && section === "redacoes" ? "Textos motivadores" : labels[name];
 
+  const type = inputType(name);
+
   if (name === "choices") {
-    const list: Row[] = Array.isArray(value) ? value : [];
     return (
       <fieldset>
         <legend>Alternativas</legend>
-        {letters(list).map((letter) => (
+        {[...alternatives(value)].map(([letter, choice]) => (
           <label key={letter}>
             Alternativa {letter}
             <textarea
               name={`choice-${letter}`}
               rows={3}
-              defaultValue={display(list.find((c) => c.letter === letter)?.content)}
+              defaultValue={display(choice?.content)}
             />
           </label>
         ))}
@@ -35,7 +36,7 @@ export function Input({ name, value, options, section, choices }: Field) {
     );
   }
 
-  if (structured.includes(name)) {
+  if (type === "textarea") {
     return (
       <label>
         {label}
@@ -44,22 +45,9 @@ export function Input({ name, value, options, section, choices }: Field) {
     );
   }
 
-  if (["kind", "answer", "publication"].includes(name)) {
-    const publication = name === "publication";
-    const selected = publication ? "" : display(value);
-    const entries = publication
-      ? [
-          ["", value ? "Manter publicada" : "Manter em rascunho"],
-          value ? ["draft", "Retirar de publicação"] : ["publish", "Publicar aula"],
-        ]
-      : name === "kind"
-        ? [
-            ["", "Manter formato padrão"],
-            ["objetiva", "objetiva"],
-            ["discursiva", "discursiva"],
-          ]
-        : [["", "Sem gabarito"], ...letters(choices).map((key) => [key, key])];
-
+  const entries = selectOptions(name, value, choices);
+  if (entries) {
+    const selected = name === "publication" ? "" : display(value);
     if (selected && !entries.some(([key]) => key === selected)) {
       entries.push([selected, selected]);
     }
@@ -86,7 +74,7 @@ export function Input({ name, value, options, section, choices }: Field) {
         {label}
         <input
           name={name}
-          type={["number", "year"].includes(name) ? "number" : "text"}
+          type={type}
           list={relation ? id : undefined}
           defaultValue={display(value)}
         />
@@ -102,4 +90,25 @@ export function Input({ name, value, options, section, choices }: Field) {
       )}
     </>
   );
+}
+
+function selectOptions(name: FieldName, value: unknown, choices: unknown) {
+  switch (name) {
+    case "publication":
+      return [
+        ["", value ? "Manter publicada" : "Manter em rascunho"],
+        value ? ["draft", "Retirar de publicação"] : ["publish", "Publicar aula"],
+      ];
+    case "kind":
+      return [
+        ["", "Manter formato padrão"],
+        ["objetiva", "objetiva"],
+        ["discursiva", "discursiva"],
+      ];
+    case "answer":
+      return [
+        ["", "Sem gabarito"],
+        ...Array.from(alternatives(choices).keys(), (key) => [key, key]),
+      ];
+  }
 }
