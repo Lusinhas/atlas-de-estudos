@@ -4,14 +4,20 @@ use axum::{
     response::Response,
 };
 use serde_json::json;
-use worker::Env;
+use worker::{D1PreparedStatement, Env};
 
 use crate::{
     features::{
-        account::{access::origin, password},
+        account::{
+            access::{Identity as Editor, origin},
+            password,
+        },
         student::{policy, session},
     },
-    platform::store::Db,
+    platform::{
+        crypto::{hash, random},
+        store::Db,
+    },
     transport::{
         request::{field, json_body},
         response::{Failure, Result, reply},
@@ -26,10 +32,14 @@ pub(in crate::features::student) async fn change(
     origin::require(&req, &env)?;
     let db = Db::open(&env)?;
 
-    rotate(&db, req, false).await
+    rotate(&db, req, None).await
 }
 
-pub(crate) async fn rotate(db: &Db, req: Request, editorial: bool) -> Result<Response> {
+pub(crate) async fn rotate(
+    db: &Db,
+    req: Request,
+    editor: Option<Editor>,
+) -> Result<Response> {
     let user = session::identify(db, &req, "full").await?;
     let (parts, body) = req.into_parts();
     let data = json_body(Request::new(body), 4096).await?;
@@ -38,8 +48,11 @@ pub(crate) async fn rotate(db: &Db, req: Request, editorial: bool) -> Result<Res
 
     let row = db
         .one(
-            "SELECT password_hash FROM student_users WHERE id=?",
-            &[json!(user.id)],
+            "SELECT u.password_hash,s.mfa_verified_at,s.remember_me,
+                CASE WHEN s.remember_me=1 THEN s.expires_at-unixepoch() END AS cookie_age
+             FROM student_users u JOIN student_sessions s ON s.student_id=u.id
+             WHERE u.id=? AND s.token_hash=? AND s.expires_at>unixepoch()",
+            &[json!(user.id), json!(user.token_hash)],
         )
         .await?
         .ok_or_else(Failure::denied)?;
@@ -51,39 +64,56 @@ pub(crate) async fn rotate(db: &Db, req: Request, editorial: bool) -> Result<Res
 
     let encoded =
         password::Replacement::read(&data, "newPassword", &user.email)?.encode()?;
-    apply(db, &user, old, encoded, editorial).await?;
+    let mut writes = replacement(db, &user, old, encoded, editor.as_ref())?;
+    let (body, secret, age) = if let Some(mut editor) = editor {
+        let secret = random(32);
+        let token_hash = hash(secret.as_bytes());
+        writes.push(db.sql(
+            "INSERT INTO student_sessions
+                (token_hash,student_id,level,expires_at,remember_me,mfa_verified_at)
+             VALUES(?1,?2,'full',unixepoch(?3),?4,?5)",
+            &[
+                json!(token_hash),
+                json!(user.id),
+                json!(user.expires_at),
+                row["remember_me"].clone(),
+                row["mfa_verified_at"].clone(),
+            ],
+        )?);
+        editor.replace_student_session(token_hash);
+        let age = serde_json::from_value(row["cookie_age"].clone())
+            .map_err(|_| Failure::denied())?;
+        (editor.public(), secret, age)
+    } else {
+        (json!({"ok":true}), String::new(), Some(0))
+    };
+    db.commit(writes).await?;
 
-    let mut response = reply(200, json!({"ok":true}));
+    let mut response = reply(200, body);
     session::attach(
         &mut response,
         &Request::from_parts(parts, Body::empty()),
-        "",
-        Some(0),
+        &secret,
+        age,
     )?;
 
     Ok(response)
 }
 
-async fn apply(
+fn replacement(
     db: &Db,
     user: &session::Identity,
     old: &str,
     encoded: String,
-    editorial: bool,
-) -> Result<()> {
+    editor: Option<&Editor>,
+) -> Result<Vec<D1PreparedStatement>> {
     let guard = db.guard(
         "SELECT 1 FROM student_sessions s
          JOIN student_users u ON u.id=s.student_id JOIN student_settings p ON p.id=1
          WHERE s.token_hash=? AND u.id=? AND u.password_hash=? AND u.disabled=0
          AND s.level='full' AND s.expires_at>unixepoch()
-         AND (u.email_verified=1 OR p.email_verification_required=0)
-         AND (?=0 OR (p.access_required=1 AND u.role IN ('editor','admin')))",
-        &[
-            json!(user.token_hash),
-            json!(user.id),
-            json!(old),
-            json!(editorial),
-        ],
+         AND (u.email_verified=1 OR p.email_verification_required=0)",
+        &[json!(user.token_hash), json!(user.id), json!(old)],
     )?;
     let owner = json!(user.id);
     let change = db.sql(
@@ -92,5 +122,10 @@ async fn apply(
     )?;
     let revoke = db.sql("DELETE FROM student_sessions WHERE student_id=?", &[owner])?;
 
-    db.commit(vec![guard, change, revoke]).await
+    let mut writes = vec![guard];
+    if let Some(editor) = editor {
+        writes.push(editor.audit(db, "change_password", "student_users", &user.id)?);
+    }
+    writes.extend([change, revoke]);
+    Ok(writes)
 }

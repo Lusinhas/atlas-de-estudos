@@ -17,7 +17,8 @@ pub async fn issue(
     let id = &user["id"];
     let mut writes = vec![db.guard(
         "SELECT id FROM admin_users
-        WHERE id=? AND password_hash=? AND disabled=0",
+        WHERE id=? AND password_hash=? AND disabled=0
+          AND EXISTS(SELECT 1 FROM student_settings WHERE id=1 AND access_required=0)",
         &[id.clone(), user["password_hash"].clone()],
     )?];
 

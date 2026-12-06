@@ -52,7 +52,7 @@ pub async fn password(State(env): State<Env>, req: Request) -> Result<Response> 
     let db = Db::open(&env)?;
     let identity = authorize(&db, &req, &env).await?;
     if identity.student {
-        return crate::features::student::rotate(&db, req, true).await;
+        return crate::features::student::rotate(&db, req, Some(identity)).await;
     }
 
     let (parts, body) = req.into_parts();

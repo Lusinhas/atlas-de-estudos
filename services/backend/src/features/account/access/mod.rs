@@ -7,7 +7,7 @@ use crate::platform::store::Db;
 use crate::transport::request::header;
 use crate::transport::response::{Failure, Result};
 use axum::extract::Request;
-pub(super) use identity::Identity;
+pub(crate) use identity::Identity;
 use serde_json::json;
 
 pub async fn authorize(db: &Db, req: &Request, env: &worker::Env) -> Result<Identity> {

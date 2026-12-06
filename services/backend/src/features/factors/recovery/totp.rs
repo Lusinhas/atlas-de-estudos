@@ -33,15 +33,7 @@ pub(crate) async fn proof(
         .ok_or_else(Failure::denied)?;
     let tick = verify(env, db, student, encrypted, code).await?;
 
-    let guard = db.guard(
-        "SELECT 1 FROM student_totp WHERE student_id=?1 AND encrypted_secret=?2
-         AND last_tick<?3 AND abs(unixepoch()/30-?3)<=1",
-        &[json!(student), json!(encrypted), json!(tick)],
-    )?;
-    let claim = db.sql(
-        CLAIM_TICK,
-        &[json!(tick), json!(student), json!(encrypted), json!(tick)],
-    )?;
+    let claim = db.sql(CLAIM_TICK, &[json!(tick), json!(student), json!(encrypted)])?;
 
-    Ok([guard, claim])
+    Ok([claim, db.guard("SELECT 1 WHERE changes()=1", &[])?])
 }

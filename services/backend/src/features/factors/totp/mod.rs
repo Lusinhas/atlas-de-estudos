@@ -46,11 +46,13 @@ pub(super) async fn finish(
     let encrypted = state["secret"].as_str().ok_or_else(Failure::denied)?;
     let tick = verify(env, db, &student.id, encrypted, code).await?;
     let write = db.sql(
-        "INSERT INTO student_totp(student_id,encrypted_secret,last_tick) VALUES(?,?,?)",
+        "INSERT INTO student_totp(student_id,encrypted_secret,last_tick)
+         SELECT ?1,?2,?3 WHERE abs(unixepoch()/30-?3)<=1",
         &[json!(student.id), json!(encrypted), json!(tick)],
     )?;
 
-    activate(db, student, vec![write]).await
+    let enrolled = db.guard("SELECT 1 WHERE changes()=1", &[])?;
+    activate(db, student, vec![write, enrolled]).await
 }
 
 pub(super) async fn verify(

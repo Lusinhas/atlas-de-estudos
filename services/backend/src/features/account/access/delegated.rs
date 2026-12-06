@@ -25,6 +25,10 @@ pub(super) const AUDIT: &str = "INSERT INTO admin_audit_log
       AND (u.role='admin' OR (?6=0 AND u.role='editor'))
     ) THEN ?2 ELSE NULL END,?3,?4,'{}',strftime('%Y-%m-%dT%H:%M:%fZ','now'))";
 
+pub(super) fn csrf(token_hash: &str) -> String {
+    hash(format!("atlas:student:editor:{token_hash}").as_bytes())
+}
+
 pub(super) async fn authorize(
     db: &Db,
     req: &Request,
@@ -44,7 +48,7 @@ pub(super) async fn authorize(
         ));
     }
 
-    let csrf = hash(format!("atlas:student:editor:{}", student.token_hash).as_bytes());
+    let csrf = csrf(&student.token_hash);
     if req.method() != "GET" && req.method() != "HEAD" {
         origin::require(req, env)?;
         if !equal(&csrf, header(req.headers(), "x-csrf-token")) {

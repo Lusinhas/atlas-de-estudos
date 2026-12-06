@@ -23,6 +23,11 @@ pub struct Identity {
 }
 
 impl Identity {
+    pub(crate) fn replace_student_session(&mut self, token_hash: String) {
+        self.csrf = super::delegated::csrf(&token_hash);
+        self.session = token_hash;
+    }
+
     pub fn public(&self) -> Value {
         json!({
             "admin": {

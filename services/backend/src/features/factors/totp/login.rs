@@ -7,8 +7,8 @@ use crate::transport::response::{Failure, Result};
 use super::{attempt, verify};
 
 pub(in crate::features::factors) const CLAIM_TICK: &str =
-    "UPDATE student_totp SET last_tick=? WHERE student_id=? AND encrypted_secret=?
-         AND last_tick<? RETURNING student_id";
+    "UPDATE student_totp SET last_tick=?1 WHERE student_id=?2 AND encrypted_secret=?3
+         AND last_tick<?1 AND abs(unixepoch()/30-?1)<=1 RETURNING student_id";
 
 pub(in crate::features::factors) async fn login(
     env: &worker::Env,
@@ -32,12 +32,7 @@ pub(in crate::features::factors) async fn login(
     let used = db
         .one(
             CLAIM_TICK,
-            &[
-                json!(tick),
-                json!(student.id),
-                json!(encrypted),
-                json!(tick),
-            ],
+            &[json!(tick), json!(student.id), json!(encrypted)],
         )
         .await?;
 

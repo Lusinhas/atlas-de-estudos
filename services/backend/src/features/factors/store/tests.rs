@@ -23,27 +23,31 @@ fn expires_and_consumes_challenges_for_the_exact_session_user_and_origin() {
 }
 
 #[test]
-fn advances_the_totp_tick_exactly_once_for_the_current_secret() {
+fn consumes_only_current_totp_ticks_once_for_the_enrolled_secret() {
     let db = storage();
     db.execute(
-        "INSERT INTO student_totp VALUES ('student','encrypted',5)",
+        "INSERT INTO student_totp VALUES ('student','encrypted',0)",
         [],
     )
     .unwrap();
 
-    let accept = |tick| {
-        db.query_row(CLAIM_TICK, (tick, "student", "encrypted", tick), |row| {
+    let current: i64 = db
+        .query_row("SELECT unixepoch()/30", [], |row| row.get(0))
+        .unwrap();
+    let accept = |tick, secret: &str| {
+        db.query_row(CLAIM_TICK, (tick, "student", secret), |row| {
             row.get::<_, String>(0)
         })
         .optional()
         .unwrap()
     };
 
-    assert_eq!(accept(4), None);
-    assert_eq!(accept(5), None);
-    assert_eq!(accept(6), Some("student".into()));
-    assert_eq!(accept(6), None);
-    assert_eq!(accept(7), Some("student".into()));
+    assert_eq!(accept(current - 3, "encrypted"), None);
+    assert_eq!(accept(current + 3, "encrypted"), None);
+    assert_eq!(accept(current, "previous-secret"), None);
+    assert_eq!(accept(current, "encrypted"), Some("student".into()));
+    assert_eq!(accept(current, "encrypted"), None);
+    assert_eq!(accept(current + 1, "encrypted"), Some("student".into()));
 }
 
 #[test]
