@@ -65,6 +65,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
       - [collections.spec.ts](../../tests/suites/features/notebook/collections.spec.ts) — Exercita a persistência, a busca e a remoção de anotações, além da confirmação antes de excluir um cofre.
       - [offline.spec.ts](../../tests/suites/features/notebook/offline.spec.ts) — Verifica se um material preparado permanece acessível em uma nova aba sem conexão.
+      - [sync.spec.ts](../../tests/suites/features/notebook/sync.spec.ts) — Sincroniza a edição local de uma anotação ausente no backup restaurado do cofre.
     - **practice/**
 
       - [bank.spec.ts](../../tests/suites/features/practice/bank.spec.ts) — Testa o filtro de fase e acompanha a revelação de pistas e a classificação de erros até o caderno.

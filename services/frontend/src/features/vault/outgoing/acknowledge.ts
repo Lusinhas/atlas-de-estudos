@@ -11,7 +11,7 @@ type Key = { collection: string; recordId: string };
 export interface Receipt {
   applied: Key[];
   unchanged: Key[];
-  conflicts: (Key & { server: Envelope })[];
+  conflicts: (Key & { server: Envelope | null })[];
 }
 
 function key(row: Key) {
@@ -25,10 +25,13 @@ export async function acknowledge(
   result: Receipt,
 ) {
   const accepted = new Set([...result.applied, ...result.unchanged].map(key));
-  const conflicts = new Map<string, Entry>();
+  const conflicts = new Map<string, Entry | null>();
 
   for (const item of result.conflicts) {
-    conflicts.set(key(item), await unseal(identity, item.server));
+    conflicts.set(
+      key(item),
+      item.server === null ? null : await unseal(identity, item.server),
+    );
   }
 
   await transaction(await database(), ["meta", "records"], true, async (tx) => {
@@ -37,7 +40,9 @@ export async function acknowledge(
     for (const { entry } of batch) {
       const conflict = conflicts.get(key(entry));
 
-      if (conflict) {
+      if (conflict === null) {
+        await retryMissing(tx.objectStore("records"), entry);
+      } else if (conflict) {
         await receive(tx, conflict, deviceId);
       } else if (accepted.has(key(entry))) {
         await mark(tx.objectStore("records"), entry);
@@ -46,6 +51,23 @@ export async function acknowledge(
       }
     }
   });
+}
+
+async function retryMissing(table: IDBObjectStore, sent: Entry) {
+  const active: Entry | undefined = await read(
+    table.get([sent.collection, sent.recordId]),
+  );
+  const base = sent.baseVersion ?? sent.version - 1;
+
+  if (!active?.dirty || (active.baseVersion ?? active.version - 1) !== base) {
+    return;
+  }
+
+  if (base === 0) {
+    throw new Error("O servidor não confirmou a criação do registro.");
+  }
+
+  await read(table.put({ ...active, baseVersion: 0, version: 1 }));
 }
 
 async function mark(table: IDBObjectStore, entry: Entry) {

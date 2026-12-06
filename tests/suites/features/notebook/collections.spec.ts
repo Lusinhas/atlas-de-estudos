@@ -60,7 +60,9 @@ test("o caderno conserva uma anotação e permite encontrá-la e removê-la", as
   ).toBeVisible();
 });
 
-test("o cofre exige confirmação antes da exclusão", async ({ page }) => {
+test("o cofre exige confirmação e permite concluir uma exclusão interrompida", async ({
+  page,
+}) => {
   const response = await page.goto("/sincronizar");
   const html = await response?.text();
   expect(html).toBeTruthy();
@@ -97,8 +99,30 @@ test("o cofre exige confirmação antes da exclusão", async ({ page }) => {
   await expect(confirmation).toHaveCount(0);
   await expect(erase).toBeFocused();
 
+  let dropReply = true;
+  await page.route("**/api/vaults/me?*", async (route) => {
+    if (dropReply && route.request().method() === "DELETE") {
+      dropReply = false;
+      const response = await route.fetch();
+      expect(response.status()).toBe(200);
+      await route.abort("connectionreset");
+    } else {
+      await route.continue();
+    }
+  });
   await erase.click();
   await confirmation.getByRole("button", { name: "Excluir cofre remoto" }).click();
+  await expect(confirmation.getByRole("alert")).toBeVisible();
+
+  const [retry] = await Promise.all([
+    page.waitForResponse(
+      (res) =>
+        res.request().method() === "DELETE" &&
+        new URL(res.url()).pathname === "/api/vaults/me",
+    ),
+    confirmation.getByRole("button", { name: "Excluir cofre remoto" }).click(),
+  ]);
+  expect(retry.status()).toBe(410);
 
   await expect(
     page.getByRole("heading", { name: "Conectar seu caderno" }),

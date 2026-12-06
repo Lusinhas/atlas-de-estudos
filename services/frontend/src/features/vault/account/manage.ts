@@ -6,6 +6,7 @@ import {
   ensureOwner,
   forgetLegacyLink,
 } from "~/features/notebook/profile";
+import { RemoteError } from "./client";
 import { connected } from "./links";
 
 export async function rename(local: Profile, target: Device, name: string) {
@@ -41,7 +42,19 @@ export async function remove(local: Profile, confirm: string) {
   }
 
   if (confirm === "delete") {
-    await client.request("vaults/me", "DELETE");
+    try {
+      await client.request("vaults/me", "DELETE");
+    } catch (error) {
+      if (
+        !(
+          error instanceof RemoteError &&
+          error.status === 410 &&
+          error.code === "VAULT_GONE"
+        )
+      ) {
+        throw error;
+      }
+    }
   } else if (confirm !== "local") {
     await client.request(`vaults/devices/${encodeURIComponent(confirm)}`, "DELETE");
   }

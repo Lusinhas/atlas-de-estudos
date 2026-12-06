@@ -11,6 +11,7 @@ export class RemoteError extends Error {
   constructor(
     readonly status: number,
     message: string,
+    readonly code?: string,
   ) {
     super(message);
   }
@@ -43,6 +44,7 @@ export class VaultClient {
       throw new RemoteError(
         response.status,
         result.error?.message ?? "Não foi possível acessar o cofre.",
+        result.error?.code,
       );
     }
 

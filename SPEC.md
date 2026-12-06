@@ -69,6 +69,8 @@ A leitura de atualizações exige `vaultId` e aceita um `cursor`. A resposta tem
 
 Remover um aparelho desfaz seu vínculo no cadastro. Quem conserva a frase de sincronização ainda pode acessar o mesmo cofre e cadastrar um aparelho. A exclusão do cofre remoto encerra o acesso a esse cofre.
 
+Se a conexão cair depois da exclusão, repetir a confirmação conclui a desconexão local. Se uma restauração do servidor deixar de fora uma anotação que ainda tem uma edição pendente no aparelho, a sincronização reenvia a versão local como novo registro.
+
 ## Área editorial e transferência
 
 O painel editorial reúne coleções, ferramentas e uma busca paginada de registros. Nas quatro coleções principais, a busca mostra os registros mais recentes primeiro e desempata pelo identificador. A listagem de aulas identifica o curso e a unidade. A de questões identifica a instituição, o ano e o enunciado. A administração também pode consultar o histórico paginado de alterações do acervo e de entradas e saídas da equipe. As coleções aceitam links de edição com o identificador no caminho ou no parâmetro histórico `id`. A área editorial exige uma sessão válida. Operações de escrita no navegador verificam origem e CSRF. Quando um registro usa revisão editorial, envie a revisão recebida no detalhe para atualizar o registro. Se outra edição já mudou a revisão, a API rejeita a alteração.
