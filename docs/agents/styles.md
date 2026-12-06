@@ -250,7 +250,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/study/content/index.ts) — Carrega a folha de leitura, os materiais expansíveis, os diagramas e os suplementos das aulas.
 - [illustrations.css](../../services/frontend/src/styles/study/content/illustrations.css) — Desenha os diagramas de frações e de divisão polinomial e adapta as ilustrações à impressão e ao celular.
-- [material.css](../../services/frontend/src/styles/study/content/material.css) — Estiliza tabelas, listas de definições e painéis expansíveis de resumo e leitura complementar.
+- [material.css](../../services/frontend/src/styles/study/content/material.css) — Estiliza tabelas de leitura, com cabeçalhos em destaque e largura adaptada ao conteúdo, listas de definições e painéis expansíveis.
 - [paper.css](../../services/frontend/src/styles/study/content/paper.css) — Define a largura e a hierarquia tipográfica da página de leitura e os níveis de tamanho de texto do leitor.
 - [supplements.css](../../services/frontend/src/styles/study/content/supplements.css) — Organiza fichas de fórmulas e conceitos e separa as equações dentro do material complementar.
 

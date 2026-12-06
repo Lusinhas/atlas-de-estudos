@@ -123,7 +123,8 @@
   .st-comparison {
     --table-font: 0.92em;
     --table-block: 9.12px;
-    --table-inline: 10.56px;
+    --table-inline: clamp(6px, 2.7vw, 10.56px);
+    --table-cell: 7ch;
   }
 }
 .rich > .st-comparison {
@@ -140,6 +141,7 @@
     sans-serif;
 }
 .st-comparison .rich-table {
+  min-width: 0;
   margin-top: 0.15em;
   border: 1px solid #a6bad7;
   border-radius: 13px;
@@ -161,7 +163,7 @@
 }
 .st-comparison .rich-table th,
 .st-comparison .rich-table td {
-  min-width: 9ch;
+  min-width: var(--table-cell, 9ch);
   vertical-align: top;
   padding: var(--table-block, 11.84px) var(--table-inline, 15.2px);
   border: 0;
@@ -195,10 +197,4 @@
 
 .st-comparison .rich-table :is(th, td):not(:first-child) {
   border-inline-start: 1px solid #cbd8e9;
-}
-
-@media (max-width: 580px) {
-  .st-comparison table:has(thead th:nth-child(3)) {
-    min-width: min(480px, 126%);
-  }
 }

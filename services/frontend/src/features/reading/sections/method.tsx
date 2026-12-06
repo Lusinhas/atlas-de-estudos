@@ -25,7 +25,7 @@ export function Method({ chapters }: { chapters: Chapter[] }) {
               key={block.id ?? `${step.id}-${i}`}
               data-role={block.role === "note" ? "note" : undefined}
             >
-              {block.role === "note" && <Icon name="note" size={14} />}
+              {block.role === "note" && <Icon name="note" size={16} />}
               <ReadingText blocks={[block]} />
             </div>
           ))}

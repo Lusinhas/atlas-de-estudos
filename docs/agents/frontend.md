@@ -601,7 +601,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [answer.tsx](../../services/frontend/src/features/reading/examples/answer.tsx) — Apresenta respostas comentadas e relaciona cada classificação enumerada à respectiva explicação.
 - [card.tsx](../../services/frontend/src/features/reading/examples/card.tsx) — Exibe o enunciado do exemplo, os passos da resolução e a resposta para conferência.
 - [choices.ts](../../services/frontend/src/features/reading/examples/choices.ts) — Seleciona exemplos com enunciado e solução e organiza o estudo guiado e a aplicação da fórmula na posição editorial da aula.
-- [worked.tsx](../../services/frontend/src/features/reading/examples/worked.tsx) — Exibe cenas, definições, passos, enunciados e respostas dos exemplos autorais da aula.
+- [worked.tsx](../../services/frontend/src/features/reading/examples/worked.tsx) — Exibe os exemplos autorais da aula e associa o título às tabelas que repetem a mesma legenda.
 - [index.ts](../../services/frontend/src/features/reading/examples/index.ts) — Expõe o cartão de exemplo e a seleção dos exemplos válidos da aula.
 
 **[features/reading/layout/](../../services/frontend/src/features/reading/layout/)**

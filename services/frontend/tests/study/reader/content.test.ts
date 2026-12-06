@@ -143,6 +143,27 @@ test("mantém exemplos na aba correta e ordena as leituras após o método", () 
   );
 });
 
+test("usa o título do exemplo para nomear a tabela de medidas", async () => {
+  const { createElement } = await import("react");
+  const { renderToStaticMarkup } = await import("react-dom/server");
+  const { WorkedChapter } = await import("~/features/reading/examples/worked");
+  const title = "Um bloco com lados de 2 cm, 3 cm e 4 cm";
+  const table = {
+    type: "table",
+    caption: title,
+    headers: ["Medida", "Cálculo em cm", "Resultado em unidades SI"],
+    rows: [["Área da face menor", "6 cm²", "0,0006 m²"]],
+  };
+  const chapter = { id: "medidas", title, blocks: [table] };
+  const html = renderToStaticMarkup(createElement(WorkedChapter, { chapter }));
+
+  expect(html.split(title)).toHaveLength(2);
+  expect(html).toContain('<table aria-labelledby="medidas-titulo">');
+  expect(html).toContain('<th scope="col">');
+  expect(html).toContain('<th scope="row">Área da face menor</th>');
+  expect(html).not.toContain("<caption>");
+});
+
 test("reúne os tópicos do roteiro e apresenta o conceito duplicado uma vez", () => {
   const chapters = [
     {

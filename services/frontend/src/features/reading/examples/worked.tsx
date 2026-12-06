@@ -79,10 +79,15 @@ function WorkedBlock({ block }: { block: Block }) {
 export function WorkedChapter({ chapter }: { chapter: Chapter }) {
   const labeled = /^Exemplo resolvido\s*·\s*(.+)$/u.exec(chapter.title);
   const Heading = chapter.level === 3 ? "h3" : chapter.level === 4 ? "h4" : "h2";
+  const heading = {
+    id: `${chapter.id}-titulo`,
+    title: chapter.title,
+  };
+
   return (
     <section id={chapter.id} className="st-worked st-box st-worked-chapter">
       <header>
-        <Heading id={`${chapter.id}-titulo`}>
+        <Heading id={heading.id}>
           <Icon name="lesson" size={30} />
           <span>
             {labeled ? (
@@ -100,13 +105,7 @@ export function WorkedChapter({ chapter }: { chapter: Chapter }) {
         {keyed(chapter.blocks).map(({ key, value }, i) => {
           const next = chapter.blocks[i + 1];
           if (value.type === "paragraph" && next?.type === "table" && next.caption) {
-            return (
-              <ReadingText
-                key={key}
-                blocks={[value, next]}
-                heading={{ title: chapter.title, id: `${chapter.id}-titulo` }}
-              />
-            );
+            return <ReadingText key={key} blocks={[value, next]} heading={heading} />;
           }
 
           if (
@@ -115,6 +114,10 @@ export function WorkedChapter({ chapter }: { chapter: Chapter }) {
             chapter.blocks[i - 1]?.type === "paragraph"
           ) {
             return null;
+          }
+
+          if (value.type === "table") {
+            return <ReadingText key={key} blocks={[value]} heading={heading} />;
           }
 
           return <WorkedBlock key={key} block={value} />;

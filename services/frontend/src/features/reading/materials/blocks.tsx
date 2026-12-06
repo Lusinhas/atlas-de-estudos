@@ -41,6 +41,10 @@ export function ReadingText({
           return null;
         }
 
+        if (value.type === "table" && heading && value.caption === heading.title) {
+          return <Comparison key={key} table={value} heading={heading} />;
+        }
+
         if (value.type === "callout") {
           const recap = value.title?.match(/^Retomada:\s*(.+)$/i);
           if (recap) {
@@ -91,7 +95,7 @@ function Comparison({
   table,
   heading,
 }: {
-  description: Block;
+  description?: Block;
   table: Block;
   heading?: Heading;
 }) {
@@ -105,7 +109,7 @@ function Comparison({
           <Prose compact text={table.caption} />
         </h4>
       )}
-      <RichBlock value={description} />
+      {description && <RichBlock value={description} />}
       <Table
         item={{ ...table, caption: undefined }}
         labelledBy={shared?.id ?? id}
