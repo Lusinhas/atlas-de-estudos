@@ -1,7 +1,7 @@
 import type { Reading } from "~/features/reading/publication";
 import { lessonLink } from "~/features/study/routing";
-import { RichText } from "~/ui/content";
 import { AtlasIcon, Icon } from "~/ui/elements";
+import { UnitIntroduction, unitLink } from "./unit";
 
 export function Sequence({
   data,
@@ -21,7 +21,7 @@ export function Sequence({
       : "/aulas";
   const title = strategy ? "Estratégias de prova" : lesson.course?.title || "Aulas";
   const unit = quick ? undefined : study.unit;
-  const start = unit?.lessons?.[0];
+  const start = unitLink(unit?.lessons?.[0], lesson);
   const total = study.courseTotal;
   const position = study.coursePosition;
   const kind = strategy ? "Estratégia" : "Aula";
@@ -45,37 +45,14 @@ export function Sequence({
         <Icon name="arrow" size={17} />
       </a>
       {unit &&
-        start &&
-        (start.slug !== lesson.urlSlug ? (
+        (start && !start.current ? (
           <SequenceLink
             href={`${base}/${encodeURIComponent(start.slug)}`}
             label="Abertura da unidade"
             title={start.title}
           />
         ) : (
-          <details>
-            <summary className="st-sequence-row">
-              <span className="st-sequence-copy">
-                <small>Introdução à unidade</small>
-                <strong>{unit.title}</strong>
-              </span>
-              <Icon name="down" size={17} />
-            </summary>
-            <div className="st-sequence-unit">
-              {unit.opening?.map((text) => (
-                <RichText key={text} value={text} />
-              ))}
-              {unit.lessons.map((item) => (
-                <a
-                  key={item.slug}
-                  href={`${base}/${encodeURIComponent(item.slug)}`}
-                  aria-current={item.slug === lesson.urlSlug ? "page" : undefined}
-                >
-                  {item.title}
-                </a>
-              ))}
-            </div>
-          </details>
+          <UnitIntroduction unit={unit} lesson={lesson} base={base} />
         ))}
       {previous && (
         <SequenceLink

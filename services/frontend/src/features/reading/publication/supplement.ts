@@ -2,6 +2,14 @@ import type { Stage } from "~/features/training/stages";
 import type { Lesson } from "./lesson";
 
 type Pair = [string, string];
+type UnitLesson =
+  | string
+  | {
+      title?: string;
+      slug?: string;
+      urlSlug?: string;
+      id?: string;
+    };
 
 export interface Example {
   title?: string;
@@ -28,7 +36,7 @@ export interface Study {
     title: string;
     opening: string[];
     terms: Pair[];
-    lessons: { title: string; slug: string }[];
+    lessons?: (UnitLesson | null)[];
   };
   fractionModel?: {
     selected: number;

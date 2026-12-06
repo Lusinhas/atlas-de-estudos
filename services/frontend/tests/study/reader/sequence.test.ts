@@ -36,6 +36,29 @@ test("uma unidade antiga sem lista de aulas mantém o retorno ao curso", () => {
   expect(html).toContain("Início da sequência");
 });
 
+test("a unidade usa a rota da aula e não cria links para referências sem destino", () => {
+  const unit = {
+    title: "Cartografia",
+    opening: ["Observe a legenda."],
+    terms: [],
+    lessons: [
+      { urlSlug: "escala cartográfica", title: "Comparar escalas" },
+      { title: "Sem endereço" },
+      "mapa",
+    ],
+  };
+  const card = view({ lesson, study: { unit } });
+  expect(card).toContain("Abertura da unidade");
+  expect(card).toContain('href="/aulas/geografia/escala%20cartogr%C3%A1fica"');
+
+  const incomplete = { ...unit, lessons: [unit.lessons[1], "mapa"] };
+  const incompleteCard = view({ lesson, study: { unit: incomplete } });
+  expect(incompleteCard).not.toContain("/undefined");
+  expect(incompleteCard).not.toContain("Sem endereço");
+  expect(incompleteCard).toContain("Observe a legenda.");
+  expect(incompleteCard).toContain('href="/aulas/geografia/mapa" aria-current="page"');
+});
+
 test("a unidade preserva sua introdução, aula atual, progresso e destinos", () => {
   const unit = {
     title: "Cartografia",
@@ -48,8 +71,8 @@ test("a unidade preserva sua introdução, aula atual, progresso e destinos", ()
   };
   const data = {
     lesson,
-    previous: { ...lesson, urlSlug: "legenda" },
-    next: { ...lesson, urlSlug: "escala" },
+    previous: { ...lesson, id: "legenda", slug: "legenda", urlSlug: "legenda" },
+    next: { ...lesson, id: "escala", slug: "escala", urlSlug: "escala" },
     study: { coursePosition: 2, courseTotal: 4, unit },
   };
   const card = view(data);

@@ -609,6 +609,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [header.tsx](../../services/frontend/src/features/reading/layout/header.tsx) — Compõe o cabeçalho da aula com sua identificação e navegação contextual.
 - [index.ts](../../services/frontend/src/features/reading/layout/index.ts) — Expõe o cabeçalho do leitor, as abas de modo e a navegação sequencial.
 - [sequence.tsx](../../services/frontend/src/features/reading/layout/sequence.tsx) — Oferece os destinos de leitura anterior e seguinte quando presentes na sequência.
+- [unit.tsx](../../services/frontend/src/features/reading/layout/unit.tsx) — Resolve os endereços da unidade e mostra sua introdução e os links disponíveis.
 - [tabs.tsx](../../services/frontend/src/features/reading/layout/tabs.tsx) — Constrói os destinos dos modos de leitura e destaca a aba selecionada.
 
 **[features/reading/materials/](../../services/frontend/src/features/reading/materials/)**
