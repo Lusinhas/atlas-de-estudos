@@ -68,6 +68,11 @@ test("uma banca selecionada preserva nome, destino e foco ao mudar de tamanho", 
   ]);
   expect((await compareBoard(left, other, "AFA", destination)).issues).toEqual([]);
 
+  const check = other.getByRole("checkbox", { name: "AFA" });
+  await check.evaluate((node) => node.setAttribute("tabindex", "-1"));
+  expect((await compareBoard(left, other, "AFA", destination)).issues).toHaveLength(1);
+  await check.evaluate((node) => node.removeAttribute("tabindex"));
+
   await right.evaluate((node) => {
     node.style.width = "30px";
   });

@@ -78,7 +78,8 @@ async function inspectGroup(page: Page, expected: string, destination: string) {
   const dimensions = await selected.evaluate((node) => {
     const panel = node.closest("fieldset");
     const wrap = panel?.getBoundingClientRect();
-    const bounds = node.getBoundingClientRect();
+    const hitArea = node instanceof HTMLInputElement ? node.labels?.[0] : node;
+    const bounds = (hitArea ?? node).getBoundingClientRect();
 
     return {
       width: bounds.width,
@@ -96,6 +97,7 @@ async function inspectGroup(page: Page, expected: string, destination: string) {
   expect(dimensions.width).toBeGreaterThanOrEqual(44);
   expect(dimensions.height).toBeGreaterThanOrEqual(44);
   expect(dimensions.inside).toBe(true);
+  await checkFocus(selected);
 }
 
 async function inspectLink(link: Locator, label: string, destination: string) {
@@ -104,6 +106,13 @@ async function inspectLink(link: Locator, label: string, destination: string) {
   await expect(link).toHaveAccessibleName(label);
   await expect(link).toHaveAttribute("href", destination);
   await expect(link).toHaveAttribute("aria-current", "true");
+  await checkFocus(link);
+}
+
+async function checkFocus(link: Locator) {
+  expect(
+    await link.evaluate((node) => (node as HTMLElement).tabIndex),
+  ).toBeGreaterThanOrEqual(0);
   await link.focus();
   try {
     await expect(link).toBeFocused();
