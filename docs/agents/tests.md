@@ -83,7 +83,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [book.spec.ts](../../tests/suites/features/results/book.spec.ts) — Percorre as duas páginas de um caderno, confere o foco e conserva seu contexto ao abrir questões.
     - **profile/**
 
-      - [username.spec.ts](../../tests/suites/features/profile/username.spec.ts) — Salva e remove o nome de usuário pelo perfil e confirma a persistência após recarregar.
+      - [username.spec.ts](../../tests/suites/features/profile/username.spec.ts) — Confere a persistência do nome de usuário e a expansão dos formulários da conta pelo teclado com as duas preferências de movimento.
 
     - **recovery/**
       - [email.spec.ts](../../tests/suites/features/recovery/email.spec.ts) — Retorna ao login após solicitar recuperação, redefine a senha por e-mail e confere os fatores e o cookie persistente por HTTPS.

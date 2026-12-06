@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { signIn, studentSite } from "~/features/identity/fixture";
+import { closeBrowser } from "~/platform/hosting";
 
 test("a conta identifica pelo nome, conserva o e-mail de acesso e permite remover o nome", async ({
   page,
@@ -34,5 +35,65 @@ test("a conta identifica pelo nome, conserva o e-mail de acesso e permite remove
     await expect(profile).not.toContainText("Ana_42");
   } finally {
     await site.close();
+  }
+});
+
+test("os formulários da conta expandem e recolhem pelo teclado", async ({ page }) => {
+  const site = await studentSite();
+
+  try {
+    await page.emulateMedia({ reducedMotion: "no-preference" });
+    await signIn(page, site.origin, site.first);
+    await expect(page.getByRole("heading", { name: "Minha conta" })).toBeVisible();
+
+    for (const name of ["username", "currentPassword"]) {
+      const field = page.locator(`input[name="${name}"]`);
+      const panel = page.locator("details").filter({ has: field });
+      const summary = panel.locator("summary");
+      await panel.evaluate((details) => {
+        details.addEventListener("transitionrun", (event) => {
+          if (
+            event instanceof TransitionEvent &&
+            event.propertyName === "--panel-opacity"
+          ) {
+            details.setAttribute(
+              "data-test-transition",
+              details.hasAttribute("open") ? "opening" : "closing",
+            );
+          }
+        });
+      });
+
+      await summary.press("Enter");
+      await expect(panel).toHaveAttribute("data-test-transition", "opening");
+      await expect(field).toBeVisible();
+      expect(
+        await panel.evaluate(
+          (details) =>
+            getComputedStyle(details, "::details-content").transitionProperty,
+        ),
+      ).toContain("grid-template-rows");
+      await panel.evaluate(async (details) => {
+        const animations = details.getAnimations({ subtree: true });
+        await Promise.all(animations.map((animation) => animation.finished));
+      });
+      await summary.press("Space");
+      await expect(panel).toHaveAttribute("data-test-transition", "closing");
+      await expect(field).toBeHidden();
+      await expect(summary).toBeFocused();
+    }
+
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    const username = page.locator('input[name="username"]');
+    const panel = page.locator("details").filter({ has: username });
+    await panel.locator("summary").press("Enter");
+    await expect(username).toBeVisible();
+    expect(
+      await panel.evaluate(
+        (details) => getComputedStyle(details, "::details-content").transitionDuration,
+      ),
+    ).toBe("0s");
+  } finally {
+    await closeBrowser(page, site);
   }
 });

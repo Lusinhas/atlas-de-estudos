@@ -5,7 +5,7 @@ import { submit } from "~/features/identity/session";
 
 export function Password() {
   return (
-    <details className="panel account-panel account-disclosure">
+    <details className="panel account-panel account-disclosure disclosure">
       <summary>
         <span className="account-glyph">
           <LockKeyhole aria-hidden="true" size={21} />
@@ -18,17 +18,19 @@ export function Password() {
           Alterar senha <ChevronDown aria-hidden="true" size={16} />
         </span>
       </summary>
-      <Action
-        label="Salvar nova senha"
-        perform={async (data) => {
-          await submit("password", Object.fromEntries(data));
-          navigate("/?conta=entrar&senha=alterada");
-        }}
-      >
-        <Secret name="currentPassword" label="Senha atual" />
-        <Secret name="newPassword" label="Nova senha" creating />
-        <p>Após a alteração, entre novamente em cada aparelho.</p>
-      </Action>
+      <div className="disclosure-content">
+        <Action
+          label="Salvar nova senha"
+          perform={async (data) => {
+            await submit("password", Object.fromEntries(data));
+            navigate("/?conta=entrar&senha=alterada");
+          }}
+        >
+          <Secret name="currentPassword" label="Senha atual" />
+          <Secret name="newPassword" label="Nova senha" creating />
+          <p>Após a alteração, entre novamente em cada aparelho.</p>
+        </Action>
+      </div>
     </details>
   );
 }

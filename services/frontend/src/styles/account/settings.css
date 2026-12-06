@@ -86,17 +86,17 @@
   display: none;
 }
 .account-disclosure[open] summary svg.lucide-chevron-down {
-  rotate: 180deg;
+  transform: rotate(180deg);
 }
 .account-dialog > .editor-form,
-.account-disclosure > .editor-form,
+.account-disclosure :where(.disclosure-content) > .editor-form,
 .account-logout > .editor-form {
   border: 0;
   padding: 0;
   box-shadow: none;
   background: transparent;
 }
-.account-disclosure > .editor-form {
+.account-disclosure :where(.disclosure-content) > .editor-form {
   padding-block-start: 1.2rem;
   margin-block-start: 1.2rem;
   border-top: 1px solid #dbe3ee;

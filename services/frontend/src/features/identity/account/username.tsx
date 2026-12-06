@@ -14,7 +14,7 @@ export function Username({
   const [busy, setBusy] = useState(false);
 
   return (
-    <details className="panel account-panel account-disclosure">
+    <details className="panel account-panel account-disclosure disclosure">
       <summary>
         <span className="account-glyph">
           <AtSign aria-hidden="true" size={21} />
@@ -28,38 +28,40 @@ export function Username({
           <ChevronDown aria-hidden="true" size={16} />
         </span>
       </summary>
-      <Action
-        label="Salvar nome de usuário"
-        onBusy={setBusy}
-        perform={async (data, signal) => {
-          const name = String(data.get("username") ?? "").trim();
-          const { username } = await updateUsername(name || null, signal);
-          onChange(username);
-          edit(username ?? "");
-          return username ? "Nome de usuário salvo." : "Nome de usuário removido.";
-        }}
-      >
-        <label>
-          Nome de usuário
-          <input
-            name="username"
-            autoComplete="off"
-            autoCapitalize="none"
-            spellCheck={false}
-            disabled={busy}
-            minLength={3}
-            maxLength={32}
-            pattern={"[A-Za-z0-9._\\-]{3,32}"}
-            aria-describedby="perfil-nome-ajuda"
-            value={value}
-            onChange={(event) => edit(event.target.value)}
-          />
-        </label>
-        <p id="perfil-nome-ajuda">
-          Use de 3 a 32 letras de A a Z, números, pontos, hífens ou sublinhados. Para
-          remover o nome, deixe o campo vazio e salve.
-        </p>
-      </Action>
+      <div className="disclosure-content">
+        <Action
+          label="Salvar nome de usuário"
+          onBusy={setBusy}
+          perform={async (data, signal) => {
+            const name = String(data.get("username") ?? "").trim();
+            const { username } = await updateUsername(name || null, signal);
+            onChange(username);
+            edit(username ?? "");
+            return username ? "Nome de usuário salvo." : "Nome de usuário removido.";
+          }}
+        >
+          <label>
+            Nome de usuário
+            <input
+              name="username"
+              autoComplete="off"
+              autoCapitalize="none"
+              spellCheck={false}
+              disabled={busy}
+              minLength={3}
+              maxLength={32}
+              pattern={"[A-Za-z0-9._\\-]{3,32}"}
+              aria-describedby="perfil-nome-ajuda"
+              value={value}
+              onChange={(event) => edit(event.target.value)}
+            />
+          </label>
+          <p id="perfil-nome-ajuda">
+            Use de 3 a 32 letras de A a Z, números, pontos, hífens ou sublinhados. Para
+            remover o nome, deixe o campo vazio e salve.
+          </p>
+        </Action>
+      </div>
     </details>
   );
 }
