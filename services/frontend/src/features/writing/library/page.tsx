@@ -86,22 +86,18 @@ export function Workshop({ url, listing, boards, library }: Props) {
         </form>
       )}
       <div data-catalog-results tabIndex={-1}>
-        {listing.items.length || hasActivity ? (
-          <ul
-            className="pr-list"
-            aria-label={first ? "Propostas de redação" : tab.title}
-          >
-            {hasActivity && (
-              <Row
-                href={activityPath}
-                items={["Atividade adaptada pelo Atlas"]}
-                title={activityTitle}
-                action="Abrir atividade"
-              />
-            )}
-            {listing.items.map(writingRow)}
-          </ul>
-        ) : (
+        <ul className="pr-list" aria-label={first ? "Propostas de redação" : tab.title}>
+          {hasActivity && (
+            <Row
+              href={activityPath}
+              items={["Atividade adaptada pelo Atlas"]}
+              title={activityTitle}
+              action="Abrir atividade"
+            />
+          )}
+          {listing.items.map(writingRow)}
+        </ul>
+        {!listing.items.length && !hasActivity && (
           <p className="pr-shelf-notice" role="status">
             <AtlasIcon name={published ? "search" : "lesson"} size={19} />
             {published
