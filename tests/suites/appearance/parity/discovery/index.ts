@@ -5,7 +5,7 @@ import { scanFrame } from "./scan";
 
 export { pairControls } from "./pairing";
 
-type Details = ReturnType<typeof describe>;
+type Details = NonNullable<ReturnType<typeof describe>>;
 export type Control = Details & { locator: Locator; frame: string; key: string };
 
 export async function discover(page: Page): Promise<Control[]> {
@@ -28,16 +28,24 @@ export async function discover(page: Page): Promise<Control[]> {
       for (let index = 0; index < candidates.length; index += 24) {
         const batch = candidates.slice(index, index + 24).map(async (entry) => {
           const source = frame.locator(entry.source);
-          const data = await source.evaluate(describe);
+          const data = await source.evaluateAll(describe);
+          if (!data) {
+            return;
+          }
+
           const locator =
             entry.target === entry.source ? source : frame.locator(entry.target);
           const semantic = await accessible(source, data);
+          if (!semantic) {
+            return;
+          }
+
           const control = { ...data, ...semantic, locator, frame: path.name, key: "" };
           control.key = identity(control);
 
           return control;
         });
-        result.push(...(await Promise.all(batch)));
+        result.push(...(await Promise.all(batch)).filter((control) => !!control));
       }
     }
   } finally {
@@ -70,7 +78,20 @@ async function accessible(locator: Locator, data: Details) {
     return { role: data.role || inputRoles[data.type] || "textbox", name: data.name };
   }
 
-  const [first] = await locator.ariaSnapshotJSON({ depth: 1, timeout: 4000 });
+  const snapshot = await locator
+    .ariaSnapshotJSON({ depth: 1, timeout: 4000 })
+    .catch(async (error: unknown) => {
+      if ((await locator.count()) === 0) {
+        return;
+      }
+
+      throw error;
+    });
+  if (!snapshot) {
+    return;
+  }
+
+  const [first] = snapshot;
   const node = first as { role?: string; name?: string } | undefined;
   const role =
     node?.role && !["text", "fragment", "generic"].includes(node.role) ? node.role : "";

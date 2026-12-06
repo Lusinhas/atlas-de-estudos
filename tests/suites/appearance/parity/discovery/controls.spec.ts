@@ -1,5 +1,29 @@
 import { expect, test } from "@playwright/test";
 import { discover, pairControls } from ".";
+import { describe } from "./description";
+
+test("ignora controles que a navegação retirou entre a descoberta e a descrição", async ({
+  page,
+}) => {
+  await page.setContent(`
+    <section aria-labelledby="equipe">
+      <h2 id="equipe">Área da equipe</h2>
+      <button aria-labelledby="equipe" popovertarget="menu">Abrir</button>
+      <div id="menu" popover></div>
+    </section>
+  `);
+  const current = await page.locator("button").evaluateAll(describe);
+  expect(current?.name).toBe("Área da equipe");
+  expect(current?.state).toBe("popover=false");
+
+  const previous = await page.locator("button").evaluateHandle((button) => {
+    button.parentElement?.remove();
+    return [button];
+  });
+  expect(await previous.evaluate(describe)).toBeUndefined();
+  expect(await page.locator("button").evaluateAll(describe)).toBeUndefined();
+  await previous.dispose();
+});
 
 test("descobre controles nativos, ações de script, shadow DOM e quadros permitidos", async ({
   page,

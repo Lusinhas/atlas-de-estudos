@@ -1,4 +1,8 @@
-export function describe(element: Element) {
+export function describe([element]: Element[]) {
+  if (!element?.isConnected) {
+    return;
+  }
+
   const node = element as HTMLElement;
   const role = node.getAttribute("role")?.split(/\s+/)[0] ?? "";
   const input = node instanceof HTMLInputElement ? node : undefined;
@@ -42,7 +46,6 @@ export function describe(element: Element) {
 
     return clone.textContent;
   };
-  const text = () => clean(node.textContent || node.textContent);
   const name =
     labelled(node) ||
     clean(labels.map(label).join(" ")) ||
@@ -54,7 +57,7 @@ export function describe(element: Element) {
       : "") ||
     (select || input || node.isContentEditable || node instanceof HTMLTextAreaElement
       ? ""
-      : text()) ||
+      : clean(node.textContent)) ||
     clean(
       node.getAttribute("title") ||
         node.getAttribute("placeholder") ||
