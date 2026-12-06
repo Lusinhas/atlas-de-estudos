@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { scoped } from "~/features/identity/session/scope";
 import { Exercises, Notes, useProgress } from "~/features/reading/actions";
+import { Completion } from "~/features/reading/completion";
 import { Examples, Theory } from "~/features/reading/content";
 import { modesFor, ReaderHeader, Sequence, Tabs } from "~/features/reading/layout";
 import { Sources } from "~/features/reading/materials";
@@ -20,7 +21,6 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
   const strategy = lesson.course?.slug === "estrategias-de-prova";
   const progress = useProgress(lesson, path);
   const [size, setSize] = useState(1);
-  const [error, setError] = useState("");
   useEffect(() => {
     const value = localStorage.getItem(scoped("atlas.reader.size"));
 
@@ -75,23 +75,7 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
                   url={path}
                 />
                 <div className="st-lessonactions">
-                  <button
-                    type="button"
-                    className="st-btn st-primary st-complete"
-                    aria-pressed={progress.complete}
-                    onClick={() =>
-                      progress
-                        .toggle()
-                        .catch(() => setError("Não foi possível salvar a leitura."))
-                    }
-                  >
-                    {progress.complete
-                      ? strategy
-                        ? "Estratégia concluída"
-                        : "Aula concluída"
-                      : `Marcar ${strategy ? "estratégia" : "aula"} como concluída`}
-                  </button>
-                  {error && <p role="status">{error}</p>}
+                  <Completion key={lesson.id} progress={progress} strategy={strategy} />
 
                   {data.previous && (
                     <Link href={lessonLink(data.previous)}>

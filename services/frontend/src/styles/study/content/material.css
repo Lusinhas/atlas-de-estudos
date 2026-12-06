@@ -154,7 +154,13 @@
     420 var(--table-font, 1em) / 1.52 Inter,
     sans-serif;
 }
-.st-comparison .rich-table :is(th, td) {
+.st-comparison tbody th {
+  background: transparent;
+  font-weight: 590;
+  color: #304762;
+}
+.st-comparison .rich-table th,
+.st-comparison .rich-table td {
   min-width: 9ch;
   vertical-align: top;
   padding: var(--table-block, 11.84px) var(--table-inline, 15.2px);
@@ -170,11 +176,6 @@
   margin: 0;
   max-width: 70ch;
   color: #415776;
-}
-.st-comparison tbody th {
-  background: transparent;
-  font-weight: 590;
-  color: #304762;
 }
 .st-comparison tbody tr:nth-child(even) {
   background: #f6f9fe;

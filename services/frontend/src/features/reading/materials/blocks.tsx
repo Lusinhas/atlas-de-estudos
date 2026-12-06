@@ -69,7 +69,10 @@ export function ReadingText({
               key={key}
             >
               <strong>
-                <AtlasIcon name="notebook" size={20} />
+                <AtlasIcon
+                  name={value.title === "Exemplo" ? "lesson" : "notebook"}
+                  size={20}
+                />
                 <Prose compact text={value.title} />
               </strong>
               <Prose text={value.text} />

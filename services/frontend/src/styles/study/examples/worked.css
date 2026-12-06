@@ -186,7 +186,7 @@
 .st-lab-choices button[aria-pressed="true"] {
   border-color: #7391c1;
   background: #cadaf5;
-  box-shadow: none;
+  box-shadow: 0 2px #91a9ce;
 }
 .st-lab h3 {
   padding: 13.6px 16px 8.8px;

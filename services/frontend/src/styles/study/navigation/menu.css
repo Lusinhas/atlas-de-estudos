@@ -12,6 +12,9 @@
     650 13.92px / 1.24 Inter,
     sans-serif;
 }
+.st-study .st-options > .st-contents-trigger:is(:hover, :focus-visible) {
+  transform: none;
+}
 .st-options > div {
   padding-left: 9.6px;
   margin-left: 4.8px;

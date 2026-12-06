@@ -8,6 +8,8 @@ import {
 import type { Lesson } from "~/features/reading/publication";
 
 export interface Progress {
+  ready: boolean;
+  unavailable: boolean;
   complete: boolean;
   approved: boolean;
   version: string;
@@ -16,16 +18,24 @@ export interface Progress {
 }
 
 export function useProgress(lesson: Lesson, path: string): Progress {
+  const [loaded, setLoaded] = useState<{ lesson: string; available: boolean }>();
   const [complete, setRead] = useState(false);
   const [approved, setApproved] = useState(false);
   const [version, setVersion] = useState("");
   useEffect(() => {
     let active = true;
-    isComplete("lesson", lesson.slug).then((v) => {
-      if (active) {
-        setRead(v);
-      }
-    });
+    isComplete("lesson", lesson.slug)
+      .then((stored) => {
+        if (active) {
+          setRead(stored);
+          setLoaded({ lesson: lesson.slug, available: true });
+        }
+      })
+      .catch(() => {
+        if (active) {
+          setLoaded({ lesson: lesson.slug, available: false });
+        }
+      });
     fetch(`/api/assessments/${lesson.id}`)
       .then(async (r) => {
         if (!r.ok) {
@@ -61,5 +71,13 @@ export function useProgress(lesson: Lesson, path: string): Progress {
     setApproved(true);
   }
 
-  return { complete, approved, version, toggle, approve };
+  return {
+    ready: loaded?.lesson === lesson.slug && loaded.available,
+    unavailable: loaded?.lesson === lesson.slug && !loaded.available,
+    complete,
+    approved,
+    version,
+    toggle,
+    approve,
+  };
 }

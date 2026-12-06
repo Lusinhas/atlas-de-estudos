@@ -56,8 +56,9 @@
   letter-spacing: normal;
 }
 .st-formula-example h2 > svg {
-  width: 29.24px;
-  height: 29.24px;
+  box-sizing: content-box;
+  width: 19px;
+  height: 19px;
   padding: 5.12px;
   color: #365b8c;
 }

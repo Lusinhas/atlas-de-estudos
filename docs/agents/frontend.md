@@ -553,6 +553,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [progress.ts](../../services/frontend/src/features/reading/actions/progress.ts) — Carrega o progresso da aula no aparelho e coordena as atualizações de conclusão.
 - [prompts.ts](../../services/frontend/src/features/reading/actions/prompts.ts) — Organiza enunciados e resoluções das atividades de cada aula e preserva a relação entre as perguntas e seus exemplos.
 
+**[features/reading/completion/](../../services/frontend/src/features/reading/completion/)**
+
+- [index.tsx](../../services/frontend/src/features/reading/completion/index.tsx) — Confere a gravação local e anima a mudança do botão de conclusão da aula ou estratégia.
+- [state.css](../../services/frontend/src/features/reading/completion/state.css) — Define a confirmação visual e as transições do texto, da cor e do ícone de conclusão.
+
 **[features/reading/circuit/](../../services/frontend/src/features/reading/circuit/)**
 
 - [diagram.tsx](../../services/frontend/src/features/reading/circuit/diagram.tsx) — Desenha o circuito correspondente às escolhas feitas no laboratório da aula.

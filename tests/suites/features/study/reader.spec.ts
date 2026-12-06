@@ -15,6 +15,17 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
   );
   await tabs.getByRole("link", { name: "Teoria" }).click();
   await page.getByRole("button", { name: "Marcar aula como concluída" }).click();
+  const completed = page.getByRole("button", { name: "Aula concluída", exact: true });
+  await expect(completed).toHaveAttribute("aria-pressed", "true");
+  await expect(completed.locator('[data-current="true"] svg')).toBeVisible();
+  await completed.blur();
+  await page.mouse.move(0, 0);
+  await expect(completed).toHaveCSS("background-color", "rgb(39, 115, 84)");
+  const current = completed.locator('[data-current="true"]');
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await expect(current).toHaveCSS("transition-duration", "0.19s, 0.21s");
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await expect(current).toHaveCSS("transition-duration", "0s");
   await tabs.getByRole("link", { name: "Exercícios" }).click();
   await page.getByRole("button", { name: "Iniciar verificação" }).click();
 
