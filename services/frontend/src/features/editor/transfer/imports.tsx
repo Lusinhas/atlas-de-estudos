@@ -1,5 +1,6 @@
 import { useRef, useState } from "react";
 import { useAction } from "~/features/editor/session";
+import { Toast } from "~/ui/elements";
 import { ImportBatch, sendVolume } from "./upload";
 
 export function Imports({ token }: { token: string }) {
@@ -67,7 +68,7 @@ export function Imports({ token }: { token: string }) {
             {completed} de {batch.current.total} volumes importados.
           </p>
         )}
-        {action.message && <p role="status">{action.message}</p>}
+        <Toast {...action.notice} />
       </form>
     </>
   );

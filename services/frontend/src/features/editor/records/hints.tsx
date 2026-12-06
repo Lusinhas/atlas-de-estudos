@@ -95,11 +95,7 @@ export function Hints({ state }: { state: EditorState }) {
               </span>
             </a>
           </div>
-          {action.failed && <p role="alert">{action.message}</p>}
-          <Toast
-            message={action.failed ? "" : action.message}
-            dismiss={action.dismiss}
-          />
+          <Toast {...action.notice} />
         </form>
       </div>
     </section>

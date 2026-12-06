@@ -37,7 +37,7 @@ export async function request(
   return result;
 }
 
-export function useAction() {
+export function useAction(successTone: "success" | "info" = "success") {
   const busy = useRef(false);
   const [pending, setPending] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -68,5 +68,6 @@ export function useAction() {
 
   const dismiss = useCallback(() => setMessage(""), []);
 
-  return { run, pending, message, failed, dismiss };
+  const notice = { message, dismiss, tone: failed ? "error" : successTone } as const;
+  return { run, pending, notice };
 }

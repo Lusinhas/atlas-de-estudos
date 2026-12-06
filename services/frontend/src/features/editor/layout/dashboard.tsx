@@ -5,7 +5,7 @@ import {
   request,
   useAction,
 } from "~/features/editor/session";
-import { ButtonLink, PanelSummary } from "~/ui/elements";
+import { ButtonLink, PanelSummary, Toast } from "~/ui/elements";
 import { DrawIcon } from "~/ui/elements/symbols";
 
 const userMark = "M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z M4.5 21v-2a7.5 6 0 0 1 15 0v2";
@@ -83,7 +83,7 @@ export function EditorAccount({
           </>
         )}
       </div>
-      {action.message && <p role="status">{action.message}</p>}
+      <Toast {...action.notice} />
     </details>
   );
 }

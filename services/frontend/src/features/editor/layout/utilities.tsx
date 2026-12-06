@@ -1,6 +1,6 @@
 import { type FormEvent, useState } from "react";
 import { type EditorState, request, useAction } from "~/features/editor/session";
-import { ButtonLink, PanelSummary } from "~/ui/elements";
+import { ButtonLink, PanelSummary, Toast } from "~/ui/elements";
 import { DrawIcon } from "~/ui/elements/symbols";
 
 export function Utilities({ state }: { state: EditorState }) {
@@ -83,7 +83,7 @@ export function Utilities({ state }: { state: EditorState }) {
         <button className="button primary" disabled={action.pending} type="submit">
           {institution ? "Salvar instituição" : title}
         </button>
-        {action.message && <p role="status">{action.message}</p>}
+        <Toast {...action.notice} />
         {saved && (
           <ButtonLink href={`/admin/${state.section}/${encodeURIComponent(saved)}`}>
             Editar registro

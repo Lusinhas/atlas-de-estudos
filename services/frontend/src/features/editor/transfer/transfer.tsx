@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { request, useAction } from "~/features/editor/session";
+import { Toast } from "~/ui/elements";
 import { Imports } from "./imports";
 
 interface Part {
@@ -10,7 +11,7 @@ interface Part {
 
 export function Transfer({ token }: { token: string }) {
   const [parts, setParts] = useState<Part[]>([]);
-  const action = useAction();
+  const action = useAction("info");
 
   return (
     <>
@@ -32,7 +33,7 @@ export function Transfer({ token }: { token: string }) {
         >
           Preparar exportação
         </button>
-        {action.message && <p role="status">{action.message}</p>}
+        <Toast {...action.notice} />
         {parts.map((part) => (
           <a key={part.url} href={part.url} download={part.filename}>
             {part.filename} {part.count} registros

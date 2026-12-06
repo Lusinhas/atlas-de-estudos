@@ -7,7 +7,7 @@ import {
   resources,
   useAction,
 } from "~/features/editor/session";
-import { ButtonLink } from "~/ui/elements";
+import { ButtonLink, Toast } from "~/ui/elements";
 
 export function RecordForm({ state }: { state: EditorState }) {
   const { section, token = "", item } = state;
@@ -110,7 +110,7 @@ export function RecordForm({ state }: { state: EditorState }) {
           </button>
         )}
       </div>
-      {action.message && <p role="status">{action.message}</p>}
+      <Toast {...action.notice} />
     </form>
   );
 }

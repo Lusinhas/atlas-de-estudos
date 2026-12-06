@@ -120,7 +120,14 @@ test("a equipe busca uma aula, registra uma instituição e confere a auditoria"
   await page.getByLabel("Sigla", { exact: true }).fill("IR");
   await page.getByLabel("Identificador na URL").fill("instituto-revisao");
   await page.getByRole("button", { name: "Salvar instituição" }).click();
-  await expect(page.getByRole("status")).toHaveText("Instituição cadastrada.");
+  await expect(
+    page.getByRole("status").filter({ hasText: "Instituição cadastrada." }),
+  ).toHaveCount(1);
+  const notice = page.locator(".toast");
+  await expect(notice).toContainText("Instituição cadastrada.");
+  await notice.getByRole("button", { name: "Fechar aviso" }).click();
+  await expect(notice).toHaveCount(0);
+  await expect(page.getByRole("link", { name: "Editar registro" })).toBeVisible();
   await navigationTabs.getByRole("link", { name: "Auditoria" }).click();
   const history = page.getByRole("list", { name: "Alterações registradas" });
   const creation = history

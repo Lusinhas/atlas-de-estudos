@@ -1,5 +1,6 @@
 import type { FormEvent } from "react";
 import { Action, Secret } from "~/features/identity/controls";
+import { Toast } from "~/ui/elements";
 import { request, useAction } from "./request";
 
 export function Login() {
@@ -78,7 +79,7 @@ export function Account({ token, inline }: { token: string; inline?: boolean }) 
       <button className="button primary" type="submit" disabled={action.pending}>
         Alterar senha
       </button>
-      {action.message && <p role="status">{action.message}</p>}
+      <Toast {...action.notice} />
     </form>
   );
 }
