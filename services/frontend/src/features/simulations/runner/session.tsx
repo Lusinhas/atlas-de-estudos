@@ -10,6 +10,7 @@ import {
   type Session,
 } from "~/features/simulations/session";
 import { Setup } from "~/features/simulations/setup";
+import { Toast } from "~/ui/elements";
 import { Active } from "./active";
 
 export function Runner({ catalog, owner }: { catalog: Catalog; owner: string }) {
@@ -110,7 +111,7 @@ export function Runner({ catalog, owner }: { catalog: Catalog; owner: string }) 
           grading={grading}
         />
       )}
-      {message && <p role="status">{message}</p>}
+      <Toast message={message} tone="error" dismiss={() => show("")} />
     </div>
   );
 }

@@ -2,7 +2,7 @@ import { Save } from "lucide-react";
 import { useEffect, useState } from "react";
 import { getNote, saveNote } from "~/features/notebook/local";
 import { Panel } from "~/features/reading/materials";
-import { Icon } from "~/ui/elements";
+import { Icon, Toast } from "~/ui/elements";
 
 interface Props {
   id: string;
@@ -14,7 +14,8 @@ interface Props {
 export function Notes({ id, title, url, exercise }: Props) {
   const kind = exercise ? "exercise" : "lesson";
   const [draft, setDraft] = useState<string | null>(null);
-  const [message, setMessage] = useState("");
+  const [notice, setMessage] = useState<{ message: string; tone?: "error" }>();
+  const [unavailable, setUnavailable] = useState(false);
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
@@ -23,12 +24,13 @@ export function Notes({ id, title, url, exercise }: Props) {
     getNote(kind, id)
       .then((v) => {
         if (active) {
+          setUnavailable(false);
           setDraft(v);
         }
       })
       .catch(() => {
         if (active) {
-          setMessage("Recarregue a página para abrir este registro.");
+          setUnavailable(true);
         }
       });
 
@@ -46,9 +48,12 @@ export function Notes({ id, title, url, exercise }: Props) {
 
     try {
       await saveNote(kind, id, draft, title, url);
-      setMessage(exercise ? "Resposta salva." : "Anotação salva.");
+      setMessage({ message: exercise ? "Resposta salva." : "Anotação salva." });
     } catch {
-      setMessage("Não foi possível salvar. Tente novamente.");
+      setMessage({
+        message: "Não foi possível salvar. Tente novamente.",
+        tone: "error",
+      });
     } finally {
       setBusy(false);
     }
@@ -71,7 +76,7 @@ export function Notes({ id, title, url, exercise }: Props) {
             readOnly={draft === null || busy}
             onChange={(e) => {
               setDraft(e.target.value);
-              setMessage("");
+              setMessage(undefined);
             }}
             placeholder={
               exercise
@@ -95,7 +100,14 @@ export function Notes({ id, title, url, exercise }: Props) {
             {busy ? "Salvando…" : exercise ? "Salvar resposta" : "Salvar anotação"}
           </span>
         </button>
-        <span role="status">{message}</span>
+        {unavailable && (
+          <p role="status">Recarregue a página para abrir este registro.</p>
+        )}
+        <Toast
+          message={notice?.message ?? ""}
+          tone={notice?.tone}
+          dismiss={() => setMessage(undefined)}
+        />
       </fieldset>
     </div>
   );

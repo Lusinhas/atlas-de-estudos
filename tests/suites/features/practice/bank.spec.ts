@@ -72,7 +72,11 @@ test("as pistas e o motivo do erro acompanham a questão até o caderno", async 
   await page.getByRole("radio", { name: "Cálculo" }).check();
   await page.getByRole("button", { name: "Salvar motivo" }).click();
 
-  await expect(page.getByText("Motivo salvo.")).toBeVisible();
+  const notice = page.locator(".toast-card", { hasText: "Motivo salvo." });
+  await expect(notice).toBeVisible();
+  await notice.getByRole("button", { name: "Fechar aviso" }).click();
+  await expect(notice).toHaveCount(0);
+  await expect(page.getByText("Resposta incorreta", { exact: true })).toBeVisible();
 
   await page.goto("/caderno/erros");
 

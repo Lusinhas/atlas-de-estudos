@@ -104,7 +104,9 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
   await notes.click();
   await draft.fill("Rever a razão entre centímetros e metros.");
   await page.getByRole("button", { name: "Salvar anotação" }).click();
-  await expect(page.getByText("Anotação salva.", { exact: true })).toBeVisible();
+  await expect(
+    page.locator(".toast-card", { hasText: "Anotação salva." }),
+  ).toBeVisible();
   await page.reload();
   await notes.click();
   await expect(draft).toHaveValue("Rever a razão entre centímetros e metros.");

@@ -1,5 +1,5 @@
 import type { Progress } from "~/features/reading/actions/progress";
-import { Icon } from "~/ui/elements";
+import { Icon, Toast } from "~/ui/elements";
 import { useQuiz } from "./controller";
 import { QuizForm } from "./form";
 
@@ -52,7 +52,7 @@ export function Assessment({
           )}
         </p>
       )}
-      {error && <p role="alert">{error}</p>}
+      <Toast message={error} tone="error" dismiss={state.dismissError} />
       {!quiz && (
         <footer>
           <Icon name="lesson" size={16} />

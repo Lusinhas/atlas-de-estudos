@@ -2,7 +2,7 @@ import { useMemo } from "react";
 import type { Course } from "~/features/study/course";
 import { Banner, Link, Trail } from "~/features/study/layout";
 import { introductions } from "~/features/training/directory/copy";
-import { Icon } from "~/ui/elements";
+import { Icon, Toast } from "~/ui/elements";
 import { groupedActivities } from "./activity";
 import type { Stage } from "./outline";
 import { useCourseProgress } from "./progress";
@@ -17,7 +17,10 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
   const stage =
     stages.find((s) => s.slug === url.searchParams.get("etapa")) ?? stages[0];
   const sections = useMemo(() => groupedActivities(stage?.items), [stage]);
-  const { done, error, toggle } = useCourseProgress(stages, url.pathname);
+  const { done, error, unavailable, toggle, dismissError } = useCourseProgress(
+    stages,
+    url.pathname,
+  );
   const description = track.description?.trim();
   const introduction =
     description && description !== `Etapas de ${track.title}.`
@@ -68,7 +71,8 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
           </span>
         </label>
       </section>
-      {error && <p role="status">{error}</p>}
+      {unavailable && <p role="status">O progresso não pôde ser carregado.</p>}
+      <Toast message={error} tone="error" dismiss={dismissError} />
       {!stage && <p>As atividades deste treino ainda não foram publicadas.</p>}
       {stage && (
         <section className="st-activities" aria-labelledby="training-stage">

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import type { Progress } from "~/features/reading/actions/progress";
 import type { Quiz, Score } from "~/features/study/questions";
+
 export function useQuiz(id: string, progress: Progress) {
   const [quiz, setQuiz] = useState<Quiz>();
   const [score, setScore] = useState<Score>();
@@ -8,6 +9,7 @@ export function useQuiz(id: string, progress: Progress) {
   const [error, setError] = useState("");
   const [busy, working] = useState(false);
   const url = `/api/assessments/${encodeURIComponent(id)}`;
+
   async function start() {
     working(true);
     setError("");
@@ -73,5 +75,15 @@ export function useQuiz(id: string, progress: Progress) {
     }
   }
 
-  return { quiz, score, answers, select, error, busy, start, submit };
+  return {
+    quiz,
+    score,
+    answers,
+    select,
+    error,
+    busy,
+    start,
+    submit,
+    dismissError: () => setError(""),
+  };
 }

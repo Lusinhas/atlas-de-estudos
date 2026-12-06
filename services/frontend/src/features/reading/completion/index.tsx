@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef, useState } from "react";
 import type { Progress } from "~/features/reading/actions/progress";
-import { Icon } from "~/ui/elements";
+import { Icon, Toast } from "~/ui/elements";
 
 export function Completion({
   progress,
@@ -99,7 +99,11 @@ export function Completion({
       {progress.unavailable && (
         <p role="status">Não foi possível consultar o progresso da leitura.</p>
       )}
-      {failed && <p role="status">Não foi possível salvar a leitura.</p>}
+      <Toast
+        message={failed ? "Não foi possível salvar a leitura." : ""}
+        tone="error"
+        dismiss={() => setFailed(false)}
+      />
     </>
   );
 }

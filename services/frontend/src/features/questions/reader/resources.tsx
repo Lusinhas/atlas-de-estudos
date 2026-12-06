@@ -1,13 +1,14 @@
 import { useEffect, useState } from "react";
 import { getNote, saveNote } from "~/features/notebook/local";
-import { AtlasIcon } from "~/ui/elements";
+import { AtlasIcon, Toast } from "~/ui/elements";
 import { caption, examLink, Outside } from "~/ui/practice";
 import type { Question } from "./question";
 
 export function Resources({ q, href }: { q: Question; href: string }) {
   const [text, set] = useState("");
   const [saved, cache] = useState<string | null>(null);
-  const [message, show] = useState("");
+  const [notice, show] = useState<{ message: string; tone?: "error" }>();
+  const [unavailable, setUnavailable] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -15,13 +16,14 @@ export function Resources({ q, href }: { q: Question; href: string }) {
     getNote("question", q.id)
       .then((value) => {
         if (active) {
+          setUnavailable(false);
           set(value);
           cache(value);
         }
       })
       .catch(() => {
         if (active) {
-          show("Recarregue a página para abrir a anotação.");
+          setUnavailable(true);
         }
       });
 
@@ -41,9 +43,9 @@ export function Resources({ q, href }: { q: Question; href: string }) {
         href,
       );
       cache(text);
-      show("Anotação salva.");
+      show({ message: "Anotação salva." });
     } catch {
-      show("Não foi possível salvar a anotação.");
+      show({ message: "Não foi possível salvar a anotação.", tone: "error" });
     }
   }
 
@@ -72,7 +74,14 @@ export function Resources({ q, href }: { q: Question; href: string }) {
             <AtlasIcon name="save" size={17} />
             Salvar anotação
           </button>
-          <span role="status">{message}</span>
+          {unavailable && (
+            <p role="status">Recarregue a página para abrir a anotação.</p>
+          )}
+          <Toast
+            message={notice?.message ?? ""}
+            tone={notice?.tone}
+            dismiss={() => show(undefined)}
+          />
         </div>
       </section>
       <section className="pr-card pr-exam-note" aria-label="Caderno da prova">

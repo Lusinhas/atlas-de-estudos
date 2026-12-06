@@ -1,5 +1,7 @@
 import type { Challenge, CourseState, Quiz } from "./model";
 
+export class RetryChallenge extends Error {}
+
 export async function finishChallenge(state: CourseState, challenge: Challenge) {
   const path = `/api/assessments/${encodeURIComponent(challenge.lessonId)}`;
   const answers = challenge.quiz.items.map(({ id }) => ({
@@ -30,7 +32,7 @@ export async function finishChallenge(state: CourseState, challenge: Challenge) 
   const score = await response.json();
 
   if (!score.passed) {
-    throw new Error(
+    throw new RetryChallenge(
       `${score.correct} de 3 acertos. Revise as alternativas e tente novamente.`,
     );
   }

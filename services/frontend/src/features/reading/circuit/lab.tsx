@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { saveRecord } from "~/features/notebook/local";
+import { Toast } from "~/ui/elements";
 import { CircuitDiagram } from "./diagram";
 import { circuits, current } from "./experiment";
 import { Meter } from "./meter";
@@ -38,6 +39,7 @@ function Experiment({
         reason,
         round,
       });
+      setError("");
       compare(true);
     } catch {
       setError("Não foi possível guardar a experiência. Tente novamente.");
@@ -115,7 +117,7 @@ function Experiment({
               </button>
             </>
           )}
-          {error && <p role="alert">{error}</p>}
+          <Toast message={error} tone="error" dismiss={() => setError("")} />
         </>
       )}
     </section>

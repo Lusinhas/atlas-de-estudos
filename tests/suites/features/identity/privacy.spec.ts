@@ -76,7 +76,9 @@ async function write(page: Page, origin: string, note: string) {
   await notes.click();
   await page.getByRole("textbox", { name: "Anotação sobre a aula" }).fill(note);
   await page.getByRole("button", { name: "Salvar anotação", exact: true }).click();
-  await expect(page.getByText("Anotação salva.", { exact: true })).toBeVisible();
+  await expect(
+    page.getByRole("status").filter({ hasText: "Anotação salva." }),
+  ).toBeVisible();
 }
 
 async function check(page: Page, origin: string, visible: string, privateNote: string) {

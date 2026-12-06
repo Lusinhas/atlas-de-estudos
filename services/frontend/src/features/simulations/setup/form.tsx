@@ -7,6 +7,7 @@ import {
   maximum,
   type Session,
 } from "~/features/simulations/session";
+import { Toast } from "~/ui/elements";
 import { SectionTitle } from "~/ui/practice";
 import { Filters } from "./filters";
 import { Quantity } from "./quantity";
@@ -21,6 +22,7 @@ export function Setup({
   const [pending, busy] = useState(false);
   const [unlimited, toggle] = useState(false);
   const [error, warn] = useState("");
+  const [empty, setEmpty] = useState(false);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -29,6 +31,7 @@ export function Setup({
     const count = Number(fields.get("count"));
     const duration = unlimited ? null : Number(fields.get("duration"));
     const problem = invalidPlan(count, duration);
+    setEmpty(false);
     if (problem) {
       warn(problem);
       return;
@@ -51,7 +54,7 @@ export function Setup({
       const { items } = await draw(query);
 
       if (!items.length) {
-        warn("Nenhuma questão disponível para esses filtros.");
+        setEmpty(true);
       } else {
         start(begin(items, count, duration, Date.now()));
       }
@@ -102,7 +105,8 @@ export function Setup({
             {pending ? "Preparando simulado…" : "Iniciar simulado"}
           </button>
         </div>
-        {error && <p role="alert">{error}</p>}
+        {empty && <p role="status">Nenhuma questão disponível para esses filtros.</p>}
+        <Toast message={error} tone="error" dismiss={() => warn("")} />
       </form>
     </section>
   );

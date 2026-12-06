@@ -2,21 +2,22 @@ import { BookmarkPlus } from "lucide-react";
 import { useState } from "react";
 import { saveReason } from "~/features/notebook/local";
 import { reasons } from "~/features/notebook/shared";
+import { Toast } from "~/ui/elements";
 
 export function Reason({ id }: { id: string }) {
   const [reason, set] = useState("");
-  const [message, show] = useState("");
+  const [notice, show] = useState<{ message: string; tone?: "error" }>();
   const [pending, busy] = useState(false);
 
   async function save() {
     busy(true);
-    show("");
+    show(undefined);
 
     try {
       await saveReason(id, reason);
-      show("Motivo salvo.");
+      show({ message: "Motivo salvo." });
     } catch {
-      show("Não foi possível salvar o motivo.");
+      show({ message: "Não foi possível salvar o motivo.", tone: "error" });
     } finally {
       busy(false);
     }
@@ -36,7 +37,7 @@ export function Reason({ id }: { id: string }) {
                 checked={reason === value}
                 onChange={() => {
                   set(value);
-                  show("");
+                  show(undefined);
                 }}
               />
               {label}
@@ -53,7 +54,11 @@ export function Reason({ id }: { id: string }) {
             <BookmarkPlus size={16} aria-hidden="true" />
             {pending ? "Salvando…" : "Salvar motivo"}
           </button>
-          <span role="status">{message}</span>
+          <Toast
+            message={notice?.message ?? ""}
+            tone={notice?.tone}
+            dismiss={() => show(undefined)}
+          />
         </div>
       </fieldset>
     </div>

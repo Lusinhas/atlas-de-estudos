@@ -6,12 +6,12 @@ export function Feedback({
   question: q,
   numeric,
   result,
-  error,
+  unavailable,
 }: {
   question: Question;
   numeric: boolean;
   result: { correct: boolean | null; value: string } | null;
-  error: string;
+  unavailable: boolean;
 }) {
   const hasKey = numeric || !!q.choices?.length;
   const key = answerKey(q);
@@ -19,7 +19,7 @@ export function Feedback({
 
   return (
     <div role="status">
-      {error}
+      {unavailable && <p>Não foi possível consultar a resposta anterior.</p>}
       {result && (
         <div className="pr-response" data-grade={String(grade)}>
           <i>

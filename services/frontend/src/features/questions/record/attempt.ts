@@ -12,6 +12,7 @@ export function useAttempt(q: Question) {
     null,
   );
   const [error, warn] = useState("");
+  const [unavailable, setUnavailable] = useState(false);
   const [saving, busy] = useState(false);
   const numeric = propositions(q).length > 0;
   const value = numeric ? String(sum(codes)).padStart(2, "0") : choice.trim();
@@ -23,7 +24,12 @@ export function useAttempt(q: Question) {
       .then((records) => {
         const record = records.find((row) => row.questionId === q.id);
 
-        if (!record || !active) {
+        if (!active) {
+          return;
+        }
+
+        setUnavailable(false);
+        if (!record) {
           return;
         }
 
@@ -44,7 +50,11 @@ export function useAttempt(q: Question) {
         );
         report({ value: record.choice, correct: record.correct });
       })
-      .catch(() => warn("Não foi possível consultar a resposta anterior."));
+      .catch(() => {
+        if (active) {
+          setUnavailable(true);
+        }
+      });
 
     return () => {
       active = false;
@@ -65,6 +75,7 @@ export function useAttempt(q: Question) {
         subject: q.subject?.name,
         subjectSlug: q.subject?.slug,
       });
+      setUnavailable(false);
       report({ correct, value });
       warn("");
     } catch {
@@ -94,6 +105,8 @@ export function useAttempt(q: Question) {
     toggle,
     result,
     error,
+    unavailable,
+    dismissError: () => warn(""),
     saving,
     numeric,
     value,

@@ -5,6 +5,7 @@ import type { Stage } from "./outline";
 export function useCourseProgress(stages: Stage[], path: string) {
   const [done, setDone] = useState(() => new Set<string>());
   const [error, setError] = useState("");
+  const [unavailable, setUnavailable] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -20,10 +21,15 @@ export function useCourseProgress(stages: Stage[], path: string) {
 
       if (active) {
         setDone(new Set(selected));
+        setUnavailable(false);
       }
     };
     const check = () => {
-      void refresh().catch(() => setError("O progresso não pôde ser carregado."));
+      void refresh().catch(() => {
+        if (active) {
+          setUnavailable(true);
+        }
+      });
     };
     check();
     window.addEventListener("atlas-notebook", check);
@@ -35,6 +41,7 @@ export function useCourseProgress(stages: Stage[], path: string) {
   }, [stages]);
 
   async function toggle(id: string, title: string) {
+    setError("");
     try {
       await setComplete("training", id, !done.has(id), title, path);
     } catch {
@@ -42,5 +49,5 @@ export function useCourseProgress(stages: Stage[], path: string) {
     }
   }
 
-  return { done, error, toggle };
+  return { done, error, unavailable, toggle, dismissError: () => setError("") };
 }

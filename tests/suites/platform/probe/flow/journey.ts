@@ -42,7 +42,10 @@ export async function notebook(page: Page, access: PublicAccess, path: string) {
 
   await input.fill(marker);
   await page.getByRole("button", { name: "Salvar anotação", exact: true }).click();
-  await page.getByText("Anotação salva.", { exact: true }).waitFor();
+  await page
+    .getByRole("status")
+    .filter({ hasText: /^Anotação salva\.$/ })
+    .waitFor();
 
   const address = `${access.origin}/caderno`;
   await visit(page, address);

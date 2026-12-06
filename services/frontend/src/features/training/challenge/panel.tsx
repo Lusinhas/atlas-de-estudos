@@ -1,7 +1,9 @@
 import { useState } from "react";
 import { QuestionGroup } from "~/features/study/questions";
+import { RetryChallenge } from "~/features/training/attempt/grading";
 import type { Challenge, CourseState } from "~/features/training/attempt/model";
 import type { TrainingSession } from "~/features/training/attempt/session";
+import { Toast } from "~/ui/elements";
 
 export function ChallengePanel({
   challenge,
@@ -13,12 +15,14 @@ export function ChallengePanel({
   update: (next: CourseState) => void;
 }) {
   const [message, setMessage] = useState("");
+  const [feedback, setFeedback] = useState("");
   const [busy, setBusy] = useState(false);
   const [pending, setPending] = useState<{ id: string; letter: string } | null>(null);
 
   async function choose(id: string, letter: string) {
     setPending({ id, letter });
     setMessage("");
+    setFeedback("");
 
     try {
       update(await session.answer(challenge.id, id, letter));
@@ -31,11 +35,17 @@ export function ChallengePanel({
 
   async function correct() {
     setBusy(true);
+    setMessage("");
+    setFeedback("");
 
     try {
       update(await session.finish(challenge.id));
     } catch (error) {
-      setMessage((error as Error).message);
+      if (error instanceof RetryChallenge) {
+        setFeedback(error.message);
+      } else {
+        setMessage("Não foi possível corrigir. Tente novamente.");
+      }
     } finally {
       setBusy(false);
     }
@@ -70,7 +80,8 @@ export function ChallengePanel({
       >
         Corrigir respostas
       </button>
-      <p role="status">{message}</p>
+      <p role="status">{feedback}</p>
+      <Toast message={message} dismiss={() => setMessage("")} tone="error" />
     </section>
   );
 }

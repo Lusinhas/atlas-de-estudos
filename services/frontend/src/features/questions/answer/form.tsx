@@ -1,6 +1,6 @@
 import type { Question } from "~/features/questions/reader";
 import { Feedback, useAttempt, Written } from "~/features/questions/record";
-import { AtlasIcon } from "~/ui/elements";
+import { AtlasIcon, Toast } from "~/ui/elements";
 import { Alternatives, SumChoices } from "./choices";
 import { acceptedLetters } from "./grading";
 import { Reason } from "./reason";
@@ -47,6 +47,7 @@ export function Answer({ question: q }: { question: Question }) {
         </label>
       </div>
       <Feedback question={q} {...attempt} />
+      <Toast message={attempt.error} tone="error" dismiss={attempt.dismissError} />
       {attempt.result?.correct === false && <Reason id={q.id} />}
     </div>
   );

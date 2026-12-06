@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { getDraft, saveDraft } from "~/features/notebook/local";
-import { AtlasIcon } from "~/ui/elements";
+import { AtlasIcon, Toast } from "~/ui/elements";
 
 export function WritingTitle() {
   return (
@@ -17,7 +17,8 @@ export function WritingTitle() {
 export function Draft({ id, title }: { id: string; title: string }) {
   const [text, set] = useState("");
   const [saved, cache] = useState<string | null>(null);
-  const [message, show] = useState("");
+  const [notice, show] = useState<{ message: string; tone?: "error" }>();
+  const [unavailable, setUnavailable] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -25,13 +26,14 @@ export function Draft({ id, title }: { id: string; title: string }) {
     getDraft(id, location.pathname)
       .then((value) => {
         if (active) {
+          setUnavailable(false);
           set(value);
           cache(value);
         }
       })
       .catch(() => {
         if (active) {
-          show("Recarregue a página para abrir o rascunho.");
+          setUnavailable(true);
         }
       });
 
@@ -44,9 +46,9 @@ export function Draft({ id, title }: { id: string; title: string }) {
     try {
       await saveDraft(id, text, title, location.pathname);
       cache(text);
-      show("Rascunho salvo.");
+      show({ message: "Rascunho salvo." });
     } catch {
-      show("Não foi possível salvar o rascunho.");
+      show({ message: "Não foi possível salvar o rascunho.", tone: "error" });
     }
   }
 
@@ -71,7 +73,12 @@ export function Draft({ id, title }: { id: string; title: string }) {
         >
           Salvar rascunho
         </button>
-        <span role="status">{message}</span>
+        {unavailable && <p role="status">Recarregue a página para abrir o rascunho.</p>}
+        <Toast
+          message={notice?.message ?? ""}
+          tone={notice?.tone}
+          dismiss={() => show(undefined)}
+        />
       </div>
     </section>
   );
