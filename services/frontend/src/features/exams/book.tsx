@@ -41,37 +41,39 @@ export function Book({
         </Outside>
         <Outside href={exam.answerUrl}>Consultar gabarito</Outside>
       </div>
-      <SectionTitle>
-        {original > total
-          ? "Questões deste caderno"
-          : `${total} ${total === 1 ? "questão" : "questões"} neste caderno`}
-      </SectionTitle>
-      {original > total && (
-        <p className="pr-count">
-          {total} de {original} questões disponíveis.
-        </p>
-      )}
-      {!total && <p>As questões deste caderno ainda não foram individualizadas.</p>}
-      <ul className="pr-list pr-booklet-list" aria-label="Questões do caderno">
-        {questions.items.map((q) => (
-          <Row
-            key={q.id}
-            href={`/questoes/${q.id}?${new URLSearchParams({ caderno: exam.id })}`}
-            items={[
-              q.subject?.name,
-              caption(q.kind),
-              <Badge key="difficulty" value={q.difficulty} />,
-            ]}
-            title={`Questão ${q.code ?? q.number}`}
-            action="Resolver"
-          >
-            <RichText
-              value={[{ type: "paragraph", text: snippet(q.statementPreview ?? "") }]}
-            />
-          </Row>
-        ))}
-      </ul>
-      <Pages url={url} {...questions} />
+      <div data-catalog-results tabIndex={-1}>
+        <SectionTitle>
+          {original > total
+            ? "Questões deste caderno"
+            : `${total} ${total === 1 ? "questão" : "questões"} neste caderno`}
+        </SectionTitle>
+        {original > total && (
+          <p className="pr-count">
+            {total} de {original} questões disponíveis.
+          </p>
+        )}
+        {!total && <p>As questões deste caderno ainda não foram individualizadas.</p>}
+        <ul className="pr-list pr-booklet-list" aria-label="Questões do caderno">
+          {questions.items.map((q) => (
+            <Row
+              key={q.id}
+              href={`/questoes/${q.id}?${new URLSearchParams({ caderno: exam.id })}`}
+              items={[
+                q.subject?.name,
+                caption(q.kind),
+                <Badge key="difficulty" value={q.difficulty} />,
+              ]}
+              title={`Questão ${q.code ?? q.number}`}
+              action="Resolver"
+            >
+              <RichText
+                value={[{ type: "paragraph", text: snippet(q.statementPreview ?? "") }]}
+              />
+            </Row>
+          ))}
+        </ul>
+        <Pages url={url} {...questions} />
+      </div>
     </Frame>
   );
 }

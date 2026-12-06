@@ -49,7 +49,7 @@ export function Row({
   action: string;
 }) {
   return (
-    <li>
+    <li data-result-key={href}>
       <a className="pr-row" href={href}>
         <div>
           <Meta items={items} />

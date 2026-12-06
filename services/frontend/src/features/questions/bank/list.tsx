@@ -22,37 +22,39 @@ export function Bank({ url, listing }: { url: URL; listing: Listing<Question> })
         art="questions.webp"
       />
       <Filters url={url} facets={listing.facets ?? {}} />
-      <SectionTitle>
-        {listing.total === 1
-          ? "1 questão encontrada"
-          : `${formatCount(listing.total)} questões encontradas`}
-      </SectionTitle>
-      <ul className="pr-list" aria-label="Questões disponíveis">
-        {listing.items.map((q) => (
-          <Row
-            key={q.id}
-            href={`/questoes/${q.id}`}
-            items={[
-              [q.exam.institution.shortName, q.exam.year].join(" "),
-              q.exam.phase,
-              `Questão ${q.code ?? q.number}`,
-              <Badge key="difficulty" value={q.difficulty} />,
-            ]}
-            title={q.topic?.name || q.title || `Questão ${q.number}`}
-            action="Resolver"
-          >
-            <Meta
+      <div data-catalog-results tabIndex={-1}>
+        <SectionTitle>
+          {listing.total === 1
+            ? "1 questão encontrada"
+            : `${formatCount(listing.total)} questões encontradas`}
+        </SectionTitle>
+        <ul className="pr-list" aria-label="Questões disponíveis">
+          {listing.items.map((q) => (
+            <Row
+              key={q.id}
+              href={`/questoes/${q.id}`}
               items={[
-                q.subject?.name,
-                caption(q.kind),
-                q.hasSolution && "Com resolução",
+                [q.exam.institution.shortName, q.exam.year].join(" "),
+                q.exam.phase,
+                `Questão ${q.code ?? q.number}`,
+                <Badge key="difficulty" value={q.difficulty} />,
               ]}
-            />
-          </Row>
-        ))}
-      </ul>
-      {listing.total === 0 && <p>Nenhuma questão encontrada.</p>}
-      <Pages url={url} {...listing} />
+              title={q.topic?.name || q.title || `Questão ${q.number}`}
+              action="Resolver"
+            >
+              <Meta
+                items={[
+                  q.subject?.name,
+                  caption(q.kind),
+                  q.hasSolution && "Com resolução",
+                ]}
+              />
+            </Row>
+          ))}
+        </ul>
+        {listing.total === 0 && <p>Nenhuma questão encontrada.</p>}
+        <Pages url={url} {...listing} />
+      </div>
     </Frame>
   );
 }

@@ -2,7 +2,7 @@ import { createElement } from "react";
 import { hydrateRoot } from "react-dom/client";
 import { Finder } from "~/features/search/finder";
 import { formURL } from "./query";
-import { archiveFilters } from "./selection";
+import { catalogResults } from "./selection";
 
 export function hydrateListing(root: HTMLElement) {
   const finder = root.querySelector("header search");
@@ -13,17 +13,13 @@ export function hydrateListing(root: HTMLElement) {
   }
 
   const form = root.querySelector<HTMLFormElement>("form[data-catalog-filter]");
-  if (!form) {
-    return;
-  }
-
-  const results = root.querySelector<HTMLElement>("[data-exam-results]");
+  const results = root.querySelector<HTMLElement>("[data-catalog-results]");
   if (results) {
-    archiveFilters(form, results);
+    catalogResults(form, results);
     return;
   }
 
-  form.addEventListener("submit", (event) => {
+  form?.addEventListener("submit", (event) => {
     event.preventDefault();
     location.assign(formURL(form).href);
   });

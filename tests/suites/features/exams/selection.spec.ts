@@ -32,6 +32,7 @@ test("combina as bancas, anima cada marca e mantém os resultados no histórico"
     await first.press("Space");
     await expect(list.getByRole("listitem")).toHaveCount(1);
 
+    const retained = await list.getByRole("listitem").evaluateHandle((row) => row);
     const motion = await second.evaluate((input) => {
       const mark = input.parentElement?.querySelector("svg");
       if (!mark) {
@@ -62,6 +63,7 @@ test("combina as bancas, anima cada marca e mantém os resultados no histórico"
     await expect(list.getByRole("listitem")).toHaveCount(2);
     await expect(list).toContainText("Caderno de aferição");
     await expect(list).toContainText("Litoral");
+    expect(await retained.evaluate((row) => row.isConnected)).toBe(true);
     await expect(list).not.toContainText("Serra");
     expect(new Set(selected())).toEqual(new Set(["banca-local", "Litoral"]));
 

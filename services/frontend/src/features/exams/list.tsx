@@ -73,7 +73,7 @@ export function Exams({
           </div>
         </div>
       </form>
-      <div data-exam-results>
+      <div data-catalog-results tabIndex={-1}>
         <SectionTitle>
           {formatCount(listing.total)} {listing.total === 1 ? "caderno" : "cadernos"}
         </SectionTitle>

@@ -74,19 +74,21 @@ export function Workshop({ url, listing, boards, library }: Props) {
           Limpar filtros
         </a>
       </form>
-      <ul className="pr-list" aria-label={first ? "Resultados da busca" : tab.title}>
-        {hasActivity && (
-          <Row
-            href={activityPath}
-            items={["Atividade adaptada pelo Atlas"]}
-            title={activityTitle}
-            action="Abrir atividade"
-          />
-        )}
-        {listing.items.map(writingRow)}
-      </ul>
-      {!listing.total && !hasActivity && <p>Nenhum resultado encontrado.</p>}
-      <Pages url={url} {...listing} />
+      <div data-catalog-results tabIndex={-1}>
+        <ul className="pr-list" aria-label={first ? "Resultados da busca" : tab.title}>
+          {hasActivity && (
+            <Row
+              href={activityPath}
+              items={["Atividade adaptada pelo Atlas"]}
+              title={activityTitle}
+              action="Abrir atividade"
+            />
+          )}
+          {listing.items.map(writingRow)}
+        </ul>
+        {!listing.total && !hasActivity && <p>Nenhum resultado encontrado.</p>}
+        <Pages url={url} {...listing} />
+      </div>
     </Frame>
   );
 }

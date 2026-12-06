@@ -888,12 +888,18 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/index.ts) — Reúne os elementos compartilhados de marca, mensagens e cabeçalho.
 
+**[ui/results/](../../services/frontend/src/ui/results/)**
+
+- [index.ts](../../services/frontend/src/ui/results/index.ts) — Busca a próxima página do catálogo e cancela pedidos substituídos.
+- [rows.ts](../../services/frontend/src/ui/results/rows.ts) — Mantém os itens comuns entre duas listas e substitui os resultados e a paginação.
+- [motion.ts](../../services/frontend/src/ui/results/motion.ts) — Anima os itens que entram e saem e respeita a preferência por movimento reduzido.
+
 **[ui/catalog/](../../services/frontend/src/ui/catalog/)**
 
 - [index.ts](../../services/frontend/src/ui/catalog/index.ts) — Reúne a inicialização dos catálogos no navegador e as páginas próximas na navegação.
 - [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca global e envia os filtros preenchidos dos catálogos de prática.
 - [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário, identifica os filtros aplicados e lê instituições repetidas ou separadas por vírgulas.
-- [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Atualiza os cadernos ao marcar instituições e restaura os filtros ao navegar pelo histórico.
+- [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Mantém filtros, paginação e histórico em sincronia com as listas de cadernos, questões e redações.
 - [pagination.ts](../../services/frontend/src/ui/catalog/pagination.ts) — Seleciona os extremos e a vizinhança da página atual em tempo constante.
 
 **[ui/common/](../../services/frontend/src/ui/common/)**

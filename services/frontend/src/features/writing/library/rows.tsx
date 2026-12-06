@@ -5,7 +5,7 @@ import { ReferenceCard } from "./reference";
 export function writingRow(item: Essay | Model | Reference) {
   if ("uses" in item) {
     return (
-      <li key={item.id}>
+      <li key={item.id} data-result-key={item.id}>
         <ReferenceCard item={item} />
       </li>
     );

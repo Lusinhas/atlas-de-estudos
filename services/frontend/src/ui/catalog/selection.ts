@@ -1,99 +1,106 @@
-import { clearInstitutions, formURL, selectedInstitutions } from "./query";
+import { Results } from "~/ui/results";
+import { clearInstitutions, clearState, formURL, selectedInstitutions } from "./query";
 
-export function archiveFilters(form: HTMLFormElement, results: HTMLElement) {
-  const all = form.querySelector<HTMLAnchorElement>("[data-all-institutions]");
-  const inputs = [...form.querySelectorAll("input")];
-  const choices = inputs.filter((input) => input.name === "instituicoes");
-  let pending: AbortController | undefined;
+export function catalogResults(form: HTMLFormElement | null, container: HTMLElement) {
+  const results = new Results(container);
+  const all = form?.querySelector<HTMLAnchorElement>("[data-all-institutions]");
+  const clear = form?.querySelector<HTMLElement>("[data-clear]");
+  const controls = Array.from(form?.querySelectorAll("input, select") ?? []) as (
+    | HTMLInputElement
+    | HTMLSelectElement
+  )[];
 
-  function reflect(target: URL) {
-    const clear = form.querySelector<HTMLElement>("[data-clear]");
+  function refresh(url: URL, push = true) {
     if (clear) {
-      clear.dataset.clear = target.search ? "active" : "empty";
+      clear.dataset.clear = clearState(
+        url.searchParams,
+        controls.map(({ name }) => name),
+      );
     }
 
     if (all) {
-      all.href = clearInstitutions(target).href;
-
-      if (choices.some((choice) => choice.checked)) {
+      all.href = clearInstitutions(url).href;
+      if (selectedInstitutions(url).size) {
         all.removeAttribute("aria-current");
       } else {
         all.setAttribute("aria-current", "true");
       }
     }
+
+    return results.load(url, push);
   }
 
-  async function refresh(target: URL, push: boolean) {
-    pending?.abort();
-    const controller = new AbortController();
-    pending = controller;
-    reflect(target);
-    results.setAttribute("aria-busy", "true");
-
-    try {
-      const response = await fetch(target, { signal: controller.signal });
-      if (!response.ok || response.redirected) {
-        throw new Error("Arquivo indisponível");
-      }
-
-      const html = new DOMParser().parseFromString(await response.text(), "text/html");
-      const next = html.querySelector("[data-exam-results]");
-      if (!next) {
-        throw new Error("Arquivo indisponível");
-      }
-
-      if (pending === controller) {
-        results.replaceChildren(...next.children);
-        if (push && target.href !== location.href) {
-          history.pushState(null, "", target);
-        }
-      }
-    } catch {
-      if (!controller.signal.aborted) {
-        location.assign(target.href);
-      }
-    } finally {
-      if (pending === controller) {
-        results.removeAttribute("aria-busy");
+  function restore(url: URL) {
+    const selected = selectedInstitutions(url);
+    for (const control of controls) {
+      if (control instanceof HTMLInputElement && control.type === "checkbox") {
+        control.checked = selected.has(control.value);
+      } else {
+        control.value = url.searchParams.get(control.name) ?? "";
       }
     }
   }
 
-  form.addEventListener("change", (event) => {
-    if (choices.includes(event.target as HTMLInputElement)) {
-      void refresh(formURL(form, location.href), true);
+  form?.addEventListener("change", (event) => {
+    if (
+      event.target instanceof HTMLInputElement &&
+      event.target.name === "instituicoes"
+    ) {
+      void refresh(formURL(form, location.href));
     }
   });
 
-  all?.addEventListener("click", (event) => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) {
+  form?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    void refresh(formURL(form));
+  });
+
+  form?.addEventListener("click", (event) => {
+    const link = primaryLink(event);
+    if (!link || (link !== all && link !== clear)) {
       return;
     }
 
     event.preventDefault();
-    for (const choice of choices) {
-      choice.checked = false;
-    }
-
-    void refresh(formURL(form, location.href), true);
+    const url =
+      link === all
+        ? clearInstitutions(formURL(form, location.href))
+        : new URL(link.href);
+    restore(url);
+    void refresh(url);
   });
 
-  form.addEventListener("submit", (event) => {
+  container.addEventListener("click", async (event) => {
+    const link = primaryLink(event);
+    if (!link?.closest(".pr-pager")) {
+      return;
+    }
+
     event.preventDefault();
-    void refresh(formURL(form, location.href), true);
+    await refresh(new URL(link.href));
+    if (!container.hasAttribute("aria-busy") && !link.isConnected) {
+      container.focus({ preventScroll: true });
+      container.scrollIntoView({ block: "start", behavior: "instant" });
+    }
   });
 
   window.addEventListener("popstate", () => {
-    const target = new URL(location.href);
-    const selected = selectedInstitutions(target);
-    for (const input of inputs) {
-      if (input.type === "checkbox") {
-        input.checked = selected.has(input.value);
-      } else {
-        input.value = target.searchParams.get(input.name) ?? "";
-      }
-    }
-
-    void refresh(target, false);
+    const url = new URL(location.href);
+    restore(url);
+    void refresh(url, false);
   });
+}
+
+function primaryLink(event: MouseEvent) {
+  if (
+    event.button ||
+    event.metaKey ||
+    event.ctrlKey ||
+    event.shiftKey ||
+    event.altKey
+  ) {
+    return null;
+  }
+
+  return event.target instanceof Element ? event.target.closest("a") : null;
 }
