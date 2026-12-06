@@ -1,12 +1,9 @@
 import { Mail } from "lucide-react";
-import { useState } from "react";
-import { Action, Toast } from "~/features/identity/controls";
+import { Action } from "~/features/identity/controls";
 import { IdentityPanel } from "~/features/identity/layout/status";
 import { submit } from "~/features/identity/session";
 
 export function Inbox({ recipient }: { recipient?: string }) {
-  const [sent, setSent] = useState(false);
-
   return (
     <IdentityPanel title="Confira seu e-mail" icon={Mail}>
       <p>
@@ -23,22 +20,12 @@ export function Inbox({ recipient }: { recipient?: string }) {
               label="Reenviar e-mail"
               perform={async (_, signal) => {
                 await submit("resend", { email: recipient }, signal);
-                if (!signal.aborted) {
-                  setSent(true);
-                }
+                return "Se o endereço ainda precisar de confirmação, você receberá outra mensagem.";
               }}
             />
           </div>
         )}
       </div>
-      <Toast
-        message={
-          sent
-            ? "Se o endereço ainda precisar de confirmação, você receberá outra mensagem."
-            : ""
-        }
-        dismiss={() => setSent(false)}
-      />
     </IdentityPanel>
   );
 }

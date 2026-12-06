@@ -19,6 +19,8 @@ test("a conta identifica pelo nome, conserva o e-mail de acesso e permite remove
     await form.getByRole("button", { name: "Salvar nome de usuário" }).click();
     await expect(form.getByRole("status")).toHaveText("Nome de usuário salvo.");
     await expect(profile).toContainText(site.first.email);
+    await field.fill("Ana_43");
+    await expect(form.getByRole("status")).toHaveCount(0);
 
     await page.reload();
     await expect(profile).toContainText("Ana_42");

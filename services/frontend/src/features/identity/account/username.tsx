@@ -11,7 +11,6 @@ export function Username({
   onChange: (username: string | null) => void;
 }) {
   const [value, edit] = useState(initial ?? "");
-  const [message, notify] = useState("");
   const [busy, setBusy] = useState(false);
 
   return (
@@ -37,7 +36,7 @@ export function Username({
           const { username } = await updateUsername(name || null, signal);
           onChange(username);
           edit(username ?? "");
-          notify(username ? "Nome de usuário salvo." : "Nome de usuário removido.");
+          return username ? "Nome de usuário salvo." : "Nome de usuário removido.";
         }}
       >
         <label>
@@ -53,17 +52,13 @@ export function Username({
             pattern={"[A-Za-z0-9._\\-]{3,32}"}
             aria-describedby="perfil-nome-ajuda"
             value={value}
-            onChange={(event) => {
-              edit(event.target.value);
-              notify("");
-            }}
+            onChange={(event) => edit(event.target.value)}
           />
         </label>
         <p id="perfil-nome-ajuda">
           Use de 3 a 32 letras de A a Z, números, pontos, hífens ou sublinhados. Para
           remover o nome, deixe o campo vazio e salve.
         </p>
-        {message && <p role="status">{message}</p>}
       </Action>
     </details>
   );

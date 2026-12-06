@@ -1,4 +1,5 @@
 import { type FormEvent, type ReactNode, useEffect, useRef, useState } from "react";
+import { Toast } from "~/ui/elements";
 
 export function Action({
   label,
@@ -9,7 +10,7 @@ export function Action({
   children,
 }: {
   label: ReactNode;
-  perform: (data: FormData, signal: AbortSignal) => Promise<void>;
+  perform: (data: FormData, signal: AbortSignal) => Promise<void> | Promise<string>;
   cancel?: () => void;
   variant?: "primary" | "secondary" | "danger";
   onBusy?: (busy: boolean) => void;
@@ -18,7 +19,10 @@ export function Action({
   const active = useRef<AbortController | null>(null);
   const [ready, setReady] = useState(false);
   const [busy, setBusy] = useState(false);
-  const [error, setError] = useState("");
+  const [notice, setNotice] = useState<{
+    message: string;
+    tone: "error" | "success";
+  }>();
   useEffect(() => {
     setReady(true);
     return () => active.current?.abort();
@@ -35,17 +39,20 @@ export function Action({
     active.current = controller;
     setBusy(true);
     onBusy?.(true);
-    setError("");
+    setNotice(undefined);
 
     try {
-      await perform(data, controller.signal);
+      const message = await perform(data, controller.signal);
+      if (message && !controller.signal.aborted) {
+        setNotice({ message, tone: "success" });
+      }
     } catch (cause) {
       if (!controller.signal.aborted) {
-        setError(
+        const message =
           cause instanceof Error
             ? cause.message
-            : "Não foi possível confirmar esta ação.",
-        );
+            : "Não foi possível confirmar esta ação.";
+        setNotice({ message, tone: "error" });
       }
     } finally {
       active.current = null;
@@ -67,9 +74,14 @@ export function Action({
   );
 
   return (
-    <form method="post" onSubmit={commit} className="editor-form" aria-busy={busy}>
+    <form
+      method="post"
+      onSubmit={commit}
+      onChange={notice?.tone === "success" ? () => setNotice(undefined) : undefined}
+      className="editor-form"
+      aria-busy={busy}
+    >
       {children}
-      {error && <p role="alert">{error}</p>}
       {cancel ? (
         <div className="account-dialog-actions">
           <button className="button" type="button" disabled={busy} onClick={cancel}>
@@ -80,6 +92,11 @@ export function Action({
       ) : (
         send
       )}
+      <Toast
+        message={notice?.message ?? ""}
+        tone={notice?.tone}
+        dismiss={() => setNotice(undefined)}
+      />
     </form>
   );
 }
