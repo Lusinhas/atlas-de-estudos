@@ -21,6 +21,16 @@ test("currency stays readable beside mathematical notation", () => {
   expect(markup).toContain("<math");
 });
 
+test("omite marcadores de anotação preservando o texto e a matemática", () => {
+  const value = ["A régua registra. \uFFF90\uFFFB", "Compara $\uFFF91\uFFFA+2\uFFFB$."];
+  const markup = renderToStaticMarkup(createElement(RichText, { value }));
+
+  expect(markup).toContain("A régua registra. 0");
+  expect(markup).toContain("<math");
+  expect(markup).toContain("<mn>1</mn><mo>+</mo><mn>2</mn>");
+  expect(markup).not.toMatch(/[\uFFF9-\uFFFB]/u);
+});
+
 test("preserves heading levels and inline notation in headings and captions", () => {
   const value = [
     { type: "heading", level: 2, text: "[i]O Bumba-Meu-Boi[/i]" },

@@ -16,8 +16,9 @@ function MathText({ text, compact }: MarkdownProps) {
 
 const plain = /^[\p{L}\p{N}(][\p{L}\p{M}\p{N} ,.!?;:()/"'“”‘’…%–—-]*$/u;
 
-export function Prose({ text, compact }: Props) {
-  if (typeof text !== "string" || !text.trim()) {
+export function Prose({ text: source, compact }: Props) {
+  const text = typeof source === "string" ? source.replace(/[\uFFF9-\uFFFB]/g, "") : "";
+  if (!text.trim()) {
     return null;
   }
 

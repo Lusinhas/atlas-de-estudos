@@ -956,7 +956,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/content/index.ts) — Expõe `RichText` como entrada para apresentar material editorial estruturado.
 - [inline.ts](../../services/frontend/src/ui/content/inline.ts) — Converte marcações editoriais de negrito, itálico, sublinhado e índices em elementos de texto.
 - [objects.tsx](../../services/frontend/src/ui/content/objects.tsx) — Renderiza tabelas e mídias dos blocos de conteúdo, com legenda e endereço apropriados.
-- [prose.tsx](../../services/frontend/src/ui/content/prose.tsx) — Escolhe texto simples, Markdown ou fórmulas conforme a notação recebida.
+- [prose.tsx](../../services/frontend/src/ui/content/prose.tsx) — Omite os delimitadores de anotação interlinear e escolhe texto simples, Markdown ou fórmulas conforme a notação recebida.
 - [rich.tsx](../../services/frontend/src/ui/content/rich.tsx) — Transforma blocos de conteúdo em títulos, listas, destaques, tabelas e imagens.
 
 **[ui/elements/](../../services/frontend/src/ui/elements/)**
