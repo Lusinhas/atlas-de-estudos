@@ -43,9 +43,6 @@
   background: #eaf2ff;
   font-weight: 740;
 }
-.practice .pr-filter details:not([open]) summary:hover {
-  background: #e3edfc;
-}
 .pr-filter summary > svg:last-child {
   margin-left: auto;
 }
@@ -67,6 +64,9 @@
 }
 .pr-filter details[open] summary {
   border-bottom: 1px solid #9db1d1;
+}
+.practice .pr-filter details:not([open]) summary:hover {
+  background: #e3edfc;
 }
 .pr-form:has(.pr-actions) .pr-actions {
   padding-bottom: 2px;
