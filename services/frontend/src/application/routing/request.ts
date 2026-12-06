@@ -1,4 +1,5 @@
 import { readerPath } from "~/features/notebook/worker/policy";
+import { problemTitle, sectionLink } from "~/ui";
 
 export interface Snapshot {
   url: string;
@@ -38,6 +39,10 @@ const specific: Record<string, string> = {
 };
 
 export function pageTitle(url: URL, status: number, data?: unknown) {
+  if (status >= 400) {
+    return `${problemTitle(status, !!sectionLink(url.pathname))} · Atlas de Estudos`;
+  }
+
   if (url.pathname === "/" && status === 200) {
     return "Atlas de Estudos · Aulas, questões e provas de vestibular";
   }
@@ -50,12 +55,7 @@ export function pageTitle(url: URL, status: number, data?: unknown) {
   const entity = keys
     .map((key) => item[key] as { title?: string } | undefined)
     .find((row) => typeof row?.title === "string" && row.title);
-  const title =
-    status === 404
-      ? "Página não encontrada"
-      : status >= 400
-        ? "Conteúdo indisponível"
-        : entity?.title || specific[url.pathname] || titles[segment] || fallback;
+  const title = entity?.title || specific[url.pathname] || titles[segment] || fallback;
 
   return `${title} · Atlas de Estudos`;
 }

@@ -29,6 +29,19 @@
   },
   "overrides": [
     {
+      "includes": ["src/styles/ui/interaction/disclosure.css"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "noUnknownProperty": {
+              "level": "error",
+              "options": { "ignore": ["interactivity"] }
+            }
+          }
+        }
+      }
+    },
+    {
       "includes": ["{src,suites}/**/*.ts", "{src,suites}/**/*.tsx"],
       "linter": {
         "rules": {

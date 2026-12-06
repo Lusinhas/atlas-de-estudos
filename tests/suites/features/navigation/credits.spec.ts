@@ -2,26 +2,54 @@ import { expect, test } from "@playwright/test";
 
 test.use({ javaScriptEnabled: false });
 
+test("o rodapé abre e fecha os créditos pelo teclado sem JavaScript", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const footer = page.getByRole("contentinfo");
+  const links = footer.getByRole("navigation", { name: "Rodapé" });
+  await expect(links.getByRole("link", { name: "Aulas" })).toHaveAttribute(
+    "href",
+    "/aulas",
+  );
+  await expect(links.getByRole("link", { name: "Meu caderno" })).toHaveAttribute(
+    "href",
+    "/caderno",
+  );
+  const credits = links.getByRole("button", { name: "Créditos das artes" });
+  const dialog = footer.getByRole("dialog", { name: "Créditos das ilustrações" });
+  await credits.press("Enter");
+  await expect(dialog).toBeVisible();
+  await expect(dialog).toHaveCSS("opacity", "1");
+  await expect(
+    dialog.getByRole("link", { name: "Consultar obras e licenças" }),
+  ).toHaveAttribute("href", "/art/credits.txt");
+  await expect(
+    dialog.getByRole("link", { name: "Stickers no Flaticon" }),
+  ).toHaveAttribute("href", "https://www.flaticon.com/authors/stickers");
+
+  const close = dialog.getByRole("button", { name: "Fechar créditos" });
+  await close.focus();
+  await page.keyboard.press("Escape");
+  await expect(dialog).toBeHidden();
+  await expect(credits).toBeFocused();
+
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await credits.press("Enter");
+  await expect(dialog).toHaveCSS("transition-duration", "0s");
+  await close.press("Enter");
+  await expect(dialog).toBeHidden();
+  await expect(credits).toBeFocused();
+});
+
 test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("contentinfo")).toHaveCount(0);
   const about = page.getByRole("region", { name: "Sobre o Atlas" });
   const question = about.locator("summary").filter({
     hasText: "Quem criou as ilustrações e as fontes do Atlas?",
   });
   const author = about.getByRole("link", { name: "Stickers no Flaticon" });
   const credits = about.getByRole("link", { name: "Obras e licenças" });
-  const gap = await about.evaluate((section) => {
-    const main = section.closest("main");
-    if (!main) {
-      throw new Error("A seção precisa estar no conteúdo principal.");
-    }
-
-    return main.getBoundingClientRect().bottom - section.getBoundingClientRect().bottom;
-  });
-  expect(gap).toBeGreaterThanOrEqual(16);
-  expect(gap).toBeLessThanOrEqual(24);
-
   await expect(credits).toBeHidden();
   await question.focus();
   await page.keyboard.press("Enter");

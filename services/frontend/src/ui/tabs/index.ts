@@ -1,0 +1,1 @@
+export { paintTabs } from "./indicator";

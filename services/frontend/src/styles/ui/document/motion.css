@@ -1,4 +1,4 @@
-main[aria-busy="true"]::before {
+main:is([aria-busy="true"], :has([data-catalog-results][aria-busy="true"]))::before {
   content: "";
   position: fixed;
   z-index: 6;
@@ -30,7 +30,7 @@ main[aria-busy="true"]::before {
     background: #223b7d;
     view-transition-name: atlas-utility;
   }
-  main[aria-busy="true"]::before {
+  main:is([aria-busy="true"], :has([data-catalog-results][aria-busy="true"]))::before {
     animation: atlas-loading 1.2s ease-in-out infinite alternate;
   }
 

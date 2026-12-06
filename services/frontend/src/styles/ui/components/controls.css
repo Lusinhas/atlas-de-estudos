@@ -25,17 +25,13 @@
   background: var(--blue);
   box-shadow: 0 4px #1a2d6a;
 }
-.button {
-  transition:
-    transform 135ms,
-    box-shadow 135ms,
-    background-color 135ms;
+@media (hover: hover) {
+  .button:hover:where(:not([data-press], :disabled, [aria-disabled="true"])) {
+    box-shadow: 0 5px var(--button-shadow);
+  }
 }
-.button:hover {
-  transform: translateY(-2px);
-}
-.button:active {
-  transform: translateY(2px);
+.button:active:where(:not([data-press], :disabled, [aria-disabled="true"])) {
+  box-shadow: 0 1px var(--button-shadow);
 }
 .button[data-press] {
   transform: none;
@@ -56,6 +52,20 @@
   box-shadow: 0 1px var(--button-shadow);
 }
 @media (prefers-reduced-motion: no-preference) {
+  .button {
+    transition:
+      transform 135ms,
+      box-shadow 135ms,
+      background-color 135ms;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .button:hover:where(:not([data-press], :disabled, [aria-disabled="true"])) {
+      transform: translateY(-2px);
+    }
+  }
+  .button:active:where(:not([data-press], :disabled, [aria-disabled="true"])) {
+    transform: translateY(2px);
+  }
   .button[data-press] {
     transition-property: translate, box-shadow, background-color, border-color, color;
     transition-duration: 145ms;

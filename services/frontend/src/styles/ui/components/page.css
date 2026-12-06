@@ -24,12 +24,12 @@
   border-radius: 17px;
   box-shadow: 3px 5px #29417d;
 }
-.hero:has(.hero-image) {
+.hero:has(> .hero-image) {
   grid-template-columns: minmax(0, 1fr) minmax(180px, 27.55%);
   min-height: 205px;
 }
 .hero-copy {
-  padding: clamp(21px, 3.3vw, 48px);
+  padding: clamp(25px, 3.3vw, 48px);
   align-self: center;
   min-width: 0;
 }

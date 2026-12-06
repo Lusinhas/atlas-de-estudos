@@ -1,0 +1,31 @@
+@media (hover: hover) {
+  .footer-control:hover:where(:not(:active, [data-pressed])) {
+    box-shadow: 0 3px #132b60;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .footer-control {
+    translate: 0;
+    transition:
+      translate 135ms cubic-bezier(0.2, 0.75, 0.2, 1),
+      box-shadow 135ms cubic-bezier(0.2, 0.75, 0.2, 1),
+      background-color 135ms cubic-bezier(0.2, 0.75, 0.2, 1),
+      border-color 135ms cubic-bezier(0.2, 0.75, 0.2, 1),
+      color 135ms cubic-bezier(0.2, 0.75, 0.2, 1);
+  }
+  :where(:root:active-view-transition) .footer-control[aria-current] {
+    view-transition-name: atlas-footer-link;
+  }
+  ::view-transition-group(atlas-footer-link) {
+    animation-duration: 160ms;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .footer-control:hover:where(:not(:active, [data-pressed])) {
+      translate: 0 -1px;
+    }
+  }
+  .footer-control:is(:active, [data-pressed]) {
+    translate: 0 1px;
+    transition-duration: 45ms;
+  }
+}

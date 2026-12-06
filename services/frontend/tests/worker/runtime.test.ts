@@ -150,6 +150,9 @@ test("o proxy preserva a resposta do backend e o SSR conserva o identificador da
   expect(document.status).toBe(502);
   expect(document.headers.get("x-request-id")).toBe(documentId);
   expect(document.headers.get("content-type")).toContain("text/html");
+  const body = await document.text();
+  expect(body).toContain('href="https://atlas.example/busca?busca=texto"');
+  expect(body).toContain(">Tentar novamente</a>");
 
   expect(log).not.toHaveBeenCalled();
 });
@@ -186,6 +189,9 @@ test("o SSR distingue conexão, leitura e renderização sem registrar a exceç�
     expect(response.headers.get("cross-origin-embedder-policy")).toBe("credentialless");
     expect(response.headers.get("content-security-policy")).toContain("object-src");
     expect(response.headers.get("cache-control")).toBe("no-store");
+    expect(await response.text()).toMatch(
+      /class="crumb"[^>]*>.*?href="\/aulas">Biblioteca/u,
+    );
     expectIncident(response, category);
   }
 

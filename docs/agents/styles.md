@@ -303,7 +303,14 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo ao receber foco e respeita as preferências de movimento e os limites da página.
 - [base.css](../../services/frontend/src/styles/ui/document/base.css) — Define as cores do tema, a tipografia geral, o dimensionamento dos elementos e a largura do conteúdo.
 - [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais Inter normal e itálica e Atlas Incisa com pesos variáveis.
-- [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Define as transições entre páginas e os estados animados de navegação quando o movimento está habilitado.
+- [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Define as transições entre páginas e a faixa de carregamento da navegação e dos catálogos.
+
+### [ui/footer/](../../services/frontend/src/styles/ui/footer/)
+
+- [index.ts](../../services/frontend/src/styles/ui/footer/index.ts) — Carrega os estilos do rodapé.
+- [bar.css](../../services/frontend/src/styles/ui/footer/bar.css) — Organiza a marca e os atalhos nas larguras de computador e celular.
+- [credits.css](../../services/frontend/src/styles/ui/footer/credits.css) — Posiciona o painel de créditos e anima sua abertura e seu fechamento.
+- [motion.css](../../services/frontend/src/styles/ui/footer/motion.css) — Define o relevo dos controles e a transição do atalho ativo entre páginas.
 
 ### [ui/header/](../../services/frontend/src/styles/ui/header/)
 

@@ -48,9 +48,16 @@ class ToastStack {
   }
 
   remove() {
+    this.observer.disconnect();
     this.doc.removeEventListener("toggle", this.onToggle, true);
     this.element.remove();
   }
+
+  private readonly observer = new MutationObserver(() => {
+    if (!this.element.isConnected) {
+      this.position();
+    }
+  });
 
   private readonly onToggle = (event: Event) => {
     if (event.target instanceof HTMLDialogElement) {
@@ -66,8 +73,12 @@ class ToastStack {
       this.doc.body;
 
     if (this.element.parentElement !== parent) {
+      this.observer.disconnect();
       parent.append(this.element);
       this.element.showPopover?.();
+      if (parent !== this.doc.body) {
+        this.observer.observe(this.doc.body, { childList: true, subtree: true });
+      }
     }
   }
 }

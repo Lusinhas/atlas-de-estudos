@@ -36,6 +36,9 @@
       min-block-size: 0;
       opacity: var(--panel-opacity);
     }
+    .disclosure:not([open]) > .disclosure-content {
+      interactivity: inert;
+    }
     .disclosure[data-panel-colors] {
       container-name: panel;
       --panel-colors: closed;

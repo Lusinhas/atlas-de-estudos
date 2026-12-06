@@ -5,9 +5,13 @@ import { Prose } from "./prose";
 type Data = Record<string, unknown>;
 type Content = { value: unknown; inlineListItems?: boolean };
 
-export function RichText({ value, inlineListItems }: Content) {
+export function RichText({
+  value,
+  inlineListItems,
+  paragraphRole,
+}: Content & { paragraphRole?: string }) {
   return (
-    <div className="rich">
+    <div className="rich" data-paragraph-role={paragraphRole}>
       <Block value={value} inlineListItems={inlineListItems} />
     </div>
   );

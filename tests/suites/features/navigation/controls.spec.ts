@@ -31,7 +31,7 @@ test("a navegação pessoal transfere o foco e mantém o realce apenas sob o mou
   await expect(sync).toHaveCSS("box-shadow", "rgb(19, 39, 104) 0px 3px 0px 0px");
 });
 
-test("o atalho de sincronização usa um símbolo no celular e um rótulo no desktop", async ({
+test("o atalho de sincronização conserva espaço para o rótulo no cabeçalho público", async ({
   page,
 }) => {
   const widths =
@@ -54,18 +54,14 @@ test("o atalho de sincronização usa um símbolo no celular e um rótulo no des
     await expect(shortcut).toBeVisible();
     await expect(shortcut).toHaveAttribute("title", name);
     await expect(shortcut.locator("path:visible")).toHaveCount(1);
-    await expect(shortcut.locator(".control-label")).toBeVisible({
-      visible: width > 720,
-    });
-    await expect(shortcut.locator(".compact-stroke")).toBeVisible({
-      visible: width <= 720,
-    });
+    await expect(shortcut.locator(".control-label")).toBeVisible();
+    await expect(shortcut.locator(".compact-stroke")).toBeHidden();
 
     if (width <= 720) {
       const bounds = await shortcut.boundingBox();
 
-      expect(bounds?.width).toBe(39);
       expect(bounds?.height).toBe(39);
+      expect(bounds?.width).toBeGreaterThan(39);
     }
   }
 
@@ -76,6 +72,39 @@ test("o atalho de sincronização usa um símbolo no celular e um rótulo no des
 
   await expect(page).toHaveURL(/\/sincronizar$/);
   await expect(shortcut).toHaveAttribute("aria-current", "page");
+});
+
+test("o rodapé e o botão de busca conservam relevo sem deslocamento com movimento reduzido", async ({
+  page,
+  hasTouch,
+}) => {
+  const search = page
+    .getByRole("main")
+    .getByRole("button", { name: "Buscar no Atlas" });
+  const lessons = page.getByRole("contentinfo").getByRole("link", { name: "Aulas" });
+
+  for (const reducedMotion of ["no-preference", "reduce"] as const) {
+    await page.emulateMedia({ reducedMotion });
+    await page.goto("/busca");
+
+    if (!hasTouch) {
+      const reduced = reducedMotion === "reduce";
+      await search.hover();
+      await expect(search).toHaveCSS(
+        "transform",
+        reduced ? "none" : "matrix(1, 0, 0, 1, 0, -2)",
+      );
+      await expect(search).toHaveCSS("box-shadow", "rgb(26, 54, 125) 0px 5px 0px 0px");
+
+      await lessons.hover();
+      await expect(lessons).toHaveCSS("translate", reduced ? "none" : "0px -1px");
+      await expect(lessons).toHaveCSS("box-shadow", "rgb(19, 43, 96) 0px 3px 0px 0px");
+    }
+
+    await lessons.press("Enter");
+    await expect(page).toHaveURL(/\/aulas$/u);
+    await expect(lessons).toHaveAttribute("aria-current", "page");
+  }
 });
 
 test("os painéis de sincronização alinham as colunas e acomodam o conteúdo no celular", async ({

@@ -45,6 +45,19 @@ export function sectionOrder(path: string) {
   );
 }
 
+export function sectionLink(path: string) {
+  const destination = destinations[sectionOrder(path)];
+
+  if (path === "/busca") {
+    return { href: "/busca", label: "Busca" };
+  }
+
+  if (destination && destination[0] !== "/") {
+    const [href, name] = destination;
+    return { href, label: href === "/aulas" ? "Biblioteca" : name };
+  }
+}
+
 export function Links({
   path,
   tools = false,

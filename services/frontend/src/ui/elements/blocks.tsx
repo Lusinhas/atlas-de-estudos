@@ -1,4 +1,5 @@
 import { type ReactNode, useEffect, useRef } from "react";
+import { Illustration } from "./art";
 
 type Content = { children?: ReactNode };
 type Heading = Content & {
@@ -10,7 +11,7 @@ type Heading = Content & {
 
 export function PageHeader({ title, description, eyebrow, image, children }: Heading) {
   return (
-    <header className="hero">
+    <header className="hero" data-illustrated={image ? true : undefined}>
       <div className="hero-copy">
         {eyebrow && <span className="eyebrow">{eyebrow}</span>}
         <h1>{title}</h1>
@@ -18,9 +19,7 @@ export function PageHeader({ title, description, eyebrow, image, children }: Hea
         {children}
       </div>
       {image && (
-        <div className="hero-image">
-          <img src={image} alt="" />
-        </div>
+        <Illustration key={image} src={image} as="div" className="hero-image" />
       )}
     </header>
   );

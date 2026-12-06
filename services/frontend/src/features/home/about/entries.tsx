@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import type { StudentSession } from "~/features/identity/session";
+import { illustrationCredit } from "~/ui/media";
 
 export type Access = Partial<
   Pick<StudentSession, "authenticated" | "registrationOpen">
@@ -42,13 +43,13 @@ export function entries(access?: Access): Question[] {
       "Quem criou as ilustrações e as fontes do Atlas?",
       <>
         As ilustrações são de{" "}
-        <a href="https://www.flaticon.com/authors/stickers">Stickers no Flaticon</a>. O
-        Atlas usa as fontes <a href="/fonts/inter/OFL.txt">Inter</a> e{" "}
+        <a href={illustrationCredit.artistUrl}>{illustrationCredit.artist}</a>. O Atlas
+        usa as fontes <a href="/fonts/inter/OFL.txt">Inter</a> e{" "}
         <a href="/fonts/incisa/OFL.txt">Atlas Incisa</a>, adaptada de Bricolage
         Grotesque.
       </>,
       "Obras e licenças",
-      "/art/credits.txt",
+      illustrationCredit.worksUrl,
     ],
   ];
 }

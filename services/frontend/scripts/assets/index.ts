@@ -29,9 +29,7 @@ export async function assets(scope: "all" | "art" | "without-art" = "all") {
     );
   }
 
-  if (scope !== "without-art") {
-    await Bun.write("dist/art/credits.txt", credits(catalogFiles));
-  }
+  await Bun.write("dist/art/credits.txt", credits(catalogFiles));
 
   if (scope === "art") {
     return;
