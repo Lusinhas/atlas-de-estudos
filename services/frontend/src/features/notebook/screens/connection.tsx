@@ -1,10 +1,10 @@
-import { ButtonLink, Icon } from "~/ui/elements";
+import { ButtonLink, Icon, Illustration } from "~/ui/elements";
 
 export function Connection() {
   return (
     <section className="nb-empty" aria-labelledby="connection-title">
       <div className="nb-illustration">
-        <img src="/art/sections/home-learn.webp" alt="" />
+        <Illustration src="/art/sections/home-learn.webp" />
       </div>
       <div>
         <h2 id="connection-title">Continue estudando online</h2>

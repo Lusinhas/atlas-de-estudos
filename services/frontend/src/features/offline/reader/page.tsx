@@ -33,9 +33,14 @@ export function Reader({ id }: { id: string }) {
             </section>
           </>
         ) : (
-          <p role="status" className="nb-paper">
-            {error || "Abrindo aula…"}
-          </p>
+          <section className="nb-paper nb-reader-status">
+            <h1>{id ? "Leitura sem rede" : "Aulas baixadas"}</h1>
+            {id ? (
+              <p role="status">{error || "Abrindo aula…"}</p>
+            ) : (
+              <a href="/caderno/sem-rede">Gerenciar downloads quando estiver online</a>
+            )}
+          </section>
         )}
       </main>
     </div>

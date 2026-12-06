@@ -52,7 +52,7 @@ export function Offline({ initial }: { initial: Choice[] | null }) {
               </button>
             </>
           ) : choices.length === 0 ? (
-            <p>Nenhum conjunto disponível para baixar.</p>
+            <p role="status">Nenhum conjunto está disponível para baixar.</p>
           ) : (
             <>
               <label>

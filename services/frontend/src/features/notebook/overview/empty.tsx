@@ -1,10 +1,10 @@
-import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { AtlasIcon, ButtonLink, Illustration } from "~/ui/elements";
 
 export function EmptyBook() {
   return (
     <div className="nb-empty">
       <div className="nb-illustration">
-        <img src="/art/sections/notebook-empty.png" alt="" />
+        <Illustration src="/art/sections/notebook-empty.png" />
       </div>
       <div>
         <h3>Comece seu caderno</h3>

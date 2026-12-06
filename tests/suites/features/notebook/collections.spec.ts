@@ -58,6 +58,7 @@ test("o caderno conserva uma anotação e permite encontrá-la e removê-la", as
   await expect(
     reopened.getByRole("heading", { name: "Comece seu caderno" }),
   ).toBeVisible();
+  await expect(reopened.getByRole("heading", { name: "Seus registros" })).toBeFocused();
 });
 
 test("o cofre exige confirmação e permite concluir uma exclusão interrompida", async ({

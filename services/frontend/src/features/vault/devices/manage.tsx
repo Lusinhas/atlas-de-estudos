@@ -71,28 +71,30 @@ export function Manage({ local, remote, execute, busy }: Props) {
         {open ? "Ocultar frase de sincronização" : "Mostrar frase de sincronização"}
       </button>
       {open && <p className="nb-phrase">{local.vault?.phrase}</p>}
-      <details className="nb-fold">
+      <details className="nb-fold disclosure" data-panel-colors>
         <summary>
           Gerenciar vínculo e cofre
           <Icon name="down" size={16} />
         </summary>
-        <div className="actions">
-          {[disconnect, erase].map((request) => (
-            <button
-              type="button"
-              className="button"
-              onClick={() => choose(request)}
-              key={request.id}
-            >
-              {request.action}
-            </button>
-          ))}
+        <div className="disclosure-content">
+          <div className="actions">
+            {[disconnect, erase].map((request) => (
+              <button
+                type="button"
+                className="button"
+                onClick={() => choose(request)}
+                key={request.id}
+              >
+                {request.action}
+              </button>
+            ))}
+          </div>
         </div>
       </details>
       {decision && (
         <Confirm
           {...decision}
-          cancel={() => choose()}
+          dismiss={() => choose()}
           confirm={confirm}
           busy={busy}
           error={error}

@@ -1,3 +1,4 @@
+import { useRef } from "react";
 import { Collection } from "~/features/notebook/collection";
 import { snapshot } from "~/features/notebook/local";
 import { Notice, useLoad } from "~/features/notebook/shared";
@@ -6,6 +7,7 @@ import { Compose } from "./compose";
 import { EmptyBook } from "./empty";
 
 export function Book({ manual }: { manual: boolean }) {
+  const heading = useRef<HTMLHeadingElement>(null);
   const { value, error } = useLoad(snapshot, { owner: "", rows: [] });
   const active = value.rows.filter((entry) => !entry.deletedAt);
   const records = active.filter((entry) => entry.collection !== "setting");
@@ -29,24 +31,24 @@ export function Book({ manual }: { manual: boolean }) {
       </nav>
       <section>
         <div className="nb-section">
-          <h2>Seus registros</h2>
+          <h2 ref={heading} tabIndex={-1}>
+            Seus registros
+          </h2>
           <ButtonLink href="/sincronizar">
             <AtlasIcon name="devices" size={19} />
             Sincronizar aparelhos
           </ButtonLink>
         </div>
         <Notice text={error} />
-        {records.length ? (
-          <Collection
-            key={value.owner}
-            compose={<Compose />}
-            rows={records}
-            owner={value.owner}
-            manual={manual}
-          />
-        ) : (
-          <EmptyBook />
-        )}
+        <Collection
+          key={value.owner}
+          compose={<Compose />}
+          empty={<EmptyBook />}
+          heading={heading}
+          rows={records}
+          owner={value.owner}
+          manual={manual}
+        />
       </section>
     </>
   );

@@ -1,3 +1,47 @@
+.nb-fold {
+  --panel-open-surface: #cbdfff;
+  border: 1px solid #b5c7de;
+  border-radius: 13px;
+  box-shadow: 0 2px #c5d4e9;
+  overflow: hidden;
+  background: #f8fbff;
+}
+.nb-fold summary {
+  padding: 0.82rem 1.05rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 54px;
+  line-height: normal;
+  font-weight: 740;
+  border-bottom: 1px solid transparent;
+  background: #e0ebff;
+  cursor: pointer;
+}
+.nb-fold summary svg {
+  flex: none;
+}
+.nb-fold[open] > summary {
+  border-bottom: 1px solid #9db1d1;
+  background: var(--panel-open-surface);
+}
+.nb-fold[open] > summary svg {
+  transform: rotate(180deg);
+}
+.nb-fold > .disclosure-content {
+  display: flow-root;
+}
+.nb-fold > .disclosure-content > * {
+  margin: 1rem 1.1rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .nb-fold > summary {
+    transition:
+      background-color 180ms ease,
+      border-color 160ms ease;
+  }
+}
 .notebook
   :is(.nb-tools, .nb-review, .nb-review + section, .nb-tools + section)
   .button {

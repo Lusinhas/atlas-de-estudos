@@ -2,7 +2,7 @@
 @import "./forms.css";
 @import "./interaction.css";
 
-.notebook .hero:not(:has(.hero-image)) h1 {
+.notebook .hero:not([data-illustrated]) h1 {
   font-size: clamp(32px, 3.8vw, 54.72px);
 }
 .notebook .hero-image img {
@@ -23,9 +23,11 @@
 }
 .nb-devices .panel {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-content: start;
   gap: 1rem;
   padding: clamp(16px, 2vw, 26px);
+  overflow-wrap: anywhere;
 }
 .notebook .panel[aria-label] {
   display: grid;
@@ -52,11 +54,6 @@
 .notebook .panel[aria-label] > p {
   margin: 0;
   line-height: 1.55;
-}
-.notebook .nb-downloads .panel {
-  border-color: #bdcede;
-  border-radius: 12px;
-  padding: clamp(14.4px, 2vw, 20px);
 }
 .notebook .nb-columns form.panel {
   align-self: stretch;

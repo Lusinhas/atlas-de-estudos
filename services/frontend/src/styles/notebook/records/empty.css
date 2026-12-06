@@ -32,6 +32,9 @@
   place-items: center;
   background: #e2ebfc radial-gradient(#a1bfee 1.4px, transparent 1.5px) 0 0 / 13px 13px;
 }
+.nb-illustration > figure {
+  display: contents;
+}
 .nb-illustration img {
   width: min(144px, 60%);
   margin: 16px;

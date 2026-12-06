@@ -32,14 +32,15 @@ test("o leitor carrega os módulos em uma nova aba sem conexão", async ({
 
   const status = reader.getByText("Este conjunto não está baixado neste aparelho.");
   await expect(status).toBeVisible();
+  await expect(reader.getByRole("heading", { name: "Leitura sem rede" })).toBeVisible();
 
-  const difference = await status.evaluate((panel) => {
-    const card = panel.getBoundingClientRect();
-    const reader = panel.parentElement?.getBoundingClientRect();
+  const spacing = await status.evaluate((message) => {
+    const card = message.closest("section")?.getBoundingClientRect();
+    const reader = message.closest("main")?.getBoundingClientRect();
 
-    return reader
-      ? Math.abs(card.top - reader.top - (reader.bottom - card.bottom))
-      : Infinity;
+    return card && reader
+      ? { top: card.top - reader.top, bottom: reader.bottom - card.bottom }
+      : null;
   });
-  expect(difference).toBeLessThan(1);
+  expect(spacing).toEqual({ top: 20, bottom: 64 });
 });

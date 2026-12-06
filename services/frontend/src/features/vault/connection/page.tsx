@@ -63,15 +63,17 @@ export function Sync() {
         <Notice text={local.error} />
         <Toast {...task.notice} />
       </section>
-      <details className="nb-fold">
+      <details className="nb-fold disclosure" data-panel-colors>
         <summary>
           Como a sincronização protege meu caderno?
           <AtlasIcon name="down" size={16} />
         </summary>
-        <p>
-          Seu navegador cifra o conteúdo antes do envio. A frase permite conectar outro
-          aparelho ao mesmo cofre. Guarde-a em um lugar privado.
-        </p>
+        <div className="disclosure-content">
+          <p>
+            Seu navegador cifra o conteúdo antes do envio. A frase permite conectar
+            outro aparelho ao mesmo cofre. Guarde-a em um lugar privado.
+          </p>
+        </div>
       </details>
     </>
   );

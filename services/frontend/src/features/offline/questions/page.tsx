@@ -8,9 +8,9 @@ import {
   unplaced,
 } from "~/features/notebook/shared/figures";
 import type { Question } from "~/features/offline";
-import { Toast } from "~/ui/elements";
+import { AtlasIcon, PanelSummary, Toast } from "~/ui/elements";
 
-import { Support } from "./support";
+import { Resolution, Support } from "./support";
 
 export function Exercise({ item, images }: { item: Question; images: Gallery }) {
   const [choice, setChoice] = useState("");
@@ -31,9 +31,15 @@ export function Exercise({ item, images }: { item: Question; images: Gallery }) 
     <article className="nb-paper" id={`questao-${item.id}`}>
       <h3>{title}</h3>
       {Array.isArray(item.context) && item.context.length > 0 && (
-        <details open>
-          <summary>Material de apoio</summary>
-          <Support blocks={item.context} images={images} />
+        <details className="nb-support disclosure" open>
+          <PanelSummary className="press-feedback">
+            Material de apoio <AtlasIcon name="down" size={16} />
+          </PanelSummary>
+          <div className="disclosure-content">
+            <div className="nb-supportbody">
+              <Support blocks={item.context} images={images} />
+            </div>
+          </div>
         </details>
       )}
       <Figures assets={extraFigures} images={images} />
@@ -85,19 +91,7 @@ export function Exercise({ item, images }: { item: Question; images: Gallery }) 
       </form>
       <Notice text={result} />
       <Toast {...task.notice} />
-      <details className="nb-solution">
-        <summary>Conferir resolução</summary>
-        <p>Gabarito: {item.answer}</p>
-        <h3>{item.solution?.title ?? "Como resolver"}</h3>
-        <Material images={images} value={item.solution?.steps} />
-        {item.solution?.parts?.map((part) => (
-          <section key={part.label ?? JSON.stringify(part)}>
-            {part.label && <strong>{part.label}</strong>}
-            <Material images={images} value={part.blocks ?? part.steps} />
-          </section>
-        ))}
-        <Material images={images} value={item.solution?.why} />
-      </details>
+      <Resolution item={item} images={images} />
     </article>
   );
 }

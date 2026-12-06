@@ -7,7 +7,10 @@ import { useCached } from "~/features/offline/download/cache";
 import type { Choice } from "./catalog";
 
 export function size(bytes: number) {
-  return `${(bytes / 1048576).toLocaleString("pt-BR", { maximumFractionDigits: 1 })} MiB`;
+  const [quantity, unit]: [number, string] =
+    bytes < 1048576 ? [bytes / 1024, "KiB"] : [bytes / 1048576, "MiB"];
+
+  return `${quantity.toLocaleString("pt-BR", { maximumFractionDigits: 1 })} ${unit}`;
 }
 
 export function useDownloads(choices: Choice[]) {

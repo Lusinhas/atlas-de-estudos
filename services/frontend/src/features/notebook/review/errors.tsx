@@ -1,6 +1,6 @@
 import { listAttempts } from "~/features/notebook/local";
 import { Notice, useLoad } from "~/features/notebook/shared";
-import { ButtonLink } from "~/ui/elements";
+import { ButtonLink, Illustration } from "~/ui/elements";
 import { Mistake } from "./mistake";
 import { Counts } from "./reasons";
 
@@ -29,7 +29,7 @@ export function Errors() {
       ) : (
         <div className="nb-empty">
           <div className="nb-illustration">
-            <img src="/art/sections/notebook-empty.png" alt="" />
+            <Illustration src="/art/sections/notebook-empty.png" />
           </div>
           <div>
             <h2>Nenhuma questão classificada</h2>

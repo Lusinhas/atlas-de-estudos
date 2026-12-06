@@ -28,7 +28,7 @@
 .nb-reader {
   display: grid;
   gap: 1rem;
-  padding-block: 1.25rem;
+  padding-block: 1.25rem 4rem;
 }
 .nb-paper {
   padding: clamp(1rem, 3vw, 1.6rem);
@@ -74,6 +74,16 @@
 .nb-paper > :last-child,
 .nb-reader .rich > :last-child {
   margin-block-end: 0;
+}
+.nb-reader-status > h1:first-child {
+  margin-block-start: 0.67em;
+}
+.nb-reader .nb-reader-status > p:last-child {
+  margin-block-end: 1rem;
+}
+.nb-reader-status > a {
+  color: #294e93;
+  text-underline-offset: auto;
 }
 .nb-reader summary {
   padding: 0.6rem 0;

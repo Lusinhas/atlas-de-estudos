@@ -1,4 +1,5 @@
-import { useEffect, useId, useRef } from "react";
+import { CircleAlert } from "lucide-react";
+import { type RefObject, useEffect, useId, useRef } from "react";
 
 interface Decision {
   title: string;
@@ -6,19 +7,14 @@ interface Decision {
   action: string;
   busy: boolean;
   error: string;
-  cancel: () => void;
-  confirm: () => void;
+  dismiss: () => void;
+  confirm: (() => void) | (() => Promise<boolean>);
+  fallbackFocus?: RefObject<HTMLElement | null>;
 }
 
-export function Confirm({
-  title,
-  description,
-  action,
-  busy,
-  error,
-  cancel,
-  confirm,
-}: Decision) {
+export function Confirm(decision: Decision) {
+  const { title, description, action, busy, error, dismiss, confirm, fallbackFocus } =
+    decision;
   const id = useId();
   const details = useId();
   const ref = useRef<HTMLDialogElement>(null);
@@ -31,11 +27,38 @@ export function Confirm({
     return () => {
       dialog?.close();
 
-      if (trigger instanceof HTMLElement && trigger.isConnected) {
-        trigger.focus({ preventScroll: true });
-      }
+      const restoreTrigger = dialog?.dataset.closing !== "confirmed";
+      const target =
+        restoreTrigger && trigger instanceof HTMLElement && trigger.isConnected
+          ? trigger
+          : fallbackFocus?.current;
+      target?.focus({ preventScroll: true });
     };
-  }, []);
+  }, [fallbackFocus]);
+
+  function close(confirmed = false) {
+    const dialog = ref.current;
+
+    if (!dialog?.isConnected || dialog.dataset.closing) {
+      return;
+    }
+
+    dialog.dataset.closing = confirmed ? "confirmed" : "true";
+    const animations = dialog.getAnimations({ subtree: true });
+    void Promise.allSettled(animations.map((item) => item.finished)).then(() => {
+      if (dialog.isConnected && dialog.open) {
+        dismiss();
+      }
+    });
+  }
+
+  async function submit() {
+    if (!busy && !ref.current?.dataset.closing && (await confirm())) {
+      close(true);
+    }
+  }
+
+  const cancel = () => close();
 
   return (
     <dialog
@@ -46,13 +69,17 @@ export function Confirm({
       aria-describedby={details}
       onCancel={(event) => {
         event.preventDefault();
-
         if (!busy) {
           cancel();
         }
       }}
     >
-      <h2 id={id}>{title}</h2>
+      <header className="nb-confirm-heading">
+        <span>
+          <CircleAlert size={20} aria-hidden="true" />
+        </span>
+        <h2 id={id}>{title}</h2>
+      </header>
       <p id={details}>{description}</p>
       {error && <p role="alert">{error}</p>}
       <div className="actions">
@@ -61,9 +88,9 @@ export function Confirm({
         </button>
         <button
           type="button"
-          className="button nb-remove"
+          className="button primary"
           disabled={busy}
-          onClick={confirm}
+          onClick={() => void submit()}
         >
           {action}
         </button>

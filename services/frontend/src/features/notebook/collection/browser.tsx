@@ -1,4 +1,4 @@
-import { type ReactNode, useMemo, useState } from "react";
+import { type ReactNode, type RefObject, useMemo, useState } from "react";
 import type { Entry } from "~/features/notebook/database";
 import { update } from "~/features/notebook/local";
 import { useTask } from "~/features/notebook/shared";
@@ -7,36 +7,47 @@ import { Card } from "./card";
 import { Filters } from "./filters";
 import { belongs, describe, fold, type RecordItem } from "./model";
 
-type Props = { rows: Entry[]; owner: string; manual: boolean; compose: ReactNode };
+type Props = {
+  rows: Entry[];
+  owner: string;
+  manual: boolean;
+  compose: ReactNode;
+  empty: ReactNode;
+  heading: RefObject<HTMLHeadingElement | null>;
+};
 
-export function Collection({ rows, owner, manual, compose }: Props) {
+export function Collection({ rows, owner, manual, compose, empty, heading }: Props) {
   const [group, setGroup] = useState(manual ? "review" : "all");
   const [query, setQuery] = useState("");
   const [request, setRequest] = useState<RecordItem>();
   const task = useTask();
-  const records = useMemo(
-    () =>
-      rows
-        .map(describe)
-        .sort((a, b) => b.entry.updatedAt.localeCompare(a.entry.updatedAt)),
-    [rows],
-  );
+  const records = useMemo(() => {
+    const visible = rows.map(describe);
+
+    if (request && !rows.some((entry) => sameRecord(entry, request.entry))) {
+      visible.push(request);
+    }
+
+    return visible.sort((a, b) => b.entry.updatedAt.localeCompare(a.entry.updatedAt));
+  }, [rows, request]);
   const term = fold(query);
   const filtered = records.filter(
     (item) => belongs(item, group) && item.search.includes(term),
   );
   const count = filtered.length;
 
-  async function remove() {
-    if (!request) {
-      return;
-    }
-
-    const { collection, recordId } = request.entry;
+  async function remove({ entry: { collection, recordId } }: RecordItem) {
+    let removed = false;
     await task.run(async () => {
       await update(collection, recordId, () => null, owner);
-      setRequest(undefined);
+      removed = true;
     });
+
+    return removed;
+  }
+
+  if (!records.length) {
+    return empty;
   }
 
   return (
@@ -72,12 +83,17 @@ export function Collection({ rows, owner, manual, compose }: Props) {
           title="Remover registro do caderno?"
           description={`“${request.title}” será removido de Meu caderno.`}
           action="Remover registro"
-          cancel={() => setRequest(undefined)}
-          confirm={remove}
+          dismiss={() => setRequest(undefined)}
+          confirm={() => remove(request)}
+          fallbackFocus={heading}
           busy={task.busy}
           error={task.notice.message}
         />
       )}
     </div>
   );
+}
+
+function sameRecord(a: Entry, b: Entry) {
+  return a.collection === b.collection && a.recordId === b.recordId;
 }

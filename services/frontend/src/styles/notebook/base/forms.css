@@ -37,41 +37,6 @@
   border-color: #9fb5d5;
   box-shadow: 0 3px #a7bbda;
 }
-.notebook .nb-downloads .button {
-  margin-top: 1rem;
-}
-.nb-fold {
-  border: 1px solid #b5c7de;
-  border-radius: 13px;
-  box-shadow: 0 2px #c5d4e9;
-  overflow: hidden;
-  background: #f8fbff;
-}
-.nb-fold summary {
-  padding: 0.82rem 1.05rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  min-height: 54px;
-  line-height: normal;
-  font-weight: 740;
-  background: #e0ebff;
-  cursor: pointer;
-}
-.nb-fold summary svg {
-  flex: none;
-}
-.nb-fold[open] > summary {
-  border-bottom: 1px solid #9db1d1;
-  background: #cbdfff;
-}
-.nb-fold[open] > summary svg {
-  transform: rotate(180deg);
-}
-.nb-fold > :not(summary) {
-  margin: 1rem 1.1rem;
-}
 .nb-phrase,
 .nb-multiline {
   overflow-wrap: anywhere;
@@ -96,4 +61,37 @@
   color: white;
   border-color: #264389;
   box-shadow: 0 3px #1a367d;
+}
+.nb-downloads {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 23rem), 1fr));
+  gap: 1rem;
+}
+.nb-downloads .nb-section {
+  margin-bottom: 0;
+}
+.notebook .nb-downloads .panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 0.9rem;
+  border-color: #bdcede;
+  border-radius: 12px;
+  padding: clamp(14.4px, 2vw, 20px);
+}
+.nb-downloads p {
+  color: #465c76;
+}
+.nb-downloads article {
+  display: grid;
+  gap: 0.55rem;
+}
+.nb-downloads article h3 {
+  font:
+    650 1rem / 1.42 Inter,
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+.nb-downloads article + article {
+  border-top: 1px solid #c9d6e7;
+  padding-top: 0.9rem;
 }
