@@ -5,6 +5,7 @@ type Reading = {
   pseudo: string;
   fields: Set<string>;
   durations: Map<string, number>;
+  scripted: Set<string>;
   values: Map<string, number[]>;
 };
 
@@ -30,6 +31,7 @@ export function installObservations() {
         pseudo,
         fields: new Set<string>(),
         durations: new Map<string, number>(),
+        scripted: new Set<string>(),
         values: new Map<string, number[]>(),
       };
 
@@ -37,6 +39,8 @@ export function installObservations() {
         reading.fields.add(field);
         if (duration !== undefined) {
           reading.durations.set(field, duration);
+        } else {
+          reading.scripted.add(field);
         }
       }
 
@@ -89,7 +93,13 @@ export function installObservations() {
     function finish() {
       const tracks: Track[] = [];
       for (const pseudos of watched.values()) {
-        for (const { element, pseudo, durations, values } of pseudos.values()) {
+        for (const {
+          element,
+          pseudo,
+          durations,
+          scripted,
+          values,
+        } of pseudos.values()) {
           for (const [property, list] of values) {
             const duration = durations.get(property.split("[")[0]);
             const samples = list.map((v) => Math.round((v - list[0]) * 1000) / 1000);
@@ -101,6 +111,7 @@ export function installObservations() {
             tracks.push({
               target,
               scope: ancestry(element),
+              scripted: scripted.has(property.split("[")[0]) || undefined,
               property,
               duration,
               samples,

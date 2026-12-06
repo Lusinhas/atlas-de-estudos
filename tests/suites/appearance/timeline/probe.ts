@@ -79,7 +79,8 @@ export function installProbe() {
   }
 
   function reset() {
-    prepare();
+    readings = window.atlasObservations();
+    effects = window.atlasEffects(readings.watch);
     effects.reset();
 
     observe(document);

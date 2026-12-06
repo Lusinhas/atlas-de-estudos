@@ -38,12 +38,16 @@ export async function measure(
     el.scrollIntoView({ block: "center", behavior: "instant" }),
   );
 
-  const forward = await observeAction(page, () =>
-    activate(page, control, check, false),
+  const forward = await observeAction(
+    page,
+    () => activate(page, control, check, false),
+    check.gesture === "link",
   );
   const reverse = check.reverse ? locator(check.reverse) : control;
-  const backward = await observeAction(page, () =>
-    activate(page, reverse, check, true),
+  const backward = await observeAction(
+    page,
+    () => activate(page, reverse, check, true),
+    check.gesture === "link",
   );
   return [forward, backward];
 }

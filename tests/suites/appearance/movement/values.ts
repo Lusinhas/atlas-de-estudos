@@ -1,12 +1,18 @@
 export type Track = {
   target: string;
   scope?: string;
+  scripted?: boolean;
+  at?: number[];
   property: string;
   duration?: number;
   samples: number[];
 };
 
-export type MotionTrace = { times: number[]; tracks: Track[] };
+export type MotionTrace = {
+  times: number[];
+  tracks: Track[];
+  departure?: MotionTrace;
+};
 
 export const times = [0, 24, 48, 80, 120, 160, 200, 250, 330, 450, 620, 850];
 

@@ -180,8 +180,10 @@ export async function exercise<T>(
         if (!target) {
           throw new Error("o histórico não contém destino de retorno");
         }
-        traces[side] = await options.observeAction(pages[side], () =>
-          back(pages[side], target),
+        traces[side] = await options.observeAction(
+          pages[side],
+          () => back(pages[side], target),
+          true,
         );
         return;
       }
@@ -190,8 +192,11 @@ export async function exercise<T>(
       if (!control) {
         throw new Error("controle ausente na execução");
       }
-      traces[side] = await options.observeAction(pages[side], () =>
-        perform(control, step.operation, step[side]?.value),
+      traces[side] = await options.observeAction(
+        pages[side],
+        () => perform(control, step.operation, step[side]?.value),
+        Boolean(control.destination || control.formMethod?.toLowerCase() === "get") &&
+          ["click", "enter", "space"].includes(step.operation),
       );
     }),
   );

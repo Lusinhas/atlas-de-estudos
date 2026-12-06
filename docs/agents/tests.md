@@ -82,6 +82,18 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [compositor.ts](../../tests/suites/appearance/movement/compositor.ts) — Controla os efeitos nativos que o Chromium executa no conteúdo de elementos expansíveis e em shadow DOM.
       - [probe.spec.ts](../../tests/suites/appearance/movement/probe.spec.ts) — Detecta animações ausentes ou alteradas em um painel irmão, em um elemento criado por JavaScript e no conteúdo nativo de details.
       - [values.ts](../../tests/suites/appearance/movement/values.ts) — Define o formato das amostras e as tolerâncias por propriedade visual.
+    - **passage/**
+
+      - [index.ts](../../tests/suites/appearance/passage/index.ts) — Expõe a observação de uma navegação entre documentos ou feita pelo roteador.
+      - [departure.ts](../../tests/suites/appearance/passage/departure.ts) — Coleta o movimento no documento de saída enquanto a resposta da rota está pendente.
+      - [observer.ts](../../tests/suites/appearance/passage/observer.ts) — Registra as amostras da página de origem antes de o navegador substituí-la.
+      - [navigation.spec.ts](../../tests/suites/appearance/passage/navigation.spec.ts) — Reproduz a mesma navegação por roteador e por troca de documento e compara as duas fases.
+      - [requests.ts](../../tests/suites/appearance/passage/requests.ts) — Adia a resposta de leitura durante a medição e devolve a requisição ao interceptador de segurança.
+    - **playback/**
+
+      - [index.ts](../../tests/suites/appearance/playback/index.ts) — Expõe o relógio e a captura de quadros usados pelo comparador temporal.
+      - [clock.ts](../../tests/suites/appearance/playback/clock.ts) — Instala os instrumentos do navegador e coordena o relógio das páginas da mesma origem.
+      - [sample.ts](../../tests/suites/appearance/playback/sample.ts) — Posiciona as animações nos instantes definidos e coleta os valores visuais de cada documento.
     - **parity/**
 
       - [index.ts](../../tests/suites/appearance/parity/index.ts) — Executa a paridade com produção em duas larguras e registra se o relatório cobre o acervo público ou a capa de uma instalação restrita.

@@ -2,6 +2,19 @@ import type { MotionTrace, Track } from "./values";
 import { tolerance } from "./values";
 
 export function compareMotion(before: MotionTrace, after: MotionTrace): string[] {
+  const issues = comparePhase(before, after);
+  if (before.departure && after.departure) {
+    const departure = comparePhase(before.departure, after.departure);
+    issues.push(...departure.map((issue) => `antes da resposta: ${issue}`));
+  } else if (before.departure || after.departure) {
+    const side = before.departure ? "referência" : "candidata";
+    issues.push(`somente a ${side} aguardou uma resposta de navegação`);
+  }
+
+  return issues;
+}
+
+function comparePhase(before: MotionTrace, after: MotionTrace) {
   const grid = [...new Set([...before.times, ...after.times])].sort((a, b) => a - b);
   const reference = distinct(resample(before, grid));
   const candidate = distinct(resample(after, grid));
@@ -33,18 +46,18 @@ export function compareMotion(before: MotionTrace, after: MotionTrace): string[]
 
 function resample(trace: MotionTrace, grid: number[]) {
   return trace.tracks.map((track) => {
+    const times = track.at ?? trace.times;
     const samples = grid.map((time) => {
-      const next = trace.times.findIndex((at) => at >= time);
+      const next = times.findIndex((at) => at >= time);
       if (next < 0) {
         return track.samples[track.samples.length - 1];
       }
 
-      if (trace.times[next] === time || next === 0) {
+      if (times[next] === time || next === 0) {
         return track.samples[next];
       }
 
-      const fraction =
-        (time - trace.times[next - 1]) / (trace.times[next] - trace.times[next - 1]);
+      const fraction = (time - times[next - 1]) / (times[next] - times[next - 1]);
       return (
         track.samples[next - 1] +
         fraction * (track.samples[next] - track.samples[next - 1])

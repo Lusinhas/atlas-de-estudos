@@ -86,7 +86,11 @@ export type ExplorationOptions<T> = {
   resume?: ExplorationReport;
   signal?: AbortSignal;
   onProgress?(report: ExplorationReport): Promise<void>;
-  observeAction(page: Page, act: () => Promise<unknown>): Promise<T>;
+  observeAction(
+    page: Page,
+    act: () => Promise<unknown>,
+    navigation?: boolean,
+  ): Promise<T>;
   compareMotion(reference: T, candidate: T): string[];
   compareLayout(
     reference: Page,

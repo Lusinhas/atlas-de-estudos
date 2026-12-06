@@ -74,6 +74,8 @@ export function compositor(session: CDPSession) {
 
   return {
     arm: () => {
+      current = 0;
+      effects.clear();
       armed = true;
     },
     seek,
