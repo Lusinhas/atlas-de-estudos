@@ -1,6 +1,7 @@
 use axum::{Json, extract::State};
 use serde_json::{Value, json};
 
+use super::scoring::score;
 use crate::platform::store::text;
 use crate::transport::Error;
 
@@ -16,8 +17,9 @@ pub async fn grade(
     let db = crate::platform::store::Store::open(&env)?;
     let rows = db
         .rows(
-            "SELECT id,revision,_answer answer FROM atlas_simulation WHERE id
-        IN (SELECT value FROM json_each(?))",
+            "SELECT id, revision, _answer AS answer
+             FROM atlas_simulation
+             WHERE id IN (SELECT value FROM json_each(?))",
             &[&json!(ids).to_string()],
         )
         .await?;
@@ -32,15 +34,15 @@ fn validate(answers: &[Value]) -> Result<(), Error> {
         return Err(invalid());
     }
 
-    for a in answers {
-        let id = text(a, "id");
-        let rev = text(a, "revision");
-        let choice = a.get("choice").ok_or_else(invalid)?;
+    for answer in answers {
+        let id = text(answer, "id");
+        let revision = text(answer, "revision");
+        let choice = answer.get("choice").ok_or_else(invalid)?;
 
         if id.is_empty()
             || id.len() > 160
-            || rev.is_empty()
-            || rev.len() > 160
+            || revision.is_empty()
+            || revision.len() > 160
             || !ids.insert(id)
             || !(choice.is_null()
                 || choice.as_str().is_some_and(|s| {
@@ -52,41 +54,6 @@ fn validate(answers: &[Value]) -> Result<(), Error> {
     }
 
     Ok(())
-}
-
-pub fn score(answers: &[Value], source: &[Value]) -> Value {
-    let mut result = json!({
-        "correct": 0,
-        "incorrect": 0,
-        "omitted": 0,
-        "changed": 0
-    });
-    let mut items = Vec::new();
-
-    for a in answers {
-        let record = source
-            .iter()
-            .find(|r| r["id"] == a["id"] && r["revision"] == a["revision"]);
-        let expected = record.map(|r| &r["answer"]);
-        let status = match expected {
-            None => "changed",
-            Some(_) if a["choice"].is_null() => "omitted",
-            Some(key) if *key == a["choice"] => "correct",
-            Some(_) => "incorrect",
-        };
-
-        result[status] = json!(result[status].as_u64().unwrap() + 1);
-        items.push(json!({
-            "id": a["id"],
-            "choice": a["choice"],
-            "answer": expected,
-            "status": status
-        }));
-    }
-
-    result["items"] = items.into();
-
-    result
 }
 
 fn invalid() -> Error {

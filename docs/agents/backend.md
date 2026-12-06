@@ -316,7 +316,8 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [grading.rs](../../services/backend/src/features/practice/assessments/grading.rs) — Corrige itens na ordem enviada e calcula o resultado e a devolutiva permitida da aferição.
         - [mod.rs](../../services/backend/src/features/practice/assessments/mod.rs) — Apresenta leitura e correção de aferição e define a resposta para uma versão desatualizada.
       - `simulations/`
-        - [attempts.rs](../../services/backend/src/features/practice/simulations/attempts.rs) — Valida lote de respostas, compara revisões de gabarito e pontua mantendo a ordem das escolhas.
+        - [attempts.rs](../../services/backend/src/features/practice/simulations/attempts.rs) — Valida o lote de respostas e consulta os gabaritos do simulado.
+        - [scoring.rs](../../services/backend/src/features/practice/simulations/scoring.rs) — Indexa os gabaritos por questão e revisão e contabiliza os resultados na ordem das respostas.
         - [items.rs](../../services/backend/src/features/practice/simulations/items.rs) — Sorteia questões elegíveis conforme quantidade e filtros e entrega o item com a revisão de correção.
         - [mod.rs](../../services/backend/src/features/practice/simulations/mod.rs) — Expõe sorteio, leitura individual e correção de simulados aos roteadores e testes.
     - `study/`
