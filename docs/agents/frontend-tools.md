@@ -142,6 +142,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 #### [tests/study/reader/](../../services/frontend/tests/study/reader/)
 
 - [content.test.ts](../../services/frontend/tests/study/reader/content.test.ts) — Verifica a separação entre teoria, exemplos e prática, a preservação de fórmulas e resumos e as etapas de divisão sintética.
+- [contents.test.ts](../../services/frontend/tests/study/reader/contents.test.ts) — Confere os destinos, os níveis, a ordem e a abertura do sumário nos modos da aula.
 
 #### [tests/study/training/](../../services/frontend/tests/study/training/)
 

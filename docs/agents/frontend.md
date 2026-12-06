@@ -581,6 +581,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [models.tsx](../../services/frontend/src/features/reading/content/models.tsx) — Desenha modelos de frações e conduz a interação com os exemplos guiados.
 - [theory.tsx](../../services/frontend/src/features/reading/content/theory.tsx) — Apresenta a explicação teórica e os capítulos selecionados do material da aula.
 
+**[features/reading/contents/](../../services/frontend/src/features/reading/contents/)**
+
+- [entries.ts](../../services/frontend/src/features/reading/contents/entries.ts) — Seleciona os links de cada modo, inclui os exercícios da aula e acrescenta as fontes ao final.
+- [examples.ts](../../services/frontend/src/features/reading/contents/examples.ts) — Ordena os exemplos adaptados, guiados e resolvidos no sumário.
+- [index.tsx](../../services/frontend/src/features/reading/contents/index.tsx) — Exibe o botão e o menu do sumário com os destinos da aula.
+- [position.ts](../../services/frontend/src/features/reading/contents/position.ts) — Acompanha o botão ao abrir, rolar e redimensionar o menu em navegadores sem posicionamento por âncora CSS.
+- [theory.ts](../../services/frontend/src/features/reading/contents/theory.ts) — Organiza os títulos, as representações e os complementos da teoria.
+
 **[features/reading/diagnostic/](../../services/frontend/src/features/reading/diagnostic/)**
 
 - [index.ts](../../services/frontend/src/features/reading/diagnostic/index.ts) — Expõe o diagnóstico que antecede o estudo de juros compostos.
@@ -597,7 +605,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/reading/layout/](../../services/frontend/src/features/reading/layout/)**
 
-- [contents.tsx](../../services/frontend/src/features/reading/layout/contents.tsx) — Monta os links do sumário para as seções disponíveis no leitor.
 - [header.tsx](../../services/frontend/src/features/reading/layout/header.tsx) — Compõe o cabeçalho da aula com sua identificação e navegação contextual.
 - [index.ts](../../services/frontend/src/features/reading/layout/index.ts) — Expõe o cabeçalho do leitor, as abas de modo e a navegação sequencial.
 - [sequence.tsx](../../services/frontend/src/features/reading/layout/sequence.tsx) — Oferece os destinos de leitura anterior e seguinte quando presentes na sequência.

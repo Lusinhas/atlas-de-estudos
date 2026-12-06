@@ -1,6 +1,6 @@
+import { Contents } from "~/features/reading/contents";
 import { type Mode, ModeRail } from "~/features/reading/modes";
 import type { Reading } from "~/features/reading/publication";
-import { Contents } from "./contents";
 
 export { labels, type Mode, modeLink, modesFor } from "~/features/reading/modes";
 
