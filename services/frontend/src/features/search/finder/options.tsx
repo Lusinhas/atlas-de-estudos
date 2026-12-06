@@ -1,6 +1,6 @@
 import type { Result } from "~/features/search/query/model";
 import { Prose } from "~/ui/content/prose";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 
 interface Options {
   open: boolean;
@@ -27,7 +27,7 @@ export function Options({ open, items, active, setActive, label, term }: Options
             onMouseEnter={() => setActive(i)}
           >
             <span className={`cue ${item.icon}`}>
-              <Icon name={item.icon} size={17} />
+              <AtlasIcon name={item.icon} size={19} />
             </span>
             <span className="match">
               <strong>
@@ -37,19 +37,30 @@ export function Options({ open, items, active, setActive, label, term }: Options
                   item.title
                 )}
               </strong>
-              <small>{item.meta}</small>
+              <Metadata text={item.meta} />
             </span>
-            <Icon name="arrow" size={15} />
+            <AtlasIcon name="arrow" size={15} />
           </a>
         ))}
       </div>
       {term.trim().length >= 2 && (
         <a className="all-results" href={`/busca?busca=${encodeURIComponent(term)}`}>
-          <Icon name="search" size={16} />
+          <AtlasIcon name="search" size={16} />
           Ver todos os resultados
-          <Icon name="arrow" size={16} />
+          <AtlasIcon name="arrow" size={16} />
         </a>
       )}
     </div>
+  );
+}
+
+function Metadata({ text }: { text: string }) {
+  const [label, ...details] = text.split(" · ");
+
+  return (
+    <small>
+      <span>{label}</span>
+      {details.length > 0 && ` · ${details.join(" · ")}`}
+    </small>
   );
 }

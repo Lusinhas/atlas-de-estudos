@@ -1,15 +1,17 @@
 .search-menu {
   position: absolute;
-  top: calc(100% + 5px);
+  top: calc(100% + 0.6rem);
+  margin-inline: -2px;
+  color: #203456;
   left: 0;
   right: 0;
   z-index: 20;
   background: white;
-  border: 1px solid #b0c3e4;
+  border: 1px solid #b1c1df;
   border-radius: 13px;
   box-shadow:
-    0 3px #98acd0,
-    0 14px 30px #233c6b28;
+    0 3px #9aaccd,
+    0 12px 28px rgb(18 38 85 / 17%);
   overflow: auto;
   max-height: min(72vh, 610px);
 }
@@ -31,31 +33,32 @@
   }
 }
 .search-menu > p {
-  padding: 11px 16px 4px;
-  font-size: 0.83rem;
-  font-weight: 700;
-  color: #45638a;
+  padding: 0.82rem 1rem 0.68rem;
+  font-size: 0.79rem;
+  font-weight: 710;
+  line-height: 1.35;
+  color: #40597c;
 }
 .search-menu [role="listbox"] {
-  padding: 5px;
+  padding: 0 0.4rem 0.4rem;
 }
 .search-menu [role="option"],
 .all-results {
   display: flex;
-  gap: 11px;
+  gap: 0.65rem;
   align-items: center;
   text-decoration: none;
 }
 .search-menu [role="option"] {
   border: 1px solid transparent;
   border-radius: 9px;
-  padding: 9px 10px;
-  color: var(--text);
+  padding: 0.56rem 0.64rem;
+  line-height: 1.32;
+  color: inherit;
 }
-.search-menu [aria-selected="true"],
-.search-menu [role="option"]:first-child:not(:has(~ [aria-selected="true"])) {
-  background: #f6faff;
-  border-color: #d9e4f7;
+.search-menu [aria-selected="true"] {
+  background: #eef5ff;
+  border-color: #c3d5ec;
 }
 .cue {
   display: grid;
@@ -63,13 +66,20 @@
   width: 32px;
   height: 32px;
   flex: none;
-  background: #e6effe;
-  color: #2b5f9f;
+  background: #e4effc;
+  color: #2d569b;
   border-radius: 8px;
 }
 .cue.question {
-  color: #296176;
-  background: #e6f2f3;
+  color: #206477;
+  background: #e2f0f2;
+}
+.cue.edit {
+  color: #365b8c;
+  background: #e5eefb;
+}
+.search-menu [role="option"] > svg {
+  color: #637c9f;
 }
 .match {
   flex: 1;
@@ -80,14 +90,18 @@
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
+  font-weight: 670;
   line-height: 1.32;
 }
 .match small {
   display: block;
-  color: #4b628a;
-  margin-top: 3px;
-  font-size: 0.76rem;
+  color: #495e7b;
+  margin-top: 0.18rem;
+  font-size: 0.75rem;
+}
+.match small > span {
+  font-weight: 675;
 }
 .all-results {
   background: #f1f5fe;

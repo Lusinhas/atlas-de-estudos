@@ -10,6 +10,8 @@ export interface Item {
   urlSlug?: string;
   slug?: string;
   readingMinutes?: number;
+  institution?: { shortName?: string };
+  year?: number;
   code?: string;
   number?: number;
   exam?: { institution?: { shortName?: string }; year?: number };
@@ -37,7 +39,10 @@ export function result(kind: string, item: Item): Result {
       caption: [...exam, question].join(" · "),
       meta,
       href: `/questoes/${id}`,
-      title: excerpt(item.statementPreview || item.title || meta, { limit: 230 }),
+      title: excerpt(item.statementPreview || item.title || meta, {
+        limit: 230,
+        keepCitation: true,
+      }),
     };
   }
 
@@ -45,7 +50,9 @@ export function result(kind: string, item: Item): Result {
     return {
       category: "Redações",
       icon: "edit",
-      meta: "Proposta de redação",
+      meta: ["Proposta de redação", item.institution?.shortName, item.year]
+        .filter(Boolean)
+        .join(" · "),
       caption: item.theme,
       href: `/redacoes/${id}`,
       title: item.title || "Proposta",

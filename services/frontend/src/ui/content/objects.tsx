@@ -4,13 +4,20 @@ import { Prose } from "./prose";
 
 type Props = { item: Record<string, unknown> };
 
-export function Table({ item }: Props) {
+export function Table({
+  item,
+  labelledBy,
+  rowHeaders,
+}: Props & {
+  labelledBy?: string;
+  rowHeaders?: boolean;
+}) {
   const headers = Array.isArray(item.headers) ? item.headers : [];
   const rows = Array.isArray(item.rows) ? item.rows : [];
 
   return (
     <div className="rich-table">
-      <table>
+      <table aria-labelledby={labelledBy}>
         {typeof item.caption === "string" && (
           <caption>
             <Prose compact text={item.caption} />
@@ -31,11 +38,17 @@ export function Table({ item }: Props) {
           {keyed(rows).map(({ key, value: row }) => (
             <tr key={key}>
               {Array.isArray(row) &&
-                keyed(row).map(({ key: cellKey, value }) => (
-                  <td key={cellKey}>
-                    <Prose text={String(value)} />
-                  </td>
-                ))}
+                keyed(row).map(({ key: cellKey, value }, index) =>
+                  rowHeaders && index === 0 ? (
+                    <th key={cellKey} scope="row">
+                      <Prose compact text={String(value)} />
+                    </th>
+                  ) : (
+                    <td key={cellKey}>
+                      <Prose text={String(value)} />
+                    </td>
+                  ),
+                )}
             </tr>
           ))}
         </tbody>

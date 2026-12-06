@@ -1,5 +1,5 @@
 import { Prose } from "~/ui/content/prose";
-import { ButtonLink, Icon } from "~/ui/elements";
+import { AtlasIcon, ButtonLink } from "~/ui/elements";
 import { pageLimit, type Result } from "./model";
 
 export function Groups({ results, term }: { results: Result[]; term: string }) {
@@ -35,9 +35,9 @@ function ResultCard({ item }: { item: Result }) {
     <a className="result" data-question={question || undefined} href={item.href}>
       <div>
         <small>{item.caption ?? item.meta}</small>
-        <h3>{question ? <Prose compact="label" text={item.title} /> : item.title}</h3>
+        <h3>{question ? <Prose compact="result" text={item.title} /> : item.title}</h3>
       </div>
-      <Icon name="arrow" size={17} />
+      <AtlasIcon name="arrow" size={17} />
     </a>
   );
 }

@@ -45,3 +45,18 @@ test("plain descriptions keep the same paragraphs, lists and automatic links", (
   expect(markup).toContain("<ol>");
   expect(markup).toContain('href="http://www.example.org"');
 });
+
+test("exercise items keep inline notation and authored paragraph breaks", () => {
+  const value = {
+    type: "list",
+    ordered: true,
+    items: ["Valor [b]inicial[/b].", "Primeiro passo.\n\nSegundo passo."],
+  };
+  const markup = renderToStaticMarkup(
+    createElement(RichText, { value, inlineListItems: true }),
+  );
+
+  expect(markup).toContain("<li>Valor <strong>inicial</strong>.</li>");
+  expect(markup).toContain("<p>Primeiro passo.</p>");
+  expect(markup).toContain("<p>Segundo passo.</p>");
+});

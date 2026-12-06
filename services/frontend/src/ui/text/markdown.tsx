@@ -1,7 +1,14 @@
-import Markdown, { type Options } from "react-markdown";
+import Markdown, { type Components, type Options } from "react-markdown";
 import remarkGfm from "remark-gfm";
 
 import { inline } from "~/ui/content/inline";
+
+const resultGlyphs: Components = {
+  span({ node: _node, children, ...attributes }) {
+    const ellipsis = attributes.className === "minner" && children === "⋯";
+    return <span {...attributes}>{ellipsis ? "…" : children}</span>;
+  },
+};
 
 const extensions = [remarkGfm];
 const marks = [inline];
@@ -33,7 +40,7 @@ const containers = new Set([
 
 export interface Props extends Pick<Options, "remarkPlugins" | "rehypePlugins"> {
   text: string;
-  compact?: boolean | "label";
+  compact?: boolean | "result" | "label" | "item" | "citation" | "preview";
 }
 
 export default function MarkdownContent({
@@ -50,11 +57,24 @@ export default function MarkdownContent({
 
   return (
     <Markdown
+      components={compact === "result" ? resultGlyphs : undefined}
       remarkPlugins={remarkPlugins}
       rehypePlugins={rehypePlugins}
       allowElement={(element) => {
-        if (compact === "label" && ["a", "img"].includes(element.tagName)) {
+        if (compact === "item") {
+          return element.tagName !== "p";
+        }
+
+        if (
+          (compact === "result" || compact === "label") &&
+          ["a", "img"].includes(element.tagName)
+        ) {
           return false;
+        }
+
+        if (compact === "citation" && element.tagName === "a") {
+          const offset = element.position?.start.offset;
+          return offset !== undefined && ["[", "<"].includes(normalized.charAt(offset));
         }
 
         return !compact || !containers.has(element.tagName);

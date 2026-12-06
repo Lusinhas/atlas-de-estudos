@@ -60,3 +60,34 @@ test("search cards keep exam credits and typeset math within a single link", asy
   expect(html).not.toContain("Ver todas as questões");
   expect(data[0].meta).toBe("Questão 4 · Fuvest · 2026");
 });
+
+test("retains the prompt after a quoted passage in a question preview", async () => {
+  const statementPreview = "“O narrador chegou.” (2º parágrafo) Identifique o sujeito.";
+  const [question] = await search(
+    "narrador",
+    async () => Response.json({ questions: [{ id: "q", statementPreview }] }),
+    3,
+  );
+
+  expect(question.title).toBe(statementPreview);
+});
+
+test("o resultado desenha as reticências publicadas e conserva a expressão matemática", async () => {
+  const data = await search(
+    "sequência",
+    async () =>
+      Response.json({
+        questions: [{ id: "p", statementPreview: "Calcule [math]1+\\cdots+n[/math]." }],
+      }),
+    1,
+  );
+  const html = renderToStaticMarkup(
+    createElement(SearchPage, { url: "https://atlas.test/busca?busca=n", data }),
+  );
+
+  expect(html).toContain('<span class="minner">…</span>');
+  expect(html).toContain(
+    '<annotation encoding="application/x-tex">1+\\cdots+n</annotation>',
+  );
+  expect(html).toContain("<mo>⋯</mo>");
+});

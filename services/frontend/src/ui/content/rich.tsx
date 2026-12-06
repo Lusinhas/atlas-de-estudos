@@ -3,21 +3,22 @@ import { Media, Table } from "./objects";
 import { Prose } from "./prose";
 
 type Data = Record<string, unknown>;
+type Content = { value: unknown; inlineListItems?: boolean };
 
-export function RichText({ value }: { value: unknown }) {
+export function RichText({ value, inlineListItems }: Content) {
   return (
     <div className="rich">
-      <Block value={value} />
+      <Block value={value} inlineListItems={inlineListItems} />
     </div>
   );
 }
 
-function Block({ value }: { value: unknown }) {
+export function Block({ value, inlineListItems }: Content) {
   if (Array.isArray(value)) {
     return (
       <>
         {keyed(value).map(({ key, value: block }) => (
-          <Block key={key} value={block} />
+          <Block key={key} value={block} inlineListItems={inlineListItems} />
         ))}
       </>
     );
@@ -49,17 +50,32 @@ function Block({ value }: { value: unknown }) {
     case "heading":
       return <Heading item={item} />;
     case "list":
-      return <List items={item.items} ordered={item.ordered === true} />;
+      return (
+        <List
+          items={item.items}
+          ordered={item.ordered === true}
+          inline={inlineListItems}
+        />
+      );
     default:
       return (
         <Block
           value={item.text ?? item.blocks ?? item.content ?? item.body ?? item.markdown}
+          inlineListItems={inlineListItems}
         />
       );
   }
 }
 
-function List({ items, ordered }: { items: unknown; ordered: boolean }) {
+function List({
+  items,
+  ordered,
+  inline,
+}: {
+  items: unknown;
+  ordered: boolean;
+  inline?: boolean;
+}) {
   const ListTag = ordered ? "ol" : "ul";
 
   return (
@@ -67,7 +83,11 @@ function List({ items, ordered }: { items: unknown; ordered: boolean }) {
       {Array.isArray(items) &&
         keyed(items).map(({ key, value }) => (
           <li key={key}>
-            <Block value={value} />
+            {inline && typeof value === "string" && !/\n\s*\n/.test(value) ? (
+              <Prose compact="item" text={value} />
+            ) : (
+              <Block value={value} inlineListItems={inline} />
+            )}
           </li>
         ))}
     </ListTag>
