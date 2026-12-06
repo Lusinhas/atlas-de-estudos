@@ -1,0 +1,96 @@
+@media (min-width: 811px) and (max-width: 1050px) {
+  .mast-tools .edit {
+    width: 43px;
+    padding: 0;
+  }
+  .mast-tools .edit .control-label {
+    display: none;
+  }
+}
+
+@media (max-width: 940px) {
+  .mast-row {
+    gap: 15px;
+  }
+  .mast-tools a:not(.edit) {
+    padding-inline: 0.65rem;
+  }
+}
+@media (max-width: 810px) {
+  .mast-row {
+    grid-template-columns: minmax(0, max-content) auto;
+    padding-block: 12px;
+  }
+  .mast-row .brand {
+    justify-self: start;
+    white-space: normal;
+  }
+  .mast-row .brand img {
+    flex: none;
+  }
+  .mast-row .global-search {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+  .mast-tools .edit {
+    padding-inline: 0.65rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .sections a {
+    padding-inline: 0.67rem;
+    font-size: 0.85rem;
+  }
+  .mast-row {
+    gap: 10px;
+  }
+  .brand img {
+    width: 34px;
+    height: 34px;
+  }
+  .brand span {
+    font-size: 1.6rem;
+  }
+  .brand small {
+    font-size: 0.5rem;
+  }
+  .mast-tools {
+    gap: 5px;
+  }
+  .mast-tools a,
+  .mast-tools a:not(.edit),
+  .mast-tools .edit {
+    min-height: 39px;
+    gap: 4px;
+    padding: 0.35rem 0.55rem;
+    font-size: 0.74rem;
+  }
+  .mast-tools svg {
+    width: 15px;
+    height: 15px;
+  }
+  .mast-tools :is(.notebook, .edit) svg {
+    height: 19px;
+  }
+  .mast-tools a.devices {
+    width: 39px;
+    padding: 0;
+  }
+  .mast-tools .devices svg {
+    width: 19px;
+    height: 19px;
+  }
+  .mast-tools .devices .control-label,
+  .mast-tools .wide-stroke {
+    display: none;
+  }
+  .mast-tools .compact-stroke {
+    display: inline;
+  }
+  .sections > div {
+    width: 100%;
+    margin: 0;
+    padding-inline: 18px;
+  }
+}

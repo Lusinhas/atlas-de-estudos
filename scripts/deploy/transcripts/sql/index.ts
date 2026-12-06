@@ -1,1 +1,0 @@
-export { readingStatements } from "./write";

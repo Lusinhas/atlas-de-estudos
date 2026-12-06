@@ -1,1 +1,0 @@
-export { ProjectedCatalog } from "./projection";

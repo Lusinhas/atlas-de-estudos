@@ -1,0 +1,103 @@
+import { type KeyboardEvent, useEffect, useRef, useState } from "react";
+import { AtlasIcon } from "~/ui/elements";
+import { useMatches } from "./control";
+import { Options } from "./options";
+
+export function Finder({ initial }: { initial: string }) {
+  const [term, setTerm] = useState(initial);
+  const [open, setOpen] = useState<boolean>();
+  const [active, setActive] = useState(-1);
+  const input = useRef<HTMLInputElement>(null);
+  const { items, label } = useMatches(term, open === true);
+
+  useEffect(() => {
+    function shortcut(event: globalThis.KeyboardEvent) {
+      const el = event.target as HTMLElement;
+
+      if (el.matches("input,textarea,select") || el.isContentEditable) {
+        return;
+      }
+
+      if (
+        event.key === "/" ||
+        ((event.ctrlKey || event.metaKey) && event.key === "k")
+      ) {
+        event.preventDefault();
+        input.current?.focus();
+      }
+    }
+
+    window.addEventListener("keydown", shortcut);
+
+    return () => window.removeEventListener("keydown", shortcut);
+  }, []);
+
+  function navigate(event: KeyboardEvent<HTMLInputElement>) {
+    if (event.key === "Escape") {
+      event.preventDefault();
+      setOpen(false);
+      setActive(-1);
+    } else if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+      event.preventDefault();
+      setOpen(true);
+
+      const forward = event.key === "ArrowDown";
+      setActive((i) =>
+        forward ? Math.min(i + 1, items.length - 1) : Math.max(0, i - 1),
+      );
+    } else if (event.key === "Enter" && open && items[active]) {
+      event.preventDefault();
+      location.assign(items[active].href);
+    }
+  }
+
+  return (
+    <form
+      action="/busca"
+      className="finder"
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget)) {
+          setOpen(false);
+          setActive(-1);
+        }
+      }}
+    >
+      <input
+        type="search"
+        role="combobox"
+        ref={input}
+        aria-label="Buscar em todo o Atlas"
+        aria-expanded={open === true}
+        aria-controls="search-list"
+        aria-autocomplete="list"
+        aria-activedescendant={
+          open && active >= 0 ? `search-result-${active}` : undefined
+        }
+        autoComplete="off"
+        name="busca"
+        placeholder="Encontre aulas, temas e questões"
+        value={term}
+        onChange={(e) => {
+          setTerm(e.target.value);
+          setActive(-1);
+          setOpen(true);
+        }}
+        maxLength={160}
+        onFocus={() => setOpen(true)}
+        onKeyDown={navigate}
+      />
+      <kbd>/</kbd>
+      <button aria-label="Buscar no acervo" type="submit">
+        <AtlasIcon name="search" size={19} />
+      </button>
+      <Options
+        open={open === true}
+        items={open === undefined ? [] : items}
+        label={label}
+        active={active}
+        setActive={setActive}
+        term={term}
+      />
+    </form>
+  );
+}

@@ -1,0 +1,35 @@
+.identity.editor-login {
+  max-width: none;
+  margin-block: 0;
+  padding-block-start: 1.1rem;
+}
+.editor-login .crumb a {
+  position: relative;
+}
+.editor-login .crumb a::after {
+  content: "";
+  position: absolute;
+  inset: -12px -2px;
+}
+.editor-login .crumb a:is(:hover, :focus-visible) {
+  text-decoration: underline;
+}
+.identity.editor-login .identity-content h1 {
+  margin-bottom: 0.5rem;
+}
+.editor-login .identity-content > p {
+  max-width: 38ch;
+  color: #435576;
+  line-height: 1.55;
+}
+.editor-login .identity-content .editor-form {
+  margin-block: 1rem 0;
+}
+.editor-login .identity-visual img {
+  width: 75%;
+}
+@media (max-width: 690px) {
+  .identity.editor-login {
+    padding-block-start: 0.6rem;
+  }
+}

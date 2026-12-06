@@ -1,0 +1,69 @@
+.pr-explanation {
+  background: white;
+  padding: 16.8px clamp(16.8px, 2vw, 26.4px) 18.4px;
+  color: #243750;
+  font:
+    430 clamp(16px, 1.2vw, 16.56px) / 1.65 Inter,
+    sans-serif;
+}
+.pr-explanation .pr-reading {
+  color: inherit;
+  font: inherit;
+}
+.pr-explanation .pr-reading > * + * {
+  margin-top: 0.72em;
+}
+.pr-explanation h3 {
+  font:
+    720 clamp(18.4px, 1.5vw, 20.96px) / 1.35 Inter,
+    sans-serif;
+  letter-spacing: -0.023em;
+  color: #233e66;
+  margin: 0 0 10.88px;
+}
+.pr-key,
+.pr-key > span {
+  display: flex;
+  align-items: center;
+  gap: 6.88px;
+}
+.pr-key {
+  justify-content: space-between;
+  border: 1px solid #b8d4cc;
+  border-radius: 9px;
+  background: #eaf5f1;
+  color: #215447;
+  padding: 9.28px 13.76px;
+  margin-bottom: clamp(15.2px, 1.35vw, 17.92px);
+  font:
+    610 14.72px / 1.4 Inter,
+    sans-serif;
+}
+.pr-key svg {
+  background: #246c56;
+  border-radius: 8px;
+  padding: 5.92px;
+  stroke-width: 2.1;
+  width: 29.6px;
+  height: 29.6px;
+  color: white;
+}
+.pr-key > span:last-child {
+  gap: 6.4px;
+  font-size: 13.76px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+}
+.pr-key b {
+  background: white;
+  border: 1px solid #9dc4b5;
+  color: #165a45;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  min-width: 32px;
+  min-height: 32px;
+  padding: 0 7.2px;
+  font-weight: 900;
+  font-size: 16px;
+}

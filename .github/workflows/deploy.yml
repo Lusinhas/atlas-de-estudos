@@ -1,0 +1,57 @@
+name: Publicar Atlas
+
+on:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: atlas-production
+  cancel-in-progress: false
+
+jobs:
+  verification:
+    name: Verificação do Atlas
+    uses: ./.github/workflows/verify.yml
+
+  deploy:
+    name: Publicação na Cloudflare
+    needs: verification
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment: production
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/site
+        with:
+          installation: release
+      - name: Confirmar que a master continua nesta revisão
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          current=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/master" --jq .object.sha)
+          if [[ "$current" != "$GITHUB_SHA" ]]; then
+            echo 'A master avançou. A publicação cabe à execução da nova revisão.' >&2
+            exit 1
+          fi
+      - name: Migrar o D1 e publicar os Workers com Wrangler
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          ATLAS_FRONTEND_WORKER: ${{ vars.ATLAS_FRONTEND_WORKER }}
+          ATLAS_BACKEND_WORKER: ${{ vars.ATLAS_BACKEND_WORKER }}
+          ATLAS_D1_ID: ${{ vars.ATLAS_D1_ID }}
+          ATLAS_R2_BUCKET: ${{ vars.ATLAS_R2_BUCKET }}
+          WEB_DOMAIN: ${{ vars.WEB_DOMAIN }}
+          ATLAS_MONITORING: ${{ vars.ATLAS_MONITORING }}
+          STUDENT_EMAIL_FROM: ${{ vars.STUDENT_EMAIL_FROM }}
+        run: |
+          : "${CLOUDFLARE_ACCOUNT_ID:?Configure CLOUDFLARE_ACCOUNT_ID no GitHub.}"
+          : "${CLOUDFLARE_API_TOKEN:?Configure CLOUDFLARE_API_TOKEN no GitHub.}"
+          : "${WEB_DOMAIN:?Configure WEB_DOMAIN no GitHub.}"
+          make migrate-remote
+          make PREBUILT=1 deploy

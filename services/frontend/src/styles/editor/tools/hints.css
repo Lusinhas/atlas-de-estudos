@@ -1,0 +1,129 @@
+.hint-workspace {
+  max-width: 850px;
+  margin-inline: auto;
+}
+.hint-heading h1 {
+  color: #1f3659;
+  font: 800 clamp(2.1rem, 4vw, 3.2rem) / 1 var(--display);
+  letter-spacing: -0.035em;
+}
+.hint-heading p {
+  margin: 8px 0 20px;
+  color: #445978;
+}
+.hint-sheet {
+  overflow: hidden;
+  border: 1px solid #aebfdb;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 3px #bacbe4;
+}
+.hint-reference,
+.hint-writing {
+  padding: clamp(17px, 3vw, 30px);
+}
+.hint-reference {
+  border-bottom: 1px solid #ccdaeb;
+  background: #f1f6fd;
+  color: #20385d;
+}
+.hint-source {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.editor .hint-source h2 {
+  margin: 0;
+  padding: 0;
+  border: none;
+  color: #243b60;
+  font-size: 1.25rem;
+}
+.hint-source span {
+  border-left: 1px solid #afc3df;
+  padding-left: 10px;
+  color: #4a6487;
+  font-size: 0.84rem;
+}
+.hint-reference .rich {
+  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+  line-height: 1.5;
+}
+.hint-reference .rich > :first-child {
+  margin-top: 0;
+}
+.hint-reference .rich > :last-child {
+  margin-bottom: 0;
+}
+.hint-steps,
+.hint-writing {
+  display: grid;
+  gap: 20px;
+}
+.hint-step label,
+.hint-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.hint-step label {
+  margin-bottom: 8px;
+  color: #24395b;
+}
+.hint-order {
+  border-radius: 5px;
+  padding: 3px 8px;
+  background: #edf2fb;
+  color: #304e91;
+  font-size: 0.8rem;
+  font-weight: 750;
+}
+.hint-step textarea {
+  display: block;
+  width: 100%;
+  min-height: 70px;
+  resize: vertical;
+  padding: 11px 13px;
+  border-color: #aabdd7;
+  background-color: #fbfcff;
+  line-height: 1.5;
+}
+.hint-step textarea:focus-visible {
+  outline: 2px solid #3654bf;
+  outline-offset: 2px;
+  background-color: white;
+}
+.hint-actions {
+  border-top: 1px solid #d8e3f1;
+  padding-top: 16px;
+  gap: 18px;
+}
+.hint-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 6px;
+  text-decoration: none;
+  color: #35568d;
+  font-weight: 650;
+}
+.hint-actions a:hover {
+  text-decoration: underline;
+}
+@media (pointer: coarse) {
+  .hint-step textarea {
+    resize: none;
+  }
+}
+@media (max-width: 480px) {
+  .hint-actions {
+    gap: 14px;
+    flex-wrap: nowrap;
+  }
+  .hint-destination {
+    display: none;
+  }
+}

@@ -1,0 +1,48 @@
+name: Chromium do Playwright
+description: Reaproveita o navegador oficial e verifica se ele inicia na imagem do runner.
+inputs:
+  populate-cache:
+    description: Publicar o Chromium e o FFmpeg oficiais quando faltar a revisão.
+    default: 'false'
+runs:
+  using: composite
+  steps:
+    - id: browser
+      shell: bash
+      run: |
+        manifest=tests/node_modules/playwright-core/browsers.json
+        revision=$(sha256sum "$manifest" | cut -d ' ' -f 1)
+        echo "key=atlas-chromium-${RUNNER_OS}-${RUNNER_ARCH}-${ImageOS:-ubuntu24}-${ImageVersion:?}-$revision" >> "$GITHUB_OUTPUT"
+        echo "PLAYWRIGHT_BROWSERS_PATH=$RUNNER_TEMP/atlas-playwright" >> "$GITHUB_ENV"
+    - name: Recuperar a mesma revisão dos executáveis
+      id: cache
+      uses: actions/cache/restore@v6.1.0
+      continue-on-error: true
+      with:
+        path: |
+          ${{ runner.temp }}/atlas-playwright/chromium_headless_shell-*
+          ${{ runner.temp }}/atlas-playwright/ffmpeg-*
+        key: ${{ steps.browser.outputs.key }}
+    - if: steps.cache.outputs.cache-hit != 'true'
+      shell: bash
+      run: bun run --cwd tests chromium --only-shell
+    - name: Confirmar a inicialização do Chromium
+      shell: bash
+      working-directory: tests
+      run: |
+        launch() {
+          bun -e 'import { chromium } from "@playwright/test"; const browser = await chromium.launch(); await browser.close()'
+        }
+        if ! launch; then
+          bun run chromium --with-deps --only-shell
+          launch
+        fi
+    - name: Guardar os executáveis verificados
+      if: inputs.populate-cache == 'true' && steps.cache.outputs.cache-hit != 'true'
+      uses: actions/cache/save@v6.1.0
+      continue-on-error: true
+      with:
+        path: |
+          ${{ runner.temp }}/atlas-playwright/chromium_headless_shell-*
+          ${{ runner.temp }}/atlas-playwright/ffmpeg-*
+        key: ${{ steps.browser.outputs.key }}

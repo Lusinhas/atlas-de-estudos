@@ -1,0 +1,77 @@
+.st-paper.st-quick {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  border: 1px solid #afc3df;
+  border-radius: 12px;
+  gap: 13.6px;
+  padding: clamp(16px, 2.1vw, 26.4px);
+}
+.st-quick > .st-book {
+  flex: none;
+  color: #31579b;
+  background: #e8f0ff;
+  border: 0;
+  border-radius: 9px;
+  width: 39.6px;
+  height: 39.6px;
+}
+.st-quick svg {
+  stroke-width: 1.65;
+}
+.st-quick h2 {
+  letter-spacing: normal;
+  font:
+    720 19.84px / 1.3 Inter,
+    sans-serif;
+  color: #1e365e;
+}
+.st-quick p {
+  margin: 9.6px 0;
+  font:
+    400 16px / 1.55 Inter,
+    sans-serif;
+}
+.st-quick .st-actions {
+  margin-top: 16px;
+  gap: 11.2px;
+}
+.st-study .st-quick .st-btn {
+  min-height: 43px;
+  border-width: 2px;
+  border-radius: 11px;
+  padding: 9.92px 17.6px;
+  font:
+    760 16px / 1.2 Inter,
+    sans-serif;
+  border-color: #192d76;
+  box-shadow: 0 4px #192d76;
+}
+.st-quick .st-btn.st-primary {
+  background: #2648cc;
+}
+.st-quick .st-btn:not(.st-primary) {
+  color: #233d91;
+}
+.st-milestones {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: 12.8px 0;
+  gap: 6.4px 20px;
+}
+.st-milestones li {
+  display: flex;
+  gap: 6.4px;
+  align-items: center;
+  font:
+    400 14.72px Inter,
+    sans-serif;
+  color: #365580;
+}
+@media (max-width: 390px) {
+  .st-paper.st-quick {
+    gap: 9.6px;
+  }
+}

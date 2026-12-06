@@ -1,0 +1,118 @@
+.st-sequence {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: start;
+  overflow: hidden;
+  border-color: #a7bddc;
+}
+.st-sequence header,
+.st-sequence > p,
+.st-sequence > a,
+.st-sequence summary,
+.st-sequence :where(details) p {
+  padding: 13px 16px;
+}
+.st-sequence header {
+  background: #e6effd;
+  padding: 15.04px 16px;
+  border-bottom: 1px solid #c2d2e9;
+}
+.st-sequence header small {
+  color: #466286;
+  font:
+    620 13.28px / 1.45 Inter,
+    sans-serif;
+}
+.st-sequence h2 {
+  font:
+    710 19.2px / 1.25 Inter,
+    sans-serif;
+  letter-spacing: -0.02em;
+  margin: 2.24px 0;
+}
+.st-sequence > a,
+.st-sequence summary,
+.st-sequence > p {
+  border-top: 1px solid #cedef4;
+  line-height: 1.48;
+  display: block;
+  font-size: 15.5px;
+}
+.st-sequence :where(header) p {
+  font:
+    620 13.28px / 1.45 Inter,
+    sans-serif;
+  color: #466286;
+}
+.st-sequence > a {
+  padding-block: 13.6px;
+  border-top: 0;
+}
+.st-sequence a {
+  font-weight: 630;
+}
+.st-sequence > a small {
+  display: block;
+  margin-bottom: 5.12px;
+  line-height: 1.35;
+  font-size: 13.6px;
+}
+.st-sequence :where(details) a {
+  display: block;
+  padding: 6px 16px;
+}
+.st-sequence summary {
+  position: relative;
+  padding: 12px 40px 12px 16px;
+  line-height: 1.42;
+  font-size: 14.88px;
+  list-style: none;
+  font-weight: 640;
+}
+.st-sequence summary::after {
+  position: absolute;
+  content: "⌄";
+  right: 16px;
+  top: 38%;
+}
+.st-sequence summary strong {
+  display: block;
+}
+.st-sequence footer {
+  padding: 4.48px 14.4px 16px;
+}
+.st-study .st-sequence footer a {
+  background: #eef4ff;
+  padding: 7.2px 10.4px;
+  border-color: #a9bfdf;
+  gap: 8px;
+  font-size: 14.24px;
+  width: 100%;
+}
+@media (max-width: 850px) {
+  .st-study .st-sequence footer a {
+    width: auto;
+  }
+}
+.st-sequence > a strong {
+  display: block;
+  font:
+    650 15.52px / 1.45 Inter,
+    sans-serif;
+  letter-spacing: -0.012em;
+}
+.st-sequence > p {
+  font:
+    440 14.72px / 1.55 Inter,
+    sans-serif;
+  padding-block: 11.5px;
+}
+.st-sequence summary strong {
+  font-size: 14.24px;
+  line-height: 1.42;
+}
+.st-sequence details .rich p {
+  font:
+    440 15px / 1.56 Inter,
+    sans-serif;
+}

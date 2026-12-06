@@ -1,0 +1,81 @@
+.sim-paper header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.sim-paper {
+  overflow: hidden;
+  padding: clamp(16px, 2vw, 28px);
+}
+.sim-paper header {
+  justify-content: space-between;
+  border-bottom: 1px solid #d4dfef;
+  padding-bottom: 12px;
+  margin-bottom: 18px;
+}
+.practice .sim-paper h3,
+.practice .sim-correction h3 {
+  margin: 0;
+  font: 720 clamp(23px, 2.2vw, 31px) / 1.15 var(--display);
+}
+.sim-paper header span {
+  color: #415b80;
+  font-size: 0.9rem;
+}
+.sim-paper .pr-options {
+  max-width: 780px;
+}
+.sim-clear {
+  padding: 8px 2px;
+  min-height: 44px;
+  border: 0;
+  color: #25468b;
+  background: transparent;
+  font:
+    650 0.9rem Inter,
+    sans-serif;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.sim-clear:disabled {
+  color: #55667e;
+  text-decoration: none;
+  cursor: default;
+}
+.sim-paging {
+  justify-content: space-between;
+  margin: 16px 0;
+}
+.sim-nav button:focus-visible,
+.sim-clear:focus-visible {
+  outline: 3px solid #456ae4;
+  outline-offset: 2px;
+}
+@media (max-width: 680px) {
+  .sim-paging {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .sim-paging .pr-button {
+    min-height: 46px;
+    padding-inline: 7px;
+  }
+}
+.sim-session {
+  min-width: 0;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.sim-submit {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 16px;
+  border-top: 1px solid #d4dfef;
+}
+@media (max-width: 680px) {
+  .sim-submit > .pr-button {
+    width: 100%;
+  }
+}

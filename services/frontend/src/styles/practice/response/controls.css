@@ -1,0 +1,63 @@
+.pr-self label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: 12px;
+}
+.pr-self {
+  padding-block: 12px;
+}
+.pr-answer .pr-actions {
+  display: grid;
+  align-items: stretch;
+  grid-template-columns: repeat(2, minmax(0, 192px));
+  border-top: 1px solid #d8e2f2;
+  padding-top: 16px;
+  gap: 10.4px;
+}
+.pr-answer .pr-actions :is(.pr-button, label) {
+  min-height: 44px;
+  padding: 8px 11.2px;
+  font:
+    660 14.88px / 1.25 Inter,
+    sans-serif;
+  border-radius: 9px;
+}
+.pr-answer .pr-actions label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7.2px;
+  color: #405b8b;
+  border: 1px solid #acbfdf;
+  background: #f5f8ff;
+  box-shadow: 0 3px 0 #9aaed1;
+  cursor: pointer;
+}
+.pr-answer .pr-actions label input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.pr-answer label:has(input:focus-visible) {
+  outline: 3px solid #456ae4;
+  outline-offset: 1px;
+}
+.pr-answer .pr-actions label:has(input:checked) {
+  color: #26448f;
+  background: #dce8ff;
+  border-color: #647fb9;
+}
+.pr-answer > [role="status"]:empty {
+  display: none;
+}
+.pr-answer .pr-actions .pr-button:disabled {
+  color: #54627a;
+  border-color: #94a4be;
+  box-shadow: 0 3px #a0aec7;
+}

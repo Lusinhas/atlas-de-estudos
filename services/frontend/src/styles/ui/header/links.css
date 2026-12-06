@@ -1,0 +1,96 @@
+.mast-tools {
+  display: flex;
+  justify-content: flex-end;
+  gap: 9px;
+}
+.mast-tools a,
+.sections a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border-radius: 10px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.mast-tools a {
+  --utility-paper: white;
+  overflow: clip;
+  min-height: 43px;
+  padding: 0.5rem 0.88rem;
+  border: 1px solid #12266e;
+  color: #1c368e;
+  background: var(--utility-paper);
+  box-shadow: 0 3px #132768;
+  font-size: 0.88rem;
+  font-weight: 760;
+}
+.mast-tools a.login {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+}
+.mast-tools .login svg {
+  width: 20px;
+  height: 20px;
+}
+.mast-tools .devices {
+  --utility-paper: #c6e4ff;
+}
+.mast-tools:where(:has([aria-current])) a:where(:not([aria-current])) {
+  background: linear-gradient(to right, var(--utility-paper), var(--utility-paper))
+    border-box;
+}
+.mast-tools .compact-stroke {
+  display: none;
+  stroke-width: 1.7;
+}
+.mast-tools [aria-current] {
+  border-color: #172e67;
+  color: #1c368e;
+  background: #223b7d;
+}
+.mast-tools .utility-ink {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  color: white;
+  pointer-events: none;
+}
+.sections {
+  border-block: 1px solid #667ad6;
+  border-bottom-color: #223998;
+  background: #314cc2;
+}
+.sections > div {
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  scrollbar-width: none;
+  gap: clamp(6px, 0.6vw, 8px);
+  min-height: 56px;
+  padding-bottom: 2px;
+}
+.sections a {
+  position: relative;
+  flex: none;
+  min-height: 40px;
+  padding: 0 0.88rem;
+  border: 1px solid transparent;
+  color: white;
+  background: #3b55c5;
+  box-shadow: 0 2px #203581;
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.sections [aria-current] {
+  border-color: white;
+  background-color: white;
+  color: #203b9b;
+}
+.sections-painted .sections a[aria-current] {
+  border-color: transparent;
+  background-color: #3b55c5;
+  color: white;
+}

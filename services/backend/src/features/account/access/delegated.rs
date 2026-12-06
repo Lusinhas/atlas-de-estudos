@@ -1,0 +1,73 @@
+use axum::extract::Request;
+use serde_json::json;
+use worker::Env;
+
+use super::{Identity, origin};
+use crate::{
+    features::student::{policy, session},
+    platform::{
+        crypto::{equal, hash},
+        store::Db,
+    },
+    transport::{
+        request::header,
+        response::{Failure, Result},
+    },
+};
+
+pub(super) const AUDIT: &str = "INSERT INTO admin_audit_log
+    (id,admin_id,action,resource_type,resource_id,metadata,created_at)
+    VALUES (lower(hex(randomblob(16))),?1,CASE WHEN EXISTS (
+      SELECT 1 FROM student_sessions s JOIN student_users u ON s.student_id=u.id
+      JOIN student_settings p ON p.id=1 WHERE s.token_hash=?5 AND 'student:'||u.id=?1
+      AND s.level='full' AND s.expires_at>unixepoch() AND u.disabled=0
+      AND p.access_required=1 AND (p.email_verification_required=0 OR u.email_verified=1)
+      AND (u.role='admin' OR (?6=0 AND u.role='editor'))
+    ) THEN ?2 ELSE NULL END,?3,?4,'{}',strftime('%Y-%m-%dT%H:%M:%fZ','now'))";
+
+pub(super) fn csrf(token_hash: &str) -> String {
+    hash(format!("atlas:student:editor:{token_hash}").as_bytes())
+}
+
+pub(super) async fn authorize(
+    db: &Db,
+    req: &Request,
+    env: &Env,
+    management: bool,
+) -> Result<Identity> {
+    if policy::settings(db).await?["accessRequired"] == false {
+        return super::legacy(db, req, env).await;
+    }
+
+    let student = session::identify(db, req, "full").await?;
+    if student.role != "admin" && (management || student.role != "editor") {
+        return Err(Failure(
+            403,
+            "FORBIDDEN",
+            "Seu cargo não permite esta operação.",
+        ));
+    }
+
+    let csrf = csrf(&student.token_hash);
+    if req.method() != "GET" && req.method() != "HEAD" {
+        origin::require(req, env)?;
+        if !equal(&csrf, header(req.headers(), "x-csrf-token")) {
+            return Err(Failure(
+                403,
+                "CSRF_INVALID",
+                "O token de segurança é inválido.",
+            ));
+        }
+    }
+
+    Ok(Identity {
+        id: json!(format!("student:{}", student.id)),
+        username: json!(student.email),
+        expires: json!(student.expires_at),
+        session: student.token_hash,
+        role: student.role,
+        student: true,
+        management,
+        csrf,
+    })
+}

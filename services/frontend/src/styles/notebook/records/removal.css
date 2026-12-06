@@ -1,0 +1,40 @@
+.nb-confirm {
+  width: min(28rem, calc(100% - 2rem));
+  padding: clamp(18px, 2vw, 25.6px);
+  border: 1px solid #b5c7de;
+  border-radius: 13px;
+  box-shadow:
+    0 3px #9fb7d8,
+    0 16px 44px rgb(23 51 93 / 19%);
+  color: var(--ink);
+  animation: nb-reveal 150ms ease-out;
+}
+.nb-confirm::backdrop {
+  background: rgb(21 35 69 / 48%);
+}
+.nb-confirm h2 {
+  font-size: clamp(1.4rem, 2.4vw, 1.8rem);
+  line-height: 1.15;
+}
+.nb-confirm p {
+  margin: 1rem 0 1.3rem;
+  overflow-wrap: anywhere;
+}
+.nb-confirm .actions {
+  justify-content: flex-end;
+}
+@keyframes nb-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nb-confirm {
+    animation: none;
+  }
+}

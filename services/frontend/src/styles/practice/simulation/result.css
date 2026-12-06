@@ -1,0 +1,93 @@
+.sim-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+.sim-result [data-outcome] {
+  --tone: #40577b;
+  --wash: #edf2f9;
+}
+.sim-result [data-outcome="correct"] {
+  --tone: #27634f;
+  --wash: #e7f5ed;
+}
+.sim-result [data-outcome="incorrect"] {
+  --tone: #873d2c;
+  --wash: #fff0e7;
+}
+.sim-result [data-outcome="changed"] {
+  --tone: #6d4c1f;
+  --wash: #fdf3d9;
+}
+.sim-metrics .pr-card {
+  margin: 0;
+  padding: clamp(12px, 1.8vw, 23px);
+}
+.sim-metrics dt,
+.sim-correction dt {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #405772;
+  font-size: 0.9rem;
+}
+.sim-metrics svg {
+  box-sizing: content-box;
+  padding: 5px;
+  border-radius: 7px;
+  color: var(--tone);
+  background: var(--wash);
+}
+.sim-metrics dd {
+  margin: 8px 0 0;
+  font: 750 clamp(28px, 3.3vw, 44px) / 1 var(--display);
+}
+.sim-correction {
+  display: grid;
+  gap: 14px;
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+}
+.sim-correction .pr-card {
+  margin: 0;
+  padding: clamp(15px, 2vw, 25px);
+}
+.sim-correction header,
+.sim-correction dl {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+}
+.sim-correction header {
+  justify-content: space-between;
+}
+.sim-correction header strong {
+  border-radius: 7px;
+  padding: 4px 10px;
+  color: var(--tone);
+  background: var(--wash);
+  font-size: 0.86rem;
+}
+.sim-correction dl {
+  padding-top: 12px;
+  margin: 14px 0 0;
+  border-top: 1px solid #d3deee;
+}
+.sim-correction dl div {
+  min-width: 92px;
+}
+.sim-correction dd {
+  margin: 3px 0 0;
+  font-weight: 700;
+}
+.sim-correction fieldset {
+  margin-top: 18px;
+}
+@media (max-width: 680px) {
+  .sim-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

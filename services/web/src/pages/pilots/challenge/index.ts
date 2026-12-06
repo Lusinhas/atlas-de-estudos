@@ -1,1 +1,0 @@
-export { CourseGate } from "./access";

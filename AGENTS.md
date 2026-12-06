@@ -1,18 +1,24 @@
-# Atlas de Estudos
+# Instruções para agentes de IA
 
-## Responsabilidade dos pacotes
+## Antes de qualquer mudança
 
-- Atribua cada biblioteca de `packages/` e cada serviço de `services/` a um subagente exclusivo. Se houver limite de execução simultânea, trabalhe em lotes e mantenha o responsável de cada pacote.
+- Leia [SPEC.md](SPEC.md) e [ARCHITECTURE.md](ARCHITECTURE.md) antes de alterar código, testes, configuração ou documentação. Use a especificação para identificar o comportamento esperado e a arquitetura para localizar a responsabilidade e as dependências.
+- Inspecione os módulos que serão alterados e as fronteiras que a mudança afeta. Confirme os contratos e formatos persistidos antes de implementar.
+- [Mapa para agentes](docs/agents/README.md) — Localize arquivos na árvore anotada por serviço e acompanhe o percurso de cada recurso até seus testes.
+
+## Planejar e executar
+
+- Atribua cada serviço de `services/` a um subagente responsável. Quando dividir o trabalho entre domínios do mesmo serviço, mantenha um responsável por domínio e coordene a integração com o responsável pelo serviço.
 - Comece uma reescrita integral com fontes e testes novos. Consulte contratos públicos, formatos persistidos, migrações e comportamento esperado para manter compatibilidade. Não restaure implementações e suítes descartadas.
-- Antes de entregar cada pacote, execute a verificação estrutural, a checagem de tipos e os testes próprios. Registre o que foi executado e seus resultados. A integração testa os pacotes em conjunto.
-- A regra de diretórios cobre fontes, testes e scripts escritos pela equipe. Manifestos de workspace, configuração de ferramenta na raiz do pacote, dados, ativos estáticos e artefatos gerados conservam a organização exigida por suas ferramentas.
+- A regra de diretórios cobre fontes, testes e scripts escritos pela equipe. Manifestos de workspace, configuração de ferramenta na raiz do serviço, dados, ativos estáticos e artefatos gerados conservam a organização exigida por suas ferramentas.
 
 ## Organização do código
 
 - Use nomes em inglês de uma palavra para arquivos e diretórios. Preserve as convenções de extensão das ferramentas, como `.test.ts`.
-- Organize o código por domínio e responsabilidade. Distribua módulos relacionados em uma árvore equilibrada e com poucos itens por nível.
-- Cada diretório de código ou testes contém um `index.ts` e no máximo quatro arquivos além dele. Um diretório de agrupamento contém apenas esse arquivo e subdiretórios. Um diretório final contém apenas arquivos e inclui pelo menos uma implementação além de `index.ts`.
+- Organize o código por domínio e responsabilidade. Use o caminho mais curto que preserve uma responsabilidade clara em cada grupo. Conte a profundidade a partir de `src/` nos serviços e de `tests/suites/` na suíte de sistema. Prefira um ou dois diretórios. Três são o máximo, inclusive na suíte de sistema. Por exemplo, `src/features/reading/examples/card.tsx` ocupa três níveis.
+- Cada diretório de código ou testes contém um índice e no máximo quatro arquivos além dele. Use `index.ts` no TypeScript, `mod.rs` nos módulos Rust e `lib.rs` na raiz da crate. Um diretório de agrupamento contém apenas esse arquivo e subdiretórios. Um diretório final contém apenas arquivos e inclui pelo menos uma implementação além de `index.ts`.
 - Use o índice como entrada do módulo. Dê um propósito claro a cada arquivo. Divida arquivos grandes por responsabilidade e mantenha as dependências explícitas.
+- Em esquemas e objetos compostos, apresente cada propriedade aninhada em sua própria linha. Separe registros independentes com uma linha em branco e organize consultas longas por cláusula. Aplique o mesmo cuidado às macros Rust, cujo conteúdo pode ficar fora da formatação automática.
 - Limite o código quebrável a 88 colunas. Distribua assinaturas, tipos, argumentos e propriedades JSX longos em várias linhas. Literais indivisíveis, como URLs e vetores de teste, podem ocupar uma linha maior.
 - Prefira funções de até 25 linhas e arquivos focados de 40 a 80 linhas. Ao ultrapassar 100 linhas, separe responsabilidades coesas. Preserve nomes legíveis e a continuidade de uma mesma operação.
 - Separe com uma linha em branco a preparação, a validação, o processamento e o retorno quando forem etapas distintas. Dentro de um laço, dê espaço entre a leitura, o cálculo e a escrita. Mantenha juntas as declarações que descrevem uma só operação.
@@ -21,18 +27,17 @@
 - Dedique cada arquivo a uma responsabilidade. Separe persistência, transporte, validação e apresentação quando tiverem motivos independentes para mudar. Mantenha um pequeno grupo de módulos relacionados por diretório.
 - Organize as declarações para que seja possível seguir o fluxo do arquivo. Agrupe os imports por origem, apresente os contratos e constantes necessários, e deixe a operação pública principal seguida de seus auxiliares em ordem de uso. Respeite dependências de inicialização.
 - Em classes, apresente o estado e o construtor, os métodos públicos na sequência em que o consumidor os usa e os auxiliares privados relacionados. Em testes, ordene os cenários para apresentar o fluxo principal e depois as variações.
-- Antes de prosseguir com novas funcionalidades, revise todo o código já existente do pacote. Corrija primeiro o respiro, a organização das funções e os casos concretos de encapsulamento em classes. Registre as verificações e aplique os mesmos critérios aos novos arquivos.
+- Antes de prosseguir com novas funcionalidades, revise todo o código já existente do domínio. Corrija primeiro o respiro, a organização das funções e os casos concretos de encapsulamento em classes. Registre as verificações e aplique os mesmos critérios aos novos arquivos.
 - Priorize segurança, velocidade e facilidade de manutenção. Centralize regras repetidas e valide entradas nas fronteiras do sistema. Verifique autorização, persistência, concorrência e desempenho pelos fluxos que as pessoas usam.
-- Escreva os testes de cada pacote em `tests/`, ao lado de `src/`. Reserve `tests/` da raiz para fluxos entre pacotes. Aplique as regras de índices também às suítes. Rode `bun run check:tree` e `bun run check:space` antes de encerrar uma entrega.
-- Depois da implementação e da integração, faça uma revisão independente de todo o repositório. Verifique estrutura, responsabilidades, ordem, legibilidade, segurança, consultas, compatibilidade e fluxos de uso. Corrija os problemas encontrados e repita as verificações relevantes.
 
 ## Plataforma
 
 - Execute o site e a API exclusivamente em Cloudflare Workers. Use D1 para os dados relacionais e R2 para os arquivos. O desenvolvimento local usa o runtime de Workers.
-- Publique a plataforma a partir da raiz com `bun run deploy`. O domínio público pertence ao Worker web, que encaminha `/api/*` à API interna pelo binding de serviço.
-- Use o `.env` da raiz e variáveis do ambiente para configurar os dois Workers. Centralize as propriedades públicas em `scripts/cloudflare/` e mantenha tokens e credenciais S3 fora de configurações geradas e bundles.
+- Publique a plataforma a partir da raiz com `make deploy`. O domínio público pertence ao Worker do frontend, que encaminha `/api/*` ao Worker do backend pelo binding de serviço `API`.
+- Use variáveis do ambiente para configurar os dois Workers. Centralize a configuração de publicação em `scripts/src/release/` e mantenha tokens e credenciais S3 fora de configurações geradas e bundles.
 - Mantenha Docker e servidores alternativos fora do projeto.
 - Antes de uma reconstrução integral, crie e verifique um backup recuperável. Quando a solicitação for começar do zero, remova a implementação anterior em uma operação antes de construir a nova.
+- Mantenha monitoramento e alertas opcionais. Nos eventos de erro, use categorias conhecidas e status. Preserve a privacidade dos termos de busca, da sessão editorial e dos dados do cofre.
 - Proteja o acervo, as anotações, as respostas, os rascunhos, o progresso e as frases de sincronização dos estudantes.
 
 ## Experiência visual
@@ -47,8 +52,21 @@
 - Faça transições intencionais nas mudanças de página, abertura de painéis, cliques, seleção e redimensionamento. Respeite a preferência por movimento reduzido.
 - Confira navegação, foco, contraste, legibilidade e dimensões no celular e no desktop.
 
-## Repositório
+## Convenções dos serviços
 
-- Mantenha as bibliotecas no workspace da raiz, diretamente em `packages/`. A pasta `services/` contém somente os dois diretórios `api/` e `web/`. Cada serviço é um pacote Bun independente com nome, manifesto, lockfile, dependências, comandos e configuração de Worker próprios. Os scripts da raiz coordenam os testes e builds.
+- A pasta `services/` contém os serviços independentes `backend/` e `frontend/`. Use Rust e Axum no backend e mantenha o TypeScript do site no frontend. Cada serviço tem seu manifesto e lockfile. O Makefile coordena builds e testes a partir da raiz.
+- No backend, concentre a composição do Worker e do roteador em `application/`. Mantenha as funcionalidades em `features/` e os mecanismos HTTP em `transport/` e a persistência e a criptografia em `platform/`. No frontend, separe a composição da aplicação em `application/`, as funcionalidades em `features/` os componentes compartilhados em `ui/` e as folhas de estilo em `styles/`.
+- No frontend, use `~/` para importar ou reexportar módulos de outra parte de `src/`. Use `./` para arquivos do mesmo diretório e seus descendentes.
+- No Rust, deixe referências qualificadas únicas no local e importe símbolos repetidos no início do módulo. Conte referências em todo o arquivo, inclusive em assinaturas, atributos, derives e macros. Mantenha imports agrupados e glob no início do módulo.
+
+## Verificar e entregar
+
+- Antes de entregar cada serviço, execute a verificação estrutural, a checagem de tipos e os testes próprios. Registre o que foi executado e seus resultados. A integração testa os serviços em conjunto.
+- Escreva os testes de cada serviço em `tests/`, ao lado de `src/`. Na suíte de sistema em `tests/suites/`, deixe o Bun e o Playwright descobrirem os arquivos `.test.ts` e `.spec.ts`. Agrupe os cenários e seus auxiliares por funcionalidade, com até quatro arquivos de código por pasta. Essas suítes dispensam índices quando o executor descobre os cenários por nome. Em pastas de agrupamento, coloque os cenários e auxiliares em subdiretórios. O único arquivo de código permitido ao lado dos subdiretórios é o índice. Rode `make check-tree` e `make check-space` antes de encerrar uma entrega.
+- Depois da implementação e da integração, faça uma revisão independente de todo o repositório. Verifique estrutura, responsabilidades, ordem, legibilidade, segurança, consultas, compatibilidade e fluxos de uso. Corrija os problemas encontrados e repita as verificações relevantes.
+- No Rust, execute rustfmt e Clippy para o alvo WebAssembly, com avisos tratados como erros. No TypeScript, verifique o Biome e os tipos. Use `make check` e `make test` para validar o conjunto.
 - Escreva testes de sistema independentes em `tests/` na raiz, inclusive fluxos Playwright em desktop e celular.
-- Registre a arquitetura, contratos, armazenamento, comandos de verificação e limitações confirmadas no `SPEC.md` da raiz após concluir o site.
+- Atualize [SPEC.md](SPEC.md) quando mudar um comportamento, contrato ou limite. Atualize [ARCHITECTURE.md](ARCHITECTURE.md) quando mudar o fluxo entre serviços, as responsabilidades, a persistência ou os controles de acesso. Use os guias em `docs/` para comandos operacionais e verificações.
+- Na documentação, reúna referências e próximos passos em listas ou tabelas com rótulos que indiquem o destino. Quando um link fizer parte de uma frase, integre-o ao texto. Evite acrescentar links soltos ao fim de um parágrafo.
+- Atualize a árvore anotada ao criar, remover ou mover um arquivo e execute `make check-docs`. Quando o fluxo de um recurso mudar, revise também seu percurso na documentação para agentes.
+- Use [Conventional Commits](https://www.conventionalcommits.org/pt-br/) em todos os commits. Escreva o prefixo `tipo(escopo):` ou `tipo:` seguido de um assunto breve em português, com verbo no infinitivo. Depois do assunto, insira uma linha em branco e escreva um corpo detalhado em português que explique o que mudou e por quê.

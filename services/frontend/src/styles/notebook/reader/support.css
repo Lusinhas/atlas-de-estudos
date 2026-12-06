@@ -1,0 +1,52 @@
+.nb-reader .nb-support {
+  margin-block-end: 0.8rem;
+  overflow: hidden;
+  border: 1px solid #b7cae3;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 2px #c5d4e9;
+}
+.nb-reader .nb-support > h3,
+.nb-reader .nb-support > summary {
+  margin: 0;
+  padding: 0.73rem clamp(0.85rem, 2.2vw, 1.3rem);
+  background: #ecf3fc;
+  color: #29476a;
+  line-height: 1.5;
+  font-size: 1.02rem;
+}
+.nb-supportbody,
+.nb-attribution {
+  padding: 0.72rem clamp(0.85rem, 2.2vw, 1.3rem);
+}
+.nb-supportbody blockquote {
+  margin: 0 2.5rem;
+}
+.nb-supportbody blockquote .rich p {
+  margin: 0;
+}
+.nb-supportbody figure {
+  margin: 0;
+}
+.nb-reader .nb-attribution {
+  border-top: 1px solid #c5d4e9;
+  background: white;
+  color: #46627d;
+  font:
+    460 0.85rem / 1.5 system-ui,
+    sans-serif;
+}
+.nb-reader .nb-attribution .rich p {
+  margin: 0;
+}
+.nb-support > summary span {
+  float: right;
+  font-size: 0.85rem;
+}
+.nb-support .nb-collapse,
+.nb-support[open] .nb-expand {
+  display: none;
+}
+.nb-support[open] .nb-collapse {
+  display: inline;
+}

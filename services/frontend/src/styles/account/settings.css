@@ -1,0 +1,127 @@
+.account-settings.wrap {
+  max-width: 60rem;
+  margin-block: 0 1rem;
+  display: grid;
+  gap: 1rem;
+}
+.account-settings :is(h1, h2, h3, p) {
+  margin: 0;
+}
+.account-settings p,
+.account-summary small {
+  color: #435576;
+}
+.account-settings > .crumb {
+  margin-block-end: 0;
+}
+.account-settings .hero {
+  margin-block-end: 0.65rem;
+}
+.account-settings .hero-copy {
+  padding: clamp(18px, 3vw, 30px);
+}
+.account-settings .hero h1 {
+  font-size: clamp(2.1rem, 5vw, 3.35rem);
+}
+.account-settings .hero p {
+  margin-block-start: 0.55rem;
+}
+.account-panel {
+  min-width: 0;
+  padding: clamp(1rem, 3.3vw, 1.55rem);
+  border: 1px solid #b4c5df;
+  border-radius: 1rem;
+}
+.account-profile,
+.account-section,
+.account-disclosure > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+.account-glyph {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: #eaf0ff;
+  color: #233f9a;
+}
+.account-profile strong {
+  overflow-wrap: anywhere;
+}
+.account-profile > a,
+.account-summary-action,
+.account-section .account-status {
+  margin-inline-start: auto;
+}
+.account-profile > a,
+.account-summary-action {
+  font-size: 0.87rem;
+  color: #203d99;
+  font-weight: 700;
+}
+.account-summary {
+  display: grid;
+  gap: 0.25rem;
+  font-weight: 700;
+}
+.account-summary small {
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+.account-summary-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  white-space: nowrap;
+}
+.account-disclosure summary {
+  cursor: pointer;
+  list-style: none;
+}
+.account-disclosure summary::-webkit-details-marker {
+  display: none;
+}
+.account-disclosure[open] summary svg.lucide-chevron-down {
+  rotate: 180deg;
+}
+.account-dialog > .editor-form,
+.account-disclosure > .editor-form,
+.account-logout > .editor-form {
+  border: 0;
+  padding: 0;
+  box-shadow: none;
+  background: transparent;
+}
+.account-disclosure > .editor-form {
+  padding-block-start: 1.2rem;
+  margin-block-start: 1.2rem;
+  border-top: 1px solid #dbe3ee;
+  max-width: 33rem;
+}
+.account-logout .button {
+  min-height: 44px;
+  padding-inline: 0.9rem;
+  font-size: 0.875rem;
+}
+@media (max-width: 480px) {
+  .account-profile {
+    flex-wrap: wrap;
+  }
+  .account-disclosure > summary {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+  }
+  .account-summary-action {
+    grid-column: 2;
+    justify-self: start;
+  }
+  .account-profile > a,
+  .account-summary-action {
+    margin-inline-start: 0;
+  }
+}

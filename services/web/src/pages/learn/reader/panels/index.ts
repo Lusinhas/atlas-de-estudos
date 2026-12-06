@@ -1,1 +1,0 @@
-export { ReadingPanel } from "./details";

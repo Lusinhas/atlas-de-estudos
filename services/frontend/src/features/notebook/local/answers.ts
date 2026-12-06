@@ -1,0 +1,95 @@
+import type { Fields } from "~/features/notebook/database";
+import { listCollections, update } from "~/features/notebook/records";
+
+export interface Attempt extends Fields {
+  questionId: string;
+  choice: string;
+  correct: boolean | null;
+  title?: string;
+  url?: string;
+  subject?: string;
+  subjectSlug?: string;
+  reason?: string;
+  reviewLater?: boolean;
+}
+
+export async function saveAttempt(attempt: Attempt, expectedOwner?: string) {
+  const { questionId, title, url } = attempt;
+  await update(
+    "answer",
+    questionId,
+    (prior) => ({
+      ...prior,
+      ...attempt,
+      questionTitle: title ?? prior.questionTitle,
+      href: url ?? `/questoes/${encodeURIComponent(questionId)}`,
+      review: attempt.reviewLater ?? prior.review ?? false,
+      answeredAt: new Date().toISOString(),
+      firstAttemptAt:
+        prior.firstAttemptAt ?? prior.answeredAt ?? new Date().toISOString(),
+    }),
+    expectedOwner,
+  );
+
+  if (attempt.reason) {
+    await saveReason(questionId, attempt.reason, expectedOwner);
+  }
+}
+
+export async function listAttempts(): Promise<Attempt[]> {
+  const [answers, settings] = await listCollections("answer", "setting");
+  const reasons = new Map(
+    settings
+      .filter(({ recordId }) => recordId.startsWith("question-error:"))
+      .map(({ value }) => [value.id, value]),
+  );
+
+  return answers.map(({ recordId: id, value }) => {
+    const reason = reasons.get(id);
+
+    return {
+      ...value,
+      questionId: id,
+      choice: String(value.choice ?? ""),
+      correct: typeof value.correct === "boolean" ? value.correct : null,
+      title: String(value.questionTitle ?? value.title ?? "Questão"),
+      url: String(value.href ?? `/questoes/${encodeURIComponent(id)}`),
+      reason: String(reason?.reason ?? value.reason ?? ""),
+      subjectSlug: String(reason?.subjectId ?? value.subjectSlug ?? ""),
+      reviewLater: !!value.review,
+    };
+  });
+}
+
+export async function saveReason(id: string, reason: string, expectedOwner?: string) {
+  const attempt = (await listAttempts()).find((item) => item.questionId === id);
+  await update(
+    "setting",
+    `question-error:${id}`,
+    (prior) => ({
+      ...prior,
+      id,
+      reason,
+      title: attempt?.title,
+      href: attempt?.url,
+      subject: attempt?.subject,
+      subjectId: attempt?.subjectSlug,
+    }),
+    expectedOwner,
+  );
+}
+
+export async function setReview(
+  questionId: string,
+  marked: boolean,
+  title?: string,
+  url?: string,
+) {
+  await update("answer", questionId, (prior) => ({
+    ...prior,
+    questionId,
+    review: marked,
+    questionTitle: title ?? prior.questionTitle,
+    href: url ?? prior.href,
+  }));
+}

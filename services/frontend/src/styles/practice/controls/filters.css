@@ -1,0 +1,89 @@
+.pr-filter {
+  display: grid;
+  gap: 16px;
+}
+.practice summary {
+  list-style: none;
+  cursor: pointer;
+  color: #294766;
+  font-weight: 650;
+}
+.practice summary::-webkit-details-marker {
+  display: none;
+}
+.practice summary::after {
+  content: "⌄";
+  float: right;
+  color: #365c90;
+}
+.practice :where(details[open]) > summary::after {
+  content: "⌃";
+}
+.pr-filter details {
+  --panel-open-surface: #eaf2ff;
+  border: 1px solid var(--pr-line);
+  border-radius: 13px;
+  overflow: hidden;
+}
+.pr-filter summary,
+.pr-sidebar summary {
+  padding: 13px 16px;
+  background: #f0f5fc;
+}
+.pr-filter-title {
+  display: inline-flex;
+  align-items: center;
+  gap: inherit;
+}
+.practice .pr-filter summary {
+  display: flex;
+  align-items: center;
+  gap: 10.4px;
+  min-height: 45px;
+  padding: 11.2px 16px;
+  color: #304c80;
+  background: var(--panel-open-surface);
+  font-weight: 740;
+}
+.pr-filter summary > svg:last-child {
+  margin-left: auto;
+}
+.pr-filter details[open] summary > svg:last-child {
+  transform: rotate(180deg);
+}
+.practice .pr-filter summary::after {
+  content: none;
+}
+.practice .pr-filter-grid select {
+  min-height: 43px;
+}
+.pr-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14.4px 17.6px;
+  padding: 14.4px;
+}
+.pr-filter details[open] {
+  background: #f5f8fd;
+}
+.pr-filter details[open] summary {
+  border-bottom: 1px solid #9db1d1;
+}
+.practice .pr-filter details:not([open]) summary:hover {
+  background: var(--panel-hover-surface, #e3edfc);
+}
+.pr-form:has(.pr-actions) .pr-actions {
+  padding-bottom: 2px;
+}
+@media (min-width: 681px) {
+  .pr-filter .pr-filter-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    padding: clamp(14.4px, 1.6vw, 20.8px);
+  }
+  .pr-filter-grid > label {
+    grid-column: span 2;
+  }
+  .pr-filter-grid > label:is(:nth-child(-n + 2), :nth-last-child(-n + 2)) {
+    grid-column: span 3;
+  }
+}

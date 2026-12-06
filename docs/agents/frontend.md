@@ -1,0 +1,1014 @@
+# Mapa do frontend
+
+O Worker entrega a página com os dados da rota. O navegador hidrata essa mesma tela e carrega os módulos necessários à interação. O código abaixo está agrupado pelos diretórios de `services/frontend/src/`.
+
+## Por onde começar
+
+| Para trabalhar em | Percurso de leitura | Referências |
+| --- | --- | --- |
+| Navegação e carregamento | Acompanhe a requisição do Worker até a escolha de domínio e a hidratação. | [Aplicação e Workers](#application) |
+| Aula e progresso | Siga o carregador de aulas, abra o leitor e veja onde ficam as anotações e o estado de conclusão. | [Biblioteca](#features-study)<br>[Leitor](#features-reading)<br>[Caderno](#features-notebook) |
+| Correção e revisão | Acompanhe a resposta desde o formulário e a correção até a fila de revisões e o caderno de erros. | [Questões](#features-questions)<br>[Caderno](#features-notebook) |
+| Edição de conteúdo | Comece pela sessão do editor e siga o formulário até o tratamento de uma revisão concorrente. | [Editor administrativo](#features-editor) |
+| Visual de uma tela | Localize a tela no domínio que a apresenta e consulte os componentes e os estilos compartilhados. | [Interface](#ui)<br>[Estilos](styles.md) |
+
+As folhas de estilo, os scripts de compilação e os testes de unidade têm inventários próprios.
+
+- [Aparência](styles.md)
+- [Ferramentas e testes do frontend](frontend-tools.md)
+
+## Diretórios
+
+
+- [Aplicação e Workers](#application)
+- [Editor administrativo](#features-editor)
+- [Arquivo de provas](#features-exams)
+- [Página inicial](#features-home)
+- [Identidade de estudantes](#features-identity)
+- [Caderno e perfil local](#features-notebook)
+- [Estudo sem rede](#features-offline)
+- [Rotas e transporte de prática](#features-practice)
+- [Banco e resolução de questões](#features-questions)
+- [Leitor de aulas](#features-reading)
+- [Busca no acervo](#features-search)
+- [Simulados](#features-simulations)
+- [Biblioteca e cursos](#features-study)
+- [Treinos e desafios](#features-training)
+- [Sincronização entre aparelhos](#features-vault)
+- [Oficina de redação](#features-writing)
+- [Componentes da interface](#ui)
+
+## Entradas
+
+**[src/](../../services/frontend/src/)**
+
+- [index.ts](../../services/frontend/src/index.ts) — Entrega ao runtime da Cloudflare o manipulador de requisições de `application/server`.
+
+**[features/](../../services/frontend/src/features)**
+
+- [index.ts](../../services/frontend/src/features/index.ts) — Expõe as entradas de edição, da página inicial e da busca.
+
+<a id="application"></a>
+
+### Aplicação e Workers
+
+<details>
+<summary>Arquivos de <code>application/</code></summary>
+
+**[application/](../../services/frontend/src/application/)**
+
+- [index.ts](../../services/frontend/src/application/index.ts) — Expõe o componente raiz `Atlas` e os contratos de roteamento usados na renderização.
+
+**[application/access/](../../services/frontend/src/application/access/)**
+
+- [index.ts](../../services/frontend/src/application/access/index.ts) — Reúne a autorização da página e a seleção de cookies para o binding da API.
+- [assets.ts](../../services/frontend/src/application/access/assets.ts) — Consulta a política antes de servir a interface Swagger ou disponibilizar o Service Worker de leitura pública.
+- [headers.ts](../../services/frontend/src/application/access/headers.ts) — Filtra os cookies encaminhados conforme o domínio estudantil, editorial ou de cofre.
+- [session.ts](../../services/frontend/src/application/access/session.ts) — Exige sessão e cargo antes do SSR e responde aos redirecionamentos de acesso com cache privado.
+
+**[application/client/](../../services/frontend/src/application/client/)**
+
+- [app.tsx](../../services/frontend/src/application/client/app.tsx) — Monta a página com cabeçalho e conteúdo principal ou abre o leitor independente com seu próprio conteúdo principal.
+- [arrival.ts](../../services/frontend/src/application/client/arrival.ts) — Transfere entre documentos da mesma aba os índices das seções de saída e chegada e os remove após a leitura.
+- [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial e hidrata a busca das listagens ou a tela interativa da rota.
+- [motion.ts](../../services/frontend/src/application/client/motion.ts) — Aplica a animação de entrada da página conforme as preferências de movimento do visitante.
+- [view.ts](../../services/frontend/src/application/client/view.ts) — Seleciona o módulo de tela por seção e o carrega sob demanda durante a hidratação.
+
+**[application/documentation/](../../services/frontend/src/application/documentation/)**
+
+- [index.ts](../../services/frontend/src/application/documentation/index.ts) — Expõe a resposta da documentação da API para o Worker do frontend.
+- [layout.tsx](../../services/frontend/src/application/documentation/layout.tsx) — Aplica a marca, a navegação e o cabeçalho de página do Atlas ao Swagger local.
+- [page.ts](../../services/frontend/src/application/documentation/page.ts) — Serve a página do Swagger e seus arquivos locais em `/api/docs`, com política de conteúdo própria.
+- [viewer.ts](../../services/frontend/src/application/documentation/viewer.ts) — Inicializa o leitor Swagger com o contrato de mesma origem, execução desabilitada e consulta sem credenciais.
+
+**[application/routing/](../../services/frontend/src/application/routing/)**
+
+- [index.ts](../../services/frontend/src/application/routing/index.ts) — Reúne a seleção de rotas, o contrato de dados da página e a geração do título.
+- [catalog.ts](../../services/frontend/src/application/routing/catalog.ts) — Identifica as listagens e os cadernos de prova que entregam os resultados inteiramente em HTML.
+- [pages.ts](../../services/frontend/src/application/routing/pages.ts) — Associa cada domínio ao carregador e componente que atendem o caminho solicitado.
+- [request.ts](../../services/frontend/src/application/routing/request.ts) — Define o estado inicial da página e calcula o título do documento para uma rota.
+- [section.ts](../../services/frontend/src/application/routing/section.ts) — Converte o primeiro segmento da URL no nome da seção usado pelo cliente e pelo pré-carregamento.
+
+**[application/server/](../../services/frontend/src/application/server/)**
+
+- [index.ts](../../services/frontend/src/application/server/index.ts) — Decide entre encaminhar uma chamada à API, servir um ativo ou renderizar um documento.
+- [load.ts](../../services/frontend/src/application/server/load.ts) — Resolve a rota no servidor, consulta seus dados e trata o endereço antigo de estratégias de prova.
+- [preload.tsx](../../services/frontend/src/application/server/preload.tsx) — Emite links de pré-carregamento para os módulos necessários à tela solicitada.
+- [render.tsx](../../services/frontend/src/application/server/render.tsx) — Renderiza o HTML e inclui o estado inicial que o cliente usará na hidratação.
+- [subrequest.ts](../../services/frontend/src/application/server/subrequest.ts) — Constrói chamadas de leitura da página para a API e restringe o encaminhamento de cookies administrativos.
+
+**[application/worker/](../../services/frontend/src/application/worker/)**
+
+- [index.ts](../../services/frontend/src/application/worker/index.ts) — Expõe o adaptador dos bindings, as respostas de indisponibilidade e os cabeçalhos do documento.
+- [response.ts](../../services/frontend/src/application/worker/response.ts) — Monta cabeçalhos de documentos e respostas HTTP de indisponibilidade do Worker.
+- [runtime.ts](../../services/frontend/src/application/worker/runtime.ts) — Encaminha chamadas aos bindings de API e ativos e registra falhas antes de produzir a resposta.
+
+</details>
+
+<a id="features-editor"></a>
+
+### Editor administrativo
+
+<details>
+<summary>Arquivos de <code>features/editor/</code></summary>
+
+**[features/editor/](../../services/frontend/src/features/editor/)**
+
+- [index.ts](../../services/frontend/src/features/editor/index.ts) — Expõe a tela `Editor` e seu carregador de sessão e conteúdo `loadEditor`.
+
+**[features/editor/fields/](../../services/frontend/src/features/editor/fields/)**
+
+- [index.ts](../../services/frontend/src/features/editor/fields/index.ts) — Reúne componentes de campo, esquemas editoriais e conversores de valores do formulário.
+- [input.tsx](../../services/frontend/src/features/editor/fields/input.tsx) — Escolhe o controle de edição apropriado ao campo e preenche seu valor inicial.
+- [schema.ts](../../services/frontend/src/features/editor/fields/schema.ts) — Declara campos, rótulos e atributos estruturados dos tipos de material editáveis.
+- [display.ts](../../services/frontend/src/features/editor/fields/display.ts) — Prepara títulos, metadados e trechos dos registros exibidos nas listas editoriais.
+- [values.ts](../../services/frontend/src/features/editor/fields/values.ts) — Converte valores de formulário em blocos, alternativas e campos para a gravação do material.
+
+**[features/editor/history/](../../services/frontend/src/features/editor/history/)**
+
+- [index.ts](../../services/frontend/src/features/editor/history/index.ts) — Expõe a consulta administrativa de alterações.
+- [list.tsx](../../services/frontend/src/features/editor/history/list.tsx) — Apresenta o histórico paginado e a pesquisa de registros.
+- [terms.ts](../../services/frontend/src/features/editor/history/terms.ts) — Traduz as ações e recursos encontrados para exibição e busca em português.
+
+**[features/editor/layout/](../../services/frontend/src/features/editor/layout/)**
+
+- [dashboard.tsx](../../services/frontend/src/features/editor/layout/dashboard.tsx) — Exibe o painel inicial da administração com atalhos aos recursos editoriais.
+- [editor.tsx](../../services/frontend/src/features/editor/layout/editor.tsx) — Seleciona a tela administrativa a partir da sessão, do recurso e da operação solicitada.
+- [index.ts](../../services/frontend/src/features/editor/layout/index.ts) — Expõe o componente que decide entre login, painel e edição de um recurso.
+- [utilities.tsx](../../services/frontend/src/features/editor/layout/utilities.tsx) — Oferece formulários de envio de arquivos e cadastro de instituições.
+
+**[features/editor/navigation/](../../services/frontend/src/features/editor/navigation/)**
+
+- [index.ts](../../services/frontend/src/features/editor/navigation/index.ts) — Expõe o diretório e as abas das áreas administrativas.
+- [indicator.ts](../../services/frontend/src/features/editor/navigation/indicator.ts) — Mede a aba escolhida e acompanha a navegação, a quebra entre linhas e a preferência de movimento.
+- [links.tsx](../../services/frontend/src/features/editor/navigation/links.tsx) — Apresenta as coleções e as ferramentas disponíveis ao cargo da equipe.
+
+**[features/editor/records/](../../services/frontend/src/features/editor/records/)**
+
+- [catalog.tsx](../../services/frontend/src/features/editor/records/catalog.tsx) — Apresenta registros editoriais e encaminha o mantenedor à edição do item escolhido.
+- [form.tsx](../../services/frontend/src/features/editor/records/form.tsx) — Monta o formulário de cadastro ou alteração de um registro e envia os campos ao recurso correto.
+- [steps.tsx](../../services/frontend/src/features/editor/records/steps.tsx) — Reúne os campos para orientar o estudante na primeira pista e sugerir o próximo passo na segunda.
+- [hints.tsx](../../services/frontend/src/features/editor/records/hints.tsx) — Edita as pistas de uma questão e trata conflito com a revisão disponível no servidor.
+- [index.ts](../../services/frontend/src/features/editor/records/index.ts) — Expõe a listagem, o formulário de registros e a edição de pistas.
+
+**[features/editor/revision/](../../services/frontend/src/features/editor/revision/)**
+
+- [draft.ts](../../services/frontend/src/features/editor/revision/draft.ts) — Mantém a versão-base e os campos locais durante a gravação e a reconciliação de uma edição.
+- [index.ts](../../services/frontend/src/features/editor/revision/index.ts) — Expõe o estado do rascunho e a interface de revisão de conflitos.
+- [review.tsx](../../services/frontend/src/features/editor/revision/review.tsx) — Apresenta as diferenças entre a revisão remota e a edição local para escolher como prosseguir.
+
+**[features/editor/session/](../../services/frontend/src/features/editor/session/)**
+
+- [forms.tsx](../../services/frontend/src/features/editor/session/forms.tsx) — Apresenta os formulários de entrada e gestão de conta da administração.
+- [index.ts](../../services/frontend/src/features/editor/session/index.ts) — Reúne os formulários de conta, o carregador editorial e o cliente de ações autenticadas.
+- [model.ts](../../services/frontend/src/features/editor/session/model.ts) — Carrega a sessão administrativa e consulta o registro, catálogo ou recurso indicado pela rota.
+- [request.ts](../../services/frontend/src/features/editor/session/request.ts) — Executa requisições do editor e fornece ao formulário o estado de envio e erro.
+- [route.ts](../../services/frontend/src/features/editor/session/route.ts) — Reconhece as coleções, os identificadores históricos, as ferramentas e a edição de pistas de questões.
+
+**[features/editor/students/](../../services/frontend/src/features/editor/students/)**
+
+- [index.ts](../../services/frontend/src/features/editor/students/index.ts) — Expõe a lista administrativa de estudantes e o painel de acesso.
+- [model.ts](../../services/frontend/src/features/editor/students/model.ts) — Consulta configurações e página de contas em paralelo usando a sessão editorial do Worker.
+- [panel.tsx](../../services/frontend/src/features/editor/students/panel.tsx) — Reúne políticas, cadastro, busca e paginação das contas no painel administrativo.
+- [settings.tsx](../../services/frontend/src/features/editor/students/settings.tsx) — Apresenta os controles de acesso obrigatório, cadastro público e confirmação de e-mail.
+- [accounts.tsx](../../services/frontend/src/features/editor/students/accounts.tsx) — Cria contas com cargo e permite à administração mudar o cargo ou desativar um estudante.
+
+**[features/editor/transfer/](../../services/frontend/src/features/editor/transfer/)**
+
+- [archive.ts](../../services/frontend/src/features/editor/transfer/archive.ts) — Lê arquivos ZIP com limite de tamanho e prepara volumes de importação em formato tar comprimido.
+- [imports.tsx](../../services/frontend/src/features/editor/transfer/imports.tsx) — Seleciona os arquivos de importação e acompanha o envio dos volumes do lote atual.
+- [index.ts](../../services/frontend/src/features/editor/transfer/index.ts) — Expõe a tela de transferência usada pelo painel editorial.
+- [transfer.tsx](../../services/frontend/src/features/editor/transfer/transfer.tsx) — Solicita o plano de exportação, apresenta os volumes para download e incorpora o formulário de importação.
+- [upload.ts](../../services/frontend/src/features/editor/transfer/upload.ts) — Prepara os volumes do lote e retoma o envio no primeiro volume ainda pendente.
+
+</details>
+
+<a id="features-exams"></a>
+
+### Arquivo de provas
+
+<details>
+<summary>Arquivos de <code>features/exams/</code></summary>
+
+**[features/exams/](../../services/frontend/src/features/exams/)**
+
+- [book.tsx](../../services/frontend/src/features/exams/book.tsx) — Apresenta uma edição de prova, os links do caderno e gabarito originais e a lista de questões disponíveis.
+- [booklet.ts](../../services/frontend/src/features/exams/booklet.ts) — Define `Exam`, o contrato de edição com instituição, fase, ano, links e metadados do caderno.
+- [index.ts](../../services/frontend/src/features/exams/index.ts) — Expõe o arquivo de provas, o leitor de caderno e o contrato de uma edição.
+- [institutions.tsx](../../services/frontend/src/features/exams/institutions.tsx) — Apresenta as bancas disponíveis e permite combinar instituições por caixas de seleção, mantendo a busca e o ano do arquivo.
+- [list.tsx](../../services/frontend/src/features/exams/list.tsx) — Exibe o arquivo de provas, aplica filtros de banca e ano e encaminha à edição selecionada.
+
+</details>
+
+<a id="features-home"></a>
+
+### Página inicial
+
+<details>
+<summary>Arquivos de <code>features/home/</code></summary>
+
+**[features/home/](../../services/frontend/src/features/home/)**
+
+- [index.ts](../../services/frontend/src/features/home/index.ts) — Compõe a capa, os caminhos de estudo, a apresentação do caderno e as perguntas frequentes.
+
+**[features/home/about/](../../services/frontend/src/features/home/about/)**
+
+- [index.ts](../../services/frontend/src/features/home/about/index.ts) — Expõe as seções de apresentação do caderno e de perguntas frequentes da página inicial.
+- [notebook.tsx](../../services/frontend/src/features/home/about/notebook.tsx) — Apresenta na página inicial os tipos de estudo que podem ser guardados no caderno.
+- [questions.tsx](../../services/frontend/src/features/home/about/questions.tsx) — Renderiza as perguntas frequentes e oferece os créditos das ilustrações na seção Sobre o Atlas.
+
+**[features/home/landing/](../../services/frontend/src/features/home/landing/)**
+
+- [index.ts](../../services/frontend/src/features/home/landing/index.ts) — Expõe a abertura da página inicial e os atalhos para os caminhos de estudo.
+- [paths.tsx](../../services/frontend/src/features/home/landing/paths.tsx) — Monta os cartões que levam às principais áreas de estudo.
+- [welcome.tsx](../../services/frontend/src/features/home/landing/welcome.tsx) — Apresenta o título, a ilustração e a ação principal da capa.
+
+</details>
+
+<a id="features-identity"></a>
+
+### Identidade de estudantes
+
+<details>
+<summary>Arquivos de <code>features/identity/</code></summary>
+
+**[features/identity/](../../services/frontend/src/features/identity/)**
+
+- [index.ts](../../services/frontend/src/features/identity/index.ts) — Expõe a tela de acesso de estudantes ao roteador de documentos.
+
+**[features/identity/access/](../../services/frontend/src/features/identity/access/)**
+
+- [index.ts](../../services/frontend/src/features/identity/access/index.ts) — Expõe navegação após autenticação e sincronização do estado de acesso entre abas.
+- [browser.ts](../../services/frontend/src/features/identity/access/browser.ts) — Inicializa a observação da sessão e retira caches de leitura pública no modo privado.
+- [fragment.ts](../../services/frontend/src/features/identity/access/fragment.ts) — Retira o token da URL e só guarda o fragmento em memória quando o fluxo pode usá-lo.
+- [tabs.ts](../../services/frontend/src/features/identity/access/tabs.ts) — Comunica a troca de sessão entre abas, invalida páginas restauradas após a troca e abre canais de atualização quando o navegador os permite.
+
+**[features/identity/layout/](../../services/frontend/src/features/identity/layout/)**
+
+- [index.ts](../../services/frontend/src/features/identity/layout/index.ts) — Expõe o componente de identidade para o navegador e o Worker.
+- [route.ts](../../services/frontend/src/features/identity/layout/route.ts) — Resolve o título e a etapa de conta exibidos na página inicial e nas rotas de identidade.
+- [navigation.ts](../../services/frontend/src/features/identity/layout/navigation.ts) — Mantém o endereço de confirmação em memória e acompanha a mudança de etapa na aba.
+- [status.tsx](../../services/frontend/src/features/identity/layout/status.tsx) — Compõe o painel de cadastro e estados de confirmação com título e ações acessíveis.
+- [page.tsx](../../services/frontend/src/features/identity/layout/page.tsx) — Seleciona o formulário de entrada, cadastro, confirmação de e-mail ou recuperação de senha e monta a área ilustrada da conta.
+
+**[features/identity/account/](../../services/frontend/src/features/identity/account/)**
+
+- [index.ts](../../services/frontend/src/features/identity/account/index.ts) — Expõe a tela da conta autenticada.
+- [account.tsx](../../services/frontend/src/features/identity/account/account.tsx) — Apresenta o e-mail e o cargo, encerra a sessão e reúne os controles de senha e fatores.
+- [username.tsx](../../services/frontend/src/features/identity/account/username.tsx) — Permite definir, editar ou remover o identificador opcional da conta autenticada.
+- [password.tsx](../../services/frontend/src/features/identity/account/password.tsx) — Envia a alteração de senha e volta ao login após a revogação das sessões.
+
+**[features/identity/password/](../../services/frontend/src/features/identity/password/)**
+
+- [index.ts](../../services/frontend/src/features/identity/password/index.ts) — Expõe o campo de senha compartilhado pelas telas de conta.
+- [field.tsx](../../services/frontend/src/features/identity/password/field.tsx) — Permite revelar e ocultar a senha informada com um botão associado ao campo.
+- [requirement.tsx](../../services/frontend/src/features/identity/password/requirement.tsx) — Mostra os requisitos de uma senha nova conforme a digitação avança e considera o tamanho máximo aceito.
+
+**[features/identity/screen/](../../services/frontend/src/features/identity/screen/)**
+
+- [index.ts](../../services/frontend/src/features/identity/screen/index.ts) — Expõe os formulários de login, cadastro e verificação ao componente de página.
+- [inbox.tsx](../../services/frontend/src/features/identity/screen/inbox.tsx) — Apresenta instruções para confirmar o e-mail e permite reenvio depois do cadastro na mesma aba.
+- [login.tsx](../../services/frontend/src/features/identity/screen/login.tsx) — Autentica com e-mail e senha e abre o desafio de segundo fator quando a API exige.
+- [register.tsx](../../services/frontend/src/features/identity/screen/register.tsx) — Renderiza os campos de credenciais e o cadastro de estudante conforme a política da instalação.
+- [verify.tsx](../../services/frontend/src/features/identity/screen/verify.tsx) — Retira o token do fragmento da URL e confirma sob ação explícita ou solicita novo e-mail.
+
+**[features/identity/session/](../../services/frontend/src/features/identity/session/)**
+
+- [index.ts](../../services/frontend/src/features/identity/session/index.ts) — Reúne o cliente HTTP, os tipos de sessão e a identificação dos dados locais de cada aluno.
+- [model.ts](../../services/frontend/src/features/identity/session/model.ts) — Valida o estado de autenticação retornado pela API e traduz cargos para a interface.
+- [request.ts](../../services/frontend/src/features/identity/session/request.ts) — Consulta e altera os recursos de conta no mesmo domínio com cache desativado.
+- [scope.ts](../../services/frontend/src/features/identity/session/scope.ts) — Deriva nomes distintos de armazenamento local a partir do identificador opaco do estudante.
+- [navigation.ts](../../services/frontend/src/features/identity/session/navigation.ts) — Mantém filtros de estudo conhecidos no destino pós-login e remove destinos externos e dados privados.
+
+**[features/identity/recovery/](../../services/frontend/src/features/identity/recovery/)**
+
+- [index.ts](../../services/frontend/src/features/identity/recovery/index.ts) — Expõe o pedido de link e a redefinição da senha.
+- [request.tsx](../../services/frontend/src/features/identity/recovery/request.tsx) — Envia o e-mail informado e apresenta a mesma confirmação para todos os endereços.
+- [challenge.ts](../../services/frontend/src/features/identity/recovery/challenge.ts) — Consulta o método exigido pelo link, obtém a prova correspondente e renova o desafio de passkey quando o estudante tenta novamente.
+- [reset.tsx](../../services/frontend/src/features/identity/recovery/reset.tsx) — Mostra a disponibilidade do fluxo e encaminha um token presente ao formulário de redefinição.
+- [form.tsx](../../services/frontend/src/features/identity/recovery/form.tsx) — Mostra a senha nova e a prova exigida, confirma a troca e encaminha ao login.
+
+**[features/identity/controls/](../../services/frontend/src/features/identity/controls/)**
+
+- [index.ts](../../services/frontend/src/features/identity/controls/index.ts) — Expõe o formulário de confirmação e a janela modal usados pela conta de estudante.
+- [action.tsx](../../services/frontend/src/features/identity/controls/action.tsx) — Controla o envio do formulário, evita submissões simultâneas e anuncia erros de confirmação.
+- [dialog.tsx](../../services/frontend/src/features/identity/controls/dialog.tsx) — Abre uma janela modal nativa e devolve o foco ao controle de origem ao fechar.
+
+- [notice.tsx](../../services/frontend/src/features/identity/controls/notice.tsx) — Consome a confirmação de troca de senha da URL e a anuncia uma vez.
+
+**[features/identity/factors/](../../services/frontend/src/features/identity/factors/)**
+
+- [index.ts](../../services/frontend/src/features/identity/factors/index.ts) — Expõe a gestão dos métodos da conta e a segunda etapa de login.
+- [account.tsx](../../services/frontend/src/features/identity/factors/account.tsx) — Apresenta os métodos ativos e abre os diálogos para configurar ou remover um método.
+- [challenge.tsx](../../services/frontend/src/features/identity/factors/challenge.tsx) — Oferece as passkeys e o aplicativo autenticador disponíveis para confirmar o acesso atual.
+- [enrollment.tsx](../../services/frontend/src/features/identity/factors/enrollment.tsx) — Solicita a senha e coordena a confirmação de posse ou a remoção do método escolhido.
+- [registry.tsx](../../services/frontend/src/features/identity/factors/registry.tsx) — Carrega o inventário autenticado de métodos e apresenta o aplicativo e cada passkey pelo nome.
+
+**[features/identity/totp/](../../services/frontend/src/features/identity/totp/)**
+
+- [index.ts](../../services/frontend/src/features/identity/totp/index.ts) — Expõe a preparação do autenticador e o campo de código numérico.
+- [provision.tsx](../../services/frontend/src/features/identity/totp/provision.tsx) — Valida o endereço otpauth, gera o QR no navegador e oferece a chave de configuração manual.
+
+**[features/identity/verification/](../../services/frontend/src/features/identity/verification/)**
+
+- [index.ts](../../services/frontend/src/features/identity/verification/index.ts) — Expõe a apresentação dos métodos e estados de verificação da conta.
+- [methods.tsx](../../services/frontend/src/features/identity/verification/methods.tsx) — Exibe o método disponível ou um grupo acessível de opções de segundo fator.
+- [recovery.tsx](../../services/frontend/src/features/identity/verification/recovery.tsx) — Apresenta a prova exigida na redefinição e os estados de andamento, confirmação e falha da recuperação.
+
+**[features/identity/webauthn/](../../services/frontend/src/features/identity/webauthn/)**
+
+- [index.ts](../../services/frontend/src/features/identity/webauthn/index.ts) — Expõe criação, prova de posse, autenticação e assinatura de um desafio de recuperação com passkey.
+- [credential.ts](../../services/frontend/src/features/identity/webauthn/credential.ts) — Executa as cerimônias WebAuthn com o autenticador do aparelho e entrega as respostas à API da mesma origem.
+
+</details>
+
+<a id="features-notebook"></a>
+
+### Caderno e perfil local
+
+<details>
+<summary>Arquivos de <code>features/notebook/</code></summary>
+
+**[features/notebook/](../../services/frontend/src/features/notebook/)**
+
+- [index.ts](../../services/frontend/src/features/notebook/index.ts) — Carrega o estilo do caderno e expõe suas rotas, carregador e tela.
+
+**[features/notebook/collection/](../../services/frontend/src/features/notebook/collection/)**
+
+- [browser.tsx](../../services/frontend/src/features/notebook/collection/browser.tsx) — Ordena os registros recebidos e combina coleção e termo de pesquisa para decidir quais cartões mostrar.
+- [card.tsx](../../services/frontend/src/features/notebook/collection/card.tsx) — Apresenta os dados e o destino de um registro individual do caderno.
+- [filters.tsx](../../services/frontend/src/features/notebook/collection/filters.tsx) — Renderiza os controles de pesquisa e seleção aplicados à coleção aberta.
+- [index.ts](../../services/frontend/src/features/notebook/collection/index.ts) — Expõe a tela `Collection` para navegar pelos registros locais.
+- [model.ts](../../services/frontend/src/features/notebook/collection/model.ts) — Classifica os registros por coleção e prepara rótulos e texto pesquisável para cada cartão.
+
+**[features/notebook/database/](../../services/frontend/src/features/notebook/database/)**
+
+- [index.ts](../../services/frontend/src/features/notebook/database/index.ts) — Expõe abertura, leitura e transações de IndexedDB junto aos tipos persistidos.
+- [io.ts](../../services/frontend/src/features/notebook/database/io.ts) — Encapsula a abertura de bancos, os pedidos de leitura e a conclusão de transações.
+- [schema.ts](../../services/frontend/src/features/notebook/database/schema.ts) — Define a estrutura de armazenamento do caderno e abre a base IndexedDB do aparelho.
+- [types.ts](../../services/frontend/src/features/notebook/database/types.ts) — Descreve registros, perfis, aparelhos e o estado de sincronização armazenados localmente.
+
+**[features/notebook/local/](../../services/frontend/src/features/notebook/local/)**
+
+- [answers.ts](../../services/frontend/src/features/notebook/local/answers.ts) — Grava tentativas, motivos de erro e decisões de revisão no caderno do perfil ativo.
+- [index.ts](../../services/frontend/src/features/notebook/local/index.ts) — Expõe registros, respostas, planos, notas e a identificação do perfil ativo para os fluxos de estudo.
+- [notes.ts](../../services/frontend/src/features/notebook/local/notes.ts) — Consulta e grava anotações, conclusão de aulas e rascunhos de redação.
+- [plans.ts](../../services/frontend/src/features/notebook/local/plans.ts) — Consulta habilidades de uma questão e agenda as etapas correspondentes na fila de revisão.
+
+**[features/notebook/overview/](../../services/frontend/src/features/notebook/overview/)**
+
+- [compose.tsx](../../services/frontend/src/features/notebook/overview/compose.tsx) — Permite escrever e salvar uma anotação com título na visão geral do caderno.
+- [empty.tsx](../../services/frontend/src/features/notebook/overview/empty.tsx) — Apresenta as opções de estudo disponíveis quando o caderno ainda está vazio.
+- [index.ts](../../services/frontend/src/features/notebook/overview/index.ts) — Expõe a tela inicial do caderno pelo componente `Book`.
+- [page.tsx](../../services/frontend/src/features/notebook/overview/page.tsx) — Carrega o resumo local e reúne coleções, ações de criação e estado inicial do caderno.
+
+**[features/notebook/profile/](../../services/frontend/src/features/notebook/profile/)**
+
+- [events.ts](../../services/frontend/src/features/notebook/profile/events.ts) — Obtém o dono ativo do caderno e notifica as telas quando ele muda.
+- [index.ts](../../services/frontend/src/features/notebook/profile/index.ts) — Expõe o vínculo legado, a inicialização de perfis e a troca do dono ativo.
+- [legacy.ts](../../services/frontend/src/features/notebook/profile/legacy.ts) — Migra vínculos e registros de instalações anteriores para o esquema por perfil.
+- [state.ts](../../services/frontend/src/features/notebook/profile/state.ts) — Inicializa o perfil local e recupera a associação entre o aparelho e o dono do caderno.
+- [switch.ts](../../services/frontend/src/features/notebook/profile/switch.ts) — Troca o dono ativo do caderno e propaga essa mudança às telas dependentes.
+
+**[features/notebook/records/](../../services/frontend/src/features/notebook/records/)**
+
+- [index.ts](../../services/frontend/src/features/notebook/records/index.ts) — Expõe as operações de consulta e gravação dos registros locais.
+- [read.ts](../../services/frontend/src/features/notebook/records/read.ts) — Consulta o perfil e os registros na mesma transação. Usa o índice de coleção nas leituras de progresso e de tentativas.
+- [write.ts](../../services/frontend/src/features/notebook/records/write.ts) — Atualiza um registro do perfil, calcula sua versão e propaga a alteração para as telas do caderno.
+
+**[features/notebook/review/](../../services/frontend/src/features/notebook/review/)**
+
+- [calendar.tsx](../../services/frontend/src/features/notebook/review/calendar.tsx) — Exibe as revisões agendadas organizadas por data.
+- [errors.tsx](../../services/frontend/src/features/notebook/review/errors.tsx) — Lista as tentativas com erro e permite registrar o motivo para orientar o próximo estudo.
+- [index.ts](../../services/frontend/src/features/notebook/review/index.ts) — Expõe o calendário de revisão e a tela do caderno de erros.
+- [mistake.tsx](../../services/frontend/src/features/notebook/review/mistake.tsx) — Apresenta uma questão classificada, permite ajustar o motivo e oferece revisão ou outra questão da disciplina.
+- [reasons.tsx](../../services/frontend/src/features/notebook/review/reasons.tsx) — Normaliza motivos já registrados e oferece os controles para classificar um erro.
+
+**[features/notebook/screens/](../../services/frontend/src/features/notebook/screens/)**
+
+- [index.ts](../../services/frontend/src/features/notebook/screens/index.ts) — Expõe a correspondência de rotas, o carregador e o componente de página do caderno.
+- [connection.tsx](../../services/frontend/src/features/notebook/screens/connection.tsx) — Explica o acesso offline em uma instalação protegida e oferece as rotas do caderno e da biblioteca.
+- [page.tsx](../../services/frontend/src/features/notebook/screens/page.tsx) — Resolve a tela solicitada entre coleções, revisão, sincronização, leitura offline e visão geral.
+
+**[features/notebook/shared/](../../services/frontend/src/features/notebook/shared/)**
+
+- [actions.tsx](../../services/frontend/src/features/notebook/shared/actions.tsx) — Fornece estado de carregamento e execução de tarefas, avisos e destinos de registros.
+- [confirm.tsx](../../services/frontend/src/features/notebook/shared/confirm.tsx) — Exibe uma confirmação de ação para que a escolha volte ao componente que a solicitou.
+- [figures.tsx](../../services/frontend/src/features/notebook/shared/figures.tsx) — Exibe figuras e galerias de materiais salvos, recuperando os arquivos disponíveis no aparelho.
+- [index.ts](../../services/frontend/src/features/notebook/shared/index.ts) — Expõe os auxiliares assíncronos, avisos e links usados nas telas do caderno.
+- [reasons.ts](../../services/frontend/src/features/notebook/shared/reasons.ts) — Define as quatro causas exibidas na correção e normaliza classificações antigas para a contagem no caderno.
+
+**[features/notebook/worker/](../../services/frontend/src/features/notebook/worker/)**
+
+- [index.ts](../../services/frontend/src/features/notebook/worker/index.ts) — Implementa o ciclo do service worker e atende recursos de leitura sem rede conforme a política de cache.
+- [policy.ts](../../services/frontend/src/features/notebook/worker/policy.ts) — Define a rota do leitor, os recursos do cache e as regras para aceitar arquivos versionados.
+
+</details>
+
+<a id="features-offline"></a>
+
+### Estudo sem rede
+
+<details>
+<summary>Arquivos de <code>features/offline/</code></summary>
+
+**[features/offline/](../../services/frontend/src/features/offline/)**
+
+- [index.ts](../../services/frontend/src/features/offline/index.ts) — Expõe o preparo da leitura sem rede e as operações sobre os pacotes salvos.
+
+**[features/offline/download/](../../services/frontend/src/features/offline/download/)**
+
+- [cache.ts](../../services/frontend/src/features/offline/download/cache.ts) — Consulta a disponibilidade dos recursos do leitor e atualiza o estado exibido na biblioteca.
+- [index.ts](../../services/frontend/src/features/offline/download/index.ts) — Expõe a preparação do leitor offline e o endereço a abrir após o download.
+- [prepare.ts](../../services/frontend/src/features/offline/download/prepare.ts) — Prepara o service worker e os recursos necessários antes de abrir o leitor sem rede.
+- [restriction.ts](../../services/frontend/src/features/offline/download/restriction.ts) — Consulta o desafio surpresa e o período de pausa da disciplina antes de autorizar o estudo sem rede.
+
+**[features/offline/library/](../../services/frontend/src/features/offline/library/)**
+
+- [catalog.ts](../../services/frontend/src/features/offline/library/catalog.ts) — Consulta os materiais disponíveis para download e valida as opções resultantes.
+- [index.ts](../../services/frontend/src/features/offline/library/index.ts) — Expõe a lista de opções de download e a página da biblioteca sem rede.
+- [page.tsx](../../services/frontend/src/features/offline/library/page.tsx) — Compõe a seleção de materiais e a lista de pacotes já presentes no aparelho.
+- [saved.tsx](../../services/frontend/src/features/offline/library/saved.tsx) — Mostra os pacotes salvos e suas ações de leitura e remoção.
+- [state.ts](../../services/frontend/src/features/offline/library/state.ts) — Mantém os downloads e acompanha a preparação ou exclusão de um pacote.
+
+**[features/offline/questions/](../../services/frontend/src/features/offline/questions/)**
+
+- [index.ts](../../services/frontend/src/features/offline/questions/index.ts) — Expõe o exercício interativo disponível dentro de um pacote offline.
+- [page.tsx](../../services/frontend/src/features/offline/questions/page.tsx) — Apresenta a questão salva e conduz a resposta sem consultar o servidor.
+- [pieces.ts](../../services/frontend/src/features/offline/questions/pieces.ts) — Extrai passagens e destaques do material da questão para a leitura offline.
+- [support.tsx](../../services/frontend/src/features/offline/questions/support.tsx) — Apresenta os materiais de apoio associados à questão armazenada.
+
+**[features/offline/reader/](../../services/frontend/src/features/offline/reader/)**
+
+- [chapters.tsx](../../services/frontend/src/features/offline/reader/chapters.tsx) — Renderiza capítulos e passagens de um material obtido do pacote local.
+- [index.ts](../../services/frontend/src/features/offline/reader/index.ts) — Expõe o componente `Reader` que pode abrir independentemente da navegação principal.
+- [packet.ts](../../services/frontend/src/features/offline/reader/packet.ts) — Carrega o pacote pelo identificador e prepara endereços locais para as imagens.
+- [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a leitura, os exercícios ou o estado de indisponibilidade.
+
+**[features/offline/storage/](../../services/frontend/src/features/offline/storage/)**
+
+- [commit.ts](../../services/frontend/src/features/offline/storage/commit.ts) — Grava registros e mídia de um pacote em uma transação de manutenção da biblioteca.
+- [index.ts](../../services/frontend/src/features/offline/storage/index.ts) — Expõe as operações da biblioteca local e os contratos de pacotes, itens e mídia.
+- [legacy.ts](../../services/frontend/src/features/offline/storage/legacy.ts) — Importa pacotes completos do esquema anterior e remove as cópias legadas quando cabível.
+- [library.ts](../../services/frontend/src/features/offline/storage/library.ts) — Inicializa a biblioteca do aparelho e coordena salvar, abrir, listar e excluir pacotes.
+- [types.ts](../../services/frontend/src/features/offline/storage/types.ts) — Descreve os dados de um pacote e os recursos de mídia necessários para a leitura local.
+
+</details>
+
+<a id="features-practice"></a>
+
+### Rotas e transporte de prática
+
+<details>
+<summary>Arquivos de <code>features/practice/</code></summary>
+
+**[features/practice/](../../services/frontend/src/features/practice/)**
+
+- [index.ts](../../services/frontend/src/features/practice/index.ts) — Expõe a detecção de rotas, o carregamento e a tela de prática e inclui seus estilos.
+
+**[features/practice/routing/](../../services/frontend/src/features/practice/routing/)**
+
+- [index.ts](../../services/frontend/src/features/practice/routing/index.ts) — Expõe a identificação das rotas de prática, os parâmetros públicos e o carregador de dados.
+- [load.ts](../../services/frontend/src/features/practice/routing/load.ts) — Consulta os recursos do backend para provas, questões, redações e simulados conforme a URL.
+- [query.ts](../../services/frontend/src/features/practice/routing/query.ts) — Traduz os parâmetros públicos da URL para o contrato da API e identifica caminhos de prática.
+
+**[features/practice/screen/](../../services/frontend/src/features/practice/screen/)**
+
+- [index.ts](../../services/frontend/src/features/practice/screen/index.ts) — Expõe o componente que apresenta a rota de prática já carregada.
+- [page.tsx](../../services/frontend/src/features/practice/screen/page.tsx) — Escolhe banco, questão, caderno, simulado ou tela de redação usando o caminho e os dados recebidos.
+
+**[features/practice/transport/](../../services/frontend/src/features/practice/transport/)**
+
+- [catalog.ts](../../services/frontend/src/features/practice/transport/catalog.ts) — Define os contratos compartilhados de filtros, paginação e catálogo de instituições e disciplinas.
+- [client.ts](../../services/frontend/src/features/practice/transport/client.ts) — Oferece a `PracticeApi` para consultar recursos de prática pelo transporte recebido do chamador.
+- [index.ts](../../services/frontend/src/features/practice/transport/index.ts) — Expõe o cliente de prática e os tipos comuns das respostas do catálogo.
+
+</details>
+
+<a id="features-questions"></a>
+
+### Banco e resolução de questões
+
+<details>
+<summary>Arquivos de <code>features/questions/</code></summary>
+
+**[features/questions/](../../services/frontend/src/features/questions/)**
+
+- [index.ts](../../services/frontend/src/features/questions/index.ts) — Expõe a página da questão e os componentes e funções necessários para responder e corrigir.
+
+**[features/questions/answer/](../../services/frontend/src/features/questions/answer/)**
+
+- [choices.tsx](../../services/frontend/src/features/questions/answer/choices.tsx) — Renderiza alternativas de escolha e proposições selecionáveis das questões de somatória.
+- [form.tsx](../../services/frontend/src/features/questions/answer/form.tsx) — Compõe os controles de resposta para o tipo da questão e aciona o registro da tentativa.
+- [grading.ts](../../services/frontend/src/features/questions/answer/grading.ts) — Calcula somatórias, interpreta o gabarito e classifica respostas objetivas, discursivas ou anuladas.
+- [index.ts](../../services/frontend/src/features/questions/answer/index.ts) — Expõe seletores de respostas, formulário, regras de correção e registro do motivo do erro.
+- [reason.tsx](../../services/frontend/src/features/questions/answer/reason.tsx) — Oferece os motivos de erro e grava a classificação da tentativa no caderno local.
+
+**[features/questions/bank/](../../services/frontend/src/features/questions/bank/)**
+
+- [filters.tsx](../../services/frontend/src/features/questions/bank/filters.tsx) — Constrói os campos de busca do banco de questões a partir das opções de filtro disponíveis.
+- [index.ts](../../services/frontend/src/features/questions/bank/index.ts) — Expõe o componente `Bank`, entrada da lista de questões.
+- [list.tsx](../../services/frontend/src/features/questions/bank/list.tsx) — Exibe questões paginadas, seus metadados e os filtros da consulta atual.
+        - [selection.ts](../../services/frontend/src/features/questions/bank/selection.ts) — Separa os tipos de questão da redação e conserva os filtros compatíveis no link para a oficina.
+
+**[features/questions/document/](../../services/frontend/src/features/questions/document/)**
+
+- [body.tsx](../../services/frontend/src/features/questions/document/body.tsx) — Agrupa passagens, citações e fontes do material de apoio preservando a sequência de leitura.
+- [context.tsx](../../services/frontend/src/features/questions/document/context.tsx) — Separa o apoio em documentos pelos cabeçalhos e oferece um controle para recolher cada texto.
+- [index.ts](../../services/frontend/src/features/questions/document/index.ts) — Expõe a apresentação expansível dos documentos de apoio de uma questão.
+- [sources.tsx](../../services/frontend/src/features/questions/document/sources.tsx) — Exibe as atribuições de cada passagem e liga o texto à fonte publicada quando disponível.
+
+**[features/questions/reader/](../../services/frontend/src/features/questions/reader/)**
+
+- [index.ts](../../services/frontend/src/features/questions/reader/index.ts) — Expõe a tela de resolução e os contratos de questão e alternativa.
+- [page.tsx](../../services/frontend/src/features/questions/reader/page.tsx) — Apresenta o enunciado, o apoio, o formulário de resposta e a navegação para a próxima questão.
+- [question.ts](../../services/frontend/src/features/questions/reader/question.ts) — Define o formato consumido pelo leitor para enunciado, alternativas, comentários e dados da prova.
+- [resources.tsx](../../services/frontend/src/features/questions/reader/resources.tsx) — Permite salvar anotações da questão e consultar o caderno e as referências originais.
+
+**[features/questions/record/](../../services/frontend/src/features/questions/record/)**
+
+- [attempt.ts](../../services/frontend/src/features/questions/record/attempt.ts) — Mantém o estado da tentativa, executa a correção e registra seu resultado no caderno.
+- [feedback.tsx](../../services/frontend/src/features/questions/record/feedback.tsx) — Apresenta o resultado da correção e as ações disponíveis após responder.
+- [index.ts](../../services/frontend/src/features/questions/record/index.ts) — Expõe o estado da tentativa, o retorno da correção e o formulário de autoavaliação.
+- [written.tsx](../../services/frontend/src/features/questions/record/written.tsx) — Coleta a resposta discursiva e a avaliação do próprio estudante.
+
+**[features/questions/solution/](../../services/frontend/src/features/questions/solution/)**
+
+- [explanation.tsx](../../services/frontend/src/features/questions/solution/explanation.tsx) — Apresenta a resolução comentada e sua atribuição dentro da área de correção.
+- [guidance.tsx](../../services/frontend/src/features/questions/solution/guidance.tsx) — Organiza pistas e resolução para o estudante consultar durante ou depois da tentativa.
+- [hints.tsx](../../services/frontend/src/features/questions/solution/hints.tsx) — Revela uma pista por vez, informa quantas já apareceram e leva o foco à última ao concluir.
+- [index.ts](../../services/frontend/src/features/questions/solution/index.ts) — Expõe a seção de orientação que reúne pistas e resolução.
+
+</details>
+
+<a id="features-reading"></a>
+
+### Leitor de aulas
+
+<details>
+<summary>Arquivos de <code>features/reading/</code></summary>
+
+**[features/reading/](../../services/frontend/src/features/reading/)**
+
+- [index.ts](../../services/frontend/src/features/reading/index.ts) — Expõe `Reader`, a entrada do leitor de aula para o domínio de estudo.
+
+**[features/reading/actions/](../../services/frontend/src/features/reading/actions/)**
+
+- [exercises.tsx](../../services/frontend/src/features/reading/actions/exercises.tsx) — Apresenta as atividades de prática inseridas na aula e suas respostas.
+- [index.ts](../../services/frontend/src/features/reading/actions/index.ts) — Expõe exercícios do leitor, edição de notas e acompanhamento do progresso.
+- [notes.tsx](../../services/frontend/src/features/reading/actions/notes.tsx) — Liga os controles de anotação do leitor ao caderno local.
+- [progress.ts](../../services/frontend/src/features/reading/actions/progress.ts) — Carrega o progresso da aula no aparelho e coordena as atualizações de conclusão.
+- [prompts.ts](../../services/frontend/src/features/reading/actions/prompts.ts) — Organiza enunciados e resoluções das atividades de cada aula e preserva a relação entre as perguntas e seus exemplos.
+
+**[features/reading/completion/](../../services/frontend/src/features/reading/completion/)**
+
+- [index.tsx](../../services/frontend/src/features/reading/completion/index.tsx) — Confere a gravação local e anima a mudança do botão de conclusão da aula ou estratégia.
+- [state.css](../../services/frontend/src/features/reading/completion/state.css) — Define a confirmação visual e as transições do texto, da cor e do ícone de conclusão.
+
+**[features/reading/circuit/](../../services/frontend/src/features/reading/circuit/)**
+
+- [diagram.tsx](../../services/frontend/src/features/reading/circuit/diagram.tsx) — Desenha o circuito correspondente às escolhas feitas no laboratório da aula.
+- [experiment.ts](../../services/frontend/src/features/reading/circuit/experiment.ts) — Define os circuitos disponíveis e calcula a corrente na configuração selecionada.
+- [index.ts](../../services/frontend/src/features/reading/circuit/index.ts) — Expõe o laboratório de circuitos que o leitor pode incorporar à aula.
+- [lab.tsx](../../services/frontend/src/features/reading/circuit/lab.tsx) — Controla o experimento e compõe o diagrama com as leituras do instrumento.
+- [meter.tsx](../../services/frontend/src/features/reading/circuit/meter.tsx) — Apresenta a medida calculada para o circuito em um instrumento visual.
+
+**[features/reading/content/](../../services/frontend/src/features/reading/content/)**
+
+- [chapters.ts](../../services/frontend/src/features/reading/content/chapters.ts) — Particiona os blocos de aula em capítulos identificáveis para o sumário e a leitura.
+- [examples.tsx](../../services/frontend/src/features/reading/content/examples.tsx) — Organiza a seção de exemplos resolvidos a partir do material publicado.
+- [index.ts](../../services/frontend/src/features/reading/content/index.ts) — Expõe a divisão em capítulos e os componentes de teoria, modelos guiados e exemplos.
+- [models.tsx](../../services/frontend/src/features/reading/content/models.tsx) — Desenha modelos de frações e conduz a interação com os exemplos guiados.
+- [theory.tsx](../../services/frontend/src/features/reading/content/theory.tsx) — Apresenta a explicação teórica e os capítulos selecionados do material da aula.
+
+**[features/reading/contents/](../../services/frontend/src/features/reading/contents/)**
+
+- [entries.ts](../../services/frontend/src/features/reading/contents/entries.ts) — Seleciona os links de cada modo, inclui os exercícios da aula e acrescenta as fontes ao final.
+- [examples.ts](../../services/frontend/src/features/reading/contents/examples.ts) — Ordena os exemplos adaptados, guiados e resolvidos no sumário.
+- [index.tsx](../../services/frontend/src/features/reading/contents/index.tsx) — Exibe o botão e o menu do sumário com os destinos da aula.
+- [position.ts](../../services/frontend/src/features/reading/contents/position.ts) — Acompanha o botão ao abrir, rolar e redimensionar o menu em navegadores sem posicionamento por âncora CSS.
+- [theory.ts](../../services/frontend/src/features/reading/contents/theory.ts) — Organiza os títulos, as representações e os complementos da teoria.
+
+**[features/reading/diagnostic/](../../services/frontend/src/features/reading/diagnostic/)**
+
+- [index.ts](../../services/frontend/src/features/reading/diagnostic/index.ts) — Expõe o diagnóstico que antecede o estudo de juros compostos.
+- [interest.tsx](../../services/frontend/src/features/reading/diagnostic/interest.tsx) — Conduz as perguntas do diagnóstico de juros compostos e guarda o momento de revisão.
+- [items.ts](../../services/frontend/src/features/reading/diagnostic/items.ts) — Mantém o conjunto de perguntas e pistas usadas nesse diagnóstico.
+
+**[features/reading/examples/](../../services/frontend/src/features/reading/examples/)**
+
+- [answer.tsx](../../services/frontend/src/features/reading/examples/answer.tsx) — Apresenta respostas comentadas e relaciona cada classificação enumerada à respectiva explicação.
+- [card.tsx](../../services/frontend/src/features/reading/examples/card.tsx) — Exibe o enunciado do exemplo, os passos da resolução e a resposta para conferência.
+- [choices.ts](../../services/frontend/src/features/reading/examples/choices.ts) — Seleciona exemplos com enunciado e solução e organiza o estudo guiado e a aplicação da fórmula na posição editorial da aula.
+- [worked.tsx](../../services/frontend/src/features/reading/examples/worked.tsx) — Exibe cenas, definições, passos, enunciados e respostas dos exemplos autorais da aula.
+- [index.ts](../../services/frontend/src/features/reading/examples/index.ts) — Expõe o cartão de exemplo e a seleção dos exemplos válidos da aula.
+
+**[features/reading/layout/](../../services/frontend/src/features/reading/layout/)**
+
+- [header.tsx](../../services/frontend/src/features/reading/layout/header.tsx) — Compõe o cabeçalho da aula com sua identificação e navegação contextual.
+- [index.ts](../../services/frontend/src/features/reading/layout/index.ts) — Expõe o cabeçalho do leitor, as abas de modo e a navegação sequencial.
+- [sequence.tsx](../../services/frontend/src/features/reading/layout/sequence.tsx) — Oferece os destinos de leitura anterior e seguinte quando presentes na sequência.
+- [tabs.tsx](../../services/frontend/src/features/reading/layout/tabs.tsx) — Constrói os destinos dos modos de leitura e destaca a aba selecionada.
+
+**[features/reading/materials/](../../services/frontend/src/features/reading/materials/)**
+
+- [blocks.tsx](../../services/frontend/src/features/reading/materials/blocks.tsx) — Compõe as tabelas, os lembretes e os blocos de leitura e identifica a repetição do guia de fórmulas.
+- [formulas.tsx](../../services/frontend/src/features/reading/materials/formulas.tsx) — Apresenta fórmulas e seus termos usando os componentes matemáticos do conteúdo rico.
+- [index.ts](../../services/frontend/src/features/reading/materials/index.ts) — Expõe a seleção de blocos, os painéis, as fórmulas e as referências de leitura.
+- [panel.tsx](../../services/frontend/src/features/reading/materials/panel.tsx) — Encapsula material suplementar em um painel expansível com título e ícone.
+- [sources.tsx](../../services/frontend/src/features/reading/materials/sources.tsx) — Organiza as citações e apresenta a bibliografia publicada com a aula.
+
+**[features/reading/modes/](../../services/frontend/src/features/reading/modes/)**
+
+- [index.tsx](../../services/frontend/src/features/reading/modes/index.tsx) — Renderiza os links de navegação dos modos e a camada visual que realça o texto sob o marcador.
+- [marker.css](../../services/frontend/src/features/reading/modes/marker.css) — Recorta a cor da aba e dos rótulos à medida que a seleção muda, respeitando a preferência de movimento.
+- [marker.ts](../../services/frontend/src/features/reading/modes/marker.ts) — Mede os quatro limites do modo selecionado após a navegação ou o redimensionamento da barra.
+- [options.ts](../../services/frontend/src/features/reading/modes/options.ts) — Define os modos da aula, seus nomes e os endereços de cada um.
+
+**[features/reading/pilots/](../../services/frontend/src/features/reading/pilots/)**
+
+- [index.ts](../../services/frontend/src/features/reading/pilots/index.ts) — Reúne os laboratórios de circuitos, juros e polinômios incorporáveis ao leitor.
+- [polynomial.tsx](../../services/frontend/src/features/reading/pilots/polynomial.tsx) — Calcula a divisão sintética e apresenta a manipulação dos coeficientes de um polinômio.
+
+**[features/reading/publication/](../../services/frontend/src/features/reading/publication/)**
+
+- [index.ts](../../services/frontend/src/features/reading/publication/index.ts) — Expõe os contratos de publicação da aula e do conteúdo de estudo complementar.
+- [activities.ts](../../services/frontend/src/features/reading/publication/activities.ts) — Relaciona os títulos editoriais e as âncoras das atividades ao capítulo de origem, às remissões e à ordem de prática.
+- [lesson.ts](../../services/frontend/src/features/reading/publication/lesson.ts) — Descreve a aula e os blocos estruturados que chegam ao leitor.
+- [supplement.ts](../../services/frontend/src/features/reading/publication/supplement.ts) — Define exemplos, pares, material de estudo e o conjunto de dados de leitura.
+
+**[features/reading/screen/](../../services/frontend/src/features/reading/screen/)**
+
+- [index.ts](../../services/frontend/src/features/reading/screen/index.ts) — Expõe o componente da página de leitura de uma aula.
+- [mode.ts](../../services/frontend/src/features/reading/screen/mode.ts) — Mantém a seleção do modo de leitura sincronizada com o endereço da aula.
+- [page.tsx](../../services/frontend/src/features/reading/screen/page.tsx) — Combina cabeçalho, navegação, modo de leitura e ações de acompanhamento da aula.
+- [quick.tsx](../../services/frontend/src/features/reading/screen/quick.tsx) — Apresenta o resumo da aula ou os marcos que o estudante precisa cumprir para liberá-lo.
+
+**[features/reading/sections/](../../services/frontend/src/features/reading/sections/)**
+
+- [index.ts](../../services/frontend/src/features/reading/sections/index.ts) — Expõe a apresentação de uma metodologia dividida em etapas.
+- [method.css](../../services/frontend/src/features/reading/sections/method.css) — Define a apresentação visual da introdução e das etapas do método dentro da aula.
+- [method.tsx](../../services/frontend/src/features/reading/sections/method.tsx) — Renderiza a introdução e os passos do método com âncoras para a navegação entre capítulos.
+- [pages.ts](../../services/frontend/src/features/reading/sections/pages.ts) — Agrupa os capítulos em teoria, método e leitura complementar, na ordem usada pelo sumário.
+- [prose.tsx](../../services/frontend/src/features/reading/sections/prose.tsx) — Apresenta títulos, introduções, blocos editoriais e modelos dentro de cada página da aula.
+
+**[features/reading/verification/](../../services/frontend/src/features/reading/verification/)**
+
+- [assessment.tsx](../../services/frontend/src/features/reading/verification/assessment.tsx) — Compõe a seção de verificação de aprendizagem com a prova da aula e o retorno do resultado.
+- [controller.ts](../../services/frontend/src/features/reading/verification/controller.ts) — Carrega a verificação, envia as respostas e atualiza o estado observado pela tela.
+- [form.tsx](../../services/frontend/src/features/reading/verification/form.tsx) — Renderiza os itens de verificação e reúne as opções marcadas para a correção.
+- [index.ts](../../services/frontend/src/features/reading/verification/index.ts) — Expõe a seção de verificação que o leitor incorpora ao fim da aula.
+
+</details>
+
+<a id="features-search"></a>
+
+### Busca no acervo
+
+<details>
+<summary>Arquivos de <code>features/search/</code></summary>
+
+**[features/search/](../../services/frontend/src/features/search/)**
+
+- [index.ts](../../services/frontend/src/features/search/index.ts) — Expõe a busca rápida do cabeçalho, o carregador de resultados e a página de pesquisa completa.
+
+**[features/search/finder/](../../services/frontend/src/features/search/finder/)**
+
+- [control.ts](../../services/frontend/src/features/search/finder/control.ts) — Atualiza as sugestões conforme o termo digitado e gerencia a opção selecionada.
+- [finder.tsx](../../services/frontend/src/features/search/finder/finder.tsx) — Abre a busca rápida do cabeçalho e conecta teclado, campo e lista de sugestões.
+- [index.ts](../../services/frontend/src/features/search/finder/index.ts) — Expõe o componente de busca rápida `Finder`.
+- [options.tsx](../../services/frontend/src/features/search/finder/options.tsx) — Apresenta as sugestões navegáveis com a opção ativa da busca rápida.
+
+**[features/search/query/](../../services/frontend/src/features/search/query/)**
+
+- [groups.tsx](../../services/frontend/src/features/search/query/groups.tsx) — Agrupa os resultados por tipo de material e apresenta cada destino em um cartão.
+- [index.ts](../../services/frontend/src/features/search/query/index.ts) — Expõe a consulta ao acervo, as sugestões iniciais e a página de resultados.
+- [model.ts](../../services/frontend/src/features/search/query/model.ts) — Define o tamanho da página e consulta o acervo para o termo pesquisado.
+- [result.ts](../../services/frontend/src/features/search/query/result.ts) — Converte um item encontrado em título, metadados e destino apropriados ao seu tipo.
+- [results.tsx](../../services/frontend/src/features/search/query/results.tsx) — Carrega a consulta da URL e apresenta a tela de busca, com resultados agrupados ou estado vazio.
+
+</details>
+
+<a id="features-simulations"></a>
+
+### Simulados
+
+<details>
+<summary>Arquivos de <code>features/simulations/</code></summary>
+
+**[features/simulations/](../../services/frontend/src/features/simulations/)**
+
+- [index.ts](../../services/frontend/src/features/simulations/index.ts) — Expõe `Simulation`, a entrada da configuração e execução de simulados.
+
+**[features/simulations/reading/](../../services/frontend/src/features/simulations/reading/)**
+
+- [index.ts](../../services/frontend/src/features/simulations/reading/index.ts) — Expõe o leitor dos itens do simulado e a apresentação do resultado.
+- [item.tsx](../../services/frontend/src/features/simulations/reading/item.tsx) — Renderiza o enunciado e o material da questão durante uma sessão de simulado.
+- [navigation.tsx](../../services/frontend/src/features/simulations/reading/navigation.tsx) — Apresenta o progresso, o relógio e a navegação numerada com os estados atual, respondido e em branco.
+- [result.tsx](../../services/frontend/src/features/simulations/reading/result.tsx) — Apresenta acertos, erros, omissões e o resultado individual das questões ao finalizar.
+
+**[features/simulations/runner/](../../services/frontend/src/features/simulations/runner/)**
+
+- [active.tsx](../../services/frontend/src/features/simulations/runner/active.tsx) — Constrói a tela de prova em andamento com questão atual, escolhas, tempo e navegação.
+- [index.ts](../../services/frontend/src/features/simulations/runner/index.ts) — Expõe a página que alterna entre configuração, prova e resultado.
+- [page.tsx](../../services/frontend/src/features/simulations/runner/page.tsx) — Recupera a sessão existente ou abre a configuração de um novo simulado.
+- [session.tsx](../../services/frontend/src/features/simulations/runner/session.tsx) — Coordena a execução da sessão, o carregamento dos itens e sua conclusão.
+
+**[features/simulations/session/](../../services/frontend/src/features/simulations/session/)**
+
+- [index.ts](../../services/frontend/src/features/simulations/session/index.ts) — Expõe as operações de consulta e correção, o modelo da sessão e sua persistência.
+- [service.ts](../../services/frontend/src/features/simulations/session/service.ts) — Sorteia itens pela API, consulta seus detalhes e registra os resultados corrigidos no caderno.
+- [state.ts](../../services/frontend/src/features/simulations/session/state.ts) — Define o estado da prova e calcula a navegação entre itens e o relógio da sessão.
+- [storage.ts](../../services/frontend/src/features/simulations/session/storage.ts) — Persiste a sessão do simulado e a recupera após recarregar a página.
+
+**[features/simulations/setup/](../../services/frontend/src/features/simulations/setup/)**
+
+- [index.ts](../../services/frontend/src/features/simulations/setup/index.ts) — Expõe o formulário de preparação do simulado.
+- [filters.tsx](../../services/frontend/src/features/simulations/setup/filters.tsx) — Preenche os filtros de banca e disciplina com os valores publicados do acervo.
+- [form.tsx](../../services/frontend/src/features/simulations/setup/form.tsx) — Reúne os filtros de acervo e os limites de tempo e quantidade e solicita o sorteio para iniciar a sessão.
+- [quantity.tsx](../../services/frontend/src/features/simulations/setup/quantity.tsx) — Mantém o campo numérico editável e permite aumentar e reduzir o valor com os limites da prova.
+
+</details>
+
+<a id="features-study"></a>
+
+### Biblioteca e cursos
+
+<details>
+<summary>Arquivos de <code>features/study/</code></summary>
+
+**[features/study/](../../services/frontend/src/features/study/)**
+
+- [index.ts](../../services/frontend/src/features/study/index.ts) — Expõe a navegação, o carregamento e as telas de estudo e inclui seus estilos.
+
+**[features/study/catalog/](../../services/frontend/src/features/study/catalog/)**
+
+- [filter.tsx](../../services/frontend/src/features/study/catalog/filter.tsx) — Apresenta os controles de pesquisa e seleção de aulas do catálogo.
+- [index.ts](../../services/frontend/src/features/study/catalog/index.ts) — Expõe a biblioteca de aulas e a seção de estratégias de prova.
+- [library.tsx](../../services/frontend/src/features/study/catalog/library.tsx) — Combina filtros, resultados e paginação na página da biblioteca de aulas.
+- [results.tsx](../../services/frontend/src/features/study/catalog/results.tsx) — Renderiza a lista de aulas encontradas com seus dados de apresentação.
+- [strategies.tsx](../../services/frontend/src/features/study/catalog/strategies.tsx) — Apresenta as estratégias de prova disponíveis e os destinos para estudá-las.
+
+**[features/study/course/](../../services/frontend/src/features/study/course/)**
+
+- [catalog.tsx](../../services/frontend/src/features/study/course/catalog.tsx) — Compõe a página de currículo da disciplina com as etapas e aulas recebidas.
+- [classification.ts](../../services/frontend/src/features/study/course/classification.ts) — Define a resposta da coleção de aulas e os nomes das áreas e tipos de conteúdo.
+- [index.ts](../../services/frontend/src/features/study/course/index.ts) — Expõe o currículo, os rótulos de classificação e os contratos de cursos e tópicos.
+- [outline.ts](../../services/frontend/src/features/study/course/outline.ts) — Descreve cursos e tópicos e agrupa os itens da estrutura curricular.
+- [stage.tsx](../../services/frontend/src/features/study/course/stage.tsx) — Renderiza uma etapa do curso com suas aulas e destinos de leitura.
+
+**[features/study/layout/](../../services/frontend/src/features/study/layout/)**
+
+- [chrome.tsx](../../services/frontend/src/features/study/layout/chrome.tsx) — Fornece trilha de navegação, faixa de título, seção e links das páginas de estudo.
+- [index.ts](../../services/frontend/src/features/study/layout/index.ts) — Expõe os componentes de apresentação comuns ao catálogo e às telas de estudo.
+
+**[features/study/questions/](../../services/frontend/src/features/study/questions/)**
+
+- [group.tsx](../../services/frontend/src/features/study/questions/group.tsx) — Apresenta um grupo de questões e seus controles de escolha.
+- [index.ts](../../services/frontend/src/features/study/questions/index.ts) — Expõe o grupo de questões e os contratos de avaliação de aprendizagem.
+- [model.ts](../../services/frontend/src/features/study/questions/model.ts) — Define itens, alternativas, respostas e resultados aceitos nas verificações.
+
+**[features/study/routing/](../../services/frontend/src/features/study/routing/)**
+
+- [index.ts](../../services/frontend/src/features/study/routing/index.ts) — Expõe links canônicos das aulas e o carregador de rotas de estudo.
+- [links.ts](../../services/frontend/src/features/study/routing/links.ts) — Constrói o endereço de uma aula e formata sua informação de atualização.
+- [request.ts](../../services/frontend/src/features/study/routing/request.ts) — Identifica rotas de estudo, traduz seus parâmetros e carrega o recurso correspondente.
+
+**[features/study/screen/](../../services/frontend/src/features/study/screen/)**
+
+- [index.ts](../../services/frontend/src/features/study/screen/index.ts) — Expõe a página que resolve o tipo de tela de estudo.
+- [page.tsx](../../services/frontend/src/features/study/screen/page.tsx) — Encaminha os dados carregados à biblioteca, ao curso, ao treino ou ao leitor indicado pela rota.
+
+</details>
+
+<a id="features-training"></a>
+
+### Treinos e desafios
+
+<details>
+<summary>Arquivos de <code>features/training/</code></summary>
+
+**[features/training/](../../services/frontend/src/features/training/)**
+
+- [index.ts](../../services/frontend/src/features/training/index.ts) — Expõe o catálogo e as etapas de treino e o controle de acesso ao desafio surpresa.
+
+**[features/training/attempt/](../../services/frontend/src/features/training/attempt/)**
+
+- [draw.ts](../../services/frontend/src/features/training/attempt/draw.ts) — Decide quando entrar em um desafio e sorteia a atividade entre os candidatos disponíveis.
+- [grading.ts](../../services/frontend/src/features/training/attempt/grading.ts) — Corrige a tentativa do desafio e calcula o estado resultante do treino.
+- [index.ts](../../services/frontend/src/features/training/attempt/index.ts) — Expõe o estado acumulado do curso e o controlador das sessões de treino.
+- [model.ts](../../services/frontend/src/features/training/attempt/model.ts) — Normaliza o progresso salvo e acumula os resultados do curso.
+- [session.ts](../../services/frontend/src/features/training/attempt/session.ts) — Controla a entrada, a resposta e a atualização persistida do desafio de treino.
+
+**[features/training/challenge/](../../services/frontend/src/features/training/challenge/)**
+
+- [guard.tsx](../../services/frontend/src/features/training/challenge/guard.tsx) — Verifica o estado do curso antes de apresentar a leitura ou o desafio surpresa.
+- [index.ts](../../services/frontend/src/features/training/challenge/index.ts) — Expõe o controle que intercala o desafio no percurso de estudo.
+- [panel.tsx](../../services/frontend/src/features/training/challenge/panel.tsx) — Exibe o desafio em andamento e as ações que o estudante pode realizar.
+
+**[features/training/directory/](../../services/frontend/src/features/training/directory/)**
+
+- [catalog.tsx](../../services/frontend/src/features/training/directory/catalog.tsx) — Apresenta as modalidades de treino e as disciplinas disponíveis na entrada de treinos.
+- [copy.ts](../../services/frontend/src/features/training/directory/copy.ts) — Fornece as descrições das disciplinas apresentadas no catálogo de treinos.
+- [index.ts](../../services/frontend/src/features/training/directory/index.ts) — Expõe a página de entrada do catálogo de treinos.
+
+**[features/training/stages/](../../services/frontend/src/features/training/stages/)**
+
+- [activity.ts](../../services/frontend/src/features/training/stages/activity.ts) — Numera as atividades na ordem da etapa e reúne seus destinos por grupo, com título, duração da aula e ação de estudo.
+- [index.ts](../../services/frontend/src/features/training/stages/index.ts) — Expõe a tela da trilha e os contratos que descrevem suas etapas e atividades.
+- [outline.ts](../../services/frontend/src/features/training/stages/outline.ts) — Define os dados de cada etapa e os tipos de atividade que podem compor uma trilha.
+- [progress.ts](../../services/frontend/src/features/training/stages/progress.ts) — Consulta o avanço registrado no aparelho para as etapas do curso.
+- [track.tsx](../../services/frontend/src/features/training/stages/track.tsx) — Apresenta as etapas da trilha escolhida, a seleção atual e os links para começar as atividades.
+
+</details>
+
+<a id="features-vault"></a>
+
+### Sincronização entre aparelhos
+
+<details>
+<summary>Arquivos de <code>features/vault/</code></summary>
+
+**[features/vault/](../../services/frontend/src/features/vault/)**
+
+- [index.ts](../../services/frontend/src/features/vault/index.ts) — Coordena o envio e o recebimento dos registros do perfil e expõe as operações de vínculo com o cofre.
+
+**[features/vault/account/](../../services/frontend/src/features/vault/account/)**
+
+- [client.ts](../../services/frontend/src/features/vault/account/client.ts) — Encapsula as chamadas ao cofre remoto e representa as falhas de comunicação com o serviço.
+- [index.ts](../../services/frontend/src/features/vault/account/index.ts) — Expõe o cliente remoto e as operações para criar ou recuperar o vínculo do aparelho.
+- [links.ts](../../services/frontend/src/features/vault/account/links.ts) — Cria ou restaura a conexão do aparelho com o cofre e associa o perfil local correspondente.
+- [manage.ts](../../services/frontend/src/features/vault/account/manage.ts) — Executa a alteração de nome ou a remoção de um aparelho vinculado ao cofre.
+
+**[features/vault/connection/](../../services/frontend/src/features/vault/connection/)**
+
+- [forms.tsx](../../services/frontend/src/features/vault/connection/forms.tsx) — Coleta o nome do aparelho e os dados para criar ou recuperar uma conexão.
+- [index.ts](../../services/frontend/src/features/vault/connection/index.ts) — Expõe a tela de sincronização `Sync`.
+- [page.tsx](../../services/frontend/src/features/vault/connection/page.tsx) — Apresenta o fluxo de conexão ou a lista de aparelhos de um caderno vinculado.
+- [state.ts](../../services/frontend/src/features/vault/connection/state.ts) — Mantém o estado da conexão e coordena as ações e mensagens da tela de sincronização.
+
+**[features/vault/devices/](../../services/frontend/src/features/vault/devices/)**
+
+- [card.tsx](../../services/frontend/src/features/vault/devices/card.tsx) — Apresenta a identificação de um aparelho e as ações disponíveis para ele.
+- [choices.ts](../../services/frontend/src/features/vault/devices/choices.ts) — Define as confirmações de desconexão local, remoção de aparelho e exclusão do cofre remoto.
+- [index.ts](../../services/frontend/src/features/vault/devices/index.ts) — Expõe o painel de gerenciamento de aparelhos `Manage`.
+- [manage.tsx](../../services/frontend/src/features/vault/devices/manage.tsx) — Coordena os cartões e confirmações para administrar os aparelhos vinculados.
+
+**[features/vault/identity/](../../services/frontend/src/features/vault/identity/)**
+
+- [derive.ts](../../services/frontend/src/features/vault/identity/derive.ts) — Deriva da frase de sincronização o identificador do cofre e as chaves de sua identidade.
+- [encoding.ts](../../services/frontend/src/features/vault/identity/encoding.ts) — Converte os bytes da identidade em base32 ou base64 e oferece a função de hash.
+- [index.ts](../../services/frontend/src/features/vault/identity/index.ts) — Expõe a criação de frases, a derivação da identidade e as conversões de bytes usadas pelo cofre.
+- [phrase.ts](../../services/frontend/src/features/vault/identity/phrase.ts) — Gera e decodifica a frase usada para associar aparelhos ao mesmo caderno.
+
+**[features/vault/incoming/](../../services/frontend/src/features/vault/incoming/)**
+
+- [index.ts](../../services/frontend/src/features/vault/incoming/index.ts) — Expõe a leitura das páginas remotas e a incorporação de registros na base local.
+- [merge.ts](../../services/frontend/src/features/vault/incoming/merge.ts) — Concilia um registro recebido com sua versão local dentro de uma transação IndexedDB.
+- [pull.ts](../../services/frontend/src/features/vault/incoming/pull.ts) — Recebe lotes remotos, abre os registros cifrados e aplica as alterações ao caderno.
+
+**[features/vault/outgoing/](../../services/frontend/src/features/vault/outgoing/)**
+
+- [acknowledge.ts](../../services/frontend/src/features/vault/outgoing/acknowledge.ts) — Processa os recibos do serviço e marca os registros locais confirmados.
+- [index.ts](../../services/frontend/src/features/vault/outgoing/index.ts) — Expõe o preparo dos lotes cifrados e o controlador de envio.
+- [queue.ts](../../services/frontend/src/features/vault/outgoing/queue.ts) — Cifra registros pendentes e divide o envio por quantidade de itens e tamanho em bytes.
+- [send.ts](../../services/frontend/src/features/vault/outgoing/send.ts) — Transmite os lotes preparados e encaminha suas confirmações para a persistência local.
+
+**[features/vault/records/](../../services/frontend/src/features/vault/records/)**
+
+- [envelope.ts](../../services/frontend/src/features/vault/records/envelope.ts) — Cifra e abre o envelope de um registro com a identidade e o contexto do cofre.
+- [index.ts](../../services/frontend/src/features/vault/records/index.ts) — Expõe o formato do envelope e as operações de cifrar e abrir seus registros.
+
+</details>
+
+<a id="features-writing"></a>
+
+### Oficina de redação
+
+<details>
+<summary>Arquivos de <code>features/writing/</code></summary>
+
+**[features/writing/](../../services/frontend/src/features/writing/)**
+
+- [index.ts](../../services/frontend/src/features/writing/index.ts) — Expõe a atividade guiada, a oficina e os leitores de propostas e modelos de redação.
+
+**[features/writing/activity/](../../services/frontend/src/features/writing/activity/)**
+
+- [content.json](../../services/frontend/src/features/writing/activity/content.json) — Armazena o texto, as orientações e as referências da atividade de convocação comunitária.
+- [index.ts](../../services/frontend/src/features/writing/activity/index.ts) — Expõe o endereço, o título e a página da atividade guiada de redação.
+- [page.tsx](../../services/frontend/src/features/writing/activity/page.tsx) — Apresenta o material da atividade de escrita e conecta seu rascunho ao caderno.
+
+**[features/writing/library/](../../services/frontend/src/features/writing/library/)**
+
+- [index.ts](../../services/frontend/src/features/writing/library/index.ts) — Expõe a página da oficina e o cartão de repertório de redação.
+- [page.tsx](../../services/frontend/src/features/writing/library/page.tsx) — Monta a oficina de redação com os filtros e a coleção selecionada.
+- [reference.tsx](../../services/frontend/src/features/writing/library/reference.tsx) — Apresenta uma referência de repertório, seus usos, limites e fonte.
+- [rows.tsx](../../services/frontend/src/features/writing/library/rows.tsx) — Transforma propostas, modelos e referências em linhas navegáveis da oficina.
+- [sections.tsx](../../services/frontend/src/features/writing/library/sections.tsx) — Declara as seções da oficina e renderiza as abas que alternam entre elas.
+
+**[features/writing/reader/](../../services/frontend/src/features/writing/reader/)**
+
+- [draft.tsx](../../services/frontend/src/features/writing/reader/draft.tsx) — Disponibiliza o rascunho persistido da redação e o atalho para a área de escrita.
+- [essay.tsx](../../services/frontend/src/features/writing/reader/essay.tsx) — Apresenta a proposta, seus textos de apoio, as orientações e o link para a fonte original.
+- [index.ts](../../services/frontend/src/features/writing/reader/index.ts) — Expõe os leitores de proposta e modelo, o rascunho e os contratos dos materiais de escrita.
+- [material.ts](../../services/frontend/src/features/writing/reader/material.ts) — Define os contratos de propostas, modelos comentados, repertórios e contagens da oficina.
+- [model.tsx](../../services/frontend/src/features/writing/reader/model.tsx) — Apresenta a redação-modelo com seus comentários, referências e critérios associados.
+
+</details>
+
+<a id="ui"></a>
+
+### Componentes da interface
+
+<details>
+<summary>Arquivos de <code>ui/</code></summary>
+
+**[ui/](../../services/frontend/src/ui/)**
+
+- [index.ts](../../services/frontend/src/ui/index.ts) — Reúne os elementos compartilhados de marca, mensagens e cabeçalho.
+
+**[ui/results/](../../services/frontend/src/ui/results/)**
+
+- [index.ts](../../services/frontend/src/ui/results/index.ts) — Busca a próxima página do catálogo e cancela pedidos substituídos.
+- [rows.ts](../../services/frontend/src/ui/results/rows.ts) — Mantém os itens comuns entre duas listas e substitui os resultados e a paginação.
+- [motion.ts](../../services/frontend/src/ui/results/motion.ts) — Anima os itens que entram e saem e respeita a preferência por movimento reduzido.
+
+**[ui/catalog/](../../services/frontend/src/ui/catalog/)**
+
+- [index.ts](../../services/frontend/src/ui/catalog/index.ts) — Reúne a inicialização dos catálogos no navegador e as páginas próximas na navegação.
+- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca global e envia os filtros preenchidos dos catálogos de prática.
+- [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário, identifica os filtros aplicados e lê instituições repetidas ou separadas por vírgulas.
+- [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Mantém filtros, paginação e histórico em sincronia com as listas de cadernos, questões e redações.
+- [pagination.ts](../../services/frontend/src/ui/catalog/pagination.ts) — Seleciona os extremos e a vizinhança da página atual em tempo constante.
+
+**[ui/common/](../../services/frontend/src/ui/common/)**
+
+- [brand.tsx](../../services/frontend/src/ui/common/brand.tsx) — Compõe a marca do Atlas utilizada na navegação.
+- [index.ts](../../services/frontend/src/ui/common/index.ts) — Expõe a marca, a trilha de navegação e a tela de conteúdo indisponível.
+- [keys.ts](../../services/frontend/src/ui/common/keys.ts) — Gera chaves React estáveis para listas e distingue ocorrências repetidas com o mesmo conteúdo.
+- [mark.tsx](../../services/frontend/src/ui/common/mark.tsx) — Desenha o símbolo da marca usado pelo componente `Brand`.
+- [message.tsx](../../services/frontend/src/ui/common/message.tsx) — Apresenta a trilha da página e os estados de endereço inexistente ou conteúdo indisponível.
+
+**[ui/content/](../../services/frontend/src/ui/content/)**
+
+- [index.ts](../../services/frontend/src/ui/content/index.ts) — Expõe `RichText` como entrada para apresentar material editorial estruturado.
+- [inline.ts](../../services/frontend/src/ui/content/inline.ts) — Converte marcações editoriais de negrito, itálico, sublinhado e índices em elementos de texto.
+- [objects.tsx](../../services/frontend/src/ui/content/objects.tsx) — Renderiza tabelas e mídias dos blocos de conteúdo, com legenda e endereço apropriados.
+- [prose.tsx](../../services/frontend/src/ui/content/prose.tsx) — Escolhe texto simples, Markdown ou fórmulas conforme a notação recebida.
+- [rich.tsx](../../services/frontend/src/ui/content/rich.tsx) — Transforma blocos de conteúdo em títulos, listas, destaques, tabelas e imagens.
+
+**[ui/elements/](../../services/frontend/src/ui/elements/)**
+
+- [blocks.tsx](../../services/frontend/src/ui/elements/blocks.tsx) — Fornece cabeçalhos, painéis, estados vazios e botões. O resumo de painel mantém o retorno visual de pressão após a ativação por teclado, mouse ou toque.
+- [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Seleciona o desenho ou ícone Lucide correspondente ao nome pedido pela tela.
+- [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página e o seletor de ícones compartilhados.
+- [symbols.tsx](../../services/frontend/src/ui/elements/symbols.tsx) — Define os traços dos pictogramas próprios do Atlas e os apresenta como SVG.
+- [toast.tsx](../../services/frontend/src/ui/elements/toast.tsx) — Anuncia confirmações transitórias e permite fechar pelo botão ou pelo teclado.
+
+**[ui/header/](../../services/frontend/src/ui/header/)**
+
+- [header.tsx](../../services/frontend/src/ui/header/header.tsx) — Compõe as duas faixas de navegação e mostra a busca interativa ou o atalho de entrada conforme a sessão.
+- [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho e os mecanismos de ordem e posicionamento da faixa de seções.
+- [links.tsx](../../services/frontend/src/ui/header/links.tsx) — Define os destinos, a ordem das seções e os links pessoais exibidos na navegação.
+- [pointer.ts](../../services/frontend/src/ui/header/pointer.ts) — Conserva o realce do atalho pessoal sob o mouse ao trocar de página e o libera ao mover o ponteiro.
+- [rail.ts](../../services/frontend/src/ui/header/rail.ts) — Preserva a rolagem horizontal da faixa e alinha o item selecionado.
+
+**[ui/media/](../../services/frontend/src/ui/media/)**
+
+- [address.ts](../../services/frontend/src/ui/media/address.ts) — Normaliza endereços locais de mídia e resolve fontes de imagem aceitas pela interface.
+- [dimensions.ts](../../services/frontend/src/ui/media/dimensions.ts) — Associa as dimensões fornecidas pelo catálogo às imagens dos materiais para reservar o espaço da figura antes do carregamento.
+- [index.ts](../../services/frontend/src/ui/media/index.ts) — Expõe as dimensões das figuras do catálogo e a seleção de endereços de imagem aceitos pela interface.
+
+**[ui/practice/](../../services/frontend/src/ui/practice/)**
+
+- [index.ts](../../services/frontend/src/ui/practice/index.ts) — Expõe cabeçalhos, moldura de página, paginação e componentes de listagem compartilhados na prática.
+
+**[ui/practice/heading/](../../services/frontend/src/ui/practice/heading/)**
+
+- [index.ts](../../services/frontend/src/ui/practice/heading/index.ts) — Expõe os títulos de seção e das ferramentas de escrita.
+- [titles.tsx](../../services/frontend/src/ui/practice/heading/titles.tsx) — Apresenta os títulos das seções de prática e o cabeçalho com ícone das ferramentas de escrita.
+
+**[ui/practice/layout/](../../services/frontend/src/ui/practice/layout/)**
+
+- [blocks.tsx](../../services/frontend/src/ui/practice/layout/blocks.tsx) — Agrupa citações, fontes e subitens para apresentar materiais dentro de questões e redações.
+- [frame.tsx](../../services/frontend/src/ui/practice/layout/frame.tsx) — Compõe a moldura das páginas de prática, a faixa de abertura e os links para fontes externas.
+- [index.ts](../../services/frontend/src/ui/practice/layout/index.ts) — Expõe a moldura de prática, o contrato de blocos e os formatadores de títulos, links e resumos.
+- [structure.ts](../../services/frontend/src/ui/practice/layout/structure.ts) — Descreve a estrutura dos blocos de apoio, incluindo mídia, atribuição, fonte e subitens.
+- [text.ts](../../services/frontend/src/ui/practice/layout/text.ts) — Formata rótulos e contagens e cria os endereços de cadernos e resumos de enunciados.
+
+**[ui/practice/listing/](../../services/frontend/src/ui/practice/listing/)**
+
+- [fields.tsx](../../services/frontend/src/ui/practice/listing/fields.tsx) — Apresenta campos e seletores de filtro e conduz o envio da consulta de listagem.
+- [index.ts](../../services/frontend/src/ui/practice/listing/index.ts) — Expõe os controles de filtro, a paginação e as linhas das listas de prática.
+- [pages.tsx](../../services/frontend/src/ui/practice/listing/pages.tsx) — Produz os controles de página anterior e seguinte mantendo os parâmetros da consulta.
+- [rows.tsx](../../services/frontend/src/ui/practice/listing/rows.tsx) — Apresenta linhas de resultado com título, metadados, nível de dificuldade e destino.
+
+**[ui/text/](../../services/frontend/src/ui/text/)**
+
+- [deferred.ts](../../services/frontend/src/ui/text/deferred.ts) — Carrega os renderizadores de Markdown e notação matemática sob demanda no cliente.
+- [excerpt.ts](../../services/frontend/src/ui/text/excerpt.ts) — Recorta o texto para criar uma prévia, respeitando os limites de tamanho e de sentença.
+- [formats.tsx](../../services/frontend/src/ui/text/formats.tsx) — Configura a leitura de notação matemática em Markdown e sua renderização com KaTeX.
+- [index.ts](../../services/frontend/src/ui/text/index.ts) — Expõe `excerpt` para gerar resumos dos materiais sem carregar os renderizadores ricos.
+- [markdown.tsx](../../services/frontend/src/ui/text/markdown.tsx) — Configura o Markdown com extensões de tabelas e marcações editoriais e adapta a saída ao contexto compacto.
+
+</details>

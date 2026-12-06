@@ -1,0 +1,106 @@
+.result-group {
+  display: grid;
+  gap: 0.9rem;
+}
+.result-group > header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid #c9d6e7;
+}
+.result-group > header .button {
+  box-shadow: 0 3px #a7bbda;
+  padding: 0.62rem 1.1rem;
+}
+.result-group > header h2 {
+  color: var(--text);
+  font: 730 clamp(1.65rem, 2.55vw, 2.35rem) / 1.13 var(--display);
+  letter-spacing: -0.022em;
+}
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+.result {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 1.05rem;
+  gap: 12px;
+  color: var(--text);
+  text-decoration: none;
+  border: 1px solid #b5c7de;
+  border-radius: 13px;
+  box-shadow: 0 2px #c5d4e9;
+  overflow-wrap: anywhere;
+  --ease: cubic-bezier(0.2, 0.75, 0.2, 1);
+  transition:
+    translate 135ms var(--ease),
+    box-shadow 135ms var(--ease);
+}
+.result:is(:hover, :focus-visible) {
+  translate: 0 -1px;
+  box-shadow: 0 3px #c5d4e9;
+}
+.result:active {
+  translate: 0 1px;
+  transition-duration: 45ms;
+  box-shadow: 0 1px #c5d4e9;
+}
+.result[data-question] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  padding-block: 0.8rem;
+}
+.result .katex {
+  font-size: 1.02em;
+}
+.result .formula-suffix {
+  display: inline-block;
+  max-width: 100%;
+  white-space: nowrap;
+}
+.result > div {
+  min-width: 0;
+}
+.result > svg {
+  flex: none;
+  color: #315795;
+}
+.result small {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: #456093;
+  font-weight: 730;
+}
+.result h3 {
+  font:
+    660 1.05rem / 1.35 Inter,
+    sans-serif;
+  letter-spacing: -0.02em;
+}
+.result[data-question] h3 {
+  font-size: 1rem;
+  font-weight: 620;
+  line-height: 1.45;
+}
+@media (prefers-reduced-motion: reduce) {
+  .result:is(:hover, :active, :focus-visible) {
+    translate: none;
+  }
+}
+@media (max-width: 690px) {
+  .result-group > header {
+    align-items: start;
+  }
+  .result-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .result {
+    padding: 1rem;
+  }
+}

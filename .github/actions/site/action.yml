@@ -1,0 +1,24 @@
+name: Atlas para testes
+description: Prepara os Workers compilados e recupera as ilustrações nas fontes oficiais.
+inputs:
+  installation:
+    description: Pacotes Bun necessários para testes ou publicação.
+    default: tests
+runs:
+  using: composite
+  steps:
+    - uses: ./.github/actions/bun
+    - uses: actions/download-artifact@v8.0.2
+      with:
+        name: workers-${{ github.sha }}
+        path: services
+    - if: inputs.installation == 'tests'
+      shell: bash
+      run: make install-bun
+    - if: inputs.installation == 'release'
+      shell: bash
+      run: |
+        bun run --bun bun install --cwd services/frontend --frozen-lockfile
+        bun run --bun bun install --cwd scripts --frozen-lockfile
+    - shell: bash
+      run: make art-frontend

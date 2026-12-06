@@ -1,0 +1,57 @@
+.rich {
+  color: #263959;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.rich > * + * {
+  margin-top: 1em;
+}
+.rich p + p {
+  margin-top: 0.85em;
+}
+.rich img {
+  display: block;
+  margin-inline: auto;
+  object-fit: contain;
+}
+.rich figure {
+  padding: 12px;
+  border-radius: 9px;
+  background: #f8fbff;
+}
+.rich figcaption,
+.rich caption {
+  padding: 8px;
+  color: #435779;
+  font-size: 0.9em;
+}
+.rich aside,
+.rich blockquote {
+  padding: 15px 20px;
+  background: #eef4ff;
+  border-left: 4px solid #607ed2;
+}
+.rich .katex-display,
+.rich-table,
+.rich pre {
+  overflow: auto;
+}
+.rich table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.95em;
+}
+.rich th,
+.rich td {
+  text-align: left;
+  border: 1px solid #b4c6de;
+  padding: 0.55em 0.8em;
+}
+.rich th {
+  background: #e3eeff;
+}
+.rich th p,
+.rich td p,
+.rich li p:only-child {
+  margin: 0;
+}

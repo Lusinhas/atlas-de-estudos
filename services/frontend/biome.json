@@ -1,0 +1,52 @@
+{
+  "files": {
+    "includes": [
+      "**",
+      "!**/target",
+      "!**/build",
+      "!**/dist",
+      "!**/.atlas",
+      "!**/test-results",
+      "!**/playwright-report",
+      "!**/wrangler.task.*.json"
+    ]
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 88
+  },
+  "linter": {
+    "enabled": true
+  },
+  "assist": {
+    "actions": {
+      "source": {
+        "organizeImports": "on"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["{src,suites}/**/*.ts", "{src,suites}/**/*.tsx"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["../**"],
+                    "message": "Use ~/ para módulos fora do diretório atual."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

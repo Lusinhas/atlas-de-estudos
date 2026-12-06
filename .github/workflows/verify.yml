@@ -1,36 +1,260 @@
-name: Verificar Atlas
+name: Atlas
 
 on:
   pull_request:
-  push:
-    branches: [master]
+  workflow_call:
 
 permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: atlas-checks-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  verify:
+  checks:
+    name: Código e dependências
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 20
     env:
-      WRANGLER_SEND_METRICS: "false"
+      CARGO_DENY_VERSION: '0.22.3'
+      CARGO_DENY_SHA256: f035cdae94653ba549241b4ef9e442b35649e9f7f5c1ee462381571763a9ff8c
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: ./.github/actions/bun
+      - uses: ./.github/actions/rust
+      - run: make install-bun
+      - name: Reaproveitar o arquivo oficial do cargo-deny
+        uses: actions/cache@v6.1.0
         with:
-          node-version: "24"
-          package-manager-cache: false
-      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+          path: ${{ runner.temp }}/cargo-deny.tgz
+          key: cargo-deny-${{ runner.os }}-${{ runner.arch }}-${{ env.CARGO_DENY_VERSION }}-${{ env.CARGO_DENY_SHA256 }}
+      - name: Instalar verificadores com SHA-256 fixado
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -fsSL --retry 3 -o audit.tgz \
+            https://github.com/rustsec/rustsec/releases/download/cargo-audit/v0.23.0/cargo-audit-x86_64-unknown-linux-gnu-v0.23.0.tgz
+          echo 'b77993532b253fcbf550996d7716465ec3d734d4e74e7f87bfb65a19add0fb59  audit.tgz' | sha256sum -c
+          tar -xzOf audit.tgz --wildcards '*/cargo-audit' > atlas-bin/cargo-audit
+          curl -fsSL --retry 3 -o actionlint.tgz \
+            https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz
+          echo '8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8  actionlint.tgz' | sha256sum -c
+          tar -xzOf actionlint.tgz actionlint > atlas-bin/actionlint
+          if [[ ! -f cargo-deny.tgz ]]; then
+            asset="cargo-deny-$CARGO_DENY_VERSION-x86_64-unknown-linux-musl.tar.gz"
+            curl -fsSL --retry 3 -o cargo-deny.tgz \
+              "https://github.com/EmbarkStudios/cargo-deny/releases/download/$CARGO_DENY_VERSION/$asset"
+          fi
+          printf '%s  cargo-deny.tgz\n' "$CARGO_DENY_SHA256" | sha256sum -c
+          tar -xzOf cargo-deny.tgz --wildcards '*/cargo-deny' > atlas-bin/cargo-deny
+          chmod +x atlas-bin/{cargo-audit,cargo-deny,actionlint}
+      - run: make check-workflows check audit
+      - name: Comparar com as revisões históricas
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIT_CONFIG_COUNT: '1'
+          GIT_CONFIG_KEY_0: credential.helper
+          GIT_CONFIG_VALUE_0: '!gh auth git-credential'
+        run: make check-origin
+
+  native:
+    name: Compilação dos testes da API
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      CARGO_PROFILE_TEST_DEBUG: line-tables-only
+    steps:
+      - uses: actions/checkout@v7.0.1
         with:
-          bun-version-file: package.json
-      - run: bun run install:all
-      - run: bun run audit:high
-      - run: bun run check
-      - run: bunx --no-install playwright install --with-deps --only-shell chromium
-      - run: bun run test:e2e
+          persist-credentials: false
+      - uses: ./.github/actions/rust
+      - uses: ./.github/actions/nextest
+      - name: Compilar e arquivar as suítes nativas
+        working-directory: services/backend
+        run: cargo nextest archive --locked --archive-file "$RUNNER_TEMP/api.tar.zst"
+      - name: Executar os testes de documentação
+        working-directory: services/backend
+        run: cargo test --locked --doc
+      - uses: actions/upload-artifact@v7.0.2
+        with:
+          name: api-tests-${{ github.sha }}
+          path: ${{ runner.temp }}/api.tar.zst
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: true
+
+  workers:
+    name: Compilação dos Workers
+    outputs:
+      devices: ${{ steps.devices.outputs.projects }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/bun
+        with:
+          populate-cache: 'true'
+      - uses: ./.github/actions/rust
+      - uses: actions/cache@v6.1.0
+        with:
+          path: ${{ runner.temp }}/worker-tools
+          key: cli-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('services/backend/rust-toolchain.toml') }}-${{ hashFiles('Makefile') }}
+          restore-keys: |
+            cli-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('services/backend/rust-toolchain.toml') }}-
+      - name: Preparar o compilador dos Workers
+        env:
+          CARGO_INSTALL_ROOT: ${{ runner.temp }}/worker-tools
+          CARGO_PROFILE_DEV_DEBUG: '0'
+        run: |
+          make install-worker
+          echo "$CARGO_INSTALL_ROOT/bin" >> "$GITHUB_PATH"
+      - name: Reaproveitar apenas as fontes OFL
+        uses: actions/cache@v6.1.0
+        with:
+          path: services/frontend/.atlas/fonts
+          key: atlas-fonts-${{ hashFiles('services/frontend/scripts/assets/catalog/fonts.ts') }}
+          restore-keys: atlas-fonts-
+      - name: Reaproveitar as fontes dos avisos de terceiros
+        uses: actions/cache@v6.1.0
+        with:
+          path: services/frontend/.atlas/notices
+          key: atlas-notices-${{ hashFiles('services/frontend/bun.lock', 'services/frontend/scripts/notices/**', 'services/frontend/scripts/assets/swagger/**', 'services/frontend/scripts/assets/output/swagger.ts') }}
+          restore-keys: atlas-notices-
+      - name: Ler os dispositivos configurados no Playwright
+        id: devices
+        working-directory: tests
+        run: |
+          bun -e 'import config from "./playwright.config";
+            console.log("projects=" + JSON.stringify(config.projects.map(p => p.name)))' >> "$GITHUB_OUTPUT"
+      - run: make -j2 build
+        env:
+          ATLAS_FONT_CACHE: .atlas/fonts
+          ATLAS_BUILD_WITHOUT_ART: "1"
+      - uses: actions/upload-artifact@v7.0.2
+        with:
+          name: workers-${{ github.sha }}
+          path: |
+            services/backend/build/
+            services/frontend/build/index.js
+            services/frontend/dist/
+            !services/frontend/dist/art/**
+          include-hidden-files: true
+          compression-level: 1
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: true
+
+  integration:
+    name: Contratos da API e testes Bun
+    needs: [native, workers]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/site
+      - uses: ./.github/actions/nextest
+      - uses: actions/download-artifact@v8.0.2
+        with:
+          name: api-tests-${{ github.sha }}
+          path: ${{ runner.temp }}
+      - name: Executar os testes compilados contra os Workers
+        working-directory: services/backend
+        env:
+          CARGO_NET_OFFLINE: 'true'
+        run: |
+          cargo-nextest nextest run --archive-file "$RUNNER_TEMP/api.tar.zst" \
+            --workspace-remap "$PWD"
+      - name: Testar o frontend e os comandos de publicação
+        run: make test-frontend test-operations
+      - name: Recuperar um acervo em outro banco e bucket
+        run: make PREBUILT=1 test-recovery
+
+  browser-tools:
+    name: Preparação do Chromium
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/bun
+      - run: bun run --bun bun install --cwd tests --frozen-lockfile
+      - uses: ./.github/actions/chromium
+        with:
+          populate-cache: 'true'
+
+  browser:
+    name: Navegador no ${{ matrix.device }} · parte ${{ matrix.shard }}/4
+    needs: [workers, browser-tools]
+    if: ${{ !cancelled() && needs.workers.result == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        device: ${{ fromJSON(needs.workers.outputs.devices) }}
+        shard: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/site
+      - uses: ./.github/actions/chromium
+      - name: Executar a suíte deste dispositivo
+        id: suite
+        env:
+          DEVICE: ${{ matrix.device }}
+          SHARD: ${{ matrix.shard }}
+        working-directory: tests
+        run: |
+          bun run browser --project="$DEVICE" --list --reporter=json \
+            | bun suites/platform/partition/index.ts "$SHARD" 4 > "$RUNNER_TEMP/suite.txt"
+          bun run browser --project="$DEVICE" --test-list="$RUNNER_TEMP/suite.txt" --reporter=list
+      - name: Guardar as imagens de falhas do navegador
+        if: failure() && steps.suite.outcome == 'failure'
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: navegador-${{ matrix.device }}-${{ matrix.shard }}-${{ github.run_attempt }}
+          path: tests/test-results/**/*.png
+          if-no-files-found: ignore
+          retention-days: 7
+
+  packages:
+    name: Pacotes de produção
+    needs: [checks, integration, browser]
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Confirmar todas as verificações
+        env:
+          CHECKS: ${{ needs.checks.result }}
+          INTEGRATION: ${{ needs.integration.result }}
+          BROWSER: ${{ needs.browser.result }}
+        run: |
+          test "$CHECKS" = success
+          test "$INTEGRATION" = success
+          test "$BROWSER" = success
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/site
+        with:
+          installation: release
+      - name: Empacotar os dois Workers com Wrangler
+        env:
+          ATLAS_FRONTEND_WORKER: atlas-plan-frontend
+          ATLAS_BACKEND_WORKER: atlas-plan-backend
+          ATLAS_D1_ID: 41000000-0000-4000-8000-000000000001
+          ATLAS_R2_BUCKET: atlas-plan-media
+          WEB_DOMAIN: https://atlas.example.org
+          STUDENT_EMAIL_FROM: confirmacao@atlas.example.org
+        run: make PREBUILT=1 plan

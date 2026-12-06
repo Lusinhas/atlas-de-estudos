@@ -1,0 +1,21 @@
+.pr-draft {
+  margin-top: var(--pr-gap);
+  display: grid;
+  gap: 16px;
+}
+.pr-draft > .pr-card {
+  display: grid;
+  gap: 16px;
+  padding: clamp(16px, 1.85vw, 26px) clamp(16px, 1.85vw, 26px) 15.2px;
+}
+.pr-draft button {
+  justify-self: start;
+}
+.pr-draft [role="status"]:empty {
+  display: none;
+}
+.practice .pr-draft label {
+  color: #19275a;
+  font-weight: 720;
+  font-size: 14.24px;
+}

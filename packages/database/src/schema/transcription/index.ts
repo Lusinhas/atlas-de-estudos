@@ -1,1 +1,0 @@
-export { verified } from "./status";

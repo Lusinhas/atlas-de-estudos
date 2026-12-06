@@ -1,0 +1,98 @@
+.api-docs .swagger-ui {
+  color: var(--ink);
+}
+.api-docs .swagger-ui .wrapper {
+  max-width: none;
+  padding-inline: 0;
+}
+.api-docs .swagger-ui .info {
+  margin: 0 0 1rem;
+  padding: clamp(12px, 2vw, 24px);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 2px #bacedf;
+}
+.api-docs .swagger-ui .info hgroup.main {
+  margin-block-end: 0.65rem;
+}
+.api-docs .swagger-ui .info hgroup.main > a {
+  display: none;
+}
+.api-docs .swagger-ui .info .title {
+  font: 800 clamp(1.6rem, 3vw, 2.2rem) / 1.15 var(--display);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.api-docs .swagger-ui .scheme-container {
+  margin-block-end: 0.6rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: none;
+}
+.api-docs .swagger-ui .operation-filter-input {
+  min-height: 44px;
+  margin: 0.55rem 0 1rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+}
+.api-docs .swagger-ui .opblock-tag {
+  min-height: 44px;
+  margin-bottom: 0.5rem;
+  padding-inline: 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #f9fbff;
+  color: var(--ink);
+  font: 750 1.35rem / 1.15 var(--display);
+}
+.api-docs .swagger-ui .opblock-tag:hover {
+  background: #e0eeff;
+}
+.api-docs .swagger-ui :is(button, input, select, a):focus-visible {
+  outline: 2px solid #274eb5;
+  outline-offset: 2px;
+}
+.api-docs .swagger-ui :is(.opblock-summary-path, .responses-table td) {
+  overflow-wrap: anywhere;
+}
+.api-docs .swagger-ui .responses-table {
+  width: 100%;
+  table-layout: fixed;
+}
+.api-docs .swagger-ui .response-col_description {
+  width: auto;
+}
+.api-docs .swagger-ui .response-col_status {
+  width: 4.25rem;
+}
+.api-docs .swagger-ui .response-col_links {
+  min-width: 0;
+  width: 6rem;
+  padding-inline-start: 0.5rem;
+}
+.api-docs .swagger-ui .response-col_description .model-example {
+  max-width: 100%;
+  overflow-x: auto;
+}
+@media (max-width: 680px) {
+  .api-docs .swagger-ui :is(.responses-inner, .table-container) {
+    padding-inline: 0.65rem;
+  }
+  .api-docs .swagger-ui .response-col_status {
+    width: 3.25rem;
+  }
+  .api-docs .swagger-ui .response-col_links {
+    width: 4rem;
+  }
+  .api-docs .swagger-ui .opblock-summary-control {
+    flex-wrap: wrap;
+  }
+  .api-docs .swagger-ui .opblock-summary-description {
+    flex-basis: 100%;
+    padding-inline: 0.25rem;
+  }
+}

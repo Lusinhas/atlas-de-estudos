@@ -1,0 +1,102 @@
+.pr-context {
+  --pr-inset: clamp(13.6px, 2.2vw, 20.8px);
+  margin: clamp(13.12px, 1.6vw, 18.56px) 0 clamp(13.12px, 1.1vw, 15.84px);
+  border: 1px solid #b8cbe4;
+  border-radius: 10px;
+  overflow: clip;
+  box-shadow: 0 2px 0 var(--pr-shadow);
+  background: white;
+  font-size: 16.64px;
+}
+.practice .pr-context summary {
+  display: flex;
+  align-items: center;
+  gap: 10.4px;
+  min-height: 54px;
+  padding: 11.68px var(--pr-inset);
+  background: #ecf3fc;
+  color: #29476a;
+}
+.practice .pr-context summary::after {
+  content: none;
+}
+.pr-context summary h3 {
+  flex: 1;
+}
+.pr-context summary :is(h3, span),
+.pr-context .pr-document :is(h3, h4) {
+  margin: 0;
+}
+.pr-context summary h3,
+.pr-context .pr-document :is(h3, h4) {
+  color: #213e61;
+  font:
+    675 1.08em / 1.4 Inter,
+    sans-serif;
+  letter-spacing: -0.014em;
+}
+.pr-context-toggle {
+  display: grid;
+  font:
+    620 13.44px / 1.4 Inter,
+    sans-serif;
+}
+.pr-context-toggle span {
+  grid-area: 1 / 1;
+}
+.pr-context-arrow {
+  display: grid;
+  place-items: center;
+  width: 1em;
+  height: 1em;
+  flex: none;
+}
+
+.pr-context:not([open]) .pr-context-toggle span:last-child,
+.pr-context[open] .pr-context-toggle span:first-child {
+  visibility: hidden;
+}
+.pr-context[open] summary svg {
+  transform: rotate(180deg);
+}
+.pr-document {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  overflow-wrap: anywhere;
+  gap: 0.72em;
+  padding: 13.6px var(--pr-inset);
+  border-top: 1px solid #d5e2f1;
+}
+.pr-document .rich,
+.pr-document blockquote,
+.pr-document p {
+  margin: 0;
+  max-width: none;
+  font: inherit;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  color: inherit;
+}
+.pr-document > blockquote {
+  padding: 0;
+  border: none;
+}
+.pr-citations {
+  background: white;
+  margin: 0 calc(0px - var(--pr-inset)) -13.6px;
+  padding: 8.8px var(--pr-inset);
+  border-top: 1px solid #d5e2f1;
+  color: #47577a;
+  font-size: 0.85em;
+  font-weight: 460;
+}
+.pr-citations p {
+  line-height: 1.5;
+}
+.pr-citations a {
+  color: #152d90;
+  text-underline-offset: auto;
+}
+.pr-document > blockquote > p + p {
+  margin-top: 0.7em;
+}

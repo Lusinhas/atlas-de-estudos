@@ -1,0 +1,83 @@
+.nb-reading {
+  min-height: 100svh;
+  color: #203653;
+  font:
+    1rem / 1.55 system-ui,
+    sans-serif;
+}
+.nb-readerbar {
+  color: #fff;
+  background: #233b7d;
+}
+.nb-readerbar > div,
+.nb-reader {
+  width: min(48rem, calc(100% - 2rem));
+  margin-inline: auto;
+}
+.nb-readerbar > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1rem;
+}
+.nb-readerbar a {
+  color: inherit;
+  text-underline-offset: auto;
+}
+.nb-reader {
+  display: grid;
+  gap: 1rem;
+  padding-block: 1.25rem;
+}
+.nb-paper {
+  padding: clamp(1rem, 3vw, 1.6rem);
+  margin: 0 0 1rem;
+  border: 1px solid #bdcce1;
+  border-radius: 12px;
+  box-shadow: 0 2px #c5d4e9;
+  background: white;
+  overflow-wrap: anywhere;
+}
+.nb-reader :is(h1, h2, h3, h4) {
+  font-family: inherit;
+  font-weight: 700;
+  line-height: 1.23;
+  color: #203b62;
+  letter-spacing: normal;
+}
+.nb-reader h1 {
+  margin: 0.67em 0;
+  font-size: clamp(1.65rem, 4vw, 2.3rem);
+}
+.nb-reader h2 {
+  margin: 0.83em 0;
+  font-size: 1.5rem;
+}
+.nb-reader h3 {
+  margin: 1em 0;
+  font-size: 1.17rem;
+}
+.nb-reader p,
+.nb-reader .rich p,
+.nb-reader .rich p + p {
+  margin: 1em 0;
+  line-height: inherit;
+}
+.nb-reader > .nb-paper {
+  margin-block: 0;
+}
+.nb-paper > :first-child,
+.nb-reader .rich > :first-child {
+  margin-block-start: 0;
+}
+.nb-paper > :last-child,
+.nb-reader .rich > :last-child {
+  margin-block-end: 0;
+}
+.nb-reader summary {
+  padding: 0.6rem 0;
+  cursor: pointer;
+  color: #2d4c83;
+  font-weight: 690;
+}

@@ -1,0 +1,36 @@
+name: Bun
+description: Instala o Bun e reaproveita os pacotes dos três lockfiles do Atlas.
+inputs:
+  populate-cache:
+    description: Instalar as dependências e publicar um cache completo nesta revisão.
+    default: 'false'
+runs:
+  using: composite
+  steps:
+    - id: runtime
+      uses: oven-sh/setup-bun@v2.2.0
+      with:
+        bun-version: '1.4.5'
+    - shell: bash
+      run: |
+        mkdir -p "$RUNNER_TEMP/atlas-bin"
+        ln -s /usr/bin/false "$RUNNER_TEMP/atlas-bin/node"
+        echo "$RUNNER_TEMP/atlas-bin" >> "$GITHUB_PATH"
+        echo "BUN_INSTALL_CACHE_DIR=$RUNNER_TEMP/atlas-bun-packages" >> "$GITHUB_ENV"
+    - name: Recuperar os pacotes do Bun
+      id: packages
+      uses: actions/cache/restore@v6.1.0
+      with:
+        path: ${{ runner.temp }}/atlas-bun-packages
+        key: atlas-bun-${{ runner.os }}-${{ runner.arch }}-${{ steps.runtime.outputs.bun-version }}-${{ hashFiles('services/frontend/bun.lock', 'scripts/bun.lock', 'tests/bun.lock') }}
+        restore-keys: |
+          atlas-bun-${{ runner.os }}-${{ runner.arch }}-${{ steps.runtime.outputs.bun-version }}-
+    - if: inputs.populate-cache == 'true'
+      shell: bash
+      run: make install-bun
+    - name: Guardar os pacotes dos três lockfiles
+      if: inputs.populate-cache == 'true' && steps.packages.outputs.cache-hit != 'true'
+      uses: actions/cache/save@v6.1.0
+      with:
+        path: ${{ runner.temp }}/atlas-bun-packages
+        key: ${{ steps.packages.outputs.cache-primary-key }}

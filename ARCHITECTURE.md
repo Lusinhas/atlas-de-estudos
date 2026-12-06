@@ -1,0 +1,91 @@
+# Arquitetura do Atlas de Estudos
+
+O estudante entra em um único domínio. O Worker do frontend entrega HTML com os títulos, os textos e os links da página. O navegador hidrata a interface para registrar respostas, abrir o caderno e editar materiais. O frontend consulta o Worker Rust por um binding de serviço. Os clientes usam `/api/*` no domínio público do frontend.
+
+Nas listagens de aulas, busca, questões, provas e redações, o Worker entrega os resultados em HTML. O navegador hidrata a busca do cabeçalho e usa os formulários e links da página. As telas de leitura, resolução, edição e registro recebem o estado necessário para suas interações.
+
+```text
+Navegador ── HTTPS ── Frontend ── binding API ── Backend Rust / Axum
+    │                   │                              ├── DB   · Cloudflare D1
+    │                   └── assets, fontes e arte      └── MEDIA · Cloudflare R2
+    ├── IndexedDB · caderno e leituras
+    └── Service Worker · leitor sem rede
+```
+
+## Onde fazer uma mudança
+
+| Necessidade | Código responsável |
+| --- | --- |
+| Navegação, página inicial, busca ou painel editorial | [Frontend](services/frontend/src) |
+| Markdown, matemática ou componentes compartilhados | [Conteúdo rico](services/frontend/src/ui/content) e [componentes](services/frontend/src/ui/elements) |
+| Curso, leitura, exercícios e treino | [Cursos](services/frontend/src/features/study), [leitura](services/frontend/src/features/reading) e [treino](services/frontend/src/features/training) |
+| Provas, questões, correção e redação | [Provas](services/frontend/src/features/exams), [questões](services/frontend/src/features/questions), [simulados](services/frontend/src/features/simulations) e [redação](services/frontend/src/features/writing) |
+| Anotações, revisão, leituras sem rede e aparelhos | [Caderno](services/frontend/src/features/notebook), [leituras offline](services/frontend/src/features/offline) e [aparelhos](services/frontend/src/features/vault) |
+| Consultas públicas e validação das respostas de simulado | [Funcionalidades do backend](services/backend/src/features) |
+| Eventos do Worker e composição das rotas Axum | [Aplicação do backend](services/backend/src/application) |
+| HTTP, persistência e respostas de erro | [Transporte HTTP](services/backend/src/transport) e [infraestrutura do backend](services/backend/src/platform) |
+| Sessões editoriais, importação e sincronização | [Contas](services/backend/src/features/account), [editor](services/backend/src/features/editor), [arquivo](services/backend/src/features/archive) e [cofres](services/backend/src/features/vault) |
+| Desenvolvimento local e publicação dos Workers | [Comandos do Bun](scripts/src) |
+
+Cada serviço tem seu manifesto e lockfile. No frontend, `application/` compõe a aplicação no Worker e no navegador, `features/` reúne os fluxos de estudo `ui/` reúne os componentes compartilhados e `styles/` organiza as folhas de estilo por responsabilidade. No backend, `application/` combina as rotas de cada domínio e conecta o Worker aos eventos de requisição e manutenção agendada. `features/` concentra as regras do produto, `transport/` trata requisições e respostas HTTP, `platform/` concentra persistência e criptografia e `migrations/` evolui o esquema persistido.
+
+## Organização dos testes de sistema
+
+A raiz de `tests/` reúne os manifestos e as configurações do Bun, Biome, TypeScript e Playwright. As suítes de funcionalidades e de infraestrutura ficam em `tests/suites/`.
+
+O comando `make check-tree` verifica que `suites/` é o único subdiretório versionado de `tests/`.
+
+| Para trabalhar em… | Abra |
+| --- | --- |
+| Navegação, caderno, prática e estudo do ponto de vista do estudante | [Jornadas por funcionalidade](tests/suites/features/) |
+| Servidores locais, dados temporários, publicação e regras de estrutura | [Infraestrutura de testes](tests/suites/platform/) |
+
+O limite é de três diretórios abaixo de `src/` nos serviços e de `tests/suites/` na suíte de sistema. A verificação de estrutura confere esse limite.
+
+Os testes próprios de cada serviço continuam junto ao respectivo código. A suíte Rust do backend cobre os contratos HTTP, inclusive quando usa a infraestrutura local de Workers.
+
+## Persistência e consultas
+
+O D1 guarda o acervo, as relações entre cursos, provas e questões, as contas editoriais e os registros cifrados de sincronização. O R2 guarda os arquivos de mídia. As migrações preservam as tabelas e os identificadores do acervo existente. Os testes de integração semeiam um banco temporário.
+
+A consulta de um curso combina os módulos, os vínculos editoriais e a ordem de estudo. Projeta os campos dos cartões e carrega o texto integral no detalhe da aula. Os sete grupos de filtros do banco consultam uma única seleção de questões verificadas. Os gatilhos atualizam os índices de busca quando mudam os campos pesquisáveis.
+
+O navegador usa IndexedDB para o caderno e a leitura offline. Um Service Worker com escopo restrito ao caminho do leitor offline prepara os recursos que a leitura precisa acessar sem conexão. O build com Bun distribui o JavaScript por seção. O HTML antecipa módulos via `modulepreload`, e arquivos com hash no nome podem usar cache imutável.
+
+O identificador do estudante separa os cadernos no IndexedDB. O login e a saída avisam as abas por BroadcastChannel e gravam uma revisão aleatória no localStorage da origem. Ao restaurar uma página pública pelo histórico, o navegador compara essa revisão para decidir se precisa carregar o perfil atual. As páginas privadas sempre consultam a sessão de novo.
+
+## Documentação HTTP e controle de acesso
+
+O build da API gera a especificação com Utoipa e a incorpora ao Worker como conteúdo estático. O Swagger UI é servido pelo frontend em `/api/docs` e lê `/api/openapi.json` da mesma origem. A lista de operações de integração determina quais esquemas podem aparecer nessa resposta. O controle de acesso ao acervo se aplica também aos pedidos diretos ao backend.
+
+O D1 guarda a política da instalação, os hashes de senha e os hashes dos tokens de sessão. O frontend renderiza o Início público e consulta a sessão antes de servir uma rota protegida. O backend aplica a política também às leituras diretas de dados e mídia. O cookie de estudante é HttpOnly. Ao concluir a segunda etapa, o backend troca a credencial pendente por uma sessão completa. O D1 mantém a escolha de persistência feita no login. Somente uma sessão completa com **Lembrar de mim** recebe um cookie com `Max-Age` de oito horas. A credencial pendente tem cinco minutos de validade no servidor e usa um cookie de sessão. O painel consulta os cargos da mesma sessão. O cadastro, o envio de confirmações e o segundo fator de cada conta têm controles próprios.
+
+O nome de usuário opcional fica na tabela de estudantes com índice único e comparação sem distinção de caixa. A API devolve esse campo na própria sessão completa. O comando de edição obtém a conta pela sessão, verifica a origem da requisição e revalida a elegibilidade no D1 no mesmo comando que grava a alteração.
+
+O Worker Rust verifica passkeys com a crate `passkey-auth`. O D1 controla os cinco minutos de validade de cada desafio com seu próprio relógio e vincula o uso à conta, finalidade e origem. A assinatura é verificada com a chave pública COSE já armazenada. Uma asserção válida atualiza o contador e os indicadores de backup no mesmo registro, inclusive para credenciais cadastradas antes da migração. O navegador usa a API WebAuthn para conversar com o autenticador.
+
+A recuperação envia um link pelo binding de e-mail da Cloudflare. O token chega ao navegador no fragmento e o cliente o envia no corpo do pedido de troca. O D1 guarda o hash do token, a conta e a expiração. Ao abrir o link, o navegador consulta qual fator a conta exige. O backend verifica novamente os fatores atuais no momento da troca. Um TOTP cadastrado tem prioridade. Com apenas passkey, o navegador responde a um desafio WebAuthn vinculado ao link, à conta e à origem. O D1 invalida links anteriores quando um fator é cadastrado ou removido. A atualização da senha invalida os links pendentes, as sessões e os desafios de autenticação numa única transação.
+
+- [Mapa das contas de estudantes](docs/agents/students.md)
+
+## Fronteiras de acesso
+
+A API editorial verifica as sessões e a expiração no backend. A entrada e a saída por sessões editoriais legadas registram o evento na mesma transação D1 que cria ou revoga a sessão. A leitura do histórico exige permissão administrativa e a listagem e a busca omitem identificadores de sessão. As listas editoriais paginam os registros antes de buscar as informações de curso, unidade, prova e instituição dos itens retornados. O servidor armazena o hash da senha e verifica a origem e o token CSRF nas gravações do navegador. Na troca de senha, o mesmo lote D1 revalida a sessão que iniciou a operação, registra a ação na auditoria, atualiza o hash e substitui as sessões. Os registros sujeitos a edição concorrente usam revisões para detectar alterações.
+
+A chave AES-GCM e a credencial de acesso ao cofre são derivadas no navegador a partir da frase de sincronização. O serviço persiste os registros cifrados e controla o acesso por cofre e aparelho. A interface oferece ao titular uma ação explícita para revelar a frase.
+
+A configuração de publicação fica em `scripts/src/release/`. O Worker do frontend recebe o tráfego público e usa o binding `API` para chegar ao backend. Use o runtime local de Workers para desenvolver ou testar os dois serviços.
+
+- [Comandos e permissões de publicação e recuperação](docs/guides/operations.md)
+- [Verificação dos Workers locais](docs/guides/verification.md)
+
+## Referências de implementação
+
+| Referência | Decisão relacionada |
+| --- | --- |
+| [Axum, mantido pelo projeto Tokio](https://github.com/tokio-rs/axum) | Rotas por domínio e estado da aplicação nas fronteiras HTTP. |
+| [Workers Rust SDK da Cloudflare](https://github.com/cloudflare/workers-rs) | Execução da API em WebAssembly e acesso aos bindings D1 e R2. |
+| [Cloudflare Service Bindings](https://developers.cloudflare.com/workers/runtime-apis/bindings/service-bindings/) | Comunicação interna entre o frontend e o backend. |
+| [Índices no D1](https://developers.cloudflare.com/d1/best-practices/use-indexes/) e [índices parciais no SQLite](https://www.sqlite.org/partialindex.html) | Índices restritos a publicações verificadas e inspeção das consultas com `EXPLAIN QUERY PLAN`. |
+| [React DOM Server](https://react.dev/reference/react-dom/server) | HTML inicial com conteúdo antes da hidratação. |
+| [web.dev sobre movimento reduzido](https://web.dev/articles/prefers-reduced-motion) | Respeito à preferência de movimento do sistema. |

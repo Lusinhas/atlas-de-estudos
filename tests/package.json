@@ -1,0 +1,16 @@
+{
+  "name": "@atlas/verification",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.4.5",
+  "scripts": {
+    "browser": "bun ./node_modules/@playwright/test/cli.js test",
+    "chromium": "bun ./node_modules/@playwright/test/cli.js install chromium"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@playwright/test": "1.65.2",
+    "@types/bun": "1.4.5",
+    "typescript": "7.0.2"
+  }
+}

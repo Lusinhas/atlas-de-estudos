@@ -1,0 +1,70 @@
+import { request } from "~/features/editor/session";
+import { convert, unpack } from "./archive";
+
+export class ImportBatch {
+  private volumes: File[] = [];
+  private cursor = 0;
+
+  get completed() {
+    return this.cursor;
+  }
+
+  get total() {
+    return this.volumes.length;
+  }
+
+  async prepare(files: File[]) {
+    const volumes: File[] = [];
+
+    for (const file of files) {
+      if (file.size > 24 * 1024 * 1024) {
+        throw new Error("O volume excede o limite de 24 MiB.");
+      }
+
+      if (!file.name.toLowerCase().endsWith(".zip")) {
+        volumes.push(file);
+        continue;
+      }
+
+      const members = unpack(new Uint8Array(await file.arrayBuffer()));
+
+      if (members.has("manifest.json")) {
+        const bytes = convert(members);
+
+        volumes.push(
+          new File([new Uint8Array(bytes)], file.name.replace(/\.zip$/i, ".tar.gz")),
+        );
+      } else {
+        for (const [name, bytes] of members) {
+          if (!/\.(?:tar\.gz|tgz)$/i.test(name)) {
+            throw new Error("O ZIP precisa conter volumes TAR.GZ ou manifest.json.");
+          }
+
+          volumes.push(new File([new Uint8Array(bytes)], name));
+        }
+      }
+    }
+
+    if (!volumes.length) {
+      throw new Error("Nenhum volume disponível para importação.");
+    }
+
+    this.volumes = volumes;
+    this.cursor = 0;
+  }
+
+  async resume(write: (file: File) => Promise<void>, progress: () => void) {
+    while (this.cursor < this.total) {
+      await write(this.volumes[this.cursor]);
+      this.cursor++;
+      progress();
+    }
+  }
+}
+
+export async function sendVolume(file: File, token: string) {
+  const form = new FormData();
+
+  form.set("file", file);
+  await request("import", "POST", token, form);
+}

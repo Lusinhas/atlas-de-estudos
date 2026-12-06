@@ -1,0 +1,138 @@
+.pr-writing-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 2.4px 6.4px;
+  margin: 0 0 16px;
+  gap: 12px;
+}
+.practice :is(.pr-draft, .pr-writing-title) h2 {
+  font:
+    720 clamp(22.4px, 2.25vw, 32px) / 1.2 Inter,
+    sans-serif;
+  letter-spacing: -0.04em;
+  margin: 0;
+}
+.practice .pr-writing-prompt > .pr-button {
+  padding-block: 9.92px;
+  border-color: #9fb5d5;
+  box-shadow: 0 3px #a7bbda;
+  font-weight: 670;
+}
+.practice .pr-writing-title .pr-button,
+.practice .pr-exam-note .pr-button {
+  min-height: 40px;
+  border-color: #9fb5d3;
+  border-radius: 9px;
+  padding: 7.2px 12.8px;
+  gap: 7.2px;
+  font-size: 14.4px;
+  line-height: 1.3;
+  color: #2e507e;
+  box-shadow: 0 2px 0 #9fb6d6;
+}
+.pr-source,
+.pr-activity {
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+.pr-source {
+  border-color: #bbcbe1;
+}
+.pr-card.pr-source + .pr-activity,
+.pr-card.pr-source + .pr-source,
+.pr-card.pr-activity + .pr-source {
+  margin-top: 0;
+}
+.pr-source > h3 {
+  background: white;
+  padding: 11.52px 16px;
+  margin: 0;
+  border-bottom: 1px solid #d5e0ed;
+  font:
+    680 16.48px / 1.35 Inter,
+    sans-serif;
+  letter-spacing: -0.02em;
+  color: #294766;
+}
+.pr-source .pr-reading {
+  background: #f8fafd;
+}
+.pr-source .pr-reading > figure {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.pr-source :is(.pr-reading > .rich, figure > .rich:has(> p), .pr-support) {
+  padding: 12px 16px;
+}
+.pr-source .pr-reading blockquote {
+  padding: 12px 16px;
+  background: transparent;
+  color: #19275a;
+}
+.pr-source .pr-reading blockquote:has(+ blockquote) {
+  padding-bottom: 0;
+}
+.pr-source .pr-reading blockquote + blockquote {
+  padding-top: 0.45em;
+}
+.pr-source .pr-support p {
+  margin: 0;
+  line-height: 1.6;
+}
+.pr-source figure > .rich > p + p {
+  margin-top: 0.48em;
+}
+.pr-source :is(.pr-reading > .rich, figure > .rich, blockquote .rich, .pr-support) p {
+  white-space: pre-wrap;
+  font-size: 16.32px;
+  line-height: 1.6;
+  text-indent: var(--pr-indent);
+}
+.pr-source figcaption {
+  border-top-color: #d6e1ef;
+  padding: 8.64px 16px;
+  color: #47577a;
+  font-weight: 500;
+  line-height: 1.45;
+}
+.pr-source figcaption a {
+  color: #152d90;
+  text-underline-offset: auto;
+}
+.pr-source .pr-reading figcaption .rich,
+.pr-source .pr-reading figcaption .rich p {
+  font: inherit;
+}
+.pr-source :is(figure > .rich:has(> p), .pr-support) {
+  background: #f8fafd;
+}
+.pr-source .pr-reading .rich figure {
+  display: grid;
+  justify-items: center;
+  padding: 12px 16px;
+  margin: 0;
+  border: 0;
+  box-shadow: none;
+  border-radius: 0;
+  background: #f8fafd;
+}
+.pr-source .pr-reading .rich figure img {
+  height: auto;
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+}
+
+.pr-shelf-notice {
+  display: flex;
+  align-items: center;
+  gap: 11.2px;
+  margin: 0;
+  border: 1px solid #a3b5d6;
+  border-radius: 12px;
+  padding: 18.4px;
+  background: #f8fbff;
+}

@@ -1,0 +1,120 @@
+use ureq::Agent;
+use ureq::http::Request;
+
+pub type Response = ureq::http::Response<ureq::Body>;
+
+pub struct Site {
+    pub settings: Settings,
+    agent: Agent,
+}
+
+#[derive(serde::Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct Settings {
+    pub web_origin: Option<String>,
+    pub origin: String,
+    pub editor: String,
+    pub password: String,
+    pub question: String,
+    pub student: Option<Student>,
+    pub reset: Option<Reset>,
+}
+
+#[derive(serde::Deserialize)]
+pub struct Student {
+    pub email: String,
+    pub admin: String,
+    pub publisher: String,
+    pub expired: String,
+    pub session: String,
+    pub verification: String,
+}
+
+#[derive(serde::Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct Reset {
+    pub active: String,
+    pub sibling: String,
+    pub expired: String,
+    pub totp_secret: String,
+}
+
+impl Site {
+    pub(super) fn from_frame(frame: &str) -> Self {
+        let settings: Settings =
+            serde_json::from_str(frame).expect("receive the fixture configuration");
+        let origin = url::Url::parse(&settings.origin).expect("valid fixture origin");
+
+        assert_eq!(origin.scheme(), "http");
+        assert_eq!(origin.host_str(), Some("127.0.0.1"));
+        let agent = Agent::config_builder()
+            .proxy(None)
+            .max_redirects(0)
+            .http_status_as_error(false)
+            .timeout_global(Some(std::time::Duration::from_secs(20)))
+            .build()
+            .into();
+
+        Self { settings, agent }
+    }
+
+    pub fn get(&self, path: &str, headers: &[(&str, &str)]) -> Response {
+        let request = Request::get(format!("{}{path}", self.settings.origin));
+
+        self.send(request, headers, ())
+    }
+
+    pub fn options(&self, path: &str) -> Response {
+        let request = Request::options(format!("{}{path}", self.settings.origin));
+
+        self.send(request, &[], ())
+    }
+
+    pub fn write(
+        &self,
+        method: &str,
+        path: &str,
+        headers: &[(&str, &str)],
+        value: impl serde::Serialize,
+    ) -> Response {
+        let mut request = Request::builder()
+            .method(method)
+            .uri(format!("{}{path}", self.settings.origin))
+            .header("content-type", "application/json");
+        if !headers
+            .iter()
+            .any(|(key, _)| key.eq_ignore_ascii_case("origin"))
+        {
+            request = request.header(
+                "origin",
+                self.settings
+                    .web_origin
+                    .as_ref()
+                    .unwrap_or(&self.settings.origin),
+            );
+        }
+
+        let body = serde_json::to_vec(&value).expect("serialize request body");
+
+        self.send(request, headers, body)
+    }
+
+    fn send(
+        &self,
+        mut request: ureq::http::request::Builder,
+        headers: &[(&str, &str)],
+        body: impl ureq::AsSendBody,
+    ) -> Response {
+        for &(name, value) in headers {
+            request = request.header(name, value);
+        }
+
+        let request = request.body(body).expect("valid HTTP request");
+        self.agent.run(request).expect("local HTTP transport")
+    }
+}
+
+pub fn json_body(mut response: Response) -> serde_json::Value {
+    let body = response.body_mut().read_to_vec().expect("read HTTP body");
+    serde_json::from_slice(&body).expect("valid JSON response")
+}

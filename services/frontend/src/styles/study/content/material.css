@@ -1,0 +1,204 @@
+.st-paper table,
+.st-pilot table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.st-paper th,
+.st-paper td {
+  padding: 9px;
+  border: 1px solid #c4d5eb;
+  text-align: left;
+}
+.st-paper :is(dt, dd) {
+  margin: 0;
+  padding: 4px 7px;
+}
+.st-paper dt {
+  font-weight: 700;
+}
+.st-paper :where(dl) > div {
+  padding: 6px;
+  border-bottom: 1px solid #d5e3f5;
+}
+.st-summary {
+  padding: 13px 17px;
+}
+.st-summary summary {
+  font-weight: 690;
+  color: #244884;
+}
+.st-summary a {
+  display: block;
+  margin: 8px 0;
+}
+.st-fold-arrow {
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 1em;
+  block-size: 1em;
+}
+.st-readingpanel {
+  --disclosure-duration: 320ms;
+  --disclosure-easing: ease-in-out;
+  background: #fbfcfe;
+  border-color: #c5d0de;
+  overflow: hidden;
+}
+.st-study .st-readingpanel > summary {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px;
+  color: #2a4265;
+  list-style: none;
+  transition: background-color 180ms;
+}
+.st-study .st-readingpanel > summary:hover {
+  background: #f2f6fc;
+}
+.st-readingpanel .st-book {
+  border: 0;
+  border-radius: 7px;
+  background: #eaf0f8;
+  color: #496389;
+}
+.st-readingpanel summary svg {
+  stroke-width: 1.65;
+}
+.st-readingpanel summary strong {
+  flex: 1;
+  font:
+    670 16px / 1.4 Inter,
+    sans-serif;
+}
+.st-readingpanel[open] summary > svg {
+  transform: rotate(180deg);
+}
+.st-reading-body {
+  padding: 14.4px;
+  border-top: 1px solid #dbe3ec;
+}
+.st-reading-body a {
+  display: block;
+  margin: 8px 0;
+}
+.st-reading-body:has(.st-bibliography) {
+  padding: 0 12px;
+}
+.st-bibliography {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.st-bibliography li {
+  padding: 12.5px 1.6px;
+}
+.st-bibliography li + li {
+  border-top: 1px solid #d2deed;
+}
+.st-bibliography li a,
+.st-bibliography li strong {
+  color: #2b4873;
+  font:
+    660 15.68px / 1.4 Inter,
+    sans-serif;
+  margin: 0;
+}
+.st-bibliography small {
+  display: block;
+  margin-top: 2.5px;
+}
+.st-bibliography p {
+  color: #435773;
+  background: #f4f7fb;
+  font:
+    450 15.36px / 1.6 Inter,
+    sans-serif;
+  padding: 8.2px 9px;
+  margin-top: 4.16px;
+}
+
+@media (max-width: 720px) {
+  .st-comparison {
+    --table-font: 0.92em;
+    --table-block: 9.12px;
+    --table-inline: 10.56px;
+  }
+}
+.rich > .st-comparison {
+  display: grid;
+  gap: 8.8px;
+  margin-top: 1.05em;
+}
+.st-comparison h4 {
+  letter-spacing: -0.018em;
+  margin: 0;
+  color: #29446b;
+  font:
+    680 1.12em / 1.38 Inter,
+    sans-serif;
+}
+.st-comparison .rich-table {
+  margin-top: 0.15em;
+  border: 1px solid #a6bad7;
+  border-radius: 13px;
+  background: white;
+  box-shadow: 0 2px #c5d4e9;
+}
+.st-comparison .rich-table table {
+  overflow-wrap: anywhere;
+  border-collapse: separate;
+  border-spacing: 0;
+  font:
+    420 var(--table-font, 1em) / 1.52 Inter,
+    sans-serif;
+}
+.st-comparison tbody th {
+  background: transparent;
+  font-weight: 590;
+  color: #304762;
+}
+.st-comparison .rich-table th,
+.st-comparison .rich-table td {
+  min-width: 9ch;
+  vertical-align: top;
+  padding: var(--table-block, 11.84px) var(--table-inline, 15.2px);
+  border: 0;
+  border-top: 1px solid #cbd8e9;
+}
+.st-comparison .rich-table :is(th, td) p {
+  font: inherit;
+  color: inherit;
+}
+.st-prose .rich .st-comparison > p,
+.st-worked-chapter .rich .st-comparison > p {
+  margin: 0;
+  max-width: 70ch;
+  color: #415776;
+}
+.st-comparison tbody tr:nth-child(even) {
+  background: #f6f9fe;
+}
+.st-comparison tbody tr:first-child > :is(th, td) {
+  border-top: 0;
+}
+.st-comparison .rich-table thead th {
+  border-top: 0;
+  border-bottom: 1px solid #aebfda;
+  background: #e6effd;
+  font:
+    680 0.94em / 1.48 Inter,
+    sans-serif;
+  color: #284268;
+}
+
+.st-comparison .rich-table :is(th, td):not(:first-child) {
+  border-inline-start: 1px solid #cbd8e9;
+}
+
+@media (max-width: 580px) {
+  .st-comparison table:has(thead th:nth-child(3)) {
+    min-width: min(480px, 126%);
+  }
+}

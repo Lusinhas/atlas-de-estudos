@@ -1,0 +1,129 @@
+.identity {
+  padding-block: 1.5rem 2rem;
+  max-width: 980px;
+}
+.identity-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+.identity-back:hover {
+  text-decoration: underline;
+}
+.identity-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  border: 2px solid #243875;
+  border-radius: 18px;
+  overflow: clip;
+  background: white;
+  box-shadow: 3px 6px #293e7b;
+}
+.identity-visual {
+  position: relative;
+  grid-column: 2;
+  grid-row: 1;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 400px;
+  border-inline-start: 2px solid #243875;
+  background-color: #91baff;
+  background-image: radial-gradient(#5b83c6 1px, transparent 1.2px);
+  background-size: 10px 10px;
+}
+.identity-visual::before {
+  content: "";
+  position: absolute;
+  width: 76%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff0bc;
+  box-shadow:
+    0 0 0 15px #cbe2ff,
+    0 0 0 17px #416bad;
+}
+.identity-visual img {
+  position: relative;
+  width: 83%;
+  max-height: 360px;
+  object-fit: contain;
+  filter: drop-shadow(3px 8px 0 #334a7845);
+}
+.identity-content {
+  min-width: 0;
+  grid-column: 1;
+  grid-row: 1;
+  align-self: center;
+  padding: clamp(32px, 4.8vw, 64px);
+}
+.identity-content h1 {
+  margin-bottom: 1.5rem;
+  font-size: clamp(2.35rem, 4.4vw, 3.65rem);
+  text-wrap: balance;
+}
+@media (max-width: 680px) {
+  main:has(> .identity) {
+    display: flex;
+    flex-direction: column;
+  }
+  .identity {
+    max-width: 480px;
+    margin-block: auto;
+  }
+  .identity:has(> .identity-back) {
+    flex: 1;
+    display: grid;
+    grid-template-rows: minmax(max-content, 1fr) auto minmax(0, 1fr);
+    margin-block: 0;
+    padding-block: 0.75rem;
+  }
+  .identity-back {
+    align-self: start;
+    justify-self: start;
+    min-height: 44px;
+    margin-bottom: 0.6rem;
+  }
+  .identity-card {
+    display: block;
+  }
+  .identity-content {
+    padding: clamp(19px, 5vw, 28px);
+  }
+  .identity-content h1 {
+    display: flex;
+    align-items: center;
+    min-height: 91px;
+    margin-bottom: 1.15rem;
+    padding-inline-end: 100px;
+    font-size: clamp(2.1rem, 8.4vw, 2.8rem);
+  }
+  .identity-visual {
+    position: absolute;
+    inset: 18px 18px auto auto;
+    width: 88px;
+    min-height: 88px;
+    border: 1px solid #45659b;
+    border-radius: 16px;
+    background-size: 6px 6px;
+  }
+  .identity-visual::before {
+    box-shadow:
+      0 0 0 3px #cbe2ff,
+      0 0 0 4px #416bad;
+  }
+  .identity-card[data-screen="entrar"] .identity-visual {
+    display: none;
+  }
+  .identity-card[data-screen="entrar"] h1 {
+    display: block;
+    min-height: 0;
+    margin-bottom: 1.4rem;
+    padding-inline-end: 0;
+  }
+}

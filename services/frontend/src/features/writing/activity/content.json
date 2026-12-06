@@ -1,0 +1,41 @@
+{
+  "title": "Convocação para uma reunião de moradores",
+  "description": "Atividade adaptada pelo Atlas, inspirada na proposta 1 da Unicamp 2023.",
+  "sections": [
+    {
+      "heading": "Orientação de escrita",
+      "paragraphs": [
+        "Imagine que você integra a associação de moradores de um bairro. Foi anunciada a abertura de um clube de tiro perto da escola. Na saída das aulas, famílias começaram a perguntar quem avaliará os efeitos dessa mudança e como poderão ser ouvidas. A associação reservou o salão comunitário para discutir o assunto.",
+        "Redija, em nome da associação, uma convocação que será divulgada no mural do bairro e no grupo de mensagens dos moradores. O texto deve dar às pessoas uma razão para comparecer e deixar claro o que poderão decidir na reunião."
+      ],
+      "prompts": [
+        "Apresente o motivo da reunião e explique por que a situação também interessa a quem não tem filhos na escola.",
+        "Defenda, com um argumento apoiado na coletânea, uma maneira de proteger a comunidade que vá além de ampliar a presença de armas.",
+        "Indique uma decisão que os moradores poderão tomar juntos. Informe data, horário e local fictícios para que a convocação possa ser atendida."
+      ],
+      "source": null
+    },
+    {
+      "heading": "Texto 1",
+      "paragraphs": [
+        "Uma política de prevenção da violência começa por conhecer o problema e quem ele afeta. A abordagem de saúde pública apresentada pela Organização Mundial da Saúde propõe identificar fatores de risco e de proteção, testar medidas e avaliar os resultados. Para uma comunidade, isso significa poder perguntar tanto o que preocupa os moradores quanto que evidência mostraria se uma decisão os protegeu."
+      ],
+      "prompts": [],
+      "source": {
+        "text": "Texto de apoio do Atlas, a partir da estratégia da Unidade de Prevenção da Violência da OMS, 2022–2026, p. 5.",
+        "url": "https://cdn.who.int/media/docs/default-source/documents/social-determinants-of-health/who_2022_plv_strategy_2022-2026_finalfile.pdf#page=5"
+      }
+    },
+    {
+      "heading": "Texto 2",
+      "paragraphs": [
+        "O Estatuto da Criança e do Adolescente atribui à família, à comunidade, à sociedade e ao poder público a responsabilidade de assegurar, com prioridade, os direitos das crianças e dos adolescentes. Entre esses direitos estão a vida, a saúde, a educação e a convivência comunitária. Essa responsabilidade oferece um motivo para reunir, na mesma conversa, estudantes, vizinhos, escola e poder público."
+      ],
+      "prompts": [],
+      "source": {
+        "text": "Texto de apoio do Atlas, com base no artigo 4º do Estatuto da Criança e do Adolescente, Lei nº 8.069/1990.",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm#art4"
+      }
+    }
+  ]
+}
