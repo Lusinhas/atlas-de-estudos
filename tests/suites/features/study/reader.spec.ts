@@ -50,6 +50,15 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
 }) => {
   await page.goto(routes.exemplos);
   const summary = page.getByText("Ver resolução e resposta", { exact: true });
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  const transition = await summary.evaluate((node) => {
+    const panel = node.closest("details");
+    if (!panel) throw new Error("O exemplo não tem painel de resolução.");
+    const css = getComputedStyle(panel, "::details-content");
+    return { duration: css.transitionDuration, easing: css.transitionTimingFunction };
+  });
+  expect(transition.duration).toMatch(/(?:^|, )0\.32s(?:,|$)/u);
+  expect(transition.easing.split(", ")[0]).toBe("ease-in-out");
   await summary.click();
   await expect(
     page.getByText("Multiplique pela escala.", { exact: true }),

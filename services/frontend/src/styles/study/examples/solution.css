@@ -1,4 +1,6 @@
 .st-examplebody .st-summary {
+  --disclosure-duration: 320ms;
+  --disclosure-easing: ease-in-out;
   border-top: 1px solid #cbd9e8;
   padding: 0;
   margin: 2.4px calc(-1 * var(--example-inset)) -20px;

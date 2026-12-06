@@ -46,7 +46,7 @@
 .st-banner {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(180px, 0.38fr);
-  min-height: 216px;
+  min-height: 205px;
   background: var(--banner);
   border: 2px solid var(--banner-edge);
   border-radius: 17px;
@@ -54,16 +54,16 @@
   overflow: hidden;
 }
 .st-banner > div {
-  padding: clamp(21px, 3.3vw, 48px);
+  padding: clamp(25px, 3.3vw, 48px);
   align-self: center;
 }
 .st-banner h1 {
-  font: 800 clamp(34px, 3.8vw, 56px) / 0.99 var(--incisa);
+  font: 800 clamp(32px, 3.8vw, 64px) / 0.99 var(--incisa);
   letter-spacing: -0.045em;
   color: #19275a;
 }
 .st-banner.st-large h1 {
-  font-size: clamp(44px, 5vw, 72px);
+  font-size: clamp(43.2px, 5vw, 80px);
 }
 .st-banner p {
   margin: 12.8px 0 0;
@@ -106,7 +106,7 @@
   margin-bottom: 14.4px;
 }
 .st-section > header h2 {
-  font: 730 clamp(26.4px, 2.55vw, 38px) / 1.13 var(--incisa);
+  font: 730 clamp(26.4px, 2.55vw, 37.6px) / 1.13 var(--incisa);
   letter-spacing: -0.022em;
 }
 .st-study summary {
@@ -128,9 +128,14 @@
 @media (max-width: 720px) {
   .wrap.page.st-study {
     width: calc(100% - 36px);
+  }
+}
+@media (max-width: 690px) {
+  .wrap.page.st-study {
     padding: 9.6px 0 16px;
   }
   .st-banner {
+    min-height: 0;
     grid-template-columns: 1fr;
   }
   .st-banner > div {
