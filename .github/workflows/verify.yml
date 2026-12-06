@@ -218,13 +218,16 @@ jobs:
           bun run browser --project="$DEVICE" --list --reporter=json \
             | bun suites/platform/partition/index.ts "$SHARD" 4 > "$RUNNER_TEMP/suite.txt"
           bun run browser --project="$DEVICE" --test-list="$RUNNER_TEMP/suite.txt" --reporter=list
-      - name: Guardar as imagens de falhas do navegador
+      - name: Guardar os diagnósticos de falhas do navegador
         if: failure() && steps.suite.outcome == 'failure'
         uses: actions/upload-artifact@v7.0.2
         with:
           name: navegador-${{ matrix.device }}-${{ matrix.shard }}-${{ github.run_attempt }}
-          path: tests/test-results/**/*.png
-          if-no-files-found: ignore
+          path: |
+            tests/test-results/**/trace.zip
+            tests/test-results/**/error-context.md
+            tests/test-results/**/*.png
+          if-no-files-found: warn
           retention-days: 7
 
   packages:
