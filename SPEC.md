@@ -75,6 +75,8 @@ Se a conexão cair depois da exclusão, repetir a confirmação conclui a descon
 
 ## Área editorial e transferência
 
+Uma questão admite uma resolução. Clientes editoriais podem enviá-la como `solution` ou como uma lista `solutions` com até um item. Ao reenviar o detalhe completo, editar apenas uma dessas representações atualiza a resolução. Se as duas edições forem incompatíveis, a API responde com HTTP 400 e conserva o registro anterior.
+
 O painel editorial reúne coleções, ferramentas e uma busca paginada de registros. Nas quatro coleções principais, a busca mostra os registros mais recentes primeiro e desempata pelo identificador. A listagem de aulas identifica o curso e a unidade. A de questões identifica a instituição, o ano e o enunciado. A administração também pode consultar o histórico paginado de alterações do acervo e de entradas e saídas da equipe. As coleções aceitam links de edição com o identificador no caminho ou no parâmetro histórico `id`. A área editorial exige uma sessão válida. Operações de escrita no navegador verificam origem e CSRF. Quando um registro usa revisão editorial, envie a revisão recebida no detalhe para atualizar o registro. Se outra edição já mudou a revisão, a API rejeita a alteração.
 
 A troca da senha editorial exige a senha atual e uma sessão ativa até a gravação. Quando a troca é concluída, a API encerra as sessões anteriores e devolve uma nova sessão.

@@ -23,6 +23,10 @@ pub fn children(
     ] {
         let Some(values) = values else { continue };
         let values = values.as_array().ok_or_else(Failure::input)?;
+        if name == "question_solutions" && values.len() > 1 {
+            return Err(Failure::input());
+        }
+
         let section = table(name)?;
         let id = &question["id"];
 

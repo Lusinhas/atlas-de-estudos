@@ -32,7 +32,7 @@ pub(super) fn prepare(
     }
 
     if section.name == "questions" {
-        batch.extend(super::children::replace(db, id, data)?);
+        batch.extend(super::children::replace(db, id, data, previous)?);
     }
 
     batch.push(review::bump(db, section.name, id)?);

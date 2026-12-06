@@ -1,6 +1,5 @@
 use axum::extract::{Path, Request, State};
 use axum::response::Response;
-use serde_json::Value;
 use worker::Env;
 
 use super::statements;
@@ -29,8 +28,7 @@ async fn save(env: Env, req: Request, target: Option<String>) -> Result<Response
     let admin = authorize(&db, &req, &env).await?;
     let section = read::resource(&req)?;
 
-    let mut data = json_body(req, 96 * 1024).await?;
-    normalize_solution(&mut data);
+    let data = json_body(req, 96 * 1024).await?;
 
     let (id, previous) = match target {
         Some(id) => {
@@ -60,15 +58,4 @@ async fn save(env: Env, req: Request, target: Option<String>) -> Result<Response
     db.commit(batch).await?;
 
     read::respond(&db, section, &id, status).await
-}
-
-fn normalize_solution(data: &mut Value) {
-    if let Some(solution) = data.get("solution") {
-        let solutions = match solution {
-            Value::Null => Vec::new(),
-            value => vec![value.clone()],
-        };
-
-        data["solutions"] = Value::Array(solutions);
-    }
 }

@@ -7,10 +7,16 @@ use crate::platform::store::Db;
 use crate::transport::request::field;
 use crate::transport::response::{Failure, Result};
 
-pub fn replace(db: &Db, id: &str, data: &Value) -> Result<Vec<D1PreparedStatement>> {
+pub fn replace(
+    db: &Db,
+    id: &str,
+    data: &Value,
+    previous: Option<&Value>,
+) -> Result<Vec<D1PreparedStatement>> {
     let mut changes = vec![];
-
-    if let Some(v) = data.get("choices") {
+    if let Some(v) = data.get("choices")
+        && previous.and_then(|old| old.get("choices")) != Some(v)
+    {
         let choices = v
             .as_array()
             .filter(|a| a.len() <= 30)
@@ -52,12 +58,12 @@ pub fn replace(db: &Db, id: &str, data: &Value) -> Result<Vec<D1PreparedStatemen
         }
     }
 
-    if let Some(v) = data.get("solutions") {
-        let list = v
-            .as_array()
-            .filter(|a| a.len() <= 30)
-            .ok_or_else(Failure::input)?;
-
+    if let Some(list) = solutions(data, previous)?
+        && previous
+            .and_then(|old| old["solutions"].as_array())
+            .map(Vec::as_slice)
+            != Some(list)
+    {
         changes.push(db.sql(
             "DELETE FROM question_solutions WHERE question_id=?",
             &[json!(id)],
@@ -99,4 +105,45 @@ pub fn replace(db: &Db, id: &str, data: &Value) -> Result<Vec<D1PreparedStatemen
     }
 
     Ok(changes)
+}
+
+fn solutions<'a>(
+    data: &'a Value,
+    previous: Option<&Value>,
+) -> Result<Option<&'a [Value]>> {
+    let list = data
+        .get("solutions")
+        .map(|value| {
+            value
+                .as_array()
+                .filter(|items| items.len() <= 1)
+                .map(Vec::as_slice)
+                .ok_or_else(Failure::input)
+        })
+        .transpose()?;
+
+    let Some(solution) = data.get("solution") else {
+        return Ok(list);
+    };
+    let single = match solution {
+        Value::Null => &[][..],
+        Value::Object(_) => std::slice::from_ref(solution),
+        _ => return Err(Failure::input()),
+    };
+
+    match (list, previous) {
+        (None, _) => Ok(Some(single)),
+        (Some(items), _) if items == single => Ok(Some(items)),
+        (Some(items), Some(old)) if old.get("solution") == Some(solution) => {
+            Ok(Some(items))
+        }
+        (Some(_), Some(old)) if old.get("solutions") == data.get("solutions") => {
+            Ok(Some(single))
+        }
+        _ => Err(Failure(
+            400,
+            "INVALID_INPUT",
+            "As duas versões da resolução são incompatíveis.",
+        )),
+    }
 }
