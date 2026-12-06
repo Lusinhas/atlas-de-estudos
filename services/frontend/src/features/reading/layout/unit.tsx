@@ -1,6 +1,6 @@
 import type { Lesson, Study } from "~/features/reading/publication";
 import { RichText } from "~/ui/content";
-import { Icon } from "~/ui/elements";
+import { Icon, PanelSummary } from "~/ui/elements";
 
 type Unit = NonNullable<Study["unit"]>;
 type Entry = NonNullable<Unit["lessons"]>[number];
@@ -21,30 +21,32 @@ export function UnitIntroduction({
   }
 
   return (
-    <details>
-      <summary className="st-sequence-row">
+    <details className="disclosure">
+      <PanelSummary className="st-sequence-row press-feedback">
         <span className="st-sequence-copy">
           <small>Introdução à unidade</small>
           <strong>{unit.title}</strong>
         </span>
         <Icon name="down" size={17} />
-      </summary>
-      <div className="st-sequence-unit">
-        {unit.opening?.map((text) => (
-          <RichText key={text} value={text} />
-        ))}
-        {links.map(
-          (item) =>
-            item && (
-              <a
-                key={item.slug}
-                href={`${base}/${encodeURIComponent(item.slug)}`}
-                aria-current={item.current ? "page" : undefined}
-              >
-                {item.title}
-              </a>
-            ),
-        )}
+      </PanelSummary>
+      <div className="disclosure-content">
+        <div className="st-sequence-unit">
+          {unit.opening?.map((text) => (
+            <RichText key={text} value={text} />
+          ))}
+          {links.map(
+            (item) =>
+              item && (
+                <a
+                  key={item.slug}
+                  href={`${base}/${encodeURIComponent(item.slug)}`}
+                  aria-current={item.current ? "page" : undefined}
+                >
+                  {item.title}
+                </a>
+              ),
+          )}
+        </div>
       </div>
     </details>
   );

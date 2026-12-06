@@ -99,10 +99,10 @@
 }
 .st-progress {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-  align-items: center;
-  gap: 0;
-  padding: 16px 24px;
+  grid-template-columns: minmax(0, 5fr) minmax(240px, 4fr);
+  align-items: end;
+  gap: 13px clamp(16px, 3vw, 32px);
+  padding: 16px clamp(16px, 2vw, 24px);
 }
 .st-progress label,
 .st-progress > div {
@@ -113,7 +113,6 @@
 .st-progress > div {
   grid-template-columns: 1fr auto;
   align-items: baseline;
-  padding-inline-end: clamp(16px, 2.5vw, 32px);
 }
 .st-progress > div > strong {
   font:
@@ -132,23 +131,21 @@
   width: 100%;
   height: 12px;
   grid-column: 1 / -1;
-  margin: 0;
-  border: 1px solid #cfdeef;
-  border-radius: 10px;
+  margin: 6px 0 8px;
+  border: 1px solid #bbcde2;
+  border-radius: 8px;
   overflow: hidden;
   background: #e8f0f8;
+  color: #3c6aad;
 }
 .st-progress progress::-webkit-progress-bar {
   background: #e8f0f8;
 }
 .st-progress progress::-webkit-progress-value {
-  background: #355ac1;
+  background: #3c6aad;
 }
-.st-study .st-progress label {
-  border-inline-start: 1px solid #c5d4e7;
-  padding-inline-start: clamp(16px, 2.5vw, 32px);
-  font-size: 0.92rem;
-  font-weight: 650;
+.st-progress progress::-moz-progress-bar {
+  background: #3c6aad;
 }
 .st-progress .pr-select {
   display: block;
@@ -257,20 +254,19 @@
   background: #edf5f1;
 }
 .st-activity-name[data-lesson] {
-  grid-template-columns: 26px minmax(0, max-content) max-content;
   align-items: center;
+  gap: 2px 10px;
 }
 .st-activity-name[data-lesson] .st-number {
+  grid-row: span 2;
   align-self: center;
 }
 .st-lesson-title {
+  grid-column: 2;
   min-width: 0;
-  min-height: 44px;
+  min-height: 24px;
   align-content: center;
-  overflow-x: auto;
-  scrollbar-width: none;
-  white-space: nowrap;
-  text-overflow: ellipsis;
+  overflow-wrap: anywhere;
   text-decoration: none;
   color: #243b59;
   font-weight: 650;
@@ -278,26 +274,23 @@
 .st-lesson-title:is(:hover, :focus-visible) {
   color: #284e91;
   text-decoration: underline;
-  text-overflow: clip;
 }
 .st-activity-name time {
-  position: relative;
-  white-space: nowrap;
+  display: flex;
+  grid-column: 2;
+  align-items: center;
+  gap: 5px;
   color: #49617b;
-  font-size: 0.82rem;
+  font-size: 0.85rem;
   font-variant-numeric: tabular-nums;
 }
-.st-activity-name time span {
-  position: absolute;
-  inset: 0 auto auto 0;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
+.st-activity-name time svg {
+  flex: none;
 }
 .st-activity-actions {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 8px;
 }
 .st-activity-actions .st-btn {
@@ -309,7 +302,39 @@
   box-shadow: 0 2px #a7bddb;
 }
 .st-activity-actions .st-primary {
-  box-shadow: 0 2px #1b3477;
+  border: 2px solid #192d76;
+  border-radius: 11px;
+  background: #2648cc;
+  box-shadow: 0 4px #192d76;
+}
+.st-activity-actions .st-training-toggle {
+  flex: none;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.st-activity-actions .st-training-toggle svg {
+  flex: none;
+}
+.st-activity-actions .st-training-toggle.st-primary {
+  padding-inline: 1.1rem;
+  font-size: 0.85rem;
+}
+.st-activity-actions .st-training-toggle.st-primary[aria-pressed="true"] {
+  border-color: #266954;
+  background: #35765f;
+  box-shadow: 0 4px #1f4d41;
+}
+.st-activity-actions .st-training-toggle.st-primary:active {
+  box-shadow: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .st-activity-actions .st-training-toggle {
+    transition:
+      background-color 160ms ease,
+      border-color 160ms ease,
+      box-shadow 160ms ease,
+      transform 160ms ease;
+  }
 }
 .st-activities li strong {
   display: block;
@@ -354,8 +379,6 @@
   overflow-wrap: anywhere;
 }
 .st-question-row .st-activity-actions {
-  display: flex;
-  align-items: center;
   gap: 4px;
 }
 .st-question-row .st-btn[aria-pressed] {
@@ -380,6 +403,9 @@
   }
 }
 @media (max-width: 720px) {
+  .st-activity-actions .st-training-toggle.st-primary {
+    padding-inline: 0.65rem;
+  }
   .st-strategylink {
     align-items: stretch;
     flex-direction: column;
@@ -395,7 +421,7 @@
     padding: 2px 0 5px;
   }
   .st-activity-name[data-lesson] {
-    gap: 5px;
+    gap: 2px 8px;
   }
   .st-lesson-title {
     font-size: 0.9rem;
@@ -419,17 +445,7 @@
   }
   .st-progress {
     grid-template-columns: minmax(0, 1fr);
-    gap: 14px;
     padding: 16px;
-  }
-  .st-progress > div {
-    padding-inline-end: 0;
-  }
-  .st-study .st-progress label {
-    border-inline-start: 0;
-    padding-inline-start: 0;
-    border-block-start: 1px solid #c5d4e7;
-    padding-block-start: 14px;
   }
 }
 

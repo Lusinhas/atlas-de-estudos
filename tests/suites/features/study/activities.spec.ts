@@ -35,10 +35,14 @@ test("a linha de aula preserva duração, título completo e progresso", async (
         throw new Error("A linha precisa mostrar número, título e duração.");
       }
 
-      const center = box.y + box.height / 2;
+      const center = (box.y + duration.y + duration.height) / 2;
       expect(Math.abs(center - number.y - number.height / 2)).toBeLessThan(1);
-      expect(Math.abs(center - duration.y - duration.height / 2)).toBeLessThan(1);
-      expect(box.x + box.width).toBeLessThan(duration.x);
+      expect(box.y + box.height).toBeLessThanOrEqual(duration.y);
+      expect(Math.abs(box.x - duration.x)).toBeLessThan(1);
+      const titleFits = await name.evaluate(
+        (link) => link.scrollWidth <= link.clientWidth,
+      );
+      expect(titleFits).toBe(true);
       await expect
         .poll(() => page.evaluate(() => document.documentElement.scrollWidth))
         .toBe(page.viewportSize()?.width);
@@ -49,14 +53,10 @@ test("a linha de aula preserva duração, título completo e progresso", async (
       }
 
       await expect(marker).toHaveCSS("color", "rgb(35, 93, 81)");
-      await expect(row.getByRole("button", { name: /^Reabrir:/ })).toHaveAttribute(
-        "aria-pressed",
-        "true",
-      );
+      const completed = row.getByRole("button", { name: /^Reabrir:/ });
+      await expect(completed).toHaveAttribute("aria-pressed", "true");
+      await expect(completed).toHaveCSS("background-color", "rgb(53, 118, 95)");
       if (title === long && (page.viewportSize()?.width ?? 0) <= 720) {
-        expect(await name.evaluate((link) => link.scrollWidth > link.clientWidth)).toBe(
-          true,
-        );
         await name.tap();
       } else {
         await name.focus();

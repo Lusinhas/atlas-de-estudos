@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Icon } from "~/ui/elements";
+import { Icon, PanelSummary } from "~/ui/elements";
 
 export function Panel({
   title,
@@ -14,13 +14,13 @@ export function Panel({
 }) {
   return (
     <details id={id} className="st-readingpanel st-box disclosure">
-      <summary>
+      <PanelSummary className="press-feedback">
         <span className="st-book">
           <Icon name={icon} size={19} />
         </span>
         <strong>{title}</strong>
         <Icon name="down" size={16} />
-      </summary>
+      </PanelSummary>
       <div className="disclosure-content">
         <div className="st-reading-body">{children}</div>
       </div>

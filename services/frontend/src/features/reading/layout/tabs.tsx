@@ -28,7 +28,7 @@ export function Tabs(p: Props) {
       {p.mode !== "rapida" && (
         <div className="st-options">
           <Contents data={p.data} mode={p.mode} />
-          <div>
+          <fieldset aria-label="Tamanho do texto">
             {["compacto", "padrão", "amplo"].map((s, i) => (
               <button
                 type="button"
@@ -40,7 +40,7 @@ export function Tabs(p: Props) {
                 A
               </button>
             ))}
-          </div>
+          </fieldset>
         </div>
       )}
     </nav>

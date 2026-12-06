@@ -25,7 +25,7 @@ export function QuestionGroup({
       <RichText value={item.context} />
       <RichText value={item.prompt ?? item.statement} />
       {options(item).map((choice) => (
-        <label key={choice.letter}>
+        <label key={choice.letter} data-letter={choice.letter}>
           <input
             type="radio"
             name={item.id}

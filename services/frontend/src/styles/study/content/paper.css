@@ -78,6 +78,9 @@
 .st-prose {
   font-size: var(--reader-font);
 }
+.st-prose > section:first-child > .rich > p:first-child {
+  margin-top: 0;
+}
 .st-prose[data-introduction] > section > h2 {
   margin-bottom: 0.55em;
   color: #183357;

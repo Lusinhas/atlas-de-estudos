@@ -3,7 +3,7 @@ import { Assessment } from "~/features/reading/verification";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
 import { Prose } from "~/ui/content/prose";
-import { AtlasIcon, FoldArrow } from "~/ui/elements";
+import { AtlasIcon, FoldArrow, PanelSummary } from "~/ui/elements";
 import { Notes } from "./notes";
 import type { Progress } from "./progress";
 import { prompts } from "./prompts";
@@ -72,14 +72,16 @@ export function Exercises({
               exercise
             />
             {task.solution.length > 0 && (
-              <details className="st-summary">
-                <summary>
+              <details className="st-summary disclosure">
+                <PanelSummary className="press-feedback">
                   <AtlasIcon name="lesson" size={17} />
                   <span>{task.answer ?? "Conferir o raciocínio"}</span>
                   <span>Recolher resposta</span>
                   <FoldArrow />
-                </summary>
-                <RichText value={task.solution} inlineListItems />
+                </PanelSummary>
+                <div className="disclosure-content">
+                  <RichText value={task.solution} inlineListItems />
+                </div>
               </details>
             )}
           </div>

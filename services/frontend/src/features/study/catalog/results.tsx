@@ -46,7 +46,7 @@ export function Results({ url, data }: { url: URL; data: Collection }) {
           ))}
         </ul>
       ) : (
-        <p>Nenhuma aula encontrada. Experimente outro tema.</p>
+        <p role="status">Nenhuma aula encontrada. Experimente outro tema.</p>
       )}
       {pages > 1 && (
         <nav className="st-actions" aria-label="Paginação">

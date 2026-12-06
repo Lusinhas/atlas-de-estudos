@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, type Locator, test } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
 import { closeBrowser, fixture } from "~/platform/hosting";
 
@@ -49,15 +49,18 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
   page,
 }) => {
   await page.goto(routes.rapida);
+  const unlock = page.getByRole("region", { name: "Liberar a Aula rápida" });
+  await expect(unlock).toBeVisible();
   await expect(
-    page.getByRole("heading", { name: "Liberar a Aula rápida" }),
-  ).toBeVisible();
+    unlock.getByRole("link", { name: "Fazer a verificação" }),
+  ).toHaveAttribute("href", `${routes.exercicios}#verificacao`);
   const tabs = page.getByRole("navigation", { name: "Abas da aula" });
   const quick = tabs.getByRole("link", { name: "Aula rápida" });
   await expect(quick).toHaveAccessibleDescription(
     "Disponível após concluir a leitura e passar na verificação.",
   );
   await tabs.getByRole("link", { name: "Teoria" }).click();
+  await expect(tabs.getByRole("group", { name: "Tamanho do texto" })).toBeVisible();
   await page.getByRole("button", { name: "Marcar aula como concluída" }).click();
   const completed = page.getByRole("button", { name: "Aula concluída", exact: true });
   await expect(completed).toHaveAttribute("aria-pressed", "true");
@@ -71,14 +74,18 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
   await page.emulateMedia({ reducedMotion: "reduce" });
   await expect(current).toHaveCSS("transition-duration", "0s");
   await tabs.getByRole("link", { name: "Exercícios" }).click();
-  await page.getByRole("button", { name: "Iniciar verificação" }).click();
+  const verification = page.getByRole("region", { name: "Verificação da aula" });
+  await verification.getByRole("button", { name: "Iniciar verificação" }).click();
+  const submit = page.getByRole("button", { name: "Corrigir respostas" });
+  await expect(submit).toBeDisabled();
+  await expect(submit).toHaveCSS("background-color", "rgb(221, 229, 242)");
 
   for (const [index, value] of [10, 20, 30].entries()) {
     const group = page.getByRole("group", { name: `Questão ${index + 1}` });
     await group.getByRole("radio", { name: new RegExp(`\\b${value}\\b`) }).check();
   }
 
-  await page.getByRole("button", { name: "Corrigir respostas" }).click();
+  await submit.click();
   await expect(page.getByText("Correta", { exact: true })).toHaveCount(3);
   await quick.click();
   await page.reload();
@@ -173,11 +180,19 @@ test("as abas se realinham ao trocar o modo e reduzir a largura", async ({ page 
   await page.goto(routes.exemplos);
   const tabs = page.getByRole("navigation", { name: "Abas da aula" });
 
-  for (const width of [1440, 900, 780, 390, 320]) {
+  for (const width of [1440, 900, 780, 700, 680, 390, 320]) {
     await page.setViewportSize({ width, height: 900 });
     await page.evaluate(() => document.fonts.ready);
     await tabs.getByRole("link", { name: "Teoria", exact: true }).click();
-    await tabs.getByRole("link", { name: "Exemplos resolvidos", exact: true }).click();
+    const examples = tabs.getByRole("link", {
+      name: "Exemplos resolvidos",
+      exact: true,
+    });
+    if (width === 700 || width === 680) {
+      expect(await widthAtModeTransition(examples)).toBe(width);
+    } else {
+      await examples.click();
+    }
     await expect
       .poll(() =>
         tabs.evaluate((nav) => {
@@ -216,3 +231,23 @@ test("as abas se realinham ao trocar o modo e reduzir a largura", async ({ page 
       .toBe(true);
   }
 });
+
+async function widthAtModeTransition(tab: Locator) {
+  return tab.evaluate(async (link: HTMLAnchorElement) => {
+    link.click();
+    await new Promise<void>((resolve) => requestAnimationFrame(() => resolve()));
+
+    const surface = document.querySelector(".st-pages");
+    const arrival = surface?.getAnimations().find((animation) => animation.id === "");
+    if (!arrival) {
+      throw new Error("A apresentação precisa animar a mudança de aba.");
+    }
+
+    arrival.pause();
+    arrival.currentTime = 0;
+    const width = document.documentElement.scrollWidth;
+    arrival.play();
+
+    return width;
+  });
+}

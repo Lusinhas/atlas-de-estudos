@@ -4,12 +4,6 @@
   border-radius: 13px;
   box-shadow: 0 2px 0 #c5d4e9;
 }
-.st-study :is(a, button, summary) {
-  transition:
-    background-color 0.16s,
-    box-shadow 0.16s,
-    transform 0.16s;
-}
 .st-study :focus-visible {
   outline: 3px solid #2658cf;
   outline-offset: 3px;
@@ -51,11 +45,7 @@
   line-height: 1.2;
   min-height: 43px;
 }
-.st-study :is(.st-btn, button, .st-box[href]):is(:hover, :focus-visible) {
-  transform: translateY(-1px);
-}
-.st-study .st-btn:active {
-  transform: translateY(2px);
+.st-study .st-btn:active:where(:not([data-relief], :disabled, [aria-disabled="true"])) {
   box-shadow: none;
 }
 .st-study a[data-relief] {
@@ -75,6 +65,22 @@
   --card-lift: 1px;
 }
 @media (prefers-reduced-motion: no-preference) {
+  .st-study :is(a, button, summary) {
+    transition:
+      background-color 0.16s,
+      box-shadow 0.16s,
+      transform 0.16s;
+  }
+  .st-study
+    :is(.st-btn, button, .st-box[href]):is(:hover, :focus-visible):where(
+      :not([data-relief], :disabled, [aria-disabled="true"])
+    ) {
+    transform: translateY(-1px);
+  }
+  .st-study
+    .st-btn:active:where(:not([data-relief], :disabled, [aria-disabled="true"])) {
+    transform: translateY(2px);
+  }
   .st-study a[data-relief] {
     --card-motion: cubic-bezier(0.2, 0.75, 0.2, 1);
     translate: 0 var(--card-lift);

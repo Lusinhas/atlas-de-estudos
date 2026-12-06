@@ -45,13 +45,18 @@
 }
 .st-banner {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(180px, 0.38fr);
-  min-height: 205px;
+  grid-template-columns: minmax(0, 1fr);
   background: var(--banner);
   border: 2px solid var(--banner-edge);
   border-radius: 17px;
   box-shadow: 3px 5px 0 var(--banner-edge);
   overflow: hidden;
+}
+@media (min-width: 691px) {
+  .st-banner:has(> figure) {
+    grid-template-columns: minmax(0, 1fr) minmax(180px, 0.38fr);
+    min-height: 205px;
+  }
 }
 .st-banner > div {
   padding: clamp(25px, 3.3vw, 48px);
@@ -133,10 +138,6 @@
 @media (max-width: 690px) {
   .wrap.page.st-study {
     padding: 9.6px 0 16px;
-  }
-  .st-banner {
-    min-height: 0;
-    grid-template-columns: 1fr;
   }
   .st-banner > div {
     padding: 21px;

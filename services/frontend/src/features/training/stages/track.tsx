@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 import type { Course } from "~/features/study/course";
 import { Banner, Link, Trail } from "~/features/study/layout";
+import { ActivityCompletion } from "~/features/training/completion";
 import { introductions } from "~/features/training/directory/copy";
 import { Icon, Toast } from "~/ui/elements";
 import { groupedActivities } from "./activity";
@@ -89,6 +90,13 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
               <ol className="st-box" start={items[0]?.number}>
                 {items.map(({ item, number, destination }) => {
                   const complete = done.has(item.id);
+                  const duration =
+                    destination.minutes === undefined
+                      ? undefined
+                      : `${destination.minutes} min de leitura`;
+                  const activity = [destination.label, duration, destination.title]
+                    .filter(Boolean)
+                    .join(" · ");
 
                   return (
                     <li
@@ -120,9 +128,10 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
                             {destination.detail && <small>{destination.detail}</small>}
                           </div>
                         )}
-                        {destination.minutes !== undefined && (
+                        {duration && (
                           <time dateTime={`PT${destination.minutes}M`}>
-                            {destination.minutes} min<span> de leitura</span>
+                            <Icon name="clock" size={14} />
+                            {duration}
                           </time>
                         )}
                         {item.lesson && destination.note && (
@@ -134,22 +143,12 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
                           {destination.label}
                           <Icon name="arrow" size={15} />
                         </Link>
-                        <button
-                          type="button"
-                          className={item.question ? "st-btn" : "st-btn st-primary"}
-                          aria-pressed={complete}
-                          aria-label={
-                            (complete ? "Reabrir" : "Concluir") +
-                            ": " +
-                            destination.label +
-                            " · " +
-                            destination.title
-                          }
-                          onClick={() => toggle(item.id, destination.title)}
-                        >
-                          <Icon name="check" size={15} />
-                          {complete ? "Concluída" : "Concluir"}
-                        </button>
+                        <ActivityCompletion
+                          complete={complete}
+                          primary={!item.question}
+                          description={activity}
+                          toggle={() => toggle(item.id, destination.title)}
+                        />
                       </div>
                     </li>
                   );

@@ -16,13 +16,17 @@ export function Assessment({
   const { quiz, score, error, busy, start } = state;
 
   return (
-    <section id="verificacao" className="st-assessment st-box">
+    <section
+      id="verificacao"
+      className="st-assessment st-box"
+      aria-labelledby="titulo-verificacao"
+    >
       <header>
         <span className="st-book" aria-hidden="true">
           <Icon name="exam" size={18} />
         </span>
         <div>
-          <h2>Verificação da aula</h2>
+          <h2 id="titulo-verificacao">Verificação da aula</h2>
           <small>
             <span>3 questões</span>
             <span>Mínimo de 2 acertos</span>
@@ -40,18 +44,27 @@ export function Assessment({
           </button>
         )}
       </header>
-      <QuizForm state={state} />
-      {score && (
-        <p role="status">
-          {score.correct} de {score.total} acertos. 
-          {score.passed ? "Verificação concluída." : "Revise e tente novamente."}
-          {score.passed && exit && (
-            <button type="button" onClick={exit}>
-              Continuar
-            </button>
+      <div className="st-assessment-body" data-active={!!quiz || undefined}>
+        <div>
+          <QuizForm state={state} />
+          {score && (
+            <footer className="st-assessment-result" role="status">
+              <Icon name={score.passed ? "check" : "lesson"} size={16} />
+              <span>
+                <strong>
+                  {score.correct} de {score.total} acertos.
+                </strong>{" "}
+                {score.passed ? "Verificação concluída." : "Revise e tente novamente."}
+              </span>
+              {score.passed && exit && (
+                <button type="button" className="st-btn" onClick={exit}>
+                  Continuar
+                </button>
+              )}
+            </footer>
           )}
-        </p>
-      )}
+        </div>
+      </div>
       <Toast message={error} tone="error" dismiss={state.dismissError} />
       {!quiz && (
         <footer>

@@ -49,13 +49,20 @@
   display: flex;
   align-items: center;
   gap: 9px;
+  min-height: 44px;
   padding: 11px;
   color: #2a4265;
   list-style: none;
-  transition: background-color 180ms;
 }
-.st-study .st-readingpanel > summary:hover {
+.st-study .st-readingpanel > summary:is(:hover, :focus-visible) {
   background: #f2f6fc;
+}
+.st-study .st-readingpanel > summary:focus-visible {
+  outline-offset: -3px;
+}
+.st-study .st-readingpanel > summary:is(:active, [data-pressed]) {
+  background: #dce9fc;
+  color: #183a76;
 }
 .st-readingpanel .st-book {
   border: 0;

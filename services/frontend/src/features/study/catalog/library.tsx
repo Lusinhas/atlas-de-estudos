@@ -61,7 +61,9 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
         <Results url={url} data={data} />
       ) : (
         <Section title="Cursos por disciplina">
-          {!courses.length && <p>Nenhum curso encontrado nesta seleção.</p>}
+          {!courses.length && (
+            <p role="status">Nenhum curso encontrado nesta seleção.</p>
+          )}
           <ul className="st-courses">
             {courses.map((course) => (
               <li key={course.id}>

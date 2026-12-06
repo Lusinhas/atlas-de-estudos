@@ -28,9 +28,7 @@
   margin: 0;
 }
 .st-formula-example .st-summary summary {
-  display: inline-flex;
-  min-height: 42px;
-  max-width: 100%;
+  min-height: 44px;
   padding: 6.88px 12px;
   border: 1px solid #b6c8df;
   border-radius: 8px;
@@ -38,13 +36,18 @@
   color: #264a7c;
   box-shadow: 0 2px #a5badc;
 }
-.st-formula-example .st-summary summary .st-fold-arrow {
-  order: -1;
-}
 .st-examplebody details[open] summary {
   color: #244574;
   background: #e8f0fc;
   border-color: #9bb2d3;
+}
+.st-examplebody details summary:focus-visible {
+  outline-offset: -3px;
+}
+.st-examplebody details summary:is(:active, [data-pressed]) {
+  background: #dce9fc;
+  border-color: #97afd6;
+  color: #183a76;
 }
 @media (hover: hover) {
   .st-examplebody details summary:hover {

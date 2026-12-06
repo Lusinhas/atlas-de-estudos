@@ -1,6 +1,6 @@
 import type { Reading } from "~/features/reading/publication";
 import { lessonLink } from "~/features/study/routing";
-import { AtlasIcon, Icon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { UnitIntroduction, unitLink } from "./unit";
 
 export function Sequence({
@@ -25,7 +25,8 @@ export function Sequence({
   const total = study.courseTotal;
   const position = study.coursePosition;
   const kind = strategy ? "Estratégia" : "Aula";
-  let context = !strategy && !previous ? "Início da sequência" : undefined;
+  let context =
+    !strategy && !previous && !data.stage ? "Início da sequência" : undefined;
   if (total) {
     context = position
       ? `${kind} ${position} de ${total}`
@@ -34,16 +35,11 @@ export function Sequence({
 
   return (
     <nav className="st-sequence st-box" aria-label="Sequência de estudo">
-      <a className="st-sequence-home" href={base}>
-        <span className="st-sequence-icon">
-          <AtlasIcon name={strategy ? "track" : "lesson"} size={20} />
-        </span>
-        <span className="st-sequence-copy">
-          <strong>{title}</strong>
-          {context && <small>{context}</small>}
-        </span>
-        <Icon name="arrow" size={17} />
-      </a>
+      <header className="st-sequence-heading">
+        <small>Na sequência</small>
+        <h2>{title}</h2>
+        {context && <p>{context}</p>}
+      </header>
       {unit &&
         (start && !start.current ? (
           <SequenceLink
@@ -69,6 +65,10 @@ export function Sequence({
           title={next.title}
         />
       )}
+      <a className="st-sequence-home" href={base}>
+        {strategy ? "Ver estratégias de prova" : "Ver aulas do curso"}
+        <Icon name="arrow" size={15} />
+      </a>
     </nav>
   );
 }

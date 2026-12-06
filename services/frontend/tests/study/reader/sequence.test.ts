@@ -23,6 +23,7 @@ test("a estratégia isolada tem um único destino, com o nome da coleção", () 
   expect(card.match(/<a /g)).toHaveLength(1);
   expect(card.match(/Estratégias de prova/g)).toHaveLength(1);
   expect(card).toContain('href="/treinos/estrategias"');
+  expect(card).toContain("Ver estratégias de prova");
 });
 
 test("uma unidade antiga sem lista de aulas mantém o retorno ao curso", () => {
@@ -76,7 +77,7 @@ test("a unidade preserva sua introdução, aula atual, progresso e destinos", ()
     study: { coursePosition: 2, courseTotal: 4, unit },
   };
   const card = view(data);
-  expect(card).toContain("<details>");
+  expect(card).toMatch(/<details(?:\s|>)/u);
   expect(card).toContain("Observe a legenda.");
   expect(card).toContain("Aula 2 de 4");
   expect(card).toContain('href="/aulas/geografia/mapa" aria-current="page"');

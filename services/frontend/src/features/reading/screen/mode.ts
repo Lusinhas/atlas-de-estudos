@@ -25,9 +25,17 @@ export function useReaderMode(initial: URL, path: string, modes: readonly Mode[]
       return;
     }
 
-    const width = surface.getBoundingClientRect().width;
-    const distance = Math.max(16, Math.round(width * 0.035));
-    const offset = modes.indexOf(mode) > modes.indexOf(from) ? distance : -distance;
+    const bounds = surface.getBoundingClientRect();
+    const forward = modes.indexOf(mode) > modes.indexOf(from);
+    const space = forward
+      ? document.documentElement.clientWidth - bounds.right
+      : bounds.left;
+    const distance = Math.min(Math.max(16, Math.round(bounds.width * 0.035)), space);
+    if (distance <= 0) {
+      return;
+    }
+
+    const offset = forward ? distance : -distance;
     const arrival = surface.animate(
       [{ transform: `translateX(${offset}px)` }, { transform: "translateX(0)" }],
       { duration: 230, easing: "cubic-bezier(0.22, 0.78, 0.28, 1)" },

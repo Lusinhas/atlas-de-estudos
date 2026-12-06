@@ -1,4 +1,5 @@
 import { Fragment, type ReactNode } from "react";
+import { Illustration } from "~/ui/elements";
 
 export function Trail({ items }: { items: [string, string?][] }) {
   return (
@@ -28,9 +29,7 @@ export function Banner({ title, description, image, large, children }: HeroProps
         <p>{description}</p>
         {children}
       </div>
-      <figure>
-        <img src={image} alt="" />
-      </figure>
+      <Illustration key={image} src={image} />
     </header>
   );
 }

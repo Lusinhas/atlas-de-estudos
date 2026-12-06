@@ -128,7 +128,8 @@
     align-items: start;
     gap: 5.6px;
   }
-  .st-stagechip + .st-facts > :first-child::before {
+  .st-stagechip + .st-facts > :first-child::before,
+  .st-meta > a::before {
     display: none;
   }
 }

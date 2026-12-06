@@ -1,7 +1,12 @@
-.st-options > div {
+.st-options > fieldset {
   display: flex;
   align-items: center;
   gap: 4px;
+  min-inline-size: 0;
+  margin: 0 0 0 4.8px;
+  padding: 0 0 0 9.6px;
+  border: 0;
+  border-left: 1px solid #c6d5e8;
 }
 .st-options > button {
   gap: 5.92px;
@@ -15,20 +20,15 @@
 .st-study .st-options > .st-contents-trigger:is(:hover, :focus-visible) {
   transform: none;
 }
-.st-options > div {
-  padding-left: 9.6px;
-  margin-left: 4.8px;
-  border-left: 1px solid #c6d5e8;
-}
-.st-options :where(div) button {
+.st-options :where(fieldset) button {
   width: 33px;
   padding: 2.88px 0;
   background: transparent;
 }
-.st-options :where(div) button:nth-child(2) {
+.st-options :where(fieldset) button:nth-child(2) {
   font-size: 16.8px;
 }
-.st-options :where(div) button:last-child {
+.st-options :where(fieldset) button:last-child {
   font-size: 19.2px;
 }
 .st-contents {
@@ -109,7 +109,7 @@
     justify-content: space-between;
     gap: 8.8px;
   }
-  .st-options > div {
+  .st-options > fieldset {
     padding-left: 0;
     margin-left: auto;
     border: 0;

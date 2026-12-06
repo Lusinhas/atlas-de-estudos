@@ -1,4 +1,5 @@
 .st-exercise .st-summary {
+  --disclosure-duration: 320ms;
   padding: 0;
   min-width: 0;
 }
@@ -35,7 +36,18 @@
   box-shadow: 0 2px #afc3df;
   color: #244574;
 }
-.st-exercise .st-summary > .rich {
+.st-exercise .st-summary summary:is(:hover, :focus-visible) {
+  background: #e8f1fb;
+}
+.st-exercise .st-summary summary:focus-visible {
+  outline-offset: -3px;
+}
+.st-exercise .st-summary summary:is(:active, [data-pressed]) {
+  background: #dce9fc;
+  border-color: #97afd6;
+  color: #183a76;
+}
+.st-exercise .st-summary .disclosure-content > .rich {
   padding: 4.48px 1.28px 0;
   margin-block-start: 12.8px;
   color: #2b3e57;

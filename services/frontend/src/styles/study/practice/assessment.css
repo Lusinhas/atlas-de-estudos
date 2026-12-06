@@ -19,29 +19,92 @@
   margin: 0;
 }
 .st-assessment form {
-  padding: 18px 24px;
+  padding: 14.4px clamp(16px, 2vw, 23.2px) 20px;
+  border-top: 1px solid #d4e1f1;
+}
+.st-assessment-body {
+  display: grid;
+  grid-template-rows: 0fr;
+}
+.st-assessment-body[data-active] {
+  grid-template-rows: 1fr;
+}
+.st-assessment-body > div {
+  min-block-size: 0;
+  overflow: clip;
 }
 .st-assessment :where(header) .st-btn {
   justify-self: start;
 }
 .st-assessment fieldset {
+  min-inline-size: 0;
   border: 0;
   padding: 0;
-  margin: 16px 0;
+  margin: 0 0 16px;
 }
-.st-assessment :where(fieldset) label {
-  display: flex;
+.st-assessment fieldset legend {
+  color: #365580;
+  font-size: 14px;
+  font-weight: 680;
+}
+.st-assessment :where(fieldset) label[data-letter] {
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr);
   align-items: center;
   gap: 8px;
-  padding: 9px 12px;
-  border: 1px solid #cad6e6;
-  border-radius: 7px;
-  margin-top: 5px;
-  font-weight: 480;
+  min-height: 44px;
+  padding: 7.2px 14px;
+  border: 1px solid #bbcae0;
+  border-radius: 8px;
+  margin-top: 6.4px;
+  font-weight: 450;
+  overflow-wrap: anywhere;
   cursor: pointer;
 }
+.st-assessment label[data-letter]::before {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  content: attr(data-letter) / "";
+  color: #365580;
+  font-weight: 700;
+}
 .st-assessment :where(fieldset) input {
+  grid-column: 1;
+  grid-row: 1;
+  margin: 0;
   accent-color: #324f9a;
+}
+.st-assessment label[data-letter] > .rich {
+  grid-column: 3;
+  min-inline-size: 0;
+}
+.st-assessment label[data-letter]:has(:checked) {
+  border-color: #6f90cd;
+  background: #edf3ff;
+}
+.st-assessment label[data-letter]:has(:focus-visible) {
+  outline: 2px solid #294cae;
+  outline-offset: 2px;
+}
+.st-assessment label[data-letter] input:focus-visible {
+  outline: none;
+}
+.st-assessment fieldset [role="status"] {
+  margin-block-start: 9px;
+  padding: 8px 12px;
+  border-inline-start: 3px solid #a5bedf;
+  background: #f3f7fd;
+  color: #2b466a;
+}
+.st-assessment .st-assessment-result {
+  color: #2a466c;
+}
+@media (hover: hover) {
+  .st-assessment fieldset:not(:disabled) label[data-letter]:hover {
+    border-color: #7798d1;
+    background: #edf3ff;
+  }
 }
 .st-assessment :where(form .rich) p {
   margin: 4px 0;
@@ -80,6 +143,13 @@
     760 16px / 1.2 Inter,
     sans-serif;
 }
+.st-assessment .st-primary:disabled {
+  border-color: #94a4be;
+  background: #dde5f2;
+  box-shadow: 0 3px #94a4be;
+  color: #54627a;
+  opacity: 1;
+}
 
 .st-assessment header small {
   display: flex;
@@ -105,5 +175,28 @@
   }
   .st-assessment :where(header) .st-btn {
     grid-column: 1 / -1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .st-assessment-body {
+    transition: grid-template-rows 300ms cubic-bezier(0.25, 0.7, 0.3, 1);
+  }
+  .st-assessment :is(fieldset, [role="status"]) {
+    animation: st-assessment-enter 260ms cubic-bezier(0.2, 0.75, 0.2, 1);
+  }
+  .st-assessment label[data-letter] {
+    transition:
+      background-color 150ms ease,
+      border-color 150ms ease;
+  }
+  @keyframes st-assessment-enter {
+    from {
+      opacity: 0.3;
+      translate: 0 6px;
+    }
+    to {
+      opacity: 1;
+      translate: 0;
+    }
   }
 }

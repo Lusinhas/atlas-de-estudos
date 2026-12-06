@@ -44,8 +44,10 @@ export function useCourseProgress(stages: Stage[], path: string) {
     setError("");
     try {
       await setComplete("training", id, !done.has(id), title, path);
+      return true;
     } catch {
       setError("Não foi possível salvar o progresso.");
+      return false;
     }
   }
 

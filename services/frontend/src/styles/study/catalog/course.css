@@ -44,7 +44,10 @@
 .st-directory[open] summary {
   background: var(--faint);
 }
-.st-directory > summary:is(:active, [data-press]) {
+.st-directory > summary:focus-visible {
+  outline-offset: -3px;
+}
+.st-directory > summary:is(:active, [data-pressed]) {
   background: #dce9fc;
   color: #183a76;
 }
@@ -60,6 +63,7 @@
 }
 .st-directory ol {
   padding: 3.2px clamp(8.8px, 1.3vw, 16px);
+  border-top: 1px solid #d3dfef;
   list-style: none;
 }
 .st-directory li + li {
@@ -192,9 +196,6 @@
     sans-serif;
   letter-spacing: -0.012em;
 }
-.st-directory[open] ol {
-  border-top: 1px solid #d3dfef;
-}
 .st-directory footer .st-btn {
   gap: 8px;
   min-height: 38px;
@@ -248,6 +249,19 @@
   --cue-duration: 45ms;
 }
 @media (prefers-reduced-motion: no-preference) {
+  .st-directory > summary {
+    transition:
+      background-color 150ms ease,
+      color 150ms ease;
+  }
+  .st-directory > summary:is(:active, [data-pressed]) {
+    transition-duration: 45ms;
+  }
+  .st-directory > summary small {
+    transition:
+      background-color 300ms cubic-bezier(0.32, 0, 0.28, 1),
+      border-color 300ms cubic-bezier(0.32, 0, 0.28, 1);
+  }
   .st-open {
     --cue-motion: cubic-bezier(0.2, 0.75, 0.2, 1);
     translate: 0 var(--cue-lift, 0px);

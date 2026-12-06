@@ -809,6 +809,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/training/challenge/index.ts) — Expõe o controle que intercala o desafio no percurso de estudo.
 - [panel.tsx](../../services/frontend/src/features/training/challenge/panel.tsx) — Exibe o desafio em andamento e as ações que o estudante pode realizar.
 
+**[features/training/completion/](../../services/frontend/src/features/training/completion/)**
+
+- [button.tsx](../../services/frontend/src/features/training/completion/button.tsx) — Alterna a conclusão da atividade, reflete o salvamento em andamento e anima a mudança de tamanho do botão.
+- [index.ts](../../services/frontend/src/features/training/completion/index.ts) — Expõe o botão de conclusão de atividade.
+
 **[features/training/directory/](../../services/frontend/src/features/training/directory/)**
 
 - [catalog.tsx](../../services/frontend/src/features/training/directory/catalog.tsx) — Apresenta as modalidades de treino e as disciplinas disponíveis na entrada de treinos.
