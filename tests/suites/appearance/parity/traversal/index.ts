@@ -18,6 +18,7 @@ import {
   load,
   message,
   outcome,
+  regression,
   type Segment,
   save,
 } from "./report";
@@ -27,6 +28,7 @@ const policy =
   !mode || mode === "published"
     ? await publishedPolicy().catch(() => undefined)
     : undefined;
+const fast = Bun.env.ATLAS_TRAVERSAL_FAIL_FAST === "1";
 const config = await settings(policy?.accessRequired ?? true);
 let replicas: ReturnType<typeof prepareReplicas> | undefined;
 const interruptions = new AbortController();
@@ -45,6 +47,7 @@ async function run(
   milliseconds: number,
   continuing: boolean,
 ) {
+  const stopOnFinding = new AbortController();
   const entry: Segment = {
     stage: stage.id,
     viewport: environment.viewport,
@@ -83,7 +86,7 @@ async function run(
     interceptNavigation: true,
     limits: { ...config.budget, milliseconds },
     output,
-    signal,
+    signal: AbortSignal.any([signal, stopOnFinding.signal]),
     observeAction: (page, act, navigation) =>
       observeAction(page, act, navigation, true),
     compareMotion,
@@ -91,6 +94,11 @@ async function run(
       compareFrames(reference, current, config.output),
     compareLayout: compareAutoLayout,
     onProgress: async (report) => {
+      if (fast && regression(report)) {
+        report.stopped = "divergência";
+        stopOnFinding.abort();
+      }
+
       entry.report = report;
       await save(path, { fingerprint, report });
     },
@@ -227,6 +235,7 @@ async function runSegment(browser: Browser, stage: Stage, environment: Environme
     deadline,
     limit,
     interrupted: interruptions.signal,
+    stopOnRegression: fast,
   });
   const path = join(config.output, stage.id, environment.viewport, environment.motion);
   const result = { ...segment, outcome: outcome(segment) };
@@ -248,21 +257,39 @@ const result = () =>
     requiredJourneys.every((id) => journeys[id]?.passed === true),
   );
 
+async function checkpoint() {
+  await save(join(config.output, "report.json"), {
+    revision: config.revision,
+    builds: config.builds,
+    legacyRevision: config.before?.legacyRevision,
+    ...result(),
+    limits: config.budget,
+    continueMilliseconds: continuation,
+    requiredJourneys,
+    journeys,
+    segments,
+  });
+}
+
 process.once("SIGTERM", stop);
 process.once("SIGINT", stop);
 
 try {
-  for (const stage of config.stages) {
+  stages: for (const stage of config.stages) {
     if (
       hasJourney(stage.id) &&
       requiredJourneys.includes(stage.id) &&
       !interruptions.signal.aborted
     ) {
-      const result = await runJourneys(stage.id, interruptions.signal);
-      journeys[stage.id] = result;
+      const journey = await runJourneys(stage.id, interruptions.signal);
+      journeys[stage.id] = journey;
       console.log(
-        `${stage.id} / jornadas funcionais: ${result.passed ? "aprovadas" : "falha"} (${result.cases.length} casos).`,
+        `${stage.id} / jornadas funcionais: ${journey.passed ? "aprovadas" : "falha"} (${journey.cases.length} casos).`,
       );
+      if (fast && !journey.passed) {
+        await checkpoint();
+        break;
+      }
     }
 
     for (const environment of config.environments) {
@@ -277,20 +304,16 @@ try {
         error: message(error),
       }));
       segments.push(segment);
-      await save(join(config.output, "report.json"), {
-        revision: config.revision,
-        builds: config.builds,
-        legacyRevision: config.before?.legacyRevision,
-        ...result(),
-        limits: config.budget,
-        continueMilliseconds: continuation,
-        requiredJourneys,
-        journeys,
-        segments,
-      });
+      await checkpoint();
       console.log(
         `${stage.id} / ${environment.viewport} / ${environment.motion}: ${outcome(segment)}`,
       );
+      if (
+        fast &&
+        (segment.error || regression("report" in segment ? segment.report : undefined))
+      ) {
+        break stages;
+      }
     }
   }
 } finally {

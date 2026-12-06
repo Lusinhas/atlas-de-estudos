@@ -1,5 +1,5 @@
 import { digest } from "~/appearance/parity/exploration/state";
-import type { Segment } from "~/appearance/parity/traversal/report";
+import { regression, type Segment } from "~/appearance/parity/traversal/report";
 import { frontier } from "./frontier";
 
 type Slice = (milliseconds: number, resume: boolean) => Promise<Segment>;
@@ -9,6 +9,7 @@ type Schedule = {
   limit: AbortSignal;
   interrupted: AbortSignal;
   clock?: () => number;
+  stopOnRegression?: boolean;
 };
 
 function progress({ report }: Segment) {
@@ -31,7 +32,10 @@ export async function continueSegment(run: Slice, schedule: Schedule) {
   let slices = 1;
 
   while (!segment.error && segment.report?.pending.length) {
-    if (schedule.interrupted.aborted) {
+    if (
+      schedule.interrupted.aborted ||
+      (schedule.stopOnRegression && regression(segment.report))
+    ) {
       break;
     }
 

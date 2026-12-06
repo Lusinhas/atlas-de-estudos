@@ -143,6 +143,7 @@ endif
 
 .PHONY: parity-regions parity-interactions parity-full
 
+parity: export ATLAS_TRAVERSAL_FAIL_FAST := 1
 parity: ## Medir a paridade de regiões e explorar as interações.
 	+$(MAKE) PREBUILT=1 parity-regions
 	+$(MAKE) PREBUILT=1 parity-interactions

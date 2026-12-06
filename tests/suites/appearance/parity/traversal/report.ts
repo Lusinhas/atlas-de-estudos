@@ -55,6 +55,12 @@ export function candidateOnly(paths: string[], reason: string): ExplorationRepor
   };
 }
 
+export function regression(report?: ExplorationReport) {
+  return Boolean(
+    report?.issues.length || report?.blocked.length || report?.network?.length,
+  );
+}
+
 export function failures(segment: Segment) {
   if (segment.error || !segment.report) {
     return true;
@@ -78,6 +84,10 @@ export function failures(segment: Segment) {
 export function outcome(segment: Segment) {
   if (segment.error) {
     return "falha da travessia";
+  }
+
+  if (segment.report?.stopped === "divergência") {
+    return "regressão confirmada · fila preservada";
   }
 
   if (segment.withoutEquivalent) {

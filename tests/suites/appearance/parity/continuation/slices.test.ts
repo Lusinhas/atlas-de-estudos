@@ -47,6 +47,17 @@ test("usa o checkpoint da mesma revisão em duas fatias até esgotar a fila", as
   }
 });
 
+test("no CI uma regressão confirmada devolve o primeiro checkpoint sem aguardar nova fatia", async () => {
+  const first = { ...report(), issues: ["cor do título divergente"] };
+  const segment = await continueSegment(async () => result(first), {
+    ...schedule(),
+    stopOnRegression: true,
+  });
+  expect(segment.slices).toBe(1);
+  expect(segment.report?.pending).toHaveLength(1);
+  expect(failures(segment)).toBe(true);
+});
+
 test("continua após diferenças e conserva os diagnósticos até o fim da fila", async () => {
   const first = { ...report(), issues: ["cor do título divergente"] };
   const final = { ...report(), pending: [], issues: ["controle ausente"] };

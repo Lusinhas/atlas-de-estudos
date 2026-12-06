@@ -342,6 +342,8 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
       - [effects.ts](../../tests/suites/appearance/timeline/effects.ts) — Localiza os efeitos nativos e os posiciona no instante de cada medição.
       - [observations.ts](../../tests/suites/appearance/timeline/observations.ts) — Registra a trajetória das propriedades dos elementos e dos seus pseudo-elementos.
       - [probe.ts](../../tests/suites/appearance/timeline/probe.ts) — Observa mutações da página e acompanha a geometria dos controles durante a ação.
+      - [index.ts](../../tests/suites/appearance/totals/index.ts) — Totaliza as verificações de produção e das réplicas e informa se todas as partes terminaram.
+      - [count.test.ts](../../tests/suites/appearance/totals/count.test.ts) — Confere a contagem por verificação, a cobertura parcial e a rejeição de partes duplicadas.
     - **training/**
       - [index.ts](../../tests/suites/appearance/training/index.ts) — Expõe o recorte dos cards de atividades na comparação histórica do treino.
       - [scope.ts](../../tests/suites/appearance/training/scope.ts) — Confere o raster com uma versão compacta independente e restaura as listas após capturar o espaço externo.

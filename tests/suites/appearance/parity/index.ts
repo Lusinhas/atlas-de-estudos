@@ -9,6 +9,7 @@ import { inspectMotion } from "~/appearance/parity/motion";
 import { casesFor } from "~/appearance/parity/selection";
 import { publicHome } from "~/appearance/parity/selection/regions";
 import { catalogReadingStates, states } from "~/appearance/parity/states";
+import { count } from "~/appearance/totals";
 import { chromiumOptions } from "~/appearance/visual/capture";
 import { layoutCases } from "./layout";
 import { keys, motionRuns, parseShard, regionRuns } from "./partition";
@@ -133,6 +134,7 @@ try {
           shard,
           whole: keys(whole, phase),
           assigned: keys(assigned, phase),
+          counts: { published: count(published), local: count(local.flat()) },
         }),
       );
     }
