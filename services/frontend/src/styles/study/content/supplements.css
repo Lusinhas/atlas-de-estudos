@@ -157,3 +157,25 @@
 .st-formulas .st-terms > div:last-child {
   padding-bottom: 0;
 }
+
+:is(.st-exercise .st-summary, .st-worked, .st-formula-example) .katex-display {
+  margin-block: 0.65em;
+  padding: 0.55em 17.6px;
+  border: 1px solid #c8d7e8;
+  border-radius: 10px;
+  color: #25446c;
+  background: #f1f6fc;
+  text-align: left;
+}
+:is(.st-exercise .st-summary, .st-worked, .st-formula-example) .katex-display > .katex {
+  text-align: left;
+}
+.st-steps li > .katex-display:last-child,
+.st-worked-body .rich > .katex-display:last-child {
+  margin-block-end: 0;
+}
+@media (max-width: 520px) {
+  :is(.st-exercise .st-summary, .st-worked, .st-formula-example) .katex-display {
+    padding-inline: 11.52px;
+  }
+}

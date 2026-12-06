@@ -142,8 +142,9 @@
 .st-comparison .rich-table {
   margin-top: 0.15em;
   border: 1px solid #a6bad7;
-  border-radius: 9px;
+  border-radius: 13px;
   background: white;
+  box-shadow: 0 2px #c5d4e9;
 }
 .st-comparison .rich-table table {
   overflow-wrap: anywhere;
@@ -155,6 +156,7 @@
 }
 .st-comparison .rich-table :is(th, td) {
   min-width: 9ch;
+  vertical-align: top;
   padding: var(--table-block, 11.84px) var(--table-inline, 15.2px);
   border: 0;
   border-top: 1px solid #cbd8e9;
@@ -192,4 +194,10 @@
 
 .st-comparison .rich-table :is(th, td):not(:first-child) {
   border-inline-start: 1px solid #cbd8e9;
+}
+
+@media (max-width: 580px) {
+  .st-comparison table:has(thead th:nth-child(3)) {
+    min-width: min(480px, 126%);
+  }
 }

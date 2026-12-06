@@ -1,8 +1,8 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { scoped } from "~/features/identity/session/scope";
 import { Exercises, Notes, useProgress } from "~/features/reading/actions";
 import { Examples, Theory } from "~/features/reading/content";
-import { ReaderHeader, Sequence, Tabs } from "~/features/reading/layout";
+import { modesFor, ReaderHeader, Sequence, Tabs } from "~/features/reading/layout";
 import { Sources } from "~/features/reading/materials";
 import { Circuit, Interest } from "~/features/reading/pilots";
 import type { Reading } from "~/features/reading/publication";
@@ -15,7 +15,8 @@ import { Quick } from "./quick";
 export function Reader({ url, data }: { url: URL; data: Reading }) {
   const { lesson } = data;
   const path = lessonLink(lesson);
-  const { mode, change, panel } = useReaderMode(url, path);
+  const modes = useMemo(() => modesFor(data), [data]);
+  const { mode, change, panel } = useReaderMode(url, path, modes);
   const strategy = lesson.course?.slug === "estrategias-de-prova";
   const progress = useProgress(lesson, path);
   const [size, setSize] = useState(1);
@@ -37,6 +38,7 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
           <Tabs
             path={path}
             mode={mode}
+            modes={modes}
             change={change}
             size={size}
             data={data}

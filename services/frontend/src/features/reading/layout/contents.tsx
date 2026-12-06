@@ -64,7 +64,9 @@ function entries(
 
   const { main, additional } = readingPages(theory, study.concept);
   const links = main.flatMap((page) =>
-    page.chapters.map(({ id, title, level }) => ({ id, title, level })),
+    page.chapters
+      .filter((chapter) => chapter.level !== undefined)
+      .map(({ id, title, level }) => ({ id, title, level })),
   );
 
   if (study.fractionModel && theory.length) {
@@ -99,11 +101,14 @@ function entries(
 }
 
 export function Contents({ data, mode }: { data: Reading; mode: Mode }) {
+  const links = useMemo(() => entries(data, mode), [data, mode]);
+  return links.length > 1 ? <ContentsMenu links={links} /> : null;
+}
+
+function ContentsMenu({ links }: { links: ReturnType<typeof entries> }) {
   const id = useId();
   const trigger = useRef<HTMLButtonElement>(null);
   const menu = useRef<HTMLElement>(null);
-
-  const links = useMemo(() => entries(data, mode), [data, mode]);
 
   useEffect(() => {
     const panel = menu.current;

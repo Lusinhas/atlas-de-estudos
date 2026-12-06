@@ -47,3 +47,17 @@
     min-height: 42px;
   }
 }
+
+.st-formula-example {
+  border-color: #c0cde0;
+}
+.st-formula-example h2 {
+  color: #203c63;
+  letter-spacing: normal;
+}
+.st-formula-example h2 > svg {
+  width: 29.24px;
+  height: 29.24px;
+  padding: 5.12px;
+  color: #365b8c;
+}

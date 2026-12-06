@@ -25,7 +25,6 @@ export function Assessment({
           <h2>Verificação da aula</h2>
           <small>
             <span>3 questões</span>
-            <span aria-hidden="true">·</span>
             <span>Mínimo de 2 acertos</span>
           </small>
         </div>

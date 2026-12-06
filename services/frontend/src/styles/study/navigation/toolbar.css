@@ -45,6 +45,9 @@
   justify-self: start;
   min-width: 0;
 }
+.st-modes[data-count="3"] {
+  --mode-columns: 3;
+}
 @container reader-column (max-width: 768px) {
   .st-tabs {
     grid-template-columns: minmax(0, 1fr);
@@ -52,7 +55,7 @@
   }
   .st-tabs > .st-modes {
     display: grid;
-    grid-template-columns: repeat(4, minmax(max-content, 1fr));
+    grid-template-columns: repeat(var(--mode-columns, 4), minmax(max-content, 1fr));
     justify-self: stretch;
   }
 }

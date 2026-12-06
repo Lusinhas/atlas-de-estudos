@@ -113,3 +113,15 @@
 .st-examplebody blockquote li + li {
   margin-block-start: 0.45em;
 }
+
+.st-formula-example .st-examplebody {
+  gap: 16px;
+  padding-block: 16px var(--example-inset);
+  color: #293f5e;
+  font-weight: 430;
+}
+.st-formula-example .st-prompt {
+  color: inherit;
+  font-weight: 550;
+  line-height: 1.6;
+}

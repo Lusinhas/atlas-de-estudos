@@ -3,19 +3,20 @@ import { Icon } from "~/ui/elements";
 import { useMarker } from "./marker";
 import { labels, type Mode, modeLink } from "./options";
 
-export { labels, type Mode, modeLink } from "./options";
+export { labels, type Mode, modeLink, modesFor } from "./options";
 
 interface Props {
   mode: Mode;
+  modes: readonly Mode[];
   change: (next: Mode) => void;
   path: string;
   locked: boolean;
 }
 
-export function ModeRail({ mode, change, path, locked }: Props) {
+export function ModeRail({ mode, modes, change, path, locked }: Props) {
   const rail = useMarker(mode);
   const description = useId();
-  const options = (Object.keys(labels) as Mode[]).map((key) => ({
+  const options = modes.map((key) => ({
     key,
     label: (
       <>
@@ -27,7 +28,7 @@ export function ModeRail({ mode, change, path, locked }: Props) {
 
   return (
     <>
-      <div className="st-modes" ref={rail}>
+      <div className="st-modes" ref={rail} data-count={modes.length}>
         {options.map(({ key, label }) => (
           <a
             key={key}

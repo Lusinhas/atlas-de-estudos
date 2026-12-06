@@ -26,7 +26,7 @@ export const artwork: Record<string, string> = {
   arrow: "M4 12H19M13 6L19 12L13 18",
   down: "M6 9L12 15L18 9",
   clock: "M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM12 6v6l4 2",
-  compass: "M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM15.5 8.5l-2 5-5 2 2-5Z",
+  compass: "M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM15.5 8.5 13 14 8.5 16 10.5 11Z",
   bookmark: "M6 4h12v17l-6-4-6 4Z",
   lock: strokes.padlock,
   save: strokes.save,

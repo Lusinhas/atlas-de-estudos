@@ -31,7 +31,10 @@ export function Exercises({
           <header id={task.id === task.anchor ? undefined : task.id}>
             <h2 data-contents-title={task.title}>
               {task.category ? (
-                <small>{task.category}</small>
+                <small>
+                  <AtlasIcon name="edit" size={21} />
+                  {task.category}
+                </small>
               ) : (
                 <AtlasIcon name="edit" size={21} />
               )}

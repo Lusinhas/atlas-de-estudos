@@ -21,6 +21,24 @@
 .st-examplebody summary::-webkit-details-marker {
   display: none;
 }
+.st-formula-example .st-summary {
+  border: 0;
+  margin: 0;
+}
+.st-formula-example .st-summary summary {
+  display: inline-flex;
+  min-height: 42px;
+  max-width: 100%;
+  padding: 6.88px 12px;
+  border: 1px solid #b6c8df;
+  border-radius: 8px;
+  background: #f7faff;
+  color: #264a7c;
+  box-shadow: 0 2px #a5badc;
+}
+.st-formula-example .st-summary summary .st-fold-arrow {
+  order: -1;
+}
 .st-examplebody details[open] summary {
   color: #244574;
   background: #e8f0fc;

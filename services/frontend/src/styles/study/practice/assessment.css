@@ -1,5 +1,7 @@
 .st-assessment {
   overflow: hidden;
+  border-color: #afc3df;
+  border-radius: 12px;
 }
 .st-assessment > header {
   display: grid;
@@ -47,11 +49,13 @@
 .st-assessment header > .st-book {
   width: 43.2px;
   height: 43.2px;
+  background: #e9f1ff;
+  border-color: #bbcef1;
 }
 .st-assessment footer {
   display: flex;
-  border-top: 1px solid #c3d6ed;
-  background: #f3f6fc;
+  border-top: 1px solid #d4e1f1;
+  background: #f3f7fd;
   align-items: flex-start;
   gap: 8px;
   padding: 10.24px clamp(16px, 2vw, 23.2px);
@@ -82,10 +86,14 @@
   gap: 9.6px;
   flex-wrap: wrap;
   margin-top: 4.16px;
-  color: #486180;
+  color: #425c7d;
   font:
-    500 14.88px / 1.4 Inter,
+    570 14.88px / 1.4 Inter,
     sans-serif;
+}
+.st-assessment header small > span + span {
+  border-inline-start: 1px solid #b4c6df;
+  padding-inline-start: 9.6px;
 }
 @media (max-width: 720px) {
   .st-assessment > header {

@@ -74,6 +74,8 @@ test("abre uma publicação sem suplemento e preserva seu resumo", async () => {
     }),
   );
 
+  expect(page).not.toContain("Exemplos resolvidos");
+  expect(page).not.toContain("Sumário da aula");
   expect(page).toContain("Uma frase em inglês.");
   expect(page).toContain("A leitura completa desta aula ainda não está disponível.");
 });

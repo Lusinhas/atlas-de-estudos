@@ -2,10 +2,11 @@ import { type Mode, ModeRail } from "~/features/reading/modes";
 import type { Reading } from "~/features/reading/publication";
 import { Contents } from "./contents";
 
-export { labels, type Mode, modeLink } from "~/features/reading/modes";
+export { labels, type Mode, modeLink, modesFor } from "~/features/reading/modes";
 
 interface Props {
   mode: Mode;
+  modes: readonly Mode[];
   change: (next: Mode) => void;
   path: string;
   size: number;
@@ -17,7 +18,13 @@ interface Props {
 export function Tabs(p: Props) {
   return (
     <nav aria-label="Abas da aula" className="st-tabs st-box">
-      <ModeRail mode={p.mode} change={p.change} path={p.path} locked={p.locked} />
+      <ModeRail
+        mode={p.mode}
+        modes={p.modes}
+        change={p.change}
+        path={p.path}
+        locked={p.locked}
+      />
       {p.mode !== "rapida" && (
         <div className="st-options">
           <Contents data={p.data} mode={p.mode} />

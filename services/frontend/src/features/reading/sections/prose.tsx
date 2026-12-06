@@ -43,7 +43,7 @@ export function ProsePage({
             id={chapter.id}
             data-lead={index === 0 || undefined}
           >
-            <Heading>{chapter.title}</Heading>
+            {chapter.level !== undefined && <Heading>{chapter.title}</Heading>}
             {lead && (
               <p className="st-preface">
                 <AtlasIcon name="lesson" size={20} />

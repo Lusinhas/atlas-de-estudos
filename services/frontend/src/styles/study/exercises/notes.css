@@ -21,6 +21,13 @@
 .st-exercise .st-notes label > textarea {
   height: 96px;
   min-height: 96px;
+  padding: 10.4px 13.6px;
+  border: 1px solid #aabeda;
+  border-radius: 8px;
+  color: #223d61;
+  font:
+    440 16px / 1.5 Inter,
+    sans-serif;
   margin-top: 0;
   resize: vertical;
 }

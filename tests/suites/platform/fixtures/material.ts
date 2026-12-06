@@ -6,7 +6,12 @@ const drawing =
   '<path d="M2 20H118M2 5V20M60 10V20M118 5V20" fill="none" stroke="navy"/></svg>';
 const text = [{ type: "paragraph", text: "Compare os comprimentos indicados." }];
 const example = {
+  sourceId: "escala-local",
+  board: "BL",
+  year: 2026,
+  number: 1,
   prompt: "Qual é o comprimento do trajeto em metros?",
+  method: "Use a escala indicada no desenho.",
   steps: ["Multiplique pela escala."],
   answer: "Dez metros.",
 };
@@ -118,6 +123,9 @@ function training(db: Database, date: string, lesson: string) {
       `)
       .bind(
         JSON.stringify({
+          unit: null,
+          concept: null,
+          guided: null,
           assessment,
           examples: [example],
           editorialComment: "Nota de revisão da aula",
@@ -152,7 +160,16 @@ function strategy(db: Database, date: string) {
         )
         VALUES ('mapa', 'metodo', 'mapa', 'Interpretar um mapa', ?, ?, ?)
       `)
-      .bind(JSON.stringify(text), date, date),
+      .bind(
+        JSON.stringify([
+          { type: "heading", level: 2, text: "Ler a legenda" },
+          { type: "paragraph", text: "Localize a escala no mapa." },
+          { type: "heading", level: 2, text: "Comparar distâncias" },
+          ...text,
+        ]),
+        date,
+        date,
+      ),
     db
       .prepare(`
         INSERT INTO lesson_studies (source_key, document)

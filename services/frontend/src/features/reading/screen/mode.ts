@@ -1,13 +1,14 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { labels, type Mode, modeLink } from "~/features/reading/layout";
+import { type Mode, modeLink } from "~/features/reading/layout";
 
-function selected(url: URL): Mode {
+function selected(url: URL, modes: readonly Mode[]): Mode {
   const value = url.searchParams.get("modo") ?? "teoria";
-  return Object.hasOwn(labels, value) ? (value as Mode) : "teoria";
+  return modes.find((mode) => mode === value) ?? "teoria";
 }
 
-export function useReaderMode(initial: URL, path: string) {
-  const [mode, update] = useState(() => selected(initial));
+export function useReaderMode(initial: URL, path: string, modes: readonly Mode[]) {
+  const [requested, update] = useState(() => selected(initial, modes));
+  const mode = modes.includes(requested) ? requested : "teoria";
   const panel = useRef<HTMLDivElement>(null);
   const previous = useRef(mode);
 
@@ -24,24 +25,23 @@ export function useReaderMode(initial: URL, path: string) {
       return;
     }
 
-    const order = Object.keys(labels);
     const width = surface.getBoundingClientRect().width;
     const distance = Math.max(16, Math.round(width * 0.035));
-    const offset = order.indexOf(mode) > order.indexOf(from) ? distance : -distance;
+    const offset = modes.indexOf(mode) > modes.indexOf(from) ? distance : -distance;
     const arrival = surface.animate(
       [{ transform: `translateX(${offset}px)` }, { transform: "translateX(0)" }],
       { duration: 230, easing: "cubic-bezier(0.22, 0.78, 0.28, 1)" },
     );
 
     return () => arrival.cancel();
-  }, [mode]);
+  }, [mode, modes]);
 
   useEffect(() => {
-    const restore = () => update(selected(new URL(location.href)));
+    const restore = () => update(selected(new URL(location.href), modes));
     window.addEventListener("popstate", restore);
 
     return () => window.removeEventListener("popstate", restore);
-  }, []);
+  }, [modes]);
   function change(next: Mode) {
     if (next === mode) {
       return;

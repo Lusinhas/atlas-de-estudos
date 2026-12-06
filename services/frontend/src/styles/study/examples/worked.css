@@ -37,6 +37,9 @@
   gap: 16px;
   padding-top: 16px;
 }
+.st-worked-body .rich {
+  color: inherit;
+}
 .st-worked-body :where(.rich) > p {
   margin: 0;
   color: inherit;
@@ -44,10 +47,10 @@
 }
 .st-worked-definition {
   display: grid;
-  grid-template-columns: minmax(9rem, 0.26fr) minmax(0, 1fr);
+  grid-template-columns: minmax(8rem, max-content) minmax(0, 1fr);
   margin: 0;
   border: 1px solid #c9d9ec;
-  border-radius: 10px;
+  border-radius: 9px;
   overflow: hidden;
   background: #f1f6fc;
   color: #2a4260;
@@ -78,7 +81,8 @@
   color: #294665;
   background: #f6f9fe;
   border: 1px solid #c3d4e8;
-  border-radius: 10px;
+  border-radius: 11px;
+  box-shadow: 0 2px #c5d4e9;
   font-weight: 465;
   line-height: 1.63;
 }
@@ -121,7 +125,7 @@
 }
 .st-worked-answer dl > div {
   display: grid;
-  grid-template-columns: 1.6em 1fr;
+  grid-template-columns: 1.7rem minmax(0, 1fr);
   gap: 7.2px;
 }
 .st-worked-answer dt {
@@ -135,6 +139,9 @@
   margin: 0;
   font-weight: 475;
   line-height: 1.62;
+}
+.st-worked-answer :where(strong) + p {
+  margin-inline-start: 23.4px;
 }
 .st-worked-answer :where(dl) + p {
   margin-top: 7.2px;
@@ -156,11 +163,16 @@
   border: 0;
   margin: 0;
   min-width: 0;
-  border-bottom: 1px solid #bdcfe3;
+  border-bottom: 1px solid #cbd8e9;
 }
 .st-lab-choices button {
-  flex: 1 1 6em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 68px;
+  min-width: 0;
   min-height: 38px;
+  overflow-wrap: anywhere;
   padding: 6.4px 10.4px;
   font:
     650 14.08px / 1.42 Inter,
@@ -172,7 +184,7 @@
   box-shadow: 0 2px #a2b8d7;
 }
 .st-lab-choices button[aria-pressed="true"] {
-  border-color: transparent;
+  border-color: #7391c1;
   background: #cadaf5;
   box-shadow: none;
 }
@@ -204,7 +216,7 @@
 }
 .st-lab-interpretation {
   padding: 11.52px 16px 14.08px;
-  border-top: 1px solid #dce5ef;
+  border-top: 1px solid #d0ddea;
   background: #f7fafd;
 }
 .st-lab-interpretation h4 {
@@ -238,6 +250,7 @@
   color: #294665;
   background: #f4f8fd;
   border-color: #c2d3e6;
+  border-radius: 9px;
   font-size: 1.04em;
 }
 .st-worked-chapter .st-comparison > p,
@@ -253,12 +266,12 @@
   margin-top: 0;
 }
 
-.st-worked-kind {
+.st-worked .st-worked-kind {
   display: block;
-  margin-bottom: 5.6px;
-  color: #355c91;
+  margin-bottom: 2.4px;
+  color: #536d91;
   font:
-    650 13.28px / 1.56 Inter,
+    650 12.48px / 1.35 Inter,
     sans-serif;
   letter-spacing: normal;
 }

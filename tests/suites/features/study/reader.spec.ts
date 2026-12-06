@@ -50,7 +50,13 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
   await page.getByText("Recolher resolução", { exact: true }).click();
   await expect(answer).not.toBeVisible();
 
-  await page.goto(routes.leitura);
+  await page.goto(`${routes.estrategia}?modo=exemplos`);
+  const tabs = page.getByRole("navigation", { name: "Abas da aula" });
+  await expect(tabs.getByRole("link", { name: "Exemplos resolvidos" })).toHaveCount(0);
+  await expect(tabs.getByRole("link", { name: "Teoria" })).toHaveAttribute(
+    "aria-current",
+    "page",
+  );
   const trigger = page.getByRole("button", { name: "Sumário" });
   const contents = page.getByRole("navigation", { name: "Sumário da aula" });
   await trigger.focus();
@@ -70,6 +76,9 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
   await expect(page).toHaveURL(new RegExp(`${anchor}$`));
   await expect(contents).not.toBeVisible();
 
+  await page.goto(routes.leitura);
+  await expect(page.getByText("Um centímetro representa dez metros.")).toBeVisible();
+  await expect(trigger).toHaveCount(0);
   const notes = page.locator("summary").filter({ hasText: "Minhas anotações" });
   const draft = page.getByRole("textbox", { name: "Anotação sobre a aula" });
   await notes.click();
