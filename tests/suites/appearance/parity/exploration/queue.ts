@@ -24,11 +24,6 @@ export async function plan<T>(
   options: ExplorationOptions<T>,
   report: ExplorationReport,
 ) {
-  const entries: {
-    targets: Partial<Record<Side, Control>>;
-    step: Step;
-    key: string;
-  }[] = [];
   if (node.returnTo) {
     const step: Step = { operation: "back" };
     for (const side of node.sides) {
@@ -48,7 +43,7 @@ export async function plan<T>(
       }
     }
 
-    return [{ step, targets: {}, key: digest(step) }];
+    return [{ step, key: digest(step) }];
   }
 
   const { pairs, issues } = paired(controls);
@@ -56,69 +51,12 @@ export async function plan<T>(
     append(report.issues, `${node.state}: ${issue}`);
   }
 
-  for (const pair of pairs) {
-    const reserved = new Set<Side>();
-    for (const side of node.sides) {
-      const item = pair[side];
-      if (!item) {
-        continue;
-      }
-
-      let reason = deferred(item, options.mode);
-      if (item.destination) {
-        append(report.destinations, `${side} ${item.destination}`);
-        const origin =
-          side === "reference" ? options.referenceOrigin : options.candidateOrigin;
-        const href = await item.locator.evaluate(
-          (node) => node.closest("a")?.href || "",
-        );
-        if (href) {
-          const url = new URL(href);
-          if (url.origin !== origin || !["http:", "https:"].includes(url.protocol)) {
-            reason = "destino externo";
-          } else {
-            try {
-              append(report.destinations, `${side} ${route(href)}`);
-              if (
-                !reason &&
-                options.authorize &&
-                !(await options.authorize(href, side))
-              ) {
-                reason = "destino recusado pelo host";
-              }
-            } catch {
-              reason = "destino restrito";
-            }
-          }
-        }
-      }
-
-      if (reason) {
-        append(report.deferred, `${side} ${node.path} ${item.key}: ${reason}`);
-        reserved.add(side);
-      }
-    }
-
-    for (const step of await stepsFor(pair, (note) =>
-      append(
-        report.limitations,
-        `${node.path} ${(pair.reference ?? pair.candidate)?.key}: ${note}`,
-      ),
-    )) {
-      if (!["hover", "focus"].includes(step.operation)) {
-        for (const side of reserved) {
-          delete step[side];
-        }
-      }
-
-      if (!step.reference && !step.candidate) {
-        continue;
-      }
-
-      const key = digest(step);
-      if (!node.done.includes(key)) {
-        entries.push({ step, targets: pair, key });
-      }
+  const entries: Entry[] = [];
+  for (let offset = 0; offset < pairs.length; offset += 8) {
+    const batch = pairs.slice(offset, offset + 8);
+    const menus = await Promise.all(batch.map((pair) => readTargets(pair, node.sides)));
+    for (const menu of menus) {
+      entries.push(...(await authorizeSteps(menu, node, options, report)));
     }
   }
 
@@ -143,6 +81,112 @@ export async function plan<T>(
   }
 
   return entries.sort((a, b) => priority(a.step) - priority(b.step));
+}
+
+type Entry = { step: Step; key: string };
+
+type Pair = Partial<Record<Side, Control>>;
+
+async function readTargets(pair: Pair, sides: Side[]) {
+  const links: Partial<Record<Side, string>> = {};
+  const notes: string[] = [];
+  const [steps] = await Promise.all([
+    stepsFor(pair, (note) => append(notes, note)),
+    ...sides.map(async (side) => {
+      const item = pair[side];
+      if (item?.destination) {
+        links[side] = await item.locator.evaluate(
+          (node) => node.closest("a")?.href || "",
+        );
+      }
+    }),
+  ]);
+
+  return { pair, links, notes, steps: [...steps] };
+}
+
+async function authorizeSteps<T>(
+  menu: Awaited<ReturnType<typeof readTargets>>,
+  node: Visit,
+  options: ExplorationOptions<T>,
+  report: ExplorationReport,
+) {
+  const { pair, links, notes, steps } = menu;
+  const entries: Entry[] = [];
+  const reserved = new Set<Side>();
+  for (const side of node.sides) {
+    const item = pair[side];
+    if (!item) {
+      continue;
+    }
+
+    const reason = await restriction(item, links[side], side, options, report);
+    if (reason) {
+      append(report.deferred, `${side} ${node.path} ${item.key}: ${reason}`);
+      reserved.add(side);
+    }
+  }
+
+  for (const note of notes) {
+    append(
+      report.limitations,
+      `${node.path} ${(pair.reference ?? pair.candidate)?.key}: ${note}`,
+    );
+  }
+
+  for (const step of steps) {
+    if (!["hover", "focus"].includes(step.operation)) {
+      for (const side of reserved) {
+        delete step[side];
+      }
+    }
+
+    if (!step.reference && !step.candidate) {
+      continue;
+    }
+
+    const key = digest(step);
+    if (!node.done.includes(key)) {
+      entries.push({ step, key });
+    }
+  }
+
+  return entries;
+}
+
+async function restriction<T>(
+  item: Control,
+  href: string | undefined,
+  side: Side,
+  options: ExplorationOptions<T>,
+  report: ExplorationReport,
+) {
+  const reason = deferred(item, options.mode);
+  if (item.destination) {
+    append(report.destinations, `${side} ${item.destination}`);
+  }
+
+  if (!href) {
+    return reason;
+  }
+
+  const origin =
+    side === "reference" ? options.referenceOrigin : options.candidateOrigin;
+  const target = new URL(href);
+  if (target.origin !== origin || !["http:", "https:"].includes(target.protocol)) {
+    return "destino externo";
+  }
+
+  try {
+    append(report.destinations, `${side} ${route(href)}`);
+    if (!reason && options.authorize && !(await options.authorize(href, side))) {
+      return "destino recusado pelo host";
+    }
+  } catch {
+    return "destino restrito";
+  }
+
+  return reason;
 }
 
 export async function exercise<T>(
