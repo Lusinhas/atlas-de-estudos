@@ -186,3 +186,4 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
       - [layout.test.ts](../../tests/suites/platform/structure/layout.test.ts) — Confere profundidade, índices e agrupamento. Exercita a regra que mantém as suítes e suas referências visuais dentro de tests/suites/.
       - [origin.test.ts](../../tests/suites/platform/structure/origin.test.ts) — Verifica quais endereços podem ser usados como origem local nas suítes com operações de escrita.
+      - [sources.test.ts](../../tests/suites/platform/structure/sources.test.ts) — Confere a comparação de trechos de 80 tokens entre arquivos e revisões.

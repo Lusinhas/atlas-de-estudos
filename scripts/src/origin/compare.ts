@@ -2,12 +2,22 @@ import type { Document } from "./repository";
 
 const windowSize = 80;
 
-function tokens(body: string) {
-  return body.match(/[\p{L}_$][\p{L}\p{N}_$-]*|\d+(?:\.\d+)?|[^\s]/gu) ?? [];
-}
+function* fingerprints(body: string) {
+  const words = body.match(/[\p{L}_$][\p{L}\p{N}_$-]*|\d+(?:\.\d+)?|[^\s]/gu) ?? [];
+  const text = words.join("\u001f");
+  let start = 0;
+  let end = 0;
 
-function key(sequence: string[], start: number) {
-  return Bun.hash(sequence.slice(start, start + windowSize).join("\u001f"));
+  for (let i = 0; i < words.length; i++) {
+    const first = i + 1 - windowSize;
+    end += words[i].length;
+    if (first >= 0) {
+      yield Bun.hash(text.slice(start, end));
+      start += words[first].length + 1;
+    }
+
+    end++;
+  }
 }
 
 export class Comparison {
@@ -16,10 +26,7 @@ export class Comparison {
 
   constructor(current: Document[]) {
     for (const { path, body } of current) {
-      const words = tokens(body);
-
-      for (let i = 0; i + windowSize <= words.length; i++) {
-        const hash = key(words, i);
+      for (const hash of fingerprints(body)) {
         const paths = this.candidates.get(hash) ?? new Set();
 
         paths.add(path);
@@ -29,10 +36,8 @@ export class Comparison {
   }
 
   inspect(reference: Document) {
-    const words = tokens(reference.body);
-
-    for (let i = 0; i + windowSize <= words.length; i++) {
-      const paths = this.candidates.get(key(words, i));
+    for (const hash of fingerprints(reference.body)) {
+      const paths = this.candidates.get(hash);
 
       if (!paths) {
         continue;

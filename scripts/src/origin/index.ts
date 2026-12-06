@@ -11,29 +11,22 @@ function digest(value: string) {
 export async function compareSources(requested: string[]) {
   const current = currentSources();
   const previous = references(requested);
-  const shared = new Map<string, string>();
-  const inspected = new Set<string>();
-
-  for (const ref of previous) {
-    for (const file of priorSources(ref)) {
-      shared.set(digest(file.body), file.path);
-    }
-  }
-
-  const equal = current.filter(({ body }) => shared.has(digest(body)));
+  const referencePaths = new Map<string, string>();
   const comparison = new Comparison(current);
 
   for (const ref of previous) {
     for (const file of priorSources(ref)) {
       const hash = digest(file.body);
 
-      if (!inspected.has(hash)) {
+      if (!referencePaths.has(hash)) {
         comparison.inspect(file);
-        inspected.add(hash);
       }
+
+      referencePaths.set(hash, file.path);
     }
   }
 
+  const equal = current.filter(({ body }) => referencePaths.has(digest(body)));
   const overlaps = comparison.report();
   console.log(
     `Fontes verificadas: ${current.length}. Referências: ${previous.join(", ")}.`,
@@ -43,7 +36,7 @@ export async function compareSources(requested: string[]) {
   );
 
   for (const { path, body } of equal) {
-    console.log(`Igual: ${path} ↔ ${shared.get(digest(body))}`);
+    console.log(`Igual: ${path} ↔ ${referencePaths.get(digest(body))}`);
   }
 
   for (const line of overlaps) {
