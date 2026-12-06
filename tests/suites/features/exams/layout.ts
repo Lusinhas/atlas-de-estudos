@@ -51,11 +51,21 @@ export async function compareBoardSnapshot(panel: Locator, name: string) {
   const reduced = await page.evaluate(
     () => matchMedia("(prefers-reduced-motion: reduce)").matches,
   );
+  let alignment: Awaited<ReturnType<typeof page.addStyleTag>> | undefined;
   await page.emulateMedia({ reducedMotion: "reduce" });
   try {
     await page.evaluate(() => document.fonts.ready);
     await panel.scrollIntoViewIfNeeded();
     await page.mouse.move(0, 0);
+
+    const top = await panel.evaluate((region) => region.getBoundingClientRect().top);
+    alignment = await page.addStyleTag({
+      content: `.pr-archive {
+        position: relative;
+        inset-block-start: ${Math.round(top) - top}px;
+      }`,
+    });
+
     await expect(panel).toHaveScreenshot(name, {
       maxDiffPixels: 0,
       threshold: 0,
@@ -64,6 +74,7 @@ export async function compareBoardSnapshot(panel: Locator, name: string) {
       scale: "css",
     });
   } finally {
+    await alignment?.evaluate((style) => style.parentNode?.removeChild(style));
     await page.emulateMedia({ reducedMotion: reduced ? "reduce" : "no-preference" });
   }
 }

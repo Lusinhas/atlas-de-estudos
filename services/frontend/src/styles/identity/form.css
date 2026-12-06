@@ -8,22 +8,28 @@
   --field-gap: 1rem;
   margin-block: 1rem;
   gap: var(--field-gap);
+  border-radius: 0;
+  background: transparent;
 }
 .identity .editor-form label {
   font-weight: 650;
   gap: 0.45rem;
 }
+.identity-content .editor-form {
+  padding-block-start: 1.05rem;
+  border-block-start: 1px solid var(--border);
+}
 .identity .editor-form input:not([type="checkbox"], [type="radio"]) {
   min-height: 46px;
   padding: 0.7rem 0.85rem;
-  border: 1px solid #788dad;
+  border: 1px solid #66758e;
   border-radius: 8px;
-  background: #f8faff;
+  background: var(--inset);
 }
 .identity .editor-form input:focus-visible {
-  outline: 3px solid #2648cc;
+  outline: 2px solid var(--blue);
   outline-offset: 2px;
-  background: white;
+  background: var(--inset);
 }
 .identity .editor-form input[type="radio"] {
   width: auto;
@@ -41,9 +47,10 @@
 }
 .login-options {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 4px;
+  gap: 0 8px;
   margin-block: calc(2px - var(--field-gap));
   font-size: clamp(0.8125rem, 3vw, 0.875rem);
 }
@@ -64,11 +71,11 @@
   width: 1rem;
   height: 1rem;
   margin: 0;
-  accent-color: var(--blue);
+  accent-color: var(--action);
 }
 .identity .login-options a {
   text-decoration-thickness: 1px;
-  text-decoration-color: #91a6ca;
+  text-decoration-color: color-mix(in srgb, var(--blue) 55%, var(--paper));
 }
 .login-options a:is(:hover, :focus-visible) {
   text-decoration-color: currentColor;
@@ -78,21 +85,27 @@
   outline-offset: 2px;
 }
 .identity [role="alert"] {
-  color: #912d38;
+  color: #ffb4bd;
 }
 .identity dialog {
   max-width: min(32rem, 92vw);
 }
 @media (prefers-reduced-motion: no-preference) {
   .identity-content > * {
-    animation: welcome 280ms cubic-bezier(0.2, 0.75, 0.2, 1) both;
+    animation: identity-arrive 180ms var(--ease) both;
   }
-  .identity-visual img {
-    animation: settle 400ms cubic-bezier(0.2, 0.75, 0.2, 1) both;
+  .identity-visual > div {
+    animation: identity-arrive 240ms var(--ease) both;
   }
   .identity .editor-form input {
     transition:
       background 150ms,
       box-shadow 150ms;
+  }
+  @keyframes identity-arrive {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
   }
 }

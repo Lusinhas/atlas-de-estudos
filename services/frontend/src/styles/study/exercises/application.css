@@ -1,25 +1,24 @@
 .st-application {
   --application-inset: clamp(16.8px, 2.5vw, 26.4px);
-  border: 1px solid #b7c8df;
-  border-radius: 15px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
   overflow: hidden;
-  box-shadow: 0 2px 0 #c5d4e9;
-  color: #263b57;
-  background: white;
+  color: var(--text);
+  background: var(--paper);
   font:
-    435 var(--reader-font) / 1.62 Inter,
+    435 var(--reader-font) / 1.62 var(--typeface),
     sans-serif;
 }
 .st-application header {
   padding: 13.6px var(--application-inset);
-  background: #e8f0fc;
-  border-bottom: 1px solid #c6d6ec;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
 }
 .st-application h2 {
   margin: 0;
-  color: #203b66;
+  color: var(--ink);
   font:
-    720 1.27em / 1.28 Inter,
+    720 1.27em / 1.28 var(--typeface),
     sans-serif;
   letter-spacing: -0.032em;
 }
@@ -29,15 +28,15 @@
   justify-content: space-between;
   gap: 13.6px;
   padding: 16.8px var(--application-inset);
-  color: #263e63;
+  color: var(--ink);
   text-decoration: none;
 }
 .st-application small {
   display: block;
   margin-bottom: 0.21em;
-  color: #456387;
+  color: var(--muted);
   font:
-    580 14.4px / 1.62 Inter,
+    580 14.4px / 1.62 var(--typeface),
     sans-serif;
 }
 .st-apply-action {
@@ -48,18 +47,17 @@
   gap: 7.2px;
   padding: 6.4px 12.16px;
   min-height: 36px;
-  color: #264677;
-  background: white;
-  border: 1px solid #91aacd;
+  color: var(--blue);
+  background: var(--paper);
+  border: 1px solid var(--border);
   border-radius: 8px;
-  box-shadow: 0 2px 0 #a2b8d7;
   font:
-    650 14.08px / 1.42 Inter,
+    650 14.08px / 1.42 var(--typeface),
     sans-serif;
 }
 .st-application a:is(:hover, :focus-visible) .st-apply-action {
-  background-color: #eff5ff;
-  border-color: #7292c1;
+  background-color: var(--wash);
+  border-color: var(--blue);
 }
 @media (max-width: 720px) {
   .st-application a {

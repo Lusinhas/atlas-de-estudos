@@ -5,6 +5,33 @@ import type { Block } from "~/ui/practice/layout";
 import { Sources } from "./sources";
 
 export function DocumentBody({ blocks }: { blocks: Block[] }) {
+  return (
+    <div className="pr-documents">
+      {keyed(documents(blocks)).map(({ key, value }) => (
+        <div className="pr-document" key={key}>
+          <DocumentBlocks blocks={value} />
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function documents(blocks: Block[]) {
+  const packets: Block[][] = [];
+
+  for (const block of blocks) {
+    const packet = packets.at(-1);
+    if (!packet || (packet.at(-1)?.type === "source" && block.type !== "source")) {
+      packets.push([block]);
+    } else {
+      packet.push(block);
+    }
+  }
+
+  return packets;
+}
+
+function DocumentBlocks({ blocks }: { blocks: Block[] }) {
   const groups: Block[][] = [];
 
   for (const [index, block] of blocks.entries()) {

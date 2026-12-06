@@ -1,7 +1,7 @@
 .pr-reading {
   font-size: 16.32px;
-  color: #19275a;
-  line-height: 1.6;
+  color: var(--pr-ink);
+  line-height: 1.7;
 }
 .pr-reading > * + * {
   margin-top: 16px;
@@ -17,16 +17,15 @@
 }
 .pr-reading figure {
   margin-inline: 0;
-  border: 1px solid #c3d5ee;
+  border: 1px solid var(--pr-line);
   border-radius: 10px;
-  box-shadow: 0 2px 0 #c5d4e8;
   overflow: hidden;
 }
 .pr-reading blockquote {
-  background: #f1f6fc;
+  background: var(--pr-soft);
   padding: 13px 16px;
   margin: 0;
-  color: #28426c;
+  color: var(--pr-ink);
 }
 .pr-reading blockquote .rich p {
   white-space: pre-line;
@@ -38,20 +37,20 @@
 }
 .pr-reading figcaption {
   padding: 9px 16px;
-  background: #eaf0f8;
-  border-top: 1px solid #d7e1f0;
+  background: var(--pr-soft);
+  border-top: 1px solid var(--pr-line);
   font-size: 13.44px;
-  color: #495f81;
+  color: var(--pr-muted);
 }
 .pr-reading dl > div {
   display: flex;
   gap: 14px;
   padding-block: 7px;
-  border-top: 1px solid #dbe5f2;
+  border-top: 1px solid var(--pr-line);
 }
 .pr-reading dt {
   font-weight: 700;
-  color: #385780;
+  color: var(--pr-accent);
 }
 .pr-reading dd {
   margin: 0;
@@ -59,5 +58,5 @@
 .pr-choice > .pr-reading {
   font-size: 16px;
   line-height: 1.65;
-  color: #203652;
+  color: var(--pr-ink);
 }

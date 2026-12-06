@@ -11,18 +11,18 @@
   display: grid;
   align-items: stretch;
   grid-template-columns: repeat(2, minmax(0, 192px));
-  border-top: 1px solid #d8e2f2;
+  border-top: 1px solid var(--pr-line);
   padding-top: 16px;
   gap: 10.4px;
 }
 .pr-answer .pr-actions :is(.pr-button, label) {
-  --answer-shadow: #9aaed1;
+  --answer-shadow: var(--pr-shadow);
   --answer-depth: 3px;
   --answer-press: cubic-bezier(0.2, 0.75, 0.2, 1);
   min-height: 44px;
   padding: 8px 11.2px;
   font:
-    660 14.88px / 1.25 Inter,
+    660 14.88px / 1.25 var(--typeface),
     sans-serif;
   border-radius: 9px;
   box-shadow: 0 var(--answer-depth) var(--answer-shadow);
@@ -33,9 +33,9 @@
   align-items: center;
   justify-content: center;
   gap: 7.2px;
-  color: #405b8b;
-  border: 1px solid #acbfdf;
-  background: #f5f8ff;
+  color: var(--pr-ink);
+  border: 1px solid var(--pr-control-line);
+  background: var(--pr-paper);
   cursor: pointer;
 }
 .pr-answer .pr-actions label input {
@@ -48,37 +48,39 @@
   cursor: pointer;
 }
 .pr-answer label:has(input:focus-visible) {
-  outline: 3px solid #456ae4;
+  outline: 3px solid var(--pr-accent);
   outline-offset: 1px;
 }
 .pr-answer .pr-actions label:has(input:checked) {
-  --answer-shadow: #617fb5;
-  color: #21458d;
-  background: #dce8ff;
-  border-color: #5877b7;
+  --answer-shadow: var(--pr-shadow);
+  color: var(--pr-ink);
+  background: var(--pr-accent-soft);
+  border-color: var(--pr-accent);
 }
 .pr-answer > [role="status"]:empty {
   display: none;
 }
 .pr-answer .pr-actions .pr-button:disabled {
-  color: #54627a;
-  border-color: #94a4be;
-  box-shadow: 0 3px #a0aec7;
+  color: var(--pr-muted);
+  background: var(--pr-soft);
+  border-color: var(--pr-line);
+  box-shadow: 0 3px var(--pr-shadow);
 }
 .pr-answer .pr-actions .pr-button:enabled {
-  --answer-shadow: #253c81;
-  border-color: #192d76;
+  --answer-shadow: var(--pr-shadow);
+  background: var(--action);
+  border-color: var(--action);
 }
 @media (hover: hover) {
   .pr-answer .pr-actions :is(.pr-button:enabled, label):hover {
     --answer-depth: 4px;
   }
   .pr-answer .pr-actions .pr-button:enabled:hover {
-    background: #203eaf;
+    background: var(--action-hover);
   }
   .pr-answer .pr-actions label:not(:has(input:checked)):hover {
-    background: #e9f0ff;
-    border-color: #718cc1;
+    background: var(--pr-glacier);
+    border-color: var(--pr-accent);
   }
 }
 .pr-answer
@@ -96,13 +98,13 @@
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .pr-answer .pr-actions :is(.pr-button:enabled, label) {
+  .pr-answer .pr-actions :is(.pr-button, label) {
     transition:
       translate 145ms var(--answer-press),
       box-shadow 145ms var(--answer-press),
-      background-color 145ms,
-      border-color 145ms,
-      color 145ms;
+      background-color 145ms var(--answer-press),
+      border-color 145ms var(--answer-press),
+      color 145ms var(--answer-press);
   }
   @media (hover: hover) and (pointer: fine) {
     .pr-answer .pr-actions .pr-button:enabled:hover {
@@ -125,19 +127,29 @@
   .pr-answer-reveal {
     display: grid;
     grid-template-rows: 1fr;
-    transition:
-      grid-template-rows 260ms cubic-bezier(0.2, 0.75, 0.2, 1),
-      opacity 190ms ease-out;
+    transition: grid-template-rows 320ms cubic-bezier(0.2, 0.74, 0.25, 1);
   }
   .pr-answer-reveal > div {
     min-block-size: 0;
     overflow: clip;
     overflow-clip-margin: 2px;
   }
+  .pr-answer-reveal :is(.pr-response, .pr-classification) {
+    animation: answer-panel-entrance 320ms cubic-bezier(0.2, 0.74, 0.25, 1) both;
+  }
   @starting-style {
     .pr-answer-reveal {
       grid-template-rows: 0fr;
+    }
+  }
+  @keyframes answer-panel-entrance {
+    from {
       opacity: 0;
+      translate: 0 5px;
+    }
+    to {
+      opacity: 1;
+      translate: 0;
     }
   }
 }

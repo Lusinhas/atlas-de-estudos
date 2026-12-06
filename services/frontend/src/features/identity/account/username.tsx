@@ -2,6 +2,7 @@ import { AtSign, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { Action } from "~/features/identity/controls";
 import { updateUsername } from "~/features/identity/session";
+import { PanelSummary } from "~/ui/elements";
 
 export function Username({
   initial,
@@ -15,7 +16,7 @@ export function Username({
 
   return (
     <details className="panel account-panel account-disclosure disclosure">
-      <summary>
+      <PanelSummary className="press-feedback">
         <span className="account-glyph">
           <AtSign aria-hidden="true" size={21} />
         </span>
@@ -27,7 +28,7 @@ export function Username({
           {initial ? "Editar" : "Adicionar"}{" "}
           <ChevronDown aria-hidden="true" size={16} />
         </span>
-      </summary>
+      </PanelSummary>
       <div className="disclosure-content">
         <Action
           label="Salvar nome de usuário"

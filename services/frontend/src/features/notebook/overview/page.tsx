@@ -6,6 +6,13 @@ import { AtlasIcon, ButtonLink } from "~/ui/elements";
 import { Compose } from "./compose";
 import { EmptyBook } from "./empty";
 
+const shortcuts = [
+  ["/caderno/revisao", "history", "Revisão espaçada"],
+  ["/caderno/sem-rede", "download", "Estudar sem rede"],
+  ["/sincronizar", "devices", "Sincronizar aparelhos"],
+] as const;
+const mistakes = ["/caderno/erros", "question", "Caderno de erros"] as const;
+
 export function Book({ manual }: { manual: boolean }) {
   const heading = useRef<HTMLHeadingElement>(null);
   const { value, error } = useLoad(snapshot, { owner: "", rows: [] });
@@ -20,35 +27,34 @@ export function Book({ manual }: { manual: boolean }) {
 
   return (
     <>
-      <nav className="actions nb-tools" aria-label="Ferramentas do caderno">
-        <ButtonLink href="/caderno/revisao">
-          <AtlasIcon name="history" size={17} /> Revisão espaçada
-        </ButtonLink>
-        <ButtonLink href="/caderno/sem-rede">
-          <AtlasIcon name="download" size={17} /> Estudar sem rede
-        </ButtonLink>
-        {errors && <ButtonLink href="/caderno/erros">Caderno de erros</ButtonLink>}
+      <nav className="nb-tools" aria-label="Ferramentas do caderno">
+        {(errors ? [...shortcuts, mistakes] : shortcuts).map(([href, icon, label]) => (
+          <ButtonLink key={href} href={href} press>
+            <AtlasIcon name={icon} size={19} />
+            <span>{label}</span>
+            <AtlasIcon name="next" size={16} />
+          </ButtonLink>
+        ))}
       </nav>
-      <section>
+      <section className="nb-archive" aria-labelledby="nb-archive-title">
         <div className="nb-section">
-          <h2 ref={heading} tabIndex={-1}>
+          <AtlasIcon name="notebook" size={24} />
+          <h2 id="nb-archive-title" ref={heading} tabIndex={-1}>
             Seus registros
           </h2>
-          <ButtonLink href="/sincronizar">
-            <AtlasIcon name="devices" size={19} />
-            Sincronizar aparelhos
-          </ButtonLink>
         </div>
-        <Notice text={error} />
-        <Collection
-          key={value.owner}
-          compose={<Compose />}
-          empty={<EmptyBook />}
-          heading={heading}
-          rows={records}
-          owner={value.owner}
-          manual={manual}
-        />
+        <div className="nb-archive-body">
+          <Notice text={error} />
+          <Collection
+            key={value.owner}
+            compose={<Compose />}
+            empty={<EmptyBook />}
+            heading={heading}
+            rows={records}
+            owner={value.owner}
+            manual={manual}
+          />
+        </div>
       </section>
     </>
   );

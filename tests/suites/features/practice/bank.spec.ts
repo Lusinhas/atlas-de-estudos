@@ -74,8 +74,11 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
   await page.goto(path);
   const answer = page.getByRole("radio", { name: /A Um/ });
   await answer.check();
-  const badge = answer.locator("..").locator("strong");
-  await expect(badge).toHaveCSS("animation-name", "mark-alternative");
+  const alternative = answer.locator("..");
+  const badge = alternative.locator("strong");
+  await expect(alternative).toHaveCSS("transition-duration", "0.16s, 0.16s, 0.16s");
+  await expect(badge).toHaveCSS("transition-duration", "0.16s, 0.16s, 0.16s");
+  await expect(badge).toHaveCSS("animation-name", "none");
 
   const second = await context.newPage();
   await second.goto(path);
@@ -103,11 +106,12 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
   await expect(answer).toBeChecked();
   const key = form.getByRole("radio", { name: /B Dois Gabarito/ });
   await expect(key).toBeVisible();
-  await expect(answer.locator("..")).toHaveCSS(
-    "background-color",
-    "rgb(252, 243, 238)",
+  await expect(key.locator("..").locator(".pr-choice-key svg path")).toHaveCSS(
+    "animation-duration",
+    "0.32s",
   );
-  await expect(key.locator("..")).toHaveCSS("background-color", "rgb(237, 248, 243)");
+  await expect(answer.locator("..")).toHaveCSS("background-color", "rgb(68, 43, 42)");
+  await expect(key.locator("..")).toHaveCSS("background-color", "rgb(25, 59, 52)");
 
   const reason = form.getByRole("radio", { name: "Cálculo" });
   await reason.press("Space");
@@ -141,12 +145,25 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
 test("o material de apoio recolhe e reabre pelo teclado", async ({ page }) => {
   const site = await fixture();
   const text = "Use a tabela para comparar as quantidades.";
+  const second = "Uma escala aproxima o mapa da cidade.";
+  const sources = [
+    "Caderno de conferência. Texto de apoio.",
+    "Caderno de conferência. Trecho em versos.",
+  ];
 
   try {
     const db = await site.host.getD1Database("DB", "atlas-backend");
     await db
       .prepare("UPDATE questions SET context = ? WHERE id = ?")
-      .bind(JSON.stringify([{ type: "paragraph", text }]), question)
+      .bind(
+        JSON.stringify([
+          { type: "paragraph", text },
+          { type: "source", text: sources[0] },
+          { type: "quote", text: second },
+          { type: "source", text: sources[1] },
+        ]),
+        question,
+      )
       .run();
     await page.emulateMedia({ reducedMotion: "no-preference" });
     await page.goto(`${site.origin}/questoes/${question}`);
@@ -154,6 +171,12 @@ test("o material de apoio recolhe e reabre pelo teclado", async ({ page }) => {
     const summary = panel.locator("summary");
     const support = panel.getByText(text, { exact: true });
     await expect(support).toBeVisible();
+    const cards = panel.locator(".pr-document");
+    await expect(cards).toHaveCount(2);
+    await expect(cards.nth(0)).toContainText(text);
+    await expect(cards.nth(0)).toContainText(sources[0]);
+    await expect(cards.nth(1)).toContainText(second);
+    await expect(cards.nth(1)).toContainText(sources[1]);
     await page.setViewportSize({ width: 320, height: 640 });
     await expect(summary).toHaveCSS("height", "44px");
     await expect(summary).toHaveAccessibleName("Material de apoio");

@@ -1,6 +1,6 @@
 import type { Institution, Listing } from "~/features/practice/transport";
 import { clearState } from "~/ui/catalog/query";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon, Icon } from "~/ui/elements";
 import {
   Banner,
   caption,
@@ -68,38 +68,47 @@ export function Exams({
           </div>
         </div>
       </form>
-      <section className="pr-archive-results" data-catalog-results tabIndex={-1}>
-        <header className="pr-section pr-archive-heading">
-          <h2>
-            {formatCount(listing.total)} {listing.total === 1 ? "caderno" : "cadernos"}
-          </h2>
-          <a className="pr-button" href="/simulados">
-            Explorar simulados <Icon name="arrow" size={17} />
-          </a>
-        </header>
-        <ul aria-label="Cadernos de prova" className="pr-list">
-          {listing.items.map((exam) => (
-            <Row
-              key={exam.id}
-              href={examLink(exam)}
-              title={caption(exam.booklet) || exam.title}
-              action="Abrir caderno"
-              items={[exam.institution.shortName, exam.year, exam.phase]}
-            >
-              <p className="pr-question-count">
-                {exam.questionCount ?? 0}{" "}
-                {exam.questionCount === 1 ? "questão" : "questões"}
-              </p>
-            </Row>
-          ))}
-        </ul>
-        {!listing.items.length && (
-          <p className="pr-catalog-notice" role="status">
-            Nenhum caderno encontrado para essa seleção.
-          </p>
-        )}
-        <Pages url={url} {...listing} />
-      </section>
+      <div className="pr-collection pr-exam-collection">
+        <a className="pr-sim-shortcut" href="/simulados">
+          <AtlasIcon name="compass" size={25} />
+          <span>Explorar simulados</span>
+          <Icon name="arrow" size={17} />
+        </a>
+        <section
+          className="pr-archive-results pr-library-results"
+          data-catalog-results
+          tabIndex={-1}
+        >
+          <header className="pr-section pr-archive-heading">
+            <h2>
+              {formatCount(listing.total)}{" "}
+              {listing.total === 1 ? "caderno" : "cadernos"}
+            </h2>
+          </header>
+          <ul aria-label="Cadernos de prova" className="pr-list">
+            {listing.items.map((exam) => (
+              <Row
+                key={exam.id}
+                href={examLink(exam)}
+                title={caption(exam.booklet) || exam.title}
+                action="Abrir caderno"
+                items={[exam.institution.shortName, exam.year, exam.phase]}
+              >
+                <p className="pr-question-count">
+                  {exam.questionCount ?? 0}{" "}
+                  {exam.questionCount === 1 ? "questão" : "questões"}
+                </p>
+              </Row>
+            ))}
+          </ul>
+          {!listing.items.length && (
+            <p className="pr-catalog-notice" role="status">
+              Nenhum caderno encontrado para essa seleção.
+            </p>
+          )}
+          <Pages url={url} {...listing} />
+        </section>
+      </div>
     </Frame>
   );
 }

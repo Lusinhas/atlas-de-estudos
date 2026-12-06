@@ -1,5 +1,5 @@
 .practice .pr-explanation footer {
-  border-top: 1px solid #d5dfe9;
+  border-top: 1px solid var(--pr-line);
   padding-top: 12.8px;
   margin-top: clamp(15.2px, 1.35vw, 17.92px);
 }
@@ -13,13 +13,13 @@
   max-width: 100%;
   padding: 7.2px 11.2px 7.2px 8px;
   border-radius: 9px;
-  border-color: #bed0e8;
-  color: #294c80;
-  background: #f8fbff;
+  border-color: var(--pr-line);
+  color: var(--pr-accent);
+  background: var(--pr-soft);
   box-shadow: 0 2px 0 var(--pr-shadow);
   text-align: start;
   font:
-    650 14.56px / 1.35 Inter,
+    650 14.56px / 1.35 var(--typeface),
     sans-serif;
 }
 .pr-explanation footer i {
@@ -28,15 +28,15 @@
   width: 31.2px;
   height: 31.2px;
   border-radius: 6px;
-  color: #365b8c;
-  background: #e5eefb;
+  color: var(--pr-accent);
+  background: var(--pr-accent-soft);
 }
 .pr-explanation footer a > span {
   display: grid;
   gap: 1.28px;
 }
 .pr-explanation footer small {
-  color: #47577a;
+  color: var(--pr-muted);
   font-size: 12.16px;
   font-weight: 550;
 }

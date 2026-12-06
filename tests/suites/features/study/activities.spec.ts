@@ -48,14 +48,16 @@ test("a linha de aula preserva duração, título completo e progresso", async (
         .toBe(page.viewportSize()?.width);
 
       if (title === example) {
-        await expect(marker).toHaveCSS("color", "rgb(57, 88, 121)");
+        await expect(marker).toHaveCSS("color", "rgb(165, 179, 198)");
         await row.getByRole("button", { name: /^Concluir:/ }).click();
       }
 
-      await expect(marker).toHaveCSS("color", "rgb(35, 93, 81)");
+      await expect(marker).toHaveCSS("color", "rgb(168, 227, 202)");
       const completed = row.getByRole("button", { name: /^Reabrir:/ });
       await expect(completed).toHaveAttribute("aria-pressed", "true");
-      await expect(completed).toHaveCSS("background-color", "rgb(53, 118, 95)");
+      await completed.blur();
+      await page.mouse.move(0, 0);
+      await expect(completed).toHaveCSS("background-color", "rgb(41, 101, 79)");
       if (title === long && (page.viewportSize()?.width ?? 0) <= 720) {
         await name.tap();
       } else {

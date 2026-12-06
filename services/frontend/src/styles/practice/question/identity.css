@@ -3,8 +3,8 @@
   overflow: clip;
   border-radius: 15px;
   border: 1px solid var(--pr-line);
-  background: #f9fcff;
-  box-shadow: 0 2px 0 var(--pr-shadow);
+  background: var(--pr-paper);
+  box-shadow: 0 2px var(--pr-shadow);
   margin-bottom: 23.2px;
 }
 .practice .pr-question-head h1 {
@@ -16,7 +16,7 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background: #284e92;
+  background: var(--action);
   color: white;
   font: 760 clamp(41.6px, 5vw, 65.6px) / 0.98 var(--display);
   letter-spacing: normal;
@@ -24,7 +24,7 @@
 }
 .pr-question-head h1 span {
   font:
-    640 12.8px / 1.2 Inter,
+    640 12.8px / 1.2 var(--typeface),
     sans-serif;
 }
 .pr-question-head > div {
@@ -34,13 +34,13 @@
 }
 .pr-question-head p {
   font:
-    730 clamp(21.6px, 2.4vw, 32px) / 1.2 Inter,
+    730 clamp(21.6px, 2.4vw, 32px) / 1.2 var(--typeface),
     sans-serif;
   letter-spacing: -0.025em;
-  color: #263d61;
+  color: var(--pr-ink);
 }
 .pr-question-head p span {
-  color: #7a8da7;
+  color: var(--pr-muted);
 }
 .pr-question-head small {
   display: block;
@@ -48,7 +48,7 @@
   font-size: 14.72px;
   line-height: 1.45;
   font-weight: 500;
-  color: #536780;
+  color: var(--pr-muted);
 }
 .pr-question-head .pr-meta {
   overflow: clip;
@@ -56,9 +56,9 @@
   gap: 4.8px var(--fact-spacing);
 }
 .pr-question-head .pr-meta > span {
-  color: #375372;
+  color: var(--text);
   font:
-    600 13.76px / 1.42 Inter,
+    600 13.76px / 1.42 var(--typeface),
     sans-serif;
   gap: 5.6px;
 }
@@ -74,7 +74,7 @@
   height: 3.52px;
   transform: translate(-50%, -50%);
   border-radius: 50%;
-  background: #7891ad;
+  background: var(--pr-control-line);
 }
 @media (max-width: 416px) {
   .practice .pr-question-head h1 {

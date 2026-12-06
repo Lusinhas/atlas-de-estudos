@@ -6,7 +6,7 @@
 .st-paper th,
 .st-paper td {
   padding: 9px;
-  border: 1px solid #c4d5eb;
+  border: 1px solid var(--border);
   text-align: left;
 }
 .st-paper :is(dt, dd) {
@@ -18,14 +18,14 @@
 }
 .st-paper :where(dl) > div {
   padding: 6px;
-  border-bottom: 1px solid #d5e3f5;
+  border-bottom: 1px solid var(--border);
 }
 .st-summary {
   padding: 13px 17px;
 }
 .st-summary summary {
   font-weight: 690;
-  color: #244884;
+  color: var(--blue);
 }
 .st-summary a {
   display: block;
@@ -41,8 +41,8 @@
 .st-readingpanel {
   --disclosure-duration: 320ms;
   --disclosure-easing: ease-in-out;
-  background: #fbfcfe;
-  border-color: #c5d0de;
+  background: var(--paper);
+  border-color: var(--border);
   overflow: hidden;
 }
 .st-study .st-readingpanel > summary {
@@ -51,24 +51,27 @@
   gap: 9px;
   min-height: 44px;
   padding: 11px;
-  color: #2a4265;
+  color: var(--ink);
   list-style: none;
 }
 .st-study .st-readingpanel > summary:is(:hover, :focus-visible) {
-  background: #f2f6fc;
+  background: var(--surface);
+}
+.st-study .st-readingpanel[open] > summary {
+  background: var(--wash);
 }
 .st-study .st-readingpanel > summary:focus-visible {
   outline-offset: -3px;
 }
 .st-study .st-readingpanel > summary:is(:active, [data-pressed]) {
-  background: #dce9fc;
-  color: #183a76;
+  background: var(--wash);
+  color: var(--blue);
 }
 .st-readingpanel .st-book {
   border: 0;
   border-radius: 7px;
-  background: #eaf0f8;
-  color: #496389;
+  background: var(--wash);
+  color: var(--blue);
 }
 .st-readingpanel summary svg {
   stroke-width: 1.65;
@@ -76,7 +79,7 @@
 .st-readingpanel summary strong {
   flex: 1;
   font:
-    670 16px / 1.4 Inter,
+    670 16px / 1.4 var(--typeface),
     sans-serif;
 }
 .st-readingpanel[open] summary > svg {
@@ -84,7 +87,7 @@
 }
 .st-reading-body {
   padding: 14.4px;
-  border-top: 1px solid #dbe3ec;
+  border-top: 1px solid var(--border);
 }
 .st-reading-body a {
   display: block;
@@ -102,13 +105,13 @@
   padding: 12.5px 1.6px;
 }
 .st-bibliography li + li {
-  border-top: 1px solid #d2deed;
+  border-top: 1px solid var(--border);
 }
 .st-bibliography li a,
 .st-bibliography li strong {
-  color: #2b4873;
+  color: var(--ink);
   font:
-    660 15.68px / 1.4 Inter,
+    660 15.68px / 1.4 var(--typeface),
     sans-serif;
   margin: 0;
 }
@@ -117,10 +120,10 @@
   margin-top: 2.5px;
 }
 .st-bibliography p {
-  color: #435773;
-  background: #f4f7fb;
+  color: var(--muted);
+  background: var(--surface);
   font:
-    450 15.36px / 1.6 Inter,
+    450 15.36px / 1.6 var(--typeface),
     sans-serif;
   padding: 8.2px 9px;
   margin-top: 4.16px;
@@ -142,31 +145,30 @@
 .st-comparison h4 {
   letter-spacing: -0.018em;
   margin: 0;
-  color: #29446b;
+  color: var(--ink);
   font:
-    680 1.12em / 1.38 Inter,
+    680 1.12em / 1.38 var(--typeface),
     sans-serif;
 }
 .st-comparison .rich-table {
   min-width: 0;
   margin-top: 0.15em;
-  border: 1px solid #a6bad7;
-  border-radius: 13px;
-  background: white;
-  box-shadow: 0 2px #c5d4e9;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--paper);
 }
 .st-comparison .rich-table table {
   overflow-wrap: anywhere;
   border-collapse: separate;
   border-spacing: 0;
   font:
-    420 var(--table-font, 1em) / 1.52 Inter,
+    420 var(--table-font, 1em) / 1.52 var(--typeface),
     sans-serif;
 }
 .st-comparison tbody th {
   background: transparent;
   font-weight: 590;
-  color: #304762;
+  color: var(--text);
 }
 .st-comparison .rich-table th,
 .st-comparison .rich-table td {
@@ -174,7 +176,7 @@
   vertical-align: top;
   padding: var(--table-block, 11.84px) var(--table-inline, 15.2px);
   border: 0;
-  border-top: 1px solid #cbd8e9;
+  border-top: 1px solid var(--border);
 }
 .st-comparison .rich-table :is(th, td) p {
   font: inherit;
@@ -184,24 +186,45 @@
 .st-worked-chapter .rich .st-comparison > p {
   margin: 0;
   max-width: 70ch;
-  color: #415776;
+  color: var(--muted);
 }
 .st-comparison tbody tr:nth-child(even) {
-  background: #f6f9fe;
+  background: var(--inset);
 }
 .st-comparison tbody tr:first-child > :is(th, td) {
   border-top: 0;
 }
 .st-comparison .rich-table thead th {
   border-top: 0;
-  border-bottom: 1px solid #aebfda;
-  background: #e6effd;
+  border-bottom: 1px solid var(--border);
+  background: var(--wash);
   font:
-    680 0.94em / 1.48 Inter,
+    680 0.94em / 1.48 var(--typeface),
     sans-serif;
-  color: #284268;
+  color: var(--ink);
 }
 
 .st-comparison .rich-table :is(th, td):not(:first-child) {
-  border-inline-start: 1px solid #cbd8e9;
+  border-inline-start: 1px solid var(--border);
+}
+.st-comparison .rich-table td .katex {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+@container reader-column (max-width: 360px) {
+  :is(.st-paper, .st-worked-chapter):has(.st-comparison) {
+    padding-inline: 12px;
+  }
+  .st-comparison {
+    --table-font: 0.84em;
+    --table-block: 8px;
+    --table-inline: 5px;
+    --table-cell: 0;
+  }
+  .st-comparison .rich-table table {
+    overflow-wrap: normal;
+  }
+  .st-comparison .rich-table .katex {
+    font-size: 1.08em;
+  }
 }

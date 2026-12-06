@@ -1,30 +1,49 @@
+.practice {
+  --pr-paper: var(--paper);
+  --pr-soft: var(--inset);
+  --pr-glacier: var(--wash);
+  --pr-ink: var(--ink);
+  --pr-muted: var(--muted);
+  --pr-accent: var(--blue);
+  --pr-accent-soft: #293d61;
+  --pr-line: var(--border);
+  --pr-control-line: #647490;
+  --pr-shadow: var(--shadow);
+  --pr-success: #a8e2c6;
+  --pr-success-fill: #193b34;
+  --pr-success-line: #579985;
+  --pr-success-action: #20614d;
+  --pr-error: #ffc2b4;
+  --pr-error-fill: #442b2a;
+  --pr-error-line: #b6796d;
+  --pr-error-action: #843c36;
+  --pr-warning: #f5d793;
+  --pr-warning-fill: #3c3220;
+  --pr-warning-line: #927642;
+}
 .wrap.page.practice {
-  --pr-line: #b5c7de;
   --pr-indent: 1.65em;
   --pr-gap: clamp(21.6px, 2.7vw, 36px);
-  --pr-shadow: #c5d4e9;
   width: min(1224px, calc(100% - 80px));
   margin-inline: auto;
-  color: #19275a;
+  color: var(--pr-ink);
 }
 .pr-section {
   display: flex;
   margin: var(--pr-gap) 0 14.4px;
   padding-bottom: 9.6px;
-  border-bottom: 1px solid #c9d6e7;
 }
 .practice .pr-section h2 {
-  color: #203652;
-  font: 730 clamp(26.4px, 2.55vw, 38px) / 1.13 var(--display);
+  color: var(--pr-ink);
+  font: 760 clamp(29px, 2.85vw, 41px) / 1.1 var(--display);
   letter-spacing: -0.022em;
   margin: 0;
 }
 .pr-card,
 .pr-form {
-  background: white;
+  background: var(--pr-paper);
   border: 1px solid var(--pr-line);
-  border-radius: 13px;
-  box-shadow: 0 2px 0 var(--pr-shadow);
+  border-radius: 11px;
   min-width: 0;
 }
 .pr-card + .pr-card,
@@ -36,19 +55,19 @@
 }
 .practice .pr-tool-title {
   font:
-    675 23.04px / 1.32 Inter,
+    675 23.04px / 1.32 var(--typeface),
     sans-serif;
   letter-spacing: -0.025em;
   display: flex;
   align-items: center;
   gap: 10px;
-  color: #284374;
+  color: var(--pr-ink);
 }
 .pr-tool-title i,
 .pr-tabs i {
-  background: #e5eefb;
-  border: 1px solid #b5cfff;
-  color: #2b5798;
+  background: var(--pr-accent-soft);
+  border: 1px solid var(--pr-line);
+  color: var(--pr-accent);
   border-radius: 8px;
   display: grid;
   place-items: center;
@@ -74,9 +93,7 @@
 .pr-question-grid .pr-between .pr-button {
   text-align: center;
   padding-block: 9.92px;
-  color: #2c4e7e;
-  border-color: #94adcf;
-  box-shadow: 0 2px #a1b6d4;
+  color: var(--pr-accent);
   font-weight: 660;
 }
 .pr-question-grid .pr-between .pr-button:first-child svg {
@@ -85,8 +102,7 @@
 .pr-question-grid .pr-between .pr-button.primary {
   font-weight: 660;
   color: white;
-  border-color: #192d76;
-  box-shadow: 0 2px #253c81;
+  border-color: var(--action);
 }
 @media (max-width: 680px) {
   .pr-between .pr-button {

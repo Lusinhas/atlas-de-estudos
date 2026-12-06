@@ -1,9 +1,9 @@
 .pr-explanation {
-  background: white;
+  background: var(--pr-paper);
   padding: 16.8px clamp(16.8px, 2vw, 26.4px) 18.4px;
-  color: #243750;
+  color: var(--pr-ink);
   font:
-    430 clamp(16px, 1.2vw, 16.56px) / 1.65 Inter,
+    430 clamp(16px, 1.2vw, 16.56px) / 1.65 var(--typeface),
     sans-serif;
 }
 .pr-explanation .pr-reading {
@@ -15,16 +15,16 @@
 }
 .pr-explanation h3 {
   font:
-    720 clamp(18.4px, 1.5vw, 20.96px) / 1.35 Inter,
+    720 clamp(18.4px, 1.5vw, 20.96px) / 1.35 var(--typeface),
     sans-serif;
   letter-spacing: -0.023em;
-  color: #233e66;
+  color: var(--pr-ink);
   margin: 0 0 10.88px;
 }
 .pr-explanation > p {
   margin: 12px 0 0;
   padding-inline-start: 12.8px;
-  border-inline-start: 2px solid #afc3dd;
+  border-inline-start: 2px solid var(--pr-line);
 }
 .pr-key,
 .pr-key > span {
@@ -34,18 +34,18 @@
 }
 .pr-key {
   justify-content: space-between;
-  border: 1px solid #b8d4cc;
+  border: 1px solid var(--pr-success-line);
   border-radius: 9px;
-  background: #eaf5f1;
-  color: #215447;
+  background: var(--pr-success-fill);
+  color: var(--pr-success);
   padding: 9.28px 13.76px;
   margin-bottom: clamp(15.2px, 1.35vw, 17.92px);
   font:
-    610 14.72px / 1.4 Inter,
+    610 14.72px / 1.4 var(--typeface),
     sans-serif;
 }
 .pr-key svg {
-  background: #246c56;
+  background: var(--pr-success-action);
   border-radius: 8px;
   padding: 5.92px;
   stroke-width: 2.1;
@@ -60,9 +60,9 @@
   font-weight: 500;
 }
 .pr-key b {
-  background: white;
-  border: 1px solid #9dc4b5;
-  color: #165a45;
+  background: var(--pr-paper);
+  border: 1px solid var(--pr-success-line);
+  color: var(--pr-success);
   border-radius: 8px;
   display: grid;
   place-items: center;

@@ -2,18 +2,18 @@
   font-size: 16.32px;
   font-weight: 450;
   line-height: 1.65;
-  color: #283c5e;
+  color: var(--pr-ink);
   margin: 0;
 }
 .pr-reference-body h3 {
   margin: 0 0 11.2px;
   font:
-    720 clamp(18.4px, 1.6vw, 22.4px) / 1.25 Inter,
+    720 clamp(18.4px, 1.6vw, 22.4px) / 1.25 var(--typeface),
     sans-serif;
   letter-spacing: -0.035em;
 }
 .pr-reference .pr-reference-body h3 {
-  color: #233a61;
+  color: var(--pr-ink);
 }
 .pr-reference-body ul {
   display: grid;
@@ -23,24 +23,24 @@
   list-style: none;
 }
 .pr-reference-body li {
-  border: 1px solid #d3def0;
+  border: 1px solid var(--pr-line);
   border-radius: 9px;
   padding: 15.2px 16px;
-  background: #f4f7fc;
+  background: var(--pr-soft);
 }
 .pr-reference li small {
   margin-bottom: 3.84px;
-  color: #46628e;
+  color: var(--pr-muted);
   font:
-    650 13.44px / 1.4 Inter,
+    650 13.44px / 1.4 var(--typeface),
     sans-serif;
 }
 .pr-reference-body h4 {
   margin: 0 0 5.6px;
   font:
-    680 16.64px / 1.43 Inter,
+    680 16.64px / 1.43 var(--typeface),
     sans-serif;
-  color: #253d67;
+  color: var(--pr-ink);
 }
 .pr-reference-body .pr-actions {
   margin-top: 16px;
@@ -52,19 +52,19 @@
 }
 .pr-examples {
   margin-top: 20.8px;
-  background: white;
-  border: 1px solid #c4d2e5;
+  background: var(--pr-paper);
+  border: 1px solid var(--pr-line);
   border-radius: 13px;
   padding: clamp(14.4px, 1.65vw, 23.2px);
 }
 .pr-examples p {
   font-size: 16px;
   font-weight: 400;
-  color: #19275a;
+  color: var(--pr-ink);
 }
 .practice .pr-reference-body footer {
-  background: #f0f4fb;
-  border: 1px solid #c9d6e8;
+  background: var(--pr-soft);
+  border: 1px solid var(--pr-line);
   border-radius: 12px;
   margin-top: 14.4px;
   padding: 16px 14.4px;

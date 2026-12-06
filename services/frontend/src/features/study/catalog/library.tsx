@@ -1,11 +1,19 @@
 import { areas, type Collection } from "~/features/study/course";
 import { Banner, Section, Trail } from "~/features/study/layout";
 import { libraryFilters, updated } from "~/features/study/routing";
+import { AtlasIcon, Illustration } from "~/ui/elements";
 import { DrawIcon } from "~/ui/elements/symbols";
+import { StudyObject } from "~/ui/sculpture";
 import { Filter } from "./filter";
 import { Results } from "./results";
 
 const arrow = "M4 12h15 m-6-6 6 6-6 6";
+const areaIcons: Record<string, string> = {
+  humanas: "lesson",
+  linguagens: "essay",
+  matematica: "exam",
+  natureza: "compass",
+};
 
 export function Library({ url, data }: { url: URL; data: Collection }) {
   const filters = libraryFilters(url);
@@ -19,7 +27,7 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
       <Banner
         large
         title="Biblioteca de aulas"
-        image="/art/sections/library.png"
+        visual={<StudyObject kind="shelf" />}
         description="Explore as áreas de conhecimento e escolha sua próxima leitura."
       />
       <Section title="Explore por área">
@@ -28,20 +36,20 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
             <a
               key={key}
               data-area={key}
-              data-relief=""
               aria-current={key === area ? "true" : undefined}
               href={updated(url, "area", key === area ? null : key)}
             >
-              <span className="st-area-art">
-                <img
-                  alt=""
+              <div className="st-area-art" aria-hidden="true">
+                <Illustration
+                  as="div"
                   src={
                     "/art/sections/area-" +
                     key +
                     (["matematica", "natureza"].includes(key) ? ".webp" : ".png")
                   }
                 />
-              </span>
+                <AtlasIcon name={areaIcons[key] ?? "lesson"} size={26} />
+              </div>
               <strong>{label}</strong>
               <span className="st-area-indicator" aria-hidden="true">
                 {key === area ? (
@@ -54,34 +62,36 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
           ))}
         </nav>
       </Section>
-      <Section title="Encontre uma aula">
-        <Filter params={filters} facets={data.facets} />
-      </Section>
-      {filtered ? (
-        <Results url={url} data={data} />
-      ) : (
-        <Section title="Cursos por disciplina">
-          {!courses.length && (
-            <p role="status">Nenhum curso encontrado nesta seleção.</p>
-          )}
-          <ul className="st-courses">
-            {courses.map((course) => (
-              <li key={course.id}>
-                <a href={`/aulas/${course.slug}`} data-relief="">
-                  <strong>{course.title}</strong>
-                  <span>
-                    {course.stageCount
-                      ? `${course.stageCount} ${course.stageCount === 1 ? "etapa" : "etapas"} · `
-                      : ""}
-                    {`${course.count ?? 0} ${course.count === 1 ? "aula" : "aulas"}`}
-                  </span>
-                  <DrawIcon stroke={arrow} size={17} weight={1.65} />
-                </a>
-              </li>
-            ))}
-          </ul>
+      <div className="st-library">
+        <Section title="Encontre uma aula">
+          <Filter params={filters} facets={data.facets} />
         </Section>
-      )}
+        {filtered ? (
+          <Results url={url} data={data} />
+        ) : (
+          <Section title="Cursos por disciplina">
+            {!courses.length && (
+              <p role="status">Nenhum curso encontrado nesta seleção.</p>
+            )}
+            <ul className="st-courses">
+              {courses.map((course) => (
+                <li key={course.id}>
+                  <a href={`/aulas/${course.slug}`}>
+                    <strong>{course.title}</strong>
+                    <span>
+                      {course.stageCount
+                        ? `${course.stageCount} ${course.stageCount === 1 ? "etapa" : "etapas"} · `
+                        : ""}
+                      {`${course.count ?? 0} ${course.count === 1 ? "aula" : "aulas"}`}
+                    </span>
+                    <DrawIcon stroke={arrow} size={17} weight={1.65} />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </Section>
+        )}
+      </div>
     </>
   );
 }

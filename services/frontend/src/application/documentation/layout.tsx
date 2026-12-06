@@ -1,10 +1,9 @@
-import { Brand } from "~/ui/common";
-import { ButtonLink, PageHeader } from "~/ui/elements";
-import { Links } from "~/ui/header/links";
+import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { Header } from "~/ui/header";
 
 export function Layout({ restricted }: { restricted: boolean }) {
   return (
-    <html lang="pt-BR" data-session={restricted ? "" : undefined}>
+    <html className="dark-mode" lang="pt-BR" data-session={restricted ? "" : undefined}>
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -19,19 +18,15 @@ export function Layout({ restricted }: { restricted: boolean }) {
         <a className="skip" href="#conteudo">
           Ir para o conteúdo
         </a>
-        <header className="mast">
-          <div className="wrap api-docs-mast">
-            <Brand />
-            <ButtonLink href="/api/openapi.json">OpenAPI em JSON</ButtonLink>
-          </div>
-          <nav aria-label="Seções de estudo" className="sections">
-            <div className="wrap">
-              <Links path="/api/docs" />
-            </div>
-          </nav>
-        </header>
+        <Header url={new URL("https://atlas.local/api/docs")} editorial={false} />
         <main id="conteudo" className="wrap page api-docs" tabIndex={-1}>
-          <PageHeader title="Documentação da API" />
+          <header className="api-docs-banner">
+            <h1>Documentação da API</h1>
+            <ButtonLink href="/api/openapi.json">
+              <AtlasIcon name="exam" size={19} />
+              OpenAPI em JSON
+            </ButtonLink>
+          </header>
           <div id="swagger-ui" />
           <noscript>
             <p className="panel">Consulte a especificação pelo link OpenAPI em JSON.</p>

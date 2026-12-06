@@ -8,14 +8,14 @@
   align-items: center;
   gap: 8px;
   padding: 9px 12px;
-  border: 1px solid #cad6e6;
+  border: 1px solid var(--border);
   border-radius: 7px;
   margin-top: 5px;
   font-weight: 480;
   cursor: pointer;
 }
 .st-pilot input {
-  accent-color: #324f9a;
+  accent-color: var(--blue);
 }
 .st-pilot .st-actions {
   margin-top: 13px;
@@ -29,7 +29,7 @@
   height: auto;
   padding: 0;
   margin: 12px auto;
-  color: #284763;
+  color: var(--text);
 }
 .st-pilot table {
   margin: 16px 0;

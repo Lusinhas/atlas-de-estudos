@@ -1,6 +1,7 @@
 import { useId, useState } from "react";
 import type { HandleError } from "~/features/notebook/shared";
 import { InvalidPhrase } from "~/features/vault/identity";
+import { AtlasIcon } from "~/ui/elements";
 
 export function ConnectForm({
   recover,
@@ -35,7 +36,12 @@ export function ConnectForm({
         submit(name, recover ? phrase : undefined, phraseError);
       }}
     >
-      <h3>{recover ? "Já tenho uma frase" : "Este é meu primeiro aparelho"}</h3>
+      <h3>
+        <span className="nb-form-mark">
+          <AtlasIcon name={recover ? "lock" : "devices"} size={19} />
+        </span>
+        {recover ? "Já tenho uma frase" : "Este é meu primeiro aparelho"}
+      </h3>
       <label>
         Nome deste aparelho
         <input

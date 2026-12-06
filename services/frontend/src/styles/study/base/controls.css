@@ -1,11 +1,10 @@
 .st-box {
-  background: white;
-  border: 1px solid #b5c7de;
-  border-radius: 13px;
-  box-shadow: 0 2px 0 #c5d4e9;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 10px;
 }
 .st-study :focus-visible {
-  outline: 3px solid #2658cf;
+  outline: 2px solid var(--blue);
   outline-offset: 3px;
 }
 .st-study .st-btn {
@@ -13,32 +12,34 @@
   justify-content: center;
   align-items: center;
   min-height: 37px;
-  background: #fff;
-  border: 1px solid #9ab7e4;
-  color: #274886;
-  border-radius: 8px;
-  box-shadow: 0 2px 0 #acc4e4;
+  background: var(--paper);
+  border: 1px solid var(--field-border);
+  color: var(--blue);
+  border-radius: 7px;
   padding: 7px 14px;
   font:
-    650 14.08px / 1.4 Inter,
+    650 14.08px / 1.4 var(--typeface),
     sans-serif;
   cursor: pointer;
   text-align: center;
 }
 .st-study .st-primary {
-  background: #2947c9;
-  border: 2px solid #192d72;
+  background: var(--action);
+  border-color: var(--action);
   color: white;
-  font-weight: 760;
-  box-shadow: 0 4px 0 #172864;
-  border-radius: 10px;
+  font-weight: 720;
+  box-shadow: 0 1px var(--shadow);
   padding: 9px 17px;
 }
+.st-study .st-btn:where(:hover, :focus-visible):where(:not(.st-primary, :disabled)) {
+  background: var(--wash);
+  border-color: var(--blue);
+}
 .st-study .st-banner .st-btn {
-  background: #2648cc;
-  border: 2px solid #192d76;
-  border-radius: 11px;
-  box-shadow: 0 4px #192d76;
+  background: var(--action);
+  border-color: var(--action);
+  border-radius: 8px;
+  box-shadow: 0 1px var(--shadow);
   color: white;
   padding: 0.62rem 1.1rem;
   font-size: 16px;
@@ -48,9 +49,16 @@
 .st-study .st-btn:active:where(:not([data-relief], :disabled, [aria-disabled="true"])) {
   box-shadow: none;
 }
+.st-study
+  :is(.st-primary, .st-banner .st-btn):where(:hover, :focus-visible):not(
+    :disabled,
+    [aria-disabled="true"]
+  ) {
+  background: var(--action-hover);
+  border-color: var(--action-hover);
+}
 .st-study a[data-relief] {
   --card-lift: 0px;
-  box-shadow: 0 calc(2px - var(--card-lift)) var(--card-edge, #c5d4e9);
   transform: none;
 }
 .st-study a[data-relief]:focus-visible {
@@ -79,14 +87,13 @@
   }
   .st-study
     .st-btn:active:where(:not([data-relief], :disabled, [aria-disabled="true"])) {
-    transform: translateY(2px);
+    transform: translateY(1px);
   }
   .st-study a[data-relief] {
     --card-motion: cubic-bezier(0.2, 0.75, 0.2, 1);
     translate: 0 var(--card-lift);
     transition:
       translate 135ms var(--card-motion),
-      box-shadow 135ms var(--card-motion),
       background-color 135ms ease,
       border-color 135ms ease,
       color 135ms ease;
@@ -106,7 +113,7 @@
   gap: 10px;
 }
 .st-study :is(label, legend) {
-  color: #243b59;
+  color: var(--text);
   font-weight: 630;
   font-size: 14px;
 }
@@ -114,11 +121,11 @@
   display: block;
   width: 100%;
   margin-top: 7px;
-  background: #fbfdff;
-  border: 1px solid #9aaecb;
+  background: var(--inset);
+  border: 1px solid var(--field-border);
   padding: 11px;
   border-radius: 7px;
-  color: #243b59;
+  color: var(--ink);
   font: inherit;
   font-weight: 430;
   min-height: 44px;
@@ -126,15 +133,80 @@
 .st-study textarea {
   min-height: 90px;
 }
+.st-study :is(a, button) svg {
+  vertical-align: middle;
+}
+.st-study .pr-select {
+  --select-gutter: 2.65rem;
+  position: relative;
+  display: block;
+}
+.st-study .pr-select select {
+  display: block;
+  appearance: none;
+  inline-size: 100%;
+  min-block-size: 48px;
+  margin: 0;
+  padding-block: 0.6rem;
+  padding-inline: 0.85rem calc(var(--select-gutter) + 0.42rem);
+  border: 1px solid var(--field-border);
+  border-radius: 8px;
+  background: var(--inset);
+  color: var(--ink);
+  font: inherit;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.st-study .pr-select::after {
+  position: absolute;
+  inset-block: 1px;
+  inset-inline-end: 1px;
+  inline-size: var(--select-gutter);
+  border-inline-start: 1px solid var(--field-border);
+  border-radius: 0 7px 7px 0;
+  background: var(--wash);
+  content: "";
+  pointer-events: none;
+}
+.st-study .pr-select > svg {
+  position: absolute;
+  z-index: 1;
+  inset-inline-end: calc((var(--select-gutter) - 16px) / 2 + 1px);
+  color: var(--blue);
+  stroke: currentColor;
+  pointer-events: none;
+}
+.st-study .pr-select:focus-within::after {
+  border-color: var(--blue);
+  background: var(--action);
+}
+.st-study .pr-select:focus-within > svg {
+  color: white;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .st-study .pr-select::after {
+    transition: background-color 145ms var(--ease);
+  }
+}
+@media (forced-colors: active) {
+  .st-study .pr-select select {
+    appearance: auto;
+    padding-inline-end: 0.85rem;
+  }
+  .st-study .pr-select::after,
+  .st-study .pr-select > svg {
+    display: none;
+  }
+}
 .st-number {
   display: grid;
   place-items: center;
   min-width: 22px;
   height: 22px;
-  border: 1px solid #9ab5d6;
+  border: 1px solid var(--border);
   border-radius: 50%;
   font-size: 13px;
-  color: #385883;
+  color: var(--muted);
 }
 .st-book {
   display: inline-grid;
@@ -142,13 +214,10 @@
   flex: none;
   width: 35px;
   height: 35px;
-  background: #e5effc;
-  border: 1px solid #b5d0f0;
+  background: var(--wash);
+  border: 1px solid var(--border);
   border-radius: 8px;
-  color: #38619e;
-}
-.st-study :is(a, button) svg {
-  vertical-align: middle;
+  color: var(--blue);
 }
 @media (prefers-reduced-motion: reduce) {
   .st-study * {

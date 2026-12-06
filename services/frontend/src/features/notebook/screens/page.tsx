@@ -5,6 +5,7 @@ import { type Choice, Offline, readCatalog } from "~/features/offline/library";
 import { Reader } from "~/features/offline/reader";
 import { Sync } from "~/features/vault/connection";
 import { PageHeader } from "~/ui/elements";
+import { StudyObject } from "~/ui/sculpture";
 import { Connection } from "./connection";
 
 const pages = {
@@ -75,6 +76,7 @@ export function Page({ url: input, data }: { url: string | URL; data: unknown })
         title={title}
         description={offlineDisabled ? undefined : description}
         image={image ? `/art/sections/${image}` : undefined}
+        visual={url.pathname === "/caderno" && <StudyObject kind="notebook" />}
       />
       {url.pathname === "/caderno" && (
         <Book manual={url.searchParams.get("fila") === "revisao"} />

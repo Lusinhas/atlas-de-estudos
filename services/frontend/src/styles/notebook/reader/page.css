@@ -1,13 +1,16 @@
 .nb-reading {
   min-height: 100svh;
-  color: #203653;
+  color: var(--ink);
+  background: var(--surface);
   font:
-    1rem / 1.55 system-ui,
+    1rem / 1.65 var(--typeface),
+    system-ui,
     sans-serif;
 }
 .nb-readerbar {
-  color: #fff;
-  background: #233b7d;
+  border-bottom: 1px solid var(--border);
+  color: var(--ink);
+  background: var(--inset);
 }
 .nb-readerbar > div,
 .nb-reader {
@@ -22,8 +25,12 @@
   padding-block: 1rem;
 }
 .nb-readerbar a {
-  color: inherit;
-  text-underline-offset: auto;
+  color: var(--blue);
+  text-underline-offset: 0.18em;
+}
+.nb-readerbar a:where(:focus-visible) {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
 }
 .nb-reader {
   display: grid;
@@ -33,22 +40,23 @@
 .nb-paper {
   padding: clamp(1rem, 3vw, 1.6rem);
   margin: 0 0 1rem;
-  border: 1px solid #bdcce1;
-  border-radius: 12px;
-  box-shadow: 0 2px #c5d4e9;
-  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--paper);
   overflow-wrap: anywhere;
 }
 .nb-reader :is(h1, h2, h3, h4) {
   font-family: inherit;
   font-weight: 700;
   line-height: 1.23;
-  color: #203b62;
+  color: var(--ink);
   letter-spacing: normal;
 }
 .nb-reader h1 {
   margin: 0.67em 0;
   font-size: clamp(1.65rem, 4vw, 2.3rem);
+  font-family: var(--display);
+  letter-spacing: -0.025em;
 }
 .nb-reader h2 {
   margin: 0.83em 0;
@@ -82,12 +90,12 @@
   margin-block-end: 1rem;
 }
 .nb-reader-status > a {
-  color: #294e93;
+  color: var(--blue);
   text-underline-offset: auto;
 }
 .nb-reader summary {
   padding: 0.6rem 0;
   cursor: pointer;
-  color: #2d4c83;
+  color: var(--blue);
   font-weight: 690;
 }

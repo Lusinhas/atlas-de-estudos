@@ -3,23 +3,23 @@
   line-height: 1.6;
 }
 .pr-model-grid aside {
-  --panel-open-surface: #f2f7fc;
+  --panel-open-surface: var(--pr-soft);
   gap: 13.6px;
 }
 .pr-model-grid aside > section {
-  border-color: #bdcede;
+  border-color: var(--pr-line);
   border-radius: 12px;
 }
 .practice .pr-model-grid aside :is(h2, summary) {
   background: var(--panel-open-surface);
   padding: 11.84px 16px;
   font:
-    700 16.32px / 1.35 Inter,
+    700 16.32px / 1.35 var(--typeface),
     sans-serif;
-  color: #2c4668;
+  color: var(--pr-ink);
 }
 .practice .pr-model-grid aside h2 {
-  border-bottom-color: #c1d2e6;
+  border-bottom-color: var(--pr-line);
   border-radius: 11px 11px 0 0;
   letter-spacing: normal;
 }
@@ -31,10 +31,10 @@
   min-height: 54px;
 }
 .pr-model-grid aside details[open] summary {
-  border-bottom: 1px solid #9db1d1;
+  border-bottom: 1px solid var(--pr-line);
 }
 .practice .pr-model-grid aside details:not([open]) summary:is(:hover, :focus-visible) {
-  background: var(--panel-hover-surface, #e3edfc);
+  background: var(--panel-hover-surface, var(--pr-accent-soft));
 }
 .practice .pr-model-grid aside summary::after {
   content: none;
@@ -63,11 +63,11 @@
   position: relative;
   padding: 0 0 10.24px 28.24px;
   font:
-    440 15.04px / 1.55 Inter,
+    440 15.04px / 1.55 var(--typeface),
     sans-serif;
 }
 .pr-model-grid aside li + li {
-  border-top: 1px solid #dce5ee;
+  border-top: 1px solid var(--pr-line);
   padding-top: 10.24px;
 }
 .pr-model-grid aside li:last-child {
@@ -81,7 +81,7 @@
   content: counter(comment) "." / "";
   position: absolute;
   left: 0;
-  color: #365c85;
+  color: var(--pr-muted);
   font-weight: 660;
   font-variant-numeric: tabular-nums;
 }
@@ -93,12 +93,11 @@
   display: grid;
   grid-template-columns: auto 1fr auto;
   min-height: 40px;
-  border-color: #abbfda;
+  border-color: var(--pr-control-line);
   border-radius: 7px;
   padding: 6.72px 10.4px;
-  background: #f6f9fd;
-  color: #31577f;
-  box-shadow: 0 3px #98afcf;
+  background: var(--pr-paper);
+  color: var(--pr-accent);
   text-align: start;
   font-weight: 640;
   line-height: normal;

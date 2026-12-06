@@ -2,10 +2,15 @@
   display: grid;
   gap: 16px;
 }
+.practice .pr-form:where(.pr-filter, .pr-fields[data-filters]) {
+  border-color: var(--pr-line);
+  background: var(--pr-paper);
+  box-shadow: 0 15px 32px -25px var(--pr-shadow);
+}
 .practice summary {
   list-style: none;
   cursor: pointer;
-  color: #294766;
+  color: var(--pr-ink);
   font-weight: 650;
 }
 .practice summary::-webkit-details-marker {
@@ -14,21 +19,21 @@
 .practice summary::after {
   content: "⌄";
   float: right;
-  color: #365c90;
+  color: var(--pr-accent);
 }
 .practice :where(details[open]) > summary::after {
   content: "⌃";
 }
 .pr-filter details {
-  --panel-open-surface: #eaf2ff;
-  border: 1px solid var(--pr-line);
-  border-radius: 13px;
+  --panel-open-surface: var(--pr-glacier);
+  border-block: 1px solid var(--pr-line);
+  border-radius: 0;
   overflow: hidden;
 }
 .pr-filter summary,
 .pr-sidebar summary {
   padding: 13px 16px;
-  background: #f0f5fc;
+  background: var(--pr-soft);
 }
 .pr-filter-title {
   display: inline-flex;
@@ -40,9 +45,9 @@
   align-items: center;
   gap: 10.4px;
   min-height: 45px;
-  padding: 11.2px 16px;
-  color: #304c80;
-  background: var(--panel-open-surface);
+  padding: 11.2px 10px;
+  color: var(--pr-accent);
+  background: transparent;
   font-weight: 740;
 }
 .pr-filter summary > svg:last-child {
@@ -54,9 +59,6 @@
 .practice .pr-filter summary::after {
   content: none;
 }
-.practice .pr-filter-grid select {
-  min-height: 43px;
-}
 .pr-filter-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -64,21 +66,18 @@
   padding: clamp(14.4px, 1.6vw, 20.8px);
 }
 .pr-filter details[open] {
-  background: #f5f8fd;
-}
-.pr-filter details[open] summary {
-  border-bottom: 1px solid #9db1d1;
+  background: var(--panel-open-surface);
 }
 .practice .pr-filter summary:active {
-  background: #d6e5fa;
-  box-shadow: inset 0 2px #a5b9de;
+  background: var(--pr-accent-soft);
+  box-shadow: inset 0 1px var(--pr-line);
 }
 .practice .pr-filter summary:focus-visible {
-  outline: 2px solid #294cae;
+  outline: 2px solid var(--pr-accent);
   outline-offset: -3px;
 }
 .practice .pr-filter details:not([open]) summary:hover:where(:not(:active)) {
-  background: var(--panel-hover-surface, #e3edfc);
+  background: var(--panel-hover-surface, var(--pr-accent-soft));
 }
 .pr-form:has(.pr-actions) .pr-actions {
   padding-bottom: 2px;

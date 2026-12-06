@@ -14,7 +14,7 @@ export function Listing({ lesson, strategy }: { lesson: Lesson; strategy?: boole
   ].filter(Boolean);
 
   return (
-    <a className="st-listing st-catalog-row st-box" href={lessonLink(lesson)}>
+    <a className="st-catalog-row" href={lessonLink(lesson)}>
       <div>
         <small>
           {details.map((detail) => (
@@ -24,7 +24,7 @@ export function Listing({ lesson, strategy }: { lesson: Lesson; strategy?: boole
         <h3>{lesson.title}</h3>
         {lesson.subtitle && <p>{lesson.subtitle}</p>}
       </div>
-      <span className="st-btn">
+      <span className="st-catalog-action">
         {strategy ? "Ler estratégia" : "Ler aula"}
         <DrawIcon stroke="M4 12h15 m-6-6 6 6-6 6" size={16} weight={1.65} />
       </span>

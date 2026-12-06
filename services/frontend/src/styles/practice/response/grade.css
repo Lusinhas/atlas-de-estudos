@@ -1,6 +1,7 @@
 .pr-response {
-  --result-ink: #304c80;
-  --result-border: #b3c3dc;
+  --result-ink: var(--pr-accent);
+  --result-border: var(--pr-line);
+  --result-solid: var(--action);
   display: grid;
   grid-template-columns: 32px minmax(0, 1fr) auto;
   align-items: center;
@@ -8,19 +9,21 @@
   padding: 13.6px 16px;
   border-radius: 11px;
   border: 1px solid var(--result-border);
-  background: var(--result-surface, #f0f5fc);
+  background: var(--result-surface, var(--pr-glacier));
   color: var(--result-ink);
   box-shadow: 0 2px var(--result-border);
 }
 :is(.pr-response, .pr-choice)[data-grade="false"] {
-  --result-ink: #904330;
-  --result-border: #cca18d;
-  --result-surface: #fcf3ee;
+  --result-ink: var(--pr-error);
+  --result-border: var(--pr-error-line);
+  --result-surface: var(--pr-error-fill);
+  --result-solid: var(--pr-error-action);
 }
 :is(.pr-response, .pr-choice)[data-grade="true"] {
-  --result-ink: #14634f;
-  --result-border: #7baf9f;
-  --result-surface: #edf8f3;
+  --result-ink: var(--pr-success);
+  --result-border: var(--pr-success-line);
+  --result-surface: var(--pr-success-fill);
+  --result-solid: var(--pr-success-action);
 }
 .pr-response i {
   display: grid;
@@ -28,7 +31,7 @@
   width: 32px;
   height: 32px;
   color: white;
-  background: var(--result-ink);
+  background: var(--result-solid);
   border-radius: 8px;
 }
 .pr-response p {
@@ -44,7 +47,7 @@
   flex-wrap: wrap;
   gap: 6.4px;
   align-items: center;
-  color: #354e72;
+  color: var(--text);
   font-size: 12.8px;
 }
 .pr-response b {
@@ -52,10 +55,10 @@
   place-items: center;
   min-inline-size: 32px;
   min-block-size: 32px;
-  border: 1px solid #849bb9;
+  border: 1px solid var(--pr-control-line);
   border-radius: 6px;
   padding: 2px 7.2px;
-  background: white;
+  background: var(--pr-soft);
   font-size: 16px;
 }
 @media (max-width: 680px) {
@@ -74,11 +77,11 @@
   gap: 3.52px 12px;
   padding: 9.28px clamp(8.8px, 1.4vw, 18.4px);
   border-top: 1px solid var(--pr-line);
-  background: #f2f6fc;
+  background: var(--pr-soft);
   border-radius: 0 0 10px 10px;
-  color: #365173;
+  color: var(--pr-muted);
   font:
-    560 14.08px / 1.45 Inter,
+    560 14.08px / 1.45 var(--typeface),
     sans-serif;
 }
 .pr-selection b {
@@ -89,8 +92,8 @@
 }
 .pr-selection strong {
   display: inline-block;
-  color: #203652;
-  font-family: Inter, sans-serif;
+  color: var(--pr-ink);
+  font-family: var(--typeface), sans-serif;
   font-size: 17.92px;
   font-weight: 740;
   font-variant-numeric: tabular-nums;

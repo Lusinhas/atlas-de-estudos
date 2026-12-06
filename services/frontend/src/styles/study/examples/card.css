@@ -2,9 +2,9 @@
   display: grid;
   gap: 16.8px;
   padding: 16.8px var(--example-inset) 20px;
-  color: #263b57;
+  color: var(--text);
   font:
-    435 var(--reader-font) / 1.62 Inter,
+    435 var(--reader-font) / 1.62 var(--typeface),
     sans-serif;
 }
 .st-examplebody .rich,
@@ -20,11 +20,10 @@
   min-height: 0;
   max-width: 100%;
   padding: 7.2px 11.2px 7.2px 8px;
-  color: #294c80;
-  background: #f8fbff;
-  border: 1px solid #bed0e8;
+  color: var(--blue);
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 9px;
-  box-shadow: 0 2px 0 #c5d4e9;
   font-size: 14.56px;
   line-height: 1.35;
   text-align: left;
@@ -32,8 +31,8 @@
 .st-examplebody > .st-btn .st-book {
   width: 31.2px;
   height: 31.2px;
-  color: #365b8c;
-  background: #e5eefb;
+  color: var(--blue);
+  background: var(--wash);
   border: 0;
   border-radius: 6px;
 }
@@ -45,48 +44,50 @@
   font-weight: inherit;
 }
 .st-study .st-citation-text small {
-  color: #47577a;
+  color: var(--muted);
   font-size: 12.16px;
   font-weight: 550;
 }
 .st-examplebody :is(blockquote, aside) {
   margin: 0;
-  border: 1px solid #bed0e8;
-  border-radius: 11px;
-  box-shadow: 0 2px 0 #c5d4e9;
+  border: 1px solid var(--border);
+  border-radius: 7px;
 }
 .st-examplebody blockquote {
   padding: 13.6px 20.8px;
-  border-color: #b8cbe4;
+  border: 0;
+  border-inline-start: 2px solid var(--border);
+  border-radius: 0;
+  background: var(--surface);
   font-size: calc(var(--reader-font) * 26 / 27);
   line-height: 1.7;
 }
 .st-examplebody .st-prompt {
-  color: #203d65;
+  color: var(--ink);
   font-weight: 640;
 }
 .st-examplebody aside {
   overflow: hidden;
-  background: #f0f5fc;
-  color: #2d4059;
+  background: var(--surface);
+  color: var(--text);
 }
 .st-examplebody aside h3 {
   display: flex;
   align-items: center;
   gap: 8.32px;
   padding: 8.64px 16px;
-  color: #365b8c;
-  border-bottom: 1px solid #bed0e8;
-  background: #fcfdff;
+  color: var(--blue);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
   font:
-    710 calc(var(--reader-font) * 1.03) / 1.36 Inter,
+    710 calc(var(--reader-font) * 1.03) / 1.36 var(--typeface),
     sans-serif;
 }
 .st-examplebody aside h3 > svg {
   flex: none;
   padding: 5px;
   border-radius: 7px;
-  background: #e5eefb;
+  background: var(--wash);
 }
 .st-examplebody > .st-btn[target="_blank"] > svg {
   transform: rotate(-45deg);
@@ -117,7 +118,7 @@
 .st-formula-example .st-examplebody {
   gap: 16px;
   padding-block: 16px var(--example-inset);
-  color: #293f5e;
+  color: var(--text);
   font-weight: 430;
 }
 .st-formula-example .st-prompt {

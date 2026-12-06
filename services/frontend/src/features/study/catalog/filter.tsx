@@ -43,7 +43,7 @@ export function Filter({
               viewBox="0 0 16 16"
               aria-hidden="true"
               fill="none"
-              stroke="#384e79"
+              stroke="currentColor"
               strokeWidth={1.65}
               strokeLinecap="round"
               strokeLinejoin="round"

@@ -10,6 +10,8 @@
 }
 .pr-question-grid .pr-sidebar .pr-card:not(.pr-exam-note) {
   overflow: clip;
+  border-color: var(--pr-line);
+  border-radius: 13px;
 }
 
 .practice .pr-sidebar h2 {
@@ -17,21 +19,21 @@
   padding: 14.4px 16.8px;
   gap: 9.6px;
   letter-spacing: -0.012em;
-  color: var(--ink);
+  color: var(--pr-ink);
   font:
-    670 17.6px / 1.4 Inter,
+    670 17.6px / 1.4 var(--typeface),
     sans-serif;
-  background: #edf3ff;
-  border-bottom: 1px solid #ccdaef;
+  background: var(--pr-glacier);
+  border-bottom: 1px solid var(--pr-line);
 }
 .pr-sidebar h2 > svg {
   width: 1.92em;
   height: 1.92em;
   padding: 6.4px;
-  border: 1px solid #bdceec;
+  border: 1px solid var(--pr-line);
   border-radius: 8px;
-  background: white;
-  color: #355ba7;
+  background: var(--pr-paper);
+  color: var(--pr-accent);
 }
 .pr-sidebar .pr-pad {
   display: grid;
@@ -42,12 +44,12 @@
   padding: 10.88px 12.8px;
   font-size: 14.56px;
   line-height: 1.6;
-  border-color: #bacce6;
-  background: #fafcff;
+  border-color: var(--pr-control-line);
+  background: var(--pr-soft);
   box-shadow: none;
 }
 .pr-sidebar .pr-pad textarea::placeholder {
-  color: #536989;
+  color: var(--pr-muted);
 }
 .pr-sidebar [role="status"]:empty {
   display: none;
@@ -56,7 +58,7 @@
   padding: 17.6px;
   display: grid;
   gap: 10.4px;
-  background: #f9fbff;
+  background: var(--pr-paper);
 }
 .pr-exam-heading {
   display: flex;
@@ -69,39 +71,38 @@
   place-items: center;
   flex: 0 0 42.4px;
   height: 49.6px;
-  border: 1px solid #b1c5ed;
-  border-left: 4px solid #496ab3;
+  border: 1px solid var(--pr-line);
+  border-left: 4px solid var(--pr-accent);
   border-radius: 6px 10px 10px 6px;
-  background: #e0ebff;
-  color: #375a9a;
+  background: var(--pr-glacier);
+  color: var(--pr-accent);
 }
 .pr-exam-heading strong {
   display: block;
   font:
-    730 17.28px / 1.3 Inter,
+    730 17.28px / 1.3 var(--typeface),
     sans-serif;
 }
 .pr-exam-heading p {
   margin: 3.52px 0 0;
   font:
-    440 14.4px / 1.45 Inter,
+    440 14.4px / 1.45 var(--typeface),
     sans-serif;
-  color: #47577a;
+  color: var(--pr-muted);
 }
 .practice .pr-sidebar .pr-button {
   min-height: 42px;
 }
 .pr-sidebar .pr-button:disabled {
-  color: #54627a;
-  background: #eef3fb;
-  border-color: #b9cbe6;
-  box-shadow: 0 2px 0 #c7d5ea;
+  color: var(--pr-muted);
+  background: var(--pr-soft);
+  border-color: var(--pr-line);
 }
 .practice .pr-sidebar .pr-pad > button {
   min-height: 46px;
   border-radius: 8px;
   font:
-    760 13.28px / 1.2 Inter,
+    760 13.28px / 1.2 var(--typeface),
     sans-serif;
 }
 .practice .pr-sidebar .pr-exam-note a.pr-button {

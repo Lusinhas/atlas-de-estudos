@@ -2,7 +2,7 @@ import { useState } from "react";
 import type { Attempt } from "~/features/notebook/local";
 import { scheduleReview } from "~/features/notebook/local";
 import { href, reasonKey, reasons, useTask } from "~/features/notebook/shared";
-import { ButtonLink, Icon, Toast } from "~/ui/elements";
+import { ButtonLink, Icon, PanelSummary, Toast } from "~/ui/elements";
 
 import { Classify } from "./reasons";
 
@@ -74,9 +74,13 @@ export function Mistake({ attempt }: { attempt: Attempt }) {
         </button>
       </div>
       <Toast {...task.notice} />
-      <details>
-        <summary>Editar classificação</summary>
-        <Classify attempt={attempt} />
+      <details className="disclosure">
+        <PanelSummary className="press-feedback">
+          Editar classificação <Icon name="down" size={16} />
+        </PanelSummary>
+        <div className="disclosure-content">
+          <Classify attempt={attempt} />
+        </div>
       </details>
     </article>
   );

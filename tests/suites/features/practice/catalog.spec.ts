@@ -9,6 +9,7 @@ test("o catálogo preserva a busca global e normaliza os filtros nativos", async
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/questoes");
 
+  await page.getByLabel("Abrir busca", { exact: true }).click();
   const search = page.getByRole("combobox", { name: "Buscar em todo o Atlas" });
   await search.focus();
   await expect(page.getByRole("option", { name: /Biblioteca de aulas/ })).toBeVisible();

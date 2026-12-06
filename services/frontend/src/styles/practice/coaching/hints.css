@@ -7,20 +7,20 @@
   justify-content: space-between;
   gap: 12px;
   padding: 14px clamp(14px, 2vw, 22px);
-  background: #fbf6e9;
-  border-bottom: 1px solid #e1d8bf;
+  background: var(--pr-warning-fill);
+  border-bottom: 1px solid var(--pr-warning-line);
 }
 .pr-hints .pr-tool-title {
   margin: 0;
-  color: #59451f;
+  color: var(--pr-warning);
 }
 .pr-hints .pr-tool-title i {
-  background: #fbebba;
-  border-color: #cfbb81;
-  color: #694c15;
+  background: var(--pr-warning-fill);
+  border-color: var(--pr-warning-line);
+  color: var(--pr-warning);
 }
 .pr-hints header > span {
-  color: #685635;
+  color: var(--pr-warning);
   font-size: 0.85rem;
   font-variant-numeric: tabular-nums;
 }
@@ -35,7 +35,7 @@
   display: flex;
   align-items: baseline;
   gap: 12px;
-  color: #283c5e;
+  color: var(--text);
 }
 .pr-hints li b {
   flex: none;
@@ -43,10 +43,10 @@
   place-items: center;
   width: 25px;
   height: 25px;
-  background: #fff7e0;
-  border: 1px solid #dac894;
+  background: var(--pr-warning-fill);
+  border: 1px solid var(--pr-warning-line);
   border-radius: 7px;
-  color: #64501f;
+  color: var(--pr-warning);
   font-size: 0.85rem;
 }
 .pr-hints > button {

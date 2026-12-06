@@ -1,17 +1,16 @@
 .nb-reader .nb-support {
   margin-block-end: 0.8rem;
   overflow: hidden;
-  border: 1px solid #b7cae3;
+  border: 1px solid var(--border);
   border-radius: 10px;
-  background: white;
-  box-shadow: 0 2px #c5d4e9;
+  background: var(--paper);
 }
 .nb-reader .nb-support > h3,
 .nb-reader .nb-support > summary {
   margin: 0;
   padding: 0.73rem clamp(0.85rem, 2.2vw, 1.3rem);
-  background: #ecf3fc;
-  color: #29476a;
+  background: var(--surface);
+  color: var(--ink);
   line-height: 1.5;
   font-size: 1.02rem;
 }
@@ -23,20 +22,20 @@
   gap: 0.65rem;
 }
 .nb-reader .nb-support[open] > summary {
-  box-shadow: inset 0 -1px #9db1d1;
+  box-shadow: inset 0 -1px var(--border);
 }
 @media (hover: hover) {
   .nb-reader .nb-support > summary:hover {
-    background: #e0ecfc;
+    background: var(--wash);
   }
 }
 .nb-reader .nb-support > summary:focus-visible {
-  outline: 2px solid #294cae;
+  outline: 2px solid var(--blue);
   outline-offset: -3px;
 }
 .nb-reader .nb-support > summary:is(:active, [data-pressed]) {
-  background: #d6e5fa;
-  box-shadow: inset 0 2px #a5b9de;
+  background: var(--wash);
+  box-shadow: inset 0 2px var(--shadow);
 }
 .nb-support[open] > summary > svg,
 .nb-support[open] > summary .nb-toggle > svg {
@@ -59,9 +58,9 @@
   margin-block-end: 0;
 }
 .nb-reader .nb-attribution {
-  border-top: 1px solid #c5d4e9;
-  background: white;
-  color: #46627d;
+  border-top: 1px solid var(--border);
+  background: var(--inset);
+  color: var(--muted);
   font:
     460 0.85rem / 1.5 system-ui,
     sans-serif;

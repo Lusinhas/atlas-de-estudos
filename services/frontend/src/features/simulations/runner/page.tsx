@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { activeOwner, onOwnerChange } from "~/features/notebook/local";
 import type { Catalog } from "~/features/practice/transport";
 import { Banner, Frame } from "~/ui/practice";
+import { StudyObject } from "~/ui/sculpture";
 import { Runner } from "./session";
 
 export function Simulation({ catalog }: { catalog: Catalog }) {
@@ -40,7 +41,11 @@ export function Simulation({ catalog }: { catalog: Catalog }) {
           compact
           title="Simulados"
           description="Pratique com questões do acervo e confira seu desempenho."
-          art="exams.webp"
+          visual={
+            <figure className="sim-sculpture">
+              <StudyObject kind="practice" />
+            </figure>
+          }
         />
       </div>
       {owner && <Runner key={owner} owner={owner} catalog={catalog} />}

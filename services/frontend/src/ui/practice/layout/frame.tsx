@@ -24,11 +24,19 @@ interface BannerProps {
   title: string;
   description: string;
   art?: string;
+  visual?: ReactNode;
   compact?: boolean;
   children?: ReactNode;
 }
 
-export function Banner({ title, description, art, compact, children }: BannerProps) {
+export function Banner({
+  title,
+  description,
+  art,
+  visual,
+  compact,
+  children,
+}: BannerProps) {
   return (
     <header className={`pr-banner${compact ? " compact" : ""}`}>
       <div>
@@ -36,7 +44,7 @@ export function Banner({ title, description, art, compact, children }: BannerPro
         <p>{description}</p>
         {children}
       </div>
-      {art && <Illustration key={art} src={`/art/sections/${art}`} />}
+      {visual ?? (art && <Illustration key={art} src={`/art/sections/${art}`} />)}
     </header>
   );
 }

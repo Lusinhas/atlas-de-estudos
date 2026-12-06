@@ -1,6 +1,7 @@
 import type { FormEvent } from "react";
+import { EditorBanner } from "~/features/editor/layout/banner";
 import { Action, Secret } from "~/features/identity/controls";
-import { PageHeader, Toast } from "~/ui/elements";
+import { Toast } from "~/ui/elements";
 import { request, useAction } from "./request";
 
 export function Login() {
@@ -11,10 +12,9 @@ export function Login() {
         <span aria-hidden="true">/</span>
         <span aria-current="page">Administração</span>
       </nav>
-      <PageHeader
+      <EditorBanner
         title="Acesso da equipe"
         description="Entre para revisar e publicar o material da plataforma."
-        image="/art/sections/questions.webp"
       />
       <Action label="Entrar na administração" perform={signIn}>
         <label>

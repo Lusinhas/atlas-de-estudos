@@ -1,7 +1,7 @@
 .st-mode-ink {
   display: none;
   pointer-events: none;
-  filter: drop-shadow(0 2px 0 #193464);
+  filter: drop-shadow(0 2px 0 var(--shadow));
 }
 .st-modes[style] .st-mode-ink,
 .st-mode-paint {
@@ -15,7 +15,7 @@
   justify-content: inherit;
 }
 .st-mode-paint {
-  background: #28498e;
+  background: var(--action);
   clip-path: var(--mode-clip);
 }
 .st-mode-paint > span {
@@ -23,7 +23,7 @@
 }
 @container reader-column (max-width: 528px) {
   .st-modes {
-    --mode-surface: #eaf1fc;
+    --mode-surface: var(--inset);
   }
 }
 .st-modes a:not([aria-current]),
@@ -32,10 +32,10 @@
 }
 .st-modes[style] a[aria-current] {
   box-shadow: none;
-  color: #304a71;
+  color: var(--text);
 }
 .st-modes[style] a:hover {
-  background-color: #e5effd;
+  background-color: var(--wash);
 }
 @media (prefers-reduced-motion: no-preference) {
   .st-modes a {

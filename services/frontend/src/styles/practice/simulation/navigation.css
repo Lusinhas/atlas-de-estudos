@@ -9,7 +9,10 @@
 .sim-tracker {
   justify-content: space-between;
   padding: 16px clamp(16px, 2vw, 28px);
-  color: #304a72;
+  color: var(--pr-ink);
+  border: 0;
+  border-block: 1px solid var(--pr-line);
+  border-radius: 0;
 }
 .sim-tracker label {
   display: grid;
@@ -25,20 +28,20 @@
   border: 0;
   border-radius: 4px;
   overflow: hidden;
-  background: #dfe9f8;
+  background: var(--pr-line);
 }
 .sim-tracker progress::-webkit-progress-bar {
-  background: #dfe9f8;
+  background: var(--pr-line);
 }
 .sim-tracker progress::-webkit-progress-value {
-  background: #3559b2;
+  background: var(--pr-accent);
 }
 .sim-tracker progress::-moz-progress-bar {
-  background: #3559b2;
+  background: var(--pr-accent);
 }
 .sim-time {
-  color: #344d73;
-  border-inline-start: 1px solid #d1def0;
+  color: var(--pr-muted);
+  border-inline-start: 1px solid var(--pr-line);
   padding-inline-start: 16px;
 }
 .sim-time span {
@@ -47,7 +50,7 @@
 }
 .sim-time b {
   font:
-    700 1.35rem / 1.25 Inter,
+    700 1.35rem / 1.25 var(--typeface),
     sans-serif;
   font-variant-numeric: tabular-nums;
 }
@@ -58,7 +61,7 @@
   align-items: baseline;
 }
 .sim-tracker label b {
-  color: #334e80;
+  color: var(--pr-accent);
   font-size: 0.88rem;
   font-variant-numeric: tabular-nums;
 }
@@ -73,22 +76,35 @@
   justify-content: center;
   min-width: 44px;
   min-height: 44px;
-  border: 1px solid #9db6d9;
+  border: 1px solid var(--pr-control-line);
   border-radius: 9px;
-  background: white;
-  box-shadow: 0 2px #b8c9e3;
-  color: #294b81;
+  background: var(--pr-paper);
+  color: var(--pr-accent);
   font:
-    670 0.95rem Inter,
+    670 0.95rem var(--typeface),
     sans-serif;
   cursor: pointer;
 }
 .sim-nav button:has(svg) {
-  background: #e4f2ed;
-  color: #265d4c;
+  background: var(--pr-success-fill);
+  color: var(--pr-success);
 }
 .sim-nav button[aria-current] {
   color: white;
-  background: #284cb4;
-  border-color: #203b85;
+  background: var(--action);
+  border-color: var(--pr-accent);
+}
+@media (hover: hover) {
+  .sim-nav button:hover:where(:not([aria-current], :has(svg))) {
+    background: var(--pr-accent-soft);
+    border-color: var(--pr-accent);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sim-nav button {
+    transition:
+      border-color 140ms ease-out,
+      background-color 140ms ease-out,
+      color 140ms ease-out;
+  }
 }

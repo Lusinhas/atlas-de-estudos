@@ -58,7 +58,7 @@ export function Filters({
           name="busca"
           label="Pesquisar"
           initial={get("busca")}
-          placeholder="Assunto, palavra do enunciado ou banca"
+          placeholder="Enunciado, assunto ou banca"
         />
         {selects.slice(0, 2)}
       </div>

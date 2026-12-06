@@ -1,7 +1,7 @@
 .nb-reader fieldset {
   margin: 1rem 0;
   padding: 0.75rem;
-  border: 1px solid #bdcce1;
+  border: 1px solid var(--border);
   border-radius: 8px;
   min-width: 0;
 }
@@ -16,17 +16,29 @@
 .nb-reader .nb-option > :not(input) {
   grid-column: 2;
 }
+.nb-reader .nb-option:has(input:checked) {
+  border-radius: 6px;
+  background: var(--wash);
+  box-shadow: inset 0 0 0 1px var(--blue);
+}
+.nb-reader .nb-option input {
+  accent-color: var(--blue);
+}
 .nb-reader .nb-answer,
 .nb-reader .st-btn {
   padding: 0.6rem 0.9rem;
-  border: 1px solid #344f8a;
+  border: 1px solid var(--blue);
   border-radius: 7px;
-  color: #203c73;
-  background: #e8f1ff;
+  color: var(--blue);
+  background: var(--wash);
   font: inherit;
   font-weight: 650;
   box-shadow: none;
 }
 .nb-reader .nb-answer:disabled {
   opacity: 0.65;
+}
+.nb-reader .nb-answer:enabled:is(:hover, :active),
+.nb-reader .st-btn:is(:hover, :active) {
+  background: color-mix(in srgb, var(--wash), var(--blue) 13%);
 }

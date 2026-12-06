@@ -1,43 +1,44 @@
 .pr-context {
-  --pr-document-inset: clamp(16px, 2.2vw, 20.8px);
-  --pr-document-block: 12.8px;
+  --pr-document-inset: clamp(13.6px, 2.2vw, 20.8px);
+  --pr-document-block: 13.6px;
   margin: clamp(13.12px, 1.6vw, 18.56px) 0 clamp(13.12px, 1.1vw, 15.84px);
-  border: 1px solid #c0d0e8;
+  border: 1px solid var(--pr-line);
   border-radius: 11px;
   overflow: clip;
-  background: #f6f9ff;
+  background: var(--pr-soft);
+  color: var(--text);
   font-size: 16.64px;
 }
 .practice .pr-context > summary {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 8px;
+  gap: 16px;
   min-height: 44px;
   padding: 10.24px 14.72px 10.24px 16px;
-  background: #eaf1fc;
-  color: #354e78;
+  background: var(--pr-glacier);
+  color: var(--pr-ink);
   font-size: 14.72px;
   font-weight: 740;
 }
 .practice .pr-context[open] > summary {
-  box-shadow: inset 0 -1px #9db1d1;
+  box-shadow: inset 0 -1px var(--pr-control-line);
 }
 .practice .pr-context > summary::after {
   content: none;
 }
 @media (hover: hover) {
   .practice .pr-context > summary:hover {
-    background: #e0ecfc;
+    background: var(--pr-accent-soft);
   }
 }
 .practice .pr-context > summary:focus-visible {
-  outline: 2px solid #294cae;
+  outline: 2px solid var(--pr-accent);
   outline-offset: -3px;
 }
 .practice .pr-context > summary:is(:active, [data-pressed]) {
-  background: #d6e5fa;
-  box-shadow: inset 0 2px #a5b9de;
+  background: var(--pr-accent-soft);
+  box-shadow: inset 0 2px var(--pr-shadow);
 }
 .pr-context summary > svg {
   flex: none;
@@ -50,9 +51,9 @@
 }
 .pr-context .pr-document :is(h3, h4) {
   margin: 0;
-  color: #213e61;
+  color: var(--pr-ink);
   font:
-    675 1.08em / 1.4 Inter,
+    675 1.08em / 1.4 var(--typeface),
     sans-serif;
   letter-spacing: -0.014em;
 }
@@ -69,17 +70,23 @@
     transition-duration: 45ms;
   }
 }
+.pr-documents {
+  display: grid;
+  gap: 13.6px;
+  padding: 15.2px 16px;
+}
 .pr-document {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   overflow-wrap: anywhere;
   gap: 0.72em;
-  margin: 16px clamp(13.6px, 2.2vw, 16px);
+  margin: 0;
   padding: var(--pr-document-block) var(--pr-document-inset);
+  background: var(--pr-paper);
   border: 1px solid var(--pr-line);
   border-radius: 10px;
-  background: white;
   box-shadow: 0 2px var(--pr-shadow);
+  overflow: hidden;
 }
 .pr-document .rich,
 .pr-document blockquote,
@@ -99,8 +106,8 @@
   margin-inline: calc(0px - var(--pr-document-inset));
   margin-block-end: calc(0px - var(--pr-document-block));
   padding: 8.8px var(--pr-document-inset);
-  border-top: 1px solid #d5e2f1;
-  color: #47577a;
+  border-top: 1px solid var(--pr-line);
+  color: var(--pr-muted);
   font-size: 0.85em;
   font-weight: 460;
 }
@@ -108,7 +115,7 @@
   line-height: 1.5;
 }
 .pr-citations a {
-  color: #152d90;
+  color: var(--pr-accent);
   text-underline-offset: auto;
 }
 .pr-document > blockquote > p + p {

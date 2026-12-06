@@ -5,7 +5,7 @@ import { Catalog, Hints, RecordForm } from "~/features/editor/records";
 import { Account, type EditorState, Login, resources } from "~/features/editor/session";
 import { Students } from "~/features/editor/students";
 import { Transfer } from "~/features/editor/transfer";
-import { PageHeader } from "~/ui/elements";
+import { EditorBanner } from "./banner";
 import { Dashboard, EditorAccount } from "./dashboard";
 import { Utilities } from "./utilities";
 
@@ -36,17 +36,13 @@ export function Editor({ data }: PageProps) {
       </nav>
       {!home && <EditorAccount state={state} compact />}
       {mode !== "pistas" && (
-        <PageHeader
-          title={heading(state)}
-          image={home ? "/art/sections/questions.webp" : undefined}
-          description={description}
-        >
+        <EditorBanner title={heading(state)} description={description}>
           {section === "estudantes" && (
             <a className="button" href="#estudantes">
               Ver contas de estudantes
             </a>
           )}
-        </PageHeader>
+        </EditorBanner>
       )}
       {!home && <EditorTabs state={state} />}
       {home ? (

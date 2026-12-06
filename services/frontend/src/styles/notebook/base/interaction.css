@@ -1,10 +1,50 @@
+.nb-sync > .nb-sync-head {
+  padding: clamp(1rem, 2.5vw, 1.8rem);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--wash);
+}
+.nb-sync-title {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: clamp(0.55rem, 1.2vw, 0.95rem);
+}
+.nb-sync-title > span {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: clamp(2.3rem, 5vw, 3rem);
+  height: clamp(2.3rem, 5vw, 3rem);
+  border-radius: 7px;
+  color: var(--blue);
+  background: var(--inset);
+}
+.nb-vault-tools {
+  display: grid;
+  gap: 0.85rem;
+  padding: clamp(0.85rem, 2.4vw, 1.45rem);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--inset);
+}
+.nb-vault-tools .nb-phrase {
+  min-width: 0;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--paper);
+  font-family: var(--mono);
+}
 .nb-fold {
-  --panel-open-surface: #cbdfff;
-  border: 1px solid #b5c7de;
-  border-radius: 13px;
-  box-shadow: 0 2px #c5d4e9;
+  --panel-open-surface: var(--wash);
+  border-block: 1px solid var(--border);
   overflow: hidden;
-  background: #f8fbff;
+  background: var(--paper);
+}
+.nb-vault-tools .nb-fold {
+  border: 1px solid var(--border);
+  border-radius: 7px;
 }
 .nb-fold summary {
   padding: 0.82rem 1.05rem;
@@ -16,14 +56,16 @@
   line-height: normal;
   font-weight: 740;
   border-bottom: 1px solid transparent;
-  background: #e0ebff;
+  color: var(--ink);
+  background: var(--paper);
   cursor: pointer;
 }
 .nb-fold summary svg {
   flex: none;
+  color: var(--blue);
 }
 .nb-fold[open] > summary {
-  border-bottom: 1px solid #9db1d1;
+  border-bottom: 1px solid var(--border);
   background: var(--panel-open-surface);
 }
 .nb-fold[open] > summary svg {
@@ -35,52 +77,16 @@
 .nb-fold > .disclosure-content > * {
   margin: 1rem 1.1rem;
 }
-@media (prefers-reduced-motion: no-preference) {
-  .nb-fold > summary {
-    transition:
-      background-color 180ms ease,
-      border-color 160ms ease;
+.nb-fold summary:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: -3px;
+}
+@media (hover: hover) {
+  .nb-fold:where(:not([open])) summary:hover {
+    background: var(--wash);
   }
 }
-.notebook
-  :is(.nb-tools, .nb-review, .nb-review + section, .nb-tools + section)
-  .button {
-  --notebook-depth: #a7bbda;
-  --notebook-hover: #ecf3ff;
-}
-.notebook
-  :is(.nb-tools, .nb-review, .nb-review + section, .nb-tools + section)
-  .button.primary {
-  --notebook-depth: #1a367d;
-  --notebook-hover: #203eaf;
-}
-.notebook .nb-record .button.nb-remove {
-  --notebook-depth: #722b3a;
-  --notebook-hover: #983345;
-}
-.notebook
-  :is(.nb-tools, .nb-review, .nb-review + section, .nb-tools + section)
-  .button:focus-visible {
-  outline: 3px solid #a65ad7;
-  outline-offset: 4px;
-}
-@media (hover: hover) and (pointer: fine) {
-  .notebook
-    :is(.nb-tools, .nb-review, .nb-review + section, .nb-tools + section)
-    .button:hover:not(:disabled) {
-    background-color: var(--notebook-hover);
-    box-shadow: 0 5px var(--notebook-depth);
-  }
-}
-.notebook
-  :is(.nb-tools, .nb-review, .nb-review + section, .nb-tools + section)
-  .button:active:not(:disabled) {
-  box-shadow: 0 1px var(--notebook-depth);
-}
-@media (prefers-reduced-motion: reduce) {
-  .notebook
-    :is(.nb-tools, .nb-review, .nb-review + section, .nb-tools + section)
-    .button:is(:hover, :active) {
-    transform: none;
-  }
+.nb-fold summary:is(:active, [data-pressed]) {
+  background: var(--wash);
+  box-shadow: inset 0 1px var(--shadow);
 }

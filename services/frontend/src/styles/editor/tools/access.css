@@ -18,7 +18,7 @@
   margin-top: 0;
 }
 .editor .editor-access h2 svg {
-  color: #3657a8;
+  color: var(--blue);
   flex: none;
 }
 .managed-account .editor-form {
@@ -38,7 +38,7 @@
 .policy-row p,
 .managed-account p {
   margin: 4px 0 0;
-  color: #425779;
+  color: var(--muted);
   font-size: 0.9rem;
 }
 .policy-row p {
@@ -63,7 +63,7 @@
   width: fit-content;
   margin-top: 6px;
   padding-block: 6px;
-  color: #305299;
+  color: var(--blue);
   cursor: pointer;
   font-weight: 650;
 }

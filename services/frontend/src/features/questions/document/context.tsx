@@ -28,9 +28,7 @@ export function Context({ blocks }: { blocks: Block[] }) {
         <AtlasIcon name="down" size={16} />
       </PanelSummary>
       <div className="disclosure-content">
-        <div className="pr-document">
-          <DocumentBody blocks={value.body} />
-        </div>
+        <DocumentBody blocks={value.body} />
       </div>
     </details>
   ));

@@ -10,10 +10,9 @@
   gap: 14.4px;
   min-width: 0;
   padding: clamp(16px, 2vw, 23.2px);
-  border: 1px solid #b3c7e2;
-  border-radius: 13px;
-  background: white;
-  box-shadow: 0 2px #c5d4e9;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--paper);
 }
 .editor .editor-transfer-panel h2 {
   display: flex;
@@ -22,9 +21,9 @@
   margin: 0;
   padding: 0;
   border: 0;
-  color: #253e64;
+  color: var(--ink);
   font:
-    700 19.2px / 1.4 Inter,
+    700 19.2px / 1.4 var(--typeface),
     sans-serif;
 }
 .editor-transfer-form {
@@ -38,7 +37,7 @@
   gap: 6.4px;
   align-self: stretch;
   width: 100%;
-  color: #324e74;
+  color: var(--ink);
   font-size: 14px;
   font-weight: 630;
 }
@@ -49,10 +48,10 @@
   gap: 6.4px 10.4px;
   position: relative;
   padding: 10px;
-  border: 1px dashed #97b1d3;
+  border: 1px dashed var(--field-border);
   border-radius: 9px;
-  background: #f4f8fe;
-  color: #274c85;
+  background: var(--inset);
+  color: var(--blue);
 }
 .editor-transfer-picker strong {
   display: inline-flex;
@@ -62,7 +61,7 @@
   font-weight: 650;
 }
 .editor-transfer-picker small {
-  color: #4c6385;
+  color: var(--muted);
   font-size: 12px;
   font-weight: 400;
   overflow-wrap: anywhere;
@@ -79,16 +78,14 @@
   cursor: default;
 }
 .editor-transfer-picker:focus-within {
-  outline: 2px solid #426ab5;
+  outline: 2px solid var(--blue);
   outline-offset: 2px;
 }
 .editor-transfer-panel .button.primary:disabled {
-  --button-shadow: #92a5c0;
-  --button-hover: #e2e9f4;
-  border-color: #8299b8;
-  background: #e2e9f4;
-  color: #455c7d;
-  box-shadow: 0 3px var(--button-shadow);
+  border-color: var(--border);
+  background: var(--wash);
+  color: var(--muted);
+  box-shadow: none;
   transform: none;
   cursor: default;
 }
@@ -98,11 +95,11 @@
   gap: 8px;
   width: 100%;
   font-size: 14px;
-  color: #35547f;
+  color: var(--muted);
 }
 .editor-transfer-progress progress {
   width: 100%;
-  accent-color: #355fb1;
+  accent-color: var(--blue);
 }
 .editor-transfer-volumes {
   margin: 0;
@@ -114,9 +111,9 @@
   align-items: center;
   gap: 8px;
   padding: 10px;
-  border: 1px solid #abbfda;
+  border: 1px solid var(--border);
   border-radius: 7px;
-  background: #f6f9fd;
+  background: var(--surface);
   overflow-wrap: anywhere;
 }
 .editor-transfer-volumes small {
@@ -153,11 +150,11 @@
 @media (prefers-reduced-motion: no-preference) {
   .editor-transfer-results {
     transition:
-      grid-template-rows 240ms cubic-bezier(0.22, 0.68, 0.22, 1),
-      opacity 220ms ease;
+      grid-template-rows 190ms var(--ease),
+      opacity 160ms ease;
   }
   .editor-transfer-progress > span {
-    animation: transfer-update 220ms cubic-bezier(0.22, 0.68, 0.22, 1);
+    animation: transfer-update 160ms var(--ease);
   }
 }
 @keyframes transfer-update {

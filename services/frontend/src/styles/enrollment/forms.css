@@ -4,7 +4,7 @@
   align-items: center;
   gap: 0.32em;
   margin-block-start: 0.5rem;
-  color: #475c7a;
+  color: var(--muted);
   font-size: 0.9rem;
 }
 .identity-switch a {
@@ -13,7 +13,7 @@
   min-height: 44px;
   font-weight: 650;
   text-decoration-thickness: 1px;
-  text-decoration-color: #91a6ca;
+  text-decoration-color: color-mix(in srgb, var(--blue) 55%, var(--paper));
   text-underline-offset: 0.18em;
 }
 .identity-switch a:is(:hover, :focus-visible) {

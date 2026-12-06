@@ -16,12 +16,20 @@ export function Trail({ items }: { items: [string, string?][] }) {
 interface HeroProps {
   title: string;
   description: string;
-  image: string;
+  image?: string;
+  visual?: ReactNode;
   large?: boolean;
   children?: ReactNode;
 }
 
-export function Banner({ title, description, image, large, children }: HeroProps) {
+export function Banner({
+  title,
+  description,
+  image,
+  visual,
+  large,
+  children,
+}: HeroProps) {
   return (
     <header className={`st-banner${large ? " st-large" : ""}`}>
       <div>
@@ -29,7 +37,13 @@ export function Banner({ title, description, image, large, children }: HeroProps
         <p>{description}</p>
         {children}
       </div>
-      <Illustration key={image} src={image} />
+      {visual ? (
+        <figure className="st-sculpture" aria-hidden="true">
+          {visual}
+        </figure>
+      ) : image ? (
+        <Illustration key={image} src={image} />
+      ) : null}
     </header>
   );
 }

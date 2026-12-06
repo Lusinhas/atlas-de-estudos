@@ -34,78 +34,85 @@ export function Workshop({ url, listing, boards, library }: Props) {
       label={first ? "Redações" : "Oficina de redação"}
     >
       <Banner {...tab} />
-      <Tabs tab={tab} counts={library.counts} />
-      <SectionTitle>{tab.heading}</SectionTitle>
-      {(published > 0 || first) && (
-        <form
-          className="pr-form pr-fields"
-          action={tab.path}
-          data-catalog-filter
-          data-filters
-        >
-          <Field
-            name="busca"
-            label="Pesquisar"
-            initial={term}
-            placeholder={tab.search}
-          />
-          {first && (
-            <>
-              <Select
-                name="instituicoes"
-                label="Instituição"
-                initial={url.searchParams.get("instituicoes")}
-                options={(boards?.items ?? []).map((b) => ({
-                  label: b.shortName ?? "",
-                  value: b.slug ?? "",
-                }))}
-              />
-              <Field
-                name="anos"
-                label="Ano"
-                initial={url.searchParams.get("anos")}
-                placeholder="Todos os anos"
-              />
-            </>
-          )}
-          <div className="pr-actions">
-            <button type="submit" className="pr-button primary">
-              {tab.action}
-            </button>
-            <a
-              href={tab.path}
-              className="pr-button"
-              data-clear={clearState(
-                url.searchParams,
-                first ? ["busca", "instituicoes", "anos"] : ["busca"],
-              )}
+      <div className="pr-collection pr-workshop">
+        <div className="pr-collection-tools">
+          <Tabs tab={tab} counts={library.counts} />
+          {(published > 0 || first) && (
+            <form
+              className="pr-form pr-fields"
+              action={tab.path}
+              data-catalog-filter
+              data-filters
             >
-              Limpar filtros
-            </a>
-          </div>
-        </form>
-      )}
-      <div data-catalog-results tabIndex={-1}>
-        <ul className="pr-list" aria-label={first ? "Propostas de redação" : tab.title}>
-          {hasActivity && (
-            <Row
-              href={activityPath}
-              items={["Atividade adaptada pelo Atlas"]}
-              title={activityTitle}
-              action="Abrir atividade"
-            />
+              <Field
+                name="busca"
+                label="Pesquisar"
+                initial={term}
+                placeholder={tab.search}
+              />
+              {first && (
+                <>
+                  <Select
+                    name="instituicoes"
+                    label="Instituição"
+                    initial={url.searchParams.get("instituicoes")}
+                    options={(boards?.items ?? []).map((b) => ({
+                      label: b.shortName ?? "",
+                      value: b.slug ?? "",
+                    }))}
+                  />
+                  <Field
+                    name="anos"
+                    label="Ano"
+                    initial={url.searchParams.get("anos")}
+                    placeholder="Todos os anos"
+                  />
+                </>
+              )}
+              <div className="pr-actions">
+                <button type="submit" className="pr-button primary">
+                  {tab.action}
+                </button>
+                <a
+                  href={tab.path}
+                  className="pr-button"
+                  data-clear={clearState(
+                    url.searchParams,
+                    first ? ["busca", "instituicoes", "anos"] : ["busca"],
+                  )}
+                >
+                  Limpar filtros
+                </a>
+              </div>
+            </form>
           )}
-          {listing.items.map(writingRow)}
-        </ul>
-        {!listing.items.length && !hasActivity && (
-          <p className="pr-shelf-notice" role="status">
-            <AtlasIcon name={published ? "search" : "lesson"} size={19} />
-            {published
-              ? "Nenhum resultado nesta seleção. Ajuste a busca ou limpe os filtros."
-              : tab.empty}
-          </p>
-        )}
-        <Pages url={url} {...listing} />
+        </div>
+        <div className="pr-library-results" data-catalog-results tabIndex={-1}>
+          <SectionTitle>{tab.heading}</SectionTitle>
+          <ul
+            className="pr-list"
+            aria-label={first ? "Propostas de redação" : tab.title}
+          >
+            {hasActivity && (
+              <Row
+                href={activityPath}
+                items={["Atividade adaptada pelo Atlas"]}
+                title={activityTitle}
+                action="Abrir atividade"
+              />
+            )}
+            {listing.items.map(writingRow)}
+          </ul>
+          {!listing.items.length && !hasActivity && (
+            <p className="pr-shelf-notice" role="status">
+              <AtlasIcon name={published ? "search" : "lesson"} size={19} />
+              {published
+                ? "Nenhum resultado nesta seleção. Ajuste a busca ou limpe os filtros."
+                : tab.empty}
+            </p>
+          )}
+          <Pages url={url} {...listing} />
+        </div>
       </div>
     </Frame>
   );

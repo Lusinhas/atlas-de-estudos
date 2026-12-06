@@ -13,20 +13,20 @@
 .st-exercise .st-notes label {
   display: grid;
   gap: 6.4px;
-  color: #2d496c;
+  color: var(--text);
   font:
-    650 14.24px / 1.72 Inter,
+    650 14.24px / 1.72 var(--typeface),
     sans-serif;
 }
 .st-exercise .st-notes label > textarea {
   height: 96px;
   min-height: 96px;
   padding: 10.4px 13.6px;
-  border: 1px solid #aabeda;
+  border: 1px solid var(--field-border);
   border-radius: 8px;
-  color: #223d61;
+  color: var(--text);
   font:
-    440 16px / 1.5 Inter,
+    440 16px / 1.5 var(--typeface),
     sans-serif;
   margin-top: 0;
   resize: vertical;
@@ -36,16 +36,16 @@
   min-height: 38px;
   padding: 5.6px 12.8px;
   font:
-    760 var(--reader-font) / 1.2 Inter,
+    760 var(--reader-font) / 1.2 var(--typeface),
     sans-serif;
   border-radius: 7px;
 }
 .st-exercise .st-notes button:disabled {
   opacity: 1;
-  color: #54627a;
-  background: #dde5f2;
-  border-color: #94a4be;
-  box-shadow: 0 1px #a5b4c9;
+  color: var(--muted);
+  background: var(--wash);
+  border-color: var(--border);
+  box-shadow: 0 1px var(--shadow);
 }
 .st-reading-body:has(.st-lesson-note) {
   padding: 13.6px 12px 16px;
@@ -62,7 +62,7 @@
 }
 .st-readingpanel:has(.st-lesson-note) {
   border-radius: 12px;
-  color: #1c2f52;
+  color: var(--ink);
 }
 .st-lesson-note label > span {
   position: absolute;
@@ -76,47 +76,51 @@
   min-height: 7rem;
   margin: 0;
   padding: 12.8px 15.2px;
-  border: 1px solid #adbed3;
+  border: 1px solid var(--field-border);
   border-radius: 9px;
-  color: #213958;
-  background: white;
+  color: var(--text);
+  background: var(--inset);
   resize: vertical;
   font:
-    425 16px / 1.58 Inter,
+    425 16px / 1.58 var(--typeface),
     sans-serif;
 }
 .st-study .st-lesson-note textarea:focus {
-  border-color: #456bc0;
+  border-color: var(--blue);
 }
 .st-study .st-lesson-note textarea:focus-visible {
-  outline: 2px solid #5075ad;
+  outline: 2px solid var(--blue);
   outline-offset: -2px;
 }
 .st-lesson-note textarea::placeholder {
-  color: #607186;
+  color: var(--muted);
 }
 .st-lesson-note .st-btn {
   justify-content: center;
   gap: 8.8px;
   min-height: 46px;
-  background: #2648cc;
+  background: var(--action);
   color: white;
-  border-color: #192d76;
-  box-shadow: 0 2px #233f86;
+  border-color: var(--action);
+  box-shadow: 0 1px var(--shadow);
   padding: 6.08px 12.48px;
   border-radius: 7px;
   font-weight: 660;
   margin: 0;
+}
+.st-lesson-note .st-btn:is(:hover, :focus-visible):where(:not(:disabled)) {
+  background: var(--action-hover);
+  border-color: var(--action-hover);
 }
 .st-lesson-note .st-btn svg {
   stroke-width: 1.65;
 }
 .st-lesson-note .st-btn:disabled {
   opacity: 1;
-  color: #54627a;
-  background: #dde5f2;
-  border-color: #94a4be;
-  box-shadow: 0 2px #b4c2d5;
+  color: var(--muted);
+  background: var(--wash);
+  border-color: var(--border);
+  box-shadow: 0 1px var(--shadow);
 }
 .st-lesson-note [role="status"] {
   margin: 0;

@@ -38,7 +38,7 @@ export function QuestionGroup({
         </label>
       ))}
       {result && (
-        <div role="status">
+        <div role="status" data-outcome={result.correct ? "correct" : "review"}>
           <strong>{result.correct ? "Correta" : "Rever questão"}</strong>
           {result.answer && <p>Gabarito · {result.answer}</p>}
           <RichText

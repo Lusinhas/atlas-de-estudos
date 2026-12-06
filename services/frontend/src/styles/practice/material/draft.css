@@ -25,19 +25,17 @@
   display: none;
 }
 .practice .pr-draft label {
-  color: #19275a;
+  color: var(--pr-ink);
   font-weight: 720;
   font-size: 14.24px;
 }
 @media (hover: hover) {
   .practice .pr-writing-title a.pr-button:hover {
-    border-color: #9fb5d3;
-    background: #ecf3ff;
-    box-shadow: 0 4px #9fb6d6;
+    border-color: var(--pr-control-line);
+    background: var(--pr-accent-soft);
   }
 }
 .practice .pr-writing-title a.pr-button:active {
-  box-shadow: 0 1px #9fb6d6;
   transform: none;
 }
 @media (prefers-reduced-motion: no-preference) {

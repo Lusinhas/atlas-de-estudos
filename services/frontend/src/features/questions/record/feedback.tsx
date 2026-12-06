@@ -23,7 +23,11 @@ export function Feedback({
       {result && (
         <div className="pr-answer-reveal">
           <div>
-            <div className="pr-response" data-grade={String(grade)}>
+            <div
+              className="pr-response"
+              data-grade={String(grade)}
+              key={`${grade}:${result.value}`}
+            >
               <i>
                 <Icon name={grade === false ? "close" : "check"} size={18} />
               </i>
@@ -32,13 +36,15 @@ export function Feedback({
                   {result.correct === null
                     ? "Resposta registrada"
                     : result.correct
-                      ? "Resposta correta"
+                      ? "Você acertou!"
                       : "Resposta incorreta"}
                 </strong>
                 <p>
-                  {hasKey
-                    ? `Você marcou ${result.value}.`
-                    : "Sua resposta foi registrada."}
+                  {grade === true
+                    ? "Resposta salva no caderno."
+                    : hasKey
+                      ? `Você marcou ${result.value}.`
+                      : "Sua resposta foi registrada."}
                 </p>
               </div>
               {key && (

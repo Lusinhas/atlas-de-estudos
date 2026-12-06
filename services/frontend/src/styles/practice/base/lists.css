@@ -1,11 +1,9 @@
 .pr-catalog-notice {
   margin: 0;
-  padding: clamp(16px, 2vw, 26px);
-  border: 1px solid var(--pr-line);
-  border-radius: 13px;
-  background: #e3edff;
-  color: #33446f;
-  box-shadow: 0 2px 0 var(--pr-shadow);
+  padding: clamp(14px, 2vw, 24px);
+  border-inline-start: 3px solid var(--pr-accent);
+  background: var(--pr-glacier);
+  color: var(--pr-muted);
   line-height: 1.6;
 }
 [data-catalog-results]:not(.pr-archive-results) .pr-list + .pr-catalog-notice {
@@ -16,23 +14,25 @@
   margin: 0;
   padding: 0;
   display: grid;
-  gap: 10.4px;
+  gap: 0;
 }
 .practice .pr-row {
   color: inherit;
-  background: white;
-  border: 1px solid #a6bcdf;
-  border-radius: 13px;
-  padding: 14.4px clamp(16px, 2vw, 22.4px);
+  background: var(--pr-paper);
+  border-block-end: 1px solid var(--pr-line);
+  padding: clamp(16px, 2.25vw, 29px) clamp(16px, 2.9vw, 34px);
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 32px;
-  box-shadow: 0 2px 0 #b6c9e6;
   text-decoration: none;
+}
+.pr-list > :where(li:first-child) .pr-row {
+  border-block-start: 2px solid var(--pr-ink);
 }
 .pr-row > div {
   min-width: 0;
+  overflow-wrap: anywhere;
 }
 .pr-meta {
   display: flex;
@@ -43,34 +43,32 @@
 .pr-meta > span {
   font-size: 14.4px;
   line-height: 1.43;
-  color: #52647d;
+  color: var(--pr-muted);
   display: inline-flex;
   align-items: center;
   gap: 7.2px;
   font-weight: 550;
 }
 .pr-meta > span:first-child {
-  color: #34548c;
+  color: var(--pr-accent);
   font-weight: 660;
 }
 .pr-meta > span + span::before {
   content: "·" / "";
-  color: #899ab6;
+  color: var(--pr-muted);
 }
 .pr-meta > span:empty {
   display: none;
 }
 .practice .pr-row h3 {
   width: fit-content;
-  font:
-    690 clamp(17.6px, 1.4vw, 19.2px) / 1.35 Inter,
-    sans-serif;
-  letter-spacing: -0.025em;
-  margin: 4px 0 0;
+  font: 750 clamp(23px, 2.25vw, 34px) / 1.12 var(--display);
+  letter-spacing: -0.018em;
+  margin: 7px 0 0;
 }
 .pr-excerpt {
-  color: #47577a;
-  line-height: 1.48;
+  color: var(--pr-muted);
+  line-height: 1.55;
   font-weight: 430;
   margin-top: 4px;
   max-width: 765px;
@@ -91,23 +89,28 @@
   font: inherit;
 }
 .practice .pr-row-action {
-  min-height: 38px;
-  font-size: 15.04px;
+  justify-content: space-between;
+  min-height: 44px;
+  font-size: 15px;
   line-height: 1.35;
-  color: #294a9d;
-  background: #edf3ff;
-  border-color: #9bb1dd;
-  border-radius: 8px;
-  padding: 5.6px 12.8px;
-  gap: 7.2px;
-  box-shadow: 0 2px 0 #adbfdf;
+  color: var(--pr-accent);
+  background: transparent;
+  border: 0;
+  padding: 5.6px 0;
+  gap: 10px;
   flex: 0 0 auto;
+}
+.pr-row-action svg {
+  box-sizing: content-box;
+  border-radius: 50%;
+  background: var(--pr-glacier);
+  padding: 9px;
 }
 .pr-count {
   font-size: 15.04px;
   font-weight: 500;
   line-height: 1.5;
-  color: #47577a;
+  color: var(--pr-muted);
   margin: 0 0 14.4px;
 }
 .pr-booklet-list .pr-row {
@@ -132,16 +135,12 @@
   display: inline-block;
   max-width: 100%;
 }
-.practice .pr-row:hover {
-  background: #f7faff;
-  border-color: #6482c1;
-  box-shadow: 0 3px #9db4d9;
+.practice .pr-row:is(:hover, :focus-visible) {
+  background: var(--pr-glacier);
 }
-.pr-tabs a:hover,
-.practice
-  .pr-button:not(.pr-answer .pr-actions .pr-button):is(button:enabled, a):hover {
-  border-color: #557dc8;
-  box-shadow: 0 3px 0 #9db4d9;
+.pr-row:is(:hover, :focus-visible) .pr-row-action svg {
+  background: var(--action);
+  color: white;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -157,7 +156,7 @@
 @keyframes result-arrival {
   from {
     opacity: 0;
-    transform: translateY(5px);
+    transform: translateY(3px);
   }
   to {
     opacity: 1;

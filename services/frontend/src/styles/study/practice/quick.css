@@ -2,15 +2,15 @@
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
   align-items: start;
-  border: 1px solid #afc3df;
-  border-radius: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
   gap: 13.6px;
   padding: clamp(16px, 2.1vw, 26.4px);
 }
 .st-quick > .st-book {
   flex: none;
-  color: #31579b;
-  background: #e8f0ff;
+  color: var(--blue);
+  background: var(--wash);
   border: 0;
   border-radius: 9px;
   width: 39.6px;
@@ -22,14 +22,14 @@
 .st-quick h2 {
   letter-spacing: normal;
   font:
-    720 19.84px / 1.3 Inter,
+    720 19.84px / 1.3 var(--typeface),
     sans-serif;
-  color: #1e365e;
+  color: var(--ink);
 }
 .st-quick p {
   margin: 9.6px 0;
   font:
-    400 16px / 1.55 Inter,
+    400 16px / 1.55 var(--typeface),
     sans-serif;
 }
 .st-quick .st-actions {
@@ -38,20 +38,10 @@
 }
 .st-study .st-quick .st-btn {
   min-height: 43px;
-  border-width: 2px;
-  border-radius: 11px;
   padding: 9.92px 17.6px;
   font:
-    760 16px / 1.2 Inter,
+    680 16px / 1.2 var(--typeface),
     sans-serif;
-  border-color: #192d76;
-  box-shadow: 0 4px #192d76;
-}
-.st-quick .st-btn.st-primary {
-  background: #2648cc;
-}
-.st-quick .st-btn:not(.st-primary) {
-  color: #233d91;
 }
 .st-milestones {
   display: flex;
@@ -66,12 +56,23 @@
   gap: 6.4px;
   align-items: center;
   font:
-    400 14.72px Inter,
+    400 14.72px var(--typeface),
     sans-serif;
-  color: #365580;
+  color: var(--muted);
 }
-@media (max-width: 390px) {
+@media (max-width: 540px) {
   .st-paper.st-quick {
-    gap: 9.6px;
+    gap: 10px;
+  }
+  .st-quick > div {
+    display: contents;
+  }
+  .st-quick h2 {
+    align-self: center;
+  }
+  .st-quick > div > :is(p, .st-milestones, .st-actions) {
+    grid-column: 1 / -1;
+    min-inline-size: 0;
+    margin: 0;
   }
 }

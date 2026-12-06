@@ -7,20 +7,32 @@ type Heading = Content & {
   description?: ReactNode;
   eyebrow?: ReactNode;
   image?: string;
+  visual?: ReactNode;
 };
 
-export function PageHeader({ title, description, eyebrow, image, children }: Heading) {
+export function PageHeader({
+  title,
+  description,
+  eyebrow,
+  image,
+  visual,
+  children,
+}: Heading) {
   return (
-    <header className="hero" data-illustrated={image ? true : undefined}>
+    <header className="hero" data-illustrated={image || visual ? true : undefined}>
       <div className="hero-copy">
         {eyebrow && <span className="eyebrow">{eyebrow}</span>}
         <h1>{title}</h1>
         {description && <p>{description}</p>}
         {children}
       </div>
-      {image && (
+      {visual ? (
+        <div className="hero-image hero-sculpture" aria-hidden="true">
+          {visual}
+        </div>
+      ) : image ? (
         <Illustration key={image} src={image} as="div" className="hero-image" />
-      )}
+      ) : null}
     </header>
   );
 }

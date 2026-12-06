@@ -1,28 +1,27 @@
 .wrap.page.st-study {
-  --ink: #203652;
-  --edge: #adc6eb;
-  --faint: #edf3ff;
-  --panel: #f6f9fe;
-  --banner: #c9e2ff;
-  --banner-art: #9ecaff;
-  --banner-edge: #29417d;
-  --incisa: "Atlas Incisa", Inter, sans-serif;
+  --field-border: #667b97;
+  --study-success-ink: #a8e3ca;
+  --study-success-surface: #20382f;
+  --study-success-border: #528b76;
+  --study-success-action: #29654f;
+  --study-success-hover: #235540;
+  --incisa: "Atlas Incisa", var(--typeface), sans-serif;
   color: var(--ink);
   width: min(1224px, calc(100% - 80px));
   max-width: none;
   margin: 0 auto;
   padding: 17.6px 0 16px;
-  font-family: Inter, system-ui, sans-serif;
+  font-family: var(--typeface), system-ui, sans-serif;
 }
 .st-study :where(h1, h2, h3, p, figure, ol, fieldset) {
   margin: 0;
 }
 .st-study a {
   text-decoration: none;
-  color: #234582;
+  color: var(--blue);
 }
 .st-study small {
-  color: #476185;
+  color: var(--muted);
   font-size: 13px;
 }
 .st-trail {
@@ -31,49 +30,49 @@
   flex-wrap: wrap;
   gap: 8.8px;
   margin: 6.4px 0 20.8px;
-  font-size: 13.76px;
-  line-height: normal;
-  color: var(--sub, #47577a);
+  font: 550 0.8rem / 1.45 var(--mono);
+  color: var(--muted);
 }
 .st-trail a {
-  color: #152d90;
+  color: var(--blue);
   font-weight: 650;
   border-radius: 4px;
 }
 .st-trail a:is(:hover, :focus-visible) {
-  background: #dce9fd;
+  background: var(--wash);
 }
 .st-banner {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  background: var(--banner);
-  border: 2px solid var(--banner-edge);
-  border-radius: 17px;
-  box-shadow: 3px 5px 0 var(--banner-edge);
-  overflow: hidden;
+  background: var(--stage-field);
+  border: 1px solid var(--stage-rule);
+  border-radius: 13px;
+  box-shadow: 0 4px var(--shadow);
+  overflow: clip;
 }
 @media (min-width: 691px) {
   .st-banner:has(> figure) {
-    grid-template-columns: minmax(0, 1fr) minmax(180px, 0.38fr);
-    min-height: 205px;
+    grid-template-columns: minmax(0, 1fr) minmax(190px, 0.43fr);
+    min-height: 192px;
   }
 }
 .st-banner > div {
-  padding: clamp(25px, 3.3vw, 48px);
+  padding: clamp(24px, 3.1vw, 46px);
   align-self: center;
 }
 .st-banner h1 {
-  font: 800 clamp(32px, 3.8vw, 64px) / 0.99 var(--incisa);
-  letter-spacing: -0.045em;
-  color: #19275a;
+  font: 400 clamp(2.2rem, 5vw, 4.35rem) / 1.02 var(--pixel);
+  letter-spacing: -0.04em;
+  color: var(--stage-ink);
+  overflow-wrap: anywhere;
 }
 .st-banner.st-large h1 {
-  font-size: clamp(43.2px, 5vw, 80px);
+  font-size: clamp(2.4rem, 5.65vw, 4.85rem);
 }
 .st-banner p {
   margin: 12.8px 0 0;
-  max-width: 65ch;
-  color: #32476b;
+  max-width: 58ch;
+  color: var(--stage-muted);
   line-height: 1.6;
   font-size: clamp(16px, 1.25vw, 17.92px);
 }
@@ -83,13 +82,23 @@
 .st-banner figure {
   display: grid;
   place-items: center;
-  min-height: 130px;
-  border-left: 2px solid var(--banner-edge);
-  background-color: var(--banner-art);
-  background-image: radial-gradient(#80afe9 1.5px, transparent 1.5px);
-  background-size: 12px 12px;
+  min-height: 146px;
+  margin: 14px;
+  border: 1px solid #718fc179;
+  border-radius: 9px;
+  background:
+    radial-gradient(ellipse at 50% 42%, #587fbc73, transparent 75%), #293e64c2;
 }
-.st-banner img {
+.st-banner .st-sculpture {
+  border-color: #789ac994;
+}
+.st-sculpture .study-object {
+  width: min(100%, 230px);
+}
+.st-banner :is(a, button):focus-visible {
+  outline-color: var(--blue);
+}
+.st-banner figure > img {
   display: block;
   width: 90%;
   height: 100%;
@@ -101,33 +110,35 @@
 .st-strategylink,
 .st-progress,
 .st-activities {
-  margin-top: clamp(21.6px, 2.7vw, 36px);
+  margin-top: clamp(24px, 3vw, 42px);
 }
 .st-section > header {
   display: flex;
   align-items: center;
   padding-bottom: 9.6px;
-  border-bottom: 1px solid #c9d6e7;
-  margin-bottom: 14.4px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 16px;
 }
 .st-section > header h2 {
-  font: 730 clamp(26.4px, 2.55vw, 37.6px) / 1.13 var(--incisa);
-  letter-spacing: -0.022em;
+  font: 740 clamp(25px, 2.4vw, 35px) / 1.16 var(--incisa);
+  letter-spacing: -0.026em;
 }
 .st-study summary {
   cursor: pointer;
 }
-.st-change {
-  animation: st-content 0.23s ease-out;
-}
-@keyframes st-content {
-  from {
-    opacity: 0.65;
-    transform: translateX(7px);
+@media (prefers-reduced-motion: no-preference) {
+  .st-change {
+    animation: st-content 0.2s ease-out;
   }
-  to {
-    opacity: 1;
-    transform: translateX(0);
+  @keyframes st-content {
+    from {
+      opacity: 0.75;
+      translate: 0 3px;
+    }
+    to {
+      opacity: 1;
+      translate: 0;
+    }
   }
 }
 @media (max-width: 720px) {
@@ -142,20 +153,61 @@
   .st-banner > div {
     padding: 21px;
   }
-  .st-banner h1 {
-    font-size: 32px;
-  }
+  .st-banner h1,
   .st-banner.st-large h1 {
-    font-size: 43.2px;
+    font-size: clamp(2rem, 7.5vw, 3.3rem);
   }
   .st-banner figure {
-    border-left: 0;
-    border-top: 2px solid var(--banner-edge);
     min-height: 0;
-    height: 112px;
+    height: 122px;
+    margin: 0 12px 12px;
   }
-  .st-banner img {
+  .st-banner .st-sculpture {
+    margin-block-start: -4px;
+  }
+  .st-sculpture .study-object {
+    width: 142px;
+  }
+  .st-banner figure > img {
     width: 100%;
-    height: 106px;
+    height: 116px;
+  }
+}
+@media (max-width: 540px) {
+  .st-banner:has(> figure) {
+    grid-template-columns: minmax(0, 1fr) clamp(86px, 26vw, 130px);
+    align-items: center;
+    column-gap: 10px;
+    padding: 16px 12px 16px 14px;
+  }
+  .st-banner:has(> figure) > div {
+    display: contents;
+  }
+  .st-banner:has(> figure) h1 {
+    grid-column: 1 / -1;
+  }
+  .st-banner:has(> figure) p {
+    grid-column: 1;
+    margin-block-start: 8px;
+    font-size: 15px;
+    line-height: 1.47;
+  }
+  .st-banner:has(> figure) .st-btn {
+    grid-column: 1 / -1;
+    justify-self: start;
+    margin-block-start: 10px;
+  }
+  .st-banner:has(> figure) > figure {
+    grid-area: 2 / 2;
+    height: auto;
+    margin: 8px 0 0;
+    aspect-ratio: 1;
+  }
+  .st-banner:has(> figure) :is(figure > img, .study-object) {
+    width: 100%;
+    height: 100%;
+  }
+  .st-banner:has(> figure) figure > img {
+    padding: 6px;
   }
 }

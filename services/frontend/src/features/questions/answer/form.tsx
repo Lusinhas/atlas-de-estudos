@@ -24,6 +24,7 @@ export function Answer({ question: q }: { question: Question }) {
           incorrect={
             attempt.result?.correct === false ? attempt.result.value : undefined
           }
+          feedbackKey={attempt.result?.value}
         />
       ) : (
         <Written {...attempt} />

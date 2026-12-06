@@ -6,20 +6,19 @@
 }
 .nb-reason-counts div {
   padding: clamp(13px, 2vw, 22px);
-  border: 1px solid #b7c9e1;
-  border-radius: 12px;
-  box-shadow: 0 2px #c5d4e9;
-  background: white;
-  color: #415672;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--muted);
 }
 .nb-reason-counts div[data-active] {
-  background: #e4efff;
-  color: #263f7c;
-  border-color: #91add5;
+  background: var(--wash);
+  color: var(--blue);
+  border-color: var(--border);
 }
 .nb-reason-counts dt {
   font:
-    650 0.94rem / 1.4 Inter,
+    650 0.94rem / 1.4 var(--typeface),
     sans-serif;
 }
 .nb-reason-counts dd {
@@ -35,19 +34,19 @@
 }
 .nb-mistake header p {
   margin: 0 0 4px;
-  color: #415672;
+  color: var(--muted);
   font-size: 0.9rem;
 }
 .nb-mistake header span {
   padding: 4px 11px;
-  background: #e8f0fc;
-  color: #2b4676;
+  background: var(--wash);
+  color: var(--blue);
   border-radius: 7px;
   font-size: 0.86rem;
   font-weight: 640;
 }
 .nb-mistake > .actions {
-  border-top: 1px solid #d1deed;
+  border-top: 1px solid var(--border);
   margin-top: 16px;
   padding-top: 14px;
 }
@@ -55,20 +54,34 @@
   margin-top: 13px;
 }
 .nb-mistake summary {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
   width: fit-content;
   min-height: 44px;
-  align-content: center;
-  color: #2b4b84;
+  padding-inline: 0.6rem;
+  border-radius: 6px;
+  color: var(--blue);
   font-size: 0.92rem;
   font-weight: 650;
   cursor: pointer;
 }
-.nb-mistake details > div {
+.nb-mistake summary:is(:hover, :focus-visible) {
+  background: var(--wash);
+}
+.nb-mistake summary:is(:active, [data-pressed]) {
+  background: var(--wash);
+  box-shadow: inset 0 1px var(--shadow);
+}
+.nb-mistake details[open] > summary > svg {
+  transform: rotate(180deg);
+}
+.nb-mistake .disclosure-content > div {
   display: grid;
   gap: 12px;
-  background: #f4f7fc;
+  background: var(--surface);
   padding: 14px;
-  border: 1px solid #cedbec;
+  border: 1px solid var(--border);
   border-radius: 8px;
 }
 .nb-mistake select {

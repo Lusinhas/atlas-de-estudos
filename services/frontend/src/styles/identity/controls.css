@@ -23,7 +23,7 @@
   align-items: baseline;
   gap: 0.35rem;
   padding-block-start: 0.4rem;
-  color: #405577;
+  color: var(--muted);
   font-size: 0.77rem;
   line-height: 1.45;
 }
@@ -33,10 +33,10 @@
   margin-block-start: 1px;
 }
 .secret-rule[data-state="met"] :is(svg, strong) {
-  color: #175941;
+  color: #a0e5c3;
 }
 .secret-rule[data-state="long"] :is(svg, strong) {
-  color: #912d38;
+  color: #ffb4bd;
 }
 @media (prefers-reduced-motion: no-preference) {
   .secret-rule {
@@ -56,13 +56,13 @@
   width: 42px;
   border: 0;
   border-radius: 6px;
-  color: #375183;
+  color: var(--blue);
   background: transparent;
   cursor: pointer;
 }
 .secret-field button:hover,
 .secret-field button:focus-visible {
-  background: #e1ecff;
+  background: var(--wash);
 }
 @media (max-width: 720px) {
   .mast-tools a.account {

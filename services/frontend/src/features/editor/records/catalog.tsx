@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { recordDisplay } from "~/features/editor/fields/display";
 import { type EditorState, resources } from "~/features/editor/session";
-import { ButtonLink } from "~/ui/elements";
+import { AtlasIcon, ButtonLink } from "~/ui/elements";
 import { DrawIcon } from "~/ui/elements/symbols";
 
 export function Catalog({
@@ -90,13 +90,19 @@ export function Catalog({
           })}
         </ul>
       ) : (
-        <p>
-          {institution
-            ? "Nenhuma instituição cadastrada."
-            : "Nenhum registro encontrado."}
-        </p>
+        <div className="editor-empty">
+          <span className="editor-glyph">
+            <AtlasIcon name={institution ? "exam" : "search"} size={21} />
+          </span>
+          <p role="status">
+            {institution
+              ? "Nenhuma instituição cadastrada."
+              : "Nenhum registro encontrado."}
+          </p>
+          {!institution && term && <ButtonLink href={path}>Limpar busca</ButtonLink>}
+        </div>
       )}
-      {!institution && (
+      {!institution && !!state.items?.length && (
         <p className="editor-count" role="status">
           {count}
         </p>

@@ -1,7 +1,7 @@
 .st-fractions,
 .st-circuit {
-  background: #f4f7fb;
-  border: 1px solid #b6cef0;
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 11px;
   padding: 18px 21px;
   margin: 20px 0 0;
@@ -23,29 +23,32 @@
   height: 32px;
   display: flex;
   flex: 1;
-  border: 1px solid #839ebe;
+  border: 1px solid var(--border);
   border-radius: 6px;
   overflow: hidden;
 }
 .st-fraction i {
   flex: 1;
-  background: #fafcff;
+  background: var(--surface);
 }
 .st-fraction i + i {
-  border-left: 1px solid #8fa7c7;
+  border-inline-start: 1px solid var(--field-border);
 }
 .st-fraction i[data-filled="true"] {
-  background: #243f81;
+  background: var(--blue);
+}
+.st-fraction i[data-filled="true"] + i[data-filled="true"] {
+  border-inline-start-color: var(--inset);
 }
 .st-fractions .st-caption {
-  color: #4b6485;
+  color: var(--muted);
 }
 .st-polynomial .st-actions {
   margin: 14px 0;
 }
 .st-polynomial button[aria-pressed="true"] {
-  background: #d5e5ff;
-  border-color: #6d97d6;
+  background: var(--wash);
+  border-color: var(--blue);
 }
 .st-print {
   display: none;
@@ -61,14 +64,14 @@
 .st-fractions {
   --strip-inset: 20.8px;
   padding: 0;
-  background: #f4f8fd;
+  background: var(--surface);
   margin: 1.1em 0 0.4em;
 }
 .st-fractions figcaption {
-  color: #214067;
+  color: var(--text);
   padding: 16px var(--strip-inset) 0;
   font:
-    700 1em / 1.3 Inter,
+    700 1em / 1.3 var(--typeface),
     sans-serif;
 }
 .st-strips {
@@ -86,9 +89,9 @@
 }
 .st-strips .st-fraction > dt {
   padding: 0.4em 0.12em;
-  color: #214e80;
+  color: var(--blue);
   font:
-    420 1.12em Inter,
+    420 1.12em var(--typeface),
     sans-serif;
   min-width: 22.22px;
 }
@@ -97,17 +100,14 @@
   padding: 0;
   height: 30.08px;
 }
-.st-fraction i[data-filled="true"] {
-  background: #1e4084;
-}
 .st-paper .st-fractions .st-caption {
   padding: 11.52px 0 14.4px;
   margin: 0 var(--strip-inset);
-  border-top: 1px solid #cedbea;
+  border-top: 1px solid var(--border);
   font:
-    500 0.94em / 1.72 Inter,
+    500 0.94em / 1.72 var(--typeface),
     sans-serif;
-  color: #334c6c;
+  color: var(--text);
 }
 @media (max-width: 720px) {
   .st-fractions {

@@ -1,17 +1,20 @@
 .pr-reference {
-  background: #f9fbff;
+  border: 0;
+  border-block-end: 1px solid var(--pr-line);
+  border-radius: 0;
+  background: var(--pr-paper);
   overflow: hidden;
 }
 .pr-list:has(.pr-reference) {
-  gap: 14.4px;
+  border-block-start: 2px solid var(--pr-ink);
 }
 .practice .pr-reference summary {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  background: white;
-  padding: 16px clamp(16px, 1.75vw, 24.8px);
+  background: var(--pr-paper);
+  padding: clamp(16px, 2.25vw, 29px) clamp(16px, 2.9vw, 34px);
   border-bottom: 1px solid transparent;
 }
 .practice .pr-reference summary::after {
@@ -19,30 +22,37 @@
 }
 .pr-reference summary svg {
   flex: none;
-  color: var(--ink);
+  box-sizing: content-box;
+  padding: 8px;
+  border-radius: 50%;
+  background: var(--pr-glacier);
+  color: var(--pr-accent);
+}
+.practice .pr-reference summary:focus-visible {
+  outline-offset: -4px;
 }
 .practice .pr-reference[open] summary {
-  background: #f9fbff;
-  border-bottom-color: #c9d7ea;
+  background: var(--pr-soft);
+  border-bottom-color: var(--pr-line);
 }
 .practice .pr-reference:not([open]) summary:is(:hover, :focus-visible) {
-  background: #e3edfc;
+  background: var(--pr-glacier);
 }
 .pr-reference[open] summary svg {
   transform: rotate(180deg);
 }
 .pr-reference small {
   display: block;
-  color: #465f86;
+  color: var(--pr-muted);
   font:
-    600 13.6px / 1.45 Inter,
+    600 13.6px / 1.45 var(--typeface),
     sans-serif;
   margin-bottom: 3.2px;
 }
 .pr-reference summary strong {
   display: block;
   font: 720 clamp(22.4px, 2vw, 28.8px) / 1.18 var(--display);
-  color: #19275a;
+  color: var(--pr-ink);
 }
 .pr-reference .pr-pad {
   padding: 17.6px clamp(16px, 1.75vw, 24.8px) 20.8px;
@@ -50,8 +60,8 @@
 
 .pr-reference-sheet .pr-reference-idea {
   padding: clamp(16px, 2vw, 27px);
-  border-inline-start: 4px solid #6c8cbd;
-  color: #293e60;
+  border-inline-start: 4px solid var(--pr-accent);
+  color: var(--pr-ink);
   font-size: clamp(17px, 1.5vw, 21px);
   line-height: 1.6;
 }
@@ -64,24 +74,23 @@
 .pr-reference-sheet .pr-reference-body li {
   padding: clamp(16px, 1.9vw, 25px);
   border-color: var(--pr-line);
-  background: white;
-  box-shadow: 0 2px var(--pr-shadow);
+  background: var(--pr-paper);
 }
 .pr-reference-sheet li small {
   display: block;
   margin: 0 0 7px;
-  color: #49648c;
+  color: var(--pr-muted);
   font-size: 0.86rem;
   font-weight: 680;
 }
 .pr-reference-sheet .pr-reference-body li h3 {
   font: 720 clamp(22px, 2vw, 29px) / 1.2 var(--display);
-  color: #263b67;
+  color: var(--pr-ink);
 }
 .practice .pr-reference-sheet footer {
   margin-top: var(--pr-gap);
   padding: clamp(16px, 1.9vw, 25px);
-  background: #e4edf9;
+  background: var(--pr-soft);
 }
 .practice .pr-reference-sheet footer h2 {
   font: 720 clamp(21px, 2vw, 27px) / 1.2 var(--display);

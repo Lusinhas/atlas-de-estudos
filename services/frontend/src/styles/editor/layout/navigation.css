@@ -7,10 +7,24 @@
   gap: clamp(1.45rem, 3vw, 2.15rem);
 }
 .editor-directory ul {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   margin: 0;
   padding: 0;
   list-style: none;
+}
+.editor-directory nav > ul {
+  overflow: clip;
+  gap: 1px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: var(--border);
+  box-shadow: 0 3px var(--shadow);
+}
+.editor-directory nav > section {
+  padding: clamp(0.9rem, 2.25vw, 1.65rem);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: var(--inset);
 }
 .editor-directory li {
   display: grid;
@@ -19,62 +33,65 @@
 .editor-directory section ul {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
-.editor-directory h2,
+.editor-directory h2 {
+  margin: 0 0 0.85rem;
+  padding: 0;
+  border: 0;
+  color: var(--ink);
+  font: 400 clamp(2rem, 3.7vw, 3rem) / 1.04 var(--pixel);
+}
 .editor-records > h2 {
   width: fit-content;
   margin: 0 0 1rem;
   padding: 0;
   border: 0;
-  font: 720 clamp(1.65rem, 3vw, 2.25rem) / 1.04 var(--display);
+  color: var(--ink);
+  font: 720 clamp(1.65rem, 3vw, 2.25rem) / 1.12 var(--display);
 }
 .editor-records:has(> .editor-search) > h2 {
   margin-bottom: 0.75rem;
 }
 .editor-directory h3 {
   margin: 0 0 0.8rem;
-  font: 720 clamp(1.25rem, 2vw, 1.55rem) / 1.16 var(--display);
+  font: 400 clamp(1.45rem, 2.3vw, 1.9rem) / 1.12 var(--pixel);
 }
 .editor-link {
-  --editor-accent: #315795;
-  --editor-wash: #eaf1fe;
-  --editor-elevation: 0px;
+  --editor-accent: var(--blue);
+  --editor-wash: var(--wash);
   display: grid;
   position: relative;
   min-width: 0;
   grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
   gap: 0.8rem;
-  border: 1px solid #b3c6df;
-  border-radius: 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
   padding: 1rem;
-  background: #fff;
+  background: var(--paper);
   color: var(--editor-accent);
-  box-shadow: 0 calc(2px - var(--editor-elevation)) #c1d0e5;
   text-decoration: none;
 }
 .editor-link:focus-visible {
-  --editor-elevation: -1px;
   border-color: var(--editor-accent);
-  outline: 2px solid #315daf;
+  outline: 2px solid var(--blue);
   outline-offset: 3px;
 }
 @media (hover: hover) and (pointer: fine) {
   .editor-link:hover {
-    --editor-elevation: -1px;
     border-color: var(--editor-accent);
-    background-color: #f8fbff;
+    background-color: var(--surface);
   }
 }
 .editor-link:active {
-  --editor-elevation: 1px;
   border-color: var(--editor-accent);
+  background-color: var(--wash);
 }
 .editor-glyph {
   display: grid;
   place-items: center;
   width: 2.45rem;
   height: 2.45rem;
-  border-radius: 9px;
+  border-radius: 7px;
   background: var(--editor-wash);
 }
 .editor-link > span:nth-child(2) {
@@ -85,110 +102,82 @@
   display: block;
 }
 .editor-link strong {
-  color: #243851;
+  color: var(--ink);
   font:
-    660 1rem / 1.25 Inter,
+    660 1rem / 1.25 var(--typeface),
     sans-serif;
 }
 .editor-link small {
   margin-top: 0.35rem;
-  color: #455c76;
+  color: var(--muted);
   font:
-    450 0.875rem / 1.5 Inter,
+    450 0.875rem / 1.5 var(--typeface),
     sans-serif;
 }
 .editor-directory nav > ul .editor-link {
-  grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas: "mark arrow" "copy copy";
+  min-block-size: 9rem;
+  grid-template-columns: auto minmax(0, 1fr);
   align-content: start;
-  gap: 1.05rem;
-  padding: clamp(1rem, 1.75vw, 1.45rem);
-  background-image: linear-gradient(155deg, var(--editor-wash), transparent 78%);
+  padding: clamp(1rem, 2.6vw, 1.8rem);
+  border: 0;
+  border-radius: 0;
 }
-.editor-directory nav > ul .editor-glyph {
-  grid-area: mark;
-  position: relative;
-  isolation: isolate;
-  width: 3rem;
-  height: 2.85rem;
-  background: transparent;
-}
-.editor-directory nav > ul .editor-glyph::before,
-.editor-directory nav > ul .editor-glyph::after {
-  content: "";
-  position: absolute;
-  inset: 2px 2px 1px 4px;
-  z-index: -1;
-  border: 1.5px solid var(--editor-accent);
-  border-radius: 6px 9px 6px 6px;
-}
-.editor-directory nav > ul .editor-glyph::before {
-  background: var(--editor-cover);
-  transform: translate(-3px, 0) rotate(-10deg);
-  transform-origin: bottom left;
-}
-.editor-directory nav > ul .editor-glyph::after {
-  background: white;
-  box-shadow:
-    inset 4px 0 var(--editor-cover),
-    0 2px var(--editor-accent);
-}
-.editor-directory nav > ul .editor-glyph svg {
-  margin-inline-start: 4px;
+.editor-directory nav > ul .editor-link:focus-visible {
+  outline-offset: -3px;
 }
 .editor-directory nav > ul .editor-link > span:nth-child(2) {
-  grid-area: copy;
+  grid-column: 1 / -1;
 }
 .editor-directory nav > ul .editor-link > svg {
-  grid-area: arrow;
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: end;
 }
 .editor-directory :where(nav > ul) strong {
-  font: 730 clamp(1.3rem, 2vw, 1.7rem) / 1.13 var(--display);
+  font: 400 clamp(1.55rem, 2.6vw, 2.1rem) / 1.11 var(--pixel);
 }
 .editor-aulas {
-  --editor-accent: #265595;
-  --editor-wash: #e3efff;
-  --editor-cover: #a4c9ff;
+  --editor-accent: var(--blue);
 }
 .editor-questoes {
-  --editor-accent: #086360;
-  --editor-wash: #dff3ed;
-  --editor-cover: #9ed8c8;
+  --editor-accent: #8ad8c6;
+  --editor-wash: #233b3b;
 }
 .editor-redacoes {
-  --editor-accent: #674198;
-  --editor-wash: #efe7fc;
-  --editor-cover: #c5a9e9;
+  --editor-accent: #dab8f6;
+  --editor-wash: #3d304d;
 }
 .editor-provas {
-  --editor-accent: #394c98;
-  --editor-wash: #e6eaff;
-  --editor-cover: #b4bff4;
+  --editor-accent: #b9cdf8;
+  --editor-wash: #2b3856;
 }
 .editor-tabs {
   --tab-radius: 7px;
+  --editor-tabs-fill: color-mix(in srgb, var(--action) 40%, var(--paper));
   display: flex;
   flex-wrap: wrap;
   align-items: stretch;
   gap: 0.38rem;
+  padding: 0.45rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--inset);
   margin-bottom: clamp(1.5rem, 2vw, 1.8rem);
 }
 .editor-tabs a {
-  --editor-tab-shadow: #a5badc;
   display: inline-flex;
-  min-height: 40px;
+  min-height: 44px;
   align-items: center;
   justify-content: center;
   gap: 0.36rem;
   padding: 0.48rem 0.7rem;
-  border: 1px solid #afc3e0;
-  border-radius: 8px;
-  background: white;
-  color: #26446e;
-  box-shadow: 0 2px var(--editor-tab-shadow);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--paper);
+  color: var(--text);
   text-decoration: none;
   font:
-    590 0.87rem / 1.32 Inter,
+    590 0.87rem / 1.32 var(--typeface),
     sans-serif;
 }
 .editor-tabs strong {
@@ -199,62 +188,45 @@
   position: relative;
 }
 .editor-tabs a[aria-current="page"] {
-  --editor-tab-shadow: #8ea9ce;
-  border-color: #7192be;
-  background: #d5e5fb;
-  color: #183e77;
+  border-color: var(--blue);
+  background: var(--editor-tabs-fill);
+  color: var(--blue);
 }
 .editor-tabs a:focus-visible {
-  outline: 2px solid #315daf;
+  outline: 2px solid var(--blue);
   outline-offset: 2px;
 }
 .editor-tabs a:hover:where(:not([aria-current])) {
-  border-color: #7192c0;
-  background: #edf4ff;
-}
-@media (hover: hover) {
-  .editor-tabs a:hover {
-    box-shadow: 0 3px var(--editor-tab-shadow);
-  }
-}
-.editor-tabs a:active {
-  box-shadow: 0 1px var(--editor-tab-shadow);
+  border-color: var(--blue);
+  background: var(--wash);
 }
 @media (max-width: 62rem) {
-  .editor-directory ul {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
   .editor-directory section ul {
     grid-template-columns: minmax(0, 1fr);
-  }
-  .editor-directory nav > ul .editor-link {
-    grid-template-columns: auto minmax(0, 1fr) auto;
-    grid-template-areas: "mark copy arrow";
-    gap: 0.82rem;
-    align-content: center;
   }
 }
 @media (max-width: 36rem) {
   .editor-directory ul {
     grid-template-columns: minmax(0, 1fr);
   }
-  .editor-directory nav > ul .editor-glyph {
-    width: 2.7rem;
-    height: 2.55rem;
+  .editor-directory nav > ul .editor-link {
+    min-block-size: 0;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+  .editor-directory nav > ul .editor-link > :is(span:nth-child(2), svg) {
+    grid-column: auto;
+    grid-row: auto;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
   .editor-link {
-    translate: 0 var(--editor-elevation);
     transition:
-      translate 135ms ease,
-      box-shadow 135ms ease,
-      background-color 135ms ease,
-      border-color 135ms ease;
+      background-color 150ms var(--ease),
+      border-color 150ms var(--ease);
   }
 }
 .editor-tabs[data-painted] a[aria-current] {
-  background-color: white;
+  background-color: var(--paper);
 }
 .editor-tabs[data-painted] a::before {
   content: "";
@@ -262,30 +234,24 @@
   z-index: -1;
   inset: 0;
   border-radius: inherit;
-  background-color: #d5e5fb;
+  background-color: var(--editor-tabs-fill);
   clip-path: var(--tab-clip);
   pointer-events: none;
 }
 @media (prefers-reduced-motion: no-preference) {
   .editor-tabs a {
     transition:
-      translate 135ms cubic-bezier(0.2, 0.75, 0.2, 1),
-      box-shadow 135ms cubic-bezier(0.2, 0.75, 0.2, 1),
-      background-color 135ms,
-      border-color 135ms,
-      color 135ms;
+      translate 135ms var(--ease),
+      background-color 135ms var(--ease),
+      border-color 135ms var(--ease),
+      color 135ms var(--ease);
   }
   .editor-tabs a:active {
     translate: 0 1px;
     transition-duration: 45ms;
   }
   .editor-tabs[data-moving] a::before {
-    transition: clip-path 250ms cubic-bezier(0.24, 0.72, 0.26, 1);
-  }
-}
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .editor-tabs a:hover:not(:active) {
-    translate: 0 -1px;
+    transition: clip-path 195ms var(--ease);
   }
 }
 @media (forced-colors: active) {

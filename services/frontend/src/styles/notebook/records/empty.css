@@ -1,21 +1,20 @@
 .nb-empty {
   display: grid;
-  grid-template-columns: minmax(0, 0.35fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.42fr);
   overflow: hidden;
-  background: white;
-  border: 1px solid #b5c7de;
-  border-radius: 13px;
-  box-shadow: 0 2px #c5d4e9;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 10px;
 }
 .nb-empty > div:last-child {
+  grid-column: 1;
+  grid-row: 1;
   align-self: center;
   padding: clamp(20px, 3vw, 44px);
 }
 .nb-empty :is(h2, h3) {
-  color: var(--text);
-  font:
-    730 clamp(20.8px, 2.1vw, 28.8px) / 1.2 Inter,
-    sans-serif;
+  color: var(--ink);
+  font: 730 clamp(1.65rem, 3vw, 2.5rem) / 1.09 var(--display);
   letter-spacing: -0.025em;
 }
 .nb-empty p {
@@ -28,20 +27,61 @@
   gap: 0.7rem;
 }
 .nb-illustration {
+  position: relative;
+  isolation: isolate;
+  grid-column: 2;
+  grid-row: 1;
   display: grid;
   place-items: center;
-  background: #e2ebfc radial-gradient(#a1bfee 1.4px, transparent 1.5px) 0 0 / 13px 13px;
+  background: var(--wash);
+}
+.nb-empty:has(> .nb-illustration:empty) {
+  grid-template-columns: minmax(0, 1fr);
+}
+.nb-illustration:empty {
+  display: none;
+}
+.nb-illustration::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: min(57%, 10rem);
+  aspect-ratio: 1.14;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg, transparent 19%, var(--border) 19% 20%, transparent 20%),
+    repeating-linear-gradient(var(--paper) 0 12px, var(--border) 12px 13px);
+  box-shadow: 10px 13px 20px rgb(0 0 0 / 38%);
+  transform: perspective(420px) rotateY(-17deg) rotateX(12deg) rotateZ(-8deg);
 }
 .nb-illustration > figure {
   display: contents;
 }
 .nb-illustration img {
-  width: min(144px, 60%);
+  width: min(136px, 60%);
   margin: 16px;
+  filter: drop-shadow(0 8px 9px rgb(0 0 0 / 48%));
+}
+.notebook > .nb-tools + section .nb-empty {
+  border: 0;
+  border-radius: 0;
+}
+.notebook > .nb-tools + section .nb-empty > div:last-child {
+  padding-block: clamp(0.65rem, 1.2vw, 1.15rem);
+  padding-inline-start: 0;
 }
 @media (max-width: 680px) {
   .nb-empty {
     grid-template-columns: 1fr;
+  }
+  .nb-illustration {
+    grid-column: 1;
+    grid-row: 2;
+    min-height: 7.5rem;
+  }
+  .nb-illustration::before {
+    width: 5.5rem;
   }
   .nb-illustration img {
     width: 88px;

@@ -4,26 +4,79 @@
 .editor-form {
   display: grid;
   gap: 16px;
-  border: 2px solid #3c508b;
-  border-radius: 14px;
-  padding: 26px;
-  box-shadow: 1px 4px #a6b8d8;
-}
-.editor > .hero {
-  margin-bottom: 32px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: clamp(1rem, 2.8vw, 1.65rem);
+  background: var(--paper);
 }
 .editor.editor-shell {
   position: relative;
   padding-top: 1.1rem;
 }
-.editor-shell > .hero:has(> .hero-image) {
-  grid-template-columns: minmax(0, 1fr) minmax(180px, 0.38fr);
+.editor-banner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, 22%);
+  min-block-size: 10rem;
+  overflow: clip;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--ink);
+  background:
+    radial-gradient(#8395ca36 1px, transparent 1px) 0 0 / 7px 7px,
+    linear-gradient(110deg, var(--inset) 15%, var(--wash));
+  box-shadow: 0 4px var(--shadow);
 }
-.editor-shell .hero:not([data-illustrated]) h1 {
-  font-size: clamp(2rem, 3.8vw, 4rem);
+.editor-shell > .editor-banner {
+  margin-block-end: clamp(1.45rem, 3.4vw, 2.7rem);
 }
-.editor-shell .hero p {
-  line-height: 1.6;
+.editor-banner-copy {
+  align-self: center;
+  padding: clamp(1.3rem, 3.4vw, 3.1rem);
+}
+.editor-banner h1 {
+  font: 400 clamp(2.35rem, 5.4vw, 5rem) / 0.97 var(--pixel);
+  overflow-wrap: anywhere;
+}
+.editor-banner p {
+  max-inline-size: 60ch;
+  margin-block-start: 0.65rem;
+  color: var(--text);
+}
+.editor-banner-copy > .button {
+  margin-block-start: 1rem;
+}
+.editor-banner-mark {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  border-inline-start: 1px solid var(--border);
+  background:
+    repeating-linear-gradient(135deg, transparent 0 7px, #697fba33 7px 8px), var(--wash);
+  color: var(--blue);
+}
+.editor-banner-mark::before {
+  position: absolute;
+  z-index: -1;
+  inline-size: 6.5rem;
+  aspect-ratio: 1;
+  background: color-mix(in srgb, var(--action) 38%, var(--wash));
+  box-shadow: inset 0 0 0 5px var(--field-border);
+  clip-path: polygon(
+    0 15%,
+    15% 15%,
+    15% 0,
+    85% 0,
+    85% 15%,
+    100% 15%,
+    100% 85%,
+    85% 85%,
+    85% 100%,
+    15% 100%,
+    15% 85%,
+    0 85%
+  );
+  content: "";
 }
 .editor .panel + .panel {
   margin-top: 24px;
@@ -38,6 +91,14 @@
 .editor-form textarea {
   font-weight: 430;
 }
+.editor-form :is(input:not([type="checkbox"], [type="radio"]), select, textarea) {
+  border-color: var(--field-border);
+  background: var(--inset);
+  color: var(--ink);
+}
+.editor-form input:is([type="checkbox"], [type="radio"]) {
+  accent-color: var(--action);
+}
 .editor-form input:not([type="checkbox"]) {
   min-height: 43px;
   width: 100%;
@@ -48,7 +109,7 @@
   gap: 7px;
 }
 .editor-form fieldset {
-  border: 1px solid #b6c9e8;
+  border: 1px solid var(--border);
   border-radius: 8px;
   padding: 16px;
 }
@@ -62,7 +123,7 @@
 }
 .editor-list li {
   padding: 12px 4px;
-  border-bottom: 1px solid #c5d5e8;
+  border-bottom: 1px solid var(--border);
 }
 .editor-block > button {
   margin-top: 8px;
@@ -80,31 +141,32 @@
   .editor.editor-shell {
     padding-top: 0.6rem;
   }
-  .editor-shell > .hero {
-    margin-bottom: 1.6rem;
-  }
-  .editor-shell > .hero:has(> .hero-image) {
-    min-height: 0;
+  .editor-banner {
     grid-template-columns: minmax(0, 1fr);
   }
-  .editor-shell .hero-image {
-    min-height: 0;
-    height: 112px;
-    border-top: 2px solid #29417d;
-    border-left: 0;
+  .editor-banner-mark {
+    justify-items: end;
+    min-block-size: 3.25rem;
+    padding-inline: 1.3rem;
+    border-block-start: 1px solid var(--border);
+    border-inline-start: 0;
   }
-  .editor-shell .hero-image img {
-    width: 100%;
-    height: 106px;
+  .editor-banner-mark::before {
+    inset-inline-end: 1rem;
+    inline-size: 2.4rem;
+  }
+  .editor-banner-mark svg {
+    inline-size: 2rem;
+    block-size: 2rem;
   }
 }
 
 .editor-shell .editor-account.panel {
   margin-top: clamp(1.5rem, 2vw, 1.8rem);
   padding: 0;
-  border-color: #b6c7de;
-  border-radius: 13px;
-  box-shadow: 0 2px #c5d4e9;
+  border-color: var(--border);
+  border-radius: 10px;
+  box-shadow: none;
   overflow: clip;
 }
 .editor-account-summary {
@@ -114,7 +176,7 @@
   gap: 0.8rem;
   min-height: 64px;
   padding: 0.72rem 1.05rem;
-  color: #293e5b;
+  color: var(--ink);
   cursor: pointer;
   list-style: none;
 }
@@ -123,13 +185,13 @@
 }
 .editor-account-summary:where(:hover, :focus-visible),
 :where(.editor-account[open]) .editor-account-summary {
-  background: #f3f7fd;
+  background: var(--surface);
 }
 .editor-account-summary > svg {
-  color: #47658d;
+  color: var(--blue);
 }
 .editor-account-summary:focus-visible {
-  outline-color: #365fa0;
+  outline-color: var(--blue);
 }
 .editor-account[open] .editor-account-summary > svg {
   transform: rotate(180deg);
@@ -145,15 +207,15 @@
 }
 .editor-account-name small {
   margin-bottom: 0.12rem;
-  color: #576b83;
+  color: var(--muted);
   font:
-    560 0.78rem / 1.3 Inter,
+    560 0.78rem / 1.3 var(--typeface),
     sans-serif;
 }
 .editor-account-name strong {
   overflow-wrap: anywhere;
   font:
-    700 1.07rem / 1.24 Inter,
+    700 1.07rem / 1.24 var(--typeface),
     sans-serif;
 }
 .editor-account-avatar {
@@ -162,10 +224,10 @@
   flex: none;
   width: 2.5rem;
   height: 2.5rem;
-  border: 1px solid #c8d7ea;
+  border: 1px solid var(--border);
   border-radius: 10px;
-  background: #ebf1fa;
-  color: #365b90;
+  background: var(--wash);
+  color: var(--blue);
 }
 .editor-account .editor-password {
   grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
@@ -193,10 +255,17 @@
 .editor-account-menu .editor-account-summary {
   min-height: 44px;
   padding: 0.2rem 0.4rem;
-  border: 1px solid #b6c7de;
+  border: 1px solid var(--border);
   border-radius: 8px;
-  background: #fff;
-  box-shadow: 0 2px #c5d4e9;
+  background: var(--paper);
+}
+.editor-account-menu .editor-account-summary:is(:hover, :focus-visible),
+.editor-account-menu[open] > .editor-account-summary {
+  border-color: var(--blue);
+  background: var(--wash);
+}
+.editor-account-menu .editor-account-summary:is(:active, [data-pressed]) {
+  box-shadow: inset 0 2px var(--shadow);
 }
 .editor-account-menu .editor-account-name {
   gap: 0.35rem;
@@ -218,10 +287,10 @@
   max-width: min(22rem, 90vw);
   margin: 0;
   padding: 0.8rem;
-  border: 1px solid #b6c7de;
+  border: 1px solid var(--border);
   border-radius: 10px;
-  background: white;
-  box-shadow: 0 3px #abc0dd;
+  background: var(--paper);
+  box-shadow: 0 8px 24px var(--shadow);
 }
 .editor-account-menu .actions {
   display: grid;
@@ -229,13 +298,13 @@
   padding: 0;
 }
 .editor-account-menu .button[aria-current="page"] {
-  border-color: #7192be;
-  background: #d5e5fb;
-  color: #183e77;
+  border-color: var(--blue);
+  background: var(--wash);
+  color: var(--blue);
 }
 @media (prefers-reduced-motion: no-preference) {
   .editor-account-summary {
-    transition: background-color 180ms cubic-bezier(0.22, 0.68, 0.22, 1);
+    transition: background-color 150ms var(--ease);
   }
   .editor-account-menu .editor-account-summary > svg {
     transition: transform 190ms cubic-bezier(0.2, 0.75, 0.2, 1);
@@ -261,5 +330,14 @@
 @media (max-width: 690px) {
   .editor-shell .editor-account-menu {
     inset-block-start: 0.35rem;
+  }
+}
+@media (max-width: 390px) {
+  .editor-shell .editor-account-menu {
+    position: relative;
+    inset: auto;
+    inline-size: max-content;
+    max-inline-size: 100%;
+    margin: 0 0 0.65rem auto;
   }
 }

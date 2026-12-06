@@ -1,58 +1,85 @@
 .pr-banner {
-  display: flex;
-  border: 2px solid #29417d;
-  background: #c9e2ff;
-  border-radius: 17px;
-  box-shadow: 3px 5px 0 #29417d;
-  overflow: hidden;
+  --pr-art-height: clamp(148px, 18vw, 232px);
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0 clamp(14px, 3vw, 48px);
+  overflow: clip;
+  border: 1px solid var(--stage-rule);
+  border-radius: 13px;
+  padding: clamp(16px, 2.7vw, 37px) clamp(19px, 4vw, 55px);
+  background: var(--stage-field);
+  box-shadow: 0 4px var(--pr-shadow);
   margin-bottom: var(--pr-gap);
 }
 .pr-banner > div {
-  flex: 1 1 0;
-  padding: 38px 42px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
   min-width: 0;
+  padding-block: clamp(15px, 3vw, 39px);
+}
+.pr-banner:not(:has(> figure)) {
+  padding-block-end: clamp(14px, 1.8vw, 24px);
+}
+.pr-banner:not(:has(> figure)) > div {
+  padding-block: 0;
+}
+.pr-banner > div::before {
+  display: block;
+  content: "";
+  inline-size: 29px;
+  block-size: 7px;
+  margin-block-end: clamp(10px, 1.4vw, 19px);
+  background: linear-gradient(90deg, #b8cdff 33%, #6e96ff 33% 67%, #4266bf 67%);
 }
 .practice .pr-banner h1 {
-  color: #19275a;
-  font-family: var(--display);
-  font-size: 64px;
-  font-weight: 800;
-  line-height: 0.99;
-  letter-spacing: -0.045em;
+  color: var(--stage-ink);
+  font: 400 clamp(2.5rem, 5.15vw, 4.85rem) / 0.98 var(--pixel);
+  letter-spacing: -0.029em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
   margin: 0;
 }
 .practice .pr-banner.compact h1 {
-  font-size: 48.64px;
+  font-size: clamp(2.2rem, 4.5vw, 3.95rem);
 }
 .pr-banner p {
-  color: #32476b;
-  margin: 12.8px 0 0;
-  max-width: 656px;
+  color: var(--stage-muted);
+  margin-block-start: 15px;
+  max-width: 55ch;
+  font-size: clamp(16px, 1.35vw, 19px);
+  line-height: 1.56;
 }
 .pr-banner figure {
+  position: relative;
+  isolation: isolate;
   display: grid;
-  width: 27.35%;
-  min-height: 130px;
   place-items: center;
-  border-left: 2px solid #29417d;
-  margin: 0;
-  background-color: #9ecaff;
-  background-image: radial-gradient(#80afe9 1.5px, transparent 1.5px);
-  background-size: 12px 12px;
+  min-width: 0;
+  min-height: var(--pr-art-height);
 }
-.pr-banner figure img {
-  width: 90%;
-  height: clamp(201px, 22vw, 212px);
-  padding: 10px;
+.pr-banner figure::before {
+  content: "";
+  position: absolute;
+  inset: 8% 7%;
+  border: 1px solid var(--stage-rule);
+  border-radius: 12px;
+  background: radial-gradient(ellipse, #6c85b4, #4d6288 57%, #24344f);
+  box-shadow:
+    inset 0 1px #a5bfff30,
+    0 8px 18px #08122270;
+  z-index: -1;
+}
+.pr-banner figure > img {
+  width: 93%;
+  height: var(--pr-art-height);
+  padding: 8px 18px;
   object-fit: contain;
+  filter: drop-shadow(0 14px 10px rgb(16 35 60 / 19%));
 }
 .practice .pr-banner-action {
-  align-self: start;
   min-height: 44px;
   margin-top: 16px;
-  border-color: #718fc4;
-  box-shadow: 0 2px 0 #7997c4;
+  border-color: var(--pr-control-line);
+}
+.pr-banner :focus-visible {
+  outline-color: var(--pr-accent);
 }

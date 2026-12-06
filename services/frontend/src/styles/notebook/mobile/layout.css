@@ -1,14 +1,22 @@
-@media (min-width: 691px) and (max-width: 900px) {
-  .notebook .hero-image img {
-    height: 201px;
-  }
-}
 @media (max-width: 690px) {
   .notebook.page {
     padding-block-start: 0.6rem;
   }
-  .notebook .hero-image img {
-    height: 106px;
+  .notebook > .hero:has(> .hero-image) {
+    grid-template-columns: minmax(0, 1fr) minmax(85px, 28%);
+    gap: 0.2rem;
+    align-items: center;
+  }
+  .notebook > .hero > .hero-copy {
+    padding: 1.15rem 0.65rem 1.25rem 1.1rem;
+  }
+  .notebook > .hero h1 {
+    font-size: clamp(2.2rem, 9vw, 3.2rem);
+  }
+  .notebook > .hero > .hero-image > img {
+    height: auto;
+    max-height: 5.5rem;
+    padding: 0;
   }
 }
 @media (max-width: 680px) {
@@ -16,8 +24,47 @@
   .nb-empty {
     grid-template-columns: 1fr;
   }
-  .notebook .nb-tools {
-    flex-direction: column;
-    align-items: start;
+  .notebook > .nb-tools {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.38rem;
+    padding: 0.45rem;
+  }
+  .notebook > .nb-tools:has(> a:nth-child(4)) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .notebook .nb-tools .button {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    justify-items: center;
+    text-align: center;
+    min-height: 84px;
+    gap: 0.36rem;
+    padding: 0.45rem 0.2rem;
+    font-size: 0.8rem;
+    line-height: 1.22;
+  }
+  .nb-tools .button > svg:first-child {
+    padding: 0.35rem;
+  }
+  .nb-tools .button > svg:last-child {
+    display: none;
+  }
+  .nb-tools .button > span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+}
+@media (max-width: 420px) {
+  .nb-archive .nb-empty > div:last-child {
+    padding-inline-end: 0;
+  }
+  .nb-archive .nb-empty .actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .notebook .nb-archive .nb-empty .button {
+    width: 100%;
+    min-height: 44px;
   }
 }

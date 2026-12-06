@@ -3,29 +3,28 @@
   margin-inline: auto;
 }
 .hint-heading h1 {
-  color: #1f3659;
+  color: var(--ink);
   font: 800 clamp(2.1rem, 4vw, 3.2rem) / 1 var(--display);
   letter-spacing: -0.035em;
 }
 .hint-heading p {
   margin: 8px 0 20px;
-  color: #445978;
+  color: var(--muted);
 }
 .hint-sheet {
   overflow: hidden;
-  border: 1px solid #aebfdb;
-  border-radius: 16px;
-  background: white;
-  box-shadow: 0 3px #bacbe4;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--paper);
 }
 .hint-reference,
 .hint-writing {
   padding: clamp(17px, 3vw, 30px);
 }
 .hint-reference {
-  border-bottom: 1px solid #ccdaeb;
-  background: #f1f6fd;
-  color: #20385d;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
 }
 .hint-source {
   display: flex;
@@ -38,13 +37,13 @@
   margin: 0;
   padding: 0;
   border: none;
-  color: #243b60;
+  color: var(--ink);
   font-size: 1.25rem;
 }
 .hint-source span {
-  border-left: 1px solid #afc3df;
+  border-left: 1px solid var(--border);
   padding-left: 10px;
-  color: #4a6487;
+  color: var(--muted);
   font-size: 0.84rem;
 }
 .hint-reference .rich {
@@ -71,13 +70,13 @@
 }
 .hint-step label {
   margin-bottom: 8px;
-  color: #24395b;
+  color: var(--ink);
 }
 .hint-order {
   border-radius: 5px;
   padding: 3px 8px;
-  background: #edf2fb;
-  color: #304e91;
+  background: var(--wash);
+  color: var(--blue);
   font-size: 0.8rem;
   font-weight: 750;
 }
@@ -87,17 +86,17 @@
   min-height: 70px;
   resize: vertical;
   padding: 11px 13px;
-  border-color: #aabdd7;
-  background-color: #fbfcff;
+  border-color: var(--field-border);
+  background-color: var(--inset);
   line-height: 1.5;
 }
 .hint-step textarea:focus-visible {
-  outline: 2px solid #3654bf;
+  outline: 2px solid var(--blue);
   outline-offset: 2px;
-  background-color: white;
+  background-color: var(--wash);
 }
 .hint-actions {
-  border-top: 1px solid #d8e3f1;
+  border-top: 1px solid var(--border);
   padding-top: 16px;
   gap: 18px;
 }
@@ -107,7 +106,7 @@
   min-height: 44px;
   gap: 6px;
   text-decoration: none;
-  color: #35568d;
+  color: var(--blue);
   font-weight: 650;
 }
 .hint-actions a:hover {

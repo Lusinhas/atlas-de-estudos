@@ -4,7 +4,7 @@ import type { HandleError } from "~/features/notebook/shared";
 import { Confirm } from "~/features/notebook/shared/confirm";
 import type { RemoteState } from "~/features/vault";
 import { remove } from "~/features/vault/account/manage";
-import { Icon } from "~/ui/elements";
+import { Icon, PanelSummary } from "~/ui/elements";
 import { DeviceCard } from "./card";
 import { detach, disconnect, erase } from "./choices";
 
@@ -62,35 +62,38 @@ export function Manage({ local, remote, execute, busy }: Props) {
           />
         ))}
       </div>
-      <button
-        type="button"
-        className="button primary"
-        aria-expanded={open}
-        onClick={() => setOpen(!open)}
-      >
-        {open ? "Ocultar frase de sincronização" : "Mostrar frase de sincronização"}
-      </button>
-      {open && <p className="nb-phrase">{local.vault?.phrase}</p>}
-      <details className="nb-fold disclosure" data-panel-colors>
-        <summary>
-          Gerenciar vínculo e cofre
-          <Icon name="down" size={16} />
-        </summary>
-        <div className="disclosure-content">
-          <div className="actions">
-            {[disconnect, erase].map((request) => (
-              <button
-                type="button"
-                className="button"
-                onClick={() => choose(request)}
-                key={request.id}
-              >
-                {request.action}
-              </button>
-            ))}
+      <div className="nb-vault-tools">
+        <button
+          type="button"
+          className="button"
+          aria-expanded={open}
+          onClick={() => setOpen(!open)}
+        >
+          <Icon name="lock" size={17} />
+          {open ? "Ocultar frase de sincronização" : "Mostrar frase de sincronização"}
+        </button>
+        {open && <p className="nb-phrase">{local.vault?.phrase}</p>}
+        <details className="nb-fold disclosure" data-panel-colors>
+          <PanelSummary className="press-feedback">
+            Gerenciar vínculo e cofre
+            <Icon name="down" size={16} />
+          </PanelSummary>
+          <div className="disclosure-content">
+            <div className="actions">
+              {[disconnect, erase].map((request) => (
+                <button
+                  type="button"
+                  className="button"
+                  onClick={() => choose(request)}
+                  key={request.id}
+                >
+                  {request.action}
+                </button>
+              ))}
+            </div>
           </div>
-        </div>
-      </details>
+        </details>
+      </div>
       {decision && (
         <Confirm
           {...decision}

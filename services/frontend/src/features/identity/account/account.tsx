@@ -36,19 +36,21 @@ export function Account({ initial }: { initial: StudentSession }) {
           <a href="/admin">Painel editorial</a>
         )}
       </section>
-      <Username
-        initial={state.username}
-        onChange={(username) => update((account) => ({ ...account, username }))}
-      />
-      <Password />
-      <AccountFactors
-        methods={state.methods}
-        onChange={() => {
-          void read<StudentSession>("session")
-            .then(update)
-            .catch(() => location.reload());
-        }}
-      />
+      <div className="account-sheet">
+        <Username
+          initial={state.username}
+          onChange={(username) => update((account) => ({ ...account, username }))}
+        />
+        <Password />
+        <AccountFactors
+          methods={state.methods}
+          onChange={() => {
+            void read<StudentSession>("session")
+              .then(update)
+              .catch(() => location.reload());
+          }}
+        />
+      </div>
       <div className="account-logout">
         <Action
           variant="secondary"

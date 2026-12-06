@@ -6,15 +6,15 @@
   margin: 0 0 0 4.8px;
   padding: 0 0 0 9.6px;
   border: 0;
-  border-left: 1px solid #c6d5e8;
+  border-left: 1px solid var(--border);
 }
 .st-options > button {
   gap: 5.92px;
-  background: #edf3fc;
+  background: var(--paper);
   padding: 7.2px 10.08px;
-  color: #2c4770;
+  color: var(--blue);
   font:
-    650 13.92px / 1.24 Inter,
+    650 13.92px / 1.24 var(--typeface),
     sans-serif;
 }
 .st-study .st-options > .st-contents-trigger:is(:hover, :focus-visible) {
@@ -23,7 +23,7 @@
 .st-options :where(fieldset) button {
   width: 33px;
   padding: 2.88px 0;
-  background: transparent;
+  background: var(--paper);
 }
 .st-options :where(fieldset) button:nth-child(2) {
   font-size: 16.8px;
@@ -41,13 +41,13 @@
   max-height: min(432px, 56dvh);
   overflow-y: auto;
   overscroll-behavior: contain;
-  background: white;
+  background: var(--paper);
   padding: 5.6px;
-  color: #263b5d;
+  color: var(--text);
   scrollbar-width: thin;
-  border: 1px solid #9fb3d1;
-  border-radius: 12px;
-  box-shadow: 0 7px 24px #233c642a;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: 0 5px 16px var(--shadow);
 }
 @supports (top: anchor(bottom)) {
   .st-contents-trigger {
@@ -81,31 +81,31 @@
   gap: 5.6px;
   padding: 7.36px 8.8px;
   border-radius: 6px;
-  color: #263b5d;
+  color: var(--ink);
   text-decoration: none;
   font:
-    650 13.92px / 1.4 Inter,
+    650 13.92px / 1.4 var(--typeface),
     sans-serif;
 }
 .st-study .st-contents li:is([data-depth="3"], [data-depth="4"]) a {
-  color: #455b79;
+  color: var(--text);
   font-weight: 450;
 }
 .st-contents small {
-  color: #526b91;
+  color: var(--muted);
   font-size: 12px;
   line-height: 1;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 .st-study .st-contents li a:is(:hover, :focus-visible) {
-  background: #eaf1fc;
+  background: var(--wash);
 }
 @container reader-column (max-width: 768px) {
   .st-tabs > .st-options {
     flex-basis: 100%;
     padding-top: 8px;
-    border-top: 1px solid #d0ddec;
+    border-top: 1px solid var(--border);
     justify-content: space-between;
     gap: 8.8px;
   }
@@ -115,9 +115,15 @@
     border: 0;
   }
 }
+@container reader-column (max-width: 528px) {
+  .st-tabs > .st-options {
+    padding-block-start: 6px;
+  }
+}
 .st-options button[aria-pressed="true"] {
-  background: #dae9ff;
-  color: #203d79;
+  border-color: var(--action);
+  background: var(--action);
+  color: white;
 }
 @media (prefers-reduced-motion: no-preference) {
   .st-contents {

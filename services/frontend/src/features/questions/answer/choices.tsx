@@ -9,12 +9,14 @@ export function Alternatives({
   onChange,
   keys,
   incorrect,
+  feedbackKey,
 }: {
   choices: Choice[];
   selected: string;
   onChange: (v: string) => void;
   keys?: string[];
   incorrect?: string;
+  feedbackKey?: string;
 }) {
   return (
     <fieldset className="pr-options pr-alternatives">
@@ -42,7 +44,7 @@ export function Alternatives({
                 )}
             </div>
             {grade && (
-              <span className="pr-choice-key">
+              <span className="pr-choice-key" key={feedbackKey}>
                 <Icon name={key ? "check" : "close"} size={16} />
                 {key && <span>Gabarito</span>}
               </span>

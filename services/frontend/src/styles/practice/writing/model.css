@@ -13,8 +13,8 @@
 }
 .pr-model-grid > article {
   overflow: hidden;
-  border-color: #b9cbe4;
-  border-radius: 14px;
+  border-color: var(--pr-line);
+  border-radius: 11px;
 }
 .pr-model-heading {
   display: flex;
@@ -22,20 +22,20 @@
   align-items: center;
   justify-content: space-between;
   gap: 12.8px;
-  background: #edf4ff;
-  border-bottom: 1px solid #d1dfef;
+  background: var(--pr-soft);
+  border-bottom: 1px solid var(--pr-line);
   padding: 13.44px clamp(16px, 1.9vw, 24.8px);
 }
 .pr-model-heading > strong {
-  color: #3c5c95;
+  color: var(--pr-accent);
   font-size: 13.44px;
 }
 .practice .pr-model-heading .pr-tool-title {
   margin: 0;
   gap: 10.4px;
-  color: #19275a;
+  color: var(--pr-ink);
   font:
-    700 20.8px / 1.2 Inter,
+    700 20.8px / 1.2 var(--typeface),
     sans-serif;
   letter-spacing: -0.035em;
 }
@@ -46,14 +46,15 @@
   width: 33.6px;
   height: 33.6px;
   border-radius: 7px;
-  border-color: #cadbec;
-  background: #f8fbff;
-  color: #315b86;
+  border-color: var(--pr-line);
+  background: var(--pr-paper);
+  color: var(--pr-accent);
 }
 .pr-model-grid .pr-reading .rich p {
-  color: #19275a;
-  font-size: 16.8px;
-  line-height: 1.72;
+  color: var(--pr-ink);
+  font-size: clamp(16.4px, 1.4vw, 17.6px);
+  line-height: 1.76;
+  max-inline-size: 74ch;
   margin: 0;
 }
 .pr-model-grid .rich[data-paragraph-role="body"] > p {

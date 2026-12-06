@@ -10,14 +10,13 @@
   list-style: none;
   min-height: 43px;
   padding: 8.8px 12.8px;
-  border: 1px solid #b6c8df;
+  border: 1px solid var(--border);
   border-radius: 8px;
-  background: #f3f7fc;
-  box-shadow: 0 2px #b7c9df;
+  background: var(--surface);
   cursor: pointer;
-  color: #315583;
+  color: var(--blue);
   font:
-    645 14.88px / 1.4 Inter,
+    645 14.88px / 1.4 var(--typeface),
     sans-serif;
 }
 .st-exercise .st-summary summary > .st-fold-arrow {
@@ -31,26 +30,25 @@
   display: none;
 }
 .st-exercise .st-summary[open] > summary {
-  background: #e8f0fc;
-  border-color: #9bb2d3;
-  box-shadow: 0 2px #afc3df;
-  color: #244574;
+  background: var(--wash);
+  border-color: var(--border);
+  color: var(--blue);
 }
 .st-exercise .st-summary summary:is(:hover, :focus-visible) {
-  background: #e8f1fb;
+  background: var(--wash);
 }
 .st-exercise .st-summary summary:focus-visible {
   outline-offset: -3px;
 }
 .st-exercise .st-summary summary:is(:active, [data-pressed]) {
-  background: #dce9fc;
-  border-color: #97afd6;
-  color: #183a76;
+  background: var(--wash);
+  border-color: var(--blue);
+  color: var(--blue);
 }
 .st-exercise .st-summary .disclosure-content > .rich {
   padding: 4.48px 1.28px 0;
   margin-block-start: 12.8px;
-  color: #2b3e57;
+  color: var(--text);
   font-weight: 440;
   line-height: 1.65;
 }
@@ -76,7 +74,7 @@
   margin-block-start: 0.72em;
 }
 .st-exercise .st-summary .rich > ol > li::marker {
-  color: #3e648a;
+  color: var(--blue);
   font-weight: 680;
   font-variant-numeric: tabular-nums;
 }
@@ -85,14 +83,14 @@
   padding: 5.12px 7.68px;
   gap: 5.76px;
   background: transparent;
-  color: #345c90;
+  color: var(--blue);
   font:
-    630 13.76px / 1.45 Inter,
+    630 13.76px / 1.45 var(--typeface),
     sans-serif;
   border: 1px solid transparent;
   border-radius: 6px;
   box-shadow: none;
 }
 .st-exercise .st-review:hover {
-  background: #e7effa;
+  background: var(--wash);
 }

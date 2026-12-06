@@ -8,10 +8,11 @@
   grid-template-columns: minmax(0, 1fr) minmax(240px, 336px);
 }
 .pr-question-grid :where(.pr-card) {
-  border-color: #bbcbe4;
+  border-color: var(--pr-line);
   border-radius: 15px;
+  box-shadow: 0 2px var(--pr-shadow);
 }
-.practice:has(.pr-question-grid) {
+.practice:has(> .pr-question-grid) {
   padding-bottom: 22.4px;
 }
 .pr-solving {
@@ -29,26 +30,26 @@
   align-items: center;
   gap: 9.6px;
   padding-bottom: var(--paper-gap);
-  color: #365883;
-  border-bottom: 1px solid #d5e1ef;
+  color: var(--pr-muted);
+  border-bottom: 1px solid var(--pr-line);
 }
 .pr-problem-heading > svg {
   flex: none;
   width: 34.75px;
   height: 34.75px;
   padding: 6.88px;
-  background: #e5eefb;
-  border: 1px solid #bed0e8;
+  background: var(--pr-glacier);
+  border: 1px solid var(--pr-line);
   border-radius: 8px;
-  color: #365b8c;
+  color: var(--pr-accent);
 }
 .practice .pr-problem-heading h2 {
   font:
-    675 clamp(18.4px, 1.8vw, 24px) / 1.32 Inter,
+    675 clamp(18.4px, 1.8vw, 24px) / 1.32 var(--typeface),
     sans-serif;
   letter-spacing: -0.025em;
   margin: 0;
-  color: #2a446b;
+  color: var(--pr-ink);
 }
 .pr-solving > .pr-reading {
   font-size: 16.64px;
@@ -61,24 +62,24 @@
   margin-top: 16.64px;
 }
 .pr-solving .pr-reading figure {
-  border-color: #c4d3e9;
+  border-color: var(--pr-line);
   border-radius: 11px;
-  background: #f2f6fc;
-  box-shadow: 0 2px 0 var(--pr-shadow);
+  background: var(--pr-soft);
+  box-shadow: 0 2px var(--pr-shadow);
 }
 .pr-solving .pr-reading blockquote {
   padding: 13.6px 16px;
-  color: #293f60;
+  color: var(--text);
   background: transparent;
 }
 .pr-solving .pr-reading figcaption {
   padding: 8.64px 16px;
-  color: #475b77;
+  color: var(--pr-muted);
   font-size: 13.6px;
   line-height: 1.68;
 }
 .pr-solving .pr-reading figcaption {
-  border-top-color: #d6e1ef;
+  border-top-color: var(--pr-line);
 }
 .pr-solving .pr-reading figcaption .rich {
   line-height: 1.6;

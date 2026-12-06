@@ -67,7 +67,7 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
   await expect(completed.locator('[data-current="true"] svg')).toBeVisible();
   await completed.blur();
   await page.mouse.move(0, 0);
-  await expect(completed).toHaveCSS("background-color", "rgb(39, 115, 84)");
+  await expect(completed).toHaveCSS("background-color", "rgb(41, 101, 79)");
   const current = completed.locator('[data-current="true"]');
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await expect(current).toHaveCSS("transition-duration", "0.19s, 0.21s");
@@ -78,7 +78,7 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
   await verification.getByRole("button", { name: "Iniciar verificação" }).click();
   const submit = page.getByRole("button", { name: "Corrigir respostas" });
   await expect(submit).toBeDisabled();
-  await expect(submit).toHaveCSS("background-color", "rgb(221, 229, 242)");
+  await expect(submit).toHaveCSS("background-color", "rgb(35, 46, 64)");
 
   for (const [index, value] of [10, 20, 30].entries()) {
     const group = page.getByRole("group", { name: `Questão ${index + 1}` });

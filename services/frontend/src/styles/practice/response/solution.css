@@ -9,16 +9,16 @@
 .practice .pr-solution summary {
   justify-content: space-between;
   padding: 14.08px clamp(16.8px, 2vw, 26.4px);
-  background: #eff5fb;
+  background: var(--pr-soft);
   gap: 10.4px;
 }
 .practice .pr-solution summary h2 {
   gap: 8px;
   font:
-    710 clamp(18.56px, 1.65vw, 21.76px) / 1.35 Inter,
+    710 clamp(18.56px, 1.65vw, 21.76px) / 1.35 var(--typeface),
     sans-serif;
   letter-spacing: -0.022em;
-  color: #263f65;
+  color: var(--pr-ink);
   margin: 0;
 }
 .pr-solution h2 i {
@@ -27,12 +27,12 @@
   flex: 0 0 32px;
   height: 32px;
   border-radius: 8px;
-  background: #e7eef9;
-  color: #345789;
+  background: var(--pr-accent-soft);
+  color: var(--pr-accent);
 }
 .pr-solution-toggle {
   --toggle-depth: 2px;
-  --toggle-shadow: #bfcee1;
+  --toggle-shadow: var(--pr-shadow);
   display: grid;
   grid-template-columns: auto 1fr;
   align-items: center;
@@ -40,13 +40,13 @@
   gap: 7.04px;
   padding: 6.88px var(--toggle-padding, 12px);
   min-height: 42px;
-  border: 1px solid #b6c8df;
+  border: 1px solid var(--pr-line);
   border-radius: 8px;
-  color: #294a78;
-  background: #f6f9fd;
+  color: var(--pr-ink);
+  background: var(--pr-soft);
   box-shadow: 0 var(--toggle-depth) var(--toggle-shadow);
   font:
-    645 14.88px / 1.4 Inter,
+    645 14.88px / 1.4 var(--typeface),
     sans-serif;
 }
 .pr-solution-toggle [data-state] {
@@ -68,14 +68,14 @@
   content: none;
 }
 .practice .pr-solution summary:focus-visible {
-  outline: 2px solid #294cae;
+  outline: 2px solid var(--pr-accent);
   outline-offset: -3px;
 }
 .pr-solution details[open] .pr-solution-toggle {
-  color: #244574;
-  background: #e8f0fc;
-  border-color: #9bb2d3;
-  --toggle-shadow: #afc3df;
+  color: var(--pr-accent);
+  background: var(--pr-accent-soft);
+  border-color: var(--pr-control-line);
+  --toggle-shadow: var(--pr-shadow);
 }
 .pr-solution-arrow {
   display: grid;
@@ -87,18 +87,18 @@
 }
 @media (hover: hover) {
   .practice .pr-solution summary:hover {
-    background: #e7f0fc;
+    background: var(--pr-accent-soft);
   }
   .pr-solution summary:hover .pr-solution-toggle {
     --toggle-depth: 3px;
   }
   .pr-solution details:not([open]) summary:hover .pr-solution-toggle {
-    background: #eaf1fb;
-    border-color: #8ca7cc;
+    background: var(--pr-accent-soft);
+    border-color: var(--pr-control-line);
   }
 }
 .practice .pr-solution summary:is(:active, [data-pressed]) {
-  background: #dce9fc;
+  background: var(--pr-accent-soft);
 }
 .pr-solution summary:is(:active, [data-pressed]) .pr-solution-toggle {
   --toggle-depth: 1px;

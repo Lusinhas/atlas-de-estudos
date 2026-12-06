@@ -5,10 +5,10 @@
   transition: none;
 }
 .st-study .st-lessonactions .st-complete[aria-pressed="true"] {
-  --action-edge: #17503e;
-  --action-hover: #206446;
-  border-color: #246547;
-  background-color: #277354;
+  --action: var(--study-success-action);
+  --action-hover: var(--study-success-hover);
+  border-color: var(--study-success-border);
+  background-color: var(--action);
 }
 .st-complete > span {
   display: inline-flex;

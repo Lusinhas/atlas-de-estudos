@@ -1,5 +1,6 @@
 import type { Course } from "~/features/study/course";
 import { Banner, Link, Section, Trail } from "~/features/study/layout";
+import { AtlasIcon, Illustration } from "~/ui/elements";
 import { DrawIcon } from "~/ui/elements/symbols";
 import { descriptions } from "./copy";
 
@@ -25,7 +26,7 @@ export function Training({ items }: { items: Course[] }) {
           <h2>Estratégias de prova</h2>
           <p>Pratique a leitura dos enunciados e a escolha de métodos de resolução.</p>
         </div>
-        <Link href="/treinos/estrategias">
+        <Link href="/treinos/estrategias" primary>
           Explorar estratégias
           <DrawIcon stroke={arrow} size={15} weight={1.65} />
         </Link>
@@ -34,12 +35,15 @@ export function Training({ items }: { items: Course[] }) {
         <ul className="st-tracks">
           {items.map((track) => (
             <li key={track.id}>
-              <a className="st-box" href={`/treinos/${track.slug}`} data-relief="">
-                <span className="st-track-head">
-                  <img src={`/art/tracks/${track.slug}.webp`} alt="" />
+              <a href={`/treinos/${track.slug}`}>
+                <div className="st-track-head">
+                  <div className="st-track-art" aria-hidden="true">
+                    <Illustration as="div" src={`/art/tracks/${track.slug}.webp`} />
+                    <AtlasIcon name="track" size={20} />
+                  </div>
                   <strong>{track.title}</strong>
                   <DrawIcon stroke={arrow} size={17} weight={1.65} />
-                </span>
+                </div>
                 <p>{descriptions[track.slug] ?? track.description}</p>
                 <small>
                   {countLabel(track.stageCount, "etapa", "etapas")} ·{" "}

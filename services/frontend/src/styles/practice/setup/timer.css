@@ -4,9 +4,9 @@
   gap: 9px;
   min-height: 46px;
   width: fit-content;
-  color: #304b73;
+  color: var(--pr-ink);
   font:
-    650 0.92rem / 1.35 Inter,
+    650 0.92rem / 1.35 var(--typeface),
     sans-serif;
   cursor: pointer;
 }
@@ -19,10 +19,10 @@
   height: 22px;
   min-height: 0;
   margin: 0;
-  border: 1px solid #8298b8;
+  border: 1px solid var(--pr-control-line);
   border-radius: 20px;
   padding: 2px;
-  background: #e0e8f3;
+  background: var(--pr-soft);
   cursor: pointer;
 }
 .sim-unlimited input::before {
@@ -30,18 +30,18 @@
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  background: #4a648a;
+  background: var(--pr-muted);
 }
 .sim-unlimited input:checked {
-  border-color: #2846aa;
-  background: #304fc1;
+  border-color: var(--pr-accent);
+  background: var(--action);
 }
 .sim-unlimited input:checked::before {
   transform: translateX(14px);
   background: white;
 }
 .sim-unlimited input:focus-visible {
-  outline: 3px solid #456ae4;
+  outline: 3px solid var(--pr-accent);
   outline-offset: 3px;
 }
 @media (prefers-reduced-motion: no-preference) {

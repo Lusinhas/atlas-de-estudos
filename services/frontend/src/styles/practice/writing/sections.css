@@ -1,42 +1,37 @@
 .pr-tabs {
-  --tab-gap: 12px;
+  --tab-gap: 5px;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--tab-gap);
+  padding: 5px;
+  border-radius: 12px;
+  background: var(--pr-glacier);
 }
 .pr-tabs a {
-  --tab-surface: #e0edff;
-  --tab-shadow: var(--pr-shadow);
+  --tab-surface: transparent;
   position: relative;
   overflow: clip;
   display: flex;
   gap: 14px;
   align-items: center;
   text-decoration: none;
-  color: #192e67;
-  border: 1px solid var(--pr-line);
+  color: var(--pr-ink);
+  border: 1px solid transparent;
   background: var(--tab-surface);
-  border-radius: 12px;
+  border-radius: 9px;
   padding: 13px 17px;
   min-height: 74px;
-  box-shadow: 0 2px var(--tab-shadow);
-}
-.pr-tabs a:nth-child(3) {
-  --tab-surface: #e5f0fa;
 }
 .pr-tabs a:where(:not([aria-current])):is(:hover, :focus-visible) {
-  --tab-surface: #f4f8fe;
-  border-color: #7f9bbe;
+  --tab-surface: var(--pr-paper);
 }
 .pr-tabs a[aria-current] {
-  --tab-shadow: #192c78;
   color: white;
-  border-color: #192c78;
-  background: #293fa0;
-  box-shadow: 0 3px var(--tab-shadow);
+  border-color: var(--action);
+  background: var(--action);
 }
 .pr-tabs[data-painted] a[aria-current] {
-  color: #192e67;
+  color: var(--pr-ink);
   background: var(--tab-surface);
 }
 .pr-tabs i {
@@ -45,7 +40,8 @@
   height: 34.4px;
   border: 0;
   border-radius: 10px;
-  color: #365b8c;
+  color: var(--pr-accent);
+  background: var(--pr-paper);
 }
 .pr-tab-face {
   display: none;
@@ -57,7 +53,7 @@
   align-items: inherit;
   gap: inherit;
   padding: inherit;
-  background: #293fa0;
+  background: var(--action);
   color: white;
   clip-path: var(--tab-clip);
   pointer-events: none;
@@ -70,7 +66,6 @@
   .practice .pr-tabs a {
     transition:
       translate 135ms cubic-bezier(0.2, 0.75, 0.2, 1),
-      box-shadow 135ms cubic-bezier(0.2, 0.75, 0.2, 1),
       background-color 160ms ease,
       border-color 160ms ease;
   }
@@ -110,12 +105,4 @@
   .practice .pr-tabs a strong {
     font-size: clamp(12px, 4.25vw, 15.36px);
   }
-}
-@media (hover: hover) {
-  .pr-tabs a:hover {
-    box-shadow: 0 3px var(--tab-shadow);
-  }
-}
-.pr-tabs a:active {
-  box-shadow: 0 1px var(--tab-shadow);
 }

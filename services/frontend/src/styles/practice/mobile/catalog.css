@@ -22,10 +22,10 @@
 }
 @media (max-width: 680px) {
   .practice .pr-row {
-    padding: 14.4px 16px;
+    padding: 16px;
     align-items: flex-start;
     flex-direction: column;
-    gap: 10.4px;
+    gap: 6px;
   }
 }
 @media (max-width: 680px) {

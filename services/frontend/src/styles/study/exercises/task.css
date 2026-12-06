@@ -5,8 +5,8 @@
 .st-exercise {
   --exercise-inset: clamp(16px, 2vw, 24px);
   overflow: hidden;
-  border-color: #b7cbe3;
-  border-radius: 14px;
+  border-color: var(--border);
+  border-radius: 9px;
 }
 .st-exercise > header {
   display: flex;
@@ -14,8 +14,8 @@
   flex-wrap: wrap;
   gap: 9.6px 16px;
   padding: 13.6px var(--exercise-inset) 15.2px;
-  background: #f2f6fc;
-  border-bottom: 1px solid #cfdced;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
 }
 .st-exercise h2 {
   display: flex;
@@ -23,9 +23,9 @@
   flex: 1 1 240px;
   gap: 10.4px;
   margin: 0;
-  color: #1c385e;
+  color: var(--ink);
   font:
-    700 1.32rem / 1.3 Inter,
+    700 1.32rem / 1.3 var(--typeface),
     sans-serif;
   letter-spacing: -0.026em;
 }
@@ -39,8 +39,8 @@
   height: 20.8px;
   padding: 2.08px;
   border-radius: 4px;
-  color: #355c91;
-  background: #e1ebfa;
+  color: var(--blue);
+  background: var(--wash);
 }
 .st-exercise h2 small {
   display: inline-flex;
@@ -48,9 +48,9 @@
   gap: 5.6px;
   flex: 1 0 100%;
   letter-spacing: 0.005em;
-  color: #355c91;
+  color: var(--blue);
   font:
-    650 13.28px / 1.3 Inter,
+    650 13.28px / 1.3 var(--typeface),
     sans-serif;
 }
 .st-exercise > div {
@@ -60,13 +60,13 @@
 .st-exercise :where(.rich) p {
   margin: 0 0 14px;
   font:
-    460 17px / 1.65 Inter,
+    460 17px / 1.65 var(--typeface),
     sans-serif;
 }
 .st-exercise .rich > p {
-  color: #1c2f52;
+  color: var(--text);
   font:
-    500 var(--reader-font) / 1.72 Inter,
+    500 var(--reader-font) / 1.72 var(--typeface),
     sans-serif;
 }
 @media (max-width: 720px) {
@@ -85,31 +85,30 @@
 }
 
 .st-exercise[data-advanced] > header {
-  background: #edf4f8;
+  background: var(--surface);
 }
 .st-task-intro {
   display: grid;
   gap: 16px;
 }
 .st-task-question {
-  color: #253c61;
+  color: var(--ink);
   font:
-    590 var(--reader-font) / 1.72 Inter,
+    590 var(--reader-font) / 1.72 var(--typeface),
     sans-serif;
 }
 .st-task-lead {
   margin: 0;
   padding: 0.65em 0.85em;
-  background: #f5f8fc;
-  color: #304865;
+  background: var(--surface);
+  color: var(--text);
   font:
-    475 calc(var(--reader-font) * 1.04) / 1.55 Inter,
+    475 calc(var(--reader-font) * 1.04) / 1.55 var(--typeface),
     sans-serif;
-  border: 1px solid #c5d3e4;
+  border: 1px solid var(--border);
   border-radius: 9px;
-  box-shadow: 0 2px #c5d4e9;
 }
 .st-exercise[data-advanced] .st-task-question {
-  color: #253e64;
+  color: var(--ink);
   font-weight: 610;
 }

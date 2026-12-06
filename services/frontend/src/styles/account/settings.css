@@ -1,36 +1,49 @@
 .account-settings.wrap {
-  max-width: 60rem;
-  margin-block: 0 1rem;
+  max-width: 62rem;
+  margin-block: 0 2rem;
   display: grid;
-  gap: 1rem;
+  gap: 1.4rem;
 }
 .account-settings :is(h1, h2, h3, p) {
   margin: 0;
 }
 .account-settings p,
 .account-summary small {
-  color: #435576;
+  color: var(--muted);
 }
 .account-settings > .crumb {
   margin-block-end: 0;
 }
 .account-settings .hero {
-  margin-block-end: 0.65rem;
+  border: 0;
+  border-block-end: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
 }
 .account-settings .hero-copy {
-  padding: clamp(18px, 3vw, 30px);
+  padding: clamp(1rem, 2.8vw, 2.3rem) 0;
 }
 .account-settings .hero h1 {
-  font-size: clamp(2.1rem, 5vw, 3.35rem);
+  font-size: clamp(2.4rem, 5.25vw, 4.4rem);
 }
 .account-settings .hero p {
   margin-block-start: 0.55rem;
 }
 .account-panel {
   min-width: 0;
-  padding: clamp(1rem, 3.3vw, 1.55rem);
-  border: 1px solid #b4c5df;
-  border-radius: 1rem;
+  padding: clamp(1rem, 3.1vw, 1.9rem);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.account-sheet {
+  min-width: 0;
+  border-block-start: 2px solid var(--blue);
+  border-block-end: 1px solid var(--border);
+  background: var(--paper);
+}
+.account-sheet > .account-panel + .account-panel {
+  border-block-start: 1px solid var(--border);
 }
 .account-profile,
 .account-section,
@@ -45,11 +58,18 @@
   place-items: center;
   width: 42px;
   height: 42px;
-  border-radius: 10px;
-  background: #eaf0ff;
-  color: #233f9a;
+  border-radius: 6px;
+  background: var(--wash);
+  color: var(--blue);
+}
+.account-panel.account-profile {
+  background: var(--wash);
+}
+.account-profile .account-glyph {
+  background: var(--paper);
 }
 .account-profile strong {
+  font-size: 1.16rem;
   overflow-wrap: anywhere;
 }
 .account-profile > a,
@@ -60,8 +80,13 @@
 .account-profile > a,
 .account-summary-action {
   font-size: 0.87rem;
-  color: #203d99;
+  color: var(--blue);
   font-weight: 700;
+}
+.account-profile > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 .account-summary {
   display: grid;
@@ -79,15 +104,22 @@
   white-space: nowrap;
 }
 .account-disclosure > summary {
-  border-radius: 10px;
+  border-radius: 7px;
   cursor: pointer;
   list-style: none;
 }
+.account-disclosure > summary:is(:hover, :focus-visible) {
+  background: var(--wash);
+}
 .account-disclosure > summary:is(:hover, :focus-visible) .account-summary-action {
-  color: #162e81;
+  color: var(--ink);
+}
+.account-disclosure > summary:is(:active, [data-pressed]) {
+  background: var(--wash);
+  box-shadow: inset 0 1px var(--shadow);
 }
 .account-disclosure > summary:focus-visible {
-  outline: 2px solid #4265a9;
+  outline: 2px solid var(--blue);
   outline-offset: 3px;
 }
 .account-disclosure summary::-webkit-details-marker {
@@ -104,9 +136,14 @@
   box-shadow: none;
   background: transparent;
 }
+.account-settings .editor-form input:not([type="checkbox"], [type="radio"]) {
+  border-color: var(--field-border);
+  background: var(--inset);
+  color: var(--ink);
+}
 .account-disclosure :where(.disclosure-content) > .editor-form {
   margin-block-start: 1.2rem;
-  border-top: 1px solid #dbe3ee;
+  border-top: 1px solid var(--border);
   border-radius: 0;
   padding: 1.2rem 0.4rem 0.55rem;
 }
@@ -117,19 +154,23 @@
 }
 @media (max-width: 480px) {
   .account-profile {
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
   }
   .account-disclosure > summary {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
     align-items: start;
   }
+  .account-profile > a,
   .account-summary-action {
     grid-column: 2;
     justify-self: start;
-  }
-  .account-profile > a,
-  .account-summary-action {
     margin-inline-start: 0;
+  }
+  .account-disclosure :where(.disclosure-content) > .editor-form > .button {
+    width: 100%;
+    min-height: 44px;
   }
 }

@@ -6,9 +6,9 @@
   display: grid;
   justify-items: center;
   padding: 0.45rem;
-  border: 1px solid #b4c4dd;
+  border: 1px solid var(--border);
   border-radius: 10px;
-  background: #f5f8ff;
+  background: var(--surface);
 }
 .totp-key img {
   max-width: 100%;
@@ -24,7 +24,7 @@
 .totp-instructions a,
 .totp-instructions summary {
   width: fit-content;
-  color: #27458a;
+  color: var(--blue);
   font-weight: 650;
 }
 .totp-instructions summary {
@@ -36,5 +36,5 @@
   padding: 0.55rem 0.7rem;
   border-radius: 8px;
   overflow-wrap: anywhere;
-  background: #eef3fd;
+  background: var(--wash);
 }

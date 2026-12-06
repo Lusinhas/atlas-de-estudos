@@ -48,7 +48,11 @@ export function Assessment({
         <div>
           <QuizForm state={state} />
           {score && (
-            <footer className="st-assessment-result" role="status">
+            <footer
+              className="st-assessment-result"
+              data-outcome={score.passed ? "correct" : "review"}
+              role="status"
+            >
               <Icon name={score.passed ? "check" : "lesson"} size={16} />
               <span>
                 <strong>

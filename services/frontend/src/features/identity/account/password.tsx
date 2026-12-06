@@ -2,11 +2,12 @@ import { ChevronDown, LockKeyhole } from "lucide-react";
 import { navigate } from "~/features/identity/access";
 import { Action, Secret } from "~/features/identity/controls";
 import { submit } from "~/features/identity/session";
+import { PanelSummary } from "~/ui/elements";
 
 export function Password() {
   return (
     <details className="panel account-panel account-disclosure disclosure">
-      <summary>
+      <PanelSummary className="press-feedback">
         <span className="account-glyph">
           <LockKeyhole aria-hidden="true" size={21} />
         </span>
@@ -17,7 +18,7 @@ export function Password() {
         <span className="account-summary-action">
           Alterar senha <ChevronDown aria-hidden="true" size={16} />
         </span>
-      </summary>
+      </PanelSummary>
       <div className="disclosure-content">
         <Action
           label="Salvar nova senha"

@@ -7,12 +7,12 @@
 .sim-paper {
   overflow: hidden;
   padding: clamp(16px, 2vw, 28px);
-  border-color: #bbcbe4;
-  border-radius: 15px;
+  border-color: var(--pr-line);
+  border-radius: 11px;
 }
 .sim-paper header {
   justify-content: space-between;
-  border-bottom: 1px solid #d4dfef;
+  border-bottom: 1px solid var(--pr-line);
   padding-bottom: 12px;
   margin-bottom: 18px;
 }
@@ -22,7 +22,7 @@
   font: 720 clamp(23px, 2.2vw, 31px) / 1.15 var(--display);
 }
 .sim-paper header span {
-  color: #415b80;
+  color: var(--pr-muted);
   font-size: 0.9rem;
 }
 .sim-paper .pr-options {
@@ -40,16 +40,16 @@
   padding: 8px 2px;
   min-height: 44px;
   border: 0;
-  color: #25468b;
+  color: var(--pr-accent);
   background: transparent;
   font:
-    650 0.9rem Inter,
+    650 0.9rem var(--typeface),
     sans-serif;
   text-decoration: underline;
   cursor: pointer;
 }
 .sim-clear:disabled {
-  color: #55667e;
+  color: var(--pr-muted);
   text-decoration: none;
   cursor: default;
 }
@@ -59,7 +59,7 @@
 }
 .sim-nav button:focus-visible,
 .sim-clear:focus-visible {
-  outline: 3px solid #456ae4;
+  outline: 3px solid var(--pr-accent);
   outline-offset: 2px;
 }
 @media (max-width: 680px) {
@@ -82,7 +82,7 @@
   display: flex;
   justify-content: flex-end;
   padding-top: 16px;
-  border-top: 1px solid #d4dfef;
+  border-top: 1px solid var(--pr-line);
 }
 @media (max-width: 680px) {
   .sim-submit > .pr-button {

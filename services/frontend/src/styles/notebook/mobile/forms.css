@@ -1,4 +1,13 @@
 @media (max-width: 680px) {
+  .notebook .nb-sync .nb-columns > form.panel + form.panel {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--border);
+  }
+  .notebook .nb-sync .nb-columns > form.panel > .button {
+    width: 100%;
+    min-height: 46px;
+    white-space: normal;
+  }
   .notebook .nb-section:has(.nb-state) {
     display: grid;
     justify-items: start;
