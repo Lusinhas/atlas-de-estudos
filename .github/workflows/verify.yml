@@ -217,7 +217,7 @@ jobs:
         run: |
           bun run browser --project="$DEVICE" --list --reporter=json \
             | bun suites/platform/partition/index.ts "$SHARD" 4 > "$RUNNER_TEMP/suite.txt"
-          bun run browser --project="$DEVICE" --test-list="$RUNNER_TEMP/suite.txt" --reporter=list
+          bun run browser --project="$DEVICE" --test-list="$RUNNER_TEMP/suite.txt" --reporter=list,github
       - name: Guardar os diagnósticos de falhas do navegador
         if: failure() && steps.suite.outcome == 'failure'
         uses: actions/upload-artifact@v7.0.2
