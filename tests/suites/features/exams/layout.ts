@@ -1,4 +1,5 @@
-import type { Locator } from "@playwright/test";
+import { expect, type Locator, test } from "@playwright/test";
+import { PNG } from "pngjs";
 import { viewport } from "~/appearance/visual/capture/viewport";
 
 export async function panelLayout(panel: Locator) {
@@ -44,4 +45,34 @@ export async function panelLayout(panel: Locator) {
   });
 
   return { ...measurements, overflow };
+}
+
+export async function compareBoardSnapshot(panel: Locator, name: string) {
+  const page = panel.page();
+  const reduced = await page.evaluate(
+    () => matchMedia("(prefers-reduced-motion: reduce)").matches,
+  );
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  let bytes: Buffer;
+  try {
+    await page.evaluate(() => document.fonts.ready);
+    await panel.scrollIntoViewIfNeeded();
+    await page.mouse.move(0, 0);
+    bytes = await panel.screenshot({
+      animations: "disabled",
+      caret: "hide",
+      scale: "css",
+    });
+  } finally {
+    await page.emulateMedia({ reducedMotion: reduced ? "reduce" : "no-preference" });
+  }
+
+  expect(bytes).toMatchSnapshot(name, { maxDiffPixels: 0, threshold: 0 });
+
+  const expected = PNG.sync.read(
+    Buffer.from(await Bun.file(test.info().snapshotPath(name)).arrayBuffer()),
+  );
+  const rendered = PNG.sync.read(bytes);
+  expect([rendered.width, rendered.height]).toEqual([expected.width, expected.height]);
+  expect(rendered.data.equals(expected.data), name).toBe(true);
 }

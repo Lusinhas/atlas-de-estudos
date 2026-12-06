@@ -1,9 +1,8 @@
-import { PencilLine } from "lucide-react";
 import { Fragment } from "react";
 import { Answer, propositions } from "~/features/questions/answer";
 import { Context } from "~/features/questions/document";
 import { Guidance } from "~/features/questions/solution";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 import { Badge, caption, Frame, Meta } from "~/ui/practice";
 import { Reading } from "~/ui/practice/layout/blocks";
 import type { Question } from "./question";
@@ -30,10 +29,10 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
           <Meta
             items={[
               <Fragment key="subject">
-                <Icon name="lesson" size={14} /> {q.subject?.name}
+                <AtlasIcon name="lesson" size={15} /> {q.subject?.name}
               </Fragment>,
               <Fragment key="kind">
-                <Icon name="question" size={14} />{" "}
+                <AtlasIcon name="question" size={15} />{" "}
                 {numeric ? "Somatória" : caption(q.kind)}
               </Fragment>,
               <Badge key="difficulty" value={q.difficulty} />,
@@ -45,7 +44,7 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
         <div>
           <article className="pr-card pr-solving">
             <header className="pr-problem-heading">
-              <PencilLine size={35} strokeWidth={1.8} aria-hidden="true" />
+              <AtlasIcon name="edit" size={35} />
               <h2>Resolva a questão</h2>
             </header>
             {q.context && <Context blocks={q.context} />}
@@ -55,7 +54,7 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
           <Guidance q={q} />
           <nav className="pr-between" aria-label="Navegação entre questões">
             <a className="pr-button" href="/questoes">
-              <Icon name="back" size={17} />
+              <AtlasIcon name="arrow" size={16} />
               Voltar ao banco
             </a>
             {q.nextQuestionId && (
@@ -71,7 +70,7 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
                 }
               >
                 Próxima questão
-                <Icon name="arrow" size={17} />
+                <AtlasIcon name="arrow" size={16} />
               </a>
             )}
           </nav>

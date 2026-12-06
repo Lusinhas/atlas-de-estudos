@@ -1,5 +1,5 @@
 import { Children, type ReactNode } from "react";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 import { caption } from "~/ui/practice/layout";
 
 export function Badge({ value }: { value: string }) {
@@ -15,11 +15,18 @@ export function Badge({ value }: { value: string }) {
       role="img"
       aria-label={`Dificuldade ${level.toLowerCase()}`}
     >
-      <i aria-hidden="true">
-        <b />
-        <b />
-        <b />
-      </i>
+      <svg
+        width="16"
+        height="16"
+        viewBox="0 0 16 16"
+        fill="currentColor"
+        stroke="currentColor"
+        aria-hidden="true"
+      >
+        <rect x="1" y="10" width="3" height="3" rx="0.6" />
+        <rect x="6" y="7" width="3" height="6" rx="0.6" />
+        <rect x="11" y="4" width="3" height="9" rx="0.6" />
+      </svg>
       {level}
     </span>
   );
@@ -58,7 +65,7 @@ export function Row({
         </div>
         <span className="pr-row-action">
           {action}
-          <Icon name="arrow" size={16} />
+          <AtlasIcon name="arrow" size={16} />
         </span>
       </a>
     </li>

@@ -22,7 +22,7 @@
 .pr-filter details {
   --panel-open-surface: #eaf2ff;
   border: 1px solid var(--pr-line);
-  border-radius: 9px;
+  border-radius: 13px;
   overflow: hidden;
 }
 .pr-filter summary,
@@ -30,9 +30,10 @@
   padding: 13px 16px;
   background: #f0f5fc;
 }
-.pr-filter details {
-  border-color: #a9bedc;
-  border-radius: 12px;
+.pr-filter-title {
+  display: inline-flex;
+  align-items: center;
+  gap: inherit;
 }
 .practice .pr-filter summary {
   display: flex;
@@ -61,6 +62,8 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 14.4px 17.6px;
   padding: 14.4px;
+}
+.pr-filter details[open] {
   background: #f5f8fd;
 }
 .pr-filter details[open] summary {

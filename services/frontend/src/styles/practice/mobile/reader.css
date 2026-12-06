@@ -15,9 +15,6 @@
   .practice .pr-writing-title h2 {
     font-size: 22.4px;
   }
-  .pr-count {
-    margin-bottom: 15px;
-  }
   .pr-actions {
     gap: 11.2px;
   }
@@ -32,6 +29,17 @@
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 3;
+    overflow: hidden;
+  }
+  .pr-solution-toggle {
+    min-width: 105.6px;
+    --toggle-padding: 8.8px;
+  }
+  .pr-solution-toggle [data-state] > span:first-child {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
     overflow: hidden;
   }
 }

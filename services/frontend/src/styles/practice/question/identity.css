@@ -40,7 +40,7 @@
   color: #263d61;
 }
 .pr-question-head p span {
-  color: #7b90b0;
+  color: #7a8da7;
 }
 .pr-question-head small {
   display: block;
@@ -60,6 +60,17 @@
     sans-serif;
   gap: 5.6px;
 }
-.pr-question-head .pr-meta > span::before {
-  content: none;
+.pr-question-head .pr-meta > span {
+  position: relative;
+}
+.pr-question-head .pr-meta > span + span::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: -9.76px;
+  top: 50%;
+  width: 3.52px;
+  height: 3.52px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #7891ad;
 }

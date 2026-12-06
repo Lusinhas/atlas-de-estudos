@@ -1,6 +1,6 @@
 import { keyed } from "~/ui/common/keys";
 import { Prose } from "~/ui/content/prose";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 import type { Block } from "~/ui/practice/layout";
 import { DocumentBody } from "./body";
 
@@ -29,7 +29,9 @@ export function Context({ blocks }: { blocks: Block[] }) {
           <span>Ler texto</span>
           <span>Recolher texto</span>
         </span>
-        <Icon name="down" size={17} />
+        <i className="pr-context-arrow" aria-hidden="true">
+          <AtlasIcon name="down" size={16} />
+        </i>
       </summary>
       <div className="pr-document">
         <DocumentBody blocks={value.body} />

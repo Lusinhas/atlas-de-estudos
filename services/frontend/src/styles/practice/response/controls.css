@@ -9,6 +9,7 @@
 }
 .pr-answer .pr-actions {
   display: grid;
+  align-items: stretch;
   grid-template-columns: repeat(2, minmax(0, 192px));
   border-top: 1px solid #d8e2f2;
   padding-top: 16px;
@@ -54,4 +55,9 @@
 }
 .pr-answer > [role="status"]:empty {
   display: none;
+}
+.pr-answer .pr-actions .pr-button:disabled {
+  color: #54627a;
+  border-color: #94a4be;
+  box-shadow: 0 3px #a0aec7;
 }

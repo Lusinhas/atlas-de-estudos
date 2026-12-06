@@ -1,7 +1,11 @@
-@media (min-width: 681px) {
+@media (min-width: 691px) {
   .practice .pr-banner {
     margin-bottom: var(--pr-gap);
     box-shadow: 3px 5px 0 #29417d;
+  }
+  .practice .pr-banner:has(> figure) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(180px, 0.38fr);
   }
   .practice .pr-banner > div {
     padding: clamp(25px, 3.3vw, 48px);
@@ -19,29 +23,21 @@
     line-height: 1.6;
   }
   .practice .pr-banner figure {
-    width: 27.54%;
+    width: auto;
   }
+}
+@media (min-width: 681px) {
   .practice .pr-form {
     padding: clamp(15px, 1.8vw, 23.2px);
     column-gap: 13.6px;
   }
   .practice .pr-fields label {
-    flex: 1 1 0;
+    flex: 1 1 145px;
   }
   .practice .pr-fields[action^="/redacoes"] > .pr-button {
     margin-block-end: 2px;
   }
-  .practice .pr-archive .pr-fields label {
-    flex: 1 1 145px;
-  }
   .practice .pr-fields label:has(input[type="search"]) {
-    flex: 1.84 1 0;
-  }
-  .practice .pr-filter .pr-fields {
-    display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
-  }
-  .practice .pr-archive .pr-fields label:has(input[type="search"]) {
     flex: 3 1 145px;
   }
   .practice .pr-fields input,

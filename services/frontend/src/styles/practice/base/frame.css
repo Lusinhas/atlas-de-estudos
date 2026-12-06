@@ -71,6 +71,23 @@
   border-radius: 9px;
   font-weight: 660;
 }
+.pr-question-grid .pr-between .pr-button {
+  text-align: center;
+  padding-block: 9.92px;
+  color: #2c4e7e;
+  border-color: #94adcf;
+  box-shadow: 0 2px #a1b6d4;
+  font-weight: 660;
+}
+.pr-question-grid .pr-between .pr-button:first-child svg {
+  transform: rotate(180deg);
+}
+.pr-question-grid .pr-between .pr-button.primary {
+  font-weight: 660;
+  color: white;
+  border-color: #192d76;
+  box-shadow: 0 2px #253c81;
+}
 @media (max-width: 680px) {
   .pr-between .pr-button {
     flex: 1;

@@ -19,6 +19,7 @@
 }
 .pr-reference summary svg {
   flex: none;
+  color: var(--ink);
 }
 .practice .pr-reference[open] summary {
   background: #f9fbff;

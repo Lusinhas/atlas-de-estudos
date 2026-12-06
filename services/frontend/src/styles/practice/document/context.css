@@ -36,12 +36,25 @@
   letter-spacing: -0.014em;
 }
 .pr-context-toggle {
-  font-size: 13.44px;
-  font-weight: 620;
+  display: grid;
+  font:
+    620 13.44px / 1.4 Inter,
+    sans-serif;
 }
+.pr-context-toggle span {
+  grid-area: 1 / 1;
+}
+.pr-context-arrow {
+  display: grid;
+  place-items: center;
+  width: 1em;
+  height: 1em;
+  flex: none;
+}
+
 .pr-context:not([open]) .pr-context-toggle span:last-child,
 .pr-context[open] .pr-context-toggle span:first-child {
-  display: none;
+  visibility: hidden;
 }
 .pr-context[open] summary svg {
   transform: rotate(180deg);
@@ -78,6 +91,10 @@
 }
 .pr-citations p {
   line-height: 1.5;
+}
+.pr-citations a {
+  color: #152d90;
+  text-underline-offset: auto;
 }
 .pr-document > blockquote > p + p {
   margin-top: 0.7em;

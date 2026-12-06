@@ -1,5 +1,6 @@
+import type { CSSProperties } from "react";
 import type { Counts } from "~/features/writing/reader";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 
 export const sections = [
   {
@@ -34,7 +35,7 @@ export const sections = [
     name: "Repertórios",
     path: "/redacoes/repertorios",
     title: "Repertórios de redação",
-    icon: "help",
+    icon: "compass",
     description: "Encontre obras e ideias e veja como relacioná-las ao seu argumento.",
     art: "references.png",
     heading: "Referências para argumentar",
@@ -52,12 +53,19 @@ export function Tabs({
   tab: (typeof sections)[number];
   counts: Counts;
 }) {
+  const selected = sections.indexOf(tab);
+
   return (
     <nav className="pr-tabs" aria-label="Áreas da oficina de redação">
-      {sections.map((s) => (
-        <a key={s.path} href={s.path} aria-current={s === tab ? "page" : undefined}>
+      {sections.map((s, index) => (
+        <a
+          key={s.path}
+          href={s.path}
+          aria-current={s === tab ? "page" : undefined}
+          style={{ "--tab-distance": selected - index } as CSSProperties}
+        >
           <i>
-            <Icon name={s.icon} size={21} />
+            <AtlasIcon name={s.icon} size={23} />
           </i>
           <span>
             <strong>{s.name}</strong>

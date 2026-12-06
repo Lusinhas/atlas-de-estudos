@@ -1,6 +1,6 @@
 import type { Listing } from "~/features/practice/transport";
 import type { Question } from "~/features/questions/reader";
-import { RichText } from "~/ui/content";
+import { Prose } from "~/ui/content/prose";
 import {
   Badge,
   Banner,
@@ -35,7 +35,7 @@ export function Book({
           .filter(Boolean)
           .join(" · ")}
       />
-      <div className="pr-actions">
+      <div className="pr-actions pr-book-sources">
         <Outside primary href={exam.sourceUrl}>
           Abrir prova original
         </Outside>
@@ -66,9 +66,9 @@ export function Book({
               title={`Questão ${q.code ?? q.number}`}
               action="Resolver"
             >
-              <RichText
-                value={[{ type: "paragraph", text: snippet(q.statementPreview ?? "") }]}
-              />
+              <p>
+                <Prose compact="preview" text={snippet(q.statementPreview ?? "")} />
+              </p>
             </Row>
           ))}
         </ul>

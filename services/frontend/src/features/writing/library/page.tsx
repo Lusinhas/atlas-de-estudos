@@ -75,7 +75,7 @@ export function Workshop({ url, listing, boards, library }: Props) {
         </a>
       </form>
       <div data-catalog-results tabIndex={-1}>
-        <ul className="pr-list" aria-label={first ? "Resultados da busca" : tab.title}>
+        <ul className="pr-list" aria-label={first ? "Propostas de redação" : tab.title}>
           {hasActivity && (
             <Row
               href={activityPath}

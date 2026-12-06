@@ -1,6 +1,7 @@
 .pr-badge {
   display: inline-flex;
   align-items: center;
+  gap: 5.28px;
   border: 1px solid #dcca99;
   border-radius: 6px;
   background: #fff5dc;
@@ -11,34 +12,16 @@
   padding: 1.6px 6.72px;
 }
 .pr-badge.dificil {
-  background: #fff1ed;
-  color: #8c3529;
-  border-color: #e5b7af;
+  background: #fff0ea;
+  color: #893a2d;
+  border-color: #e1b5a8;
 }
 .pr-badge.facil {
-  background: #e8f7f0;
-  color: #266847;
-  border-color: #b4d6c4;
+  background: #eaf6ee;
+  color: #255c4d;
+  border-color: #b7d5c2;
 }
-.pr-badge i {
-  display: flex;
-  gap: 2px;
-  align-items: flex-end;
-  margin-right: 5.28px;
-}
-
-.pr-badge b {
-  width: 4px;
-  height: 4px;
-  background: currentColor;
-  border-radius: 2px;
-}
-
-.pr-badge b:nth-child(2) {
-  height: 7px;
-}
-
-.pr-badge b:last-child {
-  height: 10px;
-  opacity: 0.65;
+.pr-badge.facil rect:not(:first-child),
+.pr-badge.medio rect:last-child {
+  fill: none;
 }

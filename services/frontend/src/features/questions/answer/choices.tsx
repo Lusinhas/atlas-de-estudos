@@ -14,7 +14,7 @@ export function Alternatives({
   keys?: string[];
 }) {
   return (
-    <fieldset className="pr-options">
+    <fieldset className="pr-options pr-alternatives">
       <legend>Escolha uma alternativa</legend>
       {choices.map((c) => (
         <label key={c.letter} className="pr-choice">

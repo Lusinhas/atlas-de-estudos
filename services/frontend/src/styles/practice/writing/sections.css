@@ -1,28 +1,64 @@
 .pr-tabs {
+  --tab-gap: 12px;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
+  gap: var(--tab-gap);
 }
 .pr-tabs a {
+  --tab-surface: #e0edff;
+  --marker-start: calc(var(--tab-distance) * (100% + var(--tab-gap)) - 2px);
+  --marker-end: calc(var(--marker-start) + 100% + 4px);
+  position: relative;
+  overflow: clip;
   display: flex;
   gap: 14px;
   align-items: center;
   text-decoration: none;
-  color: #19275a;
-  border: 1px solid #b5c9e6;
-  background: #e0edff;
+  color: #192e67;
+  border: 1px solid var(--pr-line);
+  background: linear-gradient(
+      to right,
+      var(--tab-surface) var(--marker-start),
+      #293fa0 var(--marker-start),
+      #293fa0 var(--marker-end),
+      var(--tab-surface) var(--marker-end)
+    )
+    border-box;
   border-radius: 12px;
   padding: 13px 17px;
   min-height: 74px;
   box-shadow: 0 2px 0 var(--pr-shadow);
 }
 .pr-tabs a:nth-child(3) {
-  background: #e6f0f8;
+  --tab-surface: #e5f0fa;
 }
 .pr-tabs a[aria-current] {
   color: white;
-  background: #2b409f;
-  box-shadow: 0 3px 0 #203479;
+  border-color: #192c78;
+  background: #293fa0;
+  box-shadow: 0 3px 0 #192c78;
+}
+.pr-tabs a[aria-current] > span {
+  text-shadow: 0 0 #192e67;
+}
+.pr-tabs i {
+  width: 34.4px;
+  height: 34.4px;
+  border: 0;
+  border-radius: 10px;
+  color: #365b8c;
+}
+.pr-tabs a[aria-current] i {
+  position: relative;
+  isolation: isolate;
+}
+.pr-tabs a[aria-current] i::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  background: inherit;
 }
 .pr-tabs a strong,
 .pr-tabs a small {
@@ -34,5 +70,5 @@
 }
 .pr-tabs a small {
   font-size: 13px;
-  margin-top: 2px;
+  margin-top: 1.92px;
 }

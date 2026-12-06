@@ -190,9 +190,17 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
 
       - **celular/**
 
+        - [instituicoes-marcadas.png](../../tests/suites/appearance/snapshots/celular/instituicoes-marcadas.png) — Guarda a aparência publicada do filtro de instituições com mais de uma banca marcada no celular.
+        - [instituicoes-muitas.png](../../tests/suites/appearance/snapshots/celular/instituicoes-muitas.png) — Guarda a aparência publicada do filtro de instituições com várias bancas e nomes longos no celular.
+        - [instituicoes-nenhuma.png](../../tests/suites/appearance/snapshots/celular/instituicoes-nenhuma.png) — Guarda a aparência publicada do filtro de instituições quando o acervo está vazio no celular.
+        - [instituicoes-uma.png](../../tests/suites/appearance/snapshots/celular/instituicoes-uma.png) — Guarda a aparência publicada do filtro de instituições quando há uma única banca no celular.
         - [sincronizar.png](../../tests/suites/appearance/snapshots/celular/sincronizar.png) — Guarda o recorte de referência de 39 × 39 pixels do atalho de sincronização no cabeçalho móvel.
       - **computador/**
 
+        - [instituicoes-marcadas.png](../../tests/suites/appearance/snapshots/computador/instituicoes-marcadas.png) — Guarda a aparência publicada do filtro de instituições com mais de uma banca marcada no computador.
+        - [instituicoes-muitas.png](../../tests/suites/appearance/snapshots/computador/instituicoes-muitas.png) — Guarda a aparência publicada do filtro de instituições com várias bancas e nomes longos no computador.
+        - [instituicoes-nenhuma.png](../../tests/suites/appearance/snapshots/computador/instituicoes-nenhuma.png) — Guarda a aparência publicada do filtro de instituições quando o acervo está vazio no computador.
+        - [instituicoes-uma.png](../../tests/suites/appearance/snapshots/computador/instituicoes-uma.png) — Guarda a aparência publicada do filtro de instituições quando há uma única banca no computador.
         - [sincronizar.png](../../tests/suites/appearance/snapshots/computador/sincronizar.png) — Guarda o recorte de referência de 209 × 44 pixels do botão de sincronização com ícone e texto no computador.
     - **timeline/**
 

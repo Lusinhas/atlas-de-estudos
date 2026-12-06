@@ -1,5 +1,5 @@
-import { PencilLine } from "lucide-react";
 import type { ReactNode } from "react";
+import { AtlasIcon } from "~/ui/elements";
 
 export function SectionTitle({ children }: { children: ReactNode }) {
   return (
@@ -13,7 +13,7 @@ export function WritingTitle({ children }: { children: ReactNode }) {
   return (
     <h2 className="pr-tool-title">
       <i>
-        <PencilLine size={20} strokeWidth={1.8} aria-hidden="true" />
+        <AtlasIcon name="edit" size={20} />
       </i>
       {children}
     </h2>

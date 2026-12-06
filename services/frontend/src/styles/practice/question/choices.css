@@ -29,23 +29,22 @@
   cursor: pointer;
   color: #263f67;
 }
-.pr-choice + .pr-choice {
-  margin-top: 8px;
-}
 .pr-choice > strong {
   display: grid;
   place-items: center;
   flex: 0 0 clamp(28.8px, 2.3vw, 32.8px);
   min-height: 28.8px;
-  font:
-    735 14.4px / 1 Inter,
-    sans-serif;
+  font-family: Inter, sans-serif;
+  font-size: 14.4px;
+  font-weight: 735;
+  line-height: 1;
   border: 1px solid #91a9cc;
   border-radius: 6px;
   background: white;
-  box-shadow: 0 2px 0 #ccd9ed;
-  color: #33578b;
+  box-shadow: 0 2px 0 #c0cee3;
+  color: #34537f;
   align-self: flex-start;
+  font-variant-numeric: tabular-nums;
 }
 .pr-choice input {
   position: absolute;
@@ -59,10 +58,12 @@
 .pr-sum {
   border: 1px solid var(--pr-line);
   box-shadow: 0 2px 0 var(--pr-shadow);
-  border-radius: 10px;
-  overflow: clip;
+  border-radius: 11px;
+  background: white;
 }
 .pr-sum legend {
+  border-bottom: 1px solid #bed0e8;
+  border-radius: 10px 10px 0 0;
   float: left;
   width: 100%;
   padding: 10.56px clamp(8.8px, 1.4vw, 18.4px);
@@ -75,25 +76,63 @@
 .pr-sum .pr-choice {
   clear: both;
   border: 0;
-  border-top: 1px solid #d5e0f2;
+  border-top: 1px solid #dce5f1;
   border-radius: 0;
   margin: 0;
 }
-.pr-choice:has(input:checked) {
-  background: #edf4ff;
-  border-color: #547aca;
+.pr-alternatives {
+  display: grid;
+  gap: 10px;
+}
+.pr-alternatives legend {
+  padding: 0;
+  margin-bottom: 10.4px;
+  font-size: 13.6px;
+  font-weight: 730;
+  color: #47577a;
+}
+.pr-alternatives .pr-choice {
+  display: grid;
+  grid-template-columns: 29.6px minmax(0, 1fr) 100.8px;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 7.52px 16.8px 7.52px 10px;
+  border-color: #aabed9;
+  border-radius: 10px;
+  background: white;
+  color: var(--ink);
+}
+.pr-alternatives .pr-choice > strong {
+  align-self: auto;
+  width: 29.6px;
+  height: 29.6px;
+  border-radius: 50%;
+  border-color: #9db3d3;
+  background: transparent;
+  box-shadow: none;
+  color: #3b557e;
+  font:
+    700 14.08px Inter,
+    sans-serif;
+}
+.pr-alternatives .pr-reading > .rich p {
+  font-size: 16px;
+  line-height: 1.65;
+}
+@media (max-width: 680px) {
+  .pr-alternatives .pr-choice {
+    grid-template-columns: 29.6px minmax(0, 1fr) 24px;
+    padding-inline: 8px 12px;
+  }
 }
 .pr-choice:has(input:focus-visible) {
   outline: 3px solid #456ae4;
 }
-.pr-sum legend {
-  border-bottom: 1px solid #bed0e8;
-}
 .pr-sum .pr-choice:first-of-type {
   border-top: 0;
 }
-.pr-sum output strong {
-  display: inline-flex;
-  align-items: center;
-  min-height: 22px;
+.pr-options .pr-choice:has(input:checked) {
+  background: #edf4ff;
+  border-color: #547aca;
 }

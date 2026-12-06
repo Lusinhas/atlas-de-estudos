@@ -51,7 +51,9 @@ function Material({ section }: { section: (typeof content.sections)[number] }) {
       {paragraphs}
       <ol type="a">
         {section.prompts.map((text) => (
-          <li key={text}>{text}</li>
+          <li key={text}>
+            <p>{text}</p>
+          </li>
         ))}
       </ol>
     </article>

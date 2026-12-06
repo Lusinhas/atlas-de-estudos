@@ -12,6 +12,9 @@
     sans-serif;
   letter-spacing: -0.035em;
 }
+.pr-reference .pr-reference-body h3 {
+  color: #233a61;
+}
 .pr-reference-body ul {
   display: grid;
   gap: 12.8px;

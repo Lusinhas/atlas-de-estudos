@@ -1,7 +1,6 @@
-import { SlidersHorizontal } from "lucide-react";
 import type { Label } from "~/features/practice/transport";
 import { clearState } from "~/ui/catalog/query";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 import { caption, Field, Select } from "~/ui/practice";
 
 const fields = [
@@ -71,9 +70,11 @@ export function Filters({
         }
       >
         <summary>
-          <SlidersHorizontal size={18} aria-hidden="true" />
-          Mais filtros
-          <Icon name="down" size={16} />
+          <span className="pr-filter-title">
+            <AtlasIcon name="adjust" size={18} />
+            Mais filtros
+          </span>
+          <AtlasIcon name="down" size={16} />
         </summary>
         <div className="disclosure-content">
           <div className="pr-filter-grid">

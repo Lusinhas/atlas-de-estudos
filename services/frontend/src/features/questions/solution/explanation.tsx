@@ -1,6 +1,6 @@
 import { answerKey, propositions } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon, Icon } from "~/ui/elements";
 import { Outside } from "~/ui/practice";
 import { Reading } from "~/ui/practice/layout/blocks";
 
@@ -47,13 +47,13 @@ export function Solution({ q }: { q: Question }) {
           label={`Fonte da resolução: ${label} (abre em nova aba)`}
         >
           <i>
-            <Icon name="exam" size={18} />
+            <AtlasIcon name="exam" size={18} />
           </i>
           <span>
             <small>Fonte da resolução</small>
             <strong>{label}</strong>
           </span>
-          <Icon name="arrow" size={16} />
+          <AtlasIcon name="arrow" size={16} />
         </Outside>
       </footer>
     </article>

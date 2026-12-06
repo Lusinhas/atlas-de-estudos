@@ -32,7 +32,8 @@
 }
 @media (max-width: 680px) {
   .pr-booklet-list .pr-row {
-    padding-inline: 15.2px;
+    padding: 13.6px 15.2px;
+    gap: 8px;
   }
   .pr-fields > .pr-button.primary {
     margin-bottom: 2px;

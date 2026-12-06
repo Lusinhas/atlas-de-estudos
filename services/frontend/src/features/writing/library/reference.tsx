@@ -1,6 +1,5 @@
-import { ChevronDown } from "lucide-react";
 import type { Reference } from "~/features/writing/reader";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 import { Banner, Outside, SectionTitle } from "~/ui/practice";
 
 export function ReferenceCard({ item, open }: { item: Reference; open?: boolean }) {
@@ -25,7 +24,7 @@ export function ReferenceCard({ item, open }: { item: Reference; open?: boolean 
           <small>{item.author}</small>
           <strong>{item.name}</strong>
         </div>
-        <ChevronDown size={16} aria-hidden="true" />
+        <AtlasIcon name="down" size={16} />
       </summary>
       <div className="pr-pad">
         <Content item={item} />
@@ -87,12 +86,12 @@ function Content({
           {source && /^https?:$/.test(source.protocol) && (
             <div className="pr-actions pr-reference-source">
               <small>
-                {!standalone && <Icon name="exam" size={16} />}
-                {source.hostname}
+                {!standalone && <AtlasIcon name="exam" size={16} />}
+                {standalone ? source.hostname : source.hostname.replace(/^www\./, "")}
               </small>
               <Outside href={source.href} label="Consultar fonte (abre em nova aba)">
                 Consultar fonte
-                {!standalone && <Icon name="arrow" size={16} />}
+                {!standalone && <AtlasIcon name="arrow" size={16} />}
               </Outside>
             </div>
           )}

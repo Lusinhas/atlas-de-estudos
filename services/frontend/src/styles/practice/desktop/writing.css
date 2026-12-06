@@ -1,6 +1,6 @@
 @media (min-width: 681px) {
   .practice .pr-tabs {
-    gap: 12.8px;
+    --tab-gap: 12.8px;
   }
   .practice .pr-tabs a {
     padding: 13.6px clamp(12px, 1.6vw, 18.4px);

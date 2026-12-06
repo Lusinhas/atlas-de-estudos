@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { getNote, saveNote } from "~/features/notebook/local";
-import { Icon } from "~/ui/elements";
-import { caption, examLink, Outside, WritingTitle } from "~/ui/practice";
+import { AtlasIcon } from "~/ui/elements";
+import { caption, examLink, Outside } from "~/ui/practice";
 import type { Question } from "./question";
 
 export function Resources({ q }: { q: Question }) {
@@ -50,7 +50,10 @@ export function Resources({ q }: { q: Question }) {
   return (
     <aside aria-label="Caderno e prova" className="pr-sidebar">
       <section className="pr-card">
-        <WritingTitle>Minhas anotações</WritingTitle>
+        <h2 className="pr-tool-title">
+          <AtlasIcon name="edit" size={34} />
+          Minhas anotações
+        </h2>
         <div className="pr-pad">
           <textarea
             aria-label="Anotação sobre a questão"
@@ -66,7 +69,7 @@ export function Resources({ q }: { q: Question }) {
             onClick={save}
             disabled={saved === null || text === saved}
           >
-            <Icon name="note" size={16} />
+            <AtlasIcon name="save" size={17} />
             Salvar anotação
           </button>
           <span role="status">{message}</span>
@@ -75,7 +78,7 @@ export function Resources({ q }: { q: Question }) {
       <section className="pr-card pr-exam-note" aria-label="Caderno da prova">
         <div className="pr-exam-heading">
           <i>
-            <Icon name="exam" size={22} />
+            <AtlasIcon name="exam" size={23} />
           </i>
           <div>
             <strong>
@@ -87,11 +90,11 @@ export function Resources({ q }: { q: Question }) {
           </div>
         </div>
         <a className="pr-button" href={examLink(q.exam)}>
-          <Icon name="lesson" size={16} />
+          <AtlasIcon name="lesson" size={16} />
           Abrir caderno da prova
         </a>
         <Outside href={q.sourceUrl}>
-          <Icon name="exam" size={16} />
+          <AtlasIcon name="externalFile" size={16} />
           Abrir PDF da prova
         </Outside>
       </section>

@@ -41,8 +41,8 @@
   font-weight: 660;
 }
 .pr-meta > span + span::before {
-  content: "·";
-  color: #879bbc;
+  content: "·" / "";
+  color: #899ab6;
 }
 .practice .pr-row h3 {
   width: fit-content;
@@ -82,9 +82,33 @@
   flex: 0 0 auto;
 }
 .pr-count {
-  font-size: 15px;
+  font-size: 15.04px;
+  font-weight: 500;
+  line-height: 1.5;
   color: #47577a;
-  margin-bottom: 14px;
+  margin: 0 0 14.4px;
+}
+.pr-booklet-list .pr-row {
+  padding-block: 13.6px;
+  column-gap: 48px;
+}
+.pr-booklet-list .pr-excerpt {
+  max-width: 76ch;
+}
+.pr-booklet-list .pr-excerpt p {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+.pr-booklet-list .inline-formula {
+  display: inline-block;
+  max-width: 100%;
+  overflow: auto;
+  vertical-align: middle;
+}
+.pr-booklet-list .formula-suffix {
+  display: inline-block;
+  max-width: 100%;
 }
 .pr-row:active,
 .practice .pr-button:active {

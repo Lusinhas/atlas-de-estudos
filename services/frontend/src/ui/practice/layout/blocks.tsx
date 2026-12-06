@@ -1,5 +1,25 @@
 import { RichText } from "~/ui/content";
+import { Prose } from "~/ui/content/prose";
 import type { Block } from "./structure";
+
+export function SourceCaption({ source }: { source: Block }) {
+  const destination =
+    source.url && /^https?:\/\//i.test(source.url) ? source.url : null;
+
+  return (
+    <div className="rich">
+      <p>
+        {destination ? (
+          <a href={destination} target="_blank" rel="noreferrer">
+            <Prose compact="label" text={source.text ?? destination} />
+          </a>
+        ) : (
+          <Prose compact="citation" text={source.text} />
+        )}
+      </p>
+    </div>
+  );
+}
 
 export function Reading({ blocks }: { blocks?: Block[] }) {
   return (
@@ -9,8 +29,8 @@ export function Reading({ blocks }: { blocks?: Block[] }) {
         const key = block.asset?.key ?? block.text ?? JSON.stringify(block);
 
         if (block.type === "quote" || group.at(-1)?.type === "source") {
-          const source =
-            group.at(-1)?.type === "source" ? group.at(-1)?.text : undefined;
+          const last = group.at(-1);
+          const source = last?.type === "source" ? last : undefined;
 
           return (
             <figure key={key}>
@@ -28,9 +48,17 @@ export function Reading({ blocks }: { blocks?: Block[] }) {
                     />
                   ),
                 )}
-              {(source || block.attribution) && (
-                <figcaption>
-                  <RichText value={source ?? block.attribution} />
+              {(source?.text || source?.url || block.attribution) && (
+                <figcaption
+                  className={
+                    !source && block.attribution ? "pr-attribution" : undefined
+                  }
+                >
+                  {source?.text || source?.url ? (
+                    <SourceCaption source={source} />
+                  ) : (
+                    <RichText value={block.attribution} />
+                  )}
                 </figcaption>
               )}
             </figure>

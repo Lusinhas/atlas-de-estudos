@@ -75,7 +75,7 @@ export function Exams({
       </form>
       <div data-catalog-results tabIndex={-1}>
         <SectionTitle>
-          {formatCount(listing.total)} {listing.total === 1 ? "caderno" : "cadernos"}
+          {`${formatCount(listing.total)} ${listing.total === 1 ? "caderno" : "cadernos"}`}
         </SectionTitle>
         <ul aria-label="Cadernos de prova" className="pr-list">
           {listing.items.map((exam) => (

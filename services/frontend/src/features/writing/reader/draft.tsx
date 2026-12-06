@@ -1,13 +1,13 @@
 import { useEffect, useState } from "react";
 import { getDraft, saveDraft } from "~/features/notebook/local";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 
 export function WritingTitle() {
   return (
     <div className="pr-writing-title">
       <h2>Proposta de escrita</h2>
       <a className="pr-button" href="#rascunho">
-        <Icon name="edit" size={16} />
+        <AtlasIcon name="edit" size={16} />
         Ir ao rascunho
       </a>
     </div>

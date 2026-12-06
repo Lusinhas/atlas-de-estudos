@@ -1,9 +1,8 @@
 .pr-solution {
-  overflow: hidden;
+  overflow: clip;
 }
 .practice .pr-solution summary,
-.practice .pr-solution summary h2,
-.pr-solution-toggle {
+.practice .pr-solution summary h2 {
   display: flex;
   align-items: center;
 }
@@ -32,26 +31,38 @@
   color: #345789;
 }
 .pr-solution-toggle {
+  --toggle-depth: 2px;
+  --toggle-shadow: #bfcee1;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
   flex: none;
   gap: 7.04px;
-  padding: 6.88px 12px;
+  padding: 6.88px var(--toggle-padding, 12px);
   min-height: 42px;
   border: 1px solid #b6c8df;
   border-radius: 8px;
   color: #294a78;
   background: #f6f9fd;
-  box-shadow: 0 2px 0 #bfcee1;
+  box-shadow: 0 var(--toggle-depth) var(--toggle-shadow);
   font:
     645 14.88px / 1.4 Inter,
     sans-serif;
 }
+.pr-solution-toggle [data-state] {
+  grid-area: 1 / 2;
+}
 .pr-solution-toggle [data-state="open"],
-.pr-solution [open] .pr-solution-toggle [data-state="closed"],
-.pr-solution-toggle span[aria-hidden="true"] {
-  display: none;
+.pr-solution [open] .pr-solution-toggle [data-state="closed"] {
+  visibility: hidden;
 }
 .pr-solution [open] .pr-solution-toggle [data-state="open"] {
-  display: inline;
+  visibility: visible;
+}
+@media (min-width: 681px) {
+  .pr-solution-toggle span[aria-hidden="true"] {
+    display: none;
+  }
 }
 .practice .pr-solution summary::after {
   content: none;
@@ -60,27 +71,35 @@
   color: #244574;
   background: #e8f0fc;
   border-color: #9bb2d3;
-  box-shadow: 0 1px 0 #afc3df;
+  --toggle-shadow: #afc3df;
 }
-.pr-solution-toggle svg {
+.pr-solution-arrow {
+  display: grid;
   inline-size: 1em;
+  block-size: 1em;
 }
 .pr-solution details[open] .pr-solution-toggle svg {
   transform: rotate(180deg);
 }
-@media (max-width: 680px) {
-  .pr-solution-toggle {
-    min-width: 105.6px;
-    padding-inline: 8.8px;
+@media (hover: hover) {
+  .pr-solution summary:hover .pr-solution-toggle {
+    --toggle-depth: 3px;
   }
-  .pr-solution-toggle [data-state] > span:first-child {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    clip-path: inset(50%);
-    overflow: hidden;
+  .pr-solution details:not([open]) summary:hover .pr-solution-toggle {
+    background: #eaf1fb;
+    border-color: #8ca7cc;
   }
-  .pr-solution-toggle span[aria-hidden="true"] {
-    display: inline;
+}
+.pr-solution summary:is(:active, [data-pressed]) .pr-solution-toggle {
+  --toggle-depth: 1px;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .pr-solution summary:hover .pr-solution-toggle {
+    translate: 0 -1px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pr-solution summary:is(:active, [data-pressed]) .pr-solution-toggle {
+    translate: 0 1px;
   }
 }

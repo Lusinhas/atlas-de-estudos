@@ -6,7 +6,7 @@
 .pr-draft > .pr-card {
   display: grid;
   gap: 16px;
-  padding: clamp(15.2px, 1.85vw, 26px) clamp(16px, 1.85vw, 26px) 15.2px;
+  padding: clamp(16px, 1.85vw, 26px) clamp(16px, 1.85vw, 26px) 15.2px;
 }
 .pr-draft button {
   justify-self: start;

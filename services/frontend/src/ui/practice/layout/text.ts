@@ -41,6 +41,13 @@ export function examLink(exam: Exam) {
   );
 }
 
-export function snippet(text: string, limit = 185) {
-  return excerpt(text, { limit, minimumSentence: 60 });
+export function snippet(text: string) {
+  const preview = excerpt(text, { limit: 230 });
+  const math = preview.match(/\\(?:[[(]|[A-Za-z]+)|\$/);
+
+  if (math?.index && /^\\[A-Za-z]/.test(math[0])) {
+    return `${preview.slice(0, math.index).trimEnd()}…`;
+  }
+
+  return preview;
 }

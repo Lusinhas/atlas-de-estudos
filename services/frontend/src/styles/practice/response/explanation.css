@@ -1,4 +1,5 @@
 .pr-explanation {
+  background: white;
   padding: 16.8px clamp(16.8px, 2vw, 26.4px) 18.4px;
   color: #243750;
   font:
@@ -50,6 +51,7 @@
 .pr-key > span:last-child {
   gap: 6.4px;
   font-size: 13.76px;
+  font-variant-numeric: tabular-nums;
   font-weight: 500;
 }
 .pr-key b {

@@ -14,6 +14,12 @@
   letter-spacing: -0.04em;
   margin: 0;
 }
+.practice .pr-writing-prompt > .pr-button {
+  padding-block: 9.92px;
+  border-color: #9fb5d5;
+  box-shadow: 0 3px #a7bbda;
+  font-weight: 670;
+}
 .practice .pr-writing-title .pr-button,
 .practice .pr-exam-note .pr-button {
   min-height: 40px;
@@ -30,6 +36,9 @@
 .pr-activity {
   margin-bottom: 16px;
   overflow: hidden;
+}
+.pr-source {
+  border-color: #bbcbe1;
 }
 .pr-card.pr-source + .pr-activity,
 .pr-card.pr-source + .pr-source,
@@ -59,13 +68,18 @@
   background: #f8fafd;
   color: #19275a;
 }
+.pr-source .pr-reading blockquote:has(+ blockquote) {
+  padding-bottom: 0;
+}
 .pr-source .pr-reading blockquote + blockquote {
-  padding-top: 0;
-  margin-top: -4.656px;
+  padding-top: 0.45em;
 }
 .pr-source .pr-support p {
   margin: 0;
   line-height: 1.6;
+}
+.pr-source figure > .rich > p + p {
+  margin-top: 0.48em;
 }
 .pr-source :is(.pr-reading > .rich, figure > .rich, blockquote .rich, .pr-support) p {
   white-space: pre-wrap;
@@ -74,10 +88,15 @@
   text-indent: var(--pr-indent);
 }
 .pr-source figcaption {
+  border-top-color: #d6e1ef;
   padding: 8.64px 16px;
   color: #47577a;
   font-weight: 500;
   line-height: 1.45;
+}
+.pr-source figcaption a {
+  color: #152d90;
+  text-underline-offset: auto;
 }
 .pr-source .pr-reading figcaption .rich,
 .pr-source .pr-reading figcaption .rich p {

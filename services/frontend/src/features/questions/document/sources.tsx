@@ -13,7 +13,7 @@ export function Sources({ blocks }: { blocks: Block[] }) {
               {value.provider && ` · ${value.provider}`}
             </a>
           ) : (
-            <Prose compact text={value.text} />
+            <Prose compact="citation" text={value.text} />
           )}
         </p>
       ))}

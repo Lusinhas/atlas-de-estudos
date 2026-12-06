@@ -1,4 +1,4 @@
-import { Icon } from "~/ui/elements";
+import { AtlasIcon, Icon } from "~/ui/elements";
 import { Banner, Frame, Outside, WritingTitle } from "~/ui/practice";
 import { Reading } from "~/ui/practice/layout/blocks";
 import type { Model } from "./material";
@@ -21,9 +21,12 @@ export function ModelPage({ model: m }: { model: Model }) {
           </div>
         </article>
         <aside className="pr-sidebar">
-          <details open className="pr-card disclosure">
+          <details open className="pr-card disclosure" data-panel-colors>
             <summary>
-              Comentários <Icon name="down" size={16} />
+              Comentários
+              <span className="pr-comment-arrow" aria-hidden="true">
+                <Icon name="down" size={16} />
+              </span>
             </summary>
             <div className="disclosure-content">
               <ol>
@@ -39,18 +42,22 @@ export function ModelPage({ model: m }: { model: Model }) {
           <section className="pr-card" aria-label="Fontes do modelo">
             <h2>Fontes</h2>
             <div className="pr-pad">
-              <Outside href={m.sourceUrl}>
-                <Icon name="exam" size={16} />
-                Abrir texto original
-              </Outside>
-              <Outside href={m.criteriaUrl}>
-                <Icon name="lesson" size={16} />
-                Ver critérios da banca
-              </Outside>
+              <ModelSource href={m.sourceUrl} text="Abrir texto original" />
+              <ModelSource href={m.criteriaUrl} text="Ver critérios da banca" />
             </div>
           </section>
         </aside>
       </div>
     </Frame>
+  );
+}
+
+function ModelSource({ href, text }: { href?: string; text: string }) {
+  return (
+    <Outside href={href} label={`${text} (abre em nova aba)`}>
+      <AtlasIcon name="exam" size={16} />
+      <span>{text}</span>
+      <AtlasIcon name="arrow" size={15} />
+    </Outside>
   );
 }
