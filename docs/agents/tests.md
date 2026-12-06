@@ -49,7 +49,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [authenticator.ts](../../tests/suites/features/identity/authenticator.ts) — Instala um autenticador CTAP2 virtual no Chromium e gera códigos TOTP a partir da chave temporária do teste.
       - [fixture.ts](../../tests/suites/features/identity/fixture.ts) — Prepara estudantes sintéticos em um D1 isolado e facilita o login e o encerramento de sessão pela interface.
       - [index.ts](../../tests/suites/features/identity/index.ts) — Cadastra o aplicativo autenticador e a passkey pela interface e verifica os métodos efetivamente registrados.
-      - [mfa.spec.ts](../../tests/suites/features/identity/mfa.spec.ts) — Confere a abertura, o fechamento e a devolução do foco nos diálogos de configuração, o cadastro de passkey e TOTP e o login com segunda etapa.
+      - [mfa.spec.ts](../../tests/suites/features/identity/mfa.spec.ts) — Confere a abertura, o fechamento e a devolução do foco nos diálogos de segurança, o cadastro de passkey e TOTP e o login com segunda etapa.
       - [privacy.spec.ts](../../tests/suites/features/identity/privacy.spec.ts) — Alterna dois estudantes, verifica a separação das anotações e acompanha a atualização do caderno em outra aba sem BroadcastChannel.
     - **navigation/**
 
@@ -97,7 +97,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
     - **study/**
 
-      - [activities.spec.ts](../../tests/suites/features/study/activities.spec.ts) — Verifica número, título e duração na mesma linha do treino, com abertura da aula por toque ou teclado e preservação do progresso.
+      - [activities.spec.ts](../../tests/suites/features/study/activities.spec.ts) — Verifica o número, o título completo e a duração abaixo do título de cada aula no treino, com abertura por toque ou teclado e preservação do progresso.
       - [questions.spec.ts](../../tests/suites/features/study/questions.spec.ts) — Confere a leitura da referência da prova e do título da questão, a abertura por teclado e a conclusão reversível no treino.
       - [reader.spec.ts](../../tests/suites/features/study/reader.spec.ts) — Confere se concluir a leitura e passar na verificação libera a aula rápida no mesmo aparelho.
       - [stages.spec.ts](../../tests/suites/features/study/stages.spec.ts) — Testa a troca de etapa de treino com o teclado, a preservação do progresso e o seletor em cores forçadas.

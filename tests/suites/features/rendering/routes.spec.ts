@@ -5,6 +5,72 @@ import { content, routes } from "./routes";
 test.describe.configure({ mode: "parallel" });
 test.use({ screenshot: "only-on-failure", reducedMotion: "reduce" });
 
+test("a falha da ilustração conserva as dimensões do título do caderno", async ({
+  page,
+}, { project }) => {
+  await page.route("**/art/sections/notebook.png", (route) =>
+    route.fulfill({ status: 404, body: "" }),
+  );
+
+  await page.goto("/caderno");
+  const heading = page.getByRole("heading", { name: "Meu caderno", level: 1 });
+
+  await expect(heading).toBeVisible();
+  await expect(page.locator(".notebook .hero-image")).toHaveCount(0);
+  await expect(heading).toHaveCSS(
+    "font-size",
+    project.name === "celular" ? "43.2px" : "72px",
+  );
+
+  await page.setViewportSize({ width: 740, height: 620 });
+  const hero = page.locator(".notebook .hero");
+  await expect(hero.locator(".hero-copy")).toHaveCSS("padding", "25px");
+  const heroHeight = await hero.evaluate(
+    (element) => element.getBoundingClientRect().height,
+  );
+  expect(heroHeight).toBeLessThan(205);
+  const copyWidth = await hero
+    .locator(".hero-copy")
+    .evaluate((copy) => copy.clientWidth);
+  expect(copyWidth).toBe(await hero.evaluate((element) => element.clientWidth));
+});
+
+test("o catálogo de redação descarta a ilustração ausente", async ({ page }) => {
+  await page.route("**/art/sections/writing.png", (route) =>
+    route.fulfill({ status: 404, body: "" }),
+  );
+
+  await page.goto("/redacoes");
+
+  await expect(page.getByRole("heading", { name: "Oficina de redação" })).toBeVisible();
+  await expect(page.locator(".pr-banner figure")).toHaveCount(0);
+  await page.setViewportSize({ width: 740, height: 620 });
+  const bannerHeight = await page
+    .locator(".pr-banner")
+    .evaluate((banner) => banner.getBoundingClientRect().height);
+  expect(bannerHeight).toBeLessThan(205);
+});
+
+test("uma aula ausente mantém o caminho para a biblioteca e a busca", async ({
+  page,
+}) => {
+  const response = await page.goto("/aulas/matematica/aula-sem-cadastro");
+
+  expect(response?.status()).toBe(404);
+  await expect(
+    page.getByRole("heading", { name: "Conteúdo não encontrado", level: 1 }),
+  ).toBeVisible();
+  const trail = page.getByRole("navigation", { name: "Caminho da página" });
+  await expect(trail.getByRole("link", { name: "Biblioteca" })).toHaveAttribute(
+    "href",
+    "/aulas",
+  );
+  await expect(page.getByRole("link", { name: "Buscar no Atlas" })).toHaveAttribute(
+    "href",
+    "/busca",
+  );
+});
+
 for (const [name, path] of Object.entries(routes)) {
   test(`a tela ${name} carrega e mantém o layout durante a rolagem`, async ({
     page,

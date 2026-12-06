@@ -41,7 +41,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/enrollment/index.ts) — Carrega os estilos do cadastro e da confirmação do e-mail.
 - [forms.css](../../services/frontend/src/styles/enrollment/forms.css) — Alinha as ações de entrada e cadastro e seus estados de foco.
-- [status.css](../../services/frontend/src/styles/enrollment/status.css) — Apresenta o formulário de cadastro e anima a entrada do conteúdo na confirmação por e-mail.
+- [status.css](../../services/frontend/src/styles/enrollment/status.css) — Apresenta os painéis de cadastro e define a animação de entrada das etapas de conta.
 
 ## [identity/](../../services/frontend/src/styles/identity/)
 
@@ -59,11 +59,11 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [catalog.css](../../services/frontend/src/styles/editor/layout/catalog.css) — Ajusta a faixa de título, os divisores de seção e a moldura dos formulários do painel após o login.
 - [editor.css](../../services/frontend/src/styles/editor/layout/editor.css) — Dispõe campos de edição, caixas de seleção, grupos de campos e ações nos formulários editoriais.
 - [navigation.css](../../services/frontend/src/styles/editor/layout/navigation.css) — Apresenta a navegação entre áreas e os cartões de coleções e ferramentas editoriais.
-- [login.css](../../services/frontend/src/styles/editor/layout/login.css) — Integra o caminho da página e a ilustração editorial ao cartão de acesso usado no login da equipe.
+- [login.css](../../services/frontend/src/styles/editor/layout/login.css) — Organiza o caminho da página, a faixa ilustrada e o formulário de acesso da equipe.
 
 ### Ferramentas da equipe
 
-- [index.ts](../../services/frontend/src/styles/editor/tools/index.ts) — Reúne os estilos das ferramentas de gestão de contas e de pistas.
+- [index.ts](../../services/frontend/src/styles/editor/tools/index.ts) — Carrega os estilos das ferramentas editoriais de contas, pistas e transferência do acervo.
 - [access.css](../../services/frontend/src/styles/editor/tools/access.css) — Organiza as políticas de acesso, o diretório de estudantes e o formulário de pistas em telas grandes e pequenas.
 - [hints.css](../../services/frontend/src/styles/editor/tools/hints.css) — Apresenta o enunciado e a sequência de escrita das pistas em uma única folha.
 - [transfer.css](../../services/frontend/src/styles/editor/tools/transfer.css) — Dispõe os cartões de importação e exportação, a escolha de arquivos e o progresso dos volumes.
@@ -143,7 +143,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/controls/](../../services/frontend/src/styles/practice/controls/)
 
 - [index.ts](../../services/frontend/src/styles/practice/controls/index.ts) — Agrupa os botões e paginadores, os campos de formulário, os filtros de questões e a seleção de bancas.
-- [boards.css](../../services/frontend/src/styles/practice/controls/boards.css) — Dispõe os filtros de instituição dentro da consulta do arquivo, indica a opção ativa e mantém os nomes extensos legíveis.
+- [boards.css](../../services/frontend/src/styles/practice/controls/boards.css) — Separa a seleção de instituições da busca do arquivo, indica as opções ativas e mantém os nomes extensos legíveis.
 - [buttons.css](../../services/frontend/src/styles/practice/controls/buttons.css) — Estiliza as ações principais, os botões desativados e os controles de página das listagens de prática.
 - [filters.css](../../services/frontend/src/styles/practice/controls/filters.css) — Monta a grade dos filtros de questões e diferencia o estado aberto ou fechado dos grupos expansíveis.
 - [forms.css](../../services/frontend/src/styles/practice/controls/forms.css) — Distribui campos de busca e seleção e define dimensões, bordas e tipografia dos controles de formulário.
@@ -193,9 +193,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/response/](../../services/frontend/src/styles/practice/response/)
 
 - [index.ts](../../services/frontend/src/styles/practice/response/index.ts) — Carrega os estados de resposta, a correção, a explicação do gabarito e o controle de revelar a resolução.
-- [controls.css](../../services/frontend/src/styles/practice/response/controls.css) — Organiza o registro e a revisão da resposta e anima a expansão do resultado e da classificação do erro.
+- [controls.css](../../services/frontend/src/styles/practice/response/controls.css) — Define os estados de pressão do registro e da revisão da resposta e anima a expansão do resultado e da classificação do erro.
 - [explanation.css](../../services/frontend/src/styles/practice/response/explanation.css) — Apresenta o gabarito, o texto da explicação e o rodapé com acesso à fonte da resolução.
-- [grade.css](../../services/frontend/src/styles/practice/response/grade.css) — Distingue acerto e erro no resultado da correção e dá destaque ao resumo das escolhas.
+- [grade.css](../../services/frontend/src/styles/practice/response/grade.css) — Define as cores de acerto e erro que as alternativas e a correção compartilham e destaca o resumo das escolhas.
 - [solution.css](../../services/frontend/src/styles/practice/response/solution.css) — Desenha o cabeçalho expansível de resolução e seu botão de abrir ou recolher, inclusive a versão compacta.
 
 ### [practice/setup/](../../services/frontend/src/styles/practice/setup/)
@@ -210,7 +210,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/practice/simulation/index.ts) — Agrupa o progresso, a leitura da prova e a correção do simulado.
 - [navigation.css](../../services/frontend/src/styles/practice/simulation/navigation.css) — Desenha o relógio, a barra de progresso e os índices da questão atual, respondida ou em branco.
 - [result.css](../../services/frontend/src/styles/practice/simulation/result.css) — Distribui os totais de acertos, erros, omissões e alterações e alinha as respostas na correção por questão.
-- [session.css](../../services/frontend/src/styles/practice/simulation/session.css) — Organiza a folha de questão, o enunciado, a limpeza da resposta e as ações de avançar e retroceder.
+- [session.css](../../services/frontend/src/styles/practice/simulation/session.css) — Organiza a folha de questão e suas ações e anima a mudança entre as etapas e questões.
 
 ### [practice/writing/](../../services/frontend/src/styles/practice/writing/)
 
@@ -288,7 +288,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [ui/](../../services/frontend/src/styles/ui/)
 
-- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Reúne os estilos do documento, dos componentes compartilhados, do cabeçalho e de suas interações.
+- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Reúne os estilos do documento, dos componentes, da navegação e de suas interações.
 
 ### [ui/components/](../../services/frontend/src/styles/ui/components/)
 
@@ -325,6 +325,6 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Aplica os estados interativos após a composição das faixas de navegação em `ui/index.ts`.
 - [controls.css](../../services/frontend/src/styles/ui/interaction/controls.css) — Desenha as faces dos controles do cabeçalho nos estados de seleção, passagem do ponteiro e pressão.
-- [disclosure.css](../../services/frontend/src/styles/ui/interaction/disclosure.css) — Anima a altura, a opacidade e a seta dos painéis nativos da FAQ, da prática e da leitura nos dois sentidos.
+- [disclosure.css](../../services/frontend/src/styles/ui/interaction/disclosure.css) — Anima os painéis nativos nos dois sentidos e retira o conteúdo do percurso do teclado assim que a seção fecha.
 - [filters.css](../../services/frontend/src/styles/ui/interaction/filters.css) — Mostra a ação de limpar ao detectar campos ativos ou rascunhos, anima sua entrada e respeita a preferência de movimento reduzido.
 - [toast.css](../../services/frontend/src/styles/ui/interaction/toast.css) — Posiciona o aviso transitório, indica o foco e respeita áreas seguras e movimento reduzido.

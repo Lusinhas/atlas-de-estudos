@@ -140,7 +140,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/editor/navigation/](../../services/frontend/src/features/editor/navigation/)**
 
 - [index.ts](../../services/frontend/src/features/editor/navigation/index.ts) — Expõe o diretório e as abas das áreas administrativas.
-- [indicator.ts](../../services/frontend/src/features/editor/navigation/indicator.ts) — Mede a aba escolhida e acompanha a navegação, a quebra entre linhas e a preferência de movimento.
+- [indicator.ts](../../services/frontend/src/features/editor/navigation/indicator.ts) — Liga as abas editoriais ao indicador compartilhado da interface.
 - [links.tsx](../../services/frontend/src/features/editor/navigation/links.tsx) — Apresenta as coleções e as ferramentas disponíveis ao cargo da equipe.
 
 **[features/editor/records/](../../services/frontend/src/features/editor/records/)**
@@ -293,7 +293,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/identity/controls/index.ts) — Expõe o formulário de confirmação e a janela modal usados pela conta de estudante.
 - [action.tsx](../../services/frontend/src/features/identity/controls/action.tsx) — Controla o envio do formulário, evita submissões simultâneas e anuncia erros de confirmação.
-- [dialog.tsx](../../services/frontend/src/features/identity/controls/dialog.tsx) — Abre uma janela modal nativa e devolve o foco ao controle de origem ao fechar.
+- [dialog.tsx](../../services/frontend/src/features/identity/controls/dialog.tsx) — Mantém a janela modal aberta até concluir a transição de saída e devolve o foco ao controle de origem.
 
 - [notice.tsx](../../services/frontend/src/features/identity/controls/notice.tsx) — Consome a confirmação de troca de senha da URL e a anuncia uma vez.
 
@@ -608,7 +608,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [header.tsx](../../services/frontend/src/features/reading/layout/header.tsx) — Compõe o cabeçalho da aula com sua identificação e navegação contextual.
 - [index.ts](../../services/frontend/src/features/reading/layout/index.ts) — Expõe o cabeçalho do leitor, as abas de modo e a navegação sequencial.
-- [sequence.tsx](../../services/frontend/src/features/reading/layout/sequence.tsx) — Oferece os destinos de leitura anterior e seguinte quando presentes na sequência.
+- [sequence.tsx](../../services/frontend/src/features/reading/layout/sequence.tsx) — Identifica a sequência de aula e oferece a navegação entre leituras e o retorno ao curso.
 - [unit.tsx](../../services/frontend/src/features/reading/layout/unit.tsx) — Resolve os endereços da unidade e mostra sua introdução e os links disponíveis.
 - [tabs.tsx](../../services/frontend/src/features/reading/layout/tabs.tsx) — Constrói os destinos dos modos de leitura e destaca a aba selecionada.
 
@@ -676,7 +676,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/search/finder/](../../services/frontend/src/features/search/finder/)**
 
-- [control.ts](../../services/frontend/src/features/search/finder/control.ts) — Atualiza as sugestões conforme o termo digitado e gerencia a opção selecionada.
+- [control.ts](../../services/frontend/src/features/search/finder/control.ts) — Vincula as sugestões ao termo consultado e descarta respostas antigas.
 - [finder.tsx](../../services/frontend/src/features/search/finder/finder.tsx) — Abre a busca rápida do cabeçalho e conecta teclado, campo e lista de sugestões.
 - [index.ts](../../services/frontend/src/features/search/finder/index.ts) — Expõe o componente de busca rápida `Finder`.
 - [keys.ts](../../services/frontend/src/features/search/finder/keys.ts) — Focaliza o campo por atalho e calcula o próximo item da lista ao usar as setas.
@@ -706,7 +706,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/simulations/reading/](../../services/frontend/src/features/simulations/reading/)**
 
 - [index.ts](../../services/frontend/src/features/simulations/reading/index.ts) — Expõe o leitor dos itens do simulado e a apresentação do resultado.
-- [item.tsx](../../services/frontend/src/features/simulations/reading/item.tsx) — Renderiza o enunciado e o material da questão durante uma sessão de simulado.
+- [item.tsx](../../services/frontend/src/features/simulations/reading/item.tsx) — Renderiza o enunciado e usa o painel de material de apoio da questão durante o simulado.
 - [navigation.tsx](../../services/frontend/src/features/simulations/reading/navigation.tsx) — Apresenta o progresso, o relógio e a navegação numerada com os estados atual, respondido e em branco.
 - [result.tsx](../../services/frontend/src/features/simulations/reading/result.tsx) — Apresenta acertos, erros, omissões e o resultado individual das questões ao finalizar.
 
@@ -944,10 +944,16 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/catalog/](../../services/frontend/src/ui/catalog/)**
 
 - [index.ts](../../services/frontend/src/ui/catalog/index.ts) — Reúne a inicialização dos catálogos no navegador e as páginas próximas na navegação.
-- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca global e envia os filtros preenchidos dos catálogos de prática.
+- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca e as abas, trata as ilustrações indisponíveis e aplica os filtros dos catálogos de prática.
 - [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário, identifica os filtros aplicados e lê instituições repetidas ou separadas por vírgulas.
 - [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Mantém filtros, paginação e histórico em sincronia com as listas de cadernos, questões e redações.
 - [pagination.ts](../../services/frontend/src/ui/catalog/pagination.ts) — Seleciona os extremos e a vizinhança da página atual em tempo constante.
+
+**[ui/tabs/](../../services/frontend/src/ui/tabs/)**
+
+- [index.ts](../../services/frontend/src/ui/tabs/index.ts) — Expõe a inicialização do indicador de seleção das abas.
+- [indicator.ts](../../services/frontend/src/ui/tabs/indicator.ts) — Mede os recortes do indicador e considera as quebras de linha e a preferência de movimento.
+- [history.ts](../../services/frontend/src/ui/tabs/history.ts) — Guarda os caminhos da aba de origem e da escolhida até a chegada da página ou o cancelamento da navegação.
 
 **[ui/common/](../../services/frontend/src/ui/common/)**
 
@@ -955,12 +961,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/common/index.ts) — Expõe a marca, a trilha de navegação e a tela de conteúdo indisponível.
 - [keys.ts](../../services/frontend/src/ui/common/keys.ts) — Gera chaves React estáveis para listas e distingue ocorrências repetidas com o mesmo conteúdo.
 - [mark.tsx](../../services/frontend/src/ui/common/mark.tsx) — Desenha o símbolo da marca usado pelo componente `Brand`.
-**[ui/tabs/](../../services/frontend/src/ui/tabs/)**
-
-- [index.ts](../../services/frontend/src/ui/tabs/index.ts) — Expõe a inicialização do indicador de seleção das abas.
-- [indicator.ts](../../services/frontend/src/ui/tabs/indicator.ts) — Mede os recortes do indicador e considera as quebras de linha e a preferência de movimento.
-- [history.ts](../../services/frontend/src/ui/tabs/history.ts) — Guarda os caminhos da aba de origem e da escolhida até a chegada da página ou o cancelamento da navegação.
-
 - [message.tsx](../../services/frontend/src/ui/common/message.tsx) — Apresenta a trilha da página e os estados de endereço inexistente ou conteúdo indisponível.
 
 **[ui/content/](../../services/frontend/src/ui/content/)**
@@ -973,44 +973,44 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/elements/](../../services/frontend/src/ui/elements/)**
 
+- [art.tsx](../../services/frontend/src/ui/elements/art.tsx) — Mostra ilustrações decorativas e retira as que falham, inclusive em listagens de HTML estático.
 - [blocks.tsx](../../services/frontend/src/ui/elements/blocks.tsx) — Fornece cabeçalhos, painéis, estados vazios e botões. O resumo de painel mantém o retorno visual de pressão após a ativação por teclado, mouse ou toque.
 - [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Seleciona o desenho ou ícone Lucide correspondente ao nome pedido pela tela.
-- [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, os ícones e o aviso compartilhado.
+- [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, a ilustração, os ícones e o aviso compartilhado.
 - [symbols.tsx](../../services/frontend/src/ui/elements/symbols.tsx) — Define os traços dos pictogramas próprios do Atlas e os apresenta como SVG.
 
-**[ui/header/](../../services/frontend/src/ui/header/)**
-- [art.tsx](../../services/frontend/src/ui/elements/art.tsx) — Mostra ilustrações decorativas e retira as que falham, inclusive em listagens de HTML estático.
-
-- [header.tsx](../../services/frontend/src/ui/header/header.tsx) — Compõe as duas faixas de navegação e mostra a busca interativa ou o atalho de entrada conforme a sessão.
-- [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho e os mecanismos de ordem e posicionamento da faixa de seções.
-- [links.tsx](../../services/frontend/src/ui/header/links.tsx) — Define os destinos, a ordem das seções e os links pessoais exibidos na navegação.
-- [pointer.ts](../../services/frontend/src/ui/header/pointer.ts) — Conserva o realce do atalho pessoal sob o mouse ao trocar de página e o libera ao mover o ponteiro.
 **[ui/footer/](../../services/frontend/src/ui/footer/)**
 
 - [index.ts](../../services/frontend/src/ui/footer/index.ts) — Expõe o rodapé da estrutura compartilhada.
 - [bar.tsx](../../services/frontend/src/ui/footer/bar.tsx) — Reúne a marca e os atalhos para aulas, caderno, sincronização e créditos.
 - [credits.tsx](../../services/frontend/src/ui/footer/credits.tsx) — Abre os créditos das ilustrações no painel nativo do rodapé.
 
+**[ui/header/](../../services/frontend/src/ui/header/)**
+
+- [header.tsx](../../services/frontend/src/ui/header/header.tsx) — Compõe as duas faixas de navegação e mostra a busca interativa ou o atalho de entrada conforme a sessão.
+- [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho e os mecanismos de ordem e posicionamento da faixa de seções.
+- [links.tsx](../../services/frontend/src/ui/header/links.tsx) — Define os destinos, a ordem das seções e os links pessoais exibidos na navegação.
+- [pointer.ts](../../services/frontend/src/ui/header/pointer.ts) — Conserva o realce do atalho pessoal sob o mouse ao trocar de página e o libera ao mover o ponteiro.
 - [rail.ts](../../services/frontend/src/ui/header/rail.ts) — Preserva a rolagem horizontal da faixa e alinha o item selecionado.
-
-**[ui/media/](../../services/frontend/src/ui/media/)**
-
-- [address.ts](../../services/frontend/src/ui/media/address.ts) — Normaliza endereços locais de mídia e resolve fontes de imagem aceitas pela interface.
-- [dimensions.ts](../../services/frontend/src/ui/media/dimensions.ts) — Associa as dimensões fornecidas pelo catálogo às imagens dos materiais para reservar o espaço da figura antes do carregamento.
-- [index.ts](../../services/frontend/src/ui/media/index.ts) — Expõe as dimensões das figuras do catálogo e a seleção de endereços de imagem aceitos pela interface.
 
 **[ui/interaction/](../../services/frontend/src/ui/interaction/)**
 
 - [index.ts](../../services/frontend/src/ui/interaction/index.ts) — Expõe o ajuste animado dos botões de conclusão.
 - [resize.ts](../../services/frontend/src/ui/interaction/resize.ts) — Mede a largura antes e depois da mudança de estado e respeita a preferência por movimento reduzido.
 
+**[ui/media/](../../services/frontend/src/ui/media/)**
+
+- [address.ts](../../services/frontend/src/ui/media/address.ts) — Normaliza endereços locais de mídia e resolve fontes de imagem aceitas pela interface.
+- [credits.ts](../../services/frontend/src/ui/media/credits.ts) — Centraliza a autoria das ilustrações e o endereço das obras e licenças.
+- [dimensions.ts](../../services/frontend/src/ui/media/dimensions.ts) — Associa as dimensões fornecidas pelo catálogo às imagens dos materiais para reservar o espaço da figura antes do carregamento.
+- [index.ts](../../services/frontend/src/ui/media/index.ts) — Expõe as dimensões das figuras do catálogo e a seleção de endereços de imagem aceitos pela interface.
+
 **[ui/notifications/](../../services/frontend/src/ui/notifications/)**
 
 - [index.tsx](../../services/frontend/src/ui/notifications/index.tsx) — Anuncia cada mensagem no formulário e exibe seu cartão na pilha de avisos.
-- [credits.ts](../../services/frontend/src/ui/media/credits.ts) — Centraliza a autoria das ilustrações e o endereço das obras e licenças.
 - [card.tsx](../../services/frontend/src/ui/notifications/card.tsx) — Mostra o tom do aviso, controla o fechamento automático e devolve o foco ao controle anterior no fechamento manual.
 - [notice.ts](../../services/frontend/src/ui/notifications/notice.ts) — Acompanha a mensagem até o fim da saída e descarta avisos ao restaurar uma página do histórico.
-- [stack.ts](../../services/frontend/src/ui/notifications/stack.ts) — Mantém uma pilha de avisos no canto da tela e a acompanha quando um diálogo modal abre ou fecha.
+- [stack.ts](../../services/frontend/src/ui/notifications/stack.ts) — Mantém os avisos na camada do diálogo ativo e os recoloca na página quando o diálogo sai.
 
 **[ui/practice/](../../services/frontend/src/ui/practice/)**
 
