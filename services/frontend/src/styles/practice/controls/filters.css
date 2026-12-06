@@ -43,6 +43,9 @@
   background: #eaf2ff;
   font-weight: 740;
 }
+.practice .pr-filter details:not([open]) summary:hover {
+  background: #e3edfc;
+}
 .pr-filter summary > svg:last-child {
   margin-left: auto;
 }

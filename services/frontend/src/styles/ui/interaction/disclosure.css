@@ -6,24 +6,28 @@
 
   @supports selector(details::details-content) and
     (transition-behavior: allow-discrete) {
-    .disclosure::details-content {
+    .disclosure {
       --expand: var(--disclosure-duration, 330ms)
         var(--disclosure-easing, cubic-bezier(0.22, 0.68, 0.22, 1));
+    }
+    .disclosure::details-content {
       display: grid;
       grid-template-rows: 0fr;
       overflow: clip;
-      opacity: 0;
       transition:
         grid-template-rows var(--expand),
-        opacity var(--expand),
         content-visibility var(--disclosure-duration, 330ms) allow-discrete;
     }
     .disclosure[open]::details-content {
       grid-template-rows: 1fr;
-      opacity: 1;
     }
     .disclosure-content {
       min-block-size: 0;
+      opacity: 0;
+      transition: opacity var(--expand);
+    }
+    .disclosure[open] > .disclosure-content {
+      opacity: 1;
     }
   }
 }

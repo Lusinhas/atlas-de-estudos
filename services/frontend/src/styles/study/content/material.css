@@ -45,6 +45,10 @@
   padding: 11px;
   color: #2a4265;
   list-style: none;
+  transition: background-color 180ms;
+}
+.st-readingpanel summary:hover {
+  background: #f2f6fc;
 }
 .st-readingpanel summary strong {
   flex: 1;
