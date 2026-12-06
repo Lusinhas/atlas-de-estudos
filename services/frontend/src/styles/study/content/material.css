@@ -38,7 +38,7 @@
   border-color: #c5d0de;
   overflow: hidden;
 }
-.st-readingpanel summary {
+.st-study .st-readingpanel > summary {
   display: flex;
   align-items: center;
   gap: 9px;
@@ -47,7 +47,7 @@
   list-style: none;
   transition: background-color 180ms;
 }
-.st-readingpanel summary:hover {
+.st-study .st-readingpanel > summary:hover {
   background: #f2f6fc;
 }
 .st-readingpanel summary strong {
