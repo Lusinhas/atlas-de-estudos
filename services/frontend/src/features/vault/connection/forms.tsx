@@ -15,6 +15,7 @@ export function ConnectForm({
   return (
     <form
       className="panel"
+      method="post"
       onSubmit={(e) => {
         e.preventDefault();
         submit(name, recover ? phrase : undefined);

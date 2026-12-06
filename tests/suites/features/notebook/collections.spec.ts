@@ -61,7 +61,20 @@ test("o caderno conserva uma anotação e permite encontrá-la e removê-la", as
 });
 
 test("o cofre exige confirmação antes da exclusão", async ({ page }) => {
-  await page.goto("/sincronizar");
+  const response = await page.goto("/sincronizar");
+  const html = await response?.text();
+  expect(html).toBeTruthy();
+  const methods = await page.evaluate((source) => {
+    const document = new DOMParser().parseFromString(source ?? "", "text/html");
+    return Array.from(
+      document.querySelectorAll<HTMLFormElement>("main form"),
+      (form) => [form.querySelector("h3")?.textContent, form.method],
+    );
+  }, html);
+  expect(methods).toEqual([
+    ["Este é meu primeiro aparelho", "post"],
+    ["Já tenho uma frase", "post"],
+  ]);
   await page.getByRole("button", { name: "Criar cofre de sincronização" }).click();
 
   await expect(
