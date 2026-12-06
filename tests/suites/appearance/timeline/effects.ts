@@ -31,10 +31,17 @@ export function installEffects() {
 
       clocks.set(animation, { start: time, span });
       horizon = Math.max(horizon, time + span);
-      for (const frame of effect.getKeyframes()) {
-        for (const name of Object.keys(frame).flatMap(window.atlasStyles.channels)) {
-          watch(effect.target, effect.pseudoElement || "", name, span);
-        }
+      const names = new Set(
+        effect.getKeyframes().flatMap((frame) => Object.keys(frame)),
+      );
+      if ([...names].some((key) => key.startsWith("--"))) {
+        window.atlasStyles.affected(effect.target, (el, pseudo, key) =>
+          watch(el, pseudo, key, span),
+        );
+      }
+
+      for (const name of [...names].flatMap(window.atlasStyles.channels)) {
+        watch(effect.target, effect.pseudoElement || "", name, span);
       }
     }
 

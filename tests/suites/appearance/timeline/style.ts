@@ -5,6 +5,10 @@ declare global {
     atlasStyles: {
       values(element: Element, pseudo: string, keys: string[]): Values;
       channels(key: string): string[];
+      affected(
+        element: Element,
+        watch: (target: Element, pseudo: string, key: string) => void,
+      ): void;
     };
   }
 }
@@ -16,7 +20,7 @@ export function installStyles() {
   const units = /[-+]?(?:\d*\.\d+|\d+)(?:e[-+]?\d+)?/gi;
 
   function channels(key: string) {
-    if (metadata.includes(key)) {
+    if (metadata.includes(key) || key.startsWith("--")) {
       return [];
     }
 
@@ -82,5 +86,33 @@ export function installStyles() {
     return result;
   }
 
-  window.atlasStyles = { channels, values };
+  function affected(
+    element: Element,
+    watch: (target: Element, pseudo: string, key: string) => void,
+  ) {
+    const fields = [
+      "clipPath",
+      "backgroundColor",
+      "color",
+      "boxShadow",
+      ...positional,
+      ...transforms,
+    ];
+    for (const target of [element, ...element.querySelectorAll("*")]) {
+      for (const pseudo of ["", "::before", "::after"]) {
+        if (
+          pseudo &&
+          ["normal", "none"].includes(getComputedStyle(target, pseudo).content)
+        ) {
+          continue;
+        }
+
+        for (const key of fields) {
+          watch(target, pseudo, key);
+        }
+      }
+    }
+  }
+
+  window.atlasStyles = { channels, values, affected };
 }

@@ -22,12 +22,20 @@ export function installProbe() {
     effects ??= window.atlasEffects(readings.watch);
   }
 
-  function receive(element: Element) {
+  function receive(element: Element, style: boolean) {
     readings ??= window.atlasObservations();
     readings.watch(element);
 
-    if (element instanceof HTMLElement || element instanceof SVGElement) {
+    if (style && (element instanceof HTMLElement || element instanceof SVGElement)) {
+      if ([...element.style].some((name) => name.startsWith("--"))) {
+        window.atlasStyles.affected(element, readings.watch);
+      }
+
       for (const name of element.style) {
+        if (name.startsWith("--")) {
+          continue;
+        }
+
         const camel = name.replace(/-([a-z])/g, (_, letter) => letter.toUpperCase());
         for (const channel of window.atlasStyles.channels(camel)) {
           readings.watch(element, "", channel);
@@ -39,12 +47,12 @@ export function installProbe() {
   function changes(records: MutationRecord[]) {
     for (const mutation of records) {
       if (mutation.type === "attributes" && mutation.target instanceof Element) {
-        receive(mutation.target);
+        receive(mutation.target, mutation.attributeName === "style");
       }
 
       for (const node of mutation.addedNodes) {
         if (node instanceof Element) {
-          receive(node);
+          receive(node, node.hasAttribute("style"));
           shadows(node);
         }
       }
@@ -95,6 +103,13 @@ export function installProbe() {
 
   function watch(owner: Element, pseudo: string, field: string, span: number) {
     readings ??= window.atlasObservations();
+    if (field.startsWith("--")) {
+      window.atlasStyles.affected(owner, (el, layer, key) =>
+        readings.watch(el, layer, key, span),
+      );
+      return;
+    }
+
     const camel = field.replace(/-([a-z])/g, (_, letter) => letter.toUpperCase());
     for (const channel of window.atlasStyles.channels(camel)) {
       readings.watch(owner, pseudo, channel, span);

@@ -98,3 +98,30 @@ test("mede no compositor a expansão do conteúdo nativo de details", async ({
     expect((opacity?.samples[3] ?? 0) * sign).toBeCloseTo(80 / 300, 1);
   }
 });
+
+test("mede o efeito visível de variáveis CSS em um descendente", async ({ page }) => {
+  await page.setContent(`
+    <style>aside span { display: inline-block; transform: translateX(var(--offset, 0px)) }</style>
+    <button>Abrir</button><aside><span>Painel</span></aside>`);
+  await page.evaluate(() => {
+    document.querySelector("button")?.addEventListener("click", () => {
+      const panel = document.querySelector("aside");
+      const start = performance.now();
+      function draw(now: number) {
+        const offset = Math.min(40, (now - start) / 5);
+        panel?.style.setProperty("--offset", `${offset}px`);
+        panel?.style.setProperty("--unused", `${offset * 30}px`);
+        if (offset < 40) {
+          requestAnimationFrame(draw);
+        }
+      }
+
+      draw(start);
+    });
+  });
+
+  const trace = await observeAction(page, () => page.getByRole("button").click());
+  expect(trace.tracks.map((track) => track.property)).toEqual(["x"]);
+  expect(trace.tracks[0].target).toBe("span");
+  expect(trace.tracks[0].samples.at(-1)).toBe(40);
+});
