@@ -7,6 +7,7 @@ import { read, roles, type StudentSession, submit } from "~/features/identity/se
 import { PageHeader } from "~/ui/elements";
 
 import { Password } from "./password";
+import { Username } from "./username";
 
 export function Account({ initial }: { initial: StudentSession }) {
   const [state, update] = useState(initial);
@@ -27,13 +28,18 @@ export function Account({ initial }: { initial: StudentSession }) {
           <UserRound aria-hidden="true" size={21} />
         </span>
         <div>
-          <strong>{state.email}</strong>
+          <strong>{state.username || state.email}</strong>
+          {state.username && <p>{state.email}</p>}
           {state.role && <p>{roles[state.role]}</p>}
         </div>
         {state.role && state.role !== "student" && (
           <a href="/admin">Painel editorial</a>
         )}
       </section>
+      <Username
+        initial={state.username}
+        onChange={(username) => update((account) => ({ ...account, username }))}
+      />
       <Password />
       <AccountFactors
         methods={state.methods}

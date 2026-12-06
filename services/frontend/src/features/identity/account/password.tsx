@@ -5,7 +5,7 @@ import { submit } from "~/features/identity/session";
 
 export function Password() {
   return (
-    <details className="panel account-panel account-password">
+    <details className="panel account-panel account-disclosure">
       <summary>
         <span className="account-glyph">
           <LockKeyhole aria-hidden="true" size={21} />

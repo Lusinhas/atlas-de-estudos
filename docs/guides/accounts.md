@@ -2,6 +2,10 @@
 
 Uma instalação nova exige login para ler o acervo. O cadastro público e a confirmação de e-mail começam desativados. A página **Início** mostra a apresentação completa do Atlas a qualquer visitante. Selecione **Entrar** no cabeçalho para acessar sua conta. Ao abrir uma aula ou questão protegida, você volta ao material escolhido depois de entrar. Links diretos para aulas, questões e mídias também exigem sessão. O Swagger descreve as operações de integração do acervo e segue a mesma política de acesso.
 
+## Identificar minha conta
+
+Em **Minha conta → Nome de usuário**, escolha um identificador de 3 a 32 caracteres. Use letras de A a Z, números, pontos, hífens e sublinhados. A grafia escolhida aparece no perfil. O Atlas considera `Ana.42` e `ana.42` o mesmo nome. Ao trocar ou remover um nome, ele fica disponível para outra conta. Para remover o identificador, apague o campo e salve. O acesso à plataforma continua usando e-mail e senha.
+
 ## Administrar o acesso
 
 No modo restrito, entre pelo **Início** com o e-mail e a senha da sua conta. A mesma sessão libera o painel `/admin` para os cargos autorizados.

@@ -22,6 +22,10 @@ export function submit<T>(
   return request(path, "POST", body, signal);
 }
 
+export function updateUsername(username: string | null, signal: AbortSignal) {
+  return request<{ username: string | null }>("profile", "PATCH", { username }, signal);
+}
+
 async function request<T>(
   path: string,
   method: string,

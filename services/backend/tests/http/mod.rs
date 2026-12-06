@@ -4,6 +4,7 @@ mod access;
 mod contracts;
 mod host;
 mod openapi;
+mod profile;
 mod recovery;
 mod roles;
 
@@ -33,5 +34,12 @@ fn restricted_catalog_requires_an_eligible_student() {
 fn email_confirmation_changes_eligibility_once() {
     let (fixture, site) = host::Fixture::restricted(true);
     access::email(&site);
+    fixture.finish();
+}
+
+#[test]
+fn account_names_are_optional_private_and_unique() {
+    let (fixture, site) = host::Fixture::restricted(false);
+    profile::verify(&site);
     fixture.finish();
 }

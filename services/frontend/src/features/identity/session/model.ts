@@ -14,6 +14,7 @@ export interface StudentSession {
   methods: Factor[];
   id?: string;
   email?: string;
+  username?: string | null;
 }
 
 export function session(value: unknown): StudentSession {
@@ -31,6 +32,7 @@ export function session(value: unknown): StudentSession {
     flags.some((flag) => typeof flag !== "boolean") ||
     (row.passwordRecoveryAvailable !== undefined &&
       typeof row.passwordRecoveryAvailable !== "boolean") ||
+    (row.username != null && typeof row.username !== "string") ||
     !Array.isArray(row.methods) ||
     row.methods.some((method) => method !== "passkey" && method !== "totp") ||
     (row.authenticated &&

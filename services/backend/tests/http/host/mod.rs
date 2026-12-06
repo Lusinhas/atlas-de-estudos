@@ -2,4 +2,4 @@ mod process;
 mod request;
 
 pub use process::Fixture;
-pub use request::{Site, json_body};
+pub use request::{Response, Site, json_body};

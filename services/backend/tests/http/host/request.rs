@@ -77,17 +77,23 @@ impl Site {
         headers: &[(&str, &str)],
         value: impl serde::Serialize,
     ) -> Response {
-        let request = Request::builder()
+        let mut request = Request::builder()
             .method(method)
             .uri(format!("{}{path}", self.settings.origin))
-            .header(
+            .header("content-type", "application/json");
+        if !headers
+            .iter()
+            .any(|(key, _)| key.eq_ignore_ascii_case("origin"))
+        {
+            request = request.header(
                 "origin",
                 self.settings
                     .web_origin
                     .as_ref()
                     .unwrap_or(&self.settings.origin),
-            )
-            .header("content-type", "application/json");
+            );
+        }
+
         let body = serde_json::to_vec(&value).expect("serialize request body");
 
         self.send(request, headers, body)

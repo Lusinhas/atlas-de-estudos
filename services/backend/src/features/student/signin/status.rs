@@ -29,6 +29,7 @@ pub(in crate::features::student) fn view(
         policy["role"] = user["role"].clone();
         policy["id"] = user["id"].clone();
         policy["email"] = user["email"].clone();
+        policy["username"] = user["username"].clone();
     }
 
     policy
@@ -49,6 +50,7 @@ pub(in crate::features::student) async fn status(
     let info = json!({
         "id": user.id,
         "email": user.email,
+        "username": user.username,
         "role": user.role
     });
     Ok(reply(200, view(policy, Some(&info), &user.level, &methods)))

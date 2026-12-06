@@ -53,6 +53,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0119_remember_login.sql](../../services/backend/migrations/0119_remember_login.sql) — Guarda a escolha de persistência do cookie durante a segunda etapa.
   - [0120_recovery_factors.sql](../../services/backend/migrations/0120_recovery_factors.sql) — Vincula desafios WebAuthn ao link de redefinição e invalida recuperações abertas quando os fatores da conta mudam.
   - [0121_catalog_reads.sql](../../services/backend/migrations/0121_catalog_reads.sql) — Indexa as leituras de provas, questões e redações e separa as ocorrências adicionais do vínculo principal de cada questão.
+  - [0122_usernames.sql](../../services/backend/migrations/0122_usernames.sql) — Acrescenta a identificação opcional de estudante, sua validação e o índice único sem distinção de caixa.
 
 </details>
 
@@ -373,6 +374,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [records.rs](../../services/backend/tests/database/enrollment/records.rs) — Confere o consumo de códigos e a revogação de sessões ao desabilitar uma conta.
       - [recovery.rs](../../services/backend/tests/database/enrollment/recovery.rs) — Confere a invalidação seletiva de links e desafios quando a conta adiciona ou remove fatores.
       - [roles.rs](../../services/backend/tests/database/enrollment/roles.rs) — Confere o cargo padrão, a revogação de sessões e a proteção concorrente do último administrador e elegibilidade por e-mail.
+      - [usernames.rs](../../services/backend/tests/database/enrollment/usernames.rs) — Confere a migração de contas anteriores e a unicidade dos nomes durante as trocas.
     - `catalog/`
       - [editions.rs](../../services/backend/tests/database/catalog/editions.rs) — Testa filtros por banca compartilhada e o vínculo entre prova-base e caderno complementar.
       - [members.rs](../../services/backend/tests/database/catalog/members.rs) — Confere que cada ocorrência de questão conserva número e gabarito específicos de seu caderno.
@@ -398,6 +400,10 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [email.rs](../../services/backend/tests/http/access/email.rs) — Confere a exigência de endereço confirmado, a liberação do acesso e o consumo único da confirmação.
       - [policy.rs](../../services/backend/tests/http/access/policy.rs) — Alterna acesso e cadastro, conferindo também a recusa da verificação por e-mail sem transporte configurado.
       - [session.rs](../../services/backend/tests/http/access/session.rs) — Exercita os estados anônimo, expirado e pendente de MFA nos caminhos de leitura, mídia, documentação e prática.
+    - `profile/`
+      - [mod.rs](../../services/backend/tests/http/profile/mod.rs) — Valida a privacidade dos nomes e as exigências de origem e sessão completa.
+      - [names.rs](../../services/backend/tests/http/profile/names.rs) — Exercita a atribuição concorrente, a consulta, a remoção e a liberação de nomes pelo Worker.
+
     - `contracts/`
       - [catalog.rs](../../services/backend/tests/http/contracts/catalog.rs) — Confere busca e publicação de conteúdo e que notas editoriais e caminhos de mídia não aparecem na API pública.
       - [identity.rs](../../services/backend/tests/http/contracts/identity.rs) — Verifica a identidade atribuída pelo servidor às respostas HTTP mesmo com identificador recebido do cliente.

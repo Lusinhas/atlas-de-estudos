@@ -34,7 +34,7 @@
 }
 .account-profile,
 .account-section,
-.account-password > summary {
+.account-disclosure > summary {
   display: flex;
   align-items: center;
   gap: 0.9rem;
@@ -78,25 +78,25 @@
   gap: 0.4rem;
   white-space: nowrap;
 }
-.account-password summary {
+.account-disclosure summary {
   cursor: pointer;
   list-style: none;
 }
-.account-password summary::-webkit-details-marker {
+.account-disclosure summary::-webkit-details-marker {
   display: none;
 }
-.account-password[open] summary svg.lucide-chevron-down {
+.account-disclosure[open] summary svg.lucide-chevron-down {
   rotate: 180deg;
 }
 .account-dialog > .editor-form,
-.account-password > .editor-form,
+.account-disclosure > .editor-form,
 .account-logout > .editor-form {
   border: 0;
   padding: 0;
   box-shadow: none;
   background: transparent;
 }
-.account-password > .editor-form {
+.account-disclosure > .editor-form {
   padding-block-start: 1.2rem;
   margin-block-start: 1.2rem;
   border-top: 1px solid #dbe3ee;
@@ -111,7 +111,7 @@
   .account-profile {
     flex-wrap: wrap;
   }
-  .account-password > summary {
+  .account-disclosure > summary {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
     align-items: start;

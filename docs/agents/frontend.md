@@ -248,6 +248,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/identity/account/index.ts) — Expõe a tela da conta autenticada.
 - [account.tsx](../../services/frontend/src/features/identity/account/account.tsx) — Apresenta o e-mail e o cargo, encerra a sessão e reúne os controles de senha e fatores.
+- [username.tsx](../../services/frontend/src/features/identity/account/username.tsx) — Permite definir, editar ou remover o identificador opcional da conta autenticada.
 - [password.tsx](../../services/frontend/src/features/identity/account/password.tsx) — Envia a alteração de senha e volta ao login após a revogação das sessões.
 
 **[features/identity/password/](../../services/frontend/src/features/identity/password/)**

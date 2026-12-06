@@ -37,8 +37,13 @@ pub(in crate::features::student) async fn login(
 
     policy::limit(&db, &parts.headers, "login", &address).await?;
 
-    let user = db.one("SELECT id,email,role,password_hash,email_verified,disabled FROM student_users WHERE email=?",
-        &[json!(address)]).await?;
+    let user = db
+        .one(
+            "SELECT id,email,username,role,password_hash,email_verified,disabled
+             FROM student_users WHERE email=?",
+            &[json!(address)],
+        )
+        .await?;
     let Some(user) = user else {
         let _ = argon2::Argon2::default().hash_password_into(
             guess.as_bytes(),

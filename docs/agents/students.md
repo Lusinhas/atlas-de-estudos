@@ -9,6 +9,9 @@ O cadastro de estudante tem identidade e sessão próprias. O navegador usa uma 
   - [mod.rs](../../services/backend/src/features/student/policy/mod.rs) — Lê a política e aplica limites por ação e endereço de rede, com contador adicional por conta quando a operação recebe um e-mail.
   - [access.rs](../../services/backend/src/features/student/policy/access.rs) — Exige sessão completa para o acervo protegido e impede que caches compartilhem respostas privadas.
   - [fields.rs](../../services/backend/src/features/student/policy/fields.rs) — Valida a forma do endereço de e-mail e a normaliza para cadastro e autenticação.
+- **profile/**
+  - [mod.rs](../../services/backend/src/features/student/profile/mod.rs) — Grava o nome da própria conta e revalida a sessão no momento da alteração.
+  - [username.rs](../../services/backend/src/features/student/profile/username.rs) — Valida o formato do nome e distingue a remoção explícita de um campo ausente.
 - **session/**
   - [mod.rs](../../services/backend/src/features/student/session/mod.rs) — Expõe as operações de identificação, emissão e promoção de sessões aos módulos que delas precisam.
   - [cookies.rs](../../services/backend/src/features/student/session/cookies.rs) — Lê o identificador opaco da sessão e escreve o cookie com proteção de transporte e de acesso pelo navegador.
@@ -19,6 +22,8 @@ O cadastro de estudante tem identidade e sessão próprias. O navegador usa uma 
   - [credentials.rs](../../services/backend/src/features/student/signin/credentials.rs) — Valida origem, limita tentativas e verifica credenciais no login. Ao sair, revoga a sessão e expira o cookie.
   - [password.rs](../../services/backend/src/features/student/signin/password.rs) — Confere a senha atual e a sessão, grava o novo hash Argon2 e revoga todas as sessões do estudante no mesmo lote D1.
   - [status.rs](../../services/backend/src/features/student/signin/status.rs) — Combina a política pública com o estado e os métodos disponíveis para a própria sessão.
+
+`GET /api/student/session` inclui `username` na sessão completa. O valor é uma string ou `null`. A sessão anônima e a credencial pendente omitem o campo. `PATCH /api/student/profile` recebe apenas `username`, exige a sessão completa da própria conta e a origem do site e devolve o valor gravado. Envie `null` para remover. Nomes inválidos recebem `400 INVALID_USERNAME` e uma colisão recebe `409 USERNAME_TAKEN`.
 
 Trate mudanças de identidade como alterações de segurança. Confira o acesso direto à API, o HTML inicial, mídias, respostas condicionais, o estado do navegador e a autorização depois de remover ou desativar uma conta. Dados de estudante, senhas, códigos, cookies, desafios e links de confirmação nunca devem entrar em mensagens de erro ou na especificação pública.
 

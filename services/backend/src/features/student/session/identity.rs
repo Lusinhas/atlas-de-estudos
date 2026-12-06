@@ -7,10 +7,16 @@ use crate::{
     transport::response::{Failure, Result},
 };
 
+pub(in crate::features::student) const ACTIVE: &str = "FROM student_sessions s
+     JOIN student_users u ON u.id=s.student_id JOIN student_settings p ON p.id=1
+     WHERE s.token_hash=?1 AND s.expires_at>unixepoch() AND u.disabled=0
+       AND (p.email_verification_required=0 OR u.email_verified=1)";
+
 pub(crate) struct Identity {
     pub id: String,
     pub token_hash: String,
     pub email: String,
+    pub(in crate::features::student) username: Option<String>,
     pub level: String,
     pub role: String,
     pub(super) remember: bool,
@@ -26,12 +32,11 @@ pub(in crate::features::student) async fn lookup(
     };
     let row = db
         .one(
-            "SELECT u.id,u.email,u.role,s.level,s.remember_me,
-            strftime('%Y-%m-%dT%H:%M:%fZ',s.expires_at,'unixepoch') AS expires
-        FROM student_sessions s
-        JOIN student_users u ON u.id=s.student_id CROSS JOIN student_settings p
-        WHERE s.token_hash=? AND s.expires_at>unixepoch() AND u.disabled=0
-          AND p.id=1 AND (p.email_verification_required=0 OR u.email_verified=1)",
+            &format!(
+                "SELECT u.id,u.email,u.username,u.role,s.level,s.remember_me,
+                 strftime('%Y-%m-%dT%H:%M:%fZ',s.expires_at,'unixepoch') AS expires
+                 {ACTIVE}"
+            ),
             &[json!(token_hash)],
         )
         .await?;
@@ -39,6 +44,7 @@ pub(in crate::features::student) async fn lookup(
     Ok(row.map(|data| Identity {
         id: data["id"].as_str().unwrap_or_default().to_owned(),
         email: data["email"].as_str().unwrap_or_default().to_owned(),
+        username: data["username"].as_str().map(str::to_owned),
         level: data["level"].as_str().unwrap_or_default().to_owned(),
         remember: data["remember_me"] == 1,
         role: data["role"].as_str().unwrap_or("student").to_owned(),

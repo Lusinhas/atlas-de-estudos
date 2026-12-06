@@ -414,6 +414,10 @@ A suíte reúne testes de navegador, verificações da infraestrutura e compara�
     - **results/**
       - [lists.spec.ts](../../tests/suites/features/results/lists.spec.ts) — Verifica entrada e saída de itens, resultados vazios e movimento reduzido em Provas, Questões e Redações.
       - [book.spec.ts](../../tests/suites/features/results/book.spec.ts) — Percorre as duas páginas de um caderno, confere o foco e conserva seu contexto ao abrir questões.
+    - **profile/**
+
+      - [username.spec.ts](../../tests/suites/features/profile/username.spec.ts) — Salva e remove o nome de usuário pelo perfil e confirma a persistência após recarregar.
+
     - **recovery/**
       - [email.spec.ts](../../tests/suites/features/recovery/email.spec.ts) — Redefine a senha por e-mail, valida a leitura dos fatores e as proteções do cookie persistente por HTTPS e encerra a sessão.
       - [factors.spec.ts](../../tests/suites/features/recovery/factors.spec.ts) — Redefine a senha com TOTP e passkey reais e confere a preservação da senha, da sessão e do link quando falta a comprovação.
