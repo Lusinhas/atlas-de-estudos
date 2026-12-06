@@ -259,7 +259,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/study/examples/index.ts) — Reúne o cabeçalho e o conteúdo dos cartões de exemplo e o painel com a solução.
 - [card.css](../../services/frontend/src/styles/study/examples/card.css) — Formata o enunciado, as citações, o acesso à questão e as notas de apoio de um exemplo resolvido.
 - [header.css](../../services/frontend/src/styles/study/examples/header.css) — Alinha título, ícone e ação no cabeçalho dos exemplos, com quebra de linha no celular.
-- [solution.css](../../services/frontend/src/styles/study/examples/solution.css) — Distingue os rótulos da solução aberta e fechada e separa a explicação do enunciado.
+- [solution.css](../../services/frontend/src/styles/study/examples/solution.css) — Distingue os rótulos da solução aberta e fechada e alinha a numeração às fórmulas e à explicação.
 - [worked.css](../../services/frontend/src/styles/study/examples/worked.css) — Formata o exemplo guiado, os passos de resolução e as etapas selecionáveis do laboratório da aula.
 
 ### [study/exercises/](../../services/frontend/src/styles/study/exercises/)

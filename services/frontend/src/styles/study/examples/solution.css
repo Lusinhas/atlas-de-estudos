@@ -67,7 +67,12 @@
   border-block-start: 1px solid #d4e0ed;
   padding: 16px var(--example-inset) 20px;
 }
+.st-formula-example .st-reasoning {
+  margin-block-start: 0.75rem;
+  padding: 0.9rem 0 0;
+}
 .st-steps {
+  --step-inset: 2.3em;
   display: grid;
   gap: 0.68em;
   counter-reset: step;
@@ -78,7 +83,7 @@
 .st-steps li {
   display: block;
   position: relative;
-  padding-inline-start: 2.3em;
+  padding-inline-start: var(--step-inset);
   counter-increment: step;
   line-height: 1.6;
 }
@@ -99,6 +104,18 @@
 }
 .st-reasoning .katex {
   white-space: nowrap;
+}
+.st-steps li:has(> .katex-display:only-child) {
+  display: grid;
+  grid-template-columns: var(--step-inset) minmax(0, 1fr);
+  align-items: center;
+  padding-inline-start: 0;
+}
+.st-steps li:has(> .katex-display:only-child)::before {
+  position: static;
+}
+.st-steps li > .katex-display:only-child {
+  margin-block: 0;
 }
 .st-answer {
   padding: 0.9em 1em;
