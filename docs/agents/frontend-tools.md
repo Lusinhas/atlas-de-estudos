@@ -60,6 +60,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [index.ts](../../services/frontend/scripts/assets/typeface/index.ts) — Produz Atlas Incisa a partir da matriz Bricolage Grotesque, aplicando os ajustes de contorno, métrica e nome e codificando o WOFF2.
 - [names.ts](../../services/frontend/scripts/assets/typeface/names.ts) — Reescreve os registros de identificação da tabela de nomes OpenType para a família Atlas Incisa.
 - [outlines.ts](../../services/frontend/scripts/assets/typeface/outlines.ts) — Ajusta pontos específicos dos contornos de letras como A, E, F e T usados na tipografia dos títulos.
+- [weights.ts](../../services/frontend/scripts/assets/typeface/weights.ts) — Define os pontos de apoio que interpolam a barra do T entre os pesos leve e pesado de Atlas Incisa.
 
 ### [scripts/bundle/](../../services/frontend/scripts/bundle/)
 

@@ -3,6 +3,7 @@ import { Font, woff2 } from "fonteditor-core";
 import subsetFont from "subset-font";
 import { familyNames } from "./names";
 import { cutLetters } from "./outlines";
+import { interpolateCrossbar } from "./weights";
 
 const axes = {
   targetFormat: "sfnt" as const,
@@ -40,6 +41,10 @@ export async function incisa(source: Uint8Array) {
   }
 
   required(tables, "hmtx").writeInt16BE(17, 4 * colon + 2);
+  interpolateCrossbar(
+    required(tables, "gvar"),
+    glyphs.findIndex((glyph) => glyph.name === "T"),
+  );
   tables.set("name", familyNames(required(tables, "name")));
 
   await woff2.init();
