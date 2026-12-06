@@ -12,19 +12,14 @@
   gap: 18px;
   margin: 14px 0;
 }
-.st-fraction > span {
+.st-fraction > dt {
   font:
     24px Georgia,
     serif;
   text-align: center;
   min-width: 22px;
 }
-.st-fraction hr {
-  margin: 0;
-  border: 0;
-  border-top: 1px solid;
-}
-.st-fraction > div {
+.st-fraction > dd {
   height: 32px;
   display: flex;
   flex: 1;
@@ -63,16 +58,6 @@
     display: none;
   }
 }
-.st-guided .st-actions button {
-  background: #edf3ff;
-  border: 1px solid #b5c7de;
-  padding: 8px 12px;
-  border-radius: 7px;
-}
-.st-guided button[aria-pressed="true"] {
-  background: #284986;
-  color: white;
-}
 .st-fractions {
   --strip-inset: 20.8px;
   padding: 0;
@@ -80,26 +65,36 @@
   margin: 1.1em 0 0.4em;
 }
 .st-fractions figcaption {
+  color: #214067;
   padding: 16px var(--strip-inset) 0;
   font:
-    680 1em / 1.3 Inter,
+    700 1em / 1.3 Inter,
     sans-serif;
 }
 .st-strips {
+  margin: 0;
   display: grid;
   gap: 7.2px;
   padding: 12.8px var(--strip-inset);
 }
-.st-fraction {
+.st-strips > .st-fraction {
+  padding: 0;
+  border: 0;
   gap: 18.4px;
   margin: 0;
   min-height: 62.47px;
 }
-.st-fraction > span {
-  font-size: 1.12em;
+.st-strips .st-fraction > dt {
+  padding: 0.4em 0.12em;
+  color: #214e80;
+  font:
+    420 1.12em Inter,
+    sans-serif;
   min-width: 22.22px;
 }
-.st-fraction > div {
+.st-strips .st-fraction > dd {
+  margin: 0;
+  padding: 0;
   height: 30.08px;
 }
 .st-fraction i[data-filled="true"] {
@@ -108,7 +103,7 @@
 .st-paper .st-fractions .st-caption {
   padding: 11.52px 0 14.4px;
   margin: 0 var(--strip-inset);
-  border-top: 1px solid #d5e0ee;
+  border-top: 1px solid #cedbea;
   font:
     500 0.94em / 1.72 Inter,
     sans-serif;
@@ -118,7 +113,7 @@
   .st-fractions {
     --strip-inset: 16px;
   }
-  .st-fraction {
+  .st-strips > .st-fraction {
     gap: 12.8px;
   }
 }

@@ -13,25 +13,27 @@ export function Sources({ data }: { data: Reading }) {
 
   return (
     works.size > 0 && (
-      <Panel title="Fontes da aula" icon="book" id={sourceAnchor(data)}>
-        <ul className="st-bibliography">
-          {Array.from(works, ([key, work]) => (
-            <li key={key}>
-              {work.href ? (
-                <a href={work.href} target="_blank" rel="noreferrer">
-                  {work.title} <span aria-hidden="true">↗</span>
-                </a>
-              ) : (
-                <strong>{work.title}</strong>
-              )}
-              {work.author && <small>{work.author}</small>}
-              {[...work.notes].map((note) => (
-                <p key={note}>{note}</p>
-              ))}
-            </li>
-          ))}
-        </ul>
-      </Panel>
+      <div className="st-reading-break">
+        <Panel title="Fontes da aula" icon="lesson" id={sourceAnchor(data)}>
+          <ul className="st-bibliography">
+            {Array.from(works, ([key, work]) => (
+              <li key={key}>
+                {work.href ? (
+                  <a href={work.href} target="_blank" rel="noreferrer">
+                    {work.title} <span aria-hidden="true">↗</span>
+                  </a>
+                ) : (
+                  <strong>{work.title}</strong>
+                )}
+                {work.author && <small>{work.author}</small>}
+                {[...work.notes].map((note) => (
+                  <p key={note}>{note}</p>
+                ))}
+              </li>
+            ))}
+          </ul>
+        </Panel>
+      </div>
     )
   );
 }

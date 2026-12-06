@@ -5,12 +5,19 @@
   border: 1px solid #afc3df;
   border-radius: 12px;
   gap: 13.6px;
-  padding: 26.4px;
+  padding: clamp(16px, 2.1vw, 26.4px);
 }
 .st-quick > .st-book {
   flex: none;
+  color: #31579b;
+  background: #e8f0ff;
+  border: 0;
+  border-radius: 9px;
   width: 39.6px;
   height: 39.6px;
+}
+.st-quick svg {
+  stroke-width: 1.65;
 }
 .st-quick h2 {
   letter-spacing: normal;
@@ -32,12 +39,19 @@
 .st-study .st-quick .st-btn {
   min-height: 43px;
   border-width: 2px;
+  border-radius: 11px;
   padding: 9.92px 17.6px;
   font:
     760 16px / 1.2 Inter,
     sans-serif;
-  border-color: #263a76;
-  box-shadow: 0 3px 0 #1c2c66;
+  border-color: #192d76;
+  box-shadow: 0 4px #192d76;
+}
+.st-quick .st-btn.st-primary {
+  background: #2648cc;
+}
+.st-quick .st-btn:not(.st-primary) {
+  color: #233d91;
 }
 .st-milestones {
   display: flex;
@@ -56,9 +70,8 @@
     sans-serif;
   color: #365580;
 }
-@media (max-width: 720px) {
+@media (max-width: 390px) {
   .st-paper.st-quick {
-    padding: 16px;
     gap: 9.6px;
   }
 }

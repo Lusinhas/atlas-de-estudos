@@ -1,6 +1,7 @@
 import { expect, test } from "bun:test";
 import { partition } from "~/features/reading/content/chapters";
 import type { Block } from "~/features/reading/publication";
+import { readingPages } from "~/features/reading/sections/pages";
 
 test("separa leitura, exercícios e exemplos sem mostrar o comentário na teoria", () => {
   const blocks: Block[] = [
@@ -100,4 +101,171 @@ test("mostra o guia uma vez e preserva fórmulas de outros trechos da teoria", a
   expect(readingBlocks(content, material)).toEqual(content.slice(3));
   expect(readingBlocks(content, undefined)).toBe(content);
   expect(readingBlocks(content, { ...material, equations: ["x=y"] })).toBe(content);
+});
+
+test("mantém exemplos na aba correta e ordena as leituras após o método", () => {
+  const heading = (level: number, text: string) => ({ type: "heading", level, text });
+  const text = (value: string, role = "body") => ({
+    type: "paragraph",
+    role,
+    text: value,
+  });
+  const { theory, examples } = partition([
+    heading(2, "Cronologia"),
+    text("Identifique as datas."),
+    heading(2, "Escala"),
+    text("Considere os intervalos."),
+    heading(3, "Como escolher o método"),
+    heading(4, "Compare"),
+    text("Compare as durações."),
+    heading(3, "Séculos"),
+    text("Considere cem anos."),
+    { type: "callout", title: "Exemplo", text: "O século XIV." },
+    heading(2, "Qual registro é mais antigo?"),
+    text("Leia os dois registros.", "lead"),
+    heading(3, "Períodos"),
+    text("Localize o início."),
+  ]);
+
+  const { main, additional } = readingPages(theory);
+  expect(main.map((page) => page.kind)).toEqual([
+    "topics",
+    "theory",
+    "method",
+    "theory",
+  ]);
+  expect(additional.map((page) => page.kind)).toEqual(["preface", "theory"]);
+  expect(examples.map((example) => example.title)).toEqual(["Séculos"]);
+  expect(theory.flatMap((chapter) => chapter.blocks)).not.toContainEqual(
+    examples[0].blocks[0],
+  );
+});
+
+test("reúne os tópicos do roteiro e apresenta o conceito duplicado uma vez", () => {
+  const chapters = [
+    {
+      id: "abertura",
+      title: "Célula",
+      blocks: [{ type: "paragraph", text: "Uma unidade viva." }],
+    },
+    {
+      id: "atividade",
+      title: "O braço",
+      level: 2,
+      blocks: [{ type: "paragraph", role: "lead", text: "Levante um livro." }],
+    },
+    {
+      id: "fronteira",
+      title: "A membrana",
+      level: 3,
+      blocks: [{ type: "paragraph", text: "Separa dois meios." }],
+    },
+  ];
+  const concept = {
+    title: "Estudo da célula",
+    definition: "Estrutura e função.",
+    sections: [
+      { title: "A membrana", text: "Separa dois meios." },
+      { title: "A membrana", text: "Outro conceito com o mesmo título." },
+    ],
+  };
+
+  const { main, additional, rows } = readingPages(chapters, concept);
+  expect(main.map(({ kind }) => kind)).toEqual(["topics", "preface", "theory"]);
+  expect(additional).toEqual([]);
+  expect(rows).toEqual([concept.sections[1]]);
+});
+
+test("abre a questão de aplicação no fim dos exercícios e no sumário", async () => {
+  const { createElement } = await import("react");
+  const { renderToStaticMarkup } = await import("react-dom/server");
+  const { Page } = await import("~/features/study/screen");
+  const url = "https://atlas.test/aulas/biologia/celulas";
+  const data = {
+    lesson: {
+      id: "celulas",
+      slug: "biologia--celulas",
+      urlSlug: "celulas",
+      title: "Células",
+      course: { slug: "biologia", title: "Biologia" },
+      content: [],
+    },
+    study: {
+      application: {
+        questionId: "membrana",
+        title: "Identifique a membrana",
+        board: "Banca",
+        year: 2024,
+        number: 1,
+      },
+    },
+  };
+
+  const exercises = renderToStaticMarkup(
+    createElement(Page, { url: `${url}?modo=exercicios`, data }),
+  );
+  const theory = renderToStaticMarkup(createElement(Page, { url, data }));
+  expect(exercises).toContain('href="#questoes-da-unidade"');
+  expect(exercises).toContain('href="/questoes/membrana"');
+  expect(exercises).toContain("Banca · 2024 · Questão 1");
+  expect(theory).not.toContain('href="/questoes/membrana"');
+});
+
+test("o estudo guiado preserva a definição, os exemplos e as perguntas de cada atividade", async () => {
+  const { examplePages } = await import("~/features/reading/examples/choices");
+  const blocks: Block[] = [
+    { type: "heading", text: "Primeiro olhar", level: 3, id: "inicio" },
+    { type: "paragraph", text: "Observe o percurso." },
+    { type: "heading", text: "Distância", level: 4, id: "distancia" },
+    { type: "paragraph", text: "Comprimento do percurso." },
+    { type: "paragraph", role: "question", text: "Qual distância foi percorrida?" },
+    { type: "callout", title: "Resposta", text: "Oito metros." },
+    { type: "heading", text: "Resolução comentada", level: 3 },
+    { type: "list", ordered: true, items: ["Leia a régua."] },
+    { type: "paragraph", role: "question", text: "Onde fica a metade?" },
+    {
+      type: "paragraph",
+      role: "question",
+      text: "Uma régua mede a sala. Qual é a unidade?",
+    },
+    { type: "paragraph", text: "No ponto médio." },
+  ];
+
+  const { examples, exercises } = partition(blocks);
+  const result = examplePages(examples);
+  expect(result.opening?.scene.id).toBe("inicio");
+  expect(result.opening?.definition?.blocks).toEqual([blocks[3]]);
+  expect(result.chapters).toHaveLength(1);
+  expect(result.chapters[0].blocks.map((b) => b.text ?? b.type)).toEqual([
+    "Uma régua mede a sala.",
+    "Qual é a unidade?",
+    "list",
+  ]);
+  expect(exercises.map((c) => c.blocks)).toEqual([
+    [blocks[4], blocks[5]],
+    [blocks[8], blocks[10]],
+  ]);
+});
+
+test("posiciona a aplicação da fórmula na atividade de origem e preserva acréscimos editoriais", async () => {
+  const { workedPages } = await import("~/features/reading/examples/choices");
+  const example = { prompt: "Qual é a parte?", steps: ["5+5=10"], answer: "Dez." };
+  const task = {
+    id: "atividade",
+    title: "Exemplo",
+    blocks: [
+      { type: "list", items: example.steps },
+      { type: "callout", text: example.answer },
+    ],
+  };
+  const previous = { id: "leitura", title: "Leitura", blocks: [] };
+  const guide = { idea: "Somar", equations: [], symbols: [], example };
+  const projected = workedPages([previous, task], guide);
+  expect(projected.map((part) => part.id)).toEqual(["leitura", "exemplo-formulas"]);
+
+  expect(projected[1].sourceAnchor).toBe("atividade");
+
+  const extra = { type: "paragraph", text: "Observe outra possibilidade." };
+  const revised = workedPages([{ ...task, blocks: [...task.blocks, extra] }], guide);
+  expect(revised[1].chapter?.blocks).toEqual([extra]);
 });

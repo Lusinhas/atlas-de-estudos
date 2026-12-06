@@ -1,8 +1,14 @@
 import { Shuffle } from "lucide-react";
 import { useState } from "react";
-import { availableExamples, ExampleCard } from "~/features/reading/examples";
+import {
+  availableExamples,
+  ExampleCard,
+  examplePages,
+  Opening,
+  WorkedChapter,
+  workedPages,
+} from "~/features/reading/examples";
 import type { Reading } from "~/features/reading/publication";
-import { RichText } from "~/ui/content";
 import { Icon } from "~/ui/elements";
 import { partition } from "./chapters";
 import { Guided } from "./models";
@@ -33,7 +39,7 @@ export function Examples({ data }: Props) {
     setOrder(nextCycle ? [chosen] : [...seen, chosen]);
   }
 
-  const chapters = partition(lesson.content ?? []).examples;
+  const { opening, chapters } = examplePages(partition(lesson.content ?? []).examples);
 
   return (
     <>
@@ -50,24 +56,27 @@ export function Examples({ data }: Props) {
               </button>
             )}
           </header>
-          <ExampleCard key={index} example={choices[index]} />
+          <ExampleCard
+            key={index}
+            example={choices[index]}
+            changed={order.length > 0}
+          />
         </section>
       )}
+      {opening && <Opening {...opening} />}
       {study.guided && <Guided model={study.guided} />}
-      {study.formulaGuide?.example && (
-        <section id="exemplo-formula" className="st-example st-box">
-          <header>
-            <h2>Aplicando a fórmula</h2>
-          </header>
-          <ExampleCard example={study.formulaGuide.example} />
-        </section>
+      {workedPages(chapters, study.formulaGuide).map((entry) =>
+        entry.formula ? (
+          <section key={entry.id} id={entry.id} className="st-example st-box">
+            <header id="exemplo-formula">
+              <h2 id={entry.sourceAnchor}>{entry.title}</h2>
+            </header>
+            <ExampleCard example={entry.formula} formula />
+          </section>
+        ) : (
+          entry.chapter && <WorkedChapter key={entry.id} chapter={entry.chapter} />
+        ),
       )}
-      {chapters.map((c) => (
-        <section id={c.id} key={c.id} className="st-paper">
-          <h2>{c.title}</h2>
-          <RichText value={c.blocks} />
-        </section>
-      ))}
     </>
   );
 }

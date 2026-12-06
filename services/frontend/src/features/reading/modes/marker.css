@@ -21,12 +21,28 @@
 .st-mode-paint > span {
   color: white;
 }
+@container reader-column (max-width: 528px) {
+  .st-modes {
+    --mode-surface: #eaf1fc;
+  }
+}
+.st-modes a:not([aria-current]),
 .st-modes[style] a[aria-current] {
-  background: transparent;
+  background-color: var(--mode-surface, transparent);
+}
+.st-modes[style] a[aria-current] {
   box-shadow: none;
   color: #304a71;
 }
+.st-modes[style] a:hover {
+  background-color: #e5effd;
+}
 @media (prefers-reduced-motion: no-preference) {
+  .st-modes a {
+    transition:
+      background-color 180ms,
+      color 160ms;
+  }
   .st-mode-paint {
     transition: clip-path 245ms cubic-bezier(0.24, 0.72, 0.26, 1);
   }

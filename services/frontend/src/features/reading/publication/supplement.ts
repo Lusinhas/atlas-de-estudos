@@ -14,6 +14,7 @@ export interface Example {
   method?: string;
   answer: string;
   steps: string[];
+  notes?: string[];
   questionId?: string;
   sourceUrl?: string;
 }
@@ -57,10 +58,18 @@ export interface Study {
   };
   concept?: {
     title: string;
+    outline?: string;
     definition: string;
     sections: { title: string; text: string }[];
   };
-  application?: { questionId: string; title: string; board: string };
+  application?: {
+    questionId: string;
+    title: string;
+    board?: string;
+    year?: number;
+    phase?: string;
+    number?: number;
+  };
 }
 
 export interface Reading {

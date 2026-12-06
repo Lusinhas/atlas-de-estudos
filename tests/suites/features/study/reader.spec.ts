@@ -56,6 +56,10 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
   await trigger.focus();
   await page.keyboard.press("Enter");
   await expect(contents).toBeVisible();
+  await expect(contents.getByText("01", { exact: true })).toHaveCSS(
+    "font-variant-numeric",
+    "tabular-nums",
+  );
   await page.keyboard.press("Escape");
   await expect(contents).not.toBeVisible();
   await expect(trigger).toBeFocused();

@@ -1,9 +1,14 @@
 import { useEffect, useId, useMemo, useRef } from "react";
 import { prompts } from "~/features/reading/actions/prompts";
 import { partition } from "~/features/reading/content/chapters";
-import { availableExamples } from "~/features/reading/examples";
+import {
+  availableExamples,
+  examplePages,
+  workedPages,
+} from "~/features/reading/examples";
 import { sourceAnchor } from "~/features/reading/materials";
 import type { Reading } from "~/features/reading/publication";
+import { readingPages } from "~/features/reading/sections";
 import { Icon } from "~/ui/elements";
 import type { Mode } from "./tabs";
 
@@ -23,6 +28,9 @@ function entries(
     return [
       { id: "verificacao", title: "Verificação da aula" },
       ...prompts(lesson).map((task) => ({ id: task.anchor, title: task.title })),
+      ...(study.application
+        ? [{ id: "questoes-da-unidade", title: "Aplique na prova" }]
+        : []),
       ...end,
     ];
   }
@@ -34,18 +42,30 @@ function entries(
       links.push({ id: "exemplo", title: "Exemplo adaptado de vestibular" });
     }
 
-    if (study.guided) {
+    const { opening, chapters } = examplePages(examples);
+    if (opening) {
       links.push({ id: "exemplo-guiado", title: "Outro exemplo guiado" });
     }
 
-    if (study.formulaGuide?.example) {
-      links.push({ id: "exemplo-formula", title: "Aplicando a fórmula" });
+    if (study.guided) {
+      links.push({ id: "estudo-guiado", title: study.guided.title });
     }
 
-    return [...links, ...examples, ...end];
+    return [
+      ...links,
+      ...workedPages(chapters, study.formulaGuide).map(({ id, title, chapter }) => ({
+        id,
+        title,
+        level: chapter?.level,
+      })),
+      ...end,
+    ];
   }
 
-  const links = theory.map(({ id, title, level }) => ({ id, title, level }));
+  const { main, additional } = readingPages(theory, study.concept);
+  const links = main.flatMap((page) =>
+    page.chapters.map(({ id, title, level }) => ({ id, title, level })),
+  );
 
   if (study.fractionModel && theory.length) {
     links.splice(1, 0, {
@@ -65,6 +85,10 @@ function entries(
 
   if (study.concept) {
     links.push({ id: "materia-em-detalhe", title: "O assunto em detalhes", level: 2 });
+  }
+
+  for (const page of additional) {
+    links.push(...page.chapters.map(({ id, title, level }) => ({ id, title, level })));
   }
 
   if (study.unit?.terms?.length) {
@@ -94,7 +118,7 @@ export function Contents({ data, mode }: { data: Reading; mode: Mode }) {
       const width = Math.min(384, innerWidth - 48);
       const height = Math.min(432, innerHeight * 0.56);
       const column = button.closest(".st-reading");
-      const narrow = (column?.clientWidth ?? innerWidth) <= 664;
+      const narrow = (column?.clientWidth ?? innerWidth) <= 768;
       const left = narrow ? bounds.left : bounds.right - width;
       const top = bounds.bottom + 6.4;
       const alternate = bounds.top - height - 6.4;
@@ -132,7 +156,7 @@ export function Contents({ data, mode }: { data: Reading; mode: Mode }) {
         ref={trigger}
         popoverTarget={id}
       >
-        <Icon name="exam" size={14} />
+        <Icon name="exam" size={16} />
         Sumário
       </button>
       <nav

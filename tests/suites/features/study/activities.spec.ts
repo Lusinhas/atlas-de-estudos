@@ -27,7 +27,8 @@ test("a linha de aula preserva duração, título completo e progresso", async (
       await expect(time).toHaveText("18 min de leitura");
       await expect(time).toHaveAttribute("datetime", "PT18M");
 
-      const number = await row.locator("b").first().boundingBox();
+      const marker = row.locator("b").first();
+      const number = await marker.boundingBox();
       const duration = await time.boundingBox();
       const box = await name.boundingBox();
       if (!number || !duration || !box) {
@@ -43,8 +44,11 @@ test("a linha de aula preserva duração, título completo e progresso", async (
         .toBe(page.viewportSize()?.width);
 
       if (title === example) {
+        await expect(marker).toHaveCSS("color", "rgb(57, 88, 121)");
         await row.getByRole("button", { name: /^Concluir:/ }).click();
       }
+
+      await expect(marker).toHaveCSS("color", "rgb(35, 93, 81)");
       await expect(row.getByRole("button", { name: /^Reabrir:/ })).toHaveAttribute(
         "aria-pressed",
         "true",

@@ -2,6 +2,7 @@ import { Save } from "lucide-react";
 import { useEffect, useState } from "react";
 import { getNote, saveNote } from "~/features/notebook/local";
 import { Panel } from "~/features/reading/materials";
+import { Icon } from "~/ui/elements";
 
 interface Props {
   id: string;
@@ -65,6 +66,7 @@ export function Notes({ id, title, url, exercise }: Props) {
                 : "Anotação sobre a aula"}
           </span>
           <textarea
+            rows={exercise ? undefined : 5}
             value={draft ?? ""}
             readOnly={draft === null || busy}
             onChange={(e) => {
@@ -84,8 +86,14 @@ export function Notes({ id, title, url, exercise }: Props) {
           disabled={!draft?.trim() || busy}
           onClick={save}
         >
-          <Save size={16} aria-hidden="true" />
-          {busy ? "Salvando…" : exercise ? "Salvar resposta" : "Salvar anotação"}
+          {exercise ? (
+            <Save size={16} aria-hidden="true" />
+          ) : (
+            <Icon name="save" size={17} />
+          )}
+          <span>
+            {busy ? "Salvando…" : exercise ? "Salvar resposta" : "Salvar anotação"}
+          </span>
         </button>
         <span role="status">{message}</span>
       </fieldset>
@@ -95,7 +103,7 @@ export function Notes({ id, title, url, exercise }: Props) {
   return exercise ? (
     form
   ) : (
-    <Panel title="Minhas anotações" icon="edit">
+    <Panel title="Minhas anotações" icon="annotation">
       {form}
     </Panel>
   );

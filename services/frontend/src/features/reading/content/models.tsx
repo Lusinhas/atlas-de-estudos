@@ -1,7 +1,8 @@
 import { useState } from "react";
 import type { Study } from "~/features/reading/publication";
-import { RichText } from "~/ui/content";
+import { keyed } from "~/ui/common/keys";
 import { Prose } from "~/ui/content/prose";
+import { Icon } from "~/ui/elements";
 
 export function Fractions({ model }: { model: NonNullable<Study["fractionModel"]> }) {
   const rows = model.equivalent ? [model, model.equivalent] : [model];
@@ -14,20 +15,22 @@ export function Fractions({ model }: { model: NonNullable<Study["fractionModel"]
       <figcaption>
         {equivalent ? "Frações equivalentes" : "Representação da fração"}
       </figcaption>
-      <div className="st-strips">
+      <dl className="st-strips">
         {rows.map((row, index) => (
           <div className="st-fraction" key={index === 0 ? "base" : "equivalent"}>
-            <span role="img" aria-label={`${row.selected} sobre ${row.total}`}>
-              <Prose compact text={`\\(\\frac{${row.selected}}{${row.total}}\\)`} />
-            </span>
-            <div role="img" aria-label={row.caption}>
+            <dt>
+              <span role="img" aria-label={`${row.selected} sobre ${row.total}`}>
+                <Prose compact text={`\\(\\dfrac{${row.selected}}{${row.total}}\\)`} />
+              </span>
+            </dt>
+            <dd role="img" aria-label={row.caption}>
               {Array.from({ length: row.total }, (_, j) => j + 1).map((part) => (
                 <i key={part} data-filled={part <= row.selected} />
               ))}
-            </div>
+            </dd>
           </div>
         ))}
-      </div>
+      </dl>
       <p className="st-caption">
         {equivalent && model.total === 4 && model.equivalent?.total === 8 ? (
           <>
@@ -42,37 +45,63 @@ export function Fractions({ model }: { model: NonNullable<Study["fractionModel"]
 }
 
 export function Guided({ model }: { model: NonNullable<Study["guided"]> }) {
-  const [index, select] = useState(0);
+  const [selection, select] = useState<number | null>(null);
+  const index = selection ?? 0;
   const step = model.steps[index];
 
   return (
-    <section id="exemplo-guiado" className="st-paper st-guided">
-      <h2>Outro exemplo guiado</h2>
-      <h3>{model.title}</h3>
-      <RichText value={model.definition} />
-      <p>{model.invite}</p>
-      <div className="st-actions">
-        {model.steps.map((s, i) => (
-          <button
-            type="button"
-            key={s.label}
-            aria-pressed={i === index}
-            onClick={() => select(i)}
+    <section id="estudo-guiado" className="st-worked st-box">
+      <header>
+        <h2>
+          <Icon name="lesson" size={30} />
+          {model.title}
+        </h2>
+      </header>
+      <p className="st-lab-definition">
+        <Prose compact text={model.definition} />
+      </p>
+      <p className="st-lab-invite">{model.invite}</p>
+      <div className="st-lab">
+        <fieldset className="st-lab-choices" aria-label={model.title}>
+          {model.steps.map((s, i) => (
+            <button
+              type="button"
+              key={s.label}
+              aria-pressed={i === index}
+              onClick={() => i !== index && select(i)}
+            >
+              {s.label}
+            </button>
+          ))}
+        </fieldset>
+        {step && (
+          <div
+            className={selection === null ? undefined : "st-change"}
+            key={index}
+            aria-live="polite"
           >
-            {s.label}
-          </button>
-        ))}
+            <h3>{step.label}</h3>
+            <dl>
+              {keyed(step.rows).map(({ key, value: [term, description] }) => (
+                <div key={key}>
+                  <dt>
+                    <Prose compact text={term} />
+                  </dt>
+                  <dd>
+                    <Prose compact text={description} />
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <div className="st-lab-interpretation">
+              <h4>Interpretação</h4>
+              <p>
+                <Prose compact text={step.explanation} />
+              </p>
+            </div>
+          </div>
+        )}
       </div>
-      {step && (
-        <div className="st-change" key={index} aria-live="polite">
-          <RichText
-            value={[
-              { type: "table", headers: ["Dados", "Interpretação"], rows: step.rows },
-            ]}
-          />
-          <RichText value={step.explanation} />
-        </div>
-      )}
     </section>
   );
 }

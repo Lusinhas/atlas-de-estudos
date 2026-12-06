@@ -1,1 +1,2 @@
-export { Method } from "./method";
+export { readingPages } from "./pages";
+export { ProsePage } from "./prose";

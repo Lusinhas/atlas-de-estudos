@@ -259,12 +259,14 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [card.css](../../services/frontend/src/styles/study/examples/card.css) — Formata o enunciado, as citações, o acesso à questão e as notas de apoio de um exemplo resolvido.
 - [header.css](../../services/frontend/src/styles/study/examples/header.css) — Alinha título, ícone e ação no cabeçalho dos exemplos, com quebra de linha no celular.
 - [solution.css](../../services/frontend/src/styles/study/examples/solution.css) — Distingue os rótulos da solução aberta e fechada e separa a explicação do enunciado.
+- [worked.css](../../services/frontend/src/styles/study/examples/worked.css) — Formata o exemplo guiado, os passos de resolução e as etapas selecionáveis do laboratório da aula.
 
 ### [study/exercises/](../../services/frontend/src/styles/study/exercises/)
 
 - [index.ts](../../services/frontend/src/styles/study/exercises/index.ts) — Carrega o enunciado de exercício, as anotações e a apresentação do retorno após a atividade.
 - [feedback.css](../../services/frontend/src/styles/study/exercises/feedback.css) — Indica a abertura do retorno do exercício e alterna o rótulo e a direção da seta.
 - [notes.css](../../services/frontend/src/styles/study/exercises/notes.css) — Organiza o campo de anotação do exercício, o botão de salvar e o estado desativado.
+- [application.css](../../services/frontend/src/styles/study/exercises/application.css) — Apresenta a questão de vestibular associada ao fim dos exercícios da aula.
 - [task.css](../../services/frontend/src/styles/study/exercises/task.css) — Dispõe o título, a identificação e os blocos de enunciado de cada exercício do leitor.
 
 ### [study/navigation/](../../services/frontend/src/styles/study/navigation/)

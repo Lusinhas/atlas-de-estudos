@@ -1,16 +1,20 @@
 .skip {
-  position: fixed;
-  z-index: 90;
-  top: 8px;
-  left: 8px;
-  padding: 12px;
+  position: absolute;
+  top: -6rem;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.9rem 1.4rem;
+  border: 2px solid #29417d;
+  border-radius: 0.7rem;
   background: white;
-  clip-path: inset(50%);
-  pointer-events: none;
+  color: #152d90;
 }
 .skip:focus {
-  clip-path: none;
-  pointer-events: auto;
+  top: 0.7rem;
+}
+.skip:focus-visible {
+  outline: 3px solid #8c37c4;
+  outline-offset: 4px;
 }
 :focus-visible {
   outline: 3px solid #4366df;

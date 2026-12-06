@@ -5,21 +5,21 @@
 .st-exercise .st-summary summary {
   display: flex;
   align-items: center;
-  gap: 8.8px;
+  gap: 8px;
   list-style: none;
   min-height: 43px;
   padding: 8.8px 12.8px;
-  border: 1px solid #a2b9dc;
+  border: 1px solid #9bb2d3;
   border-radius: 8px;
   background: #f3f7fc;
-  box-shadow: 0 2px #a6bad7;
+  box-shadow: 0 2px #afc3df;
   cursor: pointer;
   color: #244574;
   font:
     645 14.88px / 1.4 Inter,
     sans-serif;
 }
-.st-exercise .st-summary summary > svg:last-child {
+.st-exercise .st-summary summary > .st-fold-arrow {
   margin-left: auto;
 }
 .st-exercise details[open] summary svg:last-child {
@@ -50,6 +50,7 @@
   margin-block: 0;
 }
 .st-exercise .st-summary .rich > ol + p {
+  color: inherit;
   margin-block-start: 0.82em;
   margin-block-end: 0;
 }
@@ -64,15 +65,12 @@
   font-weight: 680;
   font-variant-numeric: tabular-nums;
 }
-.st-exercise .st-summary .katex {
-  white-space: nowrap;
-}
 .st-exercise .st-summary .katex-display {
   margin-block: 0.65em;
   padding: 0.55em 17.6px;
-  border: 1px solid #c6d5ea;
+  border: 1px solid #c8d7e8;
   border-radius: 10px;
-  color: #254670;
+  color: #25446c;
   background: #f1f6fc;
   text-align: left;
 }
@@ -80,7 +78,23 @@
   text-align: left;
 }
 .st-exercise .st-review {
-  margin-bottom: 12.8px;
-  gap: 6px;
-  background: #edf3ff;
+  min-height: 32px;
+  padding: 5.12px 7.68px;
+  gap: 5.76px;
+  background: transparent;
+  color: #345c90;
+  font:
+    630 13.76px / 1.45 Inter,
+    sans-serif;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  box-shadow: none;
+}
+.st-exercise .st-review:hover {
+  background: #e7effa;
+}
+@media (max-width: 520px) {
+  .st-exercise .st-summary .katex-display {
+    padding-inline: 11.52px;
+  }
 }

@@ -31,6 +31,13 @@
   display: block;
   margin: 8px 0;
 }
+.st-fold-arrow {
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 1em;
+  block-size: 1em;
+}
 .st-readingpanel {
   --disclosure-duration: 320ms;
   --disclosure-easing: ease-in-out;
@@ -50,10 +57,19 @@
 .st-study .st-readingpanel > summary:hover {
   background: #f2f6fc;
 }
+.st-readingpanel .st-book {
+  border: 0;
+  border-radius: 7px;
+  background: #eaf0f8;
+  color: #496389;
+}
+.st-readingpanel summary svg {
+  stroke-width: 1.65;
+}
 .st-readingpanel summary strong {
   flex: 1;
   font:
-    680 16px / 1.4 Inter,
+    670 16px / 1.4 Inter,
     sans-serif;
 }
 .st-readingpanel[open] summary > svg {
@@ -61,7 +77,7 @@
 }
 .st-reading-body {
   padding: 14.4px;
-  border-top: 1px solid #d7e1ed;
+  border-top: 1px solid #dbe3ec;
 }
 .st-reading-body a {
   display: block;
@@ -101,4 +117,79 @@
     sans-serif;
   padding: 8.2px 9px;
   margin-top: 4.16px;
+}
+
+@media (max-width: 720px) {
+  .st-comparison {
+    --table-font: 0.92em;
+    --table-block: 9.12px;
+    --table-inline: 10.56px;
+  }
+}
+.rich > .st-comparison {
+  display: grid;
+  gap: 8.8px;
+  margin-top: 1.05em;
+}
+.st-comparison h4 {
+  letter-spacing: -0.018em;
+  margin: 0;
+  color: #29446b;
+  font:
+    680 1.12em / 1.38 Inter,
+    sans-serif;
+}
+.st-comparison .rich-table {
+  margin-top: 0.15em;
+  border: 1px solid #a6bad7;
+  border-radius: 9px;
+  background: white;
+}
+.st-comparison .rich-table table {
+  overflow-wrap: anywhere;
+  border-collapse: separate;
+  border-spacing: 0;
+  font:
+    420 var(--table-font, 1em) / 1.52 Inter,
+    sans-serif;
+}
+.st-comparison .rich-table :is(th, td) {
+  min-width: 9ch;
+  padding: var(--table-block, 11.84px) var(--table-inline, 15.2px);
+  border: 0;
+  border-top: 1px solid #cbd8e9;
+}
+.st-comparison .rich-table :is(th, td) p {
+  font: inherit;
+  color: inherit;
+}
+.st-prose .rich .st-comparison > p,
+.st-worked-chapter .rich .st-comparison > p {
+  margin: 0;
+  max-width: 70ch;
+  color: #415776;
+}
+.st-comparison tbody th {
+  background: transparent;
+  font-weight: 590;
+  color: #304762;
+}
+.st-comparison tbody tr:nth-child(even) {
+  background: #f6f9fe;
+}
+.st-comparison tbody tr:first-child > :is(th, td) {
+  border-top: 0;
+}
+.st-comparison .rich-table thead th {
+  border-top: 0;
+  border-bottom: 1px solid #aebfda;
+  background: #e6effd;
+  font:
+    680 0.94em / 1.48 Inter,
+    sans-serif;
+  color: #284268;
+}
+
+.st-comparison .rich-table :is(th, td):not(:first-child) {
+  border-inline-start: 1px solid #cbd8e9;
 }

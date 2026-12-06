@@ -16,7 +16,8 @@ export function syntheticDivision(values: number[], root: number) {
 }
 
 export function Polynomial() {
-  const [step, choose] = useState(0);
+  const [selection, choose] = useState<number | null>(null);
+  const step = selection ?? 0;
   const sums = syntheticDivision(coefficients, 2);
   const previous = sums[step - 1];
   const value = coefficients[step];
@@ -32,14 +33,18 @@ export function Polynomial() {
             type="button"
             className="st-btn"
             aria-pressed={step === i}
-            onClick={() => choose(i)}
+            onClick={() => i !== step && choose(i)}
             key={term}
           >
             {term}
           </button>
         ))}
       </div>
-      <div aria-live="polite" className="st-change" key={step}>
+      <div
+        aria-live="polite"
+        className={selection === null ? undefined : "st-change"}
+        key={step}
+      >
         <p>
           {step === 0
             ? "Copie o primeiro coeficiente, 2."

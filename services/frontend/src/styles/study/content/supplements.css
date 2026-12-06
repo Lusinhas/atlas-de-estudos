@@ -1,9 +1,16 @@
 .st-paper.st-formulas,
 .st-paper.st-concept {
-  padding: 26.4px;
   font-size: var(--reader-font);
 }
+.st-paper.st-formulas {
+  padding: clamp(16px, 2.4vw, 26.4px);
+}
+.st-paper.st-concept {
+  border-color: #b7c8df;
+  padding: clamp(16.8px, 2.5vw, 26.4px);
+}
 .st-formulas h2 {
+  letter-spacing: normal;
   color: #203c63;
   font:
     710 1.32em / 1.35 Inter,
@@ -27,17 +34,30 @@
   line-height: 1.6;
   font-weight: 430;
 }
+@media (max-width: 720px) {
+  .st-equations {
+    --formula-inset: 12px;
+  }
+}
 .st-equations {
   margin: 0.95em 0 1.05em;
   border: 1px solid #c8d7e8;
-  background: #f8fbff;
   border-radius: 9px;
 }
+.st-formulas > .rich > p {
+  max-width: 76ch;
+}
+.st-equations > .rich > p {
+  color: #344c68;
+}
 .st-equations > .rich {
-  padding: 0.68em 12px;
+  padding: 0.68em var(--formula-inset, 18.4px);
 }
 .st-equations > .rich + .rich {
-  background: white;
+  background: #edf4fb;
+  padding: 0.58em var(--formula-inset, 18.4px);
+  font-size: 1.15em;
+  line-height: 1.62;
   border-radius: 0 0 9px 9px;
   border-top: 1px solid #dce4f0;
 }
@@ -50,9 +70,9 @@
 }
 .st-formulas .st-terms > div {
   display: grid;
-  grid-template-columns: minmax(42px, 18%) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
   align-items: center;
-  gap: 11.2px;
+  gap: 19.2px;
   padding: 0.47em 0;
   border: 0;
   border-top: 1px solid #d7e1ed;
@@ -69,17 +89,18 @@
   font-weight: 520;
   color: #304b72;
 }
-.st-formulas dt .rich > p {
+.st-formulas dt {
   color: #254974;
   font:
-    italic 1.12em / 1.45 Georgia,
-    serif;
+    430 1em / 1.62 Inter,
+    sans-serif;
 }
 .st-formulas dd .rich > p {
   font-size: 0.93em;
   line-height: 1.5;
 }
 .st-concept h2 {
+  letter-spacing: -0.025em;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -89,6 +110,16 @@
     sans-serif;
   color: #233e66;
   margin: 0 0 0.7em;
+}
+.st-concept h2 svg {
+  flex: none;
+  padding: 0.23em;
+  background: #e6eef9;
+  color: #40638b;
+  border-radius: 7px;
+}
+.st-concept .rich p + p {
+  margin-top: 0.65em;
 }
 .st-concept h3 {
   font:
@@ -110,23 +141,19 @@
   border: 1px solid #c9d7e7;
   padding: 0.7em 0.9em;
   background: #f8faff;
-  border-radius: 9px;
+  border-radius: 10px;
+  box-shadow: 0 2px 0 #c5d4e9;
 }
 .st-concept dt .rich > p {
-  font-weight: 670;
+  font-weight: 690;
   color: #2b4871;
 }
-.st-concept dd {
-  margin-top: 0.16em;
+.st-concept .st-terms dd {
+  margin-block-start: 0.16em;
 }
 .st-concept dd .rich > p {
   line-height: 1.55;
 }
-@media (max-width: 720px) {
-  .st-paper.st-formulas {
-    padding: 16px;
-  }
-  .st-paper.st-concept {
-    padding: 16.8px;
-  }
+.st-formulas .st-terms > div:last-child {
+  padding-bottom: 0;
 }

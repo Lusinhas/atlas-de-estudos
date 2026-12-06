@@ -13,18 +13,41 @@
   line-height: inherit;
 }
 .st-examplebody > .st-btn {
+  display: inline-grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   justify-self: start;
   gap: 10.4px;
+  min-height: 0;
+  max-width: 100%;
   padding: 7.2px 11.2px 7.2px 8px;
+  color: #294c80;
+  background: #f8fbff;
+  border: 1px solid #bed0e8;
+  border-radius: 9px;
+  box-shadow: 0 2px 0 #c5d4e9;
   font-size: 14.56px;
-  line-height: 1.38;
-  text-align: left;
-  background: #f7faff;
-}
-.st-examplebody > .st-btn small {
-  display: block;
-  font-size: 12.16px;
   line-height: 1.35;
+  text-align: left;
+}
+.st-examplebody > .st-btn .st-book {
+  width: 31.2px;
+  height: 31.2px;
+  color: #365b8c;
+  background: #e5eefb;
+  border: 0;
+  border-radius: 6px;
+}
+.st-citation-text {
+  display: grid;
+  gap: 1.28px;
+}
+.st-citation-text strong {
+  font-weight: inherit;
+}
+.st-study .st-citation-text small {
+  color: #47577a;
+  font-size: 12.16px;
+  font-weight: 550;
 }
 .st-examplebody :is(blockquote, aside) {
   margin: 0;
@@ -65,6 +88,9 @@
   border-radius: 7px;
   background: #e5eefb;
 }
+.st-examplebody > .st-btn[target="_blank"] > svg {
+  transform: rotate(-45deg);
+}
 .st-examplebody aside > .rich {
   padding: 0.74em 16px 0.83em;
   line-height: 1.63;
@@ -73,4 +99,17 @@
   .st-examplebody blockquote {
     padding-inline: 13.6px;
   }
+}
+
+.st-examplebody blockquote > ol {
+  display: grid;
+  gap: 0.42em;
+  padding-inline-start: 2.25em;
+  list-style-type: upper-roman;
+}
+.st-examplebody blockquote li {
+  padding-inline-start: 0.23em;
+}
+.st-examplebody blockquote li + li {
+  margin-block-start: 0.45em;
 }

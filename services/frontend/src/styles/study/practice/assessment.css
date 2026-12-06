@@ -54,7 +54,7 @@
   background: #f3f6fc;
   align-items: flex-start;
   gap: 8px;
-  padding: 10.24px 16px;
+  padding: 10.24px clamp(16px, 2vw, 23.2px);
   font:
     480 14.72px / 1.6 Inter,
     sans-serif;
@@ -65,9 +65,16 @@
   margin-top: 3px;
 }
 .st-assessment .st-primary {
-  gap: 8.8px;
+  gap: 8px;
   min-height: 43px;
-  font-size: 16px;
+  padding: 9.92px 17.6px;
+  background: #2648cc;
+  border: 2px solid #192d76;
+  border-radius: 11px;
+  box-shadow: 0 4px #192d76;
+  font:
+    760 16px / 1.2 Inter,
+    sans-serif;
 }
 
 .st-assessment header small {

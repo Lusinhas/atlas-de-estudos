@@ -544,7 +544,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/reading/actions/index.ts) — Expõe exercícios do leitor, edição de notas e acompanhamento do progresso.
 - [notes.tsx](../../services/frontend/src/features/reading/actions/notes.tsx) — Liga os controles de anotação do leitor ao caderno local.
 - [progress.ts](../../services/frontend/src/features/reading/actions/progress.ts) — Carrega o progresso da aula no aparelho e coordena as atualizações de conclusão.
-- [prompts.ts](../../services/frontend/src/features/reading/actions/prompts.ts) — Associa atividades da aula de frações a âncoras, rótulos e ações de conferência.
+- [prompts.ts](../../services/frontend/src/features/reading/actions/prompts.ts) — Organiza enunciados e resoluções das atividades de cada aula e preserva a relação entre as perguntas e seus exemplos.
 
 **[features/reading/circuit/](../../services/frontend/src/features/reading/circuit/)**
 
@@ -570,8 +570,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/reading/examples/](../../services/frontend/src/features/reading/examples/)**
 
+- [answer.tsx](../../services/frontend/src/features/reading/examples/answer.tsx) — Apresenta respostas comentadas e relaciona cada classificação enumerada à respectiva explicação.
 - [card.tsx](../../services/frontend/src/features/reading/examples/card.tsx) — Exibe o enunciado do exemplo, os passos da resolução e a resposta para conferência.
-- [choices.ts](../../services/frontend/src/features/reading/examples/choices.ts) — Combina exemplos editoriais e do banco e seleciona os que têm enunciado, passos e resposta.
+- [choices.ts](../../services/frontend/src/features/reading/examples/choices.ts) — Seleciona exemplos com enunciado e solução e organiza o estudo guiado e a aplicação da fórmula na posição editorial da aula.
+- [worked.tsx](../../services/frontend/src/features/reading/examples/worked.tsx) — Exibe cenas, definições, passos, enunciados e respostas dos exemplos autorais da aula.
 - [index.ts](../../services/frontend/src/features/reading/examples/index.ts) — Expõe o cartão de exemplo e a seleção dos exemplos válidos da aula.
 
 **[features/reading/layout/](../../services/frontend/src/features/reading/layout/)**
@@ -584,7 +586,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/reading/materials/](../../services/frontend/src/features/reading/materials/)**
 
-- [blocks.ts](../../services/frontend/src/features/reading/materials/blocks.ts) — Seleciona os blocos de conteúdo a apresentar conforme o material de leitura recebido.
+- [blocks.tsx](../../services/frontend/src/features/reading/materials/blocks.tsx) — Compõe as tabelas, os lembretes e os blocos de leitura e identifica a repetição do guia de fórmulas.
 - [formulas.tsx](../../services/frontend/src/features/reading/materials/formulas.tsx) — Apresenta fórmulas e seus termos usando os componentes matemáticos do conteúdo rico.
 - [index.ts](../../services/frontend/src/features/reading/materials/index.ts) — Expõe a seleção de blocos, os painéis, as fórmulas e as referências de leitura.
 - [panel.tsx](../../services/frontend/src/features/reading/materials/panel.tsx) — Encapsula material suplementar em um painel expansível com título e ícone.
@@ -605,6 +607,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/reading/publication/](../../services/frontend/src/features/reading/publication/)**
 
 - [index.ts](../../services/frontend/src/features/reading/publication/index.ts) — Expõe os contratos de publicação da aula e do conteúdo de estudo complementar.
+- [activities.ts](../../services/frontend/src/features/reading/publication/activities.ts) — Relaciona os títulos editoriais e as âncoras das atividades ao capítulo de origem, às remissões e à ordem de prática.
 - [lesson.ts](../../services/frontend/src/features/reading/publication/lesson.ts) — Descreve a aula e os blocos estruturados que chegam ao leitor.
 - [supplement.ts](../../services/frontend/src/features/reading/publication/supplement.ts) — Define exemplos, pares, material de estudo e o conjunto de dados de leitura.
 
@@ -620,6 +623,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/reading/sections/index.ts) — Expõe a apresentação de uma metodologia dividida em etapas.
 - [method.css](../../services/frontend/src/features/reading/sections/method.css) — Define a apresentação visual da introdução e das etapas do método dentro da aula.
 - [method.tsx](../../services/frontend/src/features/reading/sections/method.tsx) — Renderiza a introdução e os passos do método com âncoras para a navegação entre capítulos.
+- [pages.ts](../../services/frontend/src/features/reading/sections/pages.ts) — Agrupa os capítulos em teoria, método e leitura complementar, na ordem usada pelo sumário.
+- [prose.tsx](../../services/frontend/src/features/reading/sections/prose.tsx) — Apresenta títulos, introduções, blocos editoriais e modelos dentro de cada página da aula.
 
 **[features/reading/verification/](../../services/frontend/src/features/reading/verification/)**
 

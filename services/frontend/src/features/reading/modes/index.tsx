@@ -19,7 +19,7 @@ export function ModeRail({ mode, change, path, locked }: Props) {
     key,
     label: (
       <>
-        {key === "rapida" && locked && <Icon name="lock" size={16} />}
+        {key === "rapida" && locked && <Icon name="padlock" size={13} />}
         {labels[key]}
       </>
     ),
@@ -53,7 +53,7 @@ export function ModeRail({ mode, change, path, locked }: Props) {
             {label}
           </a>
         ))}
-        <div aria-hidden="true" className="st-mode-ink">
+        <div aria-hidden="true" inert className="st-mode-ink">
           <div className="st-mode-paint">
             {options.map(({ key, label }) => (
               <span key={key} data-mode={key}>

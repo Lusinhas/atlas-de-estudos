@@ -1,5 +1,6 @@
 import type { Study } from "~/features/reading/publication";
 import { RichText } from "~/ui/content";
+import { Prose } from "~/ui/content/prose";
 
 export function Formulas({ study }: { study: Study }) {
   const guide = study.formulaGuide;
@@ -27,20 +28,30 @@ export function Formulas({ study }: { study: Study }) {
             />
           </div>
           <h3>Símbolos da fórmula</h3>
-          <Terms pairs={guide.symbols} />
+          <Terms pairs={guide.symbols} symbols />
         </section>
       )}
     </>
   );
 }
 
-export function Terms({ pairs }: { pairs: [string, string][] }) {
+export function Terms({
+  pairs,
+  symbols,
+}: {
+  pairs: [string, string][];
+  symbols?: boolean;
+}) {
   return (
     <dl className="st-terms">
       {pairs.map(([term, value]) => (
         <div key={term}>
           <dt>
-            <RichText value={term} />
+            {symbols ? (
+              <Prose compact text={`\\(${term}\\)`} />
+            ) : (
+              <RichText value={term} />
+            )}
           </dt>
           <dd>
             <RichText value={value} />

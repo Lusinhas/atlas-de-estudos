@@ -1,7 +1,7 @@
 import type { Reading } from "~/features/reading/publication";
 import { kinds } from "~/features/study/course";
 import { Trail } from "~/features/study/layout";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 
 export function ReaderHeader({ data, strategy }: { data: Reading; strategy: boolean }) {
   const { lesson, stage } = data;
@@ -25,28 +25,38 @@ export function ReaderHeader({ data, strategy }: { data: Reading; strategy: bool
       />
       <div className="st-modulelabel">
         <span className="st-book">
-          <Icon name="lesson" size={16} />
+          <AtlasIcon name="lesson" size={16} />
         </span>
         {lesson.module?.title}
       </div>
       <h1>{lesson.title}</h1>
       {lesson.subtitle && <p>{lesson.subtitle}</p>}
       <div className="st-meta">
-        {stage && (
-          <a
-            className="st-stagechip"
-            href={`${base}?etapa=${stage.slug}#etapa-${stage.slug}`}
-          >
-            <Icon name="track" size={14} />  Etapa {stage.position + 1} · {stage.title}
-          </a>
-        )}
-        <span>
-          <Icon name="lesson" size={14} /> {" "}
-          {strategy ? "Estratégia de prova" : kinds[lesson.kind ?? "base"]}
-        </span>
-        <span>◷  {lesson.readingMinutes} min de leitura</span>
+        <div className="st-context">
+          {stage && (
+            <a
+              className="st-stagechip"
+              href={`${base}?etapa=${stage.slug}#etapa-${stage.slug}`}
+            >
+              <AtlasIcon name="track" size={16} />
+              <span>
+                Etapa {stage.position + 1} · {stage.title}
+              </span>
+            </a>
+          )}
+          <div className="st-facts">
+            <span>
+              <AtlasIcon name="lesson" size={15} />
+              {strategy ? "Estratégia de prova" : kinds[lesson.kind ?? "base"]}
+            </span>
+            <span>
+              <AtlasIcon name="clock" size={15} />
+              {lesson.readingMinutes} min de leitura
+            </span>
+          </div>
+        </div>
         <a href={`/caderno/sem-rede?aula=${lesson.id}`}>
-          <Icon name="download" size={15} />  Consultar estudo sem rede
+          <AtlasIcon name="download" size={16} /> Consultar estudo sem rede
         </a>
       </div>
     </header>

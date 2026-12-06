@@ -6,6 +6,7 @@ export interface Chapter {
   blocks: Block[];
   level?: number;
   group?: number;
+  origin?: { anchor: string; example: boolean };
 }
 
 export function partition(blocks: Block[], figureCaption?: string) {
@@ -20,7 +21,8 @@ export function partition(blocks: Block[], figureCaption?: string) {
 
   theory.push(chapter);
 
-  for (const [i, block] of blocks.entries()) {
+  for (let i = 0; i < blocks.length; i++) {
+    const block = blocks[i];
     const following = blocks[i + 1];
     const citation =
       block.role === "note" &&
@@ -54,6 +56,19 @@ export function partition(blocks: Block[], figureCaption?: string) {
       }
     }
 
+    if (active === theory && block.type === "callout" && block.title === "Exemplo") {
+      const key = `callout:${chapter.id}`;
+      let example = activities.get(key);
+      if (!example) {
+        example = { id: chapter.id, title: chapter.title, blocks: [] };
+        activities.set(key, example);
+        examples.push(example);
+      }
+
+      example.blocks.push(block);
+      continue;
+    }
+
     if (block.type === "heading") {
       const title = block.text ?? "";
       const level = block.level ?? 3;
@@ -85,7 +100,35 @@ export function partition(blocks: Block[], figureCaption?: string) {
           !/exemplo/i.test(chapter.title))) &&
       !chapter.blocks.some((b) => b.role === "question")
     ) {
-      const task = { id: `questao-${i}`, title: chapter.title, blocks: [block] };
+      const task = {
+        id: `questao-${i}`,
+        title: chapter.title,
+        blocks: [block],
+        origin: {
+          anchor: chapter.id.replace(
+            /^secao-(\d+)$/,
+            (_, n) => `aula-secao-${Number(n) + 1}`,
+          ),
+          example: active === examples,
+        },
+      };
+
+      if (
+        chapter.title === "Resolução comentada" &&
+        chapter.blocks.some((item) => item.type === "list") &&
+        following?.role === "question"
+      ) {
+        const parts = following.text?.match(/^(.+[.!?][”"’]?)\s+([^.!?]+\?)$/s);
+        const prompt = parts
+          ? [
+              { ...following, role: "lead", text: parts[1] },
+              { ...following, text: parts[2] },
+            ]
+          : [following];
+
+        chapter.blocks.unshift(...prompt);
+        i++;
+      }
 
       exercises.push(task);
       chapter = task;

@@ -3,7 +3,7 @@ import { Formulas } from "~/features/reading/materials";
 import type { Reading } from "~/features/reading/publication";
 import { Link } from "~/features/study/layout";
 import { RichText } from "~/ui/content";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 
 export function Quick({
   path,
@@ -35,7 +35,7 @@ export function Quick({
   return (
     <section className="st-paper st-quick">
       <span className="st-book">
-        <Icon name="lock" size={18} />
+        <AtlasIcon name="lock" size={22} />
       </span>
       <div>
         <h2>Liberar a Aula rápida</h2>
@@ -45,11 +45,11 @@ export function Quick({
         </p>
         <ul className="st-milestones">
           <li>
-            <Icon name="lesson" size={16} />
+            <AtlasIcon name="lesson" size={16} />
             {progress.complete ? "Leitura concluída" : "Leitura a concluir"}
           </li>
           <li>
-            <Icon name="exam" size={16} />
+            <AtlasIcon name="question" size={16} />
             {progress.approved ? "Verificação concluída" : "Verificação a concluir"}
           </li>
         </ul>
