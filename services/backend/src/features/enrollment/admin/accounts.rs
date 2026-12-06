@@ -7,7 +7,9 @@ use serde_json::json;
 use worker::{Context, Env};
 
 use crate::features::account::{authorize_admin, password};
-use crate::features::student::policy::{email, settings};
+use crate::features::student::policy::{
+    access_required_override, effective_settings, email, email_verification_override,
+};
 use crate::platform::{crypto::random, store::Db};
 use crate::transport::request::{identifier, json_body};
 use crate::transport::response::{Result, reply};
@@ -23,7 +25,8 @@ pub(super) async fn create(
 ) -> Result<Response> {
     let db = Db::open(&env)?;
     let admin = authorize_admin(&db, &req, &env).await?;
-    let ready = delivery::readiness(&env, &settings(&db).await?)?;
+    let ready = delivery::readiness(&env, &effective_settings(&db, &env).await?)?;
+    let verification = email_verification_override(&env);
     let data = json_body(req, 4096).await?;
     let address = email(&data)?;
     let role = roles::create(&data)?;
@@ -35,8 +38,8 @@ pub(super) async fn create(
         .commit(vec![
         db.guard(
             "SELECT 1 FROM student_settings WHERE id=1
-             AND (email_verification_required=0 OR ?=1)",
-            &[json!(ready)],
+             AND (coalesce(?2,email_verification_required)=0 OR ?1=1)",
+            &[json!(ready), json!(verification)],
         )?,
         admin.audit(&db, "create", "student_users", &id)?,
         db.sql(
@@ -47,7 +50,7 @@ pub(super) async fn create(
         .await;
 
     if result.as_ref().is_err_and(|failure| failure.0 == 409) && !ready {
-        delivery::readiness(&env, &settings(&db).await?)?;
+        delivery::readiness(&env, &effective_settings(&db, &env).await?)?;
     }
     result?;
 
@@ -77,15 +80,24 @@ pub(super) async fn toggle(
     get(&db, &id).await?;
 
     let args = [json!(id), disabled, role];
-    db.commit(vec![
-        admin.audit(&db, "update", "student_users", &id)?,
-        db.sql(
-            "UPDATE student_users
-             SET disabled=coalesce(?2,disabled),role=coalesce(?3,role) WHERE id=?1",
+    let mut writes = vec![admin.audit(&db, "update", "student_users", &id)?];
+    let access = access_required_override(&env);
+    let verification = email_verification_override(&env);
+    if access == Some(true) || verification == Some(true) {
+        writes.push(roles::keep_verified_admin(
+            &db,
             &args,
-        )?,
-    ])
-    .await?;
+            access,
+            verification,
+        )?);
+    }
+
+    writes.push(db.sql(
+        "UPDATE student_users
+         SET disabled=coalesce(?2,disabled),role=coalesce(?3,role) WHERE id=?1",
+        &args,
+    )?);
+    db.commit(writes).await?;
 
     Ok(reply(200, get(&db, &id).await?))
 }

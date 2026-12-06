@@ -10,13 +10,17 @@ pub(in crate::features::factors) async fn activate(
     student: &Identity,
     writes: Vec<D1PreparedStatement>,
 ) -> Result<()> {
-    let owner = [json!(student.token_hash), json!(student.id)];
+    let owner = [
+        json!(student.token_hash),
+        json!(student.id),
+        json!(student.email_override),
+    ];
     let guard = db.guard(
         "SELECT 1 FROM student_sessions WHERE token_hash=?1 AND student_id=?2
          AND level='full' AND expires_at>unixepoch()
          AND EXISTS (SELECT 1 FROM student_users u JOIN student_settings p ON p.id=1
            WHERE u.id=student_id AND u.disabled=0
-           AND (u.email_verified=1 OR p.email_verification_required=0)) AND
+           AND (u.email_verified=1 OR coalesce(?3,p.email_verification_required)=0)) AND
          (mfa_verified_at>=unixepoch()-300 OR
          (NOT EXISTS(SELECT 1 FROM student_totp WHERE student_id=?2)
           AND NOT EXISTS(SELECT 1 FROM student_passkeys WHERE student_id=?2)))",
@@ -57,8 +61,13 @@ pub(in crate::features::factors) async fn remove(
          AND level='full' AND expires_at>unixepoch()
          AND EXISTS (SELECT 1 FROM student_users u JOIN student_settings p ON p.id=1
            WHERE u.id=student_id AND u.disabled=0
-           AND (u.email_verified=1 OR p.email_verification_required=0)) AND mfa_verified_at>=unixepoch()-300",
-        &[json!(student.token_hash), json!(student.id)],
+           AND (u.email_verified=1 OR coalesce(?3,p.email_verification_required)=0))
+         AND mfa_verified_at>=unixepoch()-300",
+        &[
+            json!(student.token_hash),
+            json!(student.id),
+            json!(student.email_override),
+        ],
     )?;
 
     db.commit(vec![

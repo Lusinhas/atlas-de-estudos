@@ -26,10 +26,11 @@ pub(crate) async fn gate(
     }
 
     let db = Db::open(&env)?;
-    let restricted = super::settings(&db).await?["accessRequired"] == true;
+    let restricted =
+        super::access_required(&db, super::access_required_override(&env)).await?;
 
     if restricted {
-        session::identify(&db, &req, "full").await?;
+        session::identify(&db, &req, "full", &env).await?;
     }
 
     let mut response = next.run(req).await;

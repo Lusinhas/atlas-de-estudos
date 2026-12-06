@@ -6,12 +6,14 @@ export function Action({
   perform,
   onBusy,
   cancel,
+  submitDisabled = false,
   variant = "primary",
   children,
 }: {
   label: ReactNode;
   perform: (data: FormData, signal: AbortSignal) => Promise<void> | Promise<string>;
   cancel?: () => void;
+  submitDisabled?: boolean;
   variant?: "primary" | "secondary" | "danger";
   onBusy?: (busy: boolean) => void;
   children?: ReactNode;
@@ -32,7 +34,7 @@ export function Action({
 
   async function commit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (active.current) {
+    if (submitDisabled || active.current) {
       return;
     }
 
@@ -71,7 +73,7 @@ export function Action({
       type="submit"
       data-press={press || undefined}
       className={`button ${variant === "danger" ? "account-danger" : variant}`}
-      disabled={!ready || busy}
+      disabled={submitDisabled || !ready || busy}
     >
       {busy ? "Aguarde…" : label}
     </button>

@@ -42,7 +42,7 @@ pub(in crate::features::student) async fn status(
 ) -> Result<Response> {
     let db = Db::open(&env)?;
     let policy = settings(&db, &env).await?;
-    let Some(user) = session::lookup(&db, &req).await? else {
+    let Some(user) = session::lookup(&db, &req, &env).await? else {
         return Ok(reply(200, view(policy, None, "", &[])));
     };
 
@@ -57,7 +57,7 @@ pub(in crate::features::student) async fn status(
 }
 
 pub(super) async fn settings(db: &Db, env: &Env) -> Result<Value> {
-    let mut settings = policy::settings(db).await?;
+    let mut settings = policy::effective_settings(db, env).await?;
     settings["passwordRecoveryAvailable"] = json!(password_recovery_available(env));
 
     Ok(settings)

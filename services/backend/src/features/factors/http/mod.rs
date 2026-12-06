@@ -37,7 +37,7 @@ pub(crate) fn routes() -> Router<worker::Env> {
 #[worker::send]
 async fn list(State(env): State<worker::Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
-    let student = identify(&db, &req, "full").await?;
+    let student = identify(&db, &req, "full", &env).await?;
     let passkeys = descriptors(&db, &student.id).await?;
     let totp = methods(&db, &student.id).await?.contains(&"totp");
 
@@ -68,7 +68,7 @@ async fn request(
 ) -> Result<(Db, Identity, Origin, Request, Value)> {
     let origin = Origin::require(&req, env)?;
     let db = Db::open(env)?;
-    let student = identify(&db, &req, level).await?;
+    let student = identify(&db, &req, level, env).await?;
     let (parts, body) = req.into_parts();
     let data = json_body(Request::new(body), max).await?;
 

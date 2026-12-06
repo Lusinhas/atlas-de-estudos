@@ -170,7 +170,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/editor/students/index.ts) — Expõe a lista administrativa de estudantes e o painel de acesso.
 - [model.ts](../../services/frontend/src/features/editor/students/model.ts) — Consulta configurações e página de contas em paralelo usando a sessão editorial do Worker.
 - [panel.tsx](../../services/frontend/src/features/editor/students/panel.tsx) — Reúne políticas, cadastro, busca e paginação das contas no painel administrativo.
-- [settings.tsx](../../services/frontend/src/features/editor/students/settings.tsx) — Apresenta os controles de acesso obrigatório, cadastro público e confirmação de e-mail.
+- [settings.tsx](../../services/frontend/src/features/editor/students/settings.tsx) — Apresenta os controles de acesso obrigatório, cadastro público e confirmação de e-mail. Identifica os valores definidos pelo ambiente e preserva as preferências salvas.
 - [accounts.tsx](../../services/frontend/src/features/editor/students/accounts.tsx) — Cria contas com cargo e permite à administração mudar o cargo ou desativar um estudante.
 
 **[features/editor/transfer/](../../services/frontend/src/features/editor/transfer/)**

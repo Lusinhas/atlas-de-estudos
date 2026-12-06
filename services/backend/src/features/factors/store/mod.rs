@@ -53,9 +53,13 @@ pub(in crate::features::factors) async fn recent(
          AND level='full' AND expires_at>unixepoch()
          AND EXISTS (SELECT 1 FROM student_users u JOIN student_settings p ON p.id=1
            WHERE u.id=student_id AND u.disabled=0
-           AND (u.email_verified=1 OR p.email_verification_required=0))
+           AND (u.email_verified=1 OR coalesce(?3,p.email_verification_required)=0))
          AND mfa_verified_at>=unixepoch()-300",
-            &[json!(student.token_hash), json!(student.id)],
+            &[
+                json!(student.token_hash),
+                json!(student.id),
+                json!(student.email_override),
+            ],
         )
         .await?;
 

@@ -11,6 +11,7 @@ pub async fn issue(
     req: &Request,
     user: &Value,
     rotation: Option<(crate::features::account::access::Identity, String)>,
+    access_override: Option<bool>,
 ) -> Result<Response> {
     let session = random(32);
     let csrf = random(32);
@@ -18,8 +19,12 @@ pub async fn issue(
     let mut writes = vec![db.guard(
         "SELECT id FROM admin_users
         WHERE id=? AND password_hash=? AND disabled=0
-          AND EXISTS(SELECT 1 FROM student_settings WHERE id=1 AND access_required=0)",
-        &[id.clone(), user["password_hash"].clone()],
+          AND EXISTS(SELECT 1 FROM student_settings WHERE id=1 AND coalesce(?3,access_required)=0)",
+        &[
+            id.clone(),
+            user["password_hash"].clone(),
+            json!(access_override),
+        ],
     )?];
 
     let login = rotation.is_none();

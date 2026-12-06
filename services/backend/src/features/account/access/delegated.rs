@@ -21,7 +21,8 @@ pub(super) const AUDIT: &str = "INSERT INTO admin_audit_log
       SELECT 1 FROM student_sessions s JOIN student_users u ON s.student_id=u.id
       JOIN student_settings p ON p.id=1 WHERE s.token_hash=?5 AND 'student:'||u.id=?1
       AND s.level='full' AND s.expires_at>unixepoch() AND u.disabled=0
-      AND p.access_required=1 AND (p.email_verification_required=0 OR u.email_verified=1)
+      AND coalesce(?7,p.access_required)=1
+      AND (coalesce(?8,p.email_verification_required)=0 OR u.email_verified=1)
       AND (u.role='admin' OR (?6=0 AND u.role='editor'))
     ) THEN ?2 ELSE NULL END,?3,?4,'{}',strftime('%Y-%m-%dT%H:%M:%fZ','now'))";
 
@@ -35,11 +36,12 @@ pub(super) async fn authorize(
     env: &Env,
     management: bool,
 ) -> Result<Identity> {
-    if policy::settings(db).await?["accessRequired"] == false {
-        return super::legacy(db, req, env).await;
+    let access_override = policy::access_required_override(env);
+    if !policy::access_required(db, access_override).await? {
+        return super::legacy(db, req, env, access_override).await;
     }
 
-    let student = session::identify(db, req, "full").await?;
+    let student = session::identify(db, req, "full", env).await?;
     if student.role != "admin" && (management || student.role != "editor") {
         return Err(Failure(
             403,
@@ -67,6 +69,8 @@ pub(super) async fn authorize(
         session: student.token_hash,
         role: student.role,
         student: true,
+        access_override,
+        email_override: student.email_override,
         management,
         csrf,
     })

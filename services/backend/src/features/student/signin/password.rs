@@ -32,15 +32,16 @@ pub(in crate::features::student) async fn change(
     origin::require(&req, &env)?;
     let db = Db::open(&env)?;
 
-    rotate(&db, req, None).await
+    rotate(&db, req, None, &env).await
 }
 
 pub(crate) async fn rotate(
     db: &Db,
     req: Request,
     editor: Option<Editor>,
+    env: &Env,
 ) -> Result<Response> {
-    let user = session::identify(db, &req, "full").await?;
+    let user = session::identify(db, &req, "full", env).await?;
     let (parts, body) = req.into_parts();
     let data = json_body(Request::new(body), 4096).await?;
     let current = field(&data, "currentPassword", 512)?;
@@ -112,8 +113,13 @@ fn replacement(
          JOIN student_users u ON u.id=s.student_id JOIN student_settings p ON p.id=1
          WHERE s.token_hash=? AND u.id=? AND u.password_hash=? AND u.disabled=0
          AND s.level='full' AND s.expires_at>unixepoch()
-         AND (u.email_verified=1 OR p.email_verification_required=0)",
-        &[json!(user.token_hash), json!(user.id), json!(old)],
+         AND (u.email_verified=1 OR coalesce(?4,p.email_verification_required)=0)",
+        &[
+            json!(user.token_hash),
+            json!(user.id),
+            json!(old),
+            json!(user.email_override),
+        ],
     )?;
     let owner = json!(user.id);
     let change = db.sql(

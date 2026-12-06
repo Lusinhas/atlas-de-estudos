@@ -27,7 +27,7 @@ pub(super) async fn start_passkey(
 ) -> Result<Response> {
     let origin = Origin::require(&req, &env)?;
     let db = Db::open(&env)?;
-    let student = identify(&db, &req, "pending").await?;
+    let student = identify(&db, &req, "pending", &env).await?;
 
     Ok(reply(
         200,

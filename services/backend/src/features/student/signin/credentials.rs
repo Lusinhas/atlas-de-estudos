@@ -77,6 +77,7 @@ pub(in crate::features::student) async fn login(
         &methods,
         policy,
         remember,
+        policy::email_verification_override(&env),
     )
     .await
 }

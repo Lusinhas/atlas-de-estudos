@@ -1,10 +1,16 @@
 import type { Api } from "~/application/routing";
 import type { StudentRole, StudentSession } from "~/features/identity/session";
 
-export type Settings = Pick<
+export type EditableSettings = Pick<
   StudentSession,
   "accessRequired" | "registrationOpen" | "emailVerificationRequired"
 >;
+
+export type Settings = EditableSettings & {
+  accessRequiredOverride?: boolean | null;
+  registrationOverride?: boolean | null;
+  emailVerificationRequiredOverride?: boolean | null;
+};
 
 export interface Student {
   id: string;

@@ -6,6 +6,7 @@ pub(crate) use fields::email;
 
 use axum::http::HeaderMap;
 use serde_json::{Value, json};
+use worker::Env;
 
 use crate::features::account::signin::limits;
 use crate::platform::store::Db;
@@ -33,6 +34,54 @@ pub(crate) async fn settings(db: &Db) -> Result<Value> {
         "registrationOpen": policy["registration_open"].as_i64() == Some(1),
         "emailVerificationRequired": policy["email_verification_required"].as_i64() != Some(0),
     }))
+}
+
+pub(crate) fn registration_override(env: &Env) -> Option<bool> {
+    configured(env, "ATLAS_STUDENT_REGISTRATION_OPEN").map(|value| value == "1")
+}
+
+pub(crate) fn access_required_override(env: &Env) -> Option<bool> {
+    configured(env, "ATLAS_STUDENT_ACCESS_REQUIRED").map(|value| value != "0")
+}
+
+pub(crate) fn email_verification_override(env: &Env) -> Option<bool> {
+    configured(env, "ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED")
+        .map(|value| value != "0")
+}
+
+pub(crate) async fn effective_settings(db: &Db, env: &Env) -> Result<Value> {
+    let mut policy = settings(db).await?;
+
+    for (key, value) in [
+        ("accessRequired", access_required_override(env)),
+        ("registrationOpen", registration_override(env)),
+        (
+            "emailVerificationRequired",
+            email_verification_override(env),
+        ),
+    ] {
+        if let Some(value) = value {
+            policy[key] = json!(value);
+        }
+    }
+
+    Ok(policy)
+}
+
+pub(crate) async fn access_required(
+    db: &Db,
+    access_override: Option<bool>,
+) -> Result<bool> {
+    let policy = settings(db).await?;
+
+    Ok(access_override.unwrap_or(policy["accessRequired"] == true))
+}
+
+fn configured(env: &Env, name: &str) -> Option<String> {
+    env.var(name)
+        .ok()
+        .map(|value| value.to_string())
+        .filter(|value| !value.is_empty())
 }
 
 pub(crate) async fn limit(

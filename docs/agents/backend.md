@@ -247,7 +247,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `admin/`
         - [accounts.rs](../../services/backend/src/features/enrollment/admin/accounts.rs) — Cadastra e altera a disponibilidade de contas com sessão editorial e auditoria.
         - [mod.rs](../../services/backend/src/features/enrollment/admin/mod.rs) — Registra rotas de política e gestão de contas.
-        - [policies.rs](../../services/backend/src/features/enrollment/admin/policies.rs) — Exige um administrador elegível para restringir o acervo e valida o transporte antes de ativar a confirmação.
+        - [policies.rs](../../services/backend/src/features/enrollment/admin/policies.rs) — Expõe as preferências salvas e bloqueia alterações das opções definidas pelo ambiente. Exige um administrador elegível para restringir o acervo e valida o transporte antes de ativar a confirmação.
         - [read.rs](../../services/backend/src/features/enrollment/admin/read.rs) — Lista contas e projeta os campos administrativos sem credenciais.
         - [roles.rs](../../services/backend/src/features/enrollment/admin/roles.rs) — Valida cargos e alterações parciais nas contas geridas pelo administrador.
       - `delivery/`
@@ -256,7 +256,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [settings.rs](../../services/backend/src/features/enrollment/delivery/settings.rs) — Confere o endereço do remetente e a origem HTTPS usada pelos links de confirmação e recuperação.
         - [token.rs](../../services/backend/src/features/enrollment/delivery/token.rs) — Emite códigos aleatórios, conserva apenas o hash e confere permissões antes de preparar o envio.
       - `public/`
-        - [accounts.rs](../../services/backend/src/features/enrollment/public/accounts.rs) — Confere origem, política e limites antes de aceitar cadastro sem expor contas existentes.
+        - [accounts.rs](../../services/backend/src/features/enrollment/public/accounts.rs) — Confere origem, limites e política de cadastro, incluindo a abertura pelo ambiente, antes de aceitar a solicitação sem expor contas existentes.
         - [mod.rs](../../services/backend/src/features/enrollment/public/mod.rs) — Registra cadastro, confirmação e reenvio.
         - [verification.rs](../../services/backend/src/features/enrollment/public/verification.rs) — Limita tentativas, aceita reenvio sem revelar a existência da conta e confirma códigos válidos.
       - `recovery/`

@@ -1,5 +1,6 @@
 use serde_json::{Value, json};
 
+use crate::platform::store::Db;
 use crate::transport::response::{Failure, Result};
 
 pub(super) fn create(value: &Value) -> Result<&str> {
@@ -20,6 +21,29 @@ pub(super) fn patch(value: &Value) -> Result<[Value; 2]> {
     let role = role(data.get("role"))?;
 
     Ok([json!(disabled), json!(role)])
+}
+
+pub(super) fn keep_verified_admin(
+    db: &Db,
+    args: &[Value],
+    access: Option<bool>,
+    verification: Option<bool>,
+) -> Result<worker::D1PreparedStatement> {
+    let mut params = args.to_vec();
+    params.extend([json!(access), json!(verification)]);
+
+    db.guard(
+        "SELECT 1 FROM student_users u JOIN student_settings p ON p.id=1
+         WHERE u.id=?1 AND (
+            coalesce(?4,p.access_required)=0 OR
+            coalesce(?5,p.email_verification_required)=0 OR u.role<>'admin'
+            OR u.disabled=1 OR u.email_verified=0
+            OR (coalesce(?2,u.disabled)=0 AND coalesce(?3,u.role)='admin')
+            OR EXISTS(SELECT 1 FROM student_users other WHERE other.id<>u.id
+                      AND other.role='admin' AND other.disabled=0 AND other.email_verified=1)
+         )",
+        &params,
+    )
 }
 
 fn role(field: Option<&Value>) -> Result<Option<&str>> {

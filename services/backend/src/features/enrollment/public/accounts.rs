@@ -7,7 +7,10 @@ use serde_json::json;
 use worker::{Context, Env};
 
 use crate::features::account::{access::origin, password};
-use crate::features::student::policy::{email, limit, settings};
+use crate::features::student::policy::{
+    effective_settings, email, email_verification_override, limit,
+    registration_override,
+};
 use crate::platform::crypto::random;
 use crate::platform::store::Db;
 use crate::transport::request::json_body;
@@ -24,7 +27,9 @@ pub(super) async fn register(
     origin::require(&req, &env)?;
     let db = Db::open(&env)?;
 
-    let policy = settings(&db).await?;
+    let policy = effective_settings(&db, &env).await?;
+    let registration = registration_override(&env);
+    let verification = email_verification_override(&env);
     if policy["registrationOpen"] != true {
         return Err(Failure(
             403,
@@ -50,15 +55,22 @@ pub(super) async fn register(
         .one(
             "INSERT INTO student_users(id,email,password_hash,role)
         SELECT ?1,?2,?3,'student' FROM student_settings
-         WHERE id=1 AND registration_open=1
-           AND (email_verification_required=0 OR ?4=1)
+         WHERE id=1 AND coalesce(?5,registration_open)=1
+           AND (coalesce(?6,email_verification_required)=0 OR ?4=1)
          ON CONFLICT(email) DO NOTHING RETURNING id",
-            &[json!(id), json!(address), json!(password), json!(ready)],
+            &[
+                json!(id),
+                json!(address),
+                json!(password),
+                json!(ready),
+                json!(registration),
+                json!(verification),
+            ],
         )
         .await?;
 
     if created.is_none() && !ready {
-        delivery::readiness(&env, &settings(&db).await?)?;
+        delivery::readiness(&env, &effective_settings(&db, &env).await?)?;
     }
 
     delivery::queue(

@@ -25,12 +25,13 @@ fn rotate(db: &mut Connection) -> Result<()> {
     let transaction = db.transaction()?;
     transaction.execute(
         super::AUDIT,
-        [
+        rusqlite::params![
             "owner",
             "change_password",
             "admin_users",
             "owner",
             "session",
+            None::<bool>,
         ],
     )?;
     transaction.execute(

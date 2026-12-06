@@ -6,8 +6,8 @@ O cadastro de estudante tem identidade e sessão próprias. O navegador usa uma 
 
 - [mod.rs](../../services/backend/src/features/student/mod.rs) — Registra as operações de login, consulta de sessão e saída do estudante.
 - **policy/**
-  - [mod.rs](../../services/backend/src/features/student/policy/mod.rs) — Lê a política e aplica limites por ação e endereço de rede, com contador adicional por conta quando a operação recebe um e-mail.
-  - [access.rs](../../services/backend/src/features/student/policy/access.rs) — Exige sessão completa para o acervo protegido e impede que caches compartilhem respostas privadas.
+  - [mod.rs](../../services/backend/src/features/student/policy/mod.rs) — Lê as políticas do D1 e de ambiente. Aplica limites por ação e endereço de rede, com contador adicional por conta quando a operação recebe um e-mail.
+  - [access.rs](../../services/backend/src/features/student/policy/access.rs) — Aplica a política efetiva do acervo e impede que caches compartilhem respostas privadas.
   - [fields.rs](../../services/backend/src/features/student/policy/fields.rs) — Valida a forma do endereço de e-mail e a normaliza para cadastro e autenticação.
 - **profile/**
   - [mod.rs](../../services/backend/src/features/student/profile/mod.rs) — Grava o nome da própria conta e revalida a sessão no momento da alteração.
@@ -21,7 +21,7 @@ O cadastro de estudante tem identidade e sessão próprias. O navegador usa uma 
   - [mod.rs](../../services/backend/src/features/student/signin/mod.rs) — Agrupa a autenticação por senha e a leitura do estado da sessão.
   - [credentials.rs](../../services/backend/src/features/student/signin/credentials.rs) — Valida origem, limita tentativas e verifica credenciais no login. Ao sair, revoga a sessão e expira o cookie.
   - [password.rs](../../services/backend/src/features/student/signin/password.rs) — Confere a senha atual e a sessão, grava o novo hash Argon2 e revoga todas as sessões do estudante no mesmo lote D1.
-  - [status.rs](../../services/backend/src/features/student/signin/status.rs) — Combina a política pública com o estado e os métodos disponíveis para a própria sessão.
+  - [status.rs](../../services/backend/src/features/student/signin/status.rs) — Combina a política pública efetiva com o estado e os métodos disponíveis para a própria sessão.
 
 `GET /api/student/session` inclui `username` na sessão completa. O valor é uma string ou `null`. A sessão anônima e a credencial pendente omitem o campo. `PATCH /api/student/profile` recebe apenas `username`, exige a sessão completa da própria conta e a origem do site e devolve o valor gravado. Envie `null` para remover. Nomes inválidos recebem `400 INVALID_USERNAME` e uma colisão recebe `409 USERNAME_TAKEN`.
 

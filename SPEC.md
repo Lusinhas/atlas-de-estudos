@@ -24,6 +24,14 @@ Os botões principais dos fluxos de entrada, cadastro, confirmação e recupera�
 
 Uma instalação nova exige conta de estudante para ler o acervo. Com o controle ligado, somente o Início abre para visitantes. A abertura de `/` exibe a página inicial completa, com as seções, artes e perguntas frequentes. O login aparece quando a pessoa escolhe **Entrar** ou tenta abrir um recurso protegido. No cabeçalho do visitante, a busca oferece entrada com retorno à página de pesquisa. Links diretos e consultas à API respeitam a exigência de sessão, inclusive ao pedir uma mídia ou o Swagger. O administrador pode abrir a leitura anônima, liberar o cadastro público e exigir a confirmação do endereço de e-mail. O cadastro público e a confirmação começam desligados. Enquanto o cadastro estiver fechado, o painel editorial continua podendo criar contas. Se a política exigir confirmação de e-mail e o envio estiver indisponível, o servidor bloqueia a criação da conta. A conta que aguarda confirmação só pode entrar depois de validar o endereço.
 
+O Worker do backend abre o cadastro público com `ATLAS_STUDENT_REGISTRATION_OPEN=1` e fecha com `0`. A exigência de confirmação de e-mail e o controle de acesso ao acervo são independentes dessa variável.
+
+`ATLAS_STUDENT_ACCESS_REQUIRED=0` permite leitura anônima do acervo. O valor `1` exige login. Ferramentas editoriais e dados privados continuam sujeitos aos controles de acesso do modo selecionado.
+
+`ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED=1` exige confirmação do endereço de e-mail. O valor `0` dispensa a confirmação. Quando a confirmação é exigida, a criação de conta depende do envio de e-mail configurado.
+
+Cada variável preenchida bloqueia a alteração da opção correspondente no painel e na API administrativa. A preferência salva volta a valer quando a variável estiver vazia ou ausente. Valores preenchidos fora de `0` e `1` mantêm a opção bloqueada e adotam o modo restritivo.
+
 Quando o cadastro exige confirmação, o site abre **Confira seu e-mail**. Quem acabou de se cadastrar pode solicitar outro envio nessa tela. O endereço fica apenas na memória da aba até sair desse fluxo ou recarregar a página.
 
 Em **Minha conta**, a pessoa pode escolher, alterar ou remover um nome de usuário para identificar sua conta. O nome aceita de 3 a 32 letras ASCII, números, pontos, hífens ou sublinhados. A grafia escolhida aparece na conta e a unicidade ignora diferenças entre maiúsculas e minúsculas. Contas novas e contas existentes começam com o campo vazio. O acesso continua por e-mail e senha.

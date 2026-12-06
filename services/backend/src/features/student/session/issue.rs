@@ -20,6 +20,7 @@ pub(in crate::features::student) async fn issue(
     methods: &[&str],
     policy: Value,
     remember: bool,
+    email_override: Option<bool>,
 ) -> Result<Response> {
     let pending = !methods.is_empty();
     let level = if pending { "pending" } else { "full" };
@@ -28,14 +29,15 @@ pub(in crate::features::student) async fn issue(
 
     let guard = db.guard(
         "SELECT 1 FROM student_users u JOIN student_settings p ON p.id=1
-        WHERE u.id=? AND u.password_hash=? AND u.disabled=0
-        AND (u.email_verified=1 OR p.email_verification_required=0)
+        WHERE u.id=?1 AND u.password_hash=?2 AND u.disabled=0
+        AND (u.email_verified=1 OR coalesce(?4,p.email_verification_required)=0)
         AND (EXISTS(SELECT 1 FROM student_totp WHERE student_id=u.id)
-          OR EXISTS(SELECT 1 FROM student_passkeys WHERE student_id=u.id))=?",
+          OR EXISTS(SELECT 1 FROM student_passkeys WHERE student_id=u.id))=?3",
         &[
             user["id"].clone(),
             user["password_hash"].clone(),
             json!(pending),
+            json!(email_override),
         ],
     )?;
     let mut writes = vec![guard];
@@ -74,12 +76,16 @@ pub(crate) async fn promote(
     user: &super::Identity,
 ) -> Result<Response> {
     let secret = random(32);
-    let args = [json!(user.token_hash), json!(user.id)];
+    let args = [
+        json!(user.token_hash),
+        json!(user.id),
+        json!(user.email_override),
+    ];
     let guard = db.guard(
         "SELECT 1 FROM student_sessions s JOIN student_users u ON u.id=s.student_id
         JOIN student_settings p ON p.id=1 WHERE token_hash=? AND u.id=?
         AND s.level='pending' AND s.expires_at>unixepoch() AND u.disabled=0
-        AND (u.email_verified=1 OR p.email_verification_required=0)",
+        AND (u.email_verified=1 OR coalesce(?3,p.email_verification_required)=0)",
         &args,
     )?;
     let rotate = db.sql(

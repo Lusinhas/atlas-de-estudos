@@ -5,6 +5,7 @@ use worker::Env;
 
 use super::{limits, session};
 use crate::features::account::{access, authorize, password as credentials};
+use crate::features::student::policy;
 use crate::platform::store::Db;
 use crate::transport::request::{field, header, json_body};
 use crate::transport::response::{Failure, Result};
@@ -14,8 +15,8 @@ pub async fn login(State(env): State<Env>, req: Request) -> Result<Response> {
     access::origin::require(&req, &env)?;
 
     let db = Db::open(&env)?;
-    if crate::features::student::policy::settings(&db).await?["accessRequired"] == true
-    {
+    let access_override = policy::access_required_override(&env);
+    if policy::access_required(&db, access_override).await? {
         return Err(Failure(
             403,
             "STUDENT_SIGNIN_REQUIRED",
@@ -44,7 +45,7 @@ pub async fn login(State(env): State<Env>, req: Request) -> Result<Response> {
     }
 
     let request = Request::from_parts(parts, axum::body::Body::empty());
-    session::issue(&db, &request, &user, None).await
+    session::issue(&db, &request, &user, None, access_override).await
 }
 
 #[worker::send]
@@ -52,7 +53,7 @@ pub async fn password(State(env): State<Env>, req: Request) -> Result<Response> 
     let db = Db::open(&env)?;
     let identity = authorize(&db, &req, &env).await?;
     if identity.student {
-        return crate::features::student::rotate(&db, req, Some(identity)).await;
+        return crate::features::student::rotate(&db, req, Some(identity), &env).await;
     }
 
     let (parts, body) = req.into_parts();
@@ -74,5 +75,12 @@ pub async fn password(State(env): State<Env>, req: Request) -> Result<Response> 
     let replacement =
         credentials::Replacement::read(&data, "newPassword", username)?.encode()?;
     let request = Request::from_parts(parts, axum::body::Body::empty());
-    session::issue(&db, &request, &user, Some((identity, replacement))).await
+    session::issue(
+        &db,
+        &request,
+        &user,
+        Some((identity, replacement)),
+        policy::access_required_override(&env),
+    )
+    .await
 }

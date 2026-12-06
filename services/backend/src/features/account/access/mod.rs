@@ -22,7 +22,12 @@ pub(crate) async fn authorize_admin(
     delegated::authorize(db, req, env, true).await
 }
 
-async fn legacy(db: &Db, req: &Request, env: &worker::Env) -> Result<Identity> {
+async fn legacy(
+    db: &Db,
+    req: &Request,
+    env: &worker::Env,
+    access_override: Option<bool>,
+) -> Result<Identity> {
     let token = cookie(req, "atlas_admin_session");
 
     if token.is_empty() {
@@ -62,6 +67,8 @@ async fn legacy(db: &Db, req: &Request, env: &worker::Env) -> Result<Identity> {
         id: row["admin_id"].clone(),
         role: "admin".into(),
         student: false,
+        access_override,
+        email_override: None,
         management: true,
         session: row["id"].as_str().unwrap().into(),
         username: row["username"].clone(),
