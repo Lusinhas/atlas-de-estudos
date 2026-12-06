@@ -3,14 +3,9 @@ import { searchHistory } from "~/features/editor/history/terms";
 import { type Directory, directory } from "~/features/editor/students/model";
 import type { StudentRole } from "~/features/identity/session/model";
 
-export const resources: Record<string, [string, string]> = {
-  aulas: ["lessons", "Aulas"],
-  questoes: ["questions", "Questões"],
-  redacoes: ["essays", "Redações"],
-  provas: ["exams", "Provas"],
-  instituicoes: ["institutions", "Instituições"],
-  arquivos: ["assets", "Arquivos"],
-};
+import { editorRoute, newRecords, resources } from "./route";
+
+export { resources } from "./route";
 export type Row = Record<string, unknown>;
 export interface EditorState {
   token?: string;
@@ -31,19 +26,7 @@ export interface EditorState {
 }
 
 export async function loadEditor(url: URL, api: Api): Promise<EditorState> {
-  const [, , part = "", record = "", mode = ""] = url.pathname.split("/");
-  const aliases: Record<string, string> = {
-    acervo: "arquivos",
-    midias: "arquivos",
-    propostas: "redacoes",
-    imagens: "arquivos",
-    exportar: "transferir",
-    importar: "transferir",
-    transferencia: "transferir",
-    senha: "conta",
-  };
-  const section = aliases[part] || part;
-  const id = record || url.searchParams.get("id") || "";
+  const { section, id, mode } = editorRoute(url);
   const state: EditorState = {
     section,
     id,
@@ -53,7 +36,7 @@ export async function loadEditor(url: URL, api: Api): Promise<EditorState> {
   const auth = await api("/api/admin/me");
 
   if (!auth.ok) {
-    if (auth.status !== 401 && auth.status !== 403) {
+    if (auth.status !== 401) {
       throw Object.assign(new Error(), { status: auth.status });
     }
 
@@ -90,7 +73,7 @@ export async function loadEditor(url: URL, api: Api): Promise<EditorState> {
     return state;
   }
 
-  if (!["novo", "nova", "criar"].includes(id)) {
+  if (!newRecords.has(id)) {
     state.item = (await json(api, `${base}/${encodeURIComponent(id)}`)).item;
   }
 

@@ -1,5 +1,7 @@
 import { expect, test } from "bun:test";
-import { display, values } from "~/features/editor/fields";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { display, Input, values } from "~/features/editor/fields";
 
 test("unchanged rich blocks and choice metadata survive unrelated edits", () => {
   const content = [{ type: "image", asset: { key: "ilustracao.png" } }];
@@ -24,4 +26,40 @@ test("clearing a publication date sends an explicit null", () => {
   expect(
     values(form, ["publication"], { publishedAt: "2026-01-01T12:00:00Z" }),
   ).toEqual({ publishedAt: null });
+});
+
+test("o gabarito e o formato de questões importadas continuam selecionados", () => {
+  const choices = [{ letter: "F" }, { letter: "II" }];
+  const answer = renderToStaticMarkup(
+    createElement(Input, { name: "answer", value: "F", choices }),
+  );
+  const kind = renderToStaticMarkup(
+    createElement(Input, { name: "kind", value: "somatória" }),
+  );
+
+  expect(answer).toContain('<option value="F" selected="">F</option>');
+  expect(answer).toContain('<option value="II">II</option>');
+  expect(kind).toContain('<option value="somatória" selected="">somatória</option>');
+});
+
+test("uma revisão do texto mantém a ordem publicada e os vínculos das alternativas", () => {
+  const choices = ["F", "C", "A"].map((letter) => ({
+    letter,
+    assetId: `figura-${letter}`,
+    content: [{ type: "paragraph", text: letter }],
+  }));
+  const form = new FormData();
+
+  for (const choice of choices) {
+    form.set(`choice-${choice.letter}`, display(choice.content));
+  }
+  form.set("choice-C", "Revisada");
+
+  expect(values(form, ["choices"], { choices })).toEqual({
+    choices: [
+      choices[0],
+      { ...choices[1], content: [{ type: "paragraph", text: "Revisada" }] },
+      choices[2],
+    ],
+  });
 });

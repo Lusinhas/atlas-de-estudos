@@ -1,35 +1,27 @@
 import { useId } from "react";
 import type { Row } from "~/features/editor/session";
 import { labels, structured } from "./schema";
-import { display } from "./values";
+import { display, letters } from "./values";
 
 interface Field {
   name: string;
   value: unknown;
   options?: Row[];
+  choices?: unknown;
   section?: string;
 }
 
-export function Input({ name, value, options, section }: Field) {
+export function Input({ name, value, options, section, choices }: Field) {
   const id = useId();
   const label =
     name === "context" && section === "redacoes" ? "Textos motivadores" : labels[name];
 
   if (name === "choices") {
     const list: Row[] = Array.isArray(value) ? value : [];
-    const letters = new Set([
-      "A",
-      "B",
-      "C",
-      "D",
-      "E",
-      ...list.map((c) => String(c.letter)),
-    ]);
-
     return (
       <fieldset>
         <legend>Alternativas</legend>
-        {Array.from(letters).map((letter) => (
+        {letters(list).map((letter) => (
           <label key={letter}>
             Alternativa {letter}
             <textarea
@@ -54,7 +46,8 @@ export function Input({ name, value, options, section }: Field) {
 
   if (["kind", "answer", "publication"].includes(name)) {
     const publication = name === "publication";
-    const choices = publication
+    const selected = publication ? "" : display(value);
+    const entries = publication
       ? [
           ["", value ? "Manter publicada" : "Manter em rascunho"],
           value ? ["draft", "Retirar de publicação"] : ["publish", "Publicar aula"],
@@ -65,13 +58,17 @@ export function Input({ name, value, options, section }: Field) {
             ["objetiva", "objetiva"],
             ["discursiva", "discursiva"],
           ]
-        : [["", "Sem gabarito"], ...["A", "B", "C", "D", "E"].map((key) => [key, key])];
+        : [["", "Sem gabarito"], ...letters(choices).map((key) => [key, key])];
+
+    if (selected && !entries.some(([key]) => key === selected)) {
+      entries.push([selected, selected]);
+    }
 
     return (
       <label>
         {label}
-        <select name={name} defaultValue={publication ? "" : display(value)}>
-          {choices.map(([key, text]) => (
+        <select name={name} defaultValue={selected}>
+          {entries.map(([key, text]) => (
             <option value={key} key={key}>
               {text}
             </option>

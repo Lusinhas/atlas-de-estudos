@@ -28,6 +28,13 @@ export function blocks(value: string) {
     : [];
 }
 
+export function letters(choices: unknown) {
+  const rows: Row[] = Array.isArray(choices) ? choices : [];
+  return [
+    ...new Set([...rows.map((row) => String(row.letter)), "A", "B", "C", "D", "E"]),
+  ];
+}
+
 export function values(form: FormData, fields: string[], original?: Row) {
   const output: Row = {};
 
@@ -68,16 +75,8 @@ export function values(form: FormData, fields: string[], original?: Row) {
 
 function choices(form: FormData, previous: unknown) {
   const list: Row[] = Array.isArray(previous) ? previous : [];
-  const letters = new Set([
-    "A",
-    "B",
-    "C",
-    "D",
-    "E",
-    ...list.map((el) => String(el.letter)),
-  ]);
   let changed = false;
-  const next = Array.from(letters).flatMap((letter) => {
+  const next = letters(list).flatMap((letter) => {
     const old = list.find((c) => c.letter === letter);
     const text = String(form.get(`choice-${letter}`) ?? "");
 

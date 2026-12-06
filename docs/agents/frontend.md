@@ -163,6 +163,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/editor/session/index.ts) — Reúne os formulários de conta, o carregador editorial e o cliente de ações autenticadas.
 - [model.ts](../../services/frontend/src/features/editor/session/model.ts) — Carrega a sessão administrativa e consulta o registro, catálogo ou recurso indicado pela rota.
 - [request.ts](../../services/frontend/src/features/editor/session/request.ts) — Executa requisições do editor e fornece ao formulário o estado de envio e erro.
+- [route.ts](../../services/frontend/src/features/editor/session/route.ts) — Reconhece as coleções, os identificadores históricos, as ferramentas e a edição de pistas de questões.
 
 **[features/editor/students/](../../services/frontend/src/features/editor/students/)**
 

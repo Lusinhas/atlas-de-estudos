@@ -63,6 +63,7 @@ export function RecordForm({ state }: { state: EditorState }) {
           name={key}
           section={section}
           options={state.options}
+          choices={draft.fields?.choices}
           value={
             key === "publication" ? draft.fields?.publishedAt : draft.fields?.[key]
           }
@@ -94,7 +95,9 @@ export function RecordForm({ state }: { state: EditorState }) {
         </button>
         <ButtonLink href={back}>Voltar à coleção</ButtonLink>
         {item && resource === "questions" && (
-          <ButtonLink href={`${back}/${state.id}/pistas`}>Editar pistas</ButtonLink>
+          <ButtonLink href={`${back}/${encodeURIComponent(state.id)}/pistas`}>
+            Editar pistas
+          </ButtonLink>
         )}
         {item && (
           <button

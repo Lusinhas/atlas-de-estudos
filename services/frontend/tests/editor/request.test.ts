@@ -1,5 +1,7 @@
 import { expect, spyOn, test } from "bun:test";
+import worker from "~/application/server";
 import { request } from "~/features/editor/session/request";
+import { bindings } from "../worker/requests";
 
 test("a escrita editorial usa a sessão local e recusa redirecionamentos", async () => {
   const transfer = spyOn(globalThis, "fetch").mockResolvedValue(Response.json({}));
@@ -19,4 +21,75 @@ test("a escrita editorial usa a sessão local e recusa redirecionamentos", async
   } finally {
     transfer.mockRestore();
   }
+});
+
+function team(status = 200) {
+  const paths: string[] = [];
+  const API = {
+    async fetch(request: Request) {
+      const path = new URL(request.url).pathname;
+      paths.push(path);
+      if (path === "/api/student/session") {
+        return Response.json({
+          authenticated: false,
+          accessRequired: false,
+          pendingMfa: false,
+          registrationOpen: false,
+          emailVerificationRequired: false,
+          methods: [],
+        });
+      }
+
+      if (path === "/api/admin/me") {
+        return Response.json(
+          { csrfToken: "mock", admin: { role: "admin" } },
+          { status },
+        );
+      }
+
+      return Response.json({ items: [], item: { number: 1, choices: [] } });
+    },
+  };
+  return {
+    paths,
+    get: (path: string) =>
+      worker.fetch(new Request(new URL(path, "https://atlas.test")), {
+        ...bindings,
+        API,
+      }),
+  };
+}
+
+test("o caminho de edição e o parâmetro histórico abrem a mesma questão e suas pistas", async () => {
+  const site = team();
+  const id = "prova% 2/3";
+  const escaped = encodeURIComponent(id);
+
+  for (const path of [`/admin/questoes/${escaped}`, `/admin/questoes?id=${escaped}`]) {
+    const response = await site.get(path);
+    expect(response.status).toBe(200);
+    expect(await response.text()).toContain(`href="/admin/questoes/${escaped}/pistas"`);
+  }
+  expect((await site.get(`/admin/questoes/${escaped}/pistas`)).status).toBe(200);
+  expect(
+    site.paths.filter((path) => path === `/api/admin/questions/${escaped}`),
+  ).toHaveLength(3);
+});
+
+test("rotas de edição inválidas e sessões sem permissão não abrem formulários", async () => {
+  const site = team();
+  for (const path of [
+    "/admin/aulas/registro/pistas",
+    "/admin/questoes/registro/pistas/outra",
+    "/admin/questoes/novo/pistas",
+    "/admin/nao-existe",
+  ]) {
+    expect((await site.get(path)).status).toBe(404);
+  }
+  expect((await site.get("/admin/provas/%")).status).toBe(400);
+  expect(site.paths).not.toContain("/api/admin/me");
+  expect((await team(403).get("/admin")).status).toBe(403);
+  const login = await team(401).get("/admin");
+  expect(login.status).toBe(200);
+  expect(await login.text()).toContain("Acesso da equipe");
 });
