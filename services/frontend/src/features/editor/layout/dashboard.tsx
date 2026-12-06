@@ -33,7 +33,9 @@ export function EditorAccount({
   return (
     <details
       className={
-        compact ? "editor-account editor-account-menu" : "panel editor-account"
+        compact
+          ? "editor-account editor-account-menu"
+          : "panel editor-account disclosure"
       }
     >
       <PanelSummary className="editor-account-summary">
@@ -48,40 +50,42 @@ export function EditorAccount({
         </span>
         <DrawIcon stroke="m6 9 6 6 6-6" size={16} weight={1.65} />
       </PanelSummary>
-      {!compact && !state.studentSession && state.token && (
-        <Account token={state.token} inline />
-      )}
-      <div className="actions">
-        {managesStudents && (
-          <a
-            className="button"
-            href="/admin/estudantes"
-            aria-current={managesAccounts ? "page" : undefined}
-          >
-            Contas e acesso
-          </a>
+      <div className="disclosure-content editor-account-content">
+        {!compact && !state.studentSession && state.token && (
+          <Account token={state.token} inline />
         )}
-        {state.studentSession ? (
-          <ButtonLink href="/conta">Minha conta</ButtonLink>
-        ) : (
-          <>
-            <button
-              type="button"
+        <div className="actions">
+          {managesStudents && (
+            <a
               className="button"
-              onClick={() =>
-                action.run(async () => {
-                  await request("logout", "POST", state.token ?? "");
-                  location.assign("/admin");
-
-                  return undefined;
-                })
-              }
+              href="/admin/estudantes"
+              aria-current={managesAccounts ? "page" : undefined}
             >
-              Sair da administração
-            </button>
-            {compact && <ButtonLink href="/admin/conta">Alterar senha</ButtonLink>}
-          </>
-        )}
+              Contas e acesso
+            </a>
+          )}
+          {state.studentSession ? (
+            <ButtonLink href="/conta">Minha conta</ButtonLink>
+          ) : (
+            <>
+              <button
+                type="button"
+                className="button"
+                onClick={() =>
+                  action.run(async () => {
+                    await request("logout", "POST", state.token ?? "");
+                    location.assign("/admin");
+
+                    return undefined;
+                  })
+                }
+              >
+                Sair da administração
+              </button>
+              {compact && <ButtonLink href="/admin/conta">Alterar senha</ButtonLink>}
+            </>
+          )}
+        </div>
       </div>
       <Toast {...action.notice} />
     </details>

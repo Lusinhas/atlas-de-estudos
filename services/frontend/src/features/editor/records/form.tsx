@@ -50,67 +50,74 @@ export function RecordForm({ state }: { state: EditorState }) {
   }
 
   return (
-    <form
-      key={draft.version}
-      ref={formRef}
-      method="post"
-      className="editor-form panel"
-      onSubmit={submit}
-    >
-      {fields.map((key) => (
-        <Input
-          key={key}
-          name={key}
-          section={section}
-          options={state.options}
-          choices={draft.fields?.choices}
-          value={
-            key === "publication" ? draft.fields?.publishedAt : draft.fields?.[key]
-          }
-        />
-      ))}
-      {verify && (
-        <Review metadata={draft.baseline?.metadata} verified={draft.fields?.verified} />
-      )}
-      {draft.remote && (
-        <Conflict
-          remote={draft.remote}
-          fields={fields}
-          adopt={() => {
-            if (formRef.current) {
-              draft.reconcile(
-                values(new FormData(formRef.current), fields, draft.baseline),
-              );
+    <>
+      <h2 id="editor-record-heading">{item ? "Editar registro" : "Criar registro"}</h2>
+      <form
+        key={draft.version}
+        ref={formRef}
+        method="post"
+        aria-labelledby="editor-record-heading"
+        className="editor-form panel"
+        onSubmit={submit}
+      >
+        {fields.map((key) => (
+          <Input
+            key={key}
+            name={key}
+            section={section}
+            options={state.options}
+            choices={draft.fields?.choices}
+            value={
+              key === "publication" ? draft.fields?.publishedAt : draft.fields?.[key]
             }
-          }}
-        />
-      )}
-      <div className="actions">
-        <button
-          className="button primary"
-          type="submit"
-          disabled={action.pending || !!draft.remote}
-        >
-          {item ? "Salvar registro" : "Criar registro"}
-        </button>
-        <ButtonLink href={back}>Voltar à coleção</ButtonLink>
-        {item && resource === "questions" && (
-          <ButtonLink href={`${back}/${encodeURIComponent(state.id)}/pistas`}>
-            Editar pistas
-          </ButtonLink>
+          />
+        ))}
+        {verify && (
+          <Review
+            metadata={draft.baseline?.metadata}
+            verified={draft.fields?.verified}
+          />
         )}
-        {item && (
+        {draft.remote && (
+          <Conflict
+            remote={draft.remote}
+            fields={fields}
+            adopt={() => {
+              if (formRef.current) {
+                draft.reconcile(
+                  values(new FormData(formRef.current), fields, draft.baseline),
+                );
+              }
+            }}
+          />
+        )}
+        <div className="actions">
           <button
-            className="button"
-            type="button"
-            onClick={remove}
-            disabled={action.pending}
+            className="button primary"
+            type="submit"
+            disabled={action.pending || !!draft.remote}
           >
-            Excluir registro
+            {item ? "Salvar registro" : "Criar registro"}
           </button>
-        )}
-      </div>
-      <Toast {...action.notice} />
-    </form>
+          <ButtonLink href={back}>Voltar à coleção</ButtonLink>
+          {item && resource === "questions" && (
+            <ButtonLink href={`${back}/${encodeURIComponent(state.id)}/pistas`}>
+              Editar pistas
+            </ButtonLink>
+          )}
+          {item && (
+            <button
+              className="button"
+              type="button"
+              onClick={remove}
+              disabled={action.pending}
+            >
+              Excluir registro
+            </button>
+          )}
+        </div>
+        <Toast {...action.notice} />
+      </form>
+    </>
   );
 }

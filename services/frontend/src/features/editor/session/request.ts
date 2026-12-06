@@ -23,11 +23,16 @@ export async function request(
     headers,
     body: data,
   });
-  const result = await res.json();
+  const result = await res.json().catch(() => undefined);
 
-  if (!res.ok) {
+  if (!res.ok || result === undefined) {
+    const message = result?.error?.message;
     throw Object.assign(
-      new Error(result.error?.message || "Não foi possível concluir a ação."),
+      new Error(
+        typeof message === "string" && message.trim()
+          ? message
+          : "Não foi possível concluir a ação.",
+      ),
       {
         status: res.status,
       },

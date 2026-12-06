@@ -1,35 +1,46 @@
-.identity.editor-login {
-  max-width: none;
-  margin-block: 0;
-  padding-block-start: 1.1rem;
+main:has(> .editor-login) {
+  display: grid;
+  align-items: center;
 }
-.editor-login .crumb a {
-  position: relative;
+.editor-login > .hero {
+  margin-bottom: 32px;
 }
-.editor-login .crumb a::after {
-  content: "";
-  position: absolute;
-  inset: -12px -2px;
+.editor-login .hero p {
+  line-height: 1.6;
 }
-.editor-login .crumb a:is(:hover, :focus-visible) {
-  text-decoration: underline;
+.editor-login .editor-form {
+  padding: clamp(16px, 2vw, 26px) clamp(16px, 2vw, 26px) 16px;
+  border-color: #29417d;
+  background: white;
+  box-shadow: 2px 4px #8499c3;
 }
-.identity.editor-login .identity-content h1 {
-  margin-bottom: 0.5rem;
+.editor-login .editor-form :is(label, .secret-field) {
+  gap: 5.6px;
 }
-.editor-login .identity-content > p {
-  max-width: 38ch;
-  color: #435576;
-  line-height: 1.55;
+.editor-login .editor-form label {
+  line-height: 1.28;
 }
-.editor-login .identity-content .editor-form {
-  margin-block: 1rem 0;
+.editor-login .editor-form input:not([type="checkbox"]) {
+  min-height: 42.66px;
+  padding-block: 11.84px;
+  border-color: #778bad;
+  box-shadow: 0 2px #e5eaf3 inset;
+  font-size: 14.24px;
+  line-height: 16.8px;
 }
-.editor-login .identity-visual img {
-  width: 75%;
+.editor-login .button.primary {
+  --button-shadow: #192d76;
+  border: 2px solid var(--button-shadow);
+  min-height: 43px;
+  padding: 9.92px 17.6px;
+}
+@media (max-width: 720px) {
+  .wrap.editor-login {
+    width: calc(100% - 36px);
+  }
 }
 @media (max-width: 690px) {
-  .identity.editor-login {
-    padding-block-start: 0.6rem;
+  .editor-login > .hero {
+    margin-bottom: 25.6px;
   }
 }

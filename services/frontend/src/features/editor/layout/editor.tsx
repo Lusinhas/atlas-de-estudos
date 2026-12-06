@@ -19,9 +19,7 @@ export function Editor({ data }: PageProps) {
   const home = !section;
   const description = home
     ? "Administre os conteúdos e as publicações do Atlas."
-    : id
-      ? resources[section]?.[1]
-      : sections[section as keyof typeof sections]?.[2];
+    : sections[section as keyof typeof sections]?.[2];
 
   return (
     <div className="wrap page editor editor-shell">
@@ -79,10 +77,6 @@ export function Editor({ data }: PageProps) {
 function heading(state: EditorState) {
   if (state.mode === "pistas") {
     return `Questão ${String(state.item?.number ?? "")}`;
-  }
-
-  if (state.id) {
-    return state.item ? "Editar registro" : "Criar registro";
   }
 
   if (state.section === "auditoria") {

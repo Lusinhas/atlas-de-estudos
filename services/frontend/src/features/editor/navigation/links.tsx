@@ -62,7 +62,7 @@ function tools(state: EditorState) {
 }
 
 export function EditorTabs({ state }: { state: EditorState }) {
-  const rail = useTabIndicator(state.section);
+  const rail = useTabIndicator();
 
   return (
     <nav ref={rail} className="editor-tabs" aria-label="Áreas administrativas">

@@ -1,54 +1,43 @@
 import type { FormEvent } from "react";
 import { Action, Secret } from "~/features/identity/controls";
-import { Toast } from "~/ui/elements";
+import { PageHeader, Toast } from "~/ui/elements";
 import { request, useAction } from "./request";
 
 export function Login() {
   return (
-    <div className="wrap identity editor-login">
+    <div className="wrap page editor-login">
       <nav className="crumb" aria-label="Caminho da página">
         <a href="/">Início</a>
         <span aria-hidden="true">/</span>
         <span aria-current="page">Administração</span>
       </nav>
-      <section
-        className="identity-card"
-        data-screen="entrar"
-        aria-labelledby="team-title"
-      >
-        <div className="identity-visual" aria-hidden="true">
-          <img src="/art/sections/area-linguagens.png" alt="" />
-        </div>
-        <div className="identity-content">
-          <h1 id="team-title">Acesso da equipe</h1>
-          <p>
-            Entre com seu usuário editorial para revisar e publicar materiais no Atlas.
-          </p>
-          <Action
-            label="Entrar na administração"
-            perform={async (form) => {
-              await request("login", "POST", "", {
-                username: form.get("usuario"),
-                password: form.get("senha"),
-              });
-              location.reload();
-            }}
-          >
-            <label>
-              Usuário
-              <input
-                name="usuario"
-                autoComplete="username"
-                autoCapitalize="none"
-                required
-              />
-            </label>
-            <Secret name="senha" label="Senha" />
-          </Action>
-        </div>
-      </section>
+      <PageHeader
+        title="Acesso da equipe"
+        description="Entre para revisar e publicar o material da plataforma."
+        image="/art/sections/questions.webp"
+      />
+      <Action label="Entrar na administração" perform={signIn}>
+        <label>
+          Usuário
+          <input
+            name="usuario"
+            autoComplete="username"
+            autoCapitalize="none"
+            required
+          />
+        </label>
+        <Secret name="senha" label="Senha" />
+      </Action>
     </div>
   );
+}
+
+async function signIn(form: FormData) {
+  await request("login", "POST", "", {
+    username: form.get("usuario"),
+    password: form.get("senha"),
+  });
+  location.reload();
 }
 
 export function Account({ token, inline }: { token: string; inline?: boolean }) {

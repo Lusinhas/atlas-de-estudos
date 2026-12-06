@@ -1,6 +1,6 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 import { request, useAction } from "~/features/editor/session";
-import { Toast } from "~/ui/elements";
+import { AtlasIcon, Toast, usePress } from "~/ui/elements";
 import { Imports } from "./imports";
 
 interface Part {
@@ -10,37 +10,85 @@ interface Part {
 }
 
 export function Transfer({ token }: { token: string }) {
+  return (
+    <div className="editor-transfer">
+      <Imports token={token} />
+      <Exports token={token} />
+    </div>
+  );
+}
+
+function Exports({ token }: { token: string }) {
   const [parts, setParts] = useState<Part[]>([]);
+  const [expanded, setExpanded] = useState(false);
+  const panel = useId();
+  const control = usePress<HTMLButtonElement>(true);
   const action = useAction("info");
 
+  function toggle() {
+    if (expanded) {
+      setExpanded(false);
+      return;
+    }
+    action.run(async () => {
+      const plan = await request("export/plan", "GET", token);
+      setParts(plan.parts);
+      setExpanded(plan.parts.length > 0);
+
+      return plan.parts.length ? undefined : "Nenhum volume disponível.";
+    });
+  }
+
   return (
-    <>
-      <h2>Exportar acervo</h2>
-      <div className="editor-form panel">
-        <p>Prepare volumes numerados e escolha quais partes baixar.</p>
+    <section className="editor-transfer-panel">
+      <h2>
+        <AtlasIcon name="notebook" size={18} /> Exportar acervo
+      </h2>
+      <p>Prepare volumes numerados e escolha quais partes baixar.</p>
+      <div className="editor-transfer-actions">
         <button
+          ref={control}
           type="button"
           className="button primary"
+          data-press
           disabled={action.pending}
-          onClick={() =>
-            action.run(async () => {
-              const plan = await request("export/plan", "GET", token);
-              setParts(plan.parts);
-
-              return plan.parts.length ? undefined : "Nenhum volume disponível.";
-            })
-          }
+          aria-expanded={expanded}
+          aria-controls={panel}
+          onClick={toggle}
         >
-          Preparar exportação
+          <span className="editor-transfer-label">
+            <span aria-hidden={action.pending}>
+              {expanded ? "Ocultar volumes" : "Preparar exportação"}
+            </span>
+            <span aria-hidden={!action.pending}>Consultando volumes…</span>
+          </span>
         </button>
-        <Toast {...action.notice} />
-        {parts.map((part) => (
-          <a key={part.url} href={part.url} download={part.filename}>
-            {part.filename} {part.count} registros
-          </a>
-        ))}
+        <div
+          className="editor-transfer-results"
+          id={panel}
+          inert={!expanded}
+          data-expanded={expanded || undefined}
+        >
+          <div>{parts.length > 0 && <Volumes parts={parts} />}</div>
+        </div>
       </div>
-      <Imports token={token} />
-    </>
+      <Toast {...action.notice} />
+    </section>
+  );
+}
+
+function Volumes({ parts }: { parts: Part[] }) {
+  return (
+    <ul className="editor-transfer-volumes">
+      {parts.map((part) => (
+        <li key={part.url}>
+          <a href={part.url} download={part.filename}>
+            <AtlasIcon name="download" size={17} />
+            <span>{part.filename}</span>
+            {part.count != null && <small>{part.count} registros</small>}
+          </a>
+        </li>
+      ))}
+    </ul>
   );
 }

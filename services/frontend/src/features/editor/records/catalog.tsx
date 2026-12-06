@@ -19,20 +19,14 @@ export function Catalog({
   }
 
   const institution = state.section === "instituicoes";
-  const searchable = !["arquivos", "instituicoes"].includes(state.section);
+  const assets = state.section === "arquivos";
   const total = state.total ?? 0;
   const count = `${total} ${total === 1 ? "registro" : "registros"}`;
   return (
     <section className="editor-list editor-records">
-      <h2>
-        {state.section === "arquivos"
-          ? "Arquivos do acervo"
-          : searchable
-            ? "Registros do acervo"
-            : "Instituições cadastradas"}
-      </h2>
-      {children}
-      {searchable && (
+      <h2>{institution ? "Instituições cadastradas" : "Registros do acervo"}</h2>
+      {!assets && children}
+      {!institution && (
         <form method="get" action={path} className="editor-search">
           <label>
             Procurar registro
@@ -46,13 +40,15 @@ export function Catalog({
           <button type="submit" className="button primary">
             Pesquisar registros
           </button>
-          <ButtonLink href={`${path}/novo`}>Criar registro</ButtonLink>
+          {!assets && <ButtonLink href={`${path}/novo`}>Criar registro</ButtonLink>}
         </form>
       )}
       {state.items?.length ? (
         <ul
           className={institution ? "editor-ledger" : "editor-rows"}
-          aria-label={searchable ? "Registros editoriais" : resources[state.section][1]}
+          aria-label={
+            institution ? resources[state.section][1] : "Registros editoriais"
+          }
         >
           {state.items.map((item) => {
             const href = `${path}/${encodeURIComponent(String(item.id))}`;
@@ -111,6 +107,7 @@ export function Catalog({
           <ButtonLink href={next(page + 1)}>Próxima</ButtonLink>
         )}
       </div>
+      {assets && children}
     </section>
   );
 }

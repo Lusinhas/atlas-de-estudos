@@ -39,21 +39,6 @@
   cursor: default;
 }
 
-@media (max-width: 680px) {
-  .editor-login {
-    padding-top: 16px;
-  }
-  .editor-login > .hero {
-    margin-bottom: 24px;
-  }
-  .editor-login .editor-form {
-    padding: 16px;
-  }
-  .editor-login {
-    padding-bottom: 21px;
-  }
-}
-
 .editor-search {
   display: flex;
   flex-wrap: wrap;
@@ -123,6 +108,9 @@
 .editor-disclosure summary::-webkit-details-marker {
   display: none;
 }
+.editor-disclosure:not([open]) summary:is(:hover, :focus-visible) {
+  background: #e3edfc;
+}
 .editor-disclosure[open] summary svg {
   transform: rotate(180deg);
 }
@@ -154,6 +142,11 @@
   padding: 0.62rem 1.1rem;
   border: 2px solid #192d76;
   box-shadow: 0 4px #192d76;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .editor-disclosure summary {
+    transition: background-color 180ms ease;
+  }
 }
 
 .editor-records > .editor-search + :is(ul, p) {
@@ -255,6 +248,7 @@
   justify-items: start;
   gap: 0.25rem;
   min-width: 0;
+  overflow-wrap: anywhere;
 }
 .editor-row-copy h3 {
   margin: 0;

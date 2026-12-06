@@ -63,29 +63,35 @@ export function ManagedAccount({
             ? "E-mail verificado"
             : "Verificação pendente"}
       </p>
-      <details>
+      <details className="disclosure">
         <summary>Editar acesso</summary>
-        <Action
-          label="Atualizar conta"
-          perform={async (form) => {
-            await request(
-              `students/${encodeURIComponent(student.id)}`,
-              "PATCH",
-              token,
-              {
-                role: form.get("role"),
-                disabled: form.has("disabled"),
-              },
-            );
-            location.reload();
-          }}
-        >
-          <Role value={student.role} />
-          <label className="check">
-            <input type="checkbox" name="disabled" defaultChecked={student.disabled} />
-            Desativar conta
-          </label>
-        </Action>
+        <div className="disclosure-content">
+          <Action
+            label="Atualizar conta"
+            perform={async (form) => {
+              await request(
+                `students/${encodeURIComponent(student.id)}`,
+                "PATCH",
+                token,
+                {
+                  role: form.get("role"),
+                  disabled: form.has("disabled"),
+                },
+              );
+              location.reload();
+            }}
+          >
+            <Role value={student.role} />
+            <label className="check">
+              <input
+                type="checkbox"
+                name="disabled"
+                defaultChecked={student.disabled}
+              />
+              Desativar conta
+            </label>
+          </Action>
+        </div>
       </details>
     </li>
   );

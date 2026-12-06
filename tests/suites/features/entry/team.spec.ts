@@ -9,53 +9,44 @@ test("a equipe entra na instalação aberta após corrigir suas credenciais", as
   site,
 }) => {
   await page.goto(`${site.origin}/admin`);
-  await expect(page.getByRole("heading", { name: "Acesso da equipe" })).toBeVisible();
-  const description = page.getByText(/Entre com seu usuário editorial/);
-  const spacing = await description.evaluate((copy) => {
-    const title = copy.previousElementSibling;
-    const label = copy.parentElement?.querySelector("label");
-    if (!title || !label) {
-      throw new Error("A descrição deve ligar o título ao primeiro campo.");
-    }
-
-    const bounds = copy.getBoundingClientRect();
-    const line = Number.parseFloat(getComputedStyle(copy).lineHeight);
-
-    return [
-      (bounds.top - title.getBoundingClientRect().bottom) / line,
-      (label.getBoundingClientRect().top - bounds.bottom) / line,
-    ];
-  });
-  expect(Math.min(...spacing)).toBeGreaterThan(0);
-  expect(spacing[0]).toBeLessThan(0.4);
-  expect(spacing[1]).toBeLessThan(0.8);
+  const heading = page.getByRole("heading", { name: "Acesso da equipe" });
+  await expect(heading).toBeVisible();
+  await expect(page.getByText(/Entre para revisar e publicar/)).toBeVisible();
 
   const navigation = page.getByRole("navigation", { name: "Caminho da página" });
   await expect(navigation.getByRole("link", { name: "Início" })).toHaveAttribute(
     "href",
     "/",
   );
-  const heading = page.getByRole("heading", { name: "Acesso da equipe" });
   const geometry = await heading.evaluate((title) => {
-    const crumb = title.closest("main")?.querySelector("nav");
-    const card = title.closest("section");
-    if (!crumb || !card) {
-      throw new Error("O caminho e o formulário devem aparecer juntos.");
+    const banner = title.closest("header");
+    const form = banner?.nextElementSibling;
+    const crumb = banner?.previousElementSibling;
+    if (!banner || form?.tagName !== "FORM" || crumb?.tagName !== "NAV") {
+      throw new Error("A tela deve reunir o caminho, a faixa e o formulário.");
     }
 
     const titleBox = title.getBoundingClientRect();
     const crumbBox = crumb.getBoundingClientRect();
-    const cardBox = card.getBoundingClientRect();
+    const bannerBox = banner.getBoundingClientRect();
+    const formBox = form.getBoundingClientRect();
     return {
       lines: titleBox.height / Number.parseFloat(getComputedStyle(title).lineHeight),
-      separation: cardBox.top - crumbBox.bottom,
-      alignment: Math.abs(crumbBox.left - cardBox.left),
+      navigationGap: bannerBox.top - crumbBox.bottom,
+      formGap: formBox.top - bannerBox.bottom,
+      alignment:
+        Math.abs(crumbBox.left - bannerBox.left) +
+        Math.abs(formBox.left - bannerBox.left),
+      widthDifference: Math.abs(formBox.width - bannerBox.width),
     };
   });
   expect(geometry.lines).toBeCloseTo(1);
-  expect(geometry.separation).toBeGreaterThan(0);
-  expect(geometry.separation).toBeLessThan(24);
+  expect(geometry.navigationGap).toBeGreaterThan(0);
+  expect(geometry.navigationGap).toBeLessThan(24);
+  expect(geometry.formGap).toBeGreaterThanOrEqual(24);
+  expect(geometry.formGap).toBeLessThan(34);
   expect(geometry.alignment).toBeLessThan(1);
+  expect(geometry.widthDifference).toBeLessThan(1);
   const password = page.getByLabel("Senha", { exact: true });
   await page.getByLabel("Usuário", { exact: true }).fill(editor);
   await password.fill(crypto.randomUUID());

@@ -66,6 +66,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/editor/tools/index.ts) — Reúne os estilos das ferramentas de gestão de contas e de pistas.
 - [access.css](../../services/frontend/src/styles/editor/tools/access.css) — Organiza as políticas de acesso, o diretório de estudantes e o formulário de pistas em telas grandes e pequenas.
 - [hints.css](../../services/frontend/src/styles/editor/tools/hints.css) — Apresenta o enunciado e a sequência de escrita das pistas em uma única folha.
+- [transfer.css](../../services/frontend/src/styles/editor/tools/transfer.css) — Dispõe os cartões de importação e exportação, a escolha de arquivos e o progresso dos volumes.
 
 ## [home/](../../services/frontend/src/styles/home/)
 

@@ -14,16 +14,18 @@ export function Conflict({
     <aside className="panel">
       <h3>O registro mudou durante a edição.</h3>
       <p>Confira a versão atual do acervo e concilie suas alterações.</p>
-      <details>
+      <details className="disclosure">
         <summary>Ver versão atual</summary>
-        <dl>
-          {fields.map((key) => (
-            <div key={key}>
-              <dt>{labels[key]}</dt>
-              <dd>{display(remote[key]) || "—"}</dd>
-            </div>
-          ))}
-        </dl>
+        <div className="disclosure-content">
+          <dl>
+            {fields.map((key) => (
+              <div key={key}>
+                <dt>{labels[key]}</dt>
+                <dd>{display(remote[key]) || "—"}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
       </details>
       <button className="button" type="button" onClick={adopt}>
         Usar versão atual como base

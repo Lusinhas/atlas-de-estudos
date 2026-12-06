@@ -23,6 +23,21 @@ test("a escrita editorial usa a sessão local e recusa redirecionamentos", async
   }
 });
 
+test("falhas de acesso editorial sem JSON preservam o status e o aviso em português", async () => {
+  const transfer = spyOn(globalThis, "fetch").mockResolvedValue(
+    new Response("Bad Gateway", { status: 502 }),
+  );
+
+  try {
+    await expect(request("export/plan", "GET", "mock")).rejects.toMatchObject({
+      status: 502,
+      message: "Não foi possível concluir a ação.",
+    });
+  } finally {
+    transfer.mockRestore();
+  }
+});
+
 function team(status = 200) {
   const paths: string[] = [];
   const API = {
@@ -59,6 +74,26 @@ function team(status = 200) {
       }),
   };
 }
+
+test("o HTML editorial mantém a coleção, os campos da proposta e a busca de arquivos", async () => {
+  const site = team();
+  const essay = await site.get("/admin/redacoes?id=novo");
+  const essayHtml = await essay.text();
+  expect(essay.status).toBe(200);
+  expect(essayHtml).toMatch(/<h1[^>]*>Redações<\/h1>/u);
+  expect(essayHtml).toMatch(/<h2[^>]*>Criar registro<\/h2>/u);
+  expect(essayHtml).toMatch(/name="title"[\s\S]*name="slug"[\s\S]*name="year"/u);
+  expect(essayHtml).toMatch(
+    /name="context"[\s\S]*<input\b(?=[^>]*name="sourceUrl")(?=[^>]*type="url")/u,
+  );
+
+  const assets = await site.get("/admin/arquivos?busca=mapa");
+  const assetHtml = await assets.text();
+  expect(assets.status).toBe(200);
+  expect(assetHtml).toMatch(/action="\/admin\/arquivos"[\s\S]*name="busca"/u);
+  expect(assetHtml).toContain('value="mapa"');
+  expect(assetHtml).not.toContain('href="/admin/arquivos/novo"');
+});
 
 test("o caminho de edição e o parâmetro histórico abrem a mesma questão e suas pistas", async () => {
   const site = team();

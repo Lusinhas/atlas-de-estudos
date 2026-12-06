@@ -10,7 +10,7 @@ export const labels = {
   answer: "Gabarito",
   choices: "Alternativas",
   moduleId: "Etapa vinculada",
-  slug: "Identificador de URL",
+  slug: "Identificador na URL",
   title: "Título",
   subtitle: "Subtítulo",
   content: "Conteúdo",
@@ -23,6 +23,7 @@ export const labels = {
   alt: "Texto alternativo",
   caption: "Legenda",
   credit: "Crédito",
+  sourceUrl: "Endereço da fonte",
 };
 
 export type FieldName = keyof typeof labels;
@@ -39,7 +40,7 @@ export const fieldSets: Record<string, readonly FieldName[]> = {
     "choices",
   ],
   lessons: ["moduleId", "slug", "title", "subtitle", "content", "publication"],
-  essays: ["slug", "year", "title", "institutionId", "theme", "context"],
+  essays: ["title", "slug", "year", "institutionId", "theme", "context", "sourceUrl"],
   exams: ["institutionId", "year", "title", "phase", "booklet"],
   institutions: ["name", "shortName", "slug"],
   assets: ["alt", "caption", "credit"],
@@ -50,6 +51,8 @@ export function inputType(name: FieldName) {
     case "number":
     case "year":
       return "number";
+    case "sourceUrl":
+      return "url";
     case "statement":
     case "context":
     case "content":

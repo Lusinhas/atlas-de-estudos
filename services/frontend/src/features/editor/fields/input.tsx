@@ -14,7 +14,7 @@ interface Field {
 export function Input({ name, value, options, section, choices }: Field) {
   const id = useId();
   const label =
-    name === "context" && section === "redacoes" ? "Textos motivadores" : labels[name];
+    name === "context" && section === "redacoes" ? "Textos de apoio" : labels[name];
 
   const type = inputType(name);
 

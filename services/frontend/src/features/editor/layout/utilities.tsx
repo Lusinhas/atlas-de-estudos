@@ -38,58 +38,60 @@ export function Utilities({ state }: { state: EditorState }) {
   const title = upload ? "Enviar arquivo" : "Cadastrar instituição";
 
   return (
-    <details className="editor-disclosure">
+    <details className="editor-disclosure disclosure">
       <PanelSummary>
         {title}
         <DrawIcon stroke="m6 9 6 6 6-6" size={16} weight={1.65} />
       </PanelSummary>
-      <form method="post" className="panel editor-form" onSubmit={submit}>
-        {upload ? (
-          <>
-            <label>
-              Chave no acervo
-              <input name="key" />
-            </label>
-            <label>
-              Arquivo
-              <input
-                name="file"
-                type="file"
-                required
-                accept="image/png,image/jpeg,image/webp"
-              />
-            </label>
-            <label>
-              Texto alternativo
-              <input name="alt" />
-            </label>
-          </>
-        ) : (
-          <>
-            <label>
-              Nome completo
-              <input name="name" required />
-            </label>
-            <label>
-              Sigla
-              <input name="shortName" required />
-            </label>
-            <label>
-              Identificador na URL
-              <input name="slug" placeholder="universidade-exemplo" required />
-            </label>
-          </>
-        )}
-        <button className="button primary" disabled={action.pending} type="submit">
-          {institution ? "Salvar instituição" : title}
-        </button>
-        <Toast {...action.notice} />
-        {saved && (
-          <ButtonLink href={`/admin/${state.section}/${encodeURIComponent(saved)}`}>
-            Editar registro
-          </ButtonLink>
-        )}
-      </form>
+      <div className="disclosure-content">
+        <form method="post" className="panel editor-form" onSubmit={submit}>
+          {upload ? (
+            <>
+              <label>
+                Chave no acervo
+                <input name="key" />
+              </label>
+              <label>
+                Arquivo
+                <input
+                  name="file"
+                  type="file"
+                  required
+                  accept="image/png,image/jpeg,image/webp"
+                />
+              </label>
+              <label>
+                Texto alternativo
+                <input name="alt" />
+              </label>
+            </>
+          ) : (
+            <>
+              <label>
+                Nome completo
+                <input name="name" required />
+              </label>
+              <label>
+                Sigla
+                <input name="shortName" required />
+              </label>
+              <label>
+                Identificador na URL
+                <input name="slug" placeholder="universidade-exemplo" required />
+              </label>
+            </>
+          )}
+          <button className="button primary" disabled={action.pending} type="submit">
+            {institution ? "Salvar instituição" : title}
+          </button>
+          <Toast {...action.notice} />
+          {saved && (
+            <ButtonLink href={`/admin/${state.section}/${encodeURIComponent(saved)}`}>
+              Editar registro
+            </ButtonLink>
+          )}
+        </form>
+      </div>
     </details>
   );
 }

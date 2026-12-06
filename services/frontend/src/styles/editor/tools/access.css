@@ -21,7 +21,7 @@
   color: #3657a8;
   flex: none;
 }
-.managed-account details[open] .editor-form {
+.managed-account .editor-form {
   max-width: 28rem;
   margin: 8px 0;
 }
