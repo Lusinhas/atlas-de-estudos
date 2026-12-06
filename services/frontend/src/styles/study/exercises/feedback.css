@@ -31,6 +31,9 @@
 }
 .st-exercise .st-summary[open] > summary {
   background: #e8f0fc;
+  border-color: #9bb2d3;
+  box-shadow: 0 2px #afc3df;
+  color: #244574;
 }
 .st-exercise .st-summary > .rich {
   padding: 4.48px 1.28px 0;

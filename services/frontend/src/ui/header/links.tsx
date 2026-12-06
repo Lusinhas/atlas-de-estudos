@@ -20,7 +20,7 @@ export function isSectionPage(path: string) {
   return path !== "/admin" && destinations.some(([href]) => href === path);
 }
 
-export function sectionSlide(from: number, to: number) {
+export function sectionSlide(from: number, to: number, distance: number) {
   const source = destinations[from]?.[0];
   const target = destinations[to]?.[0];
   if (
@@ -34,7 +34,9 @@ export function sectionSlide(from: number, to: number) {
   }
 
   // O caderno e a sincronização ocupam a mesma posição após as seções de estudo.
-  return Math.min(to, sections.length) < Math.min(from, sections.length) ? -36 : 36;
+  return Math.min(to, sections.length) < Math.min(from, sections.length)
+    ? -distance
+    : distance;
 }
 
 export function sectionOrder(path: string) {

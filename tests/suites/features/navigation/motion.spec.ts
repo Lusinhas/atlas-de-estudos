@@ -90,6 +90,7 @@ test("o carregamento da seção sinaliza a espera e respeita movimento reduzido"
 test("as seções deslizam na direção de leitura e respeitam movimento reduzido", async ({
   page,
 }) => {
+  const distance = (page.viewportSize()?.width ?? 1440) <= 720 ? 16 : 36;
   await page.addInitScript(() => {
     window.addEventListener("pagereveal", ({ viewTransition }) => {
       if (!viewTransition) {
@@ -119,7 +120,7 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
 
   await navigation.getByRole("link", { name: "Treinos" }).click();
 
-  await expect.poll(() => movement(page)).toBe("0.23s|0.245s|36px");
+  await expect.poll(() => movement(page)).toBe(`0.23s|0.245s|${distance}px`);
   const curve = "cubic-bezier(0.22, 0.78, 0.28, 1)";
   await expect
     .poll(() =>
@@ -142,13 +143,13 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
   await expect(navigation.getByRole("link", { name: "Treinos" })).toBeInViewport();
   await navigation.getByRole("link", { name: "Aulas" }).click();
 
-  await expect.poll(() => movement(page)).toBe("0.23s|0.245s|-36px");
+  await expect.poll(() => movement(page)).toBe(`0.23s|0.245s|-${distance}px`);
   await expect.poll(() => previousSection(page)).toBe("none");
 
   await page.emulateMedia({ reducedMotion: "reduce" });
   await navigation.getByRole("link", { name: "Treinos" }).click();
 
-  await expect.poll(() => movement(page)).toBe("0s|0s|36px");
+  await expect.poll(() => movement(page)).toBe(`0s|0s|${distance}px`);
 });
 
 function previousSection(page: Page) {
@@ -225,6 +226,7 @@ test("a entrada alternativa contém o deslocamento e libera a largura ao termina
 test("a transição compõe o conteúdo só durante a troca de documento e o histórico", async ({
   page,
 }) => {
+  const distance = (page.viewportSize()?.width ?? 1440) <= 720 ? 16 : 36;
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.addInitScript(() => {
     function snapshots() {
@@ -290,7 +292,10 @@ test("a transição compõe o conteúdo só durante a troca de documento e o his
     );
     await page.evaluate(() => document.activeViewTransition?.finished);
     await expect(content).toHaveCSS("view-transition-name", "none");
-    await expect(root).toHaveCSS("--arrival-offset", step === 1 ? "-36px" : "36px");
+    await expect(root).toHaveCSS(
+      "--arrival-offset",
+      `${step === 1 ? -distance : distance}px`,
+    );
 
     if ((await root.getAttribute("data-page-snapshots")) === "fallback") {
       await expect(content).toHaveCSS("animation-name", "atlas-arrive");

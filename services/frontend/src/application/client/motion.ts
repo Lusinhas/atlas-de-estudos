@@ -37,7 +37,8 @@ export function entryMotion() {
   paintSections(before);
 
   function arrive(source = before) {
-    const slide = source === null ? undefined : sectionSlide(source, after);
+    const distance = window.matchMedia("(max-width: 720px)").matches ? 16 : 36;
+    const slide = source === null ? undefined : sectionSlide(source, after, distance);
     root.classList.toggle("section-arrival", slide !== undefined);
     if (source === null) {
       return;
@@ -46,7 +47,7 @@ export function entryMotion() {
     let offset = slide ?? (after >= 0 && after < source ? -36 : 36);
     const activation = window.navigation?.activation;
     if (slide && activation?.navigationType === "traverse" && activation.from) {
-      offset = activation.entry.index < activation.from.index ? -36 : 36;
+      offset = activation.entry.index < activation.from.index ? -distance : distance;
     }
 
     root.style.setProperty("--arrival-offset", `${offset}px`);
