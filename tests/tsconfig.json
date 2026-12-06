@@ -5,7 +5,8 @@
     "moduleResolution": "Bundler",
     "paths": {
       "~/*": ["./suites/*"],
-      "@scripts/*": ["../scripts/*"]
+      "@scripts/*": ["../scripts/*"],
+      "@frontend/*": ["../services/frontend/*"]
     },
     "lib": ["ES2023", "DOM", "DOM.Iterable"],
     "types": ["bun"],

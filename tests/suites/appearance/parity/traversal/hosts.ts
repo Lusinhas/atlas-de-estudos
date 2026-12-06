@@ -1,10 +1,48 @@
-import type { Browser, BrowserContext, Page } from "@playwright/test";
+import { join } from "node:path";
+import { catalog } from "@frontend/scripts/assets/catalog";
+import type { Browser, BrowserContext, Page, Route } from "@playwright/test";
 import { production, startCandidate, startRestricted } from "~/appearance/hosting";
 import type { PublishedPolicy } from "~/appearance/hosting/policy";
 import type { ReplicaPair } from "~/appearance/hosting/replicas";
 import type { Side } from "~/appearance/parity/exploration/contract";
 import { openPage, reader } from "~/appearance/parity/session";
 import type { Environment, Stage } from "./options";
+
+let localArt: Promise<Map<string, string>> | undefined;
+
+async function fixtureImage(route: Route, url: URL) {
+  if (
+    url.origin !== "https://cdn-icons-png.flaticon.com" ||
+    route.request().method() !== "GET" ||
+    route.request().resourceType() !== "image"
+  ) {
+    return false;
+  }
+
+  localArt ??= catalog().then(
+    (entries) =>
+      new Map(
+        entries.filter((asset) => asset.work).map((asset) => [asset.url, asset.path]),
+      ),
+  );
+  const path = (await localArt).get(url.href);
+
+  if (!path) {
+    return false;
+  }
+
+  const file = Bun.file(join("services/frontend/dist", path));
+
+  if (!(await file.exists())) {
+    return false;
+  }
+
+  await route.fulfill({
+    body: Buffer.from(await file.arrayBuffer()),
+    contentType: file.type,
+  });
+  return true;
+}
 
 export async function publishedHost(
   browser: Browser,
@@ -102,7 +140,7 @@ export async function disposablePages(
       const url = new URL(route.request().url());
       if (url.origin === origin) {
         await route.fallback();
-      } else {
+      } else if (!(await fixtureImage(route, url))) {
         await route.abort("blockedbyclient");
       }
     });

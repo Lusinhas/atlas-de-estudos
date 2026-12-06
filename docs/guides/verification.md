@@ -143,7 +143,7 @@ bun run install:all
 bun run --bun build
 ```
 
-Na raiz da candidata, configure as duas entradas e execute a exploração. O checkout histórico não inclui a distribuição de ilustrações e fontes. Assim como no CI, compartilhe esses recursos do build local sem sobrescrever arquivos do checkout histórico, mantendo seus Workers e migrações originais. O logotipo histórico vem do commit em que esse arquivo foi publicado no Git.
+Na raiz da candidata, configure as duas entradas e execute a exploração. O checkout histórico não inclui a distribuição de ilustrações e fontes. Assim como no CI, compartilhe esses recursos do build local sem sobrescrever arquivos do checkout histórico, mantendo seus Workers e migrações originais. O logotipo histórico vem do commit em que esse arquivo foi publicado no Git. Pedidos antigos ao CDN de ilustrações recebem a obra correspondente do catálogo local quando há correspondência exata de URL.
 
 ```sh
 export ATLAS_LEGACY_ROOT=/caminho/do/checkout-historico
@@ -182,5 +182,7 @@ O Chromium amostra as mudanças entre 0 e 850 ms, com mais pontos para efeitos C
 | Rotação | 0,3 grau |
 | Canais RGB e alfa | 5 unidades de cor e 0,035 de alfa |
 | Posição e dimensão | 1,25 px |
+
+Quando a ação carrega uma nova página, o comparador aguarda a resposta GET nos dois lados para medir a saída. Ele libera a leitura e mede a entrada no destino. Assim, o relatório distingue uma animação do link ou da barra de carregamento de uma animação da página que acabou de abrir.
 
 A inspeção acompanha estilos computados, animações nativas e mudanças do DOM durante a interação. Animações desenhadas em canvas e quadros internos de vídeos e imagens animadas exigem uma verificação visual específica.
