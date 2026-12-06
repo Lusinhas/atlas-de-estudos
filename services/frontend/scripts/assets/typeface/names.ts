@@ -1,13 +1,14 @@
-const replacements = new Map([
-  [1, "Atlas Incisa"],
-  [3, "1.001;Atlas;AtlasIncisa"],
-  [4, "Atlas Incisa"],
-  [6, "AtlasIncisa"],
-  [16, "Atlas Incisa"],
-  [17, "Regular"],
-]);
+export function familyNames(original: Buffer, family = "Atlas Incisa") {
+  const compact = family.replaceAll(" ", "");
+  const replacements = new Map([
+    [1, family],
+    [3, `1.001;Atlas;${compact}`],
+    [4, family],
+    [6, compact],
+    [16, family],
+    [17, "Regular"],
+  ]);
 
-export function familyNames(original: Buffer) {
   const table = Buffer.from(original);
   const count = table.readUInt16BE(2);
   const storage = table.readUInt16BE(4);

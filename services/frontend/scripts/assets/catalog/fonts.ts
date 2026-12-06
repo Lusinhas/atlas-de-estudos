@@ -1,17 +1,17 @@
 const cdn = "https://cdn.jsdelivr.net/npm/@fontsource-variable";
-const inter = `${cdn}/inter@5.3.0`;
+const instrument = `${cdn}/instrument-sans@5.3.1`;
 const bricolage = `${cdn}/bricolage-grotesque@5.3.0`;
 
 export const fonts = [
   {
-    path: "fonts/inter/normal.woff2",
-    url: `${inter}/files/inter-latin-wght-normal.woff2`,
-    hash: "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+    path: "fonts/instrument/normal.woff2",
+    url: `${instrument}/files/instrument-sans-latin-wght-normal.woff2`,
+    hash: "2ee17598a98d8a59e4df8152d015bec9ab8e4d5672cc0ab42bef806b568e3971",
   },
   {
-    path: "fonts/inter/italic.woff2",
-    url: `${inter}/files/inter-latin-wght-italic.woff2`,
-    hash: "7291b5970da2237441273c03b424a504b70b18f09791473fab99687dcc314720",
+    path: "fonts/instrument/italic.woff2",
+    url: `${instrument}/files/instrument-sans-latin-wght-italic.woff2`,
+    hash: "77210cdde0281b5ecb0d592e063a98656f1bc36993a3b98f506eb91ff4a433a5",
   },
   {
     path: "fonts/incisa/latin.woff2",
@@ -19,9 +19,9 @@ export const fonts = [
     hash: "a756882d8a7802ebd4663b4544a62ebedafc7227c1c159ab95eea61393af3f8e",
   },
   {
-    path: "fonts/inter/OFL.txt",
-    url: `${inter}/LICENSE`,
-    hash: "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+    path: "fonts/instrument/OFL.txt",
+    url: `${instrument}/LICENSE`,
+    hash: "c27a3c53c3beed7f5c26853afa15991478ff7145d3754a36b0382f84e10c0d03",
   },
   {
     path: "fonts/incisa/OFL.txt",

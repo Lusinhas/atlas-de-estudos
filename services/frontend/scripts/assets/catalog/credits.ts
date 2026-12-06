@@ -20,8 +20,8 @@ export function credits(assets: Credit[]) {
     "",
     ...lines,
     "",
-    "Inter e Atlas Incisa (derivada de Bricolage Grotesque) · SIL Open Font License 1.1",
-    "/fonts/inter/OFL.txt",
+    "Instrument Sans, Atlas Incisa e Atlas Incisa Pixel (derivadas de Bricolage Grotesque) · SIL Open Font License 1.1",
+    "/fonts/instrument/OFL.txt",
     "/fonts/incisa/OFL.txt",
     "",
   ].join("\n");

@@ -31,7 +31,8 @@ export const resources = [
   "/app.css",
   "/math/katex.min.css",
   "/fonts/incisa/latin.woff2",
-  "/fonts/inter/normal.woff2",
+  "/fonts/instrument/normal.woff2",
+  "/fonts/instrument/italic.woff2",
 ];
 
 export function readerUrl(id: string) {

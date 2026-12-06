@@ -9,8 +9,8 @@ export async function writeNotices(builds: Bun.BuildOutput[]) {
   const sections = [
     "Atlas de Estudos",
     await Bun.file("../../LICENSE").text(),
-    "Inter · /fonts/inter/OFL.txt",
-    "Atlas Incisa (derivada de Bricolage Grotesque) · /fonts/incisa/OFL.txt",
+    "Instrument Sans · /fonts/instrument/OFL.txt",
+    "Atlas Incisa e Atlas Incisa Pixel (derivadas de Bricolage Grotesque) · /fonts/incisa/OFL.txt",
     "Fontes matemáticas KaTeX · /math/fonts/OFL.txt",
     "Ilustrações · /art/credits.txt",
     "Swagger UI · /api/docs/license.txt · /api/docs/notice.txt · /api/docs/swagger-ui-bundle.js.LICENSE.txt · /api/docs/components.txt",
