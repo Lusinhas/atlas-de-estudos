@@ -140,6 +140,12 @@ test("valida a origem dos links de e-mail antes de chamar o Wrangler", async () 
       }),
     ).rejects.toThrow("WEB_DOMAIN");
     expect(calls).toBe(0);
+
+    await release("migrate-remote", async (args) => {
+      expect(args.slice(0, 4)).toEqual(["d1", "migrations", "apply", "DB"]);
+      calls++;
+    });
+    expect(calls).toBe(1);
   } finally {
     Bun.env.WEB_DOMAIN = settings.WEB_DOMAIN;
     if (previousSender === undefined) {
