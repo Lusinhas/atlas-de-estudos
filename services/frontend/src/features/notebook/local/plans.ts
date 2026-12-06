@@ -1,4 +1,4 @@
-import { entries, update } from "./records";
+import { entries, update } from "~/features/notebook/records";
 
 export interface Step {
   id: string;

@@ -2,20 +2,6 @@ import type { Entry, Fields } from "~/features/notebook/database";
 import { read, transaction } from "~/features/notebook/database";
 import { active, database } from "~/features/notebook/profile";
 
-export async function snapshot(): Promise<{ owner: string; rows: Entry[] }> {
-  const db = await database();
-  return transaction(db, ["meta", "records"], false, async (tx) => {
-    const { owner } = await active(tx);
-    const rows = await read(tx.objectStore("records").getAll());
-
-    return { owner, rows };
-  });
-}
-
-export async function entries() {
-  return (await snapshot()).rows;
-}
-
 export type Change = (previous: Fields) => Fields | null;
 
 export async function update(
@@ -55,42 +41,6 @@ export async function update(
   window.dispatchEvent(new Event("atlas-notebook"));
 }
 
-export async function findEntry(
-  collection: string,
-  ids: string[],
-  field?: string,
-  match?: string,
-) {
-  return transaction(await database(), ["meta", "records"], false, async (tx) => {
-    await active(tx);
-
-    const table = tx.objectStore("records");
-
-    for (const id of ids) {
-      const row: Entry | undefined = await read(table.get([collection, id]));
-
-      if (row && !row.deletedAt) {
-        return row;
-      }
-    }
-
-    if (field && match) {
-      const rows: Entry[] = await read(table.index("by-collection").getAll(collection));
-      return rows.find((row) => !row.deletedAt && row.value[field] === match);
-    }
-  });
-}
-
-export async function readRecord(collection: string, id: string) {
-  return (await findEntry(collection, [id]))?.value;
-}
-
 export async function saveRecord(collection: string, id: string, fields: Fields) {
   await update(collection, id, () => fields);
-}
-
-export async function listRecords(collection: string) {
-  return (await entries())
-    .filter((row) => !row.deletedAt && row.collection === collection)
-    .map((row) => ({ id: row.recordId, value: row.value }));
 }

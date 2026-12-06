@@ -1,5 +1,5 @@
 import type { Fields } from "~/features/notebook/database";
-import { entries, update } from "./records";
+import { listCollections, update } from "~/features/notebook/records";
 
 export interface Attempt extends Fields {
   questionId: string;
@@ -37,33 +37,28 @@ export async function saveAttempt(attempt: Attempt, expectedOwner?: string) {
 }
 
 export async function listAttempts(): Promise<Attempt[]> {
-  const rows = (await entries()).filter((row) => !row.deletedAt);
+  const [answers, settings] = await listCollections("answer", "setting");
   const reasons = new Map(
-    rows
-      .filter(
-        (r) => r.collection === "setting" && r.recordId.startsWith("question-error:"),
-      )
-      .map((r) => [r.value.id, r.value]),
+    settings
+      .filter(({ recordId }) => recordId.startsWith("question-error:"))
+      .map(({ value }) => [value.id, value]),
   );
 
-  return rows
-    .filter((r) => r.collection === "answer")
-    .map((row) => {
-      const value = row.value;
-      const reason = reasons.get(row.recordId);
+  return answers.map(({ recordId: id, value }) => {
+    const reason = reasons.get(id);
 
-      return {
-        ...value,
-        questionId: row.recordId,
-        choice: String(value.choice ?? ""),
-        correct: typeof value.correct === "boolean" ? value.correct : null,
-        title: String(value.questionTitle ?? value.title ?? "Questão"),
-        url: String(value.href ?? `/questoes/${encodeURIComponent(row.recordId)}`),
-        reason: String(reason?.reason ?? value.reason ?? ""),
-        subjectSlug: String(reason?.subjectId ?? value.subjectSlug ?? ""),
-        reviewLater: !!value.review,
-      };
-    });
+    return {
+      ...value,
+      questionId: id,
+      choice: String(value.choice ?? ""),
+      correct: typeof value.correct === "boolean" ? value.correct : null,
+      title: String(value.questionTitle ?? value.title ?? "Questão"),
+      url: String(value.href ?? `/questoes/${encodeURIComponent(id)}`),
+      reason: String(reason?.reason ?? value.reason ?? ""),
+      subjectSlug: String(reason?.subjectId ?? value.subjectSlug ?? ""),
+      reviewLater: !!value.review,
+    };
+  });
 }
 
 export async function saveReason(id: string, reason: string, expectedOwner?: string) {

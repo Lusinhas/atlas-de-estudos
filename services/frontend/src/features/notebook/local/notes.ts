@@ -1,4 +1,4 @@
-import { findEntry, update } from "./records";
+import { findEntry, update } from "~/features/notebook/records";
 
 async function sheet(collection: string, kind: string, id: string, url?: string) {
   const ids = [`${kind}:${id}`, id];

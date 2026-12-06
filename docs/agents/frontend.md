@@ -354,7 +354,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/notebook/local/index.ts) — Expõe registros, respostas, planos, notas e a identificação do perfil ativo para os fluxos de estudo.
 - [notes.ts](../../services/frontend/src/features/notebook/local/notes.ts) — Consulta e grava anotações, conclusão de aulas e rascunhos de redação.
 - [plans.ts](../../services/frontend/src/features/notebook/local/plans.ts) — Consulta habilidades de uma questão e agenda as etapas correspondentes na fila de revisão.
-- [records.ts](../../services/frontend/src/features/notebook/local/records.ts) — Lê e atualiza registros do perfil preservando as mudanças que devem ser sincronizadas.
 
 **[features/notebook/overview/](../../services/frontend/src/features/notebook/overview/)**
 
@@ -370,6 +369,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [legacy.ts](../../services/frontend/src/features/notebook/profile/legacy.ts) — Migra vínculos e registros de instalações anteriores para o esquema por perfil.
 - [state.ts](../../services/frontend/src/features/notebook/profile/state.ts) — Inicializa o perfil local e recupera a associação entre o aparelho e o dono do caderno.
 - [switch.ts](../../services/frontend/src/features/notebook/profile/switch.ts) — Troca o dono ativo do caderno e propaga essa mudança às telas dependentes.
+
+**[features/notebook/records/](../../services/frontend/src/features/notebook/records/)**
+
+- [index.ts](../../services/frontend/src/features/notebook/records/index.ts) — Expõe as operações de consulta e gravação dos registros locais.
+- [read.ts](../../services/frontend/src/features/notebook/records/read.ts) — Consulta o perfil e os registros na mesma transação. Usa o índice de coleção nas leituras de progresso e de tentativas.
+- [write.ts](../../services/frontend/src/features/notebook/records/write.ts) — Atualiza um registro do perfil, calcula sua versão e propaga a alteração para as telas do caderno.
 
 **[features/notebook/review/](../../services/frontend/src/features/notebook/review/)**
 
