@@ -1,6 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 import { question } from "~/platform/fixtures/catalog";
+import { closeBrowser, fixture } from "~/platform/hosting";
 
 test("o formulário mantém a fase de um link mesmo sem ela no catálogo", async ({
   page,
@@ -41,6 +42,59 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
   await expect(page.getByText("Resposta incorreta", { exact: true })).toBeVisible();
   await page.reload();
   await expect(page.getByRole("checkbox", { name: "Revisar depois" })).toBeChecked();
+});
+
+test("o material de apoio recolhe e reabre pelo teclado", async ({ page }) => {
+  const site = await fixture();
+  const text = "Use a tabela para comparar as quantidades.";
+
+  try {
+    const db = await site.host.getD1Database("DB", "atlas-backend");
+    await db
+      .prepare("UPDATE questions SET context = ? WHERE id = ?")
+      .bind(JSON.stringify([{ type: "paragraph", text }]), question)
+      .run();
+    await page.emulateMedia({ reducedMotion: "no-preference" });
+    await page.goto(`${site.origin}/questoes/${question}`);
+    const panel = page.locator(".pr-context");
+    const summary = panel.locator("summary");
+    const support = panel.getByText(text, { exact: true });
+    await expect(support).toBeVisible();
+    await panel.evaluate((details) => {
+      details.addEventListener("transitionrun", (event) => {
+        if (
+          event instanceof TransitionEvent &&
+          event.propertyName === "--panel-opacity"
+        ) {
+          details.setAttribute(
+            "data-test-transition",
+            details.hasAttribute("open") ? "opening" : "closing",
+          );
+        }
+      });
+    });
+
+    await summary.press("Space");
+    await expect(panel).toHaveAttribute("data-test-transition", "closing");
+    await expect(support).toBeHidden();
+    await expect(summary.getByText("Ler texto", { exact: true })).toBeVisible();
+    await summary.press("Enter");
+    await expect(panel).toHaveAttribute("data-test-transition", "opening");
+    await expect(support).toBeVisible();
+    await expect(summary.getByText("Recolher texto", { exact: true })).toBeVisible();
+    await expect(summary).toBeFocused();
+
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await summary.press("Space");
+    await expect(support).toBeHidden();
+    expect(
+      await panel.evaluate(
+        (details) => getComputedStyle(details, "::details-content").transitionDuration,
+      ),
+    ).toBe("0s");
+  } finally {
+    await closeBrowser(page, site);
+  }
 });
 
 test("as pistas e o motivo do erro acompanham a questão até o caderno", async ({

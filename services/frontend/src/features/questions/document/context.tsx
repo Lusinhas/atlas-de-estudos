@@ -20,21 +20,24 @@ export function Context({ blocks }: { blocks: Block[] }) {
   }
 
   return keyed(documents).map(({ key, value }) => (
-    <details className="pr-context" key={key} open>
+    <details className="pr-context disclosure" key={key} open>
       <summary>
+        <span className="pr-context-icon">
+          <AtlasIcon name="book" size={19} />
+        </span>
         <h3>
           <Prose compact text={value.title} />
         </h3>
         <span className="pr-context-toggle">
           <span>Ler texto</span>
           <span>Recolher texto</span>
-        </span>
-        <i className="pr-context-arrow" aria-hidden="true">
           <AtlasIcon name="down" size={16} />
-        </i>
+        </span>
       </summary>
-      <div className="pr-document">
-        <DocumentBody blocks={value.body} />
+      <div className="disclosure-content">
+        <div className="pr-document">
+          <DocumentBody blocks={value.body} />
+        </div>
       </div>
     </details>
   ));

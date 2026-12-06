@@ -157,7 +157,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/practice/document/index.ts) — Carrega a apresentação dos documentos de apoio ao enunciado.
 - [comments.css](../../services/frontend/src/styles/practice/document/comments.css) — Define o painel lateral dos modelos de redação, os comentários numerados e os estados do controle que expande a leitura.
-- [context.css](../../services/frontend/src/styles/practice/document/context.css) — Desenha o material de apoio da questão, o controle de abertura e as citações do enunciado.
+- [context.css](../../services/frontend/src/styles/practice/document/context.css) — Desenha o material de apoio da questão, destaca o controle de abrir e recolher e formata as citações do enunciado.
 - [publication.css](../../services/frontend/src/styles/practice/document/publication.css) — Organiza o alcance da referência, o domínio da fonte e seu link nas fichas de repertório expandidas.
 - [source.css](../../services/frontend/src/styles/practice/document/source.css) — Alinha o link da fonte da resolução, o documento, o nome da banca e a indicação de abertura externa.
 
