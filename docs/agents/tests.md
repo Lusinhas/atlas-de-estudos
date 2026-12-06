@@ -26,6 +26,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
     - **entry/**
       - [home.spec.ts](../../tests/suites/features/entry/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público e segue os caminhos voluntário e protegido de entrada.
+      - [links.spec.ts](../../tests/suites/features/entry/links.spec.ts) — Compara os efeitos de ponteiro e pressão dos quatro atalhos da capa com o botão Conhecer o Atlas e abre cada destino por teclado ou toque.
       - [team.spec.ts](../../tests/suites/features/entry/team.spec.ts) — Verifica o acesso da equipe em instalação de leitura aberta, a rejeição da senha e a entrada no painel ao corrigi-la.
 
     - **exams/**

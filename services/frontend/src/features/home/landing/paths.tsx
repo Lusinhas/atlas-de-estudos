@@ -42,7 +42,7 @@ export function Paths() {
             <div className="card-copy">
               <h3>{title}</h3>
               <p>{text}</p>
-              <ButtonLink href={href}>
+              <ButtonLink href={href} press>
                 {action}
                 <AtlasIcon name="arrow" size={16} />
               </ButtonLink>

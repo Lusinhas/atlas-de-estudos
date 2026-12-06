@@ -1,4 +1,6 @@
 .button {
+  --button-shadow: #a7bbda;
+  --button-hover: #ecf3ff;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -16,6 +18,8 @@
   text-align: center;
 }
 .button.primary {
+  --button-shadow: #1a367d;
+  --button-hover: #203eaf;
   color: white;
   border-color: #264389;
   background: var(--blue);
@@ -32,6 +36,35 @@
 }
 .button:active {
   transform: translateY(2px);
+}
+.button[data-press] {
+  transform: none;
+  box-shadow: 0 3px var(--button-shadow);
+}
+@media (hover: hover) {
+  .button[data-press]:hover {
+    box-shadow: 0 5px var(--button-shadow);
+    background-color: var(--button-hover);
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .button[data-press]:hover {
+    translate: 0 -2px;
+  }
+}
+.button[data-press]:is(:active, [data-pressed]) {
+  box-shadow: 0 1px var(--button-shadow);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .button[data-press] {
+    transition-property: translate, box-shadow, background-color, border-color, color;
+    transition-duration: 145ms;
+    transition-timing-function: cubic-bezier(0.2, 0.75, 0.2, 1);
+  }
+  .button[data-press]:is(:active, [data-pressed]) {
+    translate: 0 2px;
+    transition-duration: 30ms;
+  }
 }
 :where(
   input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),

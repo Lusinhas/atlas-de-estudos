@@ -18,7 +18,7 @@ export function Notebook() {
           Reúna respostas, anotações e rascunhos. Ao trocar de aparelho, leve seu
           progresso com a frase de sincronização.
         </p>
-        <ButtonLink href="/caderno">
+        <ButtonLink href="/caderno" press>
           Conhecer o caderno <AtlasIcon name="arrow" size={19} />
         </ButtonLink>
       </div>

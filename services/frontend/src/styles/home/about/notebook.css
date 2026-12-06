@@ -26,8 +26,8 @@
   margin: 16px 0 24px;
 }
 .note-intro .button {
+  --button-shadow: #acc8f4;
   border: 2px solid #c2d7fc;
-  box-shadow: 0 3px #acc8f4;
 }
 .note-intro .button,
 .faq-items details .button {

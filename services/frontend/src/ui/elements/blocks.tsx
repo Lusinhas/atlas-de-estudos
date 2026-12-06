@@ -94,7 +94,12 @@ export function ButtonLink({
   const control = usePress<HTMLAnchorElement>(press);
 
   return (
-    <a ref={control} href={href} className={primary ? "button primary" : "button"}>
+    <a
+      ref={control}
+      href={href}
+      data-press={press || undefined}
+      className={primary ? "button primary" : "button"}
+    >
       {children}
     </a>
   );

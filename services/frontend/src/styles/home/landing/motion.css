@@ -34,28 +34,4 @@
   .poster-mount:hover .poster {
     transform: rotate(0.7deg) translateY(-3px);
   }
-  .welcome .button:hover {
-    translate: 0 -2px;
-  }
-}
-
-@media (hover: hover) {
-  .welcome .button:hover {
-    box-shadow: 0 5px var(--button-shadow);
-    background-color: var(--button-hover);
-  }
-}
-.welcome .button:is(:active, [data-pressed]) {
-  box-shadow: 0 1px var(--button-shadow);
-}
-@media (prefers-reduced-motion: no-preference) {
-  .welcome .button {
-    transition-property: translate, box-shadow, background-color, border-color, color;
-    transition-duration: 145ms;
-    transition-timing-function: cubic-bezier(0.2, 0.75, 0.2, 1);
-  }
-  .welcome .button:is(:active, [data-pressed]) {
-    translate: 0 2px;
-    transition-duration: 30ms;
-  }
 }

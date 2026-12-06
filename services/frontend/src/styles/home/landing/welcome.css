@@ -33,15 +33,7 @@
   margin-top: 1.6rem;
 }
 .welcome .button {
-  --button-shadow: #a7bbda;
-  --button-hover: #ecf3ff;
-  box-shadow: 0 3px var(--button-shadow);
-  transform: none;
   min-height: 48px;
   padding: 0.62rem 1.1rem;
   gap: 0.55rem;
-}
-.welcome .button.primary {
-  --button-shadow: #1a367d;
-  --button-hover: #203eaf;
 }
