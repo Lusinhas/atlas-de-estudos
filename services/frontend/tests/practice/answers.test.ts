@@ -22,12 +22,14 @@ const base: Question = {
     institution: { slug: "atlas" },
   },
 };
+
 test("objective letters are compared against the answer", () => {
   const q = { ...base, answer: "B", choices: [{ letter: "B", content: [] }] };
 
   expect(grade(q, "b", "later")).toBe(true);
   expect(grade(q, "A", "correct")).toBe(false);
 });
+
 test("sum selection checks the complete set, regardless of order", () => {
   const values = ["01", "02", "04", "08", "16"];
   const q = {
@@ -40,9 +42,11 @@ test("sum selection checks the complete set, regardless of order", () => {
   };
 
   expect(propositions(q)).toHaveLength(5);
+  expect(answerKey(q)?.label).toBe("19 (01 + 02 + 16).");
   expect(grade(q, String(sum(["16", "02", "01"])), "later")).toBe(true);
   expect(grade(q, String(sum(["16", "02"])), "later")).toBe(false);
 });
+
 test("discursive self-assessment retains the deferred state", () => {
   const q = { ...base, kind: "discursiva", answer: "Uma justificativa." };
 
@@ -87,7 +91,16 @@ test("sum answer keys display every accepted assertion and the total", () => {
     metadata: { transcription: { correctAssertionCodes: codes } },
   };
 
-  expect(answerKey(q)).toBe("01 + 02 + 16 = 19");
+  expect(answerKey(q)).toEqual({ terms: "01 + 02 + 16", label: "19", total: 19 });
   expect(grade(q, "19", "later")).toBe(true);
   expect(grade(q, "03", "later")).toBe(false);
+
+  const revised = {
+    ...q,
+    metadata: { transcription: { correctAssertionCodes: codes, officialAnswer: "03" } },
+  };
+
+  expect(answerKey(revised)).toEqual({ label: "03", total: 3 });
+  expect(grade(revised, "03", "later")).toBe(true);
+  expect(grade(revised, "19", "later")).toBe(false);
 });

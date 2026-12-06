@@ -1,5 +1,11 @@
 import type { Question } from "~/features/questions/reader";
 
+interface Key {
+  label: string;
+  terms?: string;
+  total?: number;
+}
+
 export function propositions(q: Question) {
   const items = q.statement?.find((b) => b.type === "subitems")?.items;
 
@@ -28,14 +34,8 @@ export function grade(q: Question, choice: string, self: string): boolean | null
   }
 
   if (propositions(q).length) {
-    const key = q.metadata?.transcription;
-    const total = Number.parseInt(key?.officialAnswer ?? q.answer ?? "", 10);
-    if (Number.isFinite(total)) {
-      return Number(choice) === total;
-    }
-
-    const codes = key?.correctAssertionCodes;
-    return codes?.length ? Number(choice) === sum(codes) : null;
+    const total = sumKey(q)?.total;
+    return total === undefined ? null : Number(choice) === total;
   }
 
   if (q.choices?.length) {
@@ -59,12 +59,28 @@ export function acceptedLetters(q: Question): string[] {
   return keys.every((key) => available.includes(key)) ? keys : [];
 }
 
-export function answerKey(q: Question) {
-  const codes = q.metadata?.transcription?.correctAssertionCodes;
-
-  if (propositions(q).length && codes?.length) {
-    return `${codes.join(" + ")} = ${sum(codes)}`;
+export function answerKey(q: Question): Key | undefined {
+  if (propositions(q).length) {
+    return sumKey(q);
   }
 
-  return q.answer;
+  if (q.choices?.length && q.answer) {
+    return { label: q.answer };
+  }
+}
+
+function sumKey(q: Question): Key | undefined {
+  const key = q.metadata?.transcription;
+  const printed = key?.officialAnswer?.trim() || q.answer?.trim();
+  const official = Number.parseInt(printed ?? "", 10);
+  const codes = key?.correctAssertionCodes ?? [];
+  const calculated = codes.length ? sum(codes) : undefined;
+
+  if (printed && Number.isFinite(official) && calculated !== official) {
+    return { label: printed, total: official };
+  }
+
+  if (calculated !== undefined && Number.isFinite(calculated)) {
+    return { label: String(calculated), terms: codes.join(" + "), total: calculated };
+  }
 }

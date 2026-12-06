@@ -1,17 +1,11 @@
-import { answerKey, propositions } from "~/features/questions/answer/grading";
+import { answerKey } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
 import { AtlasIcon, Icon } from "~/ui/elements";
 import { Outside } from "~/ui/practice";
 import { Reading } from "~/ui/practice/layout/blocks";
 
 export function Solution({ q }: { q: Question }) {
-  const answer = answerKey(q);
-  const key = propositions(q).length
-    ? answer
-    : q.choices?.length && answer
-      ? `Alternativa ${answer}`
-      : undefined;
-  const [terms, total] = key?.split(" = ") ?? [];
+  const key = answerKey(q);
   const source = q.metadata?.solutionReading;
   const provider =
     q.solution?.sourceProvider ?? source?.provider ?? "Consultar documento";
@@ -27,8 +21,8 @@ export function Solution({ q }: { q: Question }) {
             Gabarito
           </span>
           <span>
-            {total && <span>{`${terms} = `}</span>}
-            <b>{total ?? key}</b>
+            {key.terms && <span>{`${key.terms} = `}</span>}
+            <b>{key.total === undefined ? `Alternativa ${key.label}` : key.label}</b>
           </span>
         </div>
       )}

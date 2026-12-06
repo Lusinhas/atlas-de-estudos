@@ -14,7 +14,7 @@ export function Feedback({
   error: string;
 }) {
   const hasKey = numeric || !!q.choices?.length;
-  const [terms, total] = answerKey(q)?.split(" = ") ?? [];
+  const key = answerKey(q);
   const grade = result?.correct;
 
   return (
@@ -37,12 +37,12 @@ export function Feedback({
               {hasKey ? `Você marcou ${result.value}.` : "Sua resposta foi registrada."}
             </p>
           </div>
-          {hasKey && terms && (
+          {key && (
             <span>
               Gabarito{" "}
               <span>
-                {total && `${terms} = `}
-                <b>{total ?? terms}</b>
+                {key.terms && `${key.terms} = `}
+                <b>{key.label}</b>
               </span>
             </span>
           )}
