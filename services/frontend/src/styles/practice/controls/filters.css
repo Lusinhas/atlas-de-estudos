@@ -20,6 +20,7 @@
   content: "⌃";
 }
 .pr-filter details {
+  --panel-open-surface: #eaf2ff;
   border: 1px solid var(--pr-line);
   border-radius: 9px;
   overflow: hidden;
@@ -40,7 +41,7 @@
   min-height: 45px;
   padding: 11.2px 16px;
   color: #304c80;
-  background: #eaf2ff;
+  background: var(--panel-open-surface);
   font-weight: 740;
 }
 .pr-filter summary > svg:last-child {
@@ -66,7 +67,7 @@
   border-bottom: 1px solid #9db1d1;
 }
 .practice .pr-filter details:not([open]) summary:hover {
-  background: #e3edfc;
+  background: var(--panel-hover-surface, #e3edfc);
 }
 .pr-form:has(.pr-actions) .pr-actions {
   padding-bottom: 2px;

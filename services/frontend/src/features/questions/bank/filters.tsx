@@ -63,6 +63,7 @@ export function Filters({
       </div>
       <details
         className="disclosure"
+        data-panel-colors
         open={
           fields.slice(2).some((f) => get(f[1])) ||
           !!get("ordem") ||

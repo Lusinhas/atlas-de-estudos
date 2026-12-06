@@ -1,3 +1,9 @@
+@property --panel-opacity {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .disclosure > summary > svg:last-child,
   .disclosure > summary > :last-child > svg {
@@ -9,6 +15,11 @@
     .disclosure {
       --expand: var(--disclosure-duration, 330ms)
         var(--disclosure-easing, cubic-bezier(0.22, 0.68, 0.22, 1));
+      --panel-opacity: 0;
+      transition: --panel-opacity var(--expand);
+    }
+    .disclosure[open] {
+      --panel-opacity: 1;
     }
     .disclosure::details-content {
       display: grid;
@@ -23,11 +34,26 @@
     }
     .disclosure-content {
       min-block-size: 0;
-      opacity: 0;
-      transition: opacity var(--expand);
+      opacity: var(--panel-opacity);
     }
-    .disclosure[open] > .disclosure-content {
-      opacity: 1;
+    .disclosure[data-panel-colors] {
+      container-name: panel;
+      --panel-colors: closed;
+      transition:
+        --panel-opacity var(--expand),
+        --panel-colors 0s 330ms allow-discrete,
+        border-color 180ms ease 330ms;
+    }
+    .disclosure[data-panel-colors][open] {
+      --panel-colors: open;
+      transition-delay: 0s;
+    }
+    @container panel style(--panel-colors: open) {
+      .disclosure[data-panel-colors]:not([open]) > summary {
+        --panel-hover-surface: var(--panel-open-surface);
+        border-bottom: 1px solid #9db1d1;
+        background: var(--panel-open-surface);
+      }
     }
   }
 }

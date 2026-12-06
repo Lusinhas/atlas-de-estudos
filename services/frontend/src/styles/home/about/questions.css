@@ -19,12 +19,12 @@
   padding-bottom: 0.5rem;
 }
 .faq-items details {
+  --panel-open-surface: #edf3ff;
   border: 1px solid #9baed4;
   border-radius: 12px;
   background: #f8fbff;
   box-shadow: 0 3px #c4d2ec;
   overflow: clip;
-  transition: border-color 180ms;
 }
 .faq-items summary,
 .faq-label {
@@ -76,7 +76,7 @@
 }
 .faq-items details[open] summary {
   border-bottom: 1px solid #9db1d1;
-  background: #edf3ff;
+  background: var(--panel-open-surface);
 }
 .faq-items details[open] summary > svg {
   transform: rotate(180deg);
