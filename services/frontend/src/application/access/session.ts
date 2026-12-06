@@ -20,7 +20,10 @@ export async function authorize(url: URL, api: Api) {
 
     if (
       student.role === "student" ||
-      (path.startsWith("/admin/estudantes") && student.role !== "admin")
+      (["/admin/estudantes", "/admin/auditoria"].some((area) =>
+        path.startsWith(area),
+      ) &&
+        student.role !== "admin")
     ) {
       return { student, denied: true };
     }

@@ -1,60 +1,95 @@
-import { expect, test } from "@playwright/test";
+import { expect } from "@playwright/test";
 import { editor } from "~/platform/fixtures";
-import { closeBrowser, fixture } from "~/platform/hosting";
+import { test } from "~/platform/hosting/site";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
 test("a equipe entra na instalação aberta após corrigir suas credenciais", async ({
   page,
+  site,
 }) => {
-  const site = await fixture(0, false);
+  await page.goto(`${site.origin}/admin`);
+  await expect(page.getByRole("heading", { name: "Acesso da equipe" })).toBeVisible();
+  const description = page.getByText(/Entre com seu usuário editorial/);
+  const spacing = await description.evaluate((copy) => {
+    const title = copy.previousElementSibling;
+    const label = copy.parentElement?.querySelector("label");
+    if (!title || !label) {
+      throw new Error("A descrição deve ligar o título ao primeiro campo.");
+    }
 
-  try {
-    await page.goto(`${site.origin}/admin`);
-    await expect(page.getByRole("heading", { name: "Acesso da equipe" })).toBeVisible();
-    const description = page.getByText(/Entre com seu usuário editorial/);
-    const spacing = await description.evaluate((copy) => {
-      const title = copy.previousElementSibling;
-      const label = copy.parentElement?.querySelector("label");
-      if (!title || !label) {
-        throw new Error("A descrição deve ligar o título ao primeiro campo.");
-      }
+    const bounds = copy.getBoundingClientRect();
+    const line = Number.parseFloat(getComputedStyle(copy).lineHeight);
 
-      const bounds = copy.getBoundingClientRect();
-      const line = Number.parseFloat(getComputedStyle(copy).lineHeight);
+    return [
+      (bounds.top - title.getBoundingClientRect().bottom) / line,
+      (label.getBoundingClientRect().top - bounds.bottom) / line,
+    ];
+  });
+  expect(Math.min(...spacing)).toBeGreaterThan(0);
+  expect(spacing[0]).toBeLessThan(0.4);
+  expect(spacing[1]).toBeLessThan(0.8);
 
-      return [
-        (bounds.top - title.getBoundingClientRect().bottom) / line,
-        (label.getBoundingClientRect().top - bounds.bottom) / line,
-      ];
-    });
-    expect(Math.min(...spacing)).toBeGreaterThan(0);
-    expect(spacing[0]).toBeLessThan(0.4);
-    expect(spacing[1]).toBeLessThan(0.8);
+  const navigation = page.getByRole("navigation", { name: "Caminho da página" });
+  await expect(navigation.getByRole("link", { name: "Início" })).toHaveAttribute(
+    "href",
+    "/",
+  );
+  const password = page.getByLabel("Senha", { exact: true });
+  await page.getByLabel("Usuário", { exact: true }).fill(editor);
+  await password.fill(crypto.randomUUID());
+  const submit = page.getByRole("button", { name: "Entrar na administração" });
+  const refused = page.waitForResponse(
+    (res) => new URL(res.url()).pathname === "/api/admin/login",
+  );
+  await submit.click();
+  expect((await refused).status()).toBe(401);
+  await expect(page.getByRole("alert")).toBeVisible();
 
-    const navigation = page.getByRole("navigation", { name: "Caminho da página" });
-    await expect(navigation.getByRole("link", { name: "Início" })).toHaveAttribute(
-      "href",
-      "/",
-    );
-    const password = page.getByLabel("Senha", { exact: true });
-    await page.getByLabel("Usuário", { exact: true }).fill(editor);
-    await password.fill(crypto.randomUUID());
-    const submit = page.getByRole("button", { name: "Entrar na administração" });
-    const refused = page.waitForResponse(
-      (res) => new URL(res.url()).pathname === "/api/admin/login",
-    );
-    await submit.click();
-    expect((await refused).status()).toBe(401);
-    await expect(page.getByRole("alert")).toBeVisible();
-
-    await password.fill(site.password);
-    await submit.click();
-    await expect(
-      page.getByRole("heading", { name: "Coleções editoriais" }),
-    ).toBeVisible();
-    await expect(page.getByLabel("Senha", { exact: true })).toHaveCount(0);
-  } finally {
-    await closeBrowser(page, site);
-  }
+  await password.fill(site.password);
+  await submit.click();
+  await expect(page.getByRole("list", { name: "Coleções editoriais" })).toBeVisible();
+  await expect(page.getByLabel("Senha", { exact: true })).toHaveCount(0);
+  const collections = page.getByRole("list", { name: "Coleções editoriais" });
+  await collections.getByRole("link", { name: /^Aulas/ }).click();
+  await page.getByLabel("Procurar registro").fill("Unidades do desenho");
+  await page.getByRole("button", { name: "Pesquisar registros" }).click();
+  await expect(page.getByLabel("Procurar registro")).toHaveValue("Unidades do desenho");
+  const records = page.getByRole("list", { name: "Registros editoriais" });
+  const lesson = records.getByRole("link");
+  await expect(lesson).toHaveCount(1);
+  await expect(
+    lesson.getByRole("heading", { name: "Unidades do desenho" }),
+  ).toBeVisible();
+  await expect(lesson).toContainText("Matemática");
+  await expect(lesson).toContainText("Medidas e escalas");
+  const navigationTabs = page.getByRole("navigation", {
+    name: "Áreas administrativas",
+  });
+  await navigationTabs.getByRole("link", { name: "Instituições" }).click();
+  const disclosure = page
+    .locator("summary")
+    .filter({ hasText: "Cadastrar instituição" });
+  await expect(page.getByLabel("Nome completo")).toBeHidden();
+  await disclosure.click();
+  await expect(page.getByLabel("Nome completo")).toBeVisible();
+  await page.getByLabel("Nome completo").fill("Instituto de revisão");
+  await page.getByLabel("Sigla", { exact: true }).fill("IR");
+  await page.getByLabel("Identificador na URL").fill("instituto-revisao");
+  await page.getByRole("button", { name: "Salvar instituição" }).click();
+  await expect(page.getByRole("status")).toHaveText("Instituição cadastrada.");
+  await navigationTabs.getByRole("link", { name: "Auditoria" }).click();
+  const history = page.getByRole("list", { name: "Alterações registradas" });
+  const creation = history
+    .getByRole("listitem")
+    .filter({ has: page.getByText("Criação", { exact: true }) });
+  await expect(creation.getByText("Instituição", { exact: true })).toBeVisible();
+  const login = history
+    .getByRole("listitem")
+    .filter({ has: page.getByText("Entrada", { exact: true }) });
+  await expect(login.getByText("Sessão", { exact: true })).toBeVisible();
+  await page.getByLabel("Procurar registro").fill("Criação");
+  await page.getByRole("button", { name: "Pesquisar registros" }).click();
+  await expect(history.getByRole("listitem")).toHaveCount(1);
+  await expect(creation.getByText("Instituição", { exact: true })).toBeVisible();
 });

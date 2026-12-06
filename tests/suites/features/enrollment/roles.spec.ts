@@ -39,19 +39,26 @@ test("o editor criado pela administração entra no painel com a sessão de estu
       .getByRole("link", { name: "Painel editorial", exact: true })
       .first()
       .click();
-    await expect(
-      page.getByRole("heading", { name: "Coleções editoriais" }),
-    ).toBeVisible();
+    await expect(page.getByRole("list", { name: "Coleções editoriais" })).toBeVisible();
     await expect(page.getByRole("link", { name: "Contas e acesso" })).toHaveCount(0);
     expect((await page.goto(`${site.origin}/admin/estudantes`))?.status()).toBe(403);
 
-    await page.goto(`${site.origin}/api/docs`);
+    expect((await page.goto(`${site.origin}/admin/auditoria`))?.status()).toBe(403);
+    const audit = await page.request.get(`${site.origin}/api/admin/audit`);
+    expect(audit.status()).toBe(403);
+
+    const [contract] = await Promise.all([
+      page.waitForResponse(
+        (response) => response.url() === `${site.origin}/api/openapi.json`,
+      ),
+      page.goto(`${site.origin}/api/docs`),
+    ]);
+    expect(contract.status()).toBe(200);
+    const { paths } = await contract.json();
+    expect(paths).toHaveProperty("/api/health");
+    expect(paths).not.toHaveProperty("/api/admin/audit");
     await expect(
-      page
-        .locator(".opblock-summary-path")
-        .first()
-        .or(page.locator(".opblock-tag").first())
-        .first(),
+      page.getByRole("link", { name: "Catálogo", exact: true }),
     ).toBeVisible();
   } finally {
     await closeBrowser(page, site);

@@ -1,10 +1,12 @@
 import type { PageProps } from "~/application/routing";
+import { Audit } from "~/features/editor/history";
 import { Catalog, Hints, RecordForm } from "~/features/editor/records";
 import { Account, type EditorState, Login, resources } from "~/features/editor/session";
 import { Students } from "~/features/editor/students";
 import { Transfer } from "~/features/editor/transfer";
 import { PageHeader } from "~/ui/elements";
-import { Dashboard, descriptions } from "./dashboard";
+import { Dashboard, EditorAccount } from "./dashboard";
+import { EditorTabs, sections } from "./navigation";
 import { Utilities } from "./utilities";
 
 export function Editor({ data }: PageProps) {
@@ -16,15 +18,16 @@ export function Editor({ data }: PageProps) {
 
   const home = !section;
   const description = home
-    ? "Acompanhe as coleções e cuide do acervo do Atlas."
+    ? "Administre os conteúdos e as publicações do Atlas."
     : id
       ? resources[section]?.[1]
-      : descriptions[section];
+      : sections[section as keyof typeof sections]?.[2];
 
   return (
-    <div className="wrap page editor">
+    <div className="wrap page editor editor-shell">
       <nav className="crumb" aria-label="Caminho da página">
-        <a href="/">Início</a> /
+        <a href="/">Início</a>
+        <span aria-hidden="true">/</span>
         {home ? (
           <span>Administração</span>
         ) : (
@@ -33,6 +36,7 @@ export function Editor({ data }: PageProps) {
           </a>
         )}
       </nav>
+      {!home && <EditorAccount state={state} compact />}
       {mode !== "pistas" && (
         <PageHeader
           title={heading(state)}
@@ -46,8 +50,11 @@ export function Editor({ data }: PageProps) {
           )}
         </PageHeader>
       )}
+      {!home && <EditorTabs state={state} />}
       {home ? (
         <Dashboard state={state} />
+      ) : section === "auditoria" ? (
+        <Audit state={state} />
       ) : section === "estudantes" && state.students ? (
         <Students catalog={state.students} token={token} term={state.term} />
       ) : section === "transferir" ? (
@@ -59,10 +66,9 @@ export function Editor({ data }: PageProps) {
       ) : id && resources[section] ? (
         <RecordForm state={state} />
       ) : resources[section] ? (
-        <>
+        <Catalog state={state}>
           <Utilities state={state} />
-          <Catalog state={state} />
-        </>
+        </Catalog>
       ) : (
         <a href="/admin">Voltar à área editorial</a>
       )}
@@ -79,6 +85,10 @@ function heading(state: EditorState) {
     return state.item ? "Editar registro" : "Criar registro";
   }
 
+  if (state.section === "auditoria") {
+    return "Auditoria";
+  }
+
   if (state.section === "estudantes") {
     return "Contas e acesso";
   }
@@ -89,6 +99,6 @@ function heading(state: EditorState) {
 
   return (
     resources[state.section]?.[1] ??
-    (state.section ? "Conta editorial" : "Área editorial")
+    (state.section ? "Conta editorial" : "Administração do Atlas")
   );
 }

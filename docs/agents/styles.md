@@ -58,6 +58,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/editor/layout/index.ts) — Carrega a estrutura dos painéis editoriais, a apresentação das coleções e o acesso da equipe.
 - [catalog.css](../../services/frontend/src/styles/editor/layout/catalog.css) — Ajusta a faixa de título, os divisores de seção e a moldura dos formulários do painel após o login.
 - [editor.css](../../services/frontend/src/styles/editor/layout/editor.css) — Dispõe campos de edição, caixas de seleção, grupos de campos e ações nos formulários editoriais.
+- [navigation.css](../../services/frontend/src/styles/editor/layout/navigation.css) — Apresenta a navegação entre áreas e os cartões de coleções e ferramentas editoriais.
 - [login.css](../../services/frontend/src/styles/editor/layout/login.css) — Integra o caminho da página e a ilustração editorial ao cartão de acesso usado no login da equipe.
 
 ### Ferramentas da equipe

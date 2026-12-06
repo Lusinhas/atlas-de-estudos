@@ -1,4 +1,5 @@
 import type { Api } from "~/application/routing";
+import { searchHistory } from "~/features/editor/history/terms";
 import { type Directory, directory } from "~/features/editor/students/model";
 import type { StudentRole } from "~/features/identity/session/model";
 
@@ -30,8 +31,9 @@ export interface EditorState {
 }
 
 export async function loadEditor(url: URL, api: Api): Promise<EditorState> {
-  const [, , part = "", id = "", mode = ""] = url.pathname.split("/");
+  const [, , part = "", record = "", mode = ""] = url.pathname.split("/");
   const aliases: Record<string, string> = {
+    acervo: "arquivos",
     midias: "arquivos",
     propostas: "redacoes",
     imagens: "arquivos",
@@ -41,6 +43,7 @@ export async function loadEditor(url: URL, api: Api): Promise<EditorState> {
     senha: "conta",
   };
   const section = aliases[part] || part;
+  const id = record || url.searchParams.get("id") || "";
   const state: EditorState = {
     section,
     id,
@@ -68,7 +71,7 @@ export async function loadEditor(url: URL, api: Api): Promise<EditorState> {
     return state;
   }
 
-  const resource = resources[section]?.[0];
+  const resource = section === "auditoria" ? "audit" : resources[section]?.[0];
 
   if (!resource) {
     return state;
@@ -76,10 +79,11 @@ export async function loadEditor(url: URL, api: Api): Promise<EditorState> {
 
   const base = `/api/admin/${resource}`;
 
-  if (!id) {
+  if (!id || section === "auditoria") {
+    const term = state.term ?? "";
     const query = new URLSearchParams({
       page: url.searchParams.get("pagina") ?? "1",
-      search: url.searchParams.get("busca") ?? "",
+      search: section === "auditoria" ? searchHistory(term) : term,
     });
     Object.assign(state, await json(api, `${base}?${query}`));
 

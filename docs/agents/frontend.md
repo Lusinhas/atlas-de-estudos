@@ -121,13 +121,21 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/editor/fields/index.ts) — Reúne componentes de campo, esquemas editoriais e conversores de valores do formulário.
 - [input.tsx](../../services/frontend/src/features/editor/fields/input.tsx) — Escolhe o controle de edição apropriado ao campo e preenche seu valor inicial.
 - [schema.ts](../../services/frontend/src/features/editor/fields/schema.ts) — Declara campos, rótulos e atributos estruturados dos tipos de material editáveis.
+- [display.ts](../../services/frontend/src/features/editor/fields/display.ts) — Prepara títulos, metadados e trechos dos registros exibidos nas listas editoriais.
 - [values.ts](../../services/frontend/src/features/editor/fields/values.ts) — Converte valores de formulário em blocos, alternativas e campos para a gravação do material.
+
+**[features/editor/history/](../../services/frontend/src/features/editor/history/)**
+
+- [index.ts](../../services/frontend/src/features/editor/history/index.ts) — Expõe a consulta administrativa de alterações.
+- [list.tsx](../../services/frontend/src/features/editor/history/list.tsx) — Apresenta o histórico paginado e a pesquisa de registros.
+- [terms.ts](../../services/frontend/src/features/editor/history/terms.ts) — Traduz as ações e recursos encontrados para exibição e busca em português.
 
 **[features/editor/layout/](../../services/frontend/src/features/editor/layout/)**
 
 - [dashboard.tsx](../../services/frontend/src/features/editor/layout/dashboard.tsx) — Exibe o painel inicial da administração com atalhos aos recursos editoriais.
 - [editor.tsx](../../services/frontend/src/features/editor/layout/editor.tsx) — Seleciona a tela administrativa a partir da sessão, do recurso e da operação solicitada.
 - [index.ts](../../services/frontend/src/features/editor/layout/index.ts) — Expõe o componente que decide entre login, painel e edição de um recurso.
+- [navigation.tsx](../../services/frontend/src/features/editor/layout/navigation.tsx) — Distribui as coleções e ferramentas do painel em cartões e liga as páginas editoriais pela navegação de seção.
 - [utilities.tsx](../../services/frontend/src/features/editor/layout/utilities.tsx) — Oferece formulários de envio de arquivos e cadastro de instituições.
 
 **[features/editor/records/](../../services/frontend/src/features/editor/records/)**
@@ -920,7 +928,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/elements/](../../services/frontend/src/ui/elements/)**
 
-- [blocks.tsx](../../services/frontend/src/ui/elements/blocks.tsx) — Fornece cabeçalhos, painéis, estados vazios e links com aparência de botão.
+- [blocks.tsx](../../services/frontend/src/ui/elements/blocks.tsx) — Fornece cabeçalhos, painéis, estados vazios e botões. O resumo de painel mantém o retorno visual de pressão após a ativação por teclado, mouse ou toque.
 - [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Seleciona o desenho ou ícone Lucide correspondente ao nome pedido pela tela.
 - [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página e o seletor de ícones compartilhados.
 - [symbols.tsx](../../services/frontend/src/ui/elements/symbols.tsx) — Define os traços dos pictogramas próprios do Atlas e os apresenta como SVG.

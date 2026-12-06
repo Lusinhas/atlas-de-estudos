@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { type ReactNode, useEffect, useRef } from "react";
 
 type Content = { children?: ReactNode };
 type Heading = Content & {
@@ -35,6 +35,47 @@ export function Panel({ children, title }: Content & { title?: string }) {
   );
 }
 
+export function PanelSummary({
+  children,
+  className,
+}: Content & { className?: string }) {
+  const control = usePress<HTMLElement>(true);
+
+  return (
+    <summary ref={control} className={className}>
+      {children}
+    </summary>
+  );
+}
+
+function usePress<T extends HTMLElement>(enabled: boolean) {
+  const reference = useRef<T>(null);
+  useEffect(() => {
+    if (enabled && reference.current) {
+      return trackPress(reference.current);
+    }
+  }, [enabled]);
+
+  return reference;
+}
+
+function trackPress(control: HTMLElement) {
+  let release = 0;
+  const press = () => {
+    window.clearTimeout(release);
+    control.toggleAttribute("data-pressed", true);
+    release = window.setTimeout(() => control.removeAttribute("data-pressed"), 145);
+  };
+
+  control.addEventListener("click", press);
+
+  return () => {
+    window.clearTimeout(release);
+    control.removeEventListener("click", press);
+    control.removeAttribute("data-pressed");
+  };
+}
+
 export function Empty({ title, children }: Content & { title: string }) {
   return (
     <section className="panel empty">
@@ -44,10 +85,17 @@ export function Empty({ title, children }: Content & { title: string }) {
   );
 }
 
-export function ButtonLink(props: Content & { href: string; primary?: boolean }) {
+export function ButtonLink({
+  href,
+  primary,
+  press = false,
+  children,
+}: Content & { href: string; primary?: boolean; press?: boolean }) {
+  const control = usePress<HTMLAnchorElement>(press);
+
   return (
-    <a href={props.href} className={props.primary ? "button primary" : "button"}>
-      {props.children}
+    <a ref={control} href={href} className={primary ? "button primary" : "button"}>
+      {children}
     </a>
   );
 }

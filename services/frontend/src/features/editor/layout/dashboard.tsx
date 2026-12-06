@@ -1,62 +1,68 @@
-import {
-  type EditorState,
-  request,
-  resources,
-  useAction,
-} from "~/features/editor/session";
-import { ButtonLink, Icon } from "~/ui/elements";
+import { type EditorState, request, useAction } from "~/features/editor/session";
+import { ButtonLink, Icon, PanelSummary } from "~/ui/elements";
+import { DrawIcon } from "~/ui/elements/symbols";
+import { EditorDirectory } from "./navigation";
 
-export const descriptions: Record<string, string> = {
-  aulas: "Consulte os materiais da Biblioteca.",
-  questoes: "Confira o banco e as pistas de cada questão.",
-  redacoes: "Consulte as propostas da Oficina de redação.",
-  provas: "Consulte as edições e os cadernos publicados.",
-  instituicoes: "Cadastre e consulte as bancas e instituições.",
-  arquivos: "Consulte e envie os arquivos públicos do acervo.",
-};
+const userMark = "M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z M4.5 21v-2a7.5 6 0 0 1 15 0v2";
 
 export function Dashboard({ state }: { state: EditorState }) {
-  const action = useAction();
   return (
     <>
-      <h2>Coleções editoriais</h2>
-      <div className="editor-grid">
-        {Object.entries(resources)
-          .filter(([key]) => key !== "arquivos")
-          .map(([key, [, name]]) => (
-            <article className="panel" key={key}>
-              <h3>{name}</h3>
-              <p>{descriptions[key]}</p>
-              <ButtonLink href={`/admin/${key}`}>
-                Abrir {name.toLocaleLowerCase("pt-BR")}
-              </ButtonLink>
-            </article>
-          ))}
-      </div>
-      <h2>Ferramentas do acervo</h2>
-      <nav className="editor-tools" aria-label="Ferramentas do acervo">
-        {(state.role === "admin" || !state.role) && (
-          <ButtonLink href="/admin/estudantes">
-            <Icon name="account" /> Contas e acesso
-          </ButtonLink>
-        )}
-        <ButtonLink href="/admin/arquivos">
-          <Icon name="book" /> Arquivos
+      <EditorDirectory state={state} />
+      {state.studentSession ? (
+        <ButtonLink href="/conta">
+          <Icon name="account" /> Minha conta
         </ButtonLink>
-        <ButtonLink href="/admin/transferir">
-          <Icon name="download" /> Importação e exportação
-        </ButtonLink>
-        {state.studentSession && (
-          <ButtonLink href="/conta">
-            <Icon name="account" /> Minha conta
-          </ButtonLink>
+      ) : (
+        <EditorAccount state={state} />
+      )}
+    </>
+  );
+}
+
+export function EditorAccount({
+  state,
+  compact,
+}: {
+  state: EditorState;
+  compact?: boolean;
+}) {
+  const action = useAction();
+  const managesStudents = !state.role || state.role === "admin";
+  const managesAccounts = state.section === "estudantes";
+
+  return (
+    <details
+      className={
+        compact ? "editor-account editor-account-menu" : "panel editor-account"
+      }
+    >
+      <PanelSummary className="editor-account-summary">
+        <span className="editor-account-name">
+          <span className="editor-account-avatar">
+            <DrawIcon stroke={userMark} size={compact ? 18 : 23} weight={1.65} />
+          </span>
+          <span>
+            <small>{state.studentSession ? "Minha conta" : "Conta editorial"}</small>
+            {!compact && <strong>{state.username}</strong>}
+          </span>
+        </span>
+        <DrawIcon stroke="m6 9 6 6 6-6" size={16} weight={1.65} />
+      </PanelSummary>
+      <div className="actions">
+        {compact && managesStudents && (
+          <a
+            className="button"
+            href="/admin/estudantes"
+            aria-current={managesAccounts ? "page" : undefined}
+          >
+            Contas e acesso
+          </a>
         )}
-      </nav>
-      {!state.studentSession && (
-        <details className="panel editor-account">
-          <summary>Conta editorial</summary>
-          <p>Usuário conectado: {state.username}</p>
-          <div className="actions">
+        {state.studentSession ? (
+          <ButtonLink href="/conta">Minha conta</ButtonLink>
+        ) : (
+          <>
             <button
               type="button"
               className="button"
@@ -72,10 +78,10 @@ export function Dashboard({ state }: { state: EditorState }) {
               Sair da administração
             </button>
             <ButtonLink href="/admin/conta">Alterar senha</ButtonLink>
-          </div>
-          {action.message && <p role="status">{action.message}</p>}
-        </details>
-      )}
-    </>
+          </>
+        )}
+      </div>
+      {action.message && <p role="status">{action.message}</p>}
+    </details>
   );
 }

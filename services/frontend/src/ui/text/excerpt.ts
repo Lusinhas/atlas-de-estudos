@@ -1,12 +1,21 @@
 interface Bounds {
   limit: number;
   minimumSentence?: number;
+  keepCitation?: boolean;
 }
 
-export function excerpt(text: string, { limit, minimumSentence = 0 }: Bounds) {
+export function excerpt(
+  text: string,
+  { limit, minimumSentence = 0, keepCitation }: Bounds,
+) {
   const sentence = text.match(/^(.+?[.!?][”’"')\]]*)(?:\s|$)/s)?.[1];
 
-  if (sentence && sentence.length >= minimumSentence && sentence.length <= limit) {
+  if (
+    sentence &&
+    sentence.length >= minimumSentence &&
+    sentence.length <= limit &&
+    !(keepCitation && text.slice(sentence.length).trimStart().startsWith("("))
+  ) {
     return sentence;
   }
 
