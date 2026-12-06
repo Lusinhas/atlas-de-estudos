@@ -1,3 +1,3 @@
+export { Toast } from "~/ui/notifications";
 export * from "./blocks";
 export * from "./icons";
-export { Toast } from "./toast";

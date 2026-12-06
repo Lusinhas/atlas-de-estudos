@@ -13,10 +13,12 @@ import {
   Download,
   Feather,
   History,
+  Info,
   LockKeyhole,
   LogIn,
   Menu,
   Star,
+  TriangleAlert,
   X,
 } from "lucide-react";
 import { artwork, DrawIcon, strokes } from "./symbols";
@@ -30,6 +32,8 @@ const icons = {
   note: BookMarked,
   bookmark: Bookmark,
   check: Check,
+  info: Info,
+  alert: TriangleAlert,
   down: ChevronDown,
   next: ChevronRight,
   help: CircleHelp,

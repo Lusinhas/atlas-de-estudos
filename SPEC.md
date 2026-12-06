@@ -2,6 +2,8 @@
 
 O Atlas reúne aulas, exercícios, treinos, provas, redações e ferramentas de estudo. As páginas e os textos da interface usam português. As rotas HTTP da API e as chaves dos objetos JSON usam inglês. Uma instalação local começa com o catálogo vazio e recebe conteúdo por cadastro editorial ou importação.
 
+Os avisos transitórios das ações aparecem no canto superior direito. A entrada e a saída respeitam a preferência por movimento reduzido. A pessoa pode fechar o aviso e continuar a ação pelo teclado.
+
 ## Estudo e prática
 
 - A biblioteca reúne aulas e estratégias. Em `/aulas`, o filtro de formato aceita `formato` e o nome antigo `tipos`. Se ambos estiverem no endereço, `formato` prevalece, inclusive quando estiver vazio. O curso organiza as aulas publicadas por etapa e exibe o material complementar separadamente. O leitor apresenta a sequência do curso, referências, exemplos e atividades quando o acervo oferece esses dados.

@@ -961,9 +961,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [blocks.tsx](../../services/frontend/src/ui/elements/blocks.tsx) — Fornece cabeçalhos, painéis, estados vazios e botões. O resumo de painel mantém o retorno visual de pressão após a ativação por teclado, mouse ou toque.
 - [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Seleciona o desenho ou ícone Lucide correspondente ao nome pedido pela tela.
-- [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página e o seletor de ícones compartilhados.
+- [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, os ícones e o aviso compartilhado.
 - [symbols.tsx](../../services/frontend/src/ui/elements/symbols.tsx) — Define os traços dos pictogramas próprios do Atlas e os apresenta como SVG.
-- [toast.tsx](../../services/frontend/src/ui/elements/toast.tsx) — Anuncia confirmações transitórias e permite fechar pelo botão ou pelo teclado.
 
 **[ui/header/](../../services/frontend/src/ui/header/)**
 
@@ -978,6 +977,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [address.ts](../../services/frontend/src/ui/media/address.ts) — Normaliza endereços locais de mídia e resolve fontes de imagem aceitas pela interface.
 - [dimensions.ts](../../services/frontend/src/ui/media/dimensions.ts) — Associa as dimensões fornecidas pelo catálogo às imagens dos materiais para reservar o espaço da figura antes do carregamento.
 - [index.ts](../../services/frontend/src/ui/media/index.ts) — Expõe as dimensões das figuras do catálogo e a seleção de endereços de imagem aceitos pela interface.
+
+**[ui/notifications/](../../services/frontend/src/ui/notifications/)**
+
+- [index.tsx](../../services/frontend/src/ui/notifications/index.tsx) — Anuncia cada mensagem no formulário e exibe seu cartão na pilha de avisos.
+- [card.tsx](../../services/frontend/src/ui/notifications/card.tsx) — Mostra o tom do aviso, trata o fechamento e devolve o foco ao controle anterior.
+- [notice.ts](../../services/frontend/src/ui/notifications/notice.ts) — Acompanha a mensagem até o fim da saída e descarta avisos ao restaurar uma página do histórico.
+- [stack.ts](../../services/frontend/src/ui/notifications/stack.ts) — Mantém uma pilha de avisos no canto da tela e a acompanha quando um diálogo modal abre ou fecha.
 
 **[ui/practice/](../../services/frontend/src/ui/practice/)**
 
