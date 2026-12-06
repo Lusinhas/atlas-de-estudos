@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import type { Profile } from "~/features/notebook/database";
 import { legacyLink, profile } from "~/features/notebook/profile";
-import { useLoad, useTask } from "~/features/notebook/shared";
+import { type HandleError, useLoad, useTask } from "~/features/notebook/shared";
 import type { RemoteState } from "~/features/vault";
 import { connect, connected, synchronize } from "~/features/vault";
 export function useSync() {
@@ -48,16 +48,20 @@ export function useSync() {
     };
   }, [current]);
 
-  const act = (op: () => Promise<void>, message: string) => {
-    void task.run(async () => {
-      try {
-        await op();
-      } finally {
-        await local.refresh();
-      }
-    }, message);
+  const act = (op: () => Promise<void>, message: string, handleError?: HandleError) => {
+    void task.run(
+      async () => {
+        try {
+          await op();
+        } finally {
+          await local.refresh();
+        }
+      },
+      message,
+      handleError,
+    );
   };
-  const submit = (name: string, phrase?: string) =>
+  const submit = (name: string, phrase: string | undefined, handleError: HandleError) =>
     act(
       async () => {
         await connect(name, phrase);
@@ -66,6 +70,7 @@ export function useSync() {
       phrase
         ? "Caderno conectado."
         : "Cofre criado. Guarde sua frase de sincronização.",
+      handleError,
     );
   const ownRemote = remote?.vaultId === current?.owner ? remote : undefined;
 

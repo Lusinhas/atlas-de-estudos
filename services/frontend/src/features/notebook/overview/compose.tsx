@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { saveNote } from "~/features/notebook/local";
-import { Notice, useTask } from "~/features/notebook/shared";
+import { useTask } from "~/features/notebook/shared";
+import { Toast } from "~/ui/elements";
 
 export function Compose() {
   const [title, setTitle] = useState("");
@@ -31,7 +32,7 @@ export function Compose() {
         <button type="submit" className="button primary" disabled={task.busy}>
           Salvar anotação
         </button>
-        <Notice text={task.message} />
+        <Toast {...task.notice} />
       </form>
     </section>
   );

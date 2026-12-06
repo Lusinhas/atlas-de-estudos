@@ -10,7 +10,7 @@ export function Saved({ cached, saved, task }: Props) {
       <header className="nb-section">
         <h2>Neste aparelho</h2>
       </header>
-      {saved.value === null && (
+      {saved.value === null && !saved.error && (
         <p role="status">Consultando os arquivos deste aparelho…</p>
       )}
       {saved.value?.length === 0 && <p>Você ainda não baixou um conjunto.</p>}

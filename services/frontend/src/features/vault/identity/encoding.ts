@@ -1,6 +1,8 @@
 const alphabet = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
 export const utf8 = new TextEncoder();
 
+export class InvalidPhrase extends Error {}
+
 export function base32(bytes: Uint8Array) {
   let bits = "";
 
@@ -18,7 +20,7 @@ export function from32(input: string) {
     const n = alphabet.indexOf(letter);
 
     if (n < 0) {
-      throw new Error("Frase de sincronização inválida.");
+      throw new InvalidPhrase("Frase de sincronização inválida.");
     }
 
     return n.toString(2).padStart(5, "0");

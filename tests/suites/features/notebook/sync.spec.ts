@@ -5,9 +5,12 @@ test("o cofre recupera uma anotação editada após restaurar um backup anterior
 }) => {
   await page.goto("/sincronizar");
   await page.getByRole("button", { name: "Criar cofre de sincronização" }).click();
-  await expect(
-    page.getByText("Cofre criado. Guarde sua frase de sincronização."),
-  ).toBeVisible();
+  const notice = page.locator(".toast-card");
+  await expect(notice).toContainText(
+    "Cofre criado. Guarde sua frase de sincronização.",
+  );
+  await notice.getByRole("button", { name: "Fechar aviso" }).click();
+  await expect(notice).toHaveCount(0);
 
   const note = "Conferir a escala na revisão.";
   await page.evaluate(async (body) => {
@@ -45,7 +48,7 @@ test("o cofre recupera uma anotação editada após restaurar um backup anterior
     }
   });
   await page.getByRole("button", { name: "Sincronizar agora" }).click();
-  await expect(page.getByText("Caderno sincronizado.")).toBeVisible();
+  await expect(notice).toContainText("Caderno sincronizado.");
   expect(bases).toEqual([2, 0]);
 
   await page.goto("/caderno");

@@ -1,8 +1,8 @@
 import { useState } from "react";
 import type { Attempt } from "~/features/notebook/local";
 import { scheduleReview } from "~/features/notebook/local";
-import { href, Notice, reasonKey, reasons, useTask } from "~/features/notebook/shared";
-import { ButtonLink, Icon } from "~/ui/elements";
+import { href, reasonKey, reasons, useTask } from "~/features/notebook/shared";
+import { ButtonLink, Icon, Toast } from "~/ui/elements";
 
 import { Classify } from "./reasons";
 
@@ -25,7 +25,7 @@ export function Mistake({ attempt }: { attempt: Attempt }) {
     );
 
     if (!item) {
-      throw new Error("Nenhuma outra questão disponível para este assunto.");
+      return { info: "Nenhuma outra questão disponível para este assunto." };
     }
 
     setNext(`/questoes/${encodeURIComponent(item.id)}`);
@@ -62,9 +62,9 @@ export function Mistake({ attempt }: { attempt: Attempt }) {
           onClick={() =>
             task.run(async () => {
               if (!(await scheduleReview(attempt.questionId))) {
-                throw new Error(
-                  "Não há práticas inéditas disponíveis para esta habilidade.",
-                );
+                return {
+                  info: "Não há práticas inéditas disponíveis para esta habilidade.",
+                };
               }
             }, "Revisão agendada.")
           }
@@ -73,7 +73,7 @@ export function Mistake({ attempt }: { attempt: Attempt }) {
           Agendar revisão espaçada
         </button>
       </div>
-      <Notice text={task.message} />
+      <Toast {...task.notice} />
       <details>
         <summary>Editar classificação</summary>
         <Classify attempt={attempt} />

@@ -1,7 +1,7 @@
 import { type ReactNode, useMemo, useState } from "react";
 import type { Entry } from "~/features/notebook/database";
 import { update } from "~/features/notebook/local";
-import { Notice, useTask } from "~/features/notebook/shared";
+import { useTask } from "~/features/notebook/shared";
 import { Confirm } from "~/features/notebook/shared/confirm";
 import { Card } from "./card";
 import { Filters } from "./filters";
@@ -59,7 +59,10 @@ export function Collection({ rows, owner, manual, compose }: Props) {
                 item.entry.collection,
               ])}
               item={item}
-              remove={() => setRequest(item)}
+              remove={() => {
+                task.notice.dismiss();
+                setRequest(item);
+              }}
             />
           ))}
         </>
@@ -72,10 +75,9 @@ export function Collection({ rows, owner, manual, compose }: Props) {
           cancel={() => setRequest(undefined)}
           confirm={remove}
           busy={task.busy}
-          error={task.message}
+          error={task.notice.message}
         />
       )}
-      {!request && <Notice text={task.message} />}
     </div>
   );
 }

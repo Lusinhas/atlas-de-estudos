@@ -1,4 +1,4 @@
-import { base32, from32, hash } from "./encoding";
+import { base32, from32, hash, InvalidPhrase } from "./encoding";
 
 export async function createPhrase(
   secret = crypto.getRandomValues(new Uint8Array(32)),
@@ -31,7 +31,7 @@ export async function decodePhrase(phrase: string) {
     seed.length !== 32 ||
     canonical !== word
   ) {
-    throw new Error("Confira a frase de sincronização completa.");
+    throw new InvalidPhrase("Confira a frase de sincronização completa.");
   }
 
   return seed;

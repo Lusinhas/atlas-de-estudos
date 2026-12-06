@@ -1,5 +1,6 @@
 import { useState } from "react";
 import type { Profile } from "~/features/notebook/database";
+import type { HandleError } from "~/features/notebook/shared";
 import { Confirm } from "~/features/notebook/shared/confirm";
 import type { RemoteState } from "~/features/vault";
 import { remove } from "~/features/vault/account/manage";
@@ -10,18 +11,21 @@ import { detach, disconnect, erase } from "./choices";
 type Props = {
   local: Profile;
   remote?: RemoteState;
-  execute: (operation: () => Promise<void>, message: string) => void;
+  execute: (
+    operation: () => Promise<void>,
+    message: string,
+    handleError?: HandleError,
+  ) => void;
   busy: boolean;
-  message: string;
 };
 
-export function Manage({ local, remote, execute, busy, message }: Props) {
+export function Manage({ local, remote, execute, busy }: Props) {
   const [open, setOpen] = useState(false);
   const [decision, setDecision] = useState<typeof erase>();
-  const [attempted, setAttempted] = useState(false);
+  const [error, setError] = useState("");
 
   function choose(request?: typeof erase) {
-    setAttempted(false);
+    setError("");
     setDecision(request);
   }
 
@@ -30,11 +34,18 @@ export function Manage({ local, remote, execute, busy, message }: Props) {
       return;
     }
 
-    setAttempted(true);
-    execute(async () => {
-      await remove(local, decision.id);
-      choose();
-    }, "Vínculo atualizado.");
+    setError("");
+    execute(
+      async () => {
+        await remove(local, decision.id);
+        choose();
+      },
+      "Vínculo atualizado.",
+      (cause) => {
+        setError(cause.message);
+        return true;
+      },
+    );
   }
 
   return (
@@ -84,7 +95,7 @@ export function Manage({ local, remote, execute, busy, message }: Props) {
           cancel={() => choose()}
           confirm={confirm}
           busy={busy}
-          error={attempted ? message : ""}
+          error={error}
         />
       )}
     </div>

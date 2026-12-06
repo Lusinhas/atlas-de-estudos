@@ -8,11 +8,13 @@ import {
   unplaced,
 } from "~/features/notebook/shared/figures";
 import type { Question } from "~/features/offline";
+import { Toast } from "~/ui/elements";
 
 import { Support } from "./support";
 
 export function Exercise({ item, images }: { item: Question; images: Gallery }) {
   const [choice, setChoice] = useState("");
+  const [result, setResult] = useState("");
   const task = useTask();
   const title = [item.institution?.shortName, item.exam?.year, "· Questão", item.number]
     .filter(Boolean)
@@ -39,21 +41,21 @@ export function Exercise({ item, images }: { item: Question; images: Gallery }) 
       <form
         onSubmit={(e) => {
           e.preventDefault();
-          void task.run(
-            async () => {
-              await saveAttempt({
-                questionId: item.id,
-                choice,
-                correct,
-                title,
-                subject: item.subject?.name,
-                subjectSlug: item.subject?.slug,
-              });
-            },
-            correct
-              ? "Resposta correta."
-              : `Resposta incorreta. Gabarito: ${item.answer}`,
-          );
+          void task.run(async () => {
+            await saveAttempt({
+              questionId: item.id,
+              choice,
+              correct,
+              title,
+              subject: item.subject?.name,
+              subjectSlug: item.subject?.slug,
+            });
+            setResult(
+              correct
+                ? "Resposta correta."
+                : `Resposta incorreta. Gabarito: ${item.answer}`,
+            );
+          });
         }}
       >
         <fieldset>
@@ -66,7 +68,10 @@ export function Exercise({ item, images }: { item: Question; images: Gallery }) 
                 required
                 value={option.letter}
                 checked={choice === option.letter}
-                onChange={() => setChoice(option.letter)}
+                onChange={() => {
+                  setChoice(option.letter);
+                  setResult("");
+                }}
               />
               <strong>{option.letter}</strong>
               <Material images={images} value={option.content} />
@@ -78,7 +83,8 @@ export function Exercise({ item, images }: { item: Question; images: Gallery }) 
           Registrar resposta
         </button>
       </form>
-      <Notice text={task.message} />
+      <Notice text={result} />
+      <Toast {...task.notice} />
       <details className="nb-solution">
         <summary>Conferir resolução</summary>
         <p>Gabarito: {item.answer}</p>

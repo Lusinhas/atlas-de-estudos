@@ -1,4 +1,6 @@
-import { useState } from "react";
+import { useId, useState } from "react";
+import type { HandleError } from "~/features/notebook/shared";
+import { InvalidPhrase } from "~/features/vault/identity";
 
 export function ConnectForm({
   recover,
@@ -7,10 +9,21 @@ export function ConnectForm({
 }: {
   recover?: boolean;
   busy: boolean;
-  submit: (name: string, phrase?: string) => void;
+  submit: (name: string, phrase: string | undefined, handleError: HandleError) => void;
 }) {
   const [name, setName] = useState("Meu aparelho");
   const [phrase, setPhrase] = useState("");
+  const [error, setError] = useState("");
+  const errorId = useId();
+
+  const phraseError: HandleError = (cause) => {
+    if (!recover || !(cause instanceof InvalidPhrase)) {
+      return false;
+    }
+
+    setError(cause.message);
+    return true;
+  };
 
   return (
     <form
@@ -18,7 +31,8 @@ export function ConnectForm({
       method="post"
       onSubmit={(e) => {
         e.preventDefault();
-        submit(name, recover ? phrase : undefined);
+        setError("");
+        submit(name, recover ? phrase : undefined, phraseError);
       }}
     >
       <h3>{recover ? "Já tenho uma frase" : "Este é meu primeiro aparelho"}</h3>
@@ -27,6 +41,7 @@ export function ConnectForm({
         <input
           required
           maxLength={80}
+          pattern={".*\\S.*"}
           value={name}
           onChange={(e) => setName(e.target.value)}
         />
@@ -39,9 +54,19 @@ export function ConnectForm({
             value={phrase}
             spellCheck={false}
             autoComplete="off"
-            onChange={(e) => setPhrase(e.target.value)}
+            aria-invalid={error ? true : undefined}
+            aria-describedby={error ? errorId : undefined}
+            onChange={(e) => {
+              setPhrase(e.target.value);
+              setError("");
+            }}
           />
         </label>
+      )}
+      {error && (
+        <p id={errorId} role="alert">
+          {error}
+        </p>
       )}
       <button
         type="submit"

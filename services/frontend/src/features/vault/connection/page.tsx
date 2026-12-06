@@ -1,7 +1,7 @@
 import { Notice } from "~/features/notebook/shared";
 import { restoreLink, synchronize } from "~/features/vault";
 import { Manage } from "~/features/vault/devices";
-import { AtlasIcon } from "~/ui/elements";
+import { AtlasIcon, Toast } from "~/ui/elements";
 import { ConnectForm } from "./forms";
 import { useSync } from "./state";
 
@@ -41,13 +41,7 @@ export function Sync() {
           </div>
         </div>
         {linked && local.value ? (
-          <Manage
-            local={local.value}
-            remote={remote}
-            execute={act}
-            busy={task.busy}
-            message={task.message}
-          />
+          <Manage local={local.value} remote={remote} execute={act} busy={task.busy} />
         ) : (
           <>
             <div className="nb-columns">
@@ -66,7 +60,8 @@ export function Sync() {
             )}
           </>
         )}
-        <Notice text={task.message || local.error} />
+        <Notice text={local.error} />
+        <Toast {...task.notice} />
       </section>
       <details className="nb-fold">
         <summary>

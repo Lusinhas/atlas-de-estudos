@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Notice } from "~/features/notebook/shared";
+import { Toast } from "~/ui/elements";
 import { type Choice, readCatalog } from "./catalog";
 import { Saved } from "./saved";
 import { size, useDownloads } from "./state";
@@ -93,7 +94,8 @@ export function Offline({ initial }: { initial: Choice[] | null }) {
           )}
         </section>
       </div>
-      <Notice text={task.message || saved.error} />
+      <Notice text={saved.error} />
+      <Toast {...task.notice} />
     </>
   );
 }

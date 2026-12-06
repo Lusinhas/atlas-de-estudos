@@ -1,7 +1,8 @@
 import { useState } from "react";
 import type { Attempt } from "~/features/notebook/local";
 import { saveReason } from "~/features/notebook/local";
-import { Notice, reasonKey, reasons, useTask } from "~/features/notebook/shared";
+import { reasonKey, reasons, useTask } from "~/features/notebook/shared";
+import { Toast } from "~/ui/elements";
 
 export function Counts({ items }: { items: Attempt[] }) {
   const totals: Record<string, number> = {};
@@ -69,7 +70,7 @@ export function Classify({ attempt }: { attempt: Attempt }) {
           Remover classificação
         </button>
       </div>
-      <Notice text={task.message} />
+      <Toast {...task.notice} />
     </div>
   );
 }
