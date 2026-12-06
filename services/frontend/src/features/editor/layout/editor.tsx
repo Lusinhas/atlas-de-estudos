@@ -1,12 +1,12 @@
 import type { PageProps } from "~/application/routing";
 import { Audit } from "~/features/editor/history";
+import { EditorTabs, sections } from "~/features/editor/navigation";
 import { Catalog, Hints, RecordForm } from "~/features/editor/records";
 import { Account, type EditorState, Login, resources } from "~/features/editor/session";
 import { Students } from "~/features/editor/students";
 import { Transfer } from "~/features/editor/transfer";
 import { PageHeader } from "~/ui/elements";
 import { Dashboard, EditorAccount } from "./dashboard";
-import { EditorTabs, sections } from "./navigation";
 import { Utilities } from "./utilities";
 
 export function Editor({ data }: PageProps) {

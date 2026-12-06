@@ -35,6 +35,27 @@ test("a equipe entra na instalação aberta após corrigir suas credenciais", as
     "href",
     "/",
   );
+  const heading = page.getByRole("heading", { name: "Acesso da equipe" });
+  const geometry = await heading.evaluate((title) => {
+    const crumb = title.closest("main")?.querySelector("nav");
+    const card = title.closest("section");
+    if (!crumb || !card) {
+      throw new Error("O caminho e o formulário devem aparecer juntos.");
+    }
+
+    const titleBox = title.getBoundingClientRect();
+    const crumbBox = crumb.getBoundingClientRect();
+    const cardBox = card.getBoundingClientRect();
+    return {
+      lines: titleBox.height / Number.parseFloat(getComputedStyle(title).lineHeight),
+      separation: cardBox.top - crumbBox.bottom,
+      alignment: Math.abs(crumbBox.left - cardBox.left),
+    };
+  });
+  expect(geometry.lines).toBeCloseTo(1);
+  expect(geometry.separation).toBeGreaterThan(0);
+  expect(geometry.separation).toBeLessThan(24);
+  expect(geometry.alignment).toBeLessThan(1);
   const password = page.getByLabel("Senha", { exact: true });
   await page.getByLabel("Usuário", { exact: true }).fill(editor);
   await password.fill(crypto.randomUUID());
@@ -50,6 +71,28 @@ test("a equipe entra na instalação aberta após corrigir suas credenciais", as
   await submit.click();
   await expect(page.getByRole("list", { name: "Coleções editoriais" })).toBeVisible();
   await expect(page.getByLabel("Senha", { exact: true })).toHaveCount(0);
+  const account = page.locator("summary").filter({ hasText: "Conta editorial" });
+  await account.click();
+  await expect(page.getByLabel("Senha atual", { exact: true })).toBeVisible();
+  await expect(page.getByLabel("Nova senha", { exact: true })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Contas e acesso" })).toHaveAttribute(
+    "href",
+    "/admin/estudantes",
+  );
+  await account.click();
+});
+
+test("a equipe busca uma aula, registra uma instituição e confere a auditoria", async ({
+  page,
+  site,
+}) => {
+  const session = await page.request.post(`${site.origin}/api/admin/login`, {
+    headers: { Origin: site.origin },
+    data: { username: editor, password: site.password },
+  });
+  expect(session.ok()).toBe(true);
+  await page.goto(`${site.origin}/admin`);
+
   const collections = page.getByRole("list", { name: "Coleções editoriais" });
   await collections.getByRole("link", { name: /^Aulas/ }).click();
   await page.getByLabel("Procurar registro").fill("Unidades do desenho");

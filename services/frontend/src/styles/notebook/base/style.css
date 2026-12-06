@@ -1,5 +1,6 @@
 @import "./frame.css";
 @import "./forms.css";
+@import "./interaction.css";
 
 .notebook .hero:not(:has(.hero-image)) h1 {
   font-size: clamp(32px, 3.8vw, 54.72px);

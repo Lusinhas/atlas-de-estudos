@@ -135,8 +135,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [dashboard.tsx](../../services/frontend/src/features/editor/layout/dashboard.tsx) — Exibe o painel inicial da administração com atalhos aos recursos editoriais.
 - [editor.tsx](../../services/frontend/src/features/editor/layout/editor.tsx) — Seleciona a tela administrativa a partir da sessão, do recurso e da operação solicitada.
 - [index.ts](../../services/frontend/src/features/editor/layout/index.ts) — Expõe o componente que decide entre login, painel e edição de um recurso.
-- [navigation.tsx](../../services/frontend/src/features/editor/layout/navigation.tsx) — Distribui as coleções e ferramentas do painel em cartões e liga as páginas editoriais pela navegação de seção.
 - [utilities.tsx](../../services/frontend/src/features/editor/layout/utilities.tsx) — Oferece formulários de envio de arquivos e cadastro de instituições.
+
+**[features/editor/navigation/](../../services/frontend/src/features/editor/navigation/)**
+
+- [index.ts](../../services/frontend/src/features/editor/navigation/index.ts) — Expõe o diretório e as abas das áreas administrativas.
+- [indicator.ts](../../services/frontend/src/features/editor/navigation/indicator.ts) — Mede a aba escolhida e acompanha a navegação, a quebra entre linhas e a preferência de movimento.
+- [links.tsx](../../services/frontend/src/features/editor/navigation/links.tsx) — Apresenta as coleções e as ferramentas disponíveis ao cargo da equipe.
 
 **[features/editor/records/](../../services/frontend/src/features/editor/records/)**
 
@@ -945,6 +950,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [header.tsx](../../services/frontend/src/ui/header/header.tsx) — Compõe as duas faixas de navegação e mostra a busca interativa ou o atalho de entrada conforme a sessão.
 - [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho e os mecanismos de ordem e posicionamento da faixa de seções.
 - [links.tsx](../../services/frontend/src/ui/header/links.tsx) — Define os destinos, a ordem das seções e os links pessoais exibidos na navegação.
+- [pointer.ts](../../services/frontend/src/ui/header/pointer.ts) — Conserva o realce do atalho pessoal sob o mouse ao trocar de página e o libera ao mover o ponteiro.
 - [rail.ts](../../services/frontend/src/ui/header/rail.ts) — Preserva a rolagem horizontal da faixa e alinha o item selecionado.
 
 **[ui/media/](../../services/frontend/src/ui/media/)**

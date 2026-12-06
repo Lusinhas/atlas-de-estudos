@@ -1,5 +1,36 @@
 import { expect, test } from "@playwright/test";
 
+test("a navegação pessoal transfere o foco e mantém o realce apenas sob o mouse", async ({
+  page,
+  hasTouch,
+}) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/");
+  const header = page.getByRole("banner");
+  const notebook = header.getByRole("link", { name: "Meu caderno" });
+  const sync = header.getByRole("link", { name: "Sincronizar aparelhos" });
+  if (hasTouch) {
+    await notebook.tap();
+  } else {
+    await notebook.click();
+  }
+
+  await expect(page).toHaveURL(/\/caderno$/u);
+  await expect(page.getByRole("main")).toBeFocused();
+  await expect(notebook).toHaveCSS(
+    "box-shadow",
+    `rgb(19, 39, 104) 0px ${hasTouch ? 3 : 4}px 0px 0px`,
+  );
+  await page.mouse.move(0, 0);
+  await expect(notebook).toHaveCSS("box-shadow", "rgb(19, 39, 104) 0px 3px 0px 0px");
+
+  await sync.focus();
+  await sync.press("Enter");
+  await expect(page).toHaveURL(/\/sincronizar$/u);
+  await expect(page.getByRole("main")).toBeFocused();
+  await expect(sync).toHaveCSS("box-shadow", "rgb(19, 39, 104) 0px 3px 0px 0px");
+});
+
 test("o atalho de sincronização usa um símbolo no celular e um rótulo no desktop", async ({
   page,
 }) => {

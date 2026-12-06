@@ -10,41 +10,60 @@
   box-shadow: 0 2px #c5d4e9;
 }
 .nb-filters {
-  padding: clamp(0.94rem, 2vw, 1.45rem);
+  column-gap: 0.85rem;
+  row-gap: 1rem;
+  padding: clamp(0.95rem, 1.8vw, 1.45rem);
   align-items: end;
+  border-color: #b5c7de;
+  border-radius: 13px;
 }
 .nb-filters label {
-  flex: 1 1 15rem;
+  flex: 1 1 145px;
   color: #405772;
   font-size: 0.86rem;
+  font-weight: 650;
 }
 .nb-filters label:nth-child(2) {
-  flex-grow: 2.2;
+  flex-grow: 3;
 }
 .notebook .nb-filters :is(input, select) {
   min-height: 43px;
-  color: #405772;
+  color: inherit;
   border-color: #a7b9cf;
   background-color: #fafcff;
   box-shadow: none;
 }
+.notebook .nb-filters input::placeholder {
+  color: revert;
+}
 .notebook .nb-filters select {
-  padding-right: 2.5rem;
+  appearance: none;
+  padding-inline-end: 2.7rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23384e79' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.9rem center;
+  background-size: 1rem;
 }
 .nb-record {
   justify-content: space-between;
-  padding: 0.85rem clamp(0.85rem, 1.25vw, 1.15rem);
+  gap: 1rem;
+  padding: 0.9rem 1.1rem;
   color: #203958;
 }
 .nb-record > div:first-child {
+  display: grid;
+  gap: 0.28rem;
   min-width: 0;
 }
 .nb-record small {
-  color: #48678d;
-  font-weight: 680;
+  color: #4c6487;
+  font:
+    650 0.8rem / 1.35 Inter,
+    sans-serif;
 }
 .nb-record h3 {
-  margin-block: 0.4rem 0.2rem;
+  margin: 0;
+  overflow-wrap: anywhere;
   font:
     700 1.07rem / 1.35 Inter,
     sans-serif;
@@ -52,16 +71,17 @@
 .nb-record p {
   font-size: 0.94rem;
   font-weight: 450;
-  line-height: 1.45;
+  line-height: 1.48;
   color: #3e5471;
 }
 .nb-record .actions {
-  gap: 0.7rem;
+  flex: none;
+  gap: 0.3rem 0.65rem;
 }
 .notebook .nb-record .button {
   min-height: 38px;
   font-size: 0.88rem;
-  padding: 0.5rem 0.82rem;
+  padding: 0.42rem 0.7rem;
 }
 .notebook .nb-remove {
   background: #ad3a4b;
@@ -72,8 +92,38 @@
 .nb-records > p:empty {
   display: none;
 }
-@media (max-width: 680px) {
+.notebook .nb-filters :is(input, select):focus-visible {
+  border-color: #3d67a6;
+  outline: 2px solid #5279b0;
+  outline-offset: 1px;
+}
+@media (hover: hover) {
+  .notebook .nb-filters :is(input, select):hover:not(:focus-visible) {
+    border-color: #617fab;
+  }
+}
+@media (forced-colors: active) {
+  .notebook .nb-filters select {
+    appearance: auto;
+    background-image: none;
+  }
+}
+@media (pointer: coarse) {
+  .notebook .nb-record .button {
+    min-height: 44px;
+  }
+}
+@media (max-width: 690px) {
+  .nb-filters {
+    align-items: stretch;
+  }
+  .nb-filters label {
+    flex-basis: 100%;
+  }
   .nb-record {
-    display: grid;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.68rem;
+    padding: 0.88rem;
   }
 }

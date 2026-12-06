@@ -5,7 +5,7 @@ import { request, useAction } from "./request";
 export function Login() {
   return (
     <div className="wrap identity editor-login">
-      <nav className="crumb identity-back" aria-label="Caminho da página">
+      <nav className="crumb" aria-label="Caminho da página">
         <a href="/">Início</a>
         <span aria-hidden="true">/</span>
         <span aria-current="page">Administração</span>
@@ -50,7 +50,7 @@ export function Login() {
   );
 }
 
-export function Account({ token }: { token: string }) {
+export function Account({ token, inline }: { token: string; inline?: boolean }) {
   const action = useAction();
 
   function submit(event: FormEvent<HTMLFormElement>) {
@@ -66,14 +66,19 @@ export function Account({ token }: { token: string }) {
   }
 
   return (
-    <form method="post" className="editor-form panel" onSubmit={submit}>
-      <h2>Alterar senha</h2>
+    <form
+      method="post"
+      aria-label="Alterar senha"
+      className={inline ? "editor-form editor-password" : "editor-form panel"}
+      onSubmit={submit}
+    >
+      {!inline && <h2>Alterar senha</h2>}
       <Secret name="currentPassword" label="Senha atual" />
       <Secret name="newPassword" label="Nova senha" creating />
       <button className="button primary" type="submit" disabled={action.pending}>
         Alterar senha
       </button>
-      <p role="status">{action.message}</p>
+      {action.message && <p role="status">{action.message}</p>}
     </form>
   );
 }

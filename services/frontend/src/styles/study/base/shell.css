@@ -96,7 +96,7 @@
 .st-strategylink,
 .st-progress,
 .st-activities {
-  margin-top: 36px;
+  margin-top: clamp(21.6px, 2.7vw, 36px);
 }
 .st-section > header {
   display: flex;
@@ -151,11 +151,5 @@
   .st-banner img {
     width: 100%;
     height: 106px;
-  }
-  .st-section,
-  .st-strategylink,
-  .st-progress,
-  .st-activities {
-    margin-top: 21.6px;
   }
 }

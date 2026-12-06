@@ -1,5 +1,6 @@
 import {
   alignSelection,
+  carryHeaderPointer,
   carryRailPosition,
   paintSections,
   sectionOrder,
@@ -9,6 +10,7 @@ import {
 import { rememberDeparture, takeDeparture } from "./arrival";
 
 export function entryMotion() {
+  carryHeaderPointer();
   carryRailPosition();
 
   rememberDeparture();
@@ -48,6 +50,10 @@ export function entryMotion() {
     }
 
     root.style.setProperty("--arrival-offset", `${offset}px`);
+    if (slide && !location.hash && document.activeElement === document.body) {
+      main?.focus({ preventScroll: true });
+    }
+
     alignSelection(source);
     root.classList.add("arriving");
   }

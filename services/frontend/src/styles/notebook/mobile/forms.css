@@ -1,6 +1,7 @@
 @media (max-width: 680px) {
   .notebook .nb-section:has(.nb-state) {
     display: grid;
+    justify-items: start;
     gap: 0.6rem;
   }
   .notebook .nb-account {

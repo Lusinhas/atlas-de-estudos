@@ -1,5 +1,6 @@
 import type { EditorState } from "~/features/editor/session";
 import { DrawIcon } from "~/ui/elements/symbols";
+import { useTabIndicator } from "./indicator";
 
 export const sections = {
   aulas: ["Aulas", "book", "Revise leituras e organize aulas por curso e unidade."],
@@ -56,29 +57,29 @@ const utilities: Section[] = ["instituicoes", "arquivos", "transferir"];
 
 function tools(state: EditorState) {
   return state.role === "admin" || !state.role
-    ? [...utilities, "auditoria" as const, "estudantes" as const]
+    ? [...utilities, "auditoria" as const]
     : utilities;
 }
 
 export function EditorTabs({ state }: { state: EditorState }) {
+  const rail = useTabIndicator(state.section);
+
   return (
-    <nav className="editor-tabs" aria-label="Áreas administrativas">
+    <nav ref={rail} className="editor-tabs" aria-label="Áreas administrativas">
       <a href="/admin">
         <DrawIcon stroke={paths.home} size={18} weight={1.65} />
         <strong>Visão geral</strong>
       </a>
-      {[...collections, ...tools(state)]
-        .filter((key) => key !== "estudantes")
-        .map((key) => (
-          <a
-            key={key}
-            href={`/admin/${key}`}
-            aria-current={key === state.section ? "page" : undefined}
-          >
-            <DrawIcon stroke={paths[sections[key][1]]} size={18} weight={1.65} />
-            <strong>{sections[key][0]}</strong>
-          </a>
-        ))}
+      {[...collections, ...tools(state)].map((key) => (
+        <a
+          key={key}
+          href={`/admin/${key}`}
+          aria-current={key === state.section ? "page" : undefined}
+        >
+          <DrawIcon stroke={paths[sections[key][1]]} size={18} weight={1.65} />
+          <strong>{sections[key][0]}</strong>
+        </a>
+      ))}
     </nav>
   );
 }

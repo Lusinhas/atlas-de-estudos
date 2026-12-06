@@ -63,12 +63,12 @@
     background: #445fce;
     box-shadow: 0 3px #203581;
   }
-  .mast-tools a:hover {
+  .mast-tools a:is(:hover, [data-pointer-arrival]) {
     box-shadow: 0 4px #132768;
   }
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .mast-tools a:hover,
+  .mast-tools a:is(:hover, [data-pointer-arrival]),
   .sections a:hover {
     translate: 0 -1px;
   }

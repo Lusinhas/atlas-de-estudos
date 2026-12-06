@@ -96,6 +96,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/notebook/base/index.ts) — Carrega a folha que monta a base visual das páginas do caderno.
 - [forms.css](../../services/frontend/src/styles/notebook/base/forms.css) — Define campos, botões de download e controles expansíveis usados em formulários do caderno.
 - [frame.css](../../services/frontend/src/styles/notebook/base/frame.css) — Organiza caminho de navegação, barra de ferramentas, colunas e seções da biblioteca para download.
+- [interaction.css](../../services/frontend/src/styles/notebook/base/interaction.css) — Restaura a cor de foco e a profundidade dos botões do caderno e da revisão ao interagir.
 - [style.css](../../services/frontend/src/styles/notebook/base/style.css) — Importa a moldura e os controles do caderno e ajusta os painéis de aparelhos, revisão e downloads.
 
 ### [notebook/mobile/](../../services/frontend/src/styles/notebook/mobile/)

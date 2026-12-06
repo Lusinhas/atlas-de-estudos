@@ -25,8 +25,3 @@
     column-gap: 4px;
   }
 }
-@media (max-width: 329px) {
-  .mast-row .brand {
-    max-width: 95px;
-  }
-}

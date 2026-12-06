@@ -16,7 +16,7 @@ No modo restrito, entre pelo **Início** com o e-mail e a senha da sua conta. A 
 | Editor | Acessar o acervo e editar conteúdo no painel. |
 | Administrador | Editar conteúdo, gerir contas e cargos e mudar a política de acesso. |
 
-Em **Acesso à plataforma**, marque **Permitir que estudantes criem contas** para abrir o cadastro no site. Todo cadastro feito pelo visitante recebe o cargo **Estudante**. Com o cadastro fechado, use **Criar conta de estudante** no painel para cadastrar uma pessoa. A troca de cargo ou a desativação encerra as sessões daquela conta.
+No painel administrativo, abra o menu da conta e selecione **Contas e acesso**. Em **Acesso à plataforma**, marque **Permitir que estudantes criem contas** para abrir o cadastro no site. Todo cadastro feito pelo visitante recebe o cargo **Estudante**. Com o cadastro fechado, use **Criar conta de estudante** no painel para cadastrar uma pessoa. A troca de cargo ou a desativação encerra as sessões daquela conta.
 
 Quando o cadastro exige confirmação, o site abre **Confira seu e-mail**. Quem acabou de se cadastrar pode solicitar outro envio nessa tela. O endereço fica apenas na memória da aba até sair desse fluxo ou recarregar a página.
 

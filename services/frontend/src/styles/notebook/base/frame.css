@@ -38,10 +38,6 @@
 .nb-tools svg {
   stroke-width: 1.65;
 }
-.notebook .nb-tools .button:focus-visible {
-  outline-color: #a65ad7;
-  outline-offset: 4px;
-}
 .nb-section {
   display: flex;
   align-items: center;

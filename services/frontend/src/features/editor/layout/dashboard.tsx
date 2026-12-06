@@ -1,7 +1,12 @@
-import { type EditorState, request, useAction } from "~/features/editor/session";
-import { ButtonLink, Icon, PanelSummary } from "~/ui/elements";
+import { EditorDirectory } from "~/features/editor/navigation";
+import {
+  Account,
+  type EditorState,
+  request,
+  useAction,
+} from "~/features/editor/session";
+import { ButtonLink, PanelSummary } from "~/ui/elements";
 import { DrawIcon } from "~/ui/elements/symbols";
-import { EditorDirectory } from "./navigation";
 
 const userMark = "M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z M4.5 21v-2a7.5 6 0 0 1 15 0v2";
 
@@ -9,13 +14,7 @@ export function Dashboard({ state }: { state: EditorState }) {
   return (
     <>
       <EditorDirectory state={state} />
-      {state.studentSession ? (
-        <ButtonLink href="/conta">
-          <Icon name="account" /> Minha conta
-        </ButtonLink>
-      ) : (
-        <EditorAccount state={state} />
-      )}
+      <EditorAccount state={state} />
     </>
   );
 }
@@ -49,8 +48,11 @@ export function EditorAccount({
         </span>
         <DrawIcon stroke="m6 9 6 6 6-6" size={16} weight={1.65} />
       </PanelSummary>
+      {!compact && !state.studentSession && state.token && (
+        <Account token={state.token} inline />
+      )}
       <div className="actions">
-        {compact && managesStudents && (
+        {managesStudents && (
           <a
             className="button"
             href="/admin/estudantes"
@@ -77,7 +79,7 @@ export function EditorAccount({
             >
               Sair da administração
             </button>
-            <ButtonLink href="/admin/conta">Alterar senha</ButtonLink>
+            {compact && <ButtonLink href="/admin/conta">Alterar senha</ButtonLink>}
           </>
         )}
       </div>

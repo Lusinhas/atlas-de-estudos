@@ -10,6 +10,11 @@ test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ p
     name: "Ilustrações de Stickers no Flaticon",
   });
   const credits = about.getByRole("link", { name: "Obras e licenças" });
+  const end = await about.evaluate((section) => ({
+    card: section.getBoundingClientRect().bottom,
+    main: section.closest("main")?.getBoundingClientRect().bottom,
+  }));
+  expect(end.card).toBe(end.main);
 
   await expect(author).toBeVisible();
   await expect(author).toHaveAttribute(

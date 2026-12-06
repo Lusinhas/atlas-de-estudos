@@ -1,4 +1,5 @@
-import { ButtonLink, Icon } from "~/ui/elements";
+import { ButtonLink } from "~/ui/elements";
+import { artwork, DrawIcon } from "~/ui/elements/symbols";
 import type { RecordItem } from "./model";
 
 export function Card({ item, remove }: { item: RecordItem; remove: () => void }) {
@@ -12,7 +13,7 @@ export function Card({ item, remove }: { item: RecordItem; remove: () => void })
       <div className="actions">
         {item.url && (
           <ButtonLink primary href={item.url}>
-            Abrir conteúdo <Icon name="arrow" size={16} />
+            Abrir conteúdo <DrawIcon stroke={artwork.arrow} size={15} weight={1.65} />
           </ButtonLink>
         )}
         <button type="button" className="button nb-remove" onClick={remove}>
